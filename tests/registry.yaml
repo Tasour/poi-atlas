@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -537,11 +537,71 @@ features:
   # ---- P6 · hors ligne -----------------------------------------------------
   - id: FEAT-060
     phase: P6
-    titre: "En mode avion, la carte affiche le fond schematique et toutes les fiches"
-    statut: planned
-    tests: []
-    preuve: null
+    titre: "En mode avion, le catalogue et la carte fonctionnent depuis le cache"
+    statut: done
+    tests:
+      - tests/e2e/hors-ligne.test.mjs::en mode avion, le catalogue se recharge depuis le cache
+      - tests/e2e/hors-ligne.test.mjs::en mode avion, la carte s ouvre avec le fond schematique et ses lieux
+    preuve: docs/evidence/P6-hors-ligne.md
     garde: "Le hors ligne est la raison d etre de la PWA"
+
+  - id: FEAT-061
+    phase: P6
+    titre: "Le service worker precache tout le contenu, cache nomme par empreinte"
+    statut: done
+    tests:
+      - tests/e2e/hors-ligne.test.mjs::le service worker s installe et precache tout le contenu
+      - tests/budgets/poids.test.mjs::le manifeste du service worker couvre toutes les donnees
+    preuve: null
+    garde: "Un cache non versionne sert du contenu perime apres un deploiement"
+
+  - id: FEAT-062
+    phase: P6
+    titre: "Un pack de tuiles se telecharge a 4 requetes paralleles au plus"
+    statut: done
+    tests:
+      - tests/e2e/hors-ligne.test.mjs::un pack se telecharge a 4 requetes paralleles et remplit le cache
+    preuve: null
+    garde: "Depasser 4 requetes sort des regles du fournisseur gratuit"
+
+  - id: FEAT-063
+    phase: P6
+    titre: "Purger supprime reellement le cache du pack"
+    statut: done
+    tests:
+      - tests/e2e/hors-ligne.test.mjs::purger vide le cache du pack
+    preuve: null
+    garde: "Un cache qui se recree vide a chaque affichage ne se purge jamais"
+
+  - id: FEAT-064
+    phase: P6
+    titre: "Les plafonds du fournisseur sont verifies avant de proposer un pack"
+    statut: done
+    tests:
+      - tests/unit/hors-ligne.test.mjs::les plafonds du fournisseur sont verifies
+      - tests/unit/hors-ligne.test.mjs::un paquet mal forme est refuse
+    preuve: null
+    garde: "Un paquet hors plafond sera refuse par le fournisseur, apres 30 Mo deja telecharges"
+
+  - id: FEAT-065
+    phase: P6
+    titre: "Le temps restant est annonce seulement quand le debit est connu"
+    statut: done
+    tests:
+      - tests/unit/hors-ligne.test.mjs::le reste est calcule et reste honnete quand le debit est inconnu
+      - tests/unit/hors-ligne.test.mjs::les tailles sont formatees en francais
+      - tests/unit/hors-ligne.test.mjs::les durees sont lisibles
+    preuve: null
+    garde: "Un ETA invente est pire que pas d ETA"
+
+  - id: FEAT-066
+    phase: P6
+    titre: "La page hors ligne ne presente aucune violation serieuse"
+    statut: done
+    tests:
+      - tests/e2e/hors-ligne.test.mjs::la page hors ligne ne presente aucune violation serieuse
+    preuve: null
+    garde: "Les pages de reglage sont souvent oubliees par les audits d accessibilite"
 
   # ---- P7 · export ---------------------------------------------------------
   - id: FEAT-070

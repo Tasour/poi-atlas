@@ -1,5 +1,126 @@
 {
+  "empreinte": "5127565ce714",
   "fichiers": [
+    {
+      "chemin": "app/basemap/cambodge-natural-earth.geojson",
+      "octets": 33950,
+      "sha256": "30d0b4c72d895713"
+    },
+    {
+      "chemin": "app/carte.html",
+      "octets": 3149,
+      "sha256": "69f34a3d976072ad"
+    },
+    {
+      "chemin": "app/css/app.css",
+      "octets": 9480,
+      "sha256": "28b9b4ca816b0616"
+    },
+    {
+      "chemin": "app/css/carte.css",
+      "octets": 10921,
+      "sha256": "ca336f853b694af9"
+    },
+    {
+      "chemin": "app/hors-ligne.html",
+      "octets": 2325,
+      "sha256": "eed7a3fa2b062ab3"
+    },
+    {
+      "chemin": "app/icon-192.png",
+      "octets": 3298,
+      "sha256": "c5869b9e982d69d5"
+    },
+    {
+      "chemin": "app/icon-512.png",
+      "octets": 9708,
+      "sha256": "16599f85020b8db8"
+    },
+    {
+      "chemin": "app/icon-maskable-512.png",
+      "octets": 7705,
+      "sha256": "2ccaaface05bb60c"
+    },
+    {
+      "chemin": "app/icon.svg",
+      "octets": 540,
+      "sha256": "e1dd6a68d2e3ec12"
+    },
+    {
+      "chemin": "app/index.html",
+      "octets": 3752,
+      "sha256": "7aa0ff00f4022d36"
+    },
+    {
+      "chemin": "app/js/carte.js",
+      "octets": 20227,
+      "sha256": "b05ac717c30a9e11"
+    },
+    {
+      "chemin": "app/js/enregistrement.mjs",
+      "octets": 1170,
+      "sha256": "8c35c1754cfd6e35"
+    },
+    {
+      "chemin": "app/js/fiche.mjs",
+      "octets": 5246,
+      "sha256": "2587684b7bb43c02"
+    },
+    {
+      "chemin": "app/js/filtres.mjs",
+      "octets": 3016,
+      "sha256": "c10e68b7b396d71f"
+    },
+    {
+      "chemin": "app/js/hors-ligne-page.mjs",
+      "octets": 8714,
+      "sha256": "8e1e516cb9fe0613"
+    },
+    {
+      "chemin": "app/js/hors-ligne.mjs",
+      "octets": 3824,
+      "sha256": "16a0e340b2201dac"
+    },
+    {
+      "chemin": "app/js/menu.js",
+      "octets": 6384,
+      "sha256": "59b047bce502c2fa"
+    },
+    {
+      "chemin": "app/manifest.webmanifest",
+      "octets": 583,
+      "sha256": "5e8ed6e6b76ae8aa"
+    },
+    {
+      "chemin": "app/vendor/maplibre/LICENSE.txt",
+      "octets": 5984,
+      "sha256": "ee5fc05a0677eaf6"
+    },
+    {
+      "chemin": "app/vendor/maplibre/maplibre-gl-worker.mjs",
+      "octets": 524310,
+      "sha256": "ca8f8620e73ccfbb"
+    },
+    {
+      "chemin": "app/vendor/maplibre/maplibre-gl.css",
+      "octets": 71596,
+      "sha256": "a90798a195301779"
+    },
+    {
+      "chemin": "app/vendor/maplibre/maplibre-gl.mjs",
+      "octets": 1124871,
+      "sha256": "4e2ae64b895d3e78"
+    },
+    {
+      "chemin": "app/vendor/qr/LICENSE.txt",
+      "octets": 192,
+      "sha256": "a2cc0caca04e7160"
+    },
+    {
+      "chemin": "app/vendor/qr/qrcode.mjs",
+      "octets": 51907,
+      "sha256": "ea91d7118a539528"
+    },
     {
       "chemin": "data/cambodge/img/q1066013-320.avif",
       "octets": 9537,
@@ -186,6 +307,6 @@
       "sha256": "e882b3b209375456"
     }
   ],
-  "total_octets": 1773393,
+  "total_octets": 3686245,
   "version": "2026-12-10"
 }

@@ -78,7 +78,7 @@ test('une fiche sans image montre un aplat typographique', async () => {
 });
 
 test('une fiche sans resume est en apercu et le dit', async () => {
-  const page = await ctx.navigateur.newPage();
+  const page = await ctx.contexte.newPage();
   try {
     await page.route('**/poi-full.json', (route) => route.abort());
     await page.goto(carte, { waitUntil: 'domcontentloaded' });

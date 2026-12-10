@@ -16,6 +16,7 @@ import {
 // que de compter sur une résolution automatique qui dépend du bundler
 setWorkerUrl(new URL('../vendor/maplibre/maplibre-gl-worker.mjs', import.meta.url).href);
 import { modeleFiche, srcset } from './fiche.mjs';
+import { enregistrer } from './enregistrement.mjs';
 import {
   categoriesPresentes,
   compterParTier,
@@ -632,3 +633,4 @@ async function demarrer() {
 }
 
 demarrer();
+enregistrer();

@@ -86,11 +86,17 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-097** La fiche ne produit aucune violation d accessibilite serieuse | Le contraste et les noms accessibles se degradent a chaque retouche | `aucune violation d accessibilite serieuse sur la fiche` | — |
 | ✓ | **FEAT-098** Deux references visuelles verrouillent la fiche | Une fiche qui se degrade ne se voit qu'a l'usage | `la fiche mobile correspond a sa reference`<br>`la fiche desktop correspond a sa reference` | ✓ |
 
-## P6 — 0/1 terminées
+## P6 — 7/7 terminées
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
-| ○ | **FEAT-060** En mode avion, la carte affiche le fond schematique et toutes les fiches | Le hors ligne est la raison d etre de la PWA | — | — |
+| ✓ | **FEAT-060** En mode avion, le catalogue et la carte fonctionnent depuis le cache | Le hors ligne est la raison d etre de la PWA | `en mode avion, le catalogue se recharge depuis le cache`<br>`en mode avion, la carte s ouvre avec le fond schematique et ses lieux` | ✓ |
+| ✓ | **FEAT-061** Le service worker precache tout le contenu, cache nomme par empreinte | Un cache non versionne sert du contenu perime apres un deploiement | `le service worker s installe et precache tout le contenu`<br>`le manifeste du service worker couvre toutes les donnees` | — |
+| ✓ | **FEAT-062** Un pack de tuiles se telecharge a 4 requetes paralleles au plus | Depasser 4 requetes sort des regles du fournisseur gratuit | `un pack se telecharge a 4 requetes paralleles et remplit le cache` | — |
+| ✓ | **FEAT-063** Purger supprime reellement le cache du pack | Un cache qui se recree vide a chaque affichage ne se purge jamais | `purger vide le cache du pack` | — |
+| ✓ | **FEAT-064** Les plafonds du fournisseur sont verifies avant de proposer un pack | Un paquet hors plafond sera refuse par le fournisseur, apres 30 Mo deja telecharges | `les plafonds du fournisseur sont verifies`<br>`un paquet mal forme est refuse` | — |
+| ✓ | **FEAT-065** Le temps restant est annonce seulement quand le debit est connu | Un ETA invente est pire que pas d ETA | `le reste est calcule et reste honnete quand le debit est inconnu`<br>`les tailles sont formatees en francais`<br>`les durees sont lisibles` | — |
+| ✓ | **FEAT-066** La page hors ligne ne presente aucune violation serieuse | Les pages de reglage sont souvent oubliees par les audits d accessibilite | `la page hors ligne ne presente aucune violation serieuse` | — |
 
 ## P7 — 0/1 terminées
 

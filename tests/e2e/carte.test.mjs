@@ -105,7 +105,7 @@ test('cliquer une ligne ouvre la fiche et recentre la carte', async () => {
 });
 
 test('le style distant injoignable bascule sur le fond schematique', async () => {
-  const page = await ctx.navigateur.newPage();
+  const page = await ctx.contexte.newPage();
   try {
     await page.route('**/styles/liberty', (route) => route.abort('failed'));
     await page.goto(`${ctx.url}/app/carte.html?d=cambodge`, { waitUntil: 'domcontentloaded' });

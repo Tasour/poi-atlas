@@ -42,8 +42,16 @@ export function metaDestination({ destination, pois, maj, packs }) {
  * @param {{chemin: string, contenu: string|Uint8Array}[]} fichiers
  */
 export function manifesteServiceWorker({ version, fichiers }) {
+  const liste = fichiers
+    .map((f) => ({ chemin: f.chemin, sha256: sha256(f.contenu).slice(0, 16) }))
+    .sort((a, b) => a.chemin.localeCompare(b.chemin));
+  // empreinte globale : c'est elle qui nomme le cache du service worker, donc
+  // un changement de contenu invalide le cache même si la date ne bouge pas
+  const empreinte = sha256(liste.map((f) => f.chemin + ':' + f.sha256).join('|')).slice(0, 12);
+
   return {
     version,
+    empreinte,
     fichiers: fichiers
       .map((f) => ({
         chemin: f.chemin,

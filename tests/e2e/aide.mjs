@@ -8,10 +8,19 @@ import { chromium } from 'playwright';
 import axeCore from 'axe-core';
 import { servir } from '../../scripts/serve.mjs';
 
-export async function demarrer({ viewport = { width: 1280, height: 900 } } = {}) {
+/**
+ * @param {object} [options]
+ * @param {'block'|'allow'} [options.serviceWorkers='block']  Par défaut on bloque le service
+ *   worker : dès qu'il est actif, il répond depuis son cache et les routes Playwright ne voient
+ *   plus rien — les tests d'états réseau deviendraient faux. Les tests hors ligne l'autorisent.
+ */
+export async function demarrer({
+  viewport = { width: 1280, height: 900 },
+  serviceWorkers = 'block',
+} = {}) {
   const serveur = await servir({ port: 0 });
   const navigateur = await chromium.launch();
-  const contexte = await navigateur.newContext({ viewport, deviceScaleFactor: 1 });
+  const contexte = await navigateur.newContext({ viewport, deviceScaleFactor: 1, serviceWorkers });
   const page = await contexte.newPage();
 
   const erreurs = [];

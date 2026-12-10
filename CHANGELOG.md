@@ -4,6 +4,25 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P6 — PWA et hors ligne (2026-12-10)
+
+- `sw.js` à la **racine** du site (portée `/`), précache de tout le contenu depuis
+  `sw-manifest.json`, cache nommé par l'empreinte du manifeste — un déploiement invalide le cache
+  même si la date ne bouge pas.
+- `app/hors-ligne.html` + `hors-ligne-page.mjs` : état du précache, poids, stockage, et les paquets
+  de tuiles avec compte, plage de zoom, poids estimé, progression, arrêt possible, purge.
+- Téléchargement à 4 requêtes parallèles, style + sprites + glyphes cachés avec les tuiles : sans
+  eux la carte hors ligne s'afficherait sans un seul libellé.
+- `manifest.webmanifest` et icônes déjà en place depuis la mise en ligne ; le service worker les
+  rend installables.
+- Tests : 6 e2e (précache, mode avion sur catalogue et carte, téléchargement mesuré à ≤ 4 requêtes
+  simultanées, purge), 9 unitaires sur les helpers (gabarits, plafonds, formatage, ETA honnête).
+- Deux bugs corrigés : `caches.open()` recréait un cache vide après purge, et deux routes
+  Playwright empilées donnaient la priorité à la mauvaise.
+- **Baselines catalogue régénérées** : le pied de page gagne le lien « Gérer le hors ligne ».
+  Le service worker est désormais bloqué par défaut dans les tests e2e — sinon il répond depuis
+  son cache et les routes Playwright ne voient plus rien, ce qui rendait les tests d'états faux.
+
 ### P5 — Fiche (2026-12-10)
 
 - `app/js/fiche.mjs` : modèle pur, testable sans DOM. Les blocs suivent l'ordre de la décision

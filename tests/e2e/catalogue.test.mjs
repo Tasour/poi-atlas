@@ -77,7 +77,7 @@ test('l etat vide est explicite', async () => {
 
 test('hors ligne sans cache, le message le dit', async () => {
   // page dédiée : un init script reste attaché à sa page pour toutes ses navigations
-  const page = await ctx.navigateur.newPage();
+  const page = await ctx.contexte.newPage();
   try {
     await page.addInitScript(() => {
       Object.defineProperty(navigator, 'onLine', { get: () => false, configurable: true });

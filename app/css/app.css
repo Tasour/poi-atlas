@@ -472,3 +472,96 @@ a {
 .pied a {
   color: var(--accent);
 }
+
+/* ---------- hors ligne ---------- */
+
+.entete .marque a {
+  text-decoration: none;
+}
+
+.catalogue h2 {
+  margin: var(--e6) 0 var(--e3);
+  font-family: var(--f-titre);
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+
+.packs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--e4);
+}
+
+.pack {
+  border: 1px solid var(--bord);
+  border-radius: var(--r2);
+  background: var(--surface);
+  padding: var(--e4);
+}
+
+.pack-entete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--e2);
+}
+
+.pack-entete strong {
+  font-family: var(--f-mono);
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+}
+
+.pack-meta {
+  font-size: 0.8rem;
+  color: var(--encre-doux);
+  margin: var(--e2) 0 0;
+}
+
+.barre {
+  height: 6px;
+  margin-top: var(--e3);
+  border-radius: 999px;
+  background: var(--bord);
+  overflow: hidden;
+}
+
+.barre-remplie {
+  height: 100%;
+  width: 0;
+  background: var(--accent);
+  transition: width 200ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .barre-remplie {
+    transition: none;
+  }
+}
+
+.pack-etat {
+  margin: var(--e2) 0 0;
+  font-size: 0.82rem;
+  color: var(--encre-doux);
+}
+
+.pack-etat[data-etat="complet"] {
+  color: #2f7a4f;
+}
+
+.pack-etat[data-etat="erreur"] {
+  color: var(--tier-a);
+}
+
+.pack-actions {
+  display: flex;
+  gap: var(--e2);
+  margin-top: var(--e3);
+}
+
+.pack-actions .bouton {
+  min-height: 40px;
+}

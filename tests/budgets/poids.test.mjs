@@ -61,4 +61,5 @@ test('le manifeste du service worker couvre toutes les donnees', () => {
     assert.ok(chemins.has(`data/${SLUG}/img/${img}`), `${img} absent du manifeste`);
   }
   assert.ok(sw.total_octets > 0);
+  assert.match(sw.empreinte, /^[0-9a-f]{12}$/, 'empreinte absente ou mal formée');
 });

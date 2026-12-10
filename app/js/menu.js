@@ -5,6 +5,7 @@
  * Aucun spinner plein écran : les squelettes du HTML ont le format final.
  */
 import qrcode from '../vendor/qr/qrcode.mjs';
+import { enregistrer } from './enregistrement.mjs';
 
 const $ = (sel, racine = document) => racine.querySelector(sel);
 
@@ -206,3 +207,6 @@ window.addEventListener('offline', afficherHorsLigne);
 // ---------- départ ----------
 
 charger();
+
+// hors ligne : le service worker précache tout le contenu au premier chargement
+enregistrer();
