@@ -1,0 +1,325 @@
+/**
+ * tools/pool.mjs — vivier de candidats, construit sur des sources structurées.
+ *
+ * Découverte **entité d'abord** (ADR-0002) : on part de ce que les bases savent, puis la
+ * collecte textuelle sert à mesurer la popularité et à révéler ce que les bases ignorent.
+ *
+ * Sources : Wikidata (types + bbox), OpenStreetMap via Overpass, Wikivoyage, UNESCO.
+ * Tout passe par le cache disque : une requête faite n'est jamais refaite.
+ */
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+
+export const BBOX_CAMBOGE = [102.3, 10.4, 107.6, 14.7];
+
+export const CLASSES = {
+  Q44539: 'temple',
+  Q839954: 'site archéologique',
+  Q697295: 'temple bouddhique',
+  Q570116: 'attraction touristique',
+  Q33506: 'musée',
+  Q34038: 'cascade',
+  Q46169: 'parc national',
+  Q40080: 'plage',
+  Q4989906: 'monument',
+  Q23413: 'forteresse',
+  Q22698: 'parc urbain',
+};
+
+/** Les trois sites cambodgiens inscrits, et leur année. Vérifiable sur whc.unesco.org. */
+export const UNESCO = [
+  { id: 'UNESCO:668', nom: 'Angkor', inscrit: 1992, coord: [103.8333, 13.4333] },
+  { id: 'UNESCO:1224', nom: 'Temple de Preah Vihear', inscrit: 2008, coord: [104.6803, 14.3906] },
+  { id: 'UNESCO:1532', nom: 'Sambor Prei Kuk', inscrit: 2017, coord: [105.0426, 12.8654] },
+];
+
+const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function requete(url, options, { cache, nom, tentatives = 3, timeout = 180000 }) {
+  const fichier = cache ? join(cache, `${nom}.json`) : null;
+  if (fichier && existsSync(fichier)) return JSON.parse(readFileSync(fichier, 'utf8'));
+
+  let derniere = null;
+  for (let i = 1; i <= tentatives; i++) {
+    try {
+      const r = await fetch(url, { ...options, signal: AbortSignal.timeout(timeout) });
+      if (!r.ok) {
+        derniere = new Error(`HTTP ${r.status}`);
+        if (r.status !== 429 && r.status < 500) break;
+      } else {
+        const texte = await r.text();
+        if (fichier) {
+          mkdirSync(cache, { recursive: true });
+          writeFileSync(fichier, texte);
+        }
+        return JSON.parse(texte);
+      }
+    } catch (e) {
+      derniere = e;
+    }
+    await attendre(1000 * 2 ** (i - 1));
+  }
+  throw derniere ?? new Error('échec inconnu');
+}
+
+// ---------------------------------------------------------------- sources
+
+/** Wikidata : types retenus (sous-classes incluses), pays Cambodge, avec coordonnées. */
+export async function depuisWikidata({ cache, bbox = BBOX_CAMBOGE }) {
+  const valeurs = Object.keys(CLASSES).map((q) => `wd:${q}`).join(' ');
+  const requeteSparql = `
+SELECT ?item ?itemLabel ?coord ?image ?sitelinks (GROUP_CONCAT(DISTINCT ?alt; separator="|") AS ?alias) WHERE {
+  VALUES ?racine { ${valeurs} }
+  ?item wdt:P31/wdt:P279* ?racine .
+  ?item wdt:P17 wd:Q424 ; wdt:P625 ?coord .
+  ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 1)
+  OPTIONAL { ?item wdt:P18 ?image }
+  OPTIONAL { ?item skos:altLabel ?alt . FILTER(LANG(?alt) IN ("fr", "en")) }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
+}
+GROUP BY ?item ?itemLabel ?coord ?image ?sitelinks
+LIMIT 3000`;
+  const doc = await requete(
+    'https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(requeteSparql),
+    { headers: { 'user-agent': 'poi-atlas/0.1 (+https://github.com/Tasour/poi-atlas)', accept: 'application/sparql-results+json' } },
+    { cache, nom: 'wikidata' },
+  );
+  return (doc.results?.bindings ?? []).map((b) => {
+    const m = b.coord.value.match(/Point\(([-\d.]+) ([-\d.]+)\)/);
+    return {
+      id: b.item.value.split('/').pop(),
+      nom: b.itemLabel?.value ?? b.item.value.split('/').pop(),
+      source: 'wikidata',
+      coord: m ? [Number(m[1]), Number(m[2])] : null,
+      image: b.image?.value ? decodeURIComponent(b.image.value.split('/').pop()) : null,
+      sitelinks: Number(b.sitelinks?.value ?? 0),
+      // les libellés alternatifs portent les variantes orthographiques : « Angkor Wat »
+      // à côté de « Angkor Vat ». Sans eux, le gazetteer rate la moitié des mentions.
+      alias: b.alias?.value ? b.alias.value.split('|').filter(Boolean) : [],
+    };
+  });
+}
+
+/** Overpass : ce que les contributeurs OSM cartographient vraiment sur le terrain. */
+export async function depuisOverpass({ cache, bbox = BBOX_CAMBOGE }) {
+  const [o, s, e, n] = bbox;
+  const corps = `[out:json][timeout:120];
+(
+  nwr["historic"~"^(archaeological_site|temple|ruins|monument|castle|memorial)$"]["name"](${s},${o},${n},${e});
+  nwr["waterway"="waterfall"]["name"](${s},${o},${n},${e});
+  nwr["tourism"~"^(attraction|viewpoint|museum)$"]["name"](${s},${o},${n},${e});
+);
+out center tags 2000;`;
+  const doc = await requete(
+    'https://overpass-api.de/api/interpreter',
+    { method: 'POST', headers: { 'user-agent': 'poi-atlas/0.1 (+https://github.com/Tasour/poi-atlas)' }, body: 'data=' + encodeURIComponent(corps) },
+    { cache, nom: 'overpass' },
+  );
+  return (doc.elements ?? [])
+    .filter((x) => x.tags?.name)
+    .map((x) => ({
+      id: x.tags.wikidata ? x.tags.wikidata : `osm:${x.type}/${x.id}`,
+      nom: x.tags.name,
+      source: 'osm',
+      coord: x.center ? [x.center.lon, x.center.lat] : x.lon !== undefined ? [x.lon, x.lat] : null,
+      qid: x.tags.wikidata ?? null,
+      wikidata: Boolean(x.tags.wikidata),
+    }));
+}
+
+/** Wikivoyage : les listes « À voir » et « À faire », en français et en anglais. */
+export async function depuisWikivoyage({ cache }) {
+  const resultats = [];
+  for (const [langue, page] of [
+    ['fr', 'Cambodge'],
+    ['en', 'Cambodia'],
+  ]) {
+    const url =
+      `https://${langue}.wikivoyage.org/w/api.php?action=parse&page=${page}` +
+      '&prop=text&format=json&formatversion=2&redirects=1';
+    let doc;
+    try {
+      doc = await requete(url, { headers: { 'user-agent': 'poi-atlas/0.1 (+https://github.com/Tasour/poi-atlas)' } }, { cache, nom: `wikivoyage-${langue}` });
+    } catch {
+      continue; // une langue indisponible ne doit pas annuler l'autre
+    }
+    const html = doc.parse?.text ?? '';
+    // Wikivoyage rend chaque listing en « vcard » avec son nom dans un « fn »
+    for (const bloc of html.matchAll(/<div[^>]*class="[^"]*\bvcard\b[^"]*"[\s\S]*?<\/div>/gi)) {
+      const nom = bloc[0].match(/class="[^"]*\bfn\b[^"]*"[^>]*>([^<]{2,80})</i)?.[1];
+      if (!nom) continue;
+      resultats.push({
+        id: `wikivoyage:${langue}:${nom.trim().toLowerCase().replace(/\s+/g, '-')}`,
+        nom: decoder(nom.trim()),
+        source: 'wikivoyage',
+        coord: null,
+        langue,
+      });
+    }
+  }
+  return resultats;
+}
+
+const decoder = (s) =>
+  s
+    .replace(/&amp;/g, '&')
+    .replace(/&#0?39;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&eacute;/g, 'é')
+    .replace(/&agrave;/g, 'à');
+
+// ---------------------------------------------------------------- fusion
+
+/** Nom comparable : sans accents, sans article, sans ponctuation. */
+export function nomComparable(nom) {
+  return String(nom ?? '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/^(le|la|les|the|un|une)\s+/, '')
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+const distanceM = (a, b) => {
+  if (!a || !b) return Infinity;
+  const R = 6371000;
+  const rad = Math.PI / 180;
+  const dLat = (b[1] - a[1]) * rad;
+  const dLon = (b[0] - a[0]) * rad;
+  const h =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(a[1] * rad) * Math.cos(b[1] * rad) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+};
+
+/**
+ * Fusionne les candidats de toutes les sources. Fonction **pure**.
+ *
+ * Règles, dans cet ordre :
+ *   1. même QID → même entité (la plus fiable) ;
+ *   2. même nom comparable **et** moins de 500 m → même entité ;
+ *   3. sinon, deux candidats distincts.
+ * Un candidat sans coordonnée ne peut pas être fusionné par proximité : il reste séparé
+ * et porte la raison, plutôt que d'être rattaché au hasard.
+ */
+export function fusionner(candidats) {
+  const parQid = new Map();
+  const fusionnes = [];
+
+  for (const c of candidats) {
+    const qid = c.qid ?? (c.id?.startsWith('Q') ? c.id : null);
+    if (qid && parQid.has(qid)) {
+      const existant = parQid.get(qid);
+      existant.sources.add(c.source);
+      existant.image ??= c.image ?? null;
+      existant.coord ??= c.coord ?? null;
+      existing_candidat_nom(existant, c);
+      continue;
+    }
+    const entite = {
+      id: qid ?? c.id,
+      nom: c.nom,
+      coord: c.coord ?? null,
+      image: c.image ?? null,
+      sources: new Set([c.source]),
+      alias: new Set(c.alias ?? []),
+      sitelinks: c.sitelinks ?? 0,
+      wikidata: Boolean(qid),
+      langue: c.langue ?? null,
+    };
+    if (qid) parQid.set(qid, entite);
+    fusionnes.push(entite);
+  }
+
+  // seconde passe : proximité + nom comparable
+  const resultat = [];
+  for (const e of fusionnes) {
+    const jumeau = resultat.find(
+      (r) =>
+        nomComparable(r.nom) === nomComparable(e.nom) && distanceM(r.coord, e.coord) < 500,
+    );
+    if (jumeau) {
+      for (const s of e.sources) jumeau.sources.add(s);
+      jumeau.image ??= e.image;
+      jumeau.coord ??= e.coord;
+      jumeau.sitelinks = Math.max(jumeau.sitelinks, e.sitelinks);
+      if (nomComparable(e.nom) !== nomComparable(jumeau.nom)) jumeau.alias.add(e.nom);
+      continue;
+    }
+    resultat.push(e);
+  }
+
+  return resultat.map((e) => ({
+    ...e,
+    sources: [...e.sources].sort(),
+    alias: [...e.alias],
+  }));
+}
+
+function existing_candidat_nom(existant, c) {
+  if (nomComparable(c.nom) !== nomComparable(existant.nom)) existant.alias.add(c.nom);
+}
+
+/** Admet ou exclut un candidat, avec la raison. Fonction pure. */
+export function admission(entite, { bbox = BBOX_CAMBOGE, minSources = 1 } = {}) {
+  if (!entite.coord) return { statut: 'exclu', raison: 'sans coordonnée' };
+  const [lon, lat] = entite.coord;
+  const [o, s, e, n] = bbox;
+  if (lon < o || lon > e || lat < s || lat > n) return { statut: 'exclu', raison: 'hors de la bbox' };
+  if (entite.sources.length < minSources) return { statut: 'exclu', raison: 'moins de 2 domaines indépendants' };
+  if (!entite.nom || entite.nom.length < 2) return { statut: 'exclu', raison: 'nom inexploitable' };
+  return { statut: 'admis', raison: null };
+}
+
+/** Construit le vivier complet et l'écrit. I/O : à appeler depuis un script. */
+export async function construirePool({ cache, bbox = BBOX_CAMBOGE, sources = ['wikidata', 'overpass'] } = {}) {
+  const bruts = [];
+  const erreurs = [];
+  const chargeurs = {
+    wikidata: () => depuisWikidata({ cache, bbox }),
+    overpass: () => depuisOverpass({ cache, bbox }),
+    wikivoyage: () => depuisWikivoyage({ cache }),
+  };
+
+  for (const nom of sources) {
+    try {
+      const lot = await chargeurs[nom]();
+      bruts.push(...lot);
+    } catch (e) {
+      // une source indisponible ne doit pas annuler le vivier
+      erreurs.push({ source: nom, message: e.message });
+    }
+  }
+
+  for (const u of UNESCO) {
+    bruts.push({ id: u.id, nom: u.nom, source: 'unesco', coord: u.coord, qid: u.id.replace('UNESCO:', '') });
+  }
+
+  const fusionnes = fusionner(bruts);
+  const avecStatut = fusionnes.map((e) => ({ ...e, ...admission(e, { bbox }) }));
+
+  return {
+    bbox,
+    construit: new Date().toISOString(),
+    // le nom affiché est celui de la source, pas celui du chargeur (overpass → osm)
+    sources: sources.map((s) => ({
+      nom: s === 'overpass' ? 'osm' : s,
+      bruts: bruts.filter((b) => b.source === (s === 'overpass' ? 'osm' : s)).length,
+    })),
+    erreurs,
+    total: avecStatut.length,
+    admis: avecStatut.filter((e) => e.statut === 'admis').length,
+    exclus: avecStatut.filter((e) => e.statut === 'exclu').length,
+    entites: avecStatut,
+  };
+}
+
+export function ecrirePool(dossier, pool) {
+  mkdirSync(dossier, { recursive: true });
+  const fichier = join(dossier, 'pool.json');
+  writeFileSync(fichier, JSON.stringify(pool, null, 1));
+  return fichier;
+}

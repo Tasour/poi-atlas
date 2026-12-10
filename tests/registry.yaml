@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -879,6 +879,83 @@ features:
       - tests/e2e/console-vues.test.mjs::les trois vues ne presentent aucune violation d accessibilite serieuse
     preuve: null
     garde: "Les tableaux et les zones defilantes sont les premiers oublies"
+
+  # ---- P12 · vivier et gazetteer -------------------------------------------
+  - id: FEAT-160
+    phase: P12
+    titre: "Le vivier fusionne par QID puis par nom et proximite"
+    statut: done
+    tests:
+      - tests/unit/pool.test.mjs::deux candidats de meme QID fusionnent et gardent leurs sources
+      - "tests/unit/pool.test.mjs::meme nom et moins de 500 m : une seule entite"
+      - "tests/unit/pool.test.mjs::meme nom mais loin : deux entites distinctes"
+      - tests/unit/pool.test.mjs::deux noms differents au meme endroit restent distincts
+    preuve: docs/evidence/P12-vivier-gazetteer.md
+    garde: "Fusionner deux temples voisins detruit un lieu, et ca ne se voit pas"
+
+  - id: FEAT-161
+    phase: P12
+    titre: "Un candidat sans coordonnee ne fusionne pas par proximite"
+    statut: done
+    tests:
+      - tests/unit/pool.test.mjs::un candidat sans coordonnee ne fusionne pas par proximite
+    preuve: null
+    garde: "Rattacher au hasard est pire que laisser separe"
+
+  - id: FEAT-162
+    phase: P12
+    titre: "L admission refuse sans coordonnee, hors bbox ou nom inexploitable"
+    statut: done
+    tests:
+      - tests/unit/pool.test.mjs::l admission refuse sans coordonnee, hors bbox ou nom vide
+      - tests/unit/pool.test.mjs::le nom comparable ignore article, accents et ponctuation
+      - tests/unit/pool.test.mjs::les trois sites UNESCO sont declares avec leurs coordonnees
+    preuve: null
+    garde: "Un POI hors bbox est un bug de requete, pas une decouverte"
+
+  - id: FEAT-163
+    phase: P12
+    titre: "Le gazetteer trouve les alias, la casse, les accents et le khmer"
+    statut: done
+    tests:
+      - tests/unit/gazetteer.test.mjs::un alias alternatif est trouve comme le nom principal
+      - tests/unit/gazetteer.test.mjs::la casse et les accents ne font pas rater une mention
+      - tests/unit/gazetteer.test.mjs::le nom khmer est reconnu
+      - tests/unit/gazetteer.test.mjs::la normalisation ignore accents, casse et ponctuation
+    preuve: null
+    garde: "Angkor Wat et Angkor Vat sont le meme lieu, une seule graphie ne suffit pas"
+
+  - id: FEAT-164
+    phase: P12
+    titre: "Le nom le plus long gagne et chaque entite est comptee une fois par page"
+    statut: done
+    tests:
+      - tests/unit/gazetteer.test.mjs::un alias long gagne sur un nom court contenu dedans
+      - tests/unit/gazetteer.test.mjs::chaque entite n est comptee qu une fois par page
+      - tests/unit/gazetteer.test.mjs::un alias d un seul mot trop court est ignore
+    preuve: null
+    garde: "Compter « Angkor » dans « Angkor Vat » gonfle l entite la plus vague"
+
+  - id: FEAT-165
+    phase: P12
+    titre: "Une ambiguite de nom est signalee, jamais tranchee seule"
+    statut: done
+    tests:
+      - tests/unit/gazetteer.test.mjs::un alias ambigu est signale
+      - tests/unit/gazetteer.test.mjs::la position de la mention permet de retrouver le nom dans le texte
+      - tests/unit/gazetteer.test.mjs::le contexte donne une fenetre lisible autour de la mention
+    preuve: null
+    garde: "Choisir silencieusement entre deux homonymes fabrique une fausse certitude"
+
+  - id: FEAT-166
+    phase: P12
+    titre: "La campagne produit un rapport chiffre, avec ses faux negatifs"
+    statut: done
+    tests:
+      - tests/contract/campagne.test.mjs::le rapport de campagne porte les volumes et les tiers
+      - tests/contract/campagne.test.mjs::les entites jamais citees sont listees, pas cachees
+    preuve: docs/evidence/P12-campagne-rapport.md
+    garde: "Un classement sans taux de couverture se croit complet"
 
   # ---- P11 · collecte reelle -----------------------------------------------
   - id: FEAT-140

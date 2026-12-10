@@ -68,6 +68,10 @@ export function checkRegistry(racine = RACINE) {
       errors.push({ id: f.id, message: 'feature done sans test' });
     }
     for (const ref of f.tests) {
+      if (typeof ref !== 'string' || !ref.includes('::')) {
+        problemes.push(`${f.id} — référence de test mal formée : ${JSON.stringify(ref)}`);
+        continue;
+      }
       const [chemin, nom] = ref.split('::');
       const abs = join(racine, chemin);
       const texte = lire(abs);

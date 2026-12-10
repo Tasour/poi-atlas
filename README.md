@@ -32,6 +32,16 @@ done
 gh run rerun <id> --failed
 ```
 
+## Campagne de collecte
+
+```bash
+node scripts/collecte.mjs --pages 40 --profondeur 1
+```
+
+Vivier structuré (Wikidata + Overpass + UNESCO), collecte bornée, mentions par gazetteer,
+score, puis `runs/<id>/rapport.md` avec les volumes, les tiers et **les entités jamais citées**.
+Tout est mis en cache : relancer ne retélécharge rien.
+
 ## Console d'acquisition
 
 ```bash
@@ -67,7 +77,8 @@ Rien à compiler : l'application est en modules ES natifs. Les dépendances sont
 | P9 | Vues avancées | ✓ fermée |
 | P10 | Revue et pré-vol | ✓ fermée |
 | P11 | Collecte réelle | ✓ fermée |
-| P12–P13 | Extraction, score | P12 en cours |
+| P12 | Vivier et gazetteer | ✓ fermée |
+| P13–P15 | Score calibré, production | P13 en cours |
 | P8–P10 | Console d'acquisition | à venir |
 | P11–P13 | Pipeline de collecte | à venir |
 | P14–P15 | Run Cambodge et durcissement | à venir |

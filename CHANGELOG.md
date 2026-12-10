@@ -4,6 +4,25 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P12 — Vivier réel et gazetteer (2026-12-10)
+
+- `tools/pool.mjs` : vivier construit sur des sources structurées — Wikidata (P31 + sous-classes,
+  pays Cambodge, bbox), Overpass (ce que les contributeurs cartographient), UNESCO. Fusion
+  prudente : même QID, puis même nom **et** moins de 500 m ; un candidat sans coordonnée ne
+  fusionne pas. **1301 candidats, dont 61 reconnus par deux sources.**
+- `tools/gazetteer.mjs` : index de n-grammes au lieu de 2 000 expressions régulières. Norme
+  accents/casse, alias, khmer, nom le plus long gagnant, ambiguïtés signalées et non tranchées.
+- `scripts/collecte.mjs` : campagne réelle bornée — vivier → collecte → mentions → score →
+  `rapport.md` avec les faux négatifs.
+- **Calibration mesurée** : `Angkor Vat` sortait 6ᵉ (3 mentions) parce que les pages écrivent
+  « Angkor Wat ». Ajout des `skos:altLabel` Wikidata → **1ᵉʳ, 16 mentions, 13 domaines**.
+  Le rapport porte l'avant/après.
+- Campagne exécutée : 40 pages, 5 refus robots (liens `/w/index.php` que Wikimedia interdit —
+  comportement correct), 73 entités citées, tiers A 5 / B 34 / C 1261.
+- Tests : 19 unitaires (fusion, admission, gazetteer) et 2 de contrat sur le rapport archivé.
+- Limites écrites, pas contournées : 40 pages et non 3 000 ; deux domaines de graines seulement ;
+  listings Wikivoyage non parsés (ils vivent dans les pages de villes) ; corpus fr/en, pas khmer.
+
 ### P11 — Collecte réelle (2026-12-10)
 
 - `tools/http.mjs` : seule couche réseau. User-Agent identifiable, **cache disque** par URL,

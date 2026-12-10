@@ -171,3 +171,15 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-149** Une erreur reseau est journalisee sans arreter le crawl | Un timeout sur une page ne doit pas emporter les 2999 autres | `un echec reseau est journalise sans casser le crawl` | — |
 | ✓ | **FEAT-150** Le runner bascule sur la vraie collecte quand on lui donne des graines | Deux chemins separes (simule et reel) divergent a la premiere correction | `le runner bascule sur la vraie collecte quand on lui donne des graines` | — |
 
+## P12 — 7/7 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-160** Le vivier fusionne par QID puis par nom et proximite | Fusionner deux temples voisins detruit un lieu, et ca ne se voit pas | `deux candidats de meme QID fusionnent et gardent leurs sources`<br>`meme nom et moins de 500 m : une seule entite`<br>`meme nom mais loin : deux entites distinctes`<br>`deux noms differents au meme endroit restent distincts` | ✓ |
+| ✓ | **FEAT-161** Un candidat sans coordonnee ne fusionne pas par proximite | Rattacher au hasard est pire que laisser separe | `un candidat sans coordonnee ne fusionne pas par proximite` | — |
+| ✓ | **FEAT-162** L admission refuse sans coordonnee, hors bbox ou nom inexploitable | Un POI hors bbox est un bug de requete, pas une decouverte | `l admission refuse sans coordonnee, hors bbox ou nom vide`<br>`le nom comparable ignore article, accents et ponctuation`<br>`les trois sites UNESCO sont declares avec leurs coordonnees` | — |
+| ✓ | **FEAT-163** Le gazetteer trouve les alias, la casse, les accents et le khmer | Angkor Wat et Angkor Vat sont le meme lieu, une seule graphie ne suffit pas | `un alias alternatif est trouve comme le nom principal`<br>`la casse et les accents ne font pas rater une mention`<br>`le nom khmer est reconnu`<br>`la normalisation ignore accents, casse et ponctuation` | — |
+| ✓ | **FEAT-164** Le nom le plus long gagne et chaque entite est comptee une fois par page | Compter « Angkor » dans « Angkor Vat » gonfle l entite la plus vague | `un alias long gagne sur un nom court contenu dedans`<br>`chaque entite n est comptee qu une fois par page`<br>`un alias d un seul mot trop court est ignore` | — |
+| ✓ | **FEAT-165** Une ambiguite de nom est signalee, jamais tranchee seule | Choisir silencieusement entre deux homonymes fabrique une fausse certitude | `un alias ambigu est signale`<br>`la position de la mention permet de retrouver le nom dans le texte`<br>`le contexte donne une fenetre lisible autour de la mention` | — |
+| ✓ | **FEAT-166** La campagne produit un rapport chiffre, avec ses faux negatifs | Un classement sans taux de couverture se croit complet | `le rapport de campagne porte les volumes et les tiers`<br>`les entites jamais citees sont listees, pas cachees` | ✓ |
+
