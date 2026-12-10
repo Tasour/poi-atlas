@@ -1,0 +1,389 @@
+/* poi-atlas — carte plein écran. Complète app.css (mêmes tokens). */
+
+.page-carte {
+  padding: 0;
+  height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+.carte {
+  position: fixed;
+  inset: 0;
+  background: var(--fond);
+}
+
+/* ---------- bandeau ---------- */
+
+.bandeau {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: calc(env(safe-area-inset-top, 0px) + 10px) var(--e4) var(--e4);
+  background: linear-gradient(to bottom, var(--fond) 30%, color-mix(in srgb, var(--fond) 0%, transparent));
+  pointer-events: none;
+  z-index: 2;
+}
+
+.bandeau > * {
+  pointer-events: auto;
+}
+
+.retour {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  font-size: 0.8rem;
+  color: var(--encre-doux);
+  text-decoration: none;
+  font-family: var(--f-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.retour:hover {
+  color: var(--encre);
+}
+
+.bandeau h1 {
+  margin: 0;
+  font-family: var(--f-titre);
+  font-size: clamp(1.5rem, 4vw, 2.1rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.sous-titre {
+  margin: 2px 0 0;
+  font-size: 0.82rem;
+  color: var(--encre-doux);
+}
+
+/* ---------- filtres ---------- */
+
+.filtres {
+  position: absolute;
+  z-index: 2;
+  left: var(--e3);
+  right: var(--e3);
+  top: calc(env(safe-area-inset-top, 0px) + 86px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e2);
+  align-items: center;
+}
+
+.filtres-tiers {
+  display: flex;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  padding: 3px;
+  box-shadow: var(--ombre);
+}
+
+.puce {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 36px;
+  border-radius: 999px;
+  font-family: var(--f-mono);
+  font-size: 0.82rem;
+  cursor: pointer;
+  color: var(--encre);
+}
+
+.puce input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.puce:has(input:checked) {
+  background: var(--encre);
+  color: var(--fond);
+}
+
+.puce:has(input:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.puce:has(input:not(:checked)) {
+  color: var(--encre-doux);
+}
+
+.filtres-cat select,
+.filtres-recherche input {
+  min-height: 42px;
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--encre);
+  font: inherit;
+  font-size: 0.86rem;
+  padding: 0 var(--e4);
+  box-shadow: var(--ombre);
+}
+
+.filtres-recherche {
+  flex: 1 1 160px;
+  min-width: 140px;
+}
+
+.filtres-recherche input {
+  width: 100%;
+}
+
+/* ---------- état ---------- */
+
+.etat-carte {
+  position: absolute;
+  z-index: 3;
+  top: calc(env(safe-area-inset-top, 0px) + 140px);
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: min(90vw, 460px);
+  margin: 0;
+  padding: var(--e2) var(--e4);
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  box-shadow: var(--ombre);
+  font-size: 0.82rem;
+  justify-content: center;
+  text-align: center;
+}
+
+.etat-carte:empty {
+  display: none;
+}
+
+/* ---------- panneau ---------- */
+
+.panneau {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border-radius: var(--r3) var(--r3) 0 0;
+  box-shadow: 0 -8px 32px rgba(0, 0, 0, 0.14);
+  max-height: 72dvh;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  transform: translateY(calc(100% - 62px));
+  transition: transform 220ms ease;
+}
+
+.panneau.ouvert {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panneau {
+    transition: none;
+  }
+}
+
+.poignee {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 62px;
+  padding: var(--e2) var(--e4) var(--e3);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--bord);
+  color: var(--encre);
+  font: inherit;
+  font-size: 0.86rem;
+  cursor: pointer;
+}
+
+.poignee-trait {
+  width: 40px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--bord);
+}
+
+.liste {
+  list-style: none;
+  margin: 0;
+  padding: var(--e2) var(--e2) var(--e4);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.ligne {
+  display: grid;
+  grid-template-columns: 26px 1fr auto;
+  align-items: center;
+  gap: var(--e3);
+  width: 100%;
+  min-height: 48px;
+  padding: var(--e2) var(--e3);
+  background: transparent;
+  border: 0;
+  border-radius: var(--r2);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ligne:hover,
+.ligne:focus-visible {
+  background: color-mix(in srgb, var(--encre) 6%, transparent);
+}
+
+.ligne-tier {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  color: #fff;
+}
+
+.ligne-tier[data-tier="A"] {
+  background: var(--tier-a);
+}
+.ligne-tier[data-tier="B"] {
+  background: var(--tier-b);
+}
+.ligne-tier[data-tier="C"] {
+  background: var(--tier-c);
+}
+
+.ligne-nom {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.94rem;
+}
+
+.ligne-cat {
+  font-size: 0.74rem;
+  color: var(--encre-doux);
+  white-space: nowrap;
+}
+
+/* ---------- desktop ---------- */
+
+@media (min-width: 1024px) {
+  /* colonne de gauche : titre, filtres, liste. La carte prend le reste. */
+  .bandeau {
+    right: auto;
+    width: 396px;
+    padding-bottom: var(--e2);
+    background: none;
+  }
+
+  .filtres {
+    top: calc(env(safe-area-inset-top, 0px) + 132px);
+    left: var(--e4);
+    right: auto;
+    width: 396px;
+  }
+
+  .panneau {
+    left: var(--e4);
+    right: auto;
+    top: calc(env(safe-area-inset-top, 0px) + 196px);
+    bottom: var(--e4);
+    width: 396px;
+    max-height: none;
+    border-radius: var(--r3);
+    transform: none;
+    padding-bottom: 0;
+  }
+
+  .poignee {
+    cursor: default;
+    min-height: 52px;
+    border-bottom: 1px solid var(--bord);
+  }
+
+  .poignee-trait {
+    display: none;
+  }
+
+  .etat-carte {
+    left: calc(50% + 210px);
+    top: calc(env(safe-area-inset-top, 0px) + 118px);
+  }
+
+  .maplibregl-ctrl-bottom-right {
+    right: 12px;
+  }
+}
+
+/* ---------- contrôles MapLibre ---------- */
+
+.maplibregl-ctrl-group {
+  border-radius: var(--r2) !important;
+  box-shadow: var(--ombre) !important;
+}
+
+.maplibregl-ctrl-group button {
+  width: 44px !important;
+  height: 44px !important;
+}
+
+.maplibregl-ctrl-bottom-right {
+  bottom: 70px;
+}
+
+.maplibregl-ctrl-attrib {
+  font-size: 11px;
+  max-width: 88vw;
+}
+
+@media (min-width: 1024px) {
+  .maplibregl-ctrl-bottom-right {
+    bottom: 0;
+  }
+}
+
+/* ---------- bulle ---------- */
+
+.bulle h2 {
+  margin: 0 0 2px;
+  font-family: var(--f-titre);
+  font-size: 1.15rem;
+  font-weight: 400;
+}
+
+.bulle p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #5b5b66;
+}
+
+.bulle-tier {
+  display: inline-block;
+  margin-bottom: 4px;
+  font-family: var(--f-mono);
+  font-size: 0.7rem;
+  padding: 1px 7px;
+  border-radius: 999px;
+  color: #fff;
+}

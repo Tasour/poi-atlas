@@ -5,7 +5,7 @@ Trois niveaux. Le niveau 1 suffit à lire et décider ; le niveau 3 est un confo
 | Niveau | Contenu | Poids | Déclenchement |
 |---|---|---|---|
 | 1 · Contenu | HTML, JS, CSS, `poi-lite`, `poi-full`, vignettes AVIF, manifeste | ~18 Mo | service worker, première visite |
-| 2 · Fond schématique | GeoJSON Natural Earth : côtes, frontières, fleuves, lacs, axes | ~400 Ko | précaché avec le niveau 1 |
+| 2 · Fond schématique | GeoJSON Natural Earth : côtes, frontières, fleuves, lacs | **33 Ko** | précaché avec le niveau 1 |
 | 3 · Fond haute fidélité | tuiles OpenFreeMap de la zone, découpées en sous-packs | ≤ 50 Mo/sous-pack | bouton explicite |
 
 ## Niveau 2 — pourquoi un fond schématique

@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3]
+phases_fermees: [P0, P1, P2, P3, P4]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -361,10 +361,84 @@ features:
   - id: FEAT-050
     phase: P4
     titre: "Les filtres sont persistes dans le hash d URL et restaures au rechargement"
-    statut: planned
-    tests: []
-    preuve: null
+    statut: done
+    tests:
+      - tests/e2e/carte.test.mjs::le filtre de tier reduit la source et met a jour le hash
+      - tests/e2e/carte.test.mjs::le hash est restaure au rechargement
+      - tests/unit/filtres.test.mjs::le hash fait un aller-retour sans perte
+      - tests/unit/filtres.test.mjs::le hash ecrit ne garde que ce qui s ecarte du defaut
+    preuve: docs/evidence/P4-carte.md
     garde: "Un lien partage qui perd ses filtres est un lien casse"
+
+  - id: FEAT-051
+    phase: P4
+    titre: "Les marqueurs sont rendus sans dependre des tuiles"
+    statut: done
+    tests:
+      - tests/e2e/carte.test.mjs::les marqueurs sont rendus sans aucune tuile
+      - tests/e2e/carte.test.mjs::la carte affiche les lieux et la liste
+    preuve: null
+    garde: "Une carte qui attend ses tuiles pour montrer ses lieux est une carte vide"
+
+  - id: FEAT-052
+    phase: P4
+    titre: "Le style distant injoignable bascule sur le fond schematique embarque"
+    statut: done
+    tests:
+      - tests/e2e/carte.test.mjs::le style distant injoignable bascule sur le fond schematique
+    preuve: null
+    garde: "Un fournisseur qui tombe ne doit pas emporter la carte avec lui"
+
+  - id: FEAT-053
+    phase: P4
+    titre: "La carte reste bornee a la destination"
+    statut: done
+    tests:
+      - tests/e2e/carte.test.mjs::la carte est bornee a la destination
+    preuve: null
+    garde: "Sans bornes, un glissement malheureux montre l ocean et on ne retrouve plus rien"
+
+  - id: FEAT-054
+    phase: P4
+    titre: "Les filtres se combinent et la recherche ignore les accents"
+    statut: done
+    tests:
+      - tests/unit/filtres.test.mjs::filtrer applique les trois criteres ensemble
+      - tests/unit/filtres.test.mjs::normaliser ignore accents casse et espaces
+      - tests/e2e/carte.test.mjs::la recherche ignore les accents
+      - tests/e2e/carte.test.mjs::le filtre de categorie se combine au tier
+    preuve: null
+    garde: "Personne ne tape les accents dans un champ de recherche"
+
+  - id: FEAT-055
+    phase: P4
+    titre: "Cliquer une ligne recentre la carte et ouvre la bulle du lieu"
+    statut: done
+    tests:
+      - tests/e2e/carte.test.mjs::cliquer une ligne ouvre une bulle et centre la carte
+    preuve: null
+    garde: "Une liste qui ne montre pas ou se trouve le lieu ne sert a rien"
+
+  - id: FEAT-056
+    phase: P4
+    titre: "La carte ne produit aucune violation d accessibilite serieuse"
+    statut: done
+    tests:
+      - tests/e2e/carte.test.mjs::aucune violation d accessibilite serieuse sur la carte
+      - tests/e2e/carte.test.mjs::les commandes de la carte font au moins 44 px
+      - tests/e2e/carte.test.mjs::aucune erreur console sur la carte
+    preuve: null
+    garde: "Les controles MapLibre font 29 px par defaut : sous la cible tactile"
+
+  - id: FEAT-057
+    phase: P4
+    titre: "Deux references visuelles verrouillent la carte en fond schematique"
+    statut: done
+    tests:
+      - tests/visual/carte.test.mjs::la carte mobile correspond a sa reference
+      - tests/visual/carte.test.mjs::la carte desktop correspond a sa reference
+    preuve: docs/evidence/P4-carte-390.png
+    garde: "Une carte qui se degrade ne se voit qu a l usage"
 
   # ---- P6 · hors ligne -----------------------------------------------------
   - id: FEAT-060

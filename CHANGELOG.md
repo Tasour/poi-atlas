@@ -4,6 +4,22 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P4 — Carte plein écran (2026-12-10)
+
+- `app/carte.html`, `app/css/carte.css`, `app/js/carte.js`, `app/js/filtres.mjs` : MapLibre GL JS
+  vendorisé, clustering natif, points colorés par tier, panneau latéral au-dessus de 1024 px et
+  *bottom sheet* en dessous.
+- Filtres par tier, catégorie et recherche texte, **persistés dans le hash** (`#t=ab&c=eau&q=angkor`),
+  lisibles et modifiables à la main ; la recherche ignore les accents.
+- `tools/basemap.mjs` : fond schématique Natural Earth 1:50m (domaine public), réduit au pourtour
+  du Cambodge, arrondi à 3 décimales → **33 Ko**, précaché avec l'application.
+- Bascule déterministe : le style distant est vérifié avant d'être utilisé ; injoignable, la carte
+  passe au fond schématique et le dit.
+- `maxBounds` élargi à 1° pour pouvoir reculer et lire la silhouette du pays.
+- Tests : 12 e2e, 12 unitaires sur les filtres, 2 baselines visuelles en fond schématique.
+- Corrections venues de l'audit : contraste des puces non cochées (opacité 0,45 → couleur lisible),
+  et nom accessible des lignes de liste (le tier était masqué, il est maintenant lu « tier C »).
+
 ### P3 — Catalogue (2026-12-10)
 
 - `app/index.html`, `app/css/app.css`, `app/js/menu.js` : catalogue de tuiles, grille 1/2/3

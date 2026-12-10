@@ -59,11 +59,18 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-047** Le catalogue tient ses budgets sur profil mobile bride | Sans mesure, un budget n est qu une intention | `la fiche respecte les budgets de chargement sur profil bride` | — |
 | ✓ | **FEAT-048** Deux references visuelles verrouillent le catalogue | Une regression visuelle silencieuse ne se voit qu en production | `la vue catalogue-390x844 correspond a sa reference`<br>`la vue catalogue-1366x768 correspond a sa reference` | ✓ |
 
-## P4 — 0/1 terminées
+## P4 — 8/8 terminées
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
-| ○ | **FEAT-050** Les filtres sont persistes dans le hash d URL et restaures au rechargement | Un lien partage qui perd ses filtres est un lien casse | — | — |
+| ✓ | **FEAT-050** Les filtres sont persistes dans le hash d URL et restaures au rechargement | Un lien partage qui perd ses filtres est un lien casse | `le filtre de tier reduit la source et met a jour le hash`<br>`le hash est restaure au rechargement`<br>`le hash fait un aller-retour sans perte`<br>`le hash ecrit ne garde que ce qui s ecarte du defaut` | ✓ |
+| ✓ | **FEAT-051** Les marqueurs sont rendus sans dependre des tuiles | Une carte qui attend ses tuiles pour montrer ses lieux est une carte vide | `les marqueurs sont rendus sans aucune tuile`<br>`la carte affiche les lieux et la liste` | — |
+| ✓ | **FEAT-052** Le style distant injoignable bascule sur le fond schematique embarque | Un fournisseur qui tombe ne doit pas emporter la carte avec lui | `le style distant injoignable bascule sur le fond schematique` | — |
+| ✓ | **FEAT-053** La carte reste bornee a la destination | Sans bornes, un glissement malheureux montre l ocean et on ne retrouve plus rien | `la carte est bornee a la destination` | — |
+| ✓ | **FEAT-054** Les filtres se combinent et la recherche ignore les accents | Personne ne tape les accents dans un champ de recherche | `filtrer applique les trois criteres ensemble`<br>`normaliser ignore accents casse et espaces`<br>`la recherche ignore les accents`<br>`le filtre de categorie se combine au tier` | — |
+| ✓ | **FEAT-055** Cliquer une ligne recentre la carte et ouvre la bulle du lieu | Une liste qui ne montre pas ou se trouve le lieu ne sert a rien | `cliquer une ligne ouvre une bulle et centre la carte` | — |
+| ✓ | **FEAT-056** La carte ne produit aucune violation d accessibilite serieuse | Les controles MapLibre font 29 px par defaut : sous la cible tactile | `aucune violation d accessibilite serieuse sur la carte`<br>`les commandes de la carte font au moins 44 px`<br>`aucune erreur console sur la carte` | — |
+| ✓ | **FEAT-057** Deux references visuelles verrouillent la carte en fond schematique | Une carte qui se degrade ne se voit qu a l usage | `la carte mobile correspond a sa reference`<br>`la carte desktop correspond a sa reference` | ✓ |
 
 ## P6 — 0/1 terminées
 
