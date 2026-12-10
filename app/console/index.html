@@ -54,6 +54,7 @@
         <button role="tab" id="tab-enrich" aria-controls="vue-enrich" aria-selected="false" tabindex="-1">Enrichissement</button>
         <button role="tab" id="tab-score" aria-controls="vue-score" aria-selected="false" tabindex="-1">Score</button>
         <button role="tab" id="tab-build" aria-controls="vue-build" aria-selected="false" tabindex="-1">Build</button>
+        <button role="tab" id="tab-certificat" aria-controls="vue-certificat" aria-selected="false" tabindex="-1">Complétude</button>
       </div>
     </nav>
 
@@ -286,7 +287,24 @@
         <section class="carte large" aria-labelledby="t-build">
           <h2 id="t-build">Pré-vol du build</h2>
           <p class="valeur" id="build-verdict">—</p>
+          <div class="campagne-actions" style="margin: var(--e3) 0">
+            <button type="button" class="bouton" id="publier">Publier tout</button>
+            <span class="note" id="publier-note">produire toutes les entités admises, construire, certifier</span>
+          </div>
           <ul class="controles" id="liste-controles"></ul>
+        </section>
+      </div>
+      <!-- complétude : le certificat, ses lignes et ses angles morts -->
+      <div class="panneaux" role="tabpanel" id="vue-certificat" aria-labelledby="tab-certificat" tabindex="0" hidden>
+        <section class="carte large" aria-labelledby="t-certificat">
+          <h2 id="t-certificat">La carte est-elle complète ?</h2>
+          <p class="message" id="certificat-verdict">—</p>
+          <ul class="certificat-lignes" id="certificat-lignes"></ul>
+        </section>
+        <section class="carte" aria-labelledby="t-angles">
+          <h2 id="t-angles">Angles morts</h2>
+          <p class="note">Ce que la carte ne peut pas montrer, et qui n'est pas un oubli.</p>
+          <ul class="angles" id="angles"></ul>
         </section>
       </div>
     </main>

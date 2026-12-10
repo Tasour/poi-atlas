@@ -36,7 +36,7 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
 | ✓ | **FEAT-030** Deux builds consecutifs produisent des octets identiques | Sans determinisme, aucune comparaison de diff ne veut dire quelque chose | `deux builds consecutifs donnent des octets identiques`<br>`le build ne depend pas de l heure du jour` | — |
-| ✓ | **FEAT-031** Les budgets de poids du lite, du full et des images sont respectes | Un fichier qui grossit lentement finit par bloquer le premier affichage | `poi-lite tient dans son budget`<br>`poi-full tient dans son budget`<br>`chaque image respecte le budget de sa taille`<br>`le dossier image reste sous 20 Mo`<br>`le KMZ reste sous 300 Ko` | — |
+| ✓ | **FEAT-031** Les budgets de poids du lite, du full et des images sont respectes | Un fichier qui grossit lentement finit par bloquer le premier affichage | `poi-lite tient dans son budget`<br>`poi-full tient dans son budget`<br>`chaque image respecte le budget de sa taille`<br>`le dossier image reste sous 20 Mo`<br>`le KMZ reste dans son budget, par POI` | — |
 | ✓ | **FEAT-032** data committe correspond exactement a un build frais | Sans ce gate, editer le genere a la main passe inapercu | `data/ committe correspond au build` | — |
 | ✓ | **FEAT-033** L enumeration des tuiles tient le budget du fournisseur | Depasser 3000 tuiles par telechargement sort des regles OpenFreeMap | `une destination de 300 POI tient en quelques paquets`<br>`le zoom 14 sur 300 POI depasserait le plafond`<br>`aucune tuile n est presente dans deux paquets`<br>`l enumeration est deterministe`<br>`chaque pack de tuiles reste sous le plafond du fournisseur` | — |
 | ✓ | **FEAT-034** Le ZIP interne du KMZ est lisible et deterministe | Un KMZ corrompu ne s ouvre pas dans Organic Maps, sans message clair | `une archive a un seul fichier se relit`<br>`l archive est deterministe a epoch fixe`<br>`crc32 est stable et connu` | — |
@@ -108,7 +108,7 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-071** Les couleurs Organic Maps sont declarees et referencees, une par tier | Aucun marqueur ne doit rester sans style : sinon retour au rouge par defaut | `les couleurs sont declarees et referencees, une par tier`<br>`un style declare la couleur, l icone officielle et le bon ordre de canaux`<br>`chaque marqueur reference le style de son tier` | — |
 | ✓ | **FEAT-072** La table des couleurs est epinglee aux valeurs du code source d OM | Une couleur inventee ne sera pas relue au meme endroit qu une couleur officielle | `les couleurs viennent de la table d Organic Maps` | — |
 | ✓ | **FEAT-073** Chaque marqueur exporte porte une description exploitable hors ligne | Un pin sans description oblige a revenir en ligne pour decider | `chaque marqueur a une description exploitable`<br>`la description porte les elements de decision` | — |
-| ✓ | **FEAT-074** Le KMZ reste leger et son XML est sur contre les contenus hostiles | Une apostrophe ou un ]]> dans un resume casse le fichier entier | `le kmz reste leger`<br>`le xml echappe les caracteres dangereux`<br>`le cdata ne peut pas etre ferme par le contenu` | — |
+| ✓ | **FEAT-074** Le KMZ reste leger et son XML est sur contre les contenus hostiles | Une apostrophe ou un ]]> dans un resume casse le fichier entier | `le kmz reste leger, proportionnellement au nombre de lieux`<br>`le xml echappe les caracteres dangereux`<br>`le cdata ne peut pas etre ferme par le contenu` | — |
 
 ## P8 — 11/11 terminées
 
@@ -220,4 +220,14 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-202** Une extraction du modele sans extrait retrouvable est rejetee | Un modele qui invente un temple plausible est pire qu un modele absent | `un lieu avec un extrait exact est retenu`<br>`un lieu invente est rejete : l extrait ne figure pas dans le texte`<br>`un extrait trop court ne prouve rien`<br>`une reponse mal formee ne produit rien plutot qu une erreur` | — |
 | ✓ | **FEAT-203** Un lieu deja connu du vivier n est jamais re-propose par le modele | Re-proposer ce qu on sait deja fait perdre le temps de la revue | `un lieu deja connu du vivier est ignore`<br>`un nom trop court ou trop long est ecarte` | — |
 | ✓ | **FEAT-204** Le nombre de pages ne double pas quand les mentions repassent sur le corpus | Un compteur qui double fait croire a une collecte deux fois plus large | `les compteurs globaux sont exacts` | — |
+
+## P18 — 5/5 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-210** Le crawl s arrete sur une saturation mesuree, pas sur un nombre rond | Un plafond arbitraire ne dit pas si on a tout vu | `le gain se calcule sur la fenetre, pas sur le total`<br>`une fenetre incomplete ne conclut pas`<br>`un plateau donne zero`<br>`une base vide ne divise pas par zero` | ✓ |
+| ✓ | **FEAT-211** Une campagne survit au redemarrage du poste de pilotage | Une collecte tuee par un restart fait perdre des heures | `une campagne tourne dans son propre processus et survit a un redemarrage du serveur` | — |
+| ✓ | **FEAT-212** Le certificat distingue ce qui depend de nous de ce qui depend des sources | Un certificat tout-vert ne sert a rien ; un certificat tout-rouge non plus | `une condition qui depend des sources n empeche pas le certificat d etre complet`<br>`une fiche A+B sans coordonnee bloque le certificat`<br>`sans mesure de saturation, la ligne est rouge et le dit`<br>`les angles morts sont comptes, jamais tus` | ✓ |
+| ✓ | **FEAT-213** Les listings Wikivoyage servent de reference de rappel, pas de liste a recopier | Recopier des restaurants dans un atlas de lieux, c est perdre le lecteur | `les listings Wikivoyage non couverts sont listes`<br>`un modele voir est decoupe en parametres nommes`<br>`un lien wiki devient du texte lisible`<br>`les listings sans nom sont ignores` | — |
+| ✓ | **FEAT-214** Une publication complete produit tout le vivier admis, avec des fiches honnetes | Une fiche sans photo n est pas une fiche cassee : c est une fiche honnete | `le meta compte les trous reels, sans les inventer`<br>`un nom generique est ecarte, un nom precis est garde` | ✓ |
 

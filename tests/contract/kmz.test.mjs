@@ -92,7 +92,9 @@ test('chaque marqueur a une description exploitable', () => {
   assert.ok(longues.length >= 5, `${longues.length} descriptions riches : le résumé ne sort pas`);
 });
 
-test('le kmz reste leger', () => {
+test('le kmz reste leger, proportionnellement au nombre de lieux', () => {
   const taille = statSync(KMZ).size;
-  assert.ok(taille < 400 * 1024, `${taille} octets`);
+  const n = Number(process.env.POI_ATLAS_NB_POI ?? 780);
+  assert.ok(taille / n <= 800, `${Math.round(taille / n)} o/POI`);
+  assert.ok(taille < 2 * 1024 * 1024, `${taille} octets`);
 });

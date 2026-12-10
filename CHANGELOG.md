@@ -4,6 +4,35 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P18 — Saturation, publication intégrale, certificat (2026-12-11)
+
+- **Saturation mesurée** : le crawl s'arrête quand les nouveaux candidats *notables* (≥ 5
+  éditions Wikipédia) progressent de moins de 2 % sur 500 pages. La campagne s'est arrêtée
+  d'elle-même à **600 pages** avec **0,0 %** de gain — le plafond de 6 000 n'a jamais été
+  atteint. 809 URLs écartées par le plafond de domaine, 104 éditeurs distincts.
+- **Campagne détachée** : `scripts/campagne-cli.mjs` + `spawn({detached:true})`. Un
+  `systemctl restart` du poste de pilotage **ne tue plus** une collecte de deux heures
+  (vérifié : le processus survit, le SSE reprend par lecture du fichier).
+- **Filtre du modèle borné et parallèle** : 200 pages max, lots de 4. Mesuré : 8 requêtes en
+  23 s au lieu de 8 × 3 s en série. Les rejets sont motivés et lisibles dans le journal.
+- **Certificat de complétude** (`data/certificat.json`) : 4 conditions bloquantes (UNESCO,
+  notables du vivier, saturation, fiches A+B géolocalisées) et 2 conditions de source
+  (images ≥ 70 %, listings Wikivoyage ≥ 95 %). Une image manquante n'est pas un échec du
+  projet, une coordonnée manquante si — le certificat les distingue.
+- **Écran Complétude** dans l'app : lignes vertes/rouges, verdict, **angles morts nommés**
+  (listings hors vivier, source unique, corpus sans khmer).
+- **Publication intégrale** : `--all` publie tout le vivier admis → **780 POI** (19 A / 55 B /
+  706 C), 780 sur la carte, 2 908 tuiles, KMZ 3 listes. Fiches minimales honnêtes pour le
+  tier C : pas de photo inventée, pas de résumé inventé.
+- **Budgets par POI** au lieu d'absolus : un plafond fixe ne survit pas au changement de
+  volume (16 Ko pour 300 POI devenait faux à 780). L'encodeur AVIF réduit désormais la
+  largeur quand la qualité ne suffit pas (mesuré : 84 Ko pour 55 Ko visés → 0 hors budget).
+- Correctifs : identifiant UNESCO `1224` publié comme QID (schéma cassé) ; `titresWiki`
+  plafonné à 50 identifiants (31 résumés pour 290 POI) ; calibrage toujours refait sur les
+  scores définitifs (35 tier A au lieu de 19) ; `nomExploitable` refuse « Baray » alors que
+  c'est le nom d'usage d'un réservoir à 19 éditions.
+- Tests : 252 unitaires et contrat, 80 navigateur, 137 fonctionnalités au registre.
+
 ### P17 — Moteur de recherche et modèle local (2026-12-10)
 
 - `deploy/searxng/settings.yml` + instance Docker : **SearXNG local** avec sortie JSON. Vérifié

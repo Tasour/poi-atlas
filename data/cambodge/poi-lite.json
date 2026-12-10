@@ -23,14 +23,14 @@
       "tier": "A"
     },
     {
-      "cat": "patrimoine",
+      "cat": "memoire",
       "coord": [
-        104.6803,
-        14.3906
+        104.9178,
+        11.5494
       ],
-      "id": "Q45949",
-      "nom": "Preah Vihear",
-      "thumb": "img/q45949-320.avif",
+      "id": "Q850268",
+      "nom": "Tuol Sleng",
+      "thumb": "img/q850268-320.avif",
       "tier": "A"
     },
     {
@@ -42,28 +42,6 @@
       "id": "Q654024",
       "nom": "Bayon",
       "thumb": "img/q654024-320.avif",
-      "tier": "A"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.5473,
-        13.7499
-      ],
-      "id": "Q1778458",
-      "nom": "Koh Ker",
-      "thumb": "img/q1778458-320.avif",
-      "tier": "A"
-    },
-    {
-      "cat": "memoire",
-      "coord": [
-        104.9178,
-        11.5494
-      ],
-      "id": "Q850268",
-      "nom": "Tuol Sleng",
-      "thumb": "img/q850268-320.avif",
       "tier": "A"
     },
     {
@@ -86,62 +64,7 @@
       "id": "Q223665",
       "nom": "Angkor Thom",
       "thumb": "img/q223665-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        104.0322,
-        10.862
-      ],
-      "id": "Q4930319",
-      "nom": "parc national de Preah Monivong",
-      "thumb": "img/q4930319-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.8716,
-        13.462
-      ],
-      "id": "Q944217",
-      "nom": "Preah Khan",
-      "thumb": "img/q944217-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        105.04,
-        12.8673
-      ],
-      "id": "Q1818746",
-      "nom": "Sambor Prei Kuk",
-      "thumb": "img/q1818746-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.2383,
-        13.4764
-      ],
-      "id": "Q817162",
-      "nom": "Beng Mealea",
-      "thumb": "img/q817162-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.9205,
-        13.4355
-      ],
-      "id": "Q1075826",
-      "nom": "Prè Rup",
-      "thumb": "img/q1075826-320.avif",
-      "tier": "B"
+      "tier": "A"
     },
     {
       "cat": "patrimoine",
@@ -152,18 +75,106 @@
       "id": "Q790099",
       "nom": "Banteay Srei",
       "thumb": "img/q790099-320.avif",
-      "tier": "B"
+      "tier": "A"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        103.8122,
-        13.2857
+        104.6803,
+        14.3906
       ],
-      "id": "Q960387",
-      "nom": "Phnom Krom",
-      "thumb": "img/q960387-320.avif",
-      "tier": "B"
+      "id": "Q45949",
+      "nom": "Preah Vihear",
+      "thumb": "img/q45949-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2383,
+        13.4764
+      ],
+      "id": "Q817162",
+      "nom": "Beng Mealea",
+      "thumb": "img/q817162-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8716,
+        13.462
+      ],
+      "id": "Q944217",
+      "nom": "Preah Khan",
+      "thumb": "img/q944217-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.5473,
+        13.7499
+      ],
+      "id": "Q1778458",
+      "nom": "Koh Ker",
+      "thumb": "img/q1778458-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1125,
+        13.6128
+      ],
+      "id": "Q956515",
+      "nom": "Phnom Kulen",
+      "thumb": "img/q956515-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.04,
+        12.8673
+      ],
+      "id": "Q1818746",
+      "nom": "Sambor Prei Kuk",
+      "thumb": "img/q1818746-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.0322,
+        10.862
+      ],
+      "id": "Q4930319",
+      "nom": "parc national de Preah Monivong",
+      "thumb": "img/q4930319-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0151,
+        13.6874
+      ],
+      "id": "Q1092603",
+      "nom": "Kbal Spean",
+      "thumb": "img/q1092603-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9205,
+        13.4355
+      ],
+      "id": "Q1075826",
+      "nom": "Prè Rup",
+      "thumb": "img/q1075826-320.avif",
+      "tier": "A"
     },
     {
       "cat": "patrimoine",
@@ -174,17 +185,50 @@
       "id": "Q790118",
       "nom": "Baphûon",
       "thumb": "img/q790118-320.avif",
-      "tier": "B"
+      "tier": "A"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        103.9819,
-        13.4661
+        103.86,
+        13.4469
       ],
-      "id": "Q1927205",
-      "nom": "Phnom Bok",
-      "thumb": "img/q1927205-320.avif",
+      "id": "Q834830",
+      "nom": "Khleang",
+      "thumb": "img/q834830-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.856,
+        13.4238
+      ],
+      "id": "Q578075",
+      "nom": "Phnom Bakheng",
+      "thumb": "img/q578075-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8983,
+        13.4298
+      ],
+      "id": "Q601605",
+      "nom": "Banteay Kdei",
+      "thumb": "img/q601605-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        106.998,
+        14.3257
+      ],
+      "id": "Q2235932",
+      "nom": "parc national de Virachey",
+      "thumb": "img/q2235932-320.avif",
       "tier": "B"
     },
     {
@@ -196,6 +240,28 @@
       "id": "Q1015194",
       "nom": "Roluos",
       "thumb": "img/q1015194-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        104.929,
+        11.5658
+      ],
+      "id": "Q1929750",
+      "nom": "musée national du Cambodge",
+      "thumb": "img/q1929750-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.308,
+        10.5061
+      ],
+      "id": "Q4930309",
+      "nom": "parc national de Kep",
+      "thumb": "img/q4930309-320.avif",
       "tier": "B"
     },
     {
@@ -212,23 +278,78 @@
     {
       "cat": "patrimoine",
       "coord": [
+        103.9128,
+        13.4645
+      ],
+      "id": "Q1092609",
+      "nom": "Ta Som",
+      "thumb": "img/q1092609-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8586,
+        13.4458
+      ],
+      "id": "Q767080",
+      "nom": "terrasse des éléphants",
+      "thumb": "img/q767080-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.1398,
+        12.9511
+      ],
+      "id": "Q4018495",
+      "nom": "Vat Banon",
+      "thumb": "img/q4018495-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8944,
+        13.4631
+      ],
+      "id": "Q1066013",
+      "nom": "Neak Pean",
+      "thumb": "img/q1066013-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.1882,
+        13.1627
+      ],
+      "id": "Q22704084",
+      "nom": "Wat Ek Phnom",
+      "thumb": "img/q22704084-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8589,
+        13.4476
+      ],
+      "id": "Q616520",
+      "nom": "terrasse du Roi lépreux",
+      "thumb": "img/q616520-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         103.9727,
         13.3439
       ],
       "id": "Q1092258",
       "nom": "Preah Kô",
       "thumb": "img/q1092258-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.856,
-        13.4238
-      ],
-      "id": "Q578075",
-      "nom": "Phnom Bakheng",
-      "thumb": "img/q578075-320.avif",
       "tier": "B"
     },
     {
@@ -243,14 +364,14 @@
       "tier": "B"
     },
     {
-      "cat": "eau",
+      "cat": "nature",
       "coord": [
-        103.8006,
-        13.4342
+        104.0957,
+        13.6062
       ],
-      "id": "Q1074982",
-      "nom": "Baray occidental",
-      "thumb": "img/q1074982-320.avif",
+      "id": "Q510882",
+      "nom": "parc national de Phnom Kulen",
+      "thumb": "img/q510882-320.avif",
       "tier": "B"
     },
     {
@@ -262,103 +383,7 @@
       "id": "Q15961573",
       "nom": "Musée national d'Angkor",
       "thumb": "img/q15961573-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.9128,
-        13.4645
-      ],
-      "id": "Q1092609",
-      "nom": "Ta Som",
-      "thumb": "img/q1092609-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "eau",
-      "coord": [
-        103.9219,
-        13.4476
-      ],
-      "id": "Q307080",
-      "nom": "Baray oriental",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.8233,
-        11.1844
-      ],
-      "id": "Q1628273",
-      "nom": "Phnom Chisor",
-      "thumb": "img/q1628273-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.1125,
-        13.6128
-      ],
-      "id": "Q956515",
-      "nom": "Phnom Kulen",
-      "thumb": "img/q956515-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        104.929,
-        11.5658
-      ],
-      "id": "Q1929750",
-      "nom": "musée national du Cambodge",
-      "thumb": "img/q1929750-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.8983,
-        13.4298
-      ],
-      "id": "Q601605",
-      "nom": "Banteay Kdei",
-      "thumb": "img/q601605-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        103.9455,
-        13.5396
-      ],
-      "id": "Q5025157",
-      "nom": "musée cambodgien des mines terrestres",
-      "thumb": "img/q5025157-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.1001,
-        14.0707
-      ],
-      "id": "osm:way/988190370",
-      "nom": "Banteay Chhmar",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        103.8806,
-        13.3776
-      ],
-      "id": "Q111170133",
-      "nom": "Angkor Panorama Museum",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -369,7 +394,242 @@
       "id": "Q604708",
       "nom": "Banteay Samré",
       "thumb": "img/q604708-320.avif",
-      "tier": "C"
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8548,
+        13.3548
+      ],
+      "id": "osm:node/4279278591",
+      "nom": "Pub Street",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8122,
+        13.2857
+      ],
+      "id": "Q960387",
+      "nom": "Phnom Krom",
+      "thumb": "img/q960387-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        102.9448,
+        14.5321
+      ],
+      "id": "osm:way/1009008225",
+      "nom": "Museum",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9067,
+        13.431
+      ],
+      "id": "Q609935",
+      "nom": "Srah Srang",
+      "thumb": "img/q609935-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2928,
+        10.578
+      ],
+      "id": "osm:node/6521969509",
+      "nom": "Snorkeling",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        103.9455,
+        13.5396
+      ],
+      "id": "Q5025157",
+      "nom": "musée cambodgien des mines terrestres",
+      "thumb": "img/q5025157-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.882,
+        13.4447
+      ],
+      "id": "Q430246",
+      "nom": "Ta Keo",
+      "thumb": "img/q430246-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "eau",
+      "coord": [
+        103.9219,
+        13.4476
+      ],
+      "id": "Q307080",
+      "nom": "Baray oriental",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5115,
+        10.6267
+      ],
+      "id": "osm:node/4508809735",
+      "nom": "Fish",
+      "tier": "B"
+    },
+    {
+      "cat": "eau",
+      "coord": [
+        103.8006,
+        13.4342
+      ],
+      "id": "Q1074982",
+      "nom": "Baray occidental",
+      "thumb": "img/q1074982-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2701,
+        10.6428
+      ],
+      "id": "Q7186565",
+      "nom": "Phnom Chhnork",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.051,
+        11.3102
+      ],
+      "id": "Q1929766",
+      "nom": "parc national de Kirirom",
+      "thumb": "img/q1929766-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8233,
+        11.1844
+      ],
+      "id": "Q1628273",
+      "nom": "Phnom Chisor",
+      "thumb": "img/q1628273-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        103.2497,
+        11.1155
+      ],
+      "id": "Q4350416",
+      "nom": "parc national de Botum Sakor",
+      "thumb": "img/q4350416-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.6126,
+        11.9206
+      ],
+      "id": "osm:node/8588820006",
+      "nom": "Pagoda",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.885,
+        13.4522
+      ],
+      "id": "Q2480644",
+      "nom": "Ta Nei",
+      "thumb": "img/q2480644-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "eau",
+      "coord": [
+        103.8003,
+        13.4342
+      ],
+      "id": "Q807293",
+      "nom": "Baray",
+      "thumb": "img/q807293-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9819,
+        13.4661
+      ],
+      "id": "Q1927205",
+      "nom": "Phnom Bok",
+      "thumb": "img/q1927205-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9667,
+        13.3333
+      ],
+      "id": "Q957050",
+      "nom": "Hariharalaya",
+      "thumb": "img/q957050-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8667,
+        13.4125
+      ],
+      "id": "Q2654910",
+      "nom": "Yasodharapura",
+      "thumb": "img/q2654910-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9739,
+        13.3527
+      ],
+      "id": "Q1092265",
+      "nom": "Lolei",
+      "thumb": "img/q1092265-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8774,
+        13.4471
+      ],
+      "id": "Q597206",
+      "nom": "Thommanon",
+      "thumb": "img/q597206-320.avif",
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -380,7 +640,61 @@
       "id": "Q789081",
       "nom": "Baksei Chamkrong",
       "thumb": "img/q789081-320.avif",
-      "tier": "C"
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        103.7344,
+        10.5064
+      ],
+      "id": "Q4930573",
+      "nom": "parc national de Ream",
+      "thumb": "img/q4930573-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        107.419,
+        12.5665
+      ],
+      "id": "Q4930565",
+      "nom": "Bou Sra Waterfall",
+      "thumb": "img/q4930565-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        103.1674,
+        11.5256
+      ],
+      "id": "osm:node/14454980527",
+      "nom": "Waterfall",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.4391,
+        11.9999
+      ],
+      "id": "Q806972",
+      "nom": "Banteay Prey Nokor",
+      "thumb": "img/q806972-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.051,
+        10.6304
+      ],
+      "id": "Q7235909",
+      "nom": "Popokvil",
+      "thumb": "img/q7235909-320.avif",
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -391,6 +705,7209 @@
       "id": "Q28146533",
       "nom": "Banteay Srey Butterfly Centre",
       "thumb": "img/q28146533-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1001,
+        14.0707
+      ],
+      "id": "osm:way/988190370",
+      "nom": "Banteay Chhmar",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2845,
+        10.5668
+      ],
+      "id": "osm:node/1063576358",
+      "nom": "Stupa",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        103.8806,
+        13.3776
+      ],
+      "id": "Q111170133",
+      "nom": "Angkor Panorama Museum",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9147,
+        11.5837
+      ],
+      "id": "osm:node/10055228418",
+      "nom": "Portail",
+      "tier": "B"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        103.5206,
+        10.6063
+      ],
+      "id": "Q64023328",
+      "nom": "Serendipity Beach",
+      "thumb": "img/q64023328-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.5386,
+        13.7835
+      ],
+      "id": "osm:way/787662502",
+      "nom": "Prasat Thom",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8306,
+        13.3751
+      ],
+      "id": "Q5025146",
+      "nom": "village culturel Cambodgien",
+      "thumb": "img/q5025146-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7066,
+        10.7718
+      ],
+      "id": "osm:node/13663839301",
+      "nom": "Ring",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8855,
+        13.4347
+      ],
+      "id": "osm:way/785451840",
+      "nom": "Ta Prohm Temple",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.0996,
+        13.0267
+      ],
+      "id": "osm:node/2393687557",
+      "nom": "Bat Cave",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9793,
+        11.616
+      ],
+      "id": "osm:node/6252541229",
+      "nom": "Ship",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.6803,
+        14.3936
+      ],
+      "id": "osm:way/98600288",
+      "nom": "Prasat Preah Vihear",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8569,
+        13.355
+      ],
+      "id": "Q25437129",
+      "nom": "Wat Preah Prom Rath",
+      "thumb": "img/q25437129-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        103.5009,
+        10.6117
+      ],
+      "id": "Q64019727",
+      "nom": "Independence beach",
+      "thumb": "img/q64019727-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        104.9778,
+        10.9942
+      ],
+      "id": "Q107584119",
+      "nom": "Angkor Borei Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9298,
+        11.553
+      ],
+      "id": "osm:node/13534619301",
+      "nom": "Bassac Lane",
+      "tier": "C"
+    },
+    {
+      "cat": "site_archeo",
+      "coord": [
+        103.8518,
+        13.3526
+      ],
+      "id": "osm:node/645727695",
+      "nom": "Artisans d'Angkor",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5222,
+        14.3672
+      ],
+      "id": "osm:way/516273681",
+      "nom": "Pinnacles",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.4176,
+        12.0306
+      ],
+      "id": "Q62788749",
+      "nom": "Phnom Pros",
+      "thumb": "img/q62788749-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.4218,
+        12.0301
+      ],
+      "id": "Q62788923",
+      "nom": "Phnom Srei",
+      "thumb": "img/q62788923-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        103.5235,
+        10.6056
+      ],
+      "id": "Q64019746",
+      "nom": "Ochheuteal Beach",
+      "thumb": "img/q64019746-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8778,
+        13.4453
+      ],
+      "id": "Q874573",
+      "nom": "Chau Say Tevoda",
+      "thumb": "img/q874573-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.856,
+        13.4457
+      ],
+      "id": "Q584347",
+      "nom": "Phimeanakas",
+      "thumb": "img/q584347-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.2191,
+        13.1277
+      ],
+      "id": "Q65427334",
+      "nom": "Wat Samrong Knong",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.5457,
+        13.7679
+      ],
+      "id": "osm:node/2174681659",
+      "nom": "Prasat Krahom",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.5502,
+        13.7686
+      ],
+      "id": "osm:node/2174681665",
+      "nom": "Prasat Damrei",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.6046,
+        10.4954
+      ],
+      "id": "osm:node/4263674492",
+      "nom": "Fishing Village",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.4618,
+        11.1455
+      ],
+      "id": "osm:node/7031307885",
+      "nom": "Exit",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.5936,
+        14.5167
+      ],
+      "id": "osm:node/9592587934",
+      "nom": "Prasat Beng",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9554,
+        11.5161
+      ],
+      "id": "osm:way/958714564",
+      "nom": "Lighthouse",
+      "tier": "C"
+    },
+    {
+      "cat": "site_archeo",
+      "coord": [
+        103.8623,
+        13.3848
+      ],
+      "id": "osm:way/1165569951",
+      "nom": "Angkor Botanical Garden",
+      "tier": "C"
+    },
+    {
+      "cat": "marche",
+      "coord": [
+        103.8519,
+        13.3558
+      ],
+      "id": "osm:relation/6901826",
+      "nom": "Angkor Night Market",
+      "tier": "C"
+    },
+    {
+      "cat": "eau",
+      "coord": [
+        103.8001,
+        13.4346
+      ],
+      "id": "Q599465",
+      "nom": "Mebon occidental",
+      "thumb": "img/q599465-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8996,
+        13.4197
+      ],
+      "id": "Q1075833",
+      "nom": "Prasat Kravan",
+      "thumb": "img/q1075833-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.856,
+        13.4457
+      ],
+      "id": "Q1377254",
+      "nom": "Preah Palilay",
+      "thumb": "img/q1377254-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.895,
+        13.4681
+      ],
+      "id": "Q281329",
+      "nom": "Krol Kô",
+      "thumb": "img/q281329-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "site_archeo",
+      "coord": [
+        104.9888,
+        10.9643
+      ],
+      "id": "Q986338",
+      "nom": "Angkor Borei and Phnom Da",
+      "thumb": "img/q986338-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8604,
+        13.4468
+      ],
+      "id": "Q50635",
+      "nom": "Prasat Suor Prat",
+      "thumb": "img/q50635-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9281,
+        11.5564
+      ],
+      "id": "Q1108673",
+      "nom": "Monument de l'indépendance, Phnom Penh",
+      "thumb": "img/q1108673-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8775,
+        13.4447
+      ],
+      "id": "Q1092616",
+      "nom": "Spean Thma",
+      "thumb": "img/q1092616-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        103.4966,
+        10.629
+      ],
+      "id": "Q64019793",
+      "nom": "Hawaii beach",
+      "thumb": "img/q64019793-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.7767,
+        13.4246
+      ],
+      "id": "Q389395",
+      "nom": "Ak Yum",
+      "thumb": "img/q389395-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.7485,
+        13.408
+      ],
+      "id": "Q845513",
+      "nom": "Preah Khan de Kompong Svay",
+      "thumb": "img/q845513-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8611,
+        13.4489
+      ],
+      "id": "Q2399488",
+      "nom": "Preah Pithu",
+      "thumb": "img/q2399488-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8573,
+        13.3612
+      ],
+      "id": "osm:node/6349216296",
+      "nom": "Garuda",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8678,
+        13.4436
+      ],
+      "id": "Q1646149",
+      "nom": "Mangalārtha",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9076,
+        13.4248
+      ],
+      "id": "Q2887754",
+      "nom": "Bat Chum",
+      "thumb": "img/q2887754-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.917,
+        11.5752
+      ],
+      "id": "Q2942753",
+      "nom": "cathédrale de Phnom Penh",
+      "thumb": "img/q2942753-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2079,
+        13.1047
+      ],
+      "id": "Q19694003",
+      "nom": "cathédrale de Battambang",
+      "thumb": "img/q19694003-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8576,
+        13.4485
+      ],
+      "id": "Q3518241",
+      "nom": "Tep Pranam",
+      "thumb": "img/q3518241-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        103.609,
+        10.6748
+      ],
+      "id": "Q24745",
+      "nom": "Kbal Chhay Waterfall",
+      "thumb": "img/q24745-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8566,
+        13.4262
+      ],
+      "id": "Q11335399",
+      "nom": "Prasat Bei",
+      "thumb": "img/q11335399-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9184,
+        11.5921
+      ],
+      "id": "Q22341656",
+      "nom": "église principale de Phnom Penh",
+      "thumb": "img/q22341656-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.6672,
+        11.4286
+      ],
+      "id": "Q85802366",
+      "nom": "Southern Cardamom National Park",
+      "thumb": "img/q85802366-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0226,
+        10.627
+      ],
+      "id": "Q107361117",
+      "nom": "église du Mont Bokor",
+      "thumb": "img/q107361117-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2908,
+        10.5501
+      ],
+      "id": "osm:node/1650462082",
+      "nom": "White Horse",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3729,
+        12.3828
+      ],
+      "id": "osm:node/2101006213",
+      "nom": "Mushroom",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1023,
+        14.0712
+      ],
+      "id": "osm:node/2218644463",
+      "nom": "Dharmasala",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2901,
+        10.4781
+      ],
+      "id": "osm:node/2393663971",
+      "nom": "Ocean View",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        107.1596,
+        12.442
+      ],
+      "id": "osm:node/2601243364",
+      "nom": "Sen Monorom Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.051,
+        10.6592
+      ],
+      "id": "osm:node/3850759180",
+      "nom": "Popokvil Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.8868,
+        10.4115
+      ],
+      "id": "osm:node/4139573698",
+      "nom": "Monkey Island",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.562,
+        11.6651
+      ],
+      "id": "osm:node/4145913695",
+      "nom": "Forest road",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.975,
+        13.2011
+      ],
+      "id": "osm:node/4349813595",
+      "nom": "Flooded Forest",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2875,
+        10.5132
+      ],
+      "id": "osm:node/5162834821",
+      "nom": "Mangrove Forest",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2996,
+        10.4854
+      ],
+      "id": "osm:node/6205494312",
+      "nom": "Little Buddha",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1987,
+        13.0941
+      ],
+      "id": "osm:node/6351676158",
+      "nom": "Independence Monument",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.7127,
+        10.988
+      ],
+      "id": "osm:node/12450629801",
+      "nom": "The Plateau",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.5251,
+        10.481
+      ],
+      "id": "osm:node/12480444201",
+      "nom": "Bird watching",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5436,
+        10.6893
+      ],
+      "id": "osm:node/12555869318",
+      "nom": "Shipwreck",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.7816,
+        10.57
+      ],
+      "id": "osm:node/13681946701",
+      "nom": "Mosque",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0767,
+        11.2999
+      ],
+      "id": "osm:node/13687538902",
+      "nom": "Tree House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8629,
+        13.3844
+      ],
+      "id": "osm:node/13711286970",
+      "nom": "Turtles",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.7432,
+        11.7963
+      ],
+      "id": "osm:way/250650216",
+      "nom": "Banteay Prei Nokor",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        105.043,
+        12.8708
+      ],
+      "id": "osm:way/391554776",
+      "nom": "Prasat Sambor",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        105.0388,
+        12.8675
+      ],
+      "id": "osm:way/391561298",
+      "nom": "Prasat Tao",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.859,
+        13.3629
+      ],
+      "id": "osm:way/457433263",
+      "nom": "Royal Gardens",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8254,
+        13.2251
+      ],
+      "id": "osm:way/614620846",
+      "nom": "Chong Kneas floating village",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8192,
+        13.3505
+      ],
+      "id": "osm:way/625509562",
+      "nom": "Butterfly Paradise",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.5484,
+        13.7548
+      ],
+      "id": "osm:way/787533245",
+      "nom": "Prasat Neang Khmau",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.982,
+        13.4667
+      ],
+      "id": "osm:way/806985511",
+      "nom": "Lingam",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        103.1981,
+        13.0949
+      ],
+      "id": "osm:way/807292348",
+      "nom": "Battambang Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8865,
+        13.4525
+      ],
+      "id": "osm:way/1458087372",
+      "nom": "Small Temple",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8998,
+        13.434
+      ],
+      "id": "Q1794663",
+      "nom": "Kutisvara",
+      "thumb": "img/q1794663-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8445,
+        13.4546
+      ],
+      "id": "Q2107828",
+      "nom": "Prasat Chrung",
+      "thumb": "img/q2107828-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8586,
+        13.4157
+      ],
+      "id": "Q15530942",
+      "nom": "Ta Prohm Kel",
+      "thumb": "img/q15530942-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.933,
+        11.5587
+      ],
+      "id": "Q5025211",
+      "nom": "Monument de l'amitié khméro-vietnamienne",
+      "thumb": "img/q5025211-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.3272,
+        10.6342
+      ],
+      "id": "Q7186581",
+      "nom": "Phnom Sorsia",
+      "thumb": "img/q7186581-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        105.101,
+        12.2424
+      ],
+      "id": "Q7238482",
+      "nom": "Prasat Kuh Nokor",
+      "thumb": "img/q7238482-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1387,
+        10.6654
+      ],
+      "id": "Q17063809",
+      "nom": "parc zoologique de Kampot",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9167,
+        12.85
+      ],
+      "id": "Q25679727",
+      "nom": "Grotte de Laang Spean",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.4829,
+        11.6512
+      ],
+      "id": "Q16253871",
+      "nom": "Zoo de Bayap",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.2615,
+        14.3541
+      ],
+      "id": "Q3401370",
+      "nom": "Prasat Ta Muen Toch",
+      "thumb": "img/q3401370-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8011,
+        11.3006
+      ],
+      "id": "Q7186583",
+      "nom": "parc zoologique de Phnom Tamao",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        103.8313,
+        13.3875
+      ],
+      "id": "Q21575029",
+      "nom": "War Museum Cambodia",
+      "thumb": "img/q21575029-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.7646,
+        11.9229
+      ],
+      "id": "Q22159266",
+      "nom": "Wat Kampong Tralach Leu",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.921,
+        11.5732
+      ],
+      "id": "Q16891436",
+      "nom": "Freedom Park",
+      "thumb": "img/q16891436-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "ville",
+      "coord": [
+        103.5165,
+        10.6361
+      ],
+      "id": "Q96605088",
+      "nom": "église Saint-Michel de Sihanoukville",
+      "thumb": "img/q96605088-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9536,
+        11.5665
+      ],
+      "id": "Q105490967",
+      "nom": "sanctuaire Marie-Reine-de-la-Paix",
+      "thumb": "img/q105490967-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        103.8808,
+        13.3821
+      ],
+      "id": "Q107571076",
+      "nom": "Preah Norodom Sihanouk-Angkor Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.7833,
+        12.2167
+      ],
+      "id": "Q7410304",
+      "nom": "Samrong Sen",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.9221,
+        13.4362
+      ],
+      "id": "Q15531001",
+      "nom": "Prasat Leak Neang",
+      "thumb": "img/q15531001-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9163,
+        11.6408
+      ],
+      "id": "Q16948780",
+      "nom": "parc zoologique de Kaoh Kong",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.9309,
+        11.5501
+      ],
+      "id": "Q25679553",
+      "nom": "Wat Svay Pope",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2149,
+        13.051
+      ],
+      "id": "Q39836387",
+      "nom": "Maison d'adoration bahá'íe pour Battambang, Cambodge",
+      "thumb": "img/q39836387-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "site_archeo",
+      "coord": [
+        103.8558,
+        13.4456
+      ],
+      "id": "Q40889217",
+      "nom": "palais royal d'Angkor Thom",
+      "thumb": "img/q40889217-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8772,
+        13.4679
+      ],
+      "id": "Q55523914",
+      "nom": "Prasat Prei",
+      "thumb": "img/q55523914-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9281,
+        11.5502
+      ],
+      "id": "Q60851924",
+      "nom": "Q60851924",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        105.0566,
+        11.6685
+      ],
+      "id": "Q108032769",
+      "nom": "Wat Vihear Suor",
+      "thumb": "img/q108032769-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.5212,
+        11.5411
+      ],
+      "id": "Q111950806",
+      "nom": "Prohear, Cambodia",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        104.0084,
+        13.4788
+      ],
+      "id": "Q113317765",
+      "nom": "Angkor Ceramic Museum at Tani",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2667,
+        10.7
+      ],
+      "id": "Q126960054",
+      "nom": "Koh Rong Marine National Park",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.4675,
+        13.4494
+      ],
+      "id": "Q137756657",
+      "nom": "O'Yadav National Park",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8946,
+        13.4632
+      ],
+      "id": "Q1805560",
+      "nom": "Q1805560",
+      "thumb": "img/q1805560-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.207,
+        13.624
+      ],
+      "id": "Q18388389",
+      "nom": "Phum Snay",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        104.17,
+        10.6
+      ],
+      "id": "Q19951182",
+      "nom": "musée provincial de Kampot",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9085,
+        11.5324
+      ],
+      "id": "Q24951182",
+      "nom": "Paroisse de l'enfant Jésus de Phnom Penh",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5383,
+        11.3425
+      ],
+      "id": "Q27221153",
+      "nom": "Chhay Chrei Rapid",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8719,
+        11.7013
+      ],
+      "id": "Q58322404",
+      "nom": "Q58322404",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.522,
+        10.6351
+      ],
+      "id": "Q64010092",
+      "nom": "Pagoda Leu",
+      "thumb": "img/q64010092-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        103.5412,
+        10.6827
+      ],
+      "id": "Q64019698",
+      "nom": "Prek Treng beach",
+      "thumb": "img/q64019698-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        103.5438,
+        10.6889
+      ],
+      "id": "Q64019706",
+      "nom": "Hun Sen beach",
+      "thumb": "img/q64019706-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "eau",
+      "coord": [
+        104.8456,
+        11.3359
+      ],
+      "id": "Q75840976",
+      "nom": "Ta Prohm Tonle Bati",
+      "thumb": "img/q75840976-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8767,
+        13.4693
+      ],
+      "id": "Q76871929",
+      "nom": "Banteay Prei Temple",
+      "thumb": "img/q76871929-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.971,
+        13.3276
+      ],
+      "id": "Q78150582",
+      "nom": "Prasat Prei Monti",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.9679,
+        13.3093
+      ],
+      "id": "Q78717829",
+      "nom": "Trapeang Phong Temple",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1158,
+        14.0033
+      ],
+      "id": "Q79443855",
+      "nom": "Banteay Toap",
+      "thumb": "img/q79443855-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        104.8854,
+        11.6784
+      ],
+      "id": "Q104870409",
+      "nom": "Win-Win Memorial",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.713,
+        13.484
+      ],
+      "id": "Q111953700",
+      "nom": "Lovea",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        104.9254,
+        11.5744
+      ],
+      "id": "Q136746706",
+      "nom": "Preah Srey Içanavarman Museum of Economy and Money",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7333,
+        14.0167
+      ],
+      "id": "Q137654693",
+      "nom": "Veun Sai-Siem Pang National Park",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.5466,
+        13.7855
+      ],
+      "id": "osm:node/148819178",
+      "nom": "Prasat Linga",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.5473,
+        13.7838
+      ],
+      "id": "osm:node/148819180",
+      "nom": "Prasat Sralau",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.5483,
+        13.7822
+      ],
+      "id": "osm:node/148819181",
+      "nom": "Prasat Kra Chap",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.0436,
+        12.9669
+      ],
+      "id": "osm:node/256843249",
+      "nom": "Kampong Phnow Rapids",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9825,
+        14.4963
+      ],
+      "id": "osm:node/257342079",
+      "nom": "ปราสาทเมืองต่ำ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.0399,
+        12.8683
+      ],
+      "id": "osm:node/325589459",
+      "nom": "Historic water basin",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.686,
+        10.7932
+      ],
+      "id": "osm:node/411926448",
+      "nom": "Bia ghi công Mặt trận Cầu Kiệu",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.9116,
+        13.954
+      ],
+      "id": "osm:node/427599194",
+      "nom": "Li Phi Falls",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.9865,
+        13.9598
+      ],
+      "id": "osm:node/427599195",
+      "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        105.9375,
+        13.9549
+      ],
+      "id": "osm:node/427604266",
+      "nom": "Tad Khone Pa Soi Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.6489,
+        13.7409
+      ],
+      "id": "osm:node/539342737",
+      "nom": "Spean Preah Chang-ae (Ancient Bridge)",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.7405,
+        13.6721
+      ],
+      "id": "osm:node/539342806",
+      "nom": "Prasat Khu",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.1201,
+        13.2541
+      ],
+      "id": "osm:node/569851522",
+      "nom": "Prasat Bantey Srey",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.1889,
+        13.4538
+      ],
+      "id": "osm:node/569860784",
+      "nom": "Sam Yot Temple",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.0701,
+        13.5598
+      ],
+      "id": "osm:node/569877406",
+      "nom": "Prasat Prom Teous",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.9554,
+        13.4562
+      ],
+      "id": "osm:node/569882995",
+      "nom": "Prasat Tor",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        106.0202,
+        12.5628
+      ],
+      "id": "osm:node/613272106",
+      "nom": "Wat Phnom Sambok",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.6315,
+        12.2461
+      ],
+      "id": "osm:node/678826997",
+      "nom": "Pottery factories",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.0368,
+        13.5884
+      ],
+      "id": "osm:node/679024093",
+      "nom": "Phneat Koh Pong Sat",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        105.0361,
+        12.8645
+      ],
+      "id": "osm:node/679494497",
+      "nom": "Sambor Prei Kuk temple",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.0372,
+        12.8643
+      ],
+      "id": "osm:node/679494498",
+      "nom": "Trapeang Ropeak",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.0422,
+        12.8725
+      ],
+      "id": "osm:node/679494545",
+      "nom": "Boch Riam",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        105.0434,
+        12.8712
+      ],
+      "id": "osm:node/679494546",
+      "nom": "Prasat Sambor N9",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5713,
+        12.3004
+      ],
+      "id": "osm:node/681284746",
+      "nom": "L'Bak nKamronh rapids",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        105.0021,
+        12.6449
+      ],
+      "id": "osm:node/907854557",
+      "nom": "Wat Phnum Santuk",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3168,
+        11.9674
+      ],
+      "id": "osm:node/974334429",
+      "nom": "View Tower",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5236,
+        10.6106
+      ],
+      "id": "osm:node/995506416",
+      "nom": "Two Golden Lions",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.1083,
+        13.5691
+      ],
+      "id": "osm:node/999293694",
+      "nom": "Phnom Kulen Waterfall (2nd stage, big)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7077,
+        10.785
+      ],
+      "id": "osm:node/1001114513",
+      "nom": "Bảo Tàng Địa Chất",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        105.0434,
+        12.8705
+      ],
+      "id": "osm:node/1058558752",
+      "nom": "Prasat Sambor N10",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        105.0427,
+        12.8705
+      ],
+      "id": "osm:node/1058558788",
+      "nom": "Prasat Sambor N7",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1934,
+        13.1076
+      ],
+      "id": "osm:node/1059596386",
+      "nom": "រង្វង់មូលវិស្ណុ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.6344,
+        12.2526
+      ],
+      "id": "osm:node/1060217951",
+      "nom": "Pottery factory",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2845,
+        10.5662
+      ],
+      "id": "osm:node/1063576333",
+      "nom": "White Elephant Cave",
+      "tier": "C"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        104.302,
+        10.4978
+      ],
+      "id": "osm:node/1063630451",
+      "nom": "Angkor Beach Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.5263,
+        10.692
+      ],
+      "id": "osm:node/1063701984",
+      "nom": "Phnom Totoeng",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.8455,
+        11.3359
+      ],
+      "id": "osm:node/1063798531",
+      "nom": "Prasat Ta Prohm",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8766,
+        14.5481
+      ],
+      "id": "osm:node/1137074730",
+      "nom": "ปราสาทภูมิโปน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9325,
+        11.5611
+      ],
+      "id": "osm:node/1154261898",
+      "nom": "ហង្សមាស",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5562,
+        11.6466
+      ],
+      "id": "Q34846575",
+      "nom": "น้ำตกคลองเจ้า",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.4941,
+        14.4436
+      ],
+      "id": "osm:node/1204032323",
+      "nom": "Wang Yai Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.9476,
+        13.938
+      ],
+      "id": "osm:node/1215235319",
+      "nom": "Old Steam Locomotive",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.914,
+        13.9549
+      ],
+      "id": "osm:node/1215235349",
+      "nom": "Tad Somphamit Falls",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        103.5418,
+        11.35
+      ],
+      "id": "osm:node/1245510822",
+      "nom": "Chay Khpos Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.6153,
+        12.7967
+      ],
+      "id": "osm:node/1247737766",
+      "nom": "Pailin Waterfall Stage 1",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.0625,
+        11.3809
+      ],
+      "id": "osm:node/1274620669",
+      "nom": "Trung ương Cục miền Nam",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.4708,
+        10.4985
+      ],
+      "id": "osm:node/1276258120",
+      "nom": "Hồ Cốc",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.5564,
+        10.6052
+      ],
+      "id": "osm:node/1276258348",
+      "nom": "Chỗ luộc trứng",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.3551,
+        10.5197
+      ],
+      "id": "osm:node/1276315588",
+      "nom": "Di tích cây Cám",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.7799,
+        11.0012
+      ],
+      "id": "osm:node/1287006068",
+      "nom": "Ta Mok's Former House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.128,
+        13.5054
+      ],
+      "id": "osm:node/1343634540",
+      "nom": "Sras Dam Rey (Elephant Statue)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.5291,
+        11.063
+      ],
+      "id": "Q192721",
+      "nom": "Địa Đạo Bến Đình Củ Chi",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1159,
+        14.0033
+      ],
+      "id": "osm:node/1434560485",
+      "nom": "Banteay Torp",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.1073,
+        14.0672
+      ],
+      "id": "osm:node/1434560532",
+      "nom": "Prasat Yeay Chou",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.968,
+        13.3092
+      ],
+      "id": "osm:node/1434706177",
+      "nom": "Prasat Trapeang Phong",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.9563,
+        13.3112
+      ],
+      "id": "osm:node/1434706270",
+      "nom": "Prasat Totoeng Thngai",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9903,
+        11.6212
+      ],
+      "id": "osm:node/1451387837",
+      "nom": "Monument for the Dead",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.0972,
+        11.587
+      ],
+      "id": "osm:node/1452782023",
+      "nom": "Tatai River Rapids",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.7825,
+        13.423
+      ],
+      "id": "osm:node/1467565207",
+      "nom": "Prasat Preah Damrei",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2187,
+        13.1287
+      ],
+      "id": "osm:node/1478410287",
+      "nom": "The well of shadows",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1856,
+        13.1119
+      ],
+      "id": "Q1897936",
+      "nom": "ហ្វារពន្លឺសិល្ប",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.6684,
+        12.251
+      ],
+      "id": "osm:node/1524484407",
+      "nom": "វិមានឯករាជ្យ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0285,
+        10.6201
+      ],
+      "id": "osm:node/1650510819",
+      "nom": "Bokor Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.6162,
+        12.7991
+      ],
+      "id": "osm:node/1673296815",
+      "nom": "Pailin Waterfall Stage 2",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0578,
+        14.3427
+      ],
+      "id": "osm:node/1717690726",
+      "nom": "Pol Pot Cremation Site",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.7774,
+        10.9895
+      ],
+      "id": "osm:node/1765739210",
+      "nom": "ព្រះបាទជ័យវរន្ម័នទី​ ៧",
+      "tier": "C"
+    },
+    {
+      "cat": "site_archeo",
+      "coord": [
+        103.8646,
+        13.3734
+      ],
+      "id": "osm:node/1765743313",
+      "nom": "Angkor Conservancy",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6959,
+        10.7826
+      ],
+      "id": "osm:node/1770193841",
+      "nom": "Hồ Con Rùa",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7008,
+        10.783
+      ],
+      "id": "osm:node/1771088897",
+      "nom": "Bia Tưởng Niệm Trận Đánh Tòa Đại Sứ Mỹ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.2332,
+        10.5801
+      ],
+      "id": "osm:node/1780006146",
+      "nom": "tượng Trần Văn Thành",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.9692,
+        13.7358
+      ],
+      "id": "osm:node/1831797969",
+      "nom": "Buddha's place",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.8021,
+        11.0833
+      ],
+      "id": "osm:node/2079531597",
+      "nom": "រង្វង់​មូល​ ស្រះ​វង់​",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.9949,
+        13.9224
+      ],
+      "id": "osm:node/2146096108",
+      "nom": "Boat to Mekong Dolphines",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.9387,
+        13.9332
+      ],
+      "id": "osm:node/2146096112",
+      "nom": "Mekong Dolphines",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.7507,
+        13.4096
+      ],
+      "id": "osm:node/2172739895",
+      "nom": "Prasat Kuk",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.751,
+        13.409
+      ],
+      "id": "osm:node/2172739896",
+      "nom": "Prasat Kat Kdei",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2063,
+        13.206
+      ],
+      "id": "osm:node/2172751741",
+      "nom": "Ta Meas Bridge",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1508,
+        13.234
+      ],
+      "id": "osm:node/2172751746",
+      "nom": "Angkorian Bridge",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.4045,
+        13.5918
+      ],
+      "id": "osm:node/2172761322",
+      "nom": "French Colonial Bridge",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.5528,
+        13.7762
+      ],
+      "id": "osm:node/2174681660",
+      "nom": "Prasat Banteay Pir Chean",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.5493,
+        13.7798
+      ],
+      "id": "osm:node/2174681661",
+      "nom": "Prasat Plae Beng",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.5477,
+        13.7666
+      ],
+      "id": "osm:node/2174681662",
+      "nom": "ប្រាសាទ បឹងខ្នារ",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.5416,
+        13.7686
+      ],
+      "id": "osm:node/2174681663",
+      "nom": "Prasat Chen",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.5399,
+        13.7788
+      ],
+      "id": "osm:node/2174681668",
+      "nom": "Rohal",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5432,
+        11.6795
+      ],
+      "id": "Q34846714",
+      "nom": "น้ำตกคลองยายกี๋",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5091,
+        10.6377
+      ],
+      "id": "osm:node/2199392327",
+      "nom": "Islands View",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6987,
+        10.785
+      ],
+      "id": "osm:node/2230447361",
+      "nom": "Nhà Thiếu Nhi Quận 1",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3981,
+        11.9042
+      ],
+      "id": "osm:node/2234859383",
+      "nom": "Sunset Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6348,
+        11.0433
+      ],
+      "id": "osm:node/2296759171",
+      "nom": "Khu Du Lịch Đại Nam",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6315,
+        10.8559
+      ],
+      "id": "osm:node/2297794195",
+      "nom": "Bảo Tàng TMA",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.517,
+        10.6083
+      ],
+      "id": "osm:node/2298534255",
+      "nom": "Phnom Khyang",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8599,
+        13.4221
+      ],
+      "id": "osm:node/2310417051",
+      "nom": "Prasat Rorng Ramong",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.4757,
+        10.4118
+      ],
+      "id": "osm:node/2327003316",
+      "nom": "Thạch Động",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6996,
+        10.7793
+      ],
+      "id": "osm:node/2410639584",
+      "nom": "Tượng Đức Bà Hòa Bình",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0809,
+        14.2405
+      ],
+      "id": "osm:node/2423697511",
+      "nom": "Ta Mok´s House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9058,
+        14.6423
+      ],
+      "id": "osm:node/2457530727",
+      "nom": "Dharmasala Nong Kong",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9793,
+        14.5338
+      ],
+      "id": "osm:node/2457531307",
+      "nom": "ปราสาทบ้านบ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1268,
+        14.4545
+      ],
+      "id": "osm:node/2457531477",
+      "nom": "Dharmasala Ta Mod",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.389,
+        12.1787
+      ],
+      "id": "osm:node/2510102809",
+      "nom": "อนุสรณ์สถานยุทธนาวีที่เกาะช้าง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1853,
+        10.6059
+      ],
+      "id": "osm:node/2562996303",
+      "nom": "Vietnamese Friendship Monument",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.4707,
+        10.5755
+      ],
+      "id": "osm:node/2582449755",
+      "nom": "Kiri Sela",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2417,
+        13.0201
+      ],
+      "id": "osm:node/2600871160",
+      "nom": "Brick Factory",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.0223,
+        12.6061
+      ],
+      "id": "osm:node/2625735283",
+      "nom": "River Dolphins Viewing Boats",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.1746,
+        12.48
+      ],
+      "id": "osm:node/2627876367",
+      "nom": "Hill Top Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        107.3128,
+        12.4098
+      ],
+      "id": "osm:node/2627891056",
+      "nom": "Chrey Thom Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        106.9894,
+        13.6924
+      ],
+      "id": "osm:node/2627939928",
+      "nom": "Kachanh Waterfall រមណីយដ្ឋាន​ទឹក​ធ្លាក់​កាចាញ",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        106.9755,
+        13.6666
+      ],
+      "id": "osm:node/2627939934",
+      "nom": "Ka Teang (Katieng) Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        106.9299,
+        13.7591
+      ],
+      "id": "osm:node/2627940150",
+      "nom": "Cha Ong Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.0121,
+        13.732
+      ],
+      "id": "osm:node/2629854692",
+      "nom": "Cultural Center",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4337,
+        13.6824
+      ],
+      "id": "osm:node/2629971396",
+      "nom": "ปราสาทเมืองไผ่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.0217,
+        12.6173
+      ],
+      "id": "osm:node/2630126000",
+      "nom": "Mekong Rapids",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.2741,
+        14.4422
+      ],
+      "id": "osm:node/2630714092",
+      "nom": "น้ำตกห้วยหลวง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.2611,
+        10.4057
+      ],
+      "id": "osm:node/2653846762",
+      "nom": "Di tích Minh Đạm",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.0534,
+        10.586
+      ],
+      "id": "osm:node/2725071624",
+      "nom": "Đài tưởng niệm Liệt sĩ TX Phú Mỹ",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.5812,
+        11.6549
+      ],
+      "id": "osm:node/2742029824",
+      "nom": "Huang Num Keaw Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        105.854,
+        14.1151
+      ],
+      "id": "osm:node/2790338384",
+      "nom": "Don Khong History Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9226,
+        11.5747
+      ],
+      "id": "osm:node/2807798611",
+      "nom": "រូបសំណាកដូនពេញ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7037,
+        10.7776
+      ],
+      "id": "osm:node/2891024263",
+      "nom": "Tượng Trận Đánh Cư Xá Brink",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.0768,
+        11.733
+      ],
+      "id": "osm:node/2905672920",
+      "nom": "Căn cứ Trung ương Cục miền Nam",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.8097,
+        10.8894
+      ],
+      "id": "osm:node/2942308148",
+      "nom": "Nghĩa Dũng Đài",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.3569,
+        10.6318
+      ],
+      "id": "osm:node/3107525356",
+      "nom": "Thác Sông Ray",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7066,
+        10.8031
+      ],
+      "id": "osm:node/3116339965",
+      "nom": "Lăng Lê Văn Duyệt",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1829,
+        10.6069
+      ],
+      "id": "osm:node/3143485032",
+      "nom": "Saltworker's Monument",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9715,
+        13.5891
+      ],
+      "id": "osm:node/3162763564",
+      "nom": "Jayavarman The 7-th",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0163,
+        13.6854
+      ],
+      "id": "osm:node/3194982480",
+      "nom": "ទឹកធ្លាក់ ក្បាលស្ពាន",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0263,
+        10.6232
+      ],
+      "id": "osm:node/3210036350",
+      "nom": "Concrete 'Mushroom'",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.7237,
+        10.6497
+      ],
+      "id": "osm:node/3245708919",
+      "nom": "Chitapich Mountain Big Buddha Sculpture",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.2822,
+        11.2774
+      ],
+      "id": "osm:node/3266348267",
+      "nom": "Bridge view",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.2588,
+        10.7229
+      ],
+      "id": "osm:node/3303979417",
+      "nom": "Tượng đài Chiến thắng Tầm Bó",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.4575,
+        10.8255
+      ],
+      "id": "osm:node/3339965902",
+      "nom": "Võ Văn Tần",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.9578,
+        13.3394
+      ],
+      "id": "osm:node/3377796268",
+      "nom": "Prasat O Keak",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.963,
+        13.3381
+      ],
+      "id": "osm:node/3377796269",
+      "nom": "Prasat Olok",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7115,
+        12.1023
+      ],
+      "id": "osm:node/3393821095",
+      "nom": "น้ำตกสะพานหิน",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.7022,
+        12.1183
+      ],
+      "id": "osm:node/3393821135",
+      "nom": "Tha Sen Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5771,
+        12.6187
+      ],
+      "id": "osm:node/3412331605",
+      "nom": "น้ำตกคลองแก้ว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.4789,
+        11.4059
+      ],
+      "id": "osm:node/3424400077",
+      "nom": "Observation Spot",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.1305,
+        11.3039
+      ],
+      "id": "osm:node/3431148154",
+      "nom": "Thái tử Tất Đạt Đa cưỡi ngựa",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5311,
+        11.6304
+      ],
+      "id": "osm:node/3563874418",
+      "nom": "ឆាយតាហ៊ីង",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.4022,
+        11.6596
+      ],
+      "id": "osm:node/3564924202",
+      "nom": "Chhay Thmor Bang Rapid",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8126,
+        11.09
+      ],
+      "id": "osm:node/3626842664",
+      "nom": "Thmea Village Bridge",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8042,
+        11.0653
+      ],
+      "id": "osm:node/3626846896",
+      "nom": "Tnaot Te Terrace Bridge",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1018,
+        12.3052
+      ],
+      "id": "osm:node/3627470168",
+      "nom": "រង្វង់មូលដំរី៥០៥",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5039,
+        10.6425
+      ],
+      "id": "osm:node/3628498769",
+      "nom": "One Golden Lion",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.1341,
+        11.2952
+      ],
+      "id": "osm:node/3690166359",
+      "nom": "Gate 07",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9436,
+        11.4923
+      ],
+      "id": "osm:node/3702822543",
+      "nom": "Preah Noreai-Naraya Statue",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9231,
+        11.5757
+      ],
+      "id": "osm:node/3710962190",
+      "nom": "Preah Norodom Suramarit",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9449,
+        11.4814
+      ],
+      "id": "osm:node/3725909998",
+      "nom": "តាស្វុិត ក្រុងតាខ្មៅ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.262,
+        10.6703
+      ],
+      "id": "osm:node/3730618038",
+      "nom": "Windy Stone",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2994,
+        10.4764
+      ],
+      "id": "osm:node/3742437950",
+      "nom": "Crab Statue",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5093,
+        10.6378
+      ],
+      "id": "osm:node/3784030592",
+      "nom": "រថយន្តបុរាណ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9352,
+        11.5566
+      ],
+      "id": "osm:node/3788513064",
+      "nom": "រូបសំណាក សម្ដេច ជួនណាត",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9176,
+        11.5727
+      ],
+      "id": "osm:node/3788551869",
+      "nom": "ព្រះសក្យមុនីចេតិយ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9271,
+        11.5894
+      ],
+      "id": "osm:node/3793154050",
+      "nom": "Prohm Bayon Statue",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.918,
+        11.5713
+      ],
+      "id": "osm:node/3800705415",
+      "nom": "Ganesha Statue",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6866,
+        10.775
+      ],
+      "id": "osm:node/3812282642",
+      "nom": "Đài Kỷ Niệm Thích Quảng Đức",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.5423,
+        13.7654
+      ],
+      "id": "osm:node/3818356693",
+      "nom": "Prasat Bak",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.5545,
+        13.7746
+      ],
+      "id": "osm:node/3818356695",
+      "nom": "Prasat Op Own",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3673,
+        12.0763
+      ],
+      "id": "Q34676858",
+      "nom": "นำตกธารมะยม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.4999,
+        10.6318
+      ],
+      "id": "osm:node/3852255510",
+      "nom": "Cambodia-Vietnam friendship monument",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.6447,
+        10.5855
+      ],
+      "id": "osm:node/3875836525",
+      "nom": "រង្វង់មូលរាម",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.2994,
+        10.4999
+      ],
+      "id": "osm:node/3885556358",
+      "nom": "Sreytal Waterfall (dried out)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9143,
+        11.5324
+      ],
+      "id": "osm:node/3929879816",
+      "nom": "រង្វង់មូលផ្សារដើមថ្កូវ",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        105.0427,
+        12.8712
+      ],
+      "id": "osm:node/3947794007",
+      "nom": "Prasat Sambor N8",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.2696,
+        10.6422
+      ],
+      "id": "osm:node/3971467859",
+      "nom": "Phnom Chhngok Cave Temple",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.513,
+        10.6095
+      ],
+      "id": "osm:node/3997187926",
+      "nom": "Dragon Head",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.3251,
+        11.483
+      ],
+      "id": "osm:node/4100963589",
+      "nom": "Stupa of Prey Veng Province",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9918,
+        11.7453
+      ],
+      "id": "osm:node/4100992790",
+      "nom": "Phumi Svay At view",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5235,
+        12.5393
+      ],
+      "id": "osm:node/4102823989",
+      "nom": "Rukh Kiri ADP of ACPC",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9276,
+        13.3656
+      ],
+      "id": "osm:node/4102833792",
+      "nom": "Peace Road Club MBRI of ACPC",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9293,
+        13.3935
+      ],
+      "id": "osm:node/4102879290",
+      "nom": "MongKul Borei 1 ADP of ACPC",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.0212,
+        13.5328
+      ],
+      "id": "osm:node/4102910489",
+      "nom": "MongKul Borei 2 ADP of ACPC",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.4926,
+        12.7263
+      ],
+      "id": "osm:node/4102910490",
+      "nom": "Entrance to Rukh Kiri ADP of ACPC",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.3288,
+        11.3779
+      ],
+      "id": "osm:node/4104435190",
+      "nom": "Babaong",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.3599,
+        11.3727
+      ],
+      "id": "osm:node/4104439991",
+      "nom": "Khsach Sar Lake",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.4484,
+        11.3275
+      ],
+      "id": "osm:node/4104440297",
+      "nom": "Boeng Preah",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.4611,
+        11.2235
+      ],
+      "id": "osm:node/4104459791",
+      "nom": "Sdau Kaong",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.644,
+        11.1813
+      ],
+      "id": "osm:node/4104476793",
+      "nom": "Svay Angk",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.5426,
+        11.1526
+      ],
+      "id": "osm:node/4104489289",
+      "nom": "Kor Andoek",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.4012,
+        11.5463
+      ],
+      "id": "osm:node/4107003590",
+      "nom": "Chor Chork",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.672,
+        10.7763
+      ],
+      "id": "osm:node/4110078089",
+      "nom": "Bảo Tàng FITO",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3426,
+        14.2601
+      ],
+      "id": "osm:node/4111169089",
+      "nom": "1000 years old Sacred tree",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.71,
+        10.7362
+      ],
+      "id": "osm:node/4111509589",
+      "nom": "Công Viên Ven Sông An Phú Hưng",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6868,
+        10.7754
+      ],
+      "id": "osm:node/4122275990",
+      "nom": "Tượng Bồ Tát Thích Quảng Đức",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.369,
+        10.529
+      ],
+      "id": "osm:node/4127247589",
+      "nom": "Salt workers statue ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.8498,
+        10.8098
+      ],
+      "id": "osm:node/4131348092",
+      "nom": "Bảo Tàng Áo Dài",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7656,
+        10.8408
+      ],
+      "id": "osm:node/4131498489",
+      "nom": "Bảo Tàng Tư Nhân Đức Minh",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6313,
+        10.7842
+      ],
+      "id": "osm:node/4131725789",
+      "nom": "Địa Đạo Phú Thọ Hòa",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8707,
+        13.3239
+      ],
+      "id": "osm:node/4140551398",
+      "nom": "Angkor Wat Putt Miniature Golf",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.4632,
+        11.1433
+      ],
+      "id": "osm:node/4171787601",
+      "nom": "Địa Đạo Bến Dược",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.5137,
+        11.0927
+      ],
+      "id": "osm:node/4171823889",
+      "nom": "Cu Chi Wildlife Rescue Station",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.2301,
+        13.7727
+      ],
+      "id": "osm:node/4184569589",
+      "nom": "Ta Vong Pagode",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7958,
+        10.4894
+      ],
+      "id": "osm:node/4187221190",
+      "nom": "Rừng Ngập Mặn Vàm Sát",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.703,
+        10.9043
+      ],
+      "id": "osm:node/4196982091",
+      "nom": "Hội quán 99",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6744,
+        10.7677
+      ],
+      "id": "osm:node/4220779696",
+      "nom": "Tượng đài Công Nông Binh",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7393,
+        10.8295
+      ],
+      "id": "osm:node/4223398172",
+      "nom": "Khu Du Lịch Bình Qưới",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6249,
+        11.0489
+      ],
+      "id": "osm:node/4223828694",
+      "nom": "Dai Nam Zoo",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8798,
+        11.0776
+      ],
+      "id": "osm:node/4227593089",
+      "nom": "House Ta Chhet Yeay Leang Takeo",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.875,
+        13.332
+      ],
+      "id": "osm:node/4227598289",
+      "nom": "House Ta Som Ceremory Prayer",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.0468,
+        11.6063
+      ],
+      "id": "osm:node/4249921295",
+      "nom": "ទឹកជ្រោះតាប៉ន",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5794,
+        10.5077
+      ],
+      "id": "osm:node/4263690990",
+      "nom": "Coral (snorkel)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2085,
+        13.0906
+      ],
+      "id": "osm:node/4267024132",
+      "nom": "Ta Dumbong Statue - តាដំបងក្រញូង",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2078,
+        13.1192
+      ],
+      "id": "osm:node/4270950489",
+      "nom": "Crocodile Farm",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.0712,
+        13.2606
+      ],
+      "id": "osm:node/4280991096",
+      "nom": "Prey Lang",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.0767,
+        10.6776
+      ],
+      "id": "Q10802044",
+      "nom": "Núi Sam",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.8434,
+        11.4766
+      ],
+      "id": "osm:node/4309441992",
+      "nom": "Wat Indochina",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.5135,
+        11.0913
+      ],
+      "id": "osm:node/4314656617",
+      "nom": "Wildlife at Risk",
+      "tier": "C"
+    },
+    {
+      "cat": "site_archeo",
+      "coord": [
+        103.8633,
+        13.3638
+      ],
+      "id": "osm:node/4318464900",
+      "nom": "Miniature Replicas of Angkor",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.13,
+        10.6711
+      ],
+      "id": "osm:node/4336532590",
+      "nom": "River Rapids - Tubing",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6733,
+        10.6328
+      ],
+      "id": "osm:node/4339500392",
+      "nom": "Nhà Ngoại Riô",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7581,
+        11.0346
+      ],
+      "id": "osm:node/4340579090",
+      "nom": "An Tam Factory",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9861,
+        10.5994
+      ],
+      "id": "osm:node/4344121490",
+      "nom": "Năm Giếng",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9889,
+        10.6035
+      ],
+      "id": "osm:node/4344147191",
+      "nom": "Lên 5 ông",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8537,
+        13.3537
+      ],
+      "id": "osm:node/4349322489",
+      "nom": "Elephant Statue",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7297,
+        10.7491
+      ],
+      "id": "osm:node/4355457194",
+      "nom": "마누라집",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.0999,
+        14.0659
+      ],
+      "id": "osm:node/4361324098",
+      "nom": "Ta Phlang Temple Ruins",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.0944,
+        14.0707
+      ],
+      "id": "osm:node/4361334490",
+      "nom": "Prasat Ta Nem",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.1058,
+        14.0711
+      ],
+      "id": "osm:node/4391233490",
+      "nom": "Prasat Ta Em",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.0994,
+        14.0812
+      ],
+      "id": "osm:node/4391279492",
+      "nom": "Prasat Chinchem Trey",
+      "tier": "C"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        103.1258,
+        14.068
+      ],
+      "id": "osm:node/4391279789",
+      "nom": "Tuol Kàmnáp",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.546,
+        11.3894
+      ],
+      "id": "osm:node/4398735890",
+      "nom": "Da Huoai",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.8211,
+        10.6044
+      ],
+      "id": "osm:node/4417074190",
+      "nom": "đồng sen Tháp mười",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8315,
+        13.2941
+      ],
+      "id": "osm:node/4419134193",
+      "nom": "Lotus Farm;SAMATOA LOTUS TEXTILES",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3176,
+        11.9752
+      ],
+      "id": "osm:node/4428565096",
+      "nom": "Rasta View Point",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1723,
+        12.1746
+      ],
+      "id": "osm:node/4428740690",
+      "nom": "ទឹកធ្លាក់ច្រកល្អៀង",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.3943,
+        11.0139
+      ],
+      "id": "osm:node/4432134392",
+      "nom": "khu chế xuất Linh Trung 3",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8669,
+        13.4115
+      ],
+      "id": "osm:node/4436241272",
+      "nom": "ច្រកទ្វារខាងត្បូង",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8835,
+        13.4588
+      ],
+      "id": "osm:node/4446406400",
+      "nom": "Peah Khan View",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        103.8802,
+        13.3754
+      ],
+      "id": "osm:node/4452212813",
+      "nom": "MGC Asian Traditional Textiles Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.2944,
+        11.2604
+      ],
+      "id": "osm:node/4452375909",
+      "nom": "សួនច្បារ អ្នកលឿង",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7935,
+        10.7638
+      ],
+      "id": "osm:node/4452998291",
+      "nom": "Cảng cát lái",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8432,
+        10.6412
+      ],
+      "id": "osm:node/4467210190",
+      "nom": "ប្រាសាទភ្នំបាយ៉ង់",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.8585,
+        10.6285
+      ],
+      "id": "osm:node/4467215889",
+      "nom": "Chruos Phaok Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.5705,
+        10.8323
+      ],
+      "id": "osm:node/4472920894",
+      "nom": "Bia Liệt Sĩ",
+      "tier": "C"
+    },
+    {
+      "cat": "site_archeo",
+      "coord": [
+        103.8501,
+        13.4136
+      ],
+      "id": "osm:node/4474516289",
+      "nom": "Angkor Ballon",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.1858,
+        12.4602
+      ],
+      "id": "osm:node/4493451191",
+      "nom": "រង្វង់មូលគោព្រៃ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8599,
+        13.3617
+      ],
+      "id": "osm:node/4493451289",
+      "nom": "នាងនាគ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5069,
+        10.631
+      ],
+      "id": "osm:node/4523445939",
+      "nom": "វិមានឯករាជ្យ ក្រុងព្រះសីហនុ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.3426,
+        10.8167
+      ],
+      "id": "osm:node/4536056691",
+      "nom": "nghĩa trang thị xã hồng ngư",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.3522,
+        10.8139
+      ],
+      "id": "osm:node/4536085190",
+      "nom": "nghĩa trang tưởng niệm",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.1812,
+        10.8977
+      ],
+      "id": "osm:node/4547564790",
+      "nom": "Út xìtrum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9073,
+        11.7199
+      ],
+      "id": "osm:node/4557947489",
+      "nom": "ส่วนที่แคบที่สุดในไทย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9251,
+        11.5679
+      ],
+      "id": "osm:node/4574521177",
+      "nom": "អតីតរោងភាពយន្តលុច្ស",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9201,
+        11.5679
+      ],
+      "id": "osm:node/4574521185",
+      "nom": "អតីតរោងភាពយន្តសូរីយា",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9203,
+        11.5589
+      ],
+      "id": "osm:node/4574522296",
+      "nom": "អតីតរោងភាពយន្តវិមានទិព្",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9214,
+        11.5444
+      ],
+      "id": "osm:node/4574522299",
+      "nom": "អតីតរោងភាពយន្ត បូក គោ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9163,
+        11.5554
+      ],
+      "id": "osm:node/4574522303",
+      "nom": "អតីតរោងភាពយន្តគិរីរម្យ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2718,
+        10.6639
+      ],
+      "id": "osm:node/4576659694",
+      "nom": "High Point Zip Line",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9453,
+        14.4854
+      ],
+      "id": "osm:node/4594811991",
+      "nom": "ปราสาทปลายบัด 2",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9573,
+        14.4836
+      ],
+      "id": "osm:node/4594811998",
+      "nom": "ปราสาทปลายบัด 1",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9765,
+        14.5011
+      ],
+      "id": "osm:node/4594812056",
+      "nom": "กุฏิฤาษีบ้านโคกเมือง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.3033,
+        10.4956
+      ],
+      "id": "osm:node/4597686502",
+      "nom": "Kep butterfly garden",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.3432,
+        10.8152
+      ],
+      "id": "osm:node/4598040190",
+      "nom": "Photocopy cảnh hào 2",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6784,
+        10.9746
+      ],
+      "id": "osm:node/4601176590",
+      "nom": "BĐS Đại Phú Tín",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.1006,
+        10.6746
+      ],
+      "id": "osm:node/4601922321",
+      "nom": "Tada Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.0596,
+        11.6368
+      ],
+      "id": "osm:node/4615911189",
+      "nom": "ទឹកធ្លាក់តាយ៉ុង",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5584,
+        11.6297
+      ],
+      "id": "osm:node/4633790191",
+      "nom": "Khao Rearub",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2978,
+        10.5006
+      ],
+      "id": "osm:node/4646432089",
+      "nom": "Kampot Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8447,
+        10.641
+      ],
+      "id": "osm:node/4646437091",
+      "nom": "Bayong Stair point",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.5052,
+        10.8168
+      ],
+      "id": "osm:node/4657198090",
+      "nom": "Tượng đài Chiến thắng Giồng Thị Đam",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.1276,
+        12.3782
+      ],
+      "id": "osm:node/4666927324",
+      "nom": "លែងអោង",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.1639,
+        12.3851
+      ],
+      "id": "osm:node/4666967660",
+      "nom": "លែងរានាក់",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.1346,
+        12.3872
+      ],
+      "id": "osm:node/4667152801",
+      "nom": "លែងរីត",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.5018,
+        10.9137
+      ],
+      "id": "osm:node/4682865651",
+      "nom": "Romleach Lake",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9868,
+        10.9641
+      ],
+      "id": "osm:node/4683903892",
+      "nom": "បា្រសាទអាស្រមមហាឫស្សី",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.667,
+        14.438
+      ],
+      "id": "osm:node/4686263800",
+      "nom": "POPER.DRAWING & DESIGN",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.6906,
+        12.2359
+      ],
+      "id": "osm:node/4692025390",
+      "nom": "ទួលអំពិល-កំពង់ឆ្នាំង",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.4643,
+        11.1436
+      ],
+      "id": "osm:node/4695553190",
+      "nom": "Video show place",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.2222,
+        10.5569
+      ],
+      "id": "Q7068799",
+      "nom": "Nui dat",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.0042,
+        10.5952
+      ],
+      "id": "osm:node/4712745589",
+      "nom": "Nghĩa trang Liệt sỹ Dốc Bà Đắc",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6833,
+        10.7715
+      ],
+      "id": "osm:node/4720321393",
+      "nom": "គុយទាវ Hong Phat",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.4078,
+        12.0176
+      ],
+      "id": "osm:node/4723490789",
+      "nom": "ឆឹងកក ភូមិអេកូ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.7653,
+        11.4639
+      ],
+      "id": "osm:node/4724359290",
+      "nom": "រមណីយដ្ឋានស្ទឹងធម្មជាតិដូនកុក",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.1006,
+        13.0234
+      ],
+      "id": "osm:node/4728782828",
+      "nom": "Wat Phnom Sampov",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0486,
+        11.3345
+      ],
+      "id": "osm:node/4745409394",
+      "nom": "Angkorian Statue",
+      "tier": "C"
+    },
+    {
+      "cat": "site_archeo",
+      "coord": [
+        104.0407,
+        11.3352
+      ],
+      "id": "osm:node/4745409395",
+      "nom": "King's Ruined Residence",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.0783,
+        11.3106
+      ],
+      "id": "osm:node/4745718944",
+      "nom": "Ou Traw Sek Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6553,
+        10.844
+      ],
+      "id": "osm:node/4746301227",
+      "nom": "Cà Phê Điêu Thuyền",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.7622,
+        10.634
+      ],
+      "id": "osm:node/4757875273",
+      "nom": "ទឹកធ្លាក់ព្រៃនប់",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.3912,
+        10.8978
+      ],
+      "id": "osm:node/4758804844",
+      "nom": "Khu A Hậu nghĩa",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.4014,
+        10.8759
+      ],
+      "id": "osm:node/4758804846",
+      "nom": "Hòa Khánh Đông",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.3998,
+        10.8758
+      ],
+      "id": "osm:node/4758804847",
+      "nom": "Hòa Khánh Tây",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.2255,
+        10.4058
+      ],
+      "id": "osm:node/4758804853",
+      "nom": "Ấp Tây Xã Nhị Bình Huyện Châu Thành",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.4168,
+        10.8487
+      ],
+      "id": "osm:node/4758805131",
+      "nom": "Hòa Khánh Nam",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.1538,
+        10.4045
+      ],
+      "id": "osm:node/4758805141",
+      "nom": "Phường Nhị Mỹ Cai Lậy",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.4052,
+        10.5457
+      ],
+      "id": "osm:node/4759000554",
+      "nom": "THÀNH PHỐ TÂN AN",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.0458,
+        10.6086
+      ],
+      "id": "osm:node/4763674621",
+      "nom": "ĐƯỜNG CẤM",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.7988,
+        11.3039
+      ],
+      "id": "osm:node/4765588496",
+      "nom": "ប្រាសាទ​ភ្នំថ្មដុះ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2986,
+        10.4855
+      ],
+      "id": "osm:node/4772640619",
+      "nom": "Sunset Rock",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.7969,
+        11.0823
+      ],
+      "id": "osm:node/4791760033",
+      "nom": "រង្វង់​មូល​បេនឡាន​ ផ្សារ​វាលយន្ត",
+      "tier": "C"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        104.766,
+        10.9461
+      ],
+      "id": "osm:node/4807038813",
+      "nom": "Genocide Memorial",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.4995,
+        10.6339
+      ],
+      "id": "osm:node/4807539834",
+      "nom": "Waterbuffalo Statue",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6271,
+        10.7066
+      ],
+      "id": "osm:node/4813087459",
+      "nom": "Đài Tưởng Niệm Liệt Sĩ Quận 8",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8321,
+        13.3618
+      ],
+      "id": "osm:node/4816591324",
+      "nom": "ArtBox",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8609,
+        13.2876
+      ],
+      "id": "osm:node/4826173724",
+      "nom": "Pearaing Biodiversity Conservation Center",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7978,
+        10.8798
+      ],
+      "id": "osm:node/4828147520",
+      "nom": "Dốc Shakespeare",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.856,
+        11.5844
+      ],
+      "id": "osm:node/4833854122",
+      "nom": "សួន​ចំការ​ព្រីង",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.5073,
+        11.3083
+      ],
+      "id": "osm:node/4843739738",
+      "nom": "nha 38",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.5778,
+        10.8136
+      ],
+      "id": "osm:node/4865522503",
+      "nom": "Bia Liệt Sĩ Xã Vĩnh Lộc A",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5716,
+        11.6598
+      ],
+      "id": "osm:node/4867680921",
+      "nom": "Makayuk",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0606,
+        14.3433
+      ],
+      "id": "osm:node/4882967406",
+      "nom": "Pol Pot Sentencing Site",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0859,
+        14.3451
+      ],
+      "id": "osm:node/4882967408",
+      "nom": "Ta Mok Day House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0698,
+        14.3374
+      ],
+      "id": "osm:node/4882967409",
+      "nom": "Red Khmer Statue",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0658,
+        14.2722
+      ],
+      "id": "osm:node/4882970029",
+      "nom": "Pol Pot Secret House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0784,
+        14.2677
+      ],
+      "id": "osm:node/4887949153",
+      "nom": "Ta Mok Warehouse",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0798,
+        14.3083
+      ],
+      "id": "osm:node/4887949154",
+      "nom": "Son Sen Crematation Site",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9735,
+        14.3505
+      ],
+      "id": "osm:node/4887949333",
+      "nom": "Ta Mok Pass 808 Guardhouse",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.058,
+        14.3417
+      ],
+      "id": "osm:node/4887949334",
+      "nom": "Ta Mok Choam Pass Common House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0859,
+        14.3463
+      ],
+      "id": "osm:node/4887949335",
+      "nom": "Ta Mok Middle House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0835,
+        14.3458
+      ],
+      "id": "osm:node/4887949336",
+      "nom": "Nuon Cheas House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0835,
+        14.3445
+      ],
+      "id": "osm:node/4887949337",
+      "nom": "Son Sen House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0913,
+        14.3502
+      ],
+      "id": "osm:node/4887949356",
+      "nom": "Political School",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0978,
+        14.3512
+      ],
+      "id": "osm:node/4887949357",
+      "nom": "Son Sen relatives killing site",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1007,
+        14.3516
+      ],
+      "id": "osm:node/4887949358",
+      "nom": "Old Guardhouse",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1029,
+        14.3561
+      ],
+      "id": "osm:node/4887949359",
+      "nom": "New Radio Guardhouse",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1194,
+        14.3709
+      ],
+      "id": "osm:node/4887949360",
+      "nom": "Kbal Tonsaong Guardhouse",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1194,
+        14.3681
+      ],
+      "id": "osm:node/4887949361",
+      "nom": "Second Guardhouse",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1191,
+        14.3669
+      ],
+      "id": "osm:node/4887949368",
+      "nom": "Ta Mok pigbarn",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1198,
+        14.3592
+      ],
+      "id": "osm:node/4887949369",
+      "nom": "In Sopheap House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1197,
+        14.3594
+      ],
+      "id": "osm:node/4887949370",
+      "nom": "Kao Bunheng House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1198,
+        14.3589
+      ],
+      "id": "osm:node/4887949371",
+      "nom": "Mak Ben House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1194,
+        14.3585
+      ],
+      "id": "osm:node/4887949372",
+      "nom": "Thiounn Thioeun House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.12,
+        14.3558
+      ],
+      "id": "osm:node/4887949373",
+      "nom": "Kieu Samphan House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1198,
+        14.3553
+      ],
+      "id": "osm:node/4887993087",
+      "nom": "Kieu Samphan second Office",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1212,
+        14.3538
+      ],
+      "id": "osm:node/4887993089",
+      "nom": "Pol Pots Mountain Hideout",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1212,
+        14.3544
+      ],
+      "id": "osm:node/4887993090",
+      "nom": "Khieu Samphan Office",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1217,
+        14.3546
+      ],
+      "id": "osm:node/4887993091",
+      "nom": "Kbal Tonsaong Communications Center",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1221,
+        14.3548
+      ],
+      "id": "osm:node/4887993092",
+      "nom": "Chan Youran's House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1214,
+        14.3623
+      ],
+      "id": "osm:node/4887993093",
+      "nom": "Kbal Tonsaong School",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1186,
+        14.3539
+      ],
+      "id": "osm:node/4887993094",
+      "nom": "Old house",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1392,
+        12.9499
+      ],
+      "id": "osm:node/4911805522",
+      "nom": "Preh Tuk Cave",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3658,
+        12.2232
+      ],
+      "id": "osm:node/4928852421",
+      "nom": "Каучуковая плантация",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5091,
+        10.6378
+      ],
+      "id": "osm:node/4934959651",
+      "nom": "Antonov 24B Plane",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.7827,
+        10.9885
+      ],
+      "id": "osm:node/4959706958",
+      "nom": "វិមានឯករាជ្យខេត្តតាកែវ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6433,
+        10.981
+      ],
+      "id": "osm:node/4960234435",
+      "nom": "Cầu Phú Cường",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7511,
+        10.8759
+      ],
+      "id": "osm:node/4960234436",
+      "nom": "Cầu vượt Sóng Thần",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.2375,
+        10.5735
+      ],
+      "id": "osm:node/4978569221",
+      "nom": "tba trường tbt",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.5829,
+        12.2415
+      ],
+      "id": "osm:node/4982789530",
+      "nom": "Water Tower",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2423,
+        11.9655
+      ],
+      "id": "osm:node/4983089121",
+      "nom": "ទឹកជ្រោះជ្រីវ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9561,
+        10.6141
+      ],
+      "id": "osm:node/4985808896",
+      "nom": "Prek Thnout Rapids",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9738,
+        13.5836
+      ],
+      "id": "osm:node/4986363001",
+      "nom": "Shapely Women Statue",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0322,
+        13.6103
+      ],
+      "id": "osm:node/5027888131",
+      "nom": "Phnom Kulen entrance",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9197,
+        11.5491
+      ],
+      "id": "osm:node/5031436422",
+      "nom": "Coloso KTV",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1947,
+        13.0419
+      ],
+      "id": "osm:node/5033511522",
+      "nom": "សួនបន្លែបៃតង",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2006,
+        13.1054
+      ],
+      "id": "osm:node/5036806730",
+      "nom": "ព្រះគណេស",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.3454,
+        11.4589
+      ],
+      "id": "osm:node/5043949621",
+      "nom": "Bàu Sấu Nam Cát Tiên",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.4712,
+        10.5799
+      ],
+      "id": "osm:node/5047121248",
+      "nom": "Water Pond Cave",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6252,
+        11.1005
+      ],
+      "id": "osm:node/5059962424",
+      "nom": "nha may tin hoa sen . ben cát binh duong",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.626,
+        11.0971
+      ],
+      "id": "osm:node/5059984021",
+      "nom": "yamaha town thủy tuyen phát",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.3453,
+        11.4591
+      ],
+      "id": "osm:node/5072875722",
+      "nom": "Bàu Sấu",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8563,
+        13.3529
+      ],
+      "id": "osm:node/5103774917",
+      "nom": "Vishnu Roundabout",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.386,
+        10.6728
+      ],
+      "id": "osm:node/5104295621",
+      "nom": "cổng đá cổ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8793,
+        13.3761
+      ],
+      "id": "osm:node/5105402650",
+      "nom": "Apsara Roundabout",
+      "tier": "C"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        103.8591,
+        13.3754
+      ],
+      "id": "osm:node/5126474304",
+      "nom": "Memorial for fallen soldiers",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9487,
+        13.6701
+      ],
+      "id": "osm:node/5134409622",
+      "nom": "ទឹកធ្លាក់តាម៉ា",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.3826,
+        13.7194
+      ],
+      "id": "osm:node/5137444821",
+      "nom": "ចម្ការម្រេចអូរយ៉ាដាវ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6735,
+        10.8152
+      ],
+      "id": "osm:node/5137981655",
+      "nom": "Disco Travel - Du lịch Quốc Tế Khám Phá",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.0102,
+        11.4638
+      ],
+      "id": "osm:node/5140991321",
+      "nom": "Tháp Chót Mạt",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8599,
+        11.5795
+      ],
+      "id": "osm:node/5167991824",
+      "nom": "ផ្ទះទេព រមា",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.905,
+        11.2399
+      ],
+      "id": "osm:node/5195467726",
+      "nom": "ផ្ទះតាហួត",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7027,
+        10.7859
+      ],
+      "id": "osm:node/5211390921",
+      "nom": "Hiền tài là nguyên khí quốc gia",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.9288,
+        11.7717
+      ],
+      "id": "osm:node/5265770722",
+      "nom": "រូបចំលាក់ស្តេចកន",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.3933,
+        10.5981
+      ],
+      "id": "osm:node/5302995921",
+      "nom": "Cống Rạch Đào",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        107.1803,
+        12.3847
+      ],
+      "id": "osm:node/5303174521",
+      "nom": "Romanea Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6994,
+        10.7767
+      ],
+      "id": "osm:node/5309941724",
+      "nom": "Tượng đài Trần Văn Ơn",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1383,
+        12.9543
+      ],
+      "id": "osm:node/5318753022",
+      "nom": "Banan Bamboo Train Station",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9666,
+        13.5991
+      ],
+      "id": "osm:node/5336423321",
+      "nom": "មជ្ឍមណ្ឌល ត្រួតពិនិត្យសំបុត្រ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1144,
+        11.3811
+      ],
+      "id": "osm:node/5348532177",
+      "nom": "Chambok eco tourism",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6954,
+        11.1301
+      ],
+      "id": "osm:node/5355918921",
+      "nom": "Công Ty CJ FRESHWAY VIỆT NAM",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.0966,
+        13.0264
+      ],
+      "id": "osm:node/5367327121",
+      "nom": "No Name",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6938,
+        10.7747
+      ],
+      "id": "osm:node/5378089323",
+      "nom": "Sculpture Garden",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6435,
+        10.8008
+      ],
+      "id": "osm:node/5382283921",
+      "nom": "Tanaka Tei",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7097,
+        10.7717
+      ],
+      "id": "osm:node/5388462723",
+      "nom": "Công viên bờ sông Sài Gòn",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.8515,
+        10.8115
+      ],
+      "id": "osm:node/5397202421",
+      "nom": "アオザイ博物館入口",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        105.0455,
+        12.8759
+      ],
+      "id": "osm:node/5398256089",
+      "nom": "Old Temple",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.119,
+        12.9587
+      ],
+      "id": "osm:node/5411774721",
+      "nom": "Banan Bamboo Train",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8142,
+        13.389
+      ],
+      "id": "osm:node/5413926632",
+      "nom": "រង្វង់មូល ជ័យវរ្ម័នទី ៧",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.0636,
+        10.5434
+      ],
+      "id": "osm:node/5419821922",
+      "nom": "quán tiến hải sản",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.4617,
+        10.9008
+      ],
+      "id": "osm:node/5420576423",
+      "nom": "Công viên thập cẩm effen",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.3453,
+        10.7147
+      ],
+      "id": "osm:node/5424213524",
+      "nom": "Hội lạp miếu",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.0487,
+        10.509
+      ],
+      "id": "osm:node/5424237224",
+      "nom": "Kênh Xa-tuyt",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6543,
+        10.7458
+      ],
+      "id": "osm:node/5433188023",
+      "nom": "Cầu Đi Bộ Số 7",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.454,
+        10.4213
+      ],
+      "id": "osm:node/5435536324",
+      "nom": "Di tích chùa xà xía",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.2655,
+        10.553
+      ],
+      "id": "Q6673286",
+      "nom": "Long Tan Cross",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.3202,
+        10.5035
+      ],
+      "id": "osm:node/5470940722",
+      "nom": "Patio Pepper Plantation in Kep",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.498,
+        12.2466
+      ],
+      "id": "osm:node/5476982422",
+      "nom": "Cautchu production forest",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7669,
+        11.4292
+      ],
+      "id": "osm:node/5477035322",
+      "nom": "Trại giam An Phước",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.3395,
+        13.1264
+      ],
+      "id": "osm:node/5477035526",
+      "nom": "Spean Prabtus",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.7362,
+        10.937
+      ],
+      "id": "osm:node/5482780021",
+      "nom": "UN PRING",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.2484,
+        10.6548
+      ],
+      "id": "osm:node/5482783810",
+      "nom": "Tượng đài Chiến thắng Bình Giã",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.5562,
+        11.6465
+      ],
+      "id": "osm:node/5485733914",
+      "nom": "Khlong Chao Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.5468,
+        13.7848
+      ],
+      "id": "osm:node/5499052288",
+      "nom": "Prasat Andong",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2292,
+        13.4749
+      ],
+      "id": "osm:node/5499222072",
+      "nom": "Змеи-наги",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.5545,
+        12.7067
+      ],
+      "id": "osm:node/5505993221",
+      "nom": "វត្តត្រពាំងផ្តៅ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.321,
+        11.0736
+      ],
+      "id": "osm:node/5508749388",
+      "nom": "រមណីយដ្ឋានអន្លង់ភ្ញៀវ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.2413,
+        10.7169
+      ],
+      "id": "osm:node/5516432963",
+      "nom": "Đài Tưởng niệm Liệt sĩ Trung đoàn 4",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4601,
+        11.8354
+      ],
+      "id": "osm:node/5520573430",
+      "nom": "private island with entry fee. 200THB",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9231,
+        11.5756
+      ],
+      "id": "osm:node/5537609996",
+      "nom": "The Giant Clock of Phnom Penh",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.1671,
+        10.4975
+      ],
+      "id": "osm:node/5537927817",
+      "nom": "Đài Chiến thắng 27/4/1975",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4943,
+        12.2502
+      ],
+      "id": "Q16004197",
+      "nom": "วัดบุปผาราม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4784,
+        12.201
+      ],
+      "id": "osm:node/5551958525",
+      "nom": "วัดไทรทอง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5581,
+        12.1817
+      ],
+      "id": "osm:node/5553714123",
+      "nom": "ชุมชนบ้านท่าระแนะ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4623,
+        12.1913
+      ],
+      "id": "osm:node/5554204421",
+      "nom": "ศาลเจ้าพ่อน้ำเชี่ยว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.6202,
+        13.7091
+      ],
+      "id": "osm:node/5560776476",
+      "nom": "ប្រាសាទពងទឹក",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.443,
+        12.0614
+      ],
+      "id": "osm:node/5561465200",
+      "nom": "ស្តូបអនុស្សាវរីយ៍​ ២​ ធ្នូ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9563,
+        10.6141
+      ],
+      "id": "osm:node/5563961878",
+      "nom": "ទឹកធ្លាក់អន្លង់ធំ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0789,
+        10.5723
+      ],
+      "id": "osm:node/5564377472",
+      "nom": "រមណីយដ្ឋានទឹកជ្រោះរំដួល",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.1295,
+        11.3039
+      ],
+      "id": "osm:node/5575773758",
+      "nom": "Cửa Chánh Môn",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.5145,
+        13.5876
+      ],
+      "id": "osm:node/5583243467",
+      "nom": "ប្រាសាទតាក់ណាំង",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3699,
+        11.9961
+      ],
+      "id": "osm:node/5587770831",
+      "nom": "Fishermen village",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8423,
+        13.7182
+      ],
+      "id": "osm:node/5590107307",
+      "nom": "ភ្នំពើងតានាន់",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5115,
+        11.8263
+      ],
+      "id": "osm:node/5592417121",
+      "nom": "Emptiness",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.0316,
+        10.6707
+      ],
+      "id": "osm:node/5595862925",
+      "nom": "Tượng đài Chiến Thắng",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.5978,
+        12.2526
+      ],
+      "id": "osm:node/5598946267",
+      "nom": "Khmer Rouge Prison Cave",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.1483,
+        12.3967
+      ],
+      "id": "osm:node/5610133582",
+      "nom": "លែងត្រោក",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.3985,
+        11.1354
+      ],
+      "id": "osm:node/5630098621",
+      "nom": "វត្តគិរីកម្ពុជា",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1677,
+        10.6408
+      ],
+      "id": "osm:node/5640396821",
+      "nom": "ផ្កាភ្លើង",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.1502,
+        10.513
+      ],
+      "id": "osm:node/5666383122",
+      "nom": "Hồ Đá Xanh",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1733,
+        13.1058
+      ],
+      "id": "osm:node/5666989267",
+      "nom": "រង្វង់​មូល​យាយទេព",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.3461,
+        11.4129
+      ],
+      "id": "osm:node/5717946399",
+      "nom": "កែងស្នេហ៍ (រង្វង់មួល)",
+      "tier": "C"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        104.9389,
+        11.5562
+      ],
+      "id": "osm:node/5790530348",
+      "nom": "Memorial Stupa of Diamond Bridge stampede",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.4623,
+        11.1399
+      ],
+      "id": "osm:node/5922616130",
+      "nom": "Liberation village",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.4634,
+        11.1442
+      ],
+      "id": "osm:node/5922616522",
+      "nom": "B52 crater",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.4634,
+        11.1441
+      ],
+      "id": "osm:node/5922616523",
+      "nom": "Bamboo trap",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.4643,
+        11.1428
+      ],
+      "id": "osm:node/5922616526",
+      "nom": "Soldiers",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.464,
+        11.1431
+      ],
+      "id": "osm:node/5922616527",
+      "nom": "Ammunition and soldiers",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.4625,
+        11.1424
+      ],
+      "id": "osm:node/5922616531",
+      "nom": "US vehicles graveyard",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.4629,
+        11.143
+      ],
+      "id": "osm:node/5922616532",
+      "nom": "Guns gallery",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.4628,
+        11.1433
+      ],
+      "id": "osm:node/5922616533",
+      "nom": "Ammunition gallery",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8232,
+        11.235
+      ],
+      "id": "osm:node/5926341485",
+      "nom": "ស្ទឹងពង្រូល",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1766,
+        13.0658
+      ],
+      "id": "osm:node/5970509490",
+      "nom": "បឹង​ត្រជាក់​",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.6804,
+        13.2231
+      ],
+      "id": "osm:node/6014500585",
+      "nom": "ព្រែកទាល់ ឃុំកោះជីវាំង ស្រុកឯកភ្នំ ខេត្តបាត់ដំបង",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8749,
+        13.6989
+      ],
+      "id": "osm:node/6021172807",
+      "nom": "Tangyou",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.3506,
+        12.0085
+      ],
+      "id": "osm:node/6041412285",
+      "nom": "Khiri Phet Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        106.7059,
+        10.7901
+      ],
+      "id": "osm:node/6045632728",
+      "nom": "Động vật bò sát",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7078,
+        10.7881
+      ],
+      "id": "osm:node/6045633938",
+      "nom": "Hươu cao cổ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7085,
+        10.7863
+      ],
+      "id": "osm:node/6045633961",
+      "nom": "Cá sấu",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.5772,
+        10.8136
+      ],
+      "id": "osm:node/6081094286",
+      "nom": "ផ្ទះបងអូក",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3188,
+        11.9633
+      ],
+      "id": "osm:node/6081544888",
+      "nom": "Prince chumpon veterans Shrine",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8575,
+        13.4438
+      ],
+      "id": "osm:node/6139804022",
+      "nom": "បាពួន​បាន​ដំឡើង​ផ្លូវ​ចូល",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1798,
+        13.0761
+      ],
+      "id": "osm:node/6142256687",
+      "nom": "រង្វង់​មូល​នាងរំសាយសក់",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.1492,
+        12.586
+      ],
+      "id": "osm:node/6151138285",
+      "nom": "ទំនប់៦មករា",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.3718,
+        13.8872
+      ],
+      "id": "osm:node/6164919485",
+      "nom": "ត្រពាំងព្រីង",
+      "tier": "C"
+    },
+    {
+      "cat": "site_archeo",
+      "coord": [
+        103.8651,
+        13.371
+      ],
+      "id": "osm:node/6165208085",
+      "nom": "Sacred Dancers of Angkor",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.8895,
+        11.593
+      ],
+      "id": "osm:node/6167984496",
+      "nom": "Chiến thắng Thuận Phú",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.227,
+        10.8319
+      ],
+      "id": "osm:node/6170864944",
+      "nom": "Đài Tưởng niệm Đoàn 125",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.1114,
+        11.3368
+      ],
+      "id": "osm:node/6221020242",
+      "nom": "Đài Liệt sĩ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0597,
+        11.3408
+      ],
+      "id": "osm:node/6232167286",
+      "nom": "Naga sculpture",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.1313,
+        11.3039
+      ],
+      "id": "osm:node/6237731397",
+      "nom": "Cửu Trùng Thiên",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.1775,
+        11.3637
+      ],
+      "id": "osm:node/6239153123",
+      "nom": "Tượng đài Dũng sĩ Núi Bà Đen",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2257,
+        13.0849
+      ],
+      "id": "osm:node/6246746685",
+      "nom": "រង្វង់​មូល​ព្រាប​ស",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.0887,
+        13.2661
+      ],
+      "id": "osm:node/6253219985",
+      "nom": "រង្វង់​មូល​ថ្មគោល",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.8955,
+        12.8344
+      ],
+      "id": "osm:node/6253220085",
+      "nom": "រង្វង់មូល​ភ្ជាវ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.6143,
+        12.846
+      ],
+      "id": "osm:node/6253220086",
+      "nom": "រង្វង់មូល​ត្បូង​ប៉ៃលិន​",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1401,
+        12.8621
+      ],
+      "id": "osm:node/6259071385",
+      "nom": "មន្តស្នេហ៍កោះ1000",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.391,
+        13.2226
+      ],
+      "id": "osm:node/6277708785",
+      "nom": "រង្វង់​មូល​",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7875,
+        12.2144
+      ],
+      "id": "osm:node/6279980786",
+      "nom": "រមណីយដ្ឋានទឹកធ្លាក់ថ្មដាតូច",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.6586,
+        10.9977
+      ],
+      "id": "osm:node/6283836085",
+      "nom": "ឆ្នេរនេសាទ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2409,
+        13.5762
+      ],
+      "id": "osm:node/6304684774",
+      "nom": "ពើងគំនូរ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1813,
+        10.6095
+      ],
+      "id": "osm:node/6308020224",
+      "nom": "Epic Arts Dance, Old Cinema",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8948,
+        13.466
+      ],
+      "id": "osm:node/6308020470",
+      "nom": "ទិដ្ឋភាពថ្ងៃលិច",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6673,
+        10.7564
+      ],
+      "id": "osm:node/6315671636",
+      "nom": "Tượng Đài Tượng Niệm - Công Viên Văn Lang",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5627,
+        11.6837
+      ],
+      "id": "osm:node/6332671886",
+      "nom": "ម្រិចកង្កែប",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.6594,
+        12.2754
+      ],
+      "id": "osm:node/6338896880",
+      "nom": "រង្វង់មូលទូក",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.8898,
+        10.4048
+      ],
+      "id": "osm:node/6344633485",
+      "nom": "Affeninsel",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.5467,
+        11.5093
+      ],
+      "id": "osm:node/6344636608",
+      "nom": "Thác Đạ K'La",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.89,
+        12.7087
+      ],
+      "id": "osm:node/6349199189",
+      "nom": "Damrey Joan Khla",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.858,
+        13.3567
+      ],
+      "id": "osm:node/6349202235",
+      "nom": "Breastfeeding Woman",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6736,
+        10.8557
+      ],
+      "id": "osm:node/6361818785",
+      "nom": "Đài Tưởng Niệm Liệt Sỹ Ấp Doi",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1297,
+        11.7433
+      ],
+      "id": "osm:node/6371804994",
+      "nom": "ឱរ៉ាល់រីសត-កំពង់ស្ពឺ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.125,
+        11.7475
+      ],
+      "id": "osm:node/6371821286",
+      "nom": "ច្រកចូលដីលក់ដំបងវិញ ឱរ៉ាល់",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.541,
+        12.8555
+      ],
+      "id": "osm:node/6406744585",
+      "nom": "រមណីយដ្ឋាន​ ចម្ការខ្នុរ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5501,
+        12.8335
+      ],
+      "id": "osm:node/6406774785",
+      "nom": "ទឹកធ្លាក់​ បរហ៊ុយ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.2479,
+        11.419
+      ],
+      "id": "osm:node/6408261686",
+      "nom": "ផ្ទះបងផល្លា",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.8012,
+        10.5567
+      ],
+      "id": "osm:node/6411577733",
+      "nom": "Khu Di Tích Lịch Sử Gò Chùa",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5746,
+        12.8094
+      ],
+      "id": "osm:node/6415511085",
+      "nom": "ទឹកធ្លាក់​ក្បាលដំរី",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0387,
+        13.4475
+      ],
+      "id": "osm:node/6417975786",
+      "nom": "រមណីយដ្ឋានត្រាវកុដ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.472,
+        12.1243
+      ],
+      "id": "osm:node/6427475785",
+      "nom": "អូរព្រែកសំបួរ",
+      "tier": "C"
+    },
+    {
+      "cat": "ville",
+      "coord": [
+        106.1613,
+        11.5542
+      ],
+      "id": "osm:node/6430972695",
+      "nom": "Chiến thắng Junction City",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.5214,
+        11.8042
+      ],
+      "id": "osm:node/6440119286",
+      "nom": "ទំនប់ខ្ដុល",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        104.8853,
+        11.6777
+      ],
+      "id": "osm:node/6440325381",
+      "nom": "Military Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.781,
+        11.7017
+      ],
+      "id": "osm:node/6476802385",
+      "nom": "ខ្នងក្រពេី",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5025,
+        11.8287
+      ],
+      "id": "osm:node/6479959886",
+      "nom": "Pier at Cinnamon Art Resort and Spa",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9254,
+        11.5744
+      ],
+      "id": "osm:node/6709334354",
+      "nom": "Sosoro",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.8108,
+        10.8395
+      ],
+      "id": "osm:node/6788701449",
+      "nom": "vòng xoay",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.2757,
+        11.1598
+      ],
+      "id": "osm:node/6816764807",
+      "nom": "Tượng Ðài Chiến Thắng La Ngà",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.2144,
+        10.5851
+      ],
+      "id": "osm:node/6830750948",
+      "nom": "Tượng Đức Mẹ La Vang",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.1996,
+        10.5891
+      ],
+      "id": "osm:node/6830751275",
+      "nom": "Đức Mẹ Mân Côi",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.27,
+        10.6441
+      ],
+      "id": "osm:node/6833787171",
+      "nom": "Tượng Mẹ Maria",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.2698,
+        10.6427
+      ],
+      "id": "osm:node/6833787172",
+      "nom": "Tượng Chúa Kitô",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.3716,
+        10.6487
+      ],
+      "id": "osm:node/6847562485",
+      "nom": "Hồ Chứa nước Sông Ray",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.2704,
+        10.4897
+      ],
+      "id": "osm:node/6860391193",
+      "nom": "Liệt sĩ Võ Thị Sáu",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2841,
+        12.0502
+      ],
+      "id": "osm:node/6881211094",
+      "nom": "ទឹកធ្លាក់ថ្មក្រាល",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8889,
+        12.7114
+      ],
+      "id": "osm:node/6894428260",
+      "nom": "Independence Monumet",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7963,
+        10.9042
+      ],
+      "id": "osm:node/6895260942",
+      "nom": "Phú hồng thịnh",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8565,
+        13.4144
+      ],
+      "id": "osm:node/6901036485",
+      "nom": "Sunrise viewing spot",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.699,
+        10.7763
+      ],
+      "id": "osm:node/6909743958",
+      "nom": "Tượng Quách Thị Trang",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.3697,
+        10.4741
+      ],
+      "id": "osm:node/6920066786",
+      "nom": "Di tích Bến Lộc An",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.9284,
+        13.9697
+      ],
+      "id": "osm:node/6947727785",
+      "nom": "Sunset View",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.1447,
+        10.4117
+      ],
+      "id": "osm:node/6959954948",
+      "nom": "Đài Đức Mẹ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.0702,
+        10.4494
+      ],
+      "id": "osm:node/6961186104",
+      "nom": "Di chỉ Giồng Lớn",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.1098,
+        10.5423
+      ],
+      "id": "osm:node/6969093895",
+      "nom": "Đức Mẹ Giáo họ Vinh Sơn",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1289,
+        13.1463
+      ],
+      "id": "osm:node/6971069896",
+      "nom": "Floating Village Boat Tours",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.3005,
+        10.4762
+      ],
+      "id": "osm:node/6982753985",
+      "nom": "Good place for sunset",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.058,
+        10.6028
+      ],
+      "id": "osm:node/6984174632",
+      "nom": "Phật A di đà",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.0556,
+        10.6016
+      ],
+      "id": "osm:node/6984174670",
+      "nom": "Tượng Quán thế âm Bồ tát",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6433,
+        10.6266
+      ],
+      "id": "osm:node/7003719189",
+      "nom": "đất c Phương",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.9715,
+        10.4144
+      ],
+      "id": "osm:node/7046704852",
+      "nom": "Tượng Đức Mẹ Maria",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.9651,
+        13.344
+      ],
+      "id": "Q78010908",
+      "nom": "Prasat Kandal Doeum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.4843,
+        10.9034
+      ],
+      "id": "osm:node/7081523185",
+      "nom": "Địa điểm",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1889,
+        13.0873
+      ],
+      "id": "osm:node/7092829521",
+      "nom": "Brick kilns",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3944,
+        11.7844
+      ],
+      "id": "osm:node/7097921854",
+      "nom": "Koh Laun - Scuba Diving",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.685,
+        14.3991
+      ],
+      "id": "osm:node/7113078277",
+      "nom": "สถูปคู่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3141,
+        12.0658
+      ],
+      "id": "Q34846668",
+      "nom": "น้ำตกคลองพลู",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4129,
+        11.904
+      ],
+      "id": "osm:node/7132586486",
+      "nom": "Good snorkeling",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8735,
+        13.772
+      ],
+      "id": "osm:node/7145368585",
+      "nom": "ទឹកធ្លាក់ ចង្រ្កានរយ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.4795,
+        10.9049
+      ],
+      "id": "osm:node/7152911385",
+      "nom": "Xe 2",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.0766,
+        13.0228
+      ],
+      "id": "osm:node/7178373488",
+      "nom": "វត្តអណ្តើក",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9629,
+        12.528
+      ],
+      "id": "osm:node/7194871647",
+      "nom": "រង្វង់មូល ផ្តិល",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9109,
+        11.5706
+      ],
+      "id": "osm:node/7223802718",
+      "nom": "Two Deers",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.015,
+        10.9904
+      ],
+      "id": "osm:node/7319268867",
+      "nom": "Thác Đá Hàn",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.1268,
+        14.4545
+      ],
+      "id": "osm:node/7324106010",
+      "nom": "Prasat Thamo",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.1009,
+        14.4171
+      ],
+      "id": "osm:node/7324106011",
+      "nom": "Prasat Thong",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.2699,
+        11.2841
+      ],
+      "id": "osm:node/7340307886",
+      "nom": "កោះចម្រើន",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.894,
+        13.435
+      ],
+      "id": "osm:node/7341491630",
+      "nom": "Apsara National Authority",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8604,
+        13.4413
+      ],
+      "id": "osm:node/7341634755",
+      "nom": "Bayon Temple East Entrance",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8557,
+        13.4455
+      ],
+      "id": "osm:node/7343348848",
+      "nom": "Phimeanakas Temple West Entrance",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8579,
+        13.4459
+      ],
+      "id": "osm:node/7343651451",
+      "nom": "Phimeanakas Temple East Entrance",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8601,
+        13.4472
+      ],
+      "id": "osm:node/7343651466",
+      "nom": "North Khleang Temple West Entrance",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.104,
+        11.3646
+      ],
+      "id": "osm:node/7343762854",
+      "nom": "Chambok Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8602,
+        13.4484
+      ],
+      "id": "osm:node/7344496457",
+      "nom": "Kor Sak Temple West Entrance",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8591,
+        13.4474
+      ],
+      "id": "osm:node/7344689779",
+      "nom": "Terrace of the Leper King East Entrance",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.859,
+        13.4484
+      ],
+      "id": "osm:node/7344723505",
+      "nom": "Tep Pranam Temple  East Entrance",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8576,
+        13.4485
+      ],
+      "id": "osm:node/7344723523",
+      "nom": "Budda",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3048,
+        12.1132
+      ],
+      "id": "osm:node/7353881385",
+      "nom": "Old spa",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.9763,
+        13.336
+      ],
+      "id": "osm:node/7354567961",
+      "nom": "Bakong Temple East Entrance",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.1376,
+        10.4121
+      ],
+      "id": "osm:node/7375958122",
+      "nom": "Tượng đài ghi công Trận đánh Phước Thành",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4601,
+        11.8344
+      ],
+      "id": "osm:node/7407702706",
+      "nom": "Koh Kham",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        107.1883,
+        10.4055
+      ],
+      "id": "osm:node/7418509234",
+      "nom": "Đài Đức Mẹ Ban Ơn",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1978,
+        13.0951
+      ],
+      "id": "osm:node/7490069215",
+      "nom": "Samdech Sangha Raja Jhotañano Chuon Nath",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1992,
+        13.0913
+      ],
+      "id": "osm:node/7490069245",
+      "nom": "Battambang Provincial Hall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1976,
+        13.0911
+      ],
+      "id": "osm:node/7491664555",
+      "nom": "Battambang Provincial Court of frist instance",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6979,
+        10.7803
+      ],
+      "id": "osm:node/7501051345",
+      "nom": "Bia Kỷ Niệm Lễ Độc Lập",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7034,
+        10.7818
+      ],
+      "id": "osm:node/7501164417",
+      "nom": "Đức Mẹ Maria",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7014,
+        10.774
+      ],
+      "id": "osm:node/7513022915",
+      "nom": "Di Tích Chuồng Chim Bồ Câu Người Ấn Tamil",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.6958,
+        10.7687
+      ],
+      "id": "osm:node/7532265269",
+      "nom": "Bia Kỷ Niệm Sự Kiện Đấu Tranh Ngày 19/3/1950",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0529,
+        13.6088
+      ],
+      "id": "osm:node/7562251585",
+      "nom": "ពើងតាខុ (ពើងជ្រួញ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9779,
+        10.6857
+      ],
+      "id": "osm:node/7610538206",
+      "nom": "500 'Rice' Fields (rock fields)",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.58,
+        11.6532
+      ],
+      "id": "osm:node/7710550398",
+      "nom": "Huang Tap Guang Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.4858,
+        10.629
+      ],
+      "id": "osm:node/7755163386",
+      "nom": "កោះពស់",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.2241,
+        11.9731
+      ],
+      "id": "osm:node/7809248852",
+      "nom": "Chonlos Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.8585,
+        10.6627
+      ],
+      "id": "osm:node/7809578885",
+      "nom": "KDL-Bằng Lăng Tím Hùng Vương-Ấp Chính Nghĩa-Vĩnh Thanh-",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.856,
+        10.6592
+      ],
+      "id": "osm:node/7809578985",
+      "nom": "KDL-Bò Cạp Vàng Hùng Vương-Ấp Chính Nghĩa-Vĩnh Thanh-",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2415,
+        10.5692
+      ],
+      "id": "osm:node/7810234485",
+      "nom": "សហគមន៏ ព្រៃកោងកាង ត្រពាំងសង្កែរ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7202,
+        11.4213
+      ],
+      "id": "osm:node/7864026785",
+      "nom": "Cống đập Phước Hòa",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9087,
+        10.4991
+      ],
+      "id": "osm:node/7915869486",
+      "nom": "Nhà mồ Ba Chúc",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5158,
+        11.6248
+      ],
+      "id": "osm:node/7996427566",
+      "nom": "Chhay Stueng Areng",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9416,
+        13.5232
+      ],
+      "id": "osm:node/8073249321",
+      "nom": "ក្លោងទ្វារវត្ត ហត្ថីសិរីវង្ស ពង្សពិជ័យចេស្ដា",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.5509,
+        11.5176
+      ],
+      "id": "osm:node/8096077119",
+      "nom": "ជួរផ្អៅ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1815,
+        10.6106
+      ],
+      "id": "osm:node/8123348767",
+      "nom": "ទុរេនធំ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.3134,
+        10.7164
+      ],
+      "id": "osm:node/8128627213",
+      "nom": "លោកយាយម៉ៅ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1207,
+        10.6142
+      ],
+      "id": "osm:node/8157370837",
+      "nom": "ទឹកធ្លាក់វាលពួច",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.1126,
+        10.621
+      ],
+      "id": "osm:node/8157370856",
+      "nom": "Ormeal Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.5294,
+        12.1654
+      ],
+      "id": "osm:node/8169952222",
+      "nom": "ប្រាសាទគុកព្រះធាតុ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.4252,
+        11.3008
+      ],
+      "id": "osm:node/8195833117",
+      "nom": "ដីថុយ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.369,
+        11.3937
+      ],
+      "id": "osm:node/8197805222",
+      "nom": "សំអុល សោភា",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.3848,
+        11.379
+      ],
+      "id": "osm:node/8197806620",
+      "nom": "កំពង់ស្នេហ៍ (ស្ពាន)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.4676,
+        11.2338
+      ],
+      "id": "osm:node/8200247251",
+      "nom": "ធារី (ហាងកាហ្វេ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.138,
+        13.5478
+      ],
+      "id": "osm:node/8208712072",
+      "nom": "មហេន្ទ្របវ៌ត",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.6612,
+        14.3782
+      ],
+      "id": "osm:node/8210190317",
+      "nom": "អង្ក្រង (ភូមិ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.8058,
+        11.7642
+      ],
+      "id": "osm:node/8210240817",
+      "nom": "ឫស្សីជួរ (ភូមិ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.6836,
+        12.2663
+      ],
+      "id": "osm:node/8211275817",
+      "nom": "កណ្ដាល (ភូមិ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.3674,
+        11.2454
+      ],
+      "id": "osm:node/8211293217",
+      "nom": "ជើងភ្នំ (ឃុំ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.3621,
+        11.2414
+      ],
+      "id": "osm:node/8211297217",
+      "nom": "ស្វាយសាមសិប (ភូមិ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.4169,
+        11.2173
+      ],
+      "id": "osm:node/8211323217",
+      "nom": "បឹងប្រស្រែ (ភូមិ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.4005,
+        11.2593
+      ],
+      "id": "osm:node/8211333721",
+      "nom": "ឈើកាច់ (ផ្សា)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.4522,
+        11.2032
+      ],
+      "id": "osm:node/8214415517",
+      "nom": "ស្ដៅកោង (ឃុំ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.6095,
+        11.596
+      ],
+      "id": "osm:node/8214590318",
+      "nom": "ព្រែកតាដុក",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.7536,
+        11.6014
+      ],
+      "id": "osm:node/8221643318",
+      "nom": "វាលស្មាច់ (ភូមិ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.7485,
+        11.6137
+      ],
+      "id": "osm:node/8221649117",
+      "nom": "ពោធិ៍ (ភូមិ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.7619,
+        11.6224
+      ],
+      "id": "osm:node/8221650217",
+      "nom": "ត្បូងវត្ត (ភូមិ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.7625,
+        11.6447
+      ],
+      "id": "osm:node/8221692317",
+      "nom": "កន្លែងជ្រៅ (ភូមិ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.7357,
+        11.6258
+      ],
+      "id": "osm:node/8221697218",
+      "nom": "អណ្ដូងស្អាត (ភូមិ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.7434,
+        11.6295
+      ],
+      "id": "osm:node/8221702117",
+      "nom": "ក្របៅជួរ (ភូមិ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.7429,
+        11.6399
+      ],
+      "id": "osm:node/8221703717",
+      "nom": "ព្រៃត្រេស (ភូមិ)",
       "tier": "C"
     }
   ],

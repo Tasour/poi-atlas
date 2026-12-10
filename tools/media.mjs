@@ -33,8 +33,24 @@ export async function encoder(source, tailles) {
         .resize({ width: largeur, withoutEnlargement: true, fit: 'inside' })
         .avif({ quality: qualite, effort: EFFORT, chromaSubsampling: '4:2:0' })
         .toBuffer();
-      meilleur = { data, octets: data.length, qualite };
+      meilleur = { data, octets: data.length, qualite, largeur_effective: largeur };
       if (data.length <= budget) break;
+    }
+
+    // La qualité seule ne suffit pas pour les photos très détaillées : si le budget est
+    // encore dépassé, on réduit la largeur par paliers de 15 %. Une image un peu plus
+    // petite vaut mieux qu'une image hors budget (mesuré : 84 Ko pour 55 Ko visés).
+    let largeurEff = largeur;
+    while (meilleur.octets > budget && largeurEff > 160) {
+      largeurEff = Math.round(largeurEff * 0.85);
+      const data = await sharp(source)
+        .rotate()
+        .resize({ width: largeurEff, withoutEnlargement: true, fit: 'inside' })
+        .avif({ quality: QUALITES.at(-1), effort: EFFORT, chromaSubsampling: '4:2:0' })
+        .toBuffer();
+      if (data.length < meilleur.octets) {
+        meilleur = { data, octets: data.length, qualite: QUALITES.at(-1), largeur_effective: largeurEff };
+      } else break;
     }
 
     sortie[taille] = {

@@ -103,9 +103,18 @@ test('en mode avion, la carte s ouvre avec le fond schematique et ses lieux', as
   await page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 20000 });
 
   assert.equal(await page.evaluate(() => window.__carte.fond), 'schema');
-  const rendus = await page.evaluate(
-    () => window.__carte.carte.queryRenderedFeatures({ layers: ['points', 'grappes'] }).length,
+
+  // avec 780 points, le rendu n'est pas instantané : on attend que la source soit chargée
+  // ET qu'au moins une feature soit peinte, sinon on teste un écran vide
+  await page.waitForFunction(
+    () => window.__carte?.carte?.isSourceLoaded('pois') === true,
+    null,
+    { timeout: 20000 },
   );
+  const rendus = await page.evaluate(() => {
+    const c = window.__carte.carte;
+    return c.queryRenderedFeatures({ layers: ['points', 'grappes'] }).length;
+  });
   assert.ok(rendus > 0, 'aucun marqueur hors ligne');
 
   // les images des fiches passent aussi hors ligne

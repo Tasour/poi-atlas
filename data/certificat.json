@@ -1,0 +1,103 @@
+{
+ "genere_le": "2026-12-10",
+ "slug": "cambodge",
+ "complet": true,
+ "lignes": [
+  {
+   "id": "unesco",
+   "bloquant": true,
+   "libelle": "Sites UNESCO sur la carte",
+   "valeur": "3/3",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "id": "notoriete",
+   "bloquant": true,
+   "libelle": "Entités notables du vivier publiées",
+   "valeur": "83/83",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "id": "saturation",
+   "bloquant": true,
+   "libelle": "Saturation du corpus (candidats notables)",
+   "valeur": "+0.0 % sur 500 pages",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "id": "coordonnees",
+   "bloquant": true,
+   "libelle": "Fiches A+B géolocalisées",
+   "valeur": "74/74 (100 %)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "id": "images",
+   "bloquant": false,
+   "libelle": "Fiches A+B avec image attribuée",
+   "valeur": "59/74 (80 %)",
+   "ok": true,
+   "detail": [
+    "sans image sur Commons : Pub Street",
+    "sans image sur Commons : Museum",
+    "sans image sur Commons : Snorkeling",
+    "sans image sur Commons : Baray oriental",
+    "sans image sur Commons : Fish",
+    "sans image sur Commons : Phnom Chhnork",
+    "sans image sur Commons : Pagoda",
+    "sans image sur Commons : Waterfall",
+    "sans image sur Commons : Banteay Chhmar",
+    "sans image sur Commons : Stupa"
+   ]
+  },
+  {
+   "id": "wikivoyage",
+   "bloquant": false,
+   "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
+   "valeur": "44/45 (98 %)",
+   "ok": true,
+   "detail": [
+    "manquant : Galaxy Web"
+   ]
+  }
+ ],
+ "angles_morts": [
+  {
+   "id": "listings-hors-vivier",
+   "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
+   "valeur": 96
+  },
+  {
+   "id": "sans-coordonnee",
+   "libelle": "Entités du vivier sans coordonnée (non plaçables)",
+   "valeur": 0,
+   "exemple": []
+  },
+  {
+   "id": "source-unique",
+   "libelle": "Entités reconnues par une seule source",
+   "valeur": 1238
+  },
+  {
+   "id": "hors-carte",
+   "libelle": "Entités admises mais non publiées",
+   "valeur": 478,
+   "exemple": [
+    "វិមានឯករាជ្យ",
+    "หิน",
+    "หิน",
+    "Voi",
+    "Xe"
+   ]
+  },
+  {
+   "id": "langues",
+   "libelle": "Corpus : français et anglais seulement, aucun corpus khmer",
+   "valeur": null
+  }
+ ]
+}

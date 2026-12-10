@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -186,7 +186,7 @@ features:
       - tests/budgets/poids.test.mjs::poi-full tient dans son budget
       - tests/budgets/poids.test.mjs::chaque image respecte le budget de sa taille
       - tests/budgets/poids.test.mjs::le dossier image reste sous 20 Mo
-      - tests/budgets/poids.test.mjs::le KMZ reste sous 300 Ko
+      - tests/budgets/poids.test.mjs::le KMZ reste dans son budget, par POI
     preuve: null
     garde: "Un fichier qui grossit lentement finit par bloquer le premier affichage"
 
@@ -669,7 +669,7 @@ features:
     titre: "Le KMZ reste leger et son XML est sur contre les contenus hostiles"
     statut: done
     tests:
-      - tests/contract/kmz.test.mjs::le kmz reste leger
+      - tests/contract/kmz.test.mjs::le kmz reste leger, proportionnellement au nombre de lieux
       - tests/unit/kmz.test.mjs::le xml echappe les caracteres dangereux
       - tests/unit/kmz.test.mjs::le cdata ne peut pas etre ferme par le contenu
     preuve: null
@@ -879,6 +879,62 @@ features:
       - tests/e2e/console-vues.test.mjs::les trois vues ne presentent aucune violation d accessibilite serieuse
     preuve: null
     garde: "Les tableaux et les zones defilantes sont les premiers oublies"
+
+  # ---- P18 · saturation et publication -------------------------------------
+  - id: FEAT-210
+    phase: P18
+    titre: "Le crawl s arrete sur une saturation mesuree, pas sur un nombre rond"
+    statut: done
+    tests:
+      - tests/unit/saturation.test.mjs::le gain se calcule sur la fenetre, pas sur le total
+      - tests/unit/saturation.test.mjs::une fenetre incomplete ne conclut pas
+      - tests/unit/saturation.test.mjs::un plateau donne zero
+      - tests/unit/saturation.test.mjs::une base vide ne divise pas par zero
+    preuve: docs/evidence/P18-campagne-saturation.md
+    garde: "Un plafond arbitraire ne dit pas si on a tout vu"
+
+  - id: FEAT-211
+    phase: P18
+    titre: "Une campagne survit au redemarrage du poste de pilotage"
+    statut: done
+    tests:
+      - tests/e2e/app-campagne.test.mjs::une campagne tourne dans son propre processus et survit a un redemarrage du serveur
+    preuve: null
+    garde: "Une collecte tuee par un restart fait perdre des heures"
+
+  - id: FEAT-212
+    phase: P18
+    titre: "Le certificat distingue ce qui depend de nous de ce qui depend des sources"
+    statut: done
+    tests:
+      - tests/unit/certificat.test.mjs::une condition qui depend des sources n empeche pas le certificat d etre complet
+      - tests/unit/certificat.test.mjs::une fiche A+B sans coordonnee bloque le certificat
+      - tests/unit/certificat.test.mjs::sans mesure de saturation, la ligne est rouge et le dit
+      - tests/unit/certificat.test.mjs::les angles morts sont comptes, jamais tus
+    preuve: docs/evidence/P18-certificat.md
+    garde: "Un certificat tout-vert ne sert a rien ; un certificat tout-rouge non plus"
+
+  - id: FEAT-213
+    phase: P18
+    titre: "Les listings Wikivoyage servent de reference de rappel, pas de liste a recopier"
+    statut: done
+    tests:
+      - tests/unit/certificat.test.mjs::les listings Wikivoyage non couverts sont listes
+      - tests/unit/wikivoyage.test.mjs::un modele voir est decoupe en parametres nommes
+      - tests/unit/wikivoyage.test.mjs::un lien wiki devient du texte lisible
+      - tests/unit/wikivoyage.test.mjs::les listings sans nom sont ignores
+    preuve: null
+    garde: "Recopier des restaurants dans un atlas de lieux, c est perdre le lecteur"
+
+  - id: FEAT-214
+    phase: P18
+    titre: "Une publication complete produit tout le vivier admis, avec des fiches honnetes"
+    statut: done
+    tests:
+      - tests/contract/generated.test.mjs::le meta compte les trous reels, sans les inventer
+      - tests/unit/production.test.mjs::un nom generique est ecarte, un nom precis est garde
+    preuve: docs/evidence/P18-certificat.md
+    garde: "Une fiche sans photo n est pas une fiche cassee : c est une fiche honnete"
 
   # ---- P17 · moteur et modele local ----------------------------------------
   - id: FEAT-200

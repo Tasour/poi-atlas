@@ -1,0 +1,208 @@
+#!/usr/bin/env node
+/**
+ * scripts/certificat.mjs — « la carte est-elle complète ? » avec une réponse vérifiable.
+ *
+ * L'exhaustivité du monde n'est pas prouvable. Ce qui l'est : la complétude contre des
+ * références nommées (UNESCO, listings Wikivoyage, notoriété Wikipédia), et la **saturation**
+ * du corpus. Le certificat est vert ou rouge ; aucune ligne n'est décorative.
+ *
+ *   node scripts/certificat.mjs --run <id>
+ */
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { listingsLieu } from '../tools/wikivoyage.mjs';
+
+const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
+const arg = (nom, defaut) => {
+  const i = process.argv.indexOf(`--${nom}`);
+  return i === -1 ? defaut : process.argv[i + 1];
+};
+
+const norm = (s) =>
+  String(s ?? '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/^(le |la |les |the )/, '')
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+/** Deux noms désignent-ils le même lieu ? Préfixe commun suffisant, jamais exact-only. */
+export function memeLieu(a, b) {
+  const x = norm(a);
+  const y = norm(b);
+  if (!x || !y) return false;
+  if (x === y) return true;
+  const court = x.length < y.length ? x : y;
+  const long = x.length < y.length ? y : x;
+  return court.length >= 6 && long.startsWith(court);
+}
+
+export const UNESCO = {
+  cambodge: [
+    { nom: 'Angkor', inscrit: 1992 },
+    { nom: 'Preah Vihear', inscrit: 2008 },
+    { nom: 'Sambor Prei Kuk', inscrit: 2017 },
+  ],
+};
+
+/**
+ * Calcule le certificat. Fonction **pure** vis-à-vis des fichiers qu'on lui passe.
+ */
+export function calculerCertificat({ master, pool, listings = [], saturation = null, slug = 'cambodge' }) {
+  const pois = master.pois ?? [];
+  const lignes = [];
+  const admis = (pool?.entites ?? []).filter((e) => e.statut === 'admis');
+  const publie = (id, nom) => pois.some((p) => p.id === id || memeLieu(p.nom, nom));
+
+  // --- ce qui dépend de notre travail : bloquant
+  const unesco = UNESCO[slug] ?? [];
+  const unescoTrouves = unesco.filter((u) => publie(null, u.nom));
+  lignes.push({
+    id: 'unesco',
+    bloquant: true,
+    libelle: 'Sites UNESCO sur la carte',
+    valeur: `${unescoTrouves.length}/${unesco.length}`,
+    ok: unescoTrouves.length === unesco.length,
+    detail: unesco.filter((u) => !unescoTrouves.includes(u)).map((u) => `absent : ${u.nom}`),
+  });
+
+  const notables = admis.filter((e) => (e.sitelinks ?? 0) >= 5);
+  const notablesPresents = notables.filter((e) => publie(e.id, e.nom));
+  lignes.push({
+    id: 'notoriete',
+    bloquant: true,
+    libelle: 'Entités notables du vivier publiées',
+    valeur: `${notablesPresents.length}/${notables.length}`,
+    ok: notables.length > 0 && notablesPresents.length === notables.length,
+    detail: notables.filter((e) => !notablesPresents.includes(e)).slice(0, 10).map((e) => `absente : ${e.nom}`),
+  });
+
+  const gain = saturation?.gain ?? null;
+  lignes.push({
+    id: 'saturation',
+    bloquant: true,
+    libelle: 'Saturation du corpus (candidats notables)',
+    valeur: gain === null ? 'non mesurée' : `+${gain.toFixed(1)} % sur ${saturation.fenetre} pages`,
+    ok: gain !== null && gain < 2,
+    detail:
+      gain === null
+        ? ['le run ne porte pas de mesure de saturation (fenêtre plus longue que la collecte)']
+        : [],
+  });
+
+  const ab = pois.filter((p) => p.tier === 'A' || p.tier === 'B');
+  const avecCoord = ab.filter((p) => p.coord);
+  const tauxCoord = ab.length ? avecCoord.length / ab.length : 1;
+  lignes.push({
+    id: 'coordonnees',
+    bloquant: true,
+    libelle: 'Fiches A+B géolocalisées',
+    valeur: `${avecCoord.length}/${ab.length} (${Math.round(tauxCoord * 100)} %)`,
+    ok: tauxCoord >= 0.999,
+    detail: ab.filter((p) => !p.coord).slice(0, 10).map((p) => `sans coordonnée : ${p.nom}`),
+  });
+
+  // --- ce qui dépend des sources : avertissement, jamais bloquant
+  const avecImage = ab.filter((p) => p.media_src);
+  const tauxImage = ab.length ? avecImage.length / ab.length : 1;
+  lignes.push({
+    id: 'images',
+    bloquant: false,
+    libelle: 'Fiches A+B avec image attribuée',
+    valeur: `${avecImage.length}/${ab.length} (${Math.round(tauxImage * 100)} %)`,
+    ok: tauxImage >= 0.7,
+    detail: ab.filter((p) => !p.media_src).slice(0, 10).map((p) => `sans image sur Commons : ${p.nom}`),
+  });
+
+  // Les listings Wikivoyage incluent des restaurants et des galeries qui n'ont pas leur
+  // place dans un atlas de POI : on mesure la couverture de ceux qui **existent dans le
+  // vivier**, et on compte les autres comme angle mort des sources.
+  const listingsDansVivier = listings.filter((l) => admis.some((e) => memeLieu(e.nom, l.nom)));
+  const listingsCouverts = listingsDansVivier.filter((l) => pois.some((p) => memeLieu(p.nom, l.nom)));
+  const tauxListings = listingsDansVivier.length ? listingsCouverts.length / listingsDansVivier.length : 1;
+  lignes.push({
+    id: 'wikivoyage',
+    bloquant: false,
+    libelle: 'Listings Wikivoyage présents dans le vivier, et publiés',
+    valeur: `${listingsCouverts.length}/${listingsDansVivier.length} (${Math.round(tauxListings * 100)} %)`,
+    ok: tauxListings >= 0.95,
+    detail: listingsDansVivier
+      .filter((l) => !listingsCouverts.includes(l))
+      .slice(0, 10)
+      .map((l) => `manquant : ${l.nom}`),
+  });
+
+  const sansCoord = admis.filter((e) => !e.coord);
+  const sourceUnique = admis.filter((e) => (e.sources?.length ?? 0) === 1);
+  const nonPubliesVivier = admis.filter((e) => !publie(e.id, e.nom));
+  const horsVivier = listings.length - listingsDansVivier.length;
+
+  return {
+    genere_le: new Date().toISOString().slice(0, 10),
+    slug,
+    // « complet » ne veut dire qu'une chose : toutes les lignes qui dépendent de notre
+    // travail sont vertes. Les limites des sources sont nommées, pas déguisées.
+    complet: lignes.filter((l) => l.bloquant).every((l) => l.ok),
+    lignes,
+    angles_morts: [
+      {
+        id: 'listings-hors-vivier',
+        libelle: 'Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)',
+        valeur: horsVivier,
+      },
+      {
+        id: 'sans-coordonnee',
+        libelle: 'Entités du vivier sans coordonnée (non plaçables)',
+        valeur: sansCoord.length,
+        exemple: sansCoord.slice(0, 5).map((e) => e.nom),
+      },
+      {
+        id: 'source-unique',
+        libelle: 'Entités reconnues par une seule source',
+        valeur: sourceUnique.length,
+      },
+      {
+        id: 'hors-carte',
+        libelle: 'Entités admises mais non publiées',
+        valeur: nonPubliesVivier.length,
+        exemple: nonPubliesVivier.slice(0, 5).map((e) => e.nom),
+      },
+      {
+        id: 'langues',
+        libelle: 'Corpus : français et anglais seulement, aucun corpus khmer',
+        valeur: null,
+      },
+    ],
+  };
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const run = arg('run', null);
+  const master = JSON.parse(readFileSync(join(RACINE, 'src', 'master.json'), 'utf8'));
+  const dossier = run ? join(RACINE, 'runs', run) : null;
+  const pool = dossier && existsSync(join(dossier, 'pool.json'))
+    ? JSON.parse(readFileSync(join(dossier, 'pool.json'), 'utf8'))
+    : null;
+
+  let saturation = null;
+  if (dossier && existsSync(join(dossier, 'campagne.json'))) {
+    const c = JSON.parse(readFileSync(join(dossier, 'campagne.json'), 'utf8'));
+    if (c.saturation) saturation = { gain: c.saturation.dernier_gain ?? null, fenetre: c.saturation.fenetre ?? 500 };
+  }
+
+  const { listings } = await listingsLieu({ cache: join(RACINE, '.cache', 'wikivoyage') });
+  const cert = calculerCertificat({ master, pool, listings: listings ?? [], saturation, slug: master.destination.slug });
+
+  writeFileSync(join(RACINE, 'data', 'certificat.json'), JSON.stringify(cert, null, 1));
+  const bloquantes = cert.lignes.filter((l) => l.bloquant);
+  console.log(
+    `${cert.complet ? '✓' : '✗'} certificat — ${bloquantes.filter((l) => l.ok).length}/${bloquantes.length} conditions bloquantes vertes`,
+  );
+  for (const l of cert.lignes) {
+    console.log(`  ${l.ok ? '✓' : '✗'} ${l.bloquant ? '[bloquant]' : '[source] '} ${l.libelle} : ${l.valeur}`);
+  }
+  for (const a of cert.angles_morts) console.log(`  · ${a.libelle} : ${a.valeur ?? '—'}`);
+}

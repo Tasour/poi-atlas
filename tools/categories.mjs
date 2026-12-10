@@ -40,8 +40,14 @@ export const categorie = (nom) => {
 export const GENERIQUES =
   /^(le )?(temple|buddha|bouddha|pagode|wat|prasat|baray|site|monument|mus[ée]e|statue|lac|colline)$/i;
 
-export function nomExploitable(nom) {
+/**
+ * Un nom est-il exploitable sur une carte de voyage ?
+ * Un nom générique (« Temple », « Buddha ») est une étiquette, pas un lieu — sauf s'il
+ * désigne une entité réellement notable (≥ 5 éditions Wikipédia) et géolocalisée : « Baray »
+ * est alors le nom d'usage du réservoir, pas un mot vide.
+ */
+export function nomExploitable(nom, { sitelinks = 0 } = {}) {
   if (!nom || nom.trim().length < 4) return false;
-  if (GENERIQUES.test(nom.trim())) return false;
+  if (GENERIQUES.test(nom.trim()) && sitelinks < 5) return false;
   return true;
 }

@@ -1001,3 +1001,66 @@ kbd {
   opacity: 0.55;
   cursor: not-allowed;
 }
+
+/* ---------- complétude ---------- */
+
+.certificat-lignes,
+.angles {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--e2);
+}
+
+.certificat-ligne {
+  display: grid;
+  grid-template-columns: 18px 1fr auto;
+  gap: var(--e2);
+  align-items: baseline;
+  padding: var(--e2) 0;
+  border-bottom: 1px solid var(--bord);
+  font-size: 0.86rem;
+}
+
+.certificat-ligne[data-ok='false'] .c-marque {
+  color: var(--danger);
+  font-weight: 700;
+}
+
+.certificat-ligne[data-ok='true'] .c-marque {
+  color: var(--ok);
+}
+
+.certificat-ligne .c-valeur {
+  font-family: var(--f-mono);
+  font-size: 0.78rem;
+  color: var(--doux);
+}
+
+.certificat-ligne .c-detail {
+  grid-column: 2 / -1;
+  margin: 2px 0 0;
+  font-size: 0.76rem;
+  color: var(--doux);
+}
+
+#certificat-verdict[data-etat='ok'] {
+  color: var(--ok);
+  font-weight: 600;
+}
+
+#certificat-verdict[data-etat='alerte'] {
+  color: var(--alerte-texte);
+  font-weight: 600;
+}
+
+.angles li {
+  font-size: 0.84rem;
+  padding: var(--e1) 0;
+  border-bottom: 1px solid var(--bord);
+}
+
+.angles li:last-child {
+  border-bottom: none;
+}

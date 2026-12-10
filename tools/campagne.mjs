@@ -1,18 +1,19 @@
 /**
  * tools/campagne.mjs — la campagne complète, appelable depuis l'application.
  *
- * Étages : vivier → collecte → mentions → score. Chaque étage émet ses événements,
- * et l'état de collecte est persisté : une campagne interrompue reprend sans refaire.
+ * Étages : vivier → recherche web → collecte → filtre local → mentions → score.
+ * Chaque étage émet ses événements, l'état de collecte est persisté : une campagne
+ * interrompue reprend sans refaire.
  */
 import { join } from 'node:path';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { construirePool, ecrirePool, BBOX_CAMBOGE } from './pool.mjs';
 import { creerClient } from './http.mjs';
-import { explorer, editeurDe, BORNES } from './crawler.mjs';
-import { grainesDepuisSerp, requetesPour, disponible as serpDisponible, SEARXNG_URL } from './serp.mjs';
+import { explorer, editeurDe } from './crawler.mjs';
 import { construireIndex, trouverMentions, contexte } from './gazetteer.mjs';
 import { Journal, idDeRun } from './events.mjs';
-import { scorePopularite, foule } from './pageviews.mjs';
+import { scorePopularite } from './pageviews.mjs';
+import { grainesDepuisSerp, requetesPour, disponible as serpDisponible, SEARXNG_URL } from './serp.mjs';
 
 export const PAYS = {
   cambodge: {
@@ -33,11 +34,26 @@ export const PAYS = {
   },
 };
 
-const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
+/**
+ * Gain de candidats notables sur la fenêtre glissante. Fonction pure, testable.
+ * @returns {number|null} pourcentage de croissance, ou null si la fenêtre est incomplète
+ */
+export function gainSaturation(jalons, pagesFaites, fenetre) {
+  if (pagesFaites < fenetre) return null;
+  const debut = jalons.filter((j) => j.pages <= pagesFaites - fenetre).at(-1);
+  const fin = jalons.at(-1);
+  if (!debut || !fin || !debut.notables) return null;
+  return ((fin.notables - debut.notables) / debut.notables) * 100;
+}
+
+/** Candidats « notables » : ceux dont l'absence se regretterait. */
+function admisNotables(entites) {
+  return entites.filter((e) => e.statut === 'admis' && (e.sitelinks ?? 0) >= 5).map((e) => e.id);
+}
 
 /**
- * Lance une campagne. Ne lève pas : en cas d'échec, journalise et rend la main.
- * @returns {Promise<{id: string, dossier: string, resume: object}>}
+ * Lance une campagne. Ne lève pas en cas d'échec d'un étage optionnel ;
+ * lève sur un échec fatal après avoir journalisé.
  */
 export async function lancerCampagne({
   racine,
@@ -47,7 +63,11 @@ export async function lancerCampagne({
   parDomaine = 40,
   delaiParHote = 250,
   sources = ['wikidata', 'overpass'],
+  ia = false,
+  saturation = { fenetre: 500, seuil: 0.02 },
+  plafond = 6000,
   id = null,
+  runsDir = null,
   journal: journalExistant = null,
   cachePool = null,
 }) {
@@ -55,20 +75,21 @@ export async function lancerCampagne({
   if (!pays) throw new Error(`destination inconnue : ${slug}`);
 
   const identifiant = id ?? idDeRun(slug);
-  const dossier = join(racine, 'runs', identifiant);
+  const dossier = join(runsDir ?? join(racine, 'runs'), identifiant);
   mkdirSync(dossier, { recursive: true });
 
   const journal = journalExistant ?? new Journal({ fichier: join(dossier, 'events.jsonl') });
   journal.run = identifiant;
 
   const resume = { pool: 0, admis: 0, pages: 0, ecartees: {}, entites: 0, tiers: { A: 0, B: 0, C: 0 } };
+  const budget = Math.min(plafond, pages);
 
   try {
     journal.ecrire({
       t: 'run.start',
       le: new Date().toISOString(),
       slug,
-      etages: ['pool', 'corpus', 'mentions', 'score'],
+      etages: ['pool', 'serp', 'corpus', 'ia', 'mentions', 'score'],
     });
 
     // ---- 1. vivier
@@ -76,7 +97,7 @@ export async function lancerCampagne({
     const pool = await construirePool({
       cache: cachePool ?? join(racine, '.cache', 'pool'),
       bbox: pays.bbox,
-      sources,
+      sources: sources.filter((s) => s !== 'serp'),
     });
     ecrirePool(dossier, pool);
 
@@ -102,7 +123,7 @@ export async function lancerCampagne({
       resume: { total: pool.total, admis: pool.admis, erreurs: pool.erreurs },
     });
 
-    // ---- 1bis. découverte par recherche web (optionnelle)
+    // ---- 2. découverte par recherche web
     let graines = pays.graines;
     if (sources.includes('serp')) {
       journal.ecrire({ t: 'stage.start', le: new Date().toISOString(), etage: 'serp', total: 1 });
@@ -119,33 +140,108 @@ export async function lancerCampagne({
           journal,
         });
         resume.serp = stats;
-        graines = [...urls.slice(0, 200), ...pays.graines];
+        graines = [...urls.slice(0, 400), ...pays.graines];
         journal.log('info', `recherche : ${stats.retenus} URLs retenues sur ${stats.resultats} résultats`);
         journal.item('serp', `${stats.retenus} graines`, 0, {});
       }
       journal.ecrire({ t: 'stage.done', le: new Date().toISOString(), etage: 'serp', resume: resume.serp ?? {} });
     }
 
-    // ---- 2. collecte
+    // ---- 3. collecte, avec arrêt sur saturation mesurée
     const client = creerClient({
       cacheDir: join(racine, '.cache', 'http'),
       delaiParHote,
       surEvenement: (e) => journal.log('warn', `reprise ${e.statut} sur ${e.url}`),
     });
     const corpus = new Map();
+
+    // On suit les entités *notables* (>= 5 éditions Wikipédia), pas les mentions : le long
+    // tail des mentions croît indéfiniment, l'ensemble qui décide d'un retour se stabilise.
+    const notables = new Set(admisNotables(pool.entites));
+    const jalons = [];
+    let vues = 0;
+    const suitSaturation = (url, texte) => {
+      vues++;
+      corpus.set(url, texte);
+      if (vues % 100 === 0 && jalons.length < 400) jalons.push({ pages: vues, notables: notables.size });
+    };
+
+    const doitArreter = ({ pages: faites }) => {
+      const gain = gainSaturation(jalons, faites, saturation.fenetre);
+      if (gain === null) return false;
+      resume.saturation = { ...(resume.saturation ?? {}), dernier_gain: Number(gain.toFixed(2)), fenetre: saturation.fenetre };
+      journal.ecrire({
+        t: 'metric',
+        le: new Date().toISOString(),
+        etage: 'corpus',
+        cle: 'saturation',
+        valeur: Number(gain.toFixed(2)),
+      });
+      if (gain < saturation.seuil * 100) {
+        journal.log('info', `saturation : +${gain.toFixed(1)} % sur ${saturation.fenetre} pages → arrêt`);
+        return true;
+      }
+      return false;
+    };
+
     const collecte = await explorer({
       graines,
       client,
       journal,
-      bornes: { pages, profondeur, parDomaine, delaiParHote },
+      bornes: { pages: budget, profondeur, parDomaine, delaiParHote },
       fichierEtat: join(dossier, 'crawl-state.json'),
-      surPage: (url, texte) => corpus.set(url, texte),
+      surPage: suitSaturation,
       sauverToutes: 10,
+      doitArreter,
     });
     resume.pages = collecte.pages;
     resume.ecartees = collecte.ecartees;
+    resume.arret = collecte.arret;
+    resume.saturation = { ...(resume.saturation ?? {}), notables: notables.size, seuil: saturation.seuil * 100 };
 
-    // ---- 3. mentions
+    // ---- 4. filtre par le modèle local (optionnel, borné)
+    if (ia) {
+      journal.ecrire({ t: 'stage.start', le: new Date().toISOString(), etage: 'ia', total: 1 });
+      const ta = await import('./ia.mjs');
+      if (!(await ta.disponible())) {
+        journal.log('warn', 'modèle local indisponible : filtre ignoré');
+        journal.item('ia', 'modèle indisponible', 0, {});
+      } else {
+        // on ne filtre que les pages externes : Wikivoyage et Wikipédia sont nos références
+        const aFiltrer = [...corpus.entries()].filter(
+          ([url]) => !/wikivoyage\.org|wikipedia\.org|wikimedia\.org/.test(url),
+        );
+        // Borne explicite : 400 pages en série prennent des heures (mesuré : 60 pages en
+        // 40 min). En lots de 4 sur un modèle 4B, 8 requêtes tiennent en 23 s.
+        const limite = Math.min(aFiltrer.length, Number(process.env.POI_ATLAS_IA_LIMITE ?? 200));
+        const parallele = Number(process.env.POI_ATLAS_IA_PARALLELE ?? 4);
+        let gardees = 0;
+        let rejetees = 0;
+        const lot = aFiltrer.slice(0, limite);
+        for (let i = 0; i < lot.length; i += parallele) {
+          const tranche = lot.slice(i, i + parallele);
+          const verdicts = await Promise.all(
+            tranche.map(async ([url, texte]) => ({ url, verdict: await ta.pertinence(url, texte) })),
+          );
+          for (const { url, verdict } of verdicts) {
+            if (!verdict) continue; // panne ponctuelle : on ne jette pas la page
+            if (verdict.pertinent) gardees++;
+            else {
+              rejetees++;
+              corpus.delete(url);
+              journal.log('debug', `écartée par le modèle : ${url} — ${verdict.raison}`);
+            }
+          }
+          journal.log('info', `modèle : ${Math.min(i + parallele, limite)}/${limite} pages examinées`);
+        }
+        resume.ia = { examinees: limite, gardees, rejetees };
+        journal.item('ia', `${gardees} gardées, ${rejetees} écartées`, 0, {});
+        journal.log('info', `modèle : ${gardees} pages gardées, ${rejetees} écartées sur ${limite}`);
+      }
+      journal.ecrire({ t: 'stage.done', le: new Date().toISOString(), etage: 'ia', resume: resume.ia ?? {} });
+    }
+
+    // ---- 5. mentions
     journal.ecrire({ t: 'stage.start', le: new Date().toISOString(), etage: 'mentions', total: corpus.size });
     const admis = pool.entites.filter((e) => e.statut === 'admis');
     const { index, taille } = construireIndex(admis);
@@ -154,11 +250,10 @@ export async function lancerCampagne({
     for (const [url, texte] of corpus) {
       const mentions = trouverMentions(texte, { index });
       for (const m of mentions) {
-        const agg = parEntite.get(m.id) ?? { mentions: 0, domaines: new Set(), exemples: [] };
+        const agg = parEntite.get(m.id) ?? { mentions: 0, domaines: new Set() };
         agg.mentions++;
         // on compte l'éditeur, pas l'hôte : 24 éditions de Wikivoyage = une source
         agg.domaines.add(editeurDe(url) ?? 'local');
-        if (agg.exemples.length < 3) agg.exemples.push({ url, extrait: contexte(texte, m, 6) });
         parEntite.set(m.id, agg);
       }
       journal.ecrire({
@@ -179,7 +274,7 @@ export async function lancerCampagne({
       resume: { pages: corpus.size, entites: parEntite.size, alias: taille },
     });
 
-    // ---- 4. score
+    // ---- 6. score, seuils calibrés sur la distribution réelle
     journal.ecrire({ t: 'stage.start', le: new Date().toISOString(), etage: 'score', total: 1 });
     const scores = admis
       .map((e) => {
@@ -193,7 +288,12 @@ export async function lancerCampagne({
       })
       .sort((a, b) => b.score - a.score);
 
-    const seuils = { A: 6, B: 3 };
+    // A = premier 15 % des entités citées, B = jusqu'à 60 %. Un seuil absolu ne veut rien
+    // dire d'un pays à l'autre ; c'est la distribution qui décide.
+    const cites = scores.filter((s) => s.mentions > 0).map((s) => s.score);
+    const quantile = (p) => (cites.length ? cites[Math.min(cites.length - 1, Math.floor(cites.length * p))] : 0);
+    const seuils = { A: Number(quantile(0.15).toFixed(1)), B: Number(quantile(0.6).toFixed(1)) };
+
     for (const s of scores) {
       const tier = s.score >= seuils.A ? 'A' : s.score >= seuils.B ? 'B' : 'C';
       resume.tiers[tier]++;
@@ -205,21 +305,17 @@ export async function lancerCampagne({
     journal.item('score', `${scores.length} entités notées`, 0, {});
     journal.ecrire({ t: 'stage.done', le: new Date().toISOString(), etage: 'score', resume: { ...resume.tiers, seuils } });
 
-    writeFileSync(join(dossier, 'campagne.json'), JSON.stringify({ ...resume, seuils, pages, profondeur, sources }, null, 1));
+    writeFileSync(
+      join(dossier, 'campagne.json'),
+      JSON.stringify({ ...resume, seuils, pages: budget, profondeur, sources, ia }, null, 1),
+    );
 
     journal.ecrire({ t: 'run.done', le: new Date().toISOString(), resume });
     journal.log('info', `campagne terminée : ${resume.pages} pages, ${resume.entites} entités citées`);
     return { id: identifiant, dossier, resume };
   } catch (e) {
-    // une campagne qui échoue laisse un journal exploitable et un état reprenable
     journal.log('error', `campagne interrompue : ${e.message}`);
     journal.ecrire({ t: 'run.done', le: new Date().toISOString(), resume: { ...resume, erreur: e.message } });
     throw e;
   }
-}
-
-/** Reprend une campagne interrompue : relit l'état de collecte et continue. */
-export async function reprendreCampagne(options) {
-  await attendre(0);
-  return lancerCampagne(options);
 }

@@ -2,6 +2,14 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { categorie, nomExploitable } from '../../tools/categories.mjs';
 
+test('un nom generique mais notable reste publiable', () => {
+  // « Baray » désigne le réservoir : c'est un nom d'usage, pas une étiquette vide
+  assert.equal(nomExploitable('Baray', { sitelinks: 19 }), true);
+  assert.equal(nomExploitable('Baray', { sitelinks: 0 }), false);
+  assert.equal(nomExploitable('Temple', { sitelinks: 2 }), false);
+  assert.equal(nomExploitable('Buddha', { sitelinks: 30 }), true);
+});
+
 test('un nom generique est ecarte, un nom precis est garde', () => {
   for (const mauvais of ['Temple', 'Buddha', 'Baray', 'Wat', 'Prasat', 'Musée', 'Lac', 'abc']) {
     assert.equal(nomExploitable(mauvais), false, mauvais);

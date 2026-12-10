@@ -27,10 +27,12 @@ export const CLASSES = {
 };
 
 /** Les trois sites cambodgiens inscrits, et leur année. Vérifiable sur whc.unesco.org. */
+// Le QID est celui de l'entité ; le numéro UNESCO est conservé à part, sinon il finit
+// comme identifiant de POI et casse le schéma (mesuré : « 1224 » sur Preah Vihear).
 export const UNESCO = [
-  { id: 'UNESCO:668', nom: 'Angkor', inscrit: 1992, coord: [103.8333, 13.4333] },
-  { id: 'UNESCO:1224', nom: 'Temple de Preah Vihear', inscrit: 2008, coord: [104.6803, 14.3906] },
-  { id: 'UNESCO:1532', nom: 'Sambor Prei Kuk', inscrit: 2017, coord: [105.0426, 12.8654] },
+  { id: 'Q163607', ref: 'UNESCO:668', nom: 'Angkor', inscrit: 1992, coord: [103.8333, 13.4333] },
+  { id: 'Q45949', ref: 'UNESCO:1224', nom: 'Temple de Preah Vihear', inscrit: 2008, coord: [104.6803, 14.3906] },
+  { id: 'Q1924302', ref: 'UNESCO:1532', nom: 'Sambor Prei Kuk', inscrit: 2017, coord: [105.0426, 12.8654] },
 ];
 
 const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -299,7 +301,7 @@ export async function construirePool({ cache, bbox = BBOX_CAMBOGE, sources = ['w
   }
 
   for (const u of UNESCO) {
-    bruts.push({ id: u.id, nom: u.nom, source: 'unesco', coord: u.coord, qid: u.id.replace('UNESCO:', '') });
+    bruts.push({ id: u.id, nom: u.nom, source: 'unesco', coord: u.coord, qid: u.id });
   }
 
   const fusionnes = fusionner(bruts);

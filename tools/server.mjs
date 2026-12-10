@@ -11,11 +11,13 @@
  * Outil local : rien de tout cela n'est publié.
  */
 import { createServer } from 'node:http';
+import { mkdirSync, writeFileSync } from 'node:fs';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { Journal, idDeRun } from './events.mjs';
 import { ajouterDecision, etatArbitrage, lireDecisions } from './decisions.mjs';
 import { lancerCampagne, PAYS } from './campagne.mjs';
+import { spawn } from 'node:child_process';
 import { lancerRun } from './runner.mjs';
 import { projeter } from '../app/js/projection.mjs';
 import { MIME, resoudre } from '../scripts/serve.mjs';
@@ -189,7 +191,8 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
       return json(res, r.ecrit ? 201 : 200, r);
     }
 
-    // lancement d'une vraie campagne (et non du run simulé de démonstration)
+    // lancement d'une vraie campagne : dans un processus DÉTACHÉ, pour qu'un redémarrage
+    // du poste de pilotage ne tue pas une collecte de deux heures
     if (url.pathname === '/campagne' && req.method === 'POST') {
       let corps = '';
       for await (const morceau of req) corps += morceau;
@@ -203,35 +206,82 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
       if (!PAYS[slug]) return json(res, 400, { erreur: `destination inconnue : ${slug}` });
 
       const id = idDeRun(slug);
-      const fichier = join(RACINE_RUNS, id, 'events.jsonl');
-      let journal;
-      try {
-        journal = new Journal({ fichier });
-      } catch (e) {
-        return json(res, 500, { erreur: e.message });
-      }
-      journaux.set(id, journal);
+      const dossier = join(RACINE_RUNS, id);
+      mkdirSync(dossier, { recursive: true });
 
-      // on rend la main tout de suite : la campagne dure des heures, la page doit pouvoir suivre
-      lancerCampagne({
+      const options = {
         racine,
+        runsDir: RACINE_RUNS,
         slug,
         pages: Math.min(6000, Number(o.pages) || 60),
         profondeur: Math.min(3, Number(o.profondeur) || 2),
         parDomaine: Math.min(200, Number(o.parDomaine) || 40),
         delaiParHote: Number(o.delaiParHote ?? 250),
         sources: Array.isArray(o.sources) && o.sources.length ? o.sources : ['wikidata', 'overpass'],
+        ia: Boolean(o.ia),
+        plafond: Math.min(6000, Number(o.plafond) || 6000),
         id,
-        journal,
-        cachePool: join(racine, '.cache', 'pool'),
-      })
-        .then((r) => journal.log('info', `campagne ${r.id} terminée : ${r.resume.pages} pages`))
-        .catch((e) => {
-          journaux.delete(id);
-          console.error(`campagne ${id} interrompue :`, e.message);
-        });
+      };
 
-      return json(res, 201, { id, pages: o.pages ?? 60, slug });
+      const enfant = spawn(process.execPath, ['scripts/campagne-cli.mjs', JSON.stringify(options)], {
+        cwd: racine,
+        detached: true,
+        stdio: 'ignore',
+      });
+      enfant.unref();
+
+      // une ligne d'attente tout de suite, pour que la console ait un journal à suivre
+      setTimeout(() => {
+        if (!existsSync(join(dossier, 'events.jsonl'))) {
+          mkdirSync(dossier, { recursive: true });
+          writeFileSync(join(dossier, 'events.jsonl'), '');
+        }
+      }, 100);
+
+      return json(res, 201, { id, pages: options.pages, slug, detache: true, pid: enfant.pid });
+    }
+
+    if (url.pathname === '/publier' && req.method === 'POST') {
+      let corps = '';
+      for await (const morceau of req) corps += morceau;
+      let o = {};
+      try {
+        o = JSON.parse(corps || '{}');
+      } catch {
+        return json(res, 400, { erreur: 'corps JSON invalide' });
+      }
+      const run = o.run;
+      const journal = run ? journaux.get(run) : null;
+      if (!run || !journal) return json(res, 400, { erreur: 'run inconnu' });
+
+      journal.log('info', 'publication : production du master (toutes les entités admises)');
+      const etapes = [
+        ['produire', ['scripts/produire.mjs', '--run', run, '--all']],
+        ['build', ['scripts/build.mjs', '--master', 'src/master.json']],
+        ['certificat', ['scripts/certificat.mjs', '--run', run]],
+      ];
+
+      (async () => {
+        for (const [nom, args] of etapes) {
+          journal.log('info', `${nom} — démarrage`);
+          const code = await new Promise((resolve) => {
+            const p = spawn(process.execPath, args, { cwd: racine });
+            const lire = (flux) => (bloc) => {
+              for (const ligne of String(bloc).split('\n')) {
+                if (ligne.trim()) journal.log(ligne.startsWith('✗') ? 'error' : 'info', `[${nom}] ${ligne.trim()}`);
+              }
+            };
+            p.stdout.on('data', lire());
+            p.stderr.on('data', lire());
+            p.on('close', resolve);
+          });
+          journal.log(code === 0 ? 'info' : 'error', `${nom} — terminé (code ${code})`);
+          if (code !== 0) break;
+        }
+        journal.log('info', 'publication terminée');
+      })();
+
+      return json(res, 202, { ok: true, run });
     }
 
     if (url.pathname === '/run' && req.method === 'POST') {

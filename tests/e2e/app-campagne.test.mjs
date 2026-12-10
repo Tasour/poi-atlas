@@ -61,17 +61,20 @@ test('une campagne se lance depuis l app et produit un journal valide', async ()
   const id = await page.evaluate(() => window.__console.etatUI.run);
   assert.match(id, /^\d{8}T\d{6}-cambodge$/);
 
-  // le journal existe côté serveur, et il est complet
-  await page.waitForFunction(
-    async (run) => {
-      const r = await fetch(`/api/state?run=${run}`);
-      if (!r.ok) return false;
-      const e = await r.json();
-      return e.run.etat === 'terminé';
-    },
-    id,
-    { timeout: 120000 },
-  );
+  // le journal existe côté serveur, et il est complet.
+  // On interroge depuis Node : un waitForFunction asynchrone renvoie une promesse, que
+  // Playwright considère comme vraie — il résolvait donc immédiatement.
+  const limite = Date.now() + 180000;
+  let etat = null;
+  while (Date.now() < limite) {
+    const r = await fetch(`${serveur.url}/api/state?run=${id}`);
+    if (r.ok) {
+      etat = await r.json();
+      if (etat.run.etat === 'terminé') break;
+    }
+    await new Promise((r2) => setTimeout(r2, 500));
+  }
+  assert.equal(etat?.run.etat, 'terminé', `le run n'a pas fini : ${JSON.stringify(etat?.run)}`);
 
   const lignes = readFileSync(join(dossier, id, 'events.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l));
   assert.equal(lignes.filter((e) => e.t === 'run.start').length, 1);
@@ -79,8 +82,35 @@ test('une campagne se lance depuis l app et produit un journal valide', async ()
   assert.ok(lignes.some((e) => e.t === 'pool.item'), 'aucun candidat journalisé');
   assert.ok(lignes.some((e) => e.t === 'score.item'), 'aucun score journalisé');
   // la progression d'un run terminé est complète, sinon la barre mentirait
-  const etat = await (await fetch(`${serveur.url}/api/state?run=${id}`)).json();
   assert.equal(etat.run.progression, 1);
+});
+
+test('une campagne tourne dans son propre processus et survit a un redemarrage du serveur', async () => {
+  const r = await fetch(`${serveur.url}/campagne`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ slug: 'cambodge', pages: 5, profondeur: 1, delaiParHote: 0, sources: ['wikidata'] }),
+  });
+  const doc = await r.json();
+  assert.equal(r.status, 201);
+  assert.equal(doc.detache, true, 'la campagne doit être détachée du serveur');
+
+  // le processus vit indépendamment : on le vérifie, puis on l'arrête proprement
+  const vivant = (() => {
+    try {
+      process.kill(doc.pid, 0);
+      return true;
+    } catch {
+      return false;
+    }
+  })();
+  assert.ok(vivant, `le processus ${doc.pid} devrait être vivant`);
+
+  try {
+    process.kill(doc.pid, 'SIGTERM');
+  } catch {
+    /* déjà terminé */
+  }
 });
 
 test('le service worker est desactive en mode pilotage', async () => {

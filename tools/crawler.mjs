@@ -199,6 +199,7 @@ export async function explorer({
   fichierEtat = null,
   surPage = null,
   sauverToutes = 50,
+  doitArreter = null,
 }) {
   const b = { ...BORNES, ...bornes };
   const courant = etat ?? { vus: {}, faits: [], profondeur: {}, file: [] };
@@ -226,6 +227,11 @@ export async function explorer({
   });
 
   while (file.length && pages < b.pages) {
+    // arrêt piloté par l'appelant (saturation mesurée sur les candidats, pas sur les mentions)
+    if (doitArreter && doitArreter({ pages, file: file.length })) {
+      arret = 'saturation';
+      break;
+    }
     const { url, profondeur } = file.shift();
     if (courant.vus[url]) continue;
 

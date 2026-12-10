@@ -25,7 +25,7 @@ const etatUI = {
   seuils: { A: 7.5, B: 4.5 },
 };
 
-const VUES = ['campagne', 'apercu', 'pool', 'crawl', 'mentions', 'revue', 'enrich', 'score', 'build'];
+const VUES = ['campagne', 'apercu', 'pool', 'crawl', 'mentions', 'revue', 'enrich', 'score', 'build', 'certificat'];
 const el = (balise, classe, texte) => {
   const n = document.createElement(balise);
   if (classe) n.className = classe;
@@ -808,6 +808,61 @@ function rendreCampagne(etat) {
   for (const [k, v] of lignes) dl.append(el('dt', null, k), el('dd', null, String(v)));
 }
 
+// ---------------------------------------------------------------- complétude
+
+let certificatCharge = null;
+
+async function chargerCertificat() {
+  if (certificatCharge) return certificatCharge;
+  try {
+    const r = await fetch('../../data/certificat.json', { cache: 'no-store' });
+    certificatCharge = r.ok ? await r.json() : null;
+  } catch {
+    certificatCharge = null;
+  }
+  return certificatCharge;
+}
+
+async function rendreCertificat() {
+  const cert = await chargerCertificat();
+  const verdict = $('#certificat-verdict');
+  const liste = $('#certificat-lignes');
+  const angles = $('#angles');
+  liste.replaceChildren();
+  angles.replaceChildren();
+
+  if (!cert) {
+    verdict.textContent = 'Aucun certificat publié : lance une production, puis relance le build.';
+    verdict.dataset.etat = 'attente';
+    return;
+  }
+
+  const bloquantes = cert.lignes.filter((l) => l.bloquant);
+  const vertesB = bloquantes.filter((l) => l.ok).length;
+  const vertesT = cert.lignes.filter((l) => l.ok).length;
+  verdict.textContent = cert.complet
+    ? `Complet — ${vertesB}/${bloquantes.length} conditions bloquantes vertes (${vertesT}/${cert.lignes.length} lignes au total).`
+    : `Incomplet — ${vertesB}/${bloquantes.length} conditions bloquantes vertes. Ce qui manque est nommé ci-dessous.`;
+  verdict.dataset.etat = cert.complet ? 'ok' : 'alerte';
+
+  for (const l of cert.lignes) {
+    const li = el('li', 'certificat-ligne');
+    li.dataset.ok = String(l.ok);
+    li.append(el('span', 'c-marque', l.ok ? '✓' : '✗'), el('span', 'c-nom', l.libelle), el('span', 'c-valeur', l.valeur));
+    if (l.detail?.length) {
+      const d = el('p', 'c-detail', l.detail.join(' · '));
+      li.append(d);
+    }
+    liste.append(li);
+  }
+
+  for (const a of cert.angles_morts ?? []) {
+    const li = el('li', null, `${a.libelle} : ${a.valeur ?? '—'}`);
+    if (a.exemple?.length) li.append(el('span', 'note', ` (${a.exemple.join(', ')})`));
+    angles.append(li);
+  }
+}
+
 // ---------------------------------------------------------------- onglets
 
 /** Écrit run et vue dans l'URL, sans jamais en perdre un. */
@@ -875,7 +930,9 @@ function rendre(forcer = false) {
   $('#progres').setAttribute('aria-valuenow', String(pct));
   $('#progres-texte').textContent = `${fmt(Math.min(fait, attendu))} / ${fmt(attendu)} · ${pct} %`;
 
-  if (etatUI.vue === 'campagne') {
+  if (etatUI.vue === 'certificat') {
+    rendreCertificat();
+  } else if (etatUI.vue === 'campagne') {
     rendreCampagne(etat);
   } else if (etatUI.vue === 'apercu') {
     rendreEtapes(etat);
@@ -1026,6 +1083,32 @@ for (const sel of ['#filtre-pool-statut', '#filtre-pool-source', '#filtre-mentio
   $(sel).addEventListener('change', () => rendre(true));
 }
 brancherOnglets();
+
+$('#publier').addEventListener('click', async () => {
+  const bouton = $('#publier');
+  if (!etatUI.local) {
+    $('#publier-note').textContent = 'publication disponible uniquement en mode pilotage';
+    return;
+  }
+  if (!etatUI.run) return;
+  bouton.disabled = true;
+  bouton.textContent = 'Publication…';
+  try {
+    const r = await fetch('/publier', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ run: etatUI.run }),
+    });
+    const doc = await r.json();
+    if (!r.ok) throw new Error(doc.erreur ?? `HTTP ${r.status}`);
+    $('#publier-note').textContent = 'publication lancée : suis le journal ci-dessous';
+  } catch (e) {
+    $('#publier-note').textContent = `échec : ${e.message}`;
+  } finally {
+    bouton.disabled = false;
+    bouton.textContent = 'Publier tout';
+  }
+});
 
 $('#form-campagne').addEventListener('submit', (e) => {
   e.preventDefault();
