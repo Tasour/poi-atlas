@@ -53,12 +53,24 @@ async function precacher() {
 }
 
 async function activer() {
-  const noms = await caches.keys();
-  const garder = new Set([cacheApp]);
-  for (const nom of noms) {
-    // les packs de tuiles sont gérés par l'utilisateur : on n'y touche pas
-    if (nom.startsWith(PREFIXE_TUILES)) continue;
-    if (nom.startsWith(PREFIXE_APP) && !garder.has(nom)) await caches.delete(nom);
+  // On relit le manifeste au lieu de compter sur `cacheApp` : le navigateur peut
+  // arrêter puis relancer un service worker entre install et activate, et la variable
+  // de module serait alors nulle — ce qui supprimait le cache qu'on venait de remplir.
+  // Sans nom de cache sûr, on ne supprime rien.
+  let garder = cacheApp;
+  try {
+    const manifeste = await lireManifeste();
+    garder = `${PREFIXE_APP}${manifeste.empreinte}`;
+    cacheApp = garder;
+  } catch {
+    /* hors ligne : on garde tout */
+  }
+
+  if (garder) {
+    for (const nom of await caches.keys()) {
+      if (nom.startsWith(PREFIXE_TUILES)) continue; // packs gérés par l'utilisateur
+      if (nom.startsWith(PREFIXE_APP) && nom !== garder) await caches.delete(nom);
+    }
   }
   await self.clients.claim();
 }
