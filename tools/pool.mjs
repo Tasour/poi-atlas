@@ -77,10 +77,10 @@ SELECT ?item ?itemLabel ?coord ?image ?sitelinks ?frwiki ?enwiki (GROUP_CONCAT(D
   ?item wdt:P17 wd:Q424 ; wdt:P625 ?coord .
   ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 1)
   OPTIONAL { ?item wdt:P18 ?image }
-  OPTIONAL { ?item skos:altLabel ?alt . FILTER(LANG(?alt) IN ("fr", "en")) }
+  OPTIONAL { ?item skos:altLabel ?alt . FILTER(LANG(?alt) IN ("fr", "en", "km")) }
   OPTIONAL { ?frwiki schema:about ?item ; schema:isPartOf <https://fr.wikipedia.org/> . }
   OPTIONAL { ?enwiki schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en,km". }
 }
 GROUP BY ?item ?itemLabel ?coord ?image ?sitelinks ?frwiki ?enwiki
 LIMIT 3000`;
@@ -327,6 +327,49 @@ export async function depuisWikivoyageLieux({ cache, nomPays = 'Cambodge', geoco
     });
   }
   return candidats;
+}
+
+/**
+ * Titres des articles Wikipédia **en khmer** pour les entités notables.
+ *
+ * Aucun Wikivoyage khmer n'existe (km.wikivoyage.org renvoie 404), mais km.wikipedia
+ * possède les articles des temples. Sans corpus khmer, des lieux entiers peuvent manquer —
+ * c'est le dernier angle mort du certificat.
+ */
+export async function titresKhmers({ ids, cache, limite = 200 }) {
+  const fichier = cache ? join(cache, 'titres-km.json') : null;
+  const table = fichier && existsSync(fichier) ? JSON.parse(readFileSync(fichier, 'utf8')) : {};
+  const manquants = ids.filter((id) => !(id in table));
+
+  for (let i = 0; i < manquants.length; i += 50) {
+    const lot = manquants.slice(i, i + 50);
+    const url =
+      'https://www.wikidata.org/w/api.php?action=wbgetentities&props=sitelinks&sitefilter=kmwiki' +
+      `&ids=${lot.join('|')}&format=json&origin=*`;
+    try {
+      const r = await fetch(url, {
+        headers: { 'user-agent': 'poi-atlas/0.1 (+https://github.com/Tasour/poi-atlas)' },
+        signal: AbortSignal.timeout(25000),
+      });
+      const doc = await r.json();
+      for (const [qid, ent] of Object.entries(doc.entities ?? {})) {
+        table[qid] = ent.sitelinks?.kmwiki?.title ?? null;
+      }
+      for (const id of lot) if (!(id in table)) table[id] = null;
+    } catch {
+      /* on garde ce qu'on a */
+    }
+  }
+
+  if (fichier) {
+    mkdirSync(cache, { recursive: true });
+    writeFileSync(fichier, JSON.stringify(table));
+  }
+
+  return Object.entries(table)
+    .filter(([, titre]) => titre)
+    .slice(0, limite)
+    .map(([id, titre]) => ({ id, titre }));
 }
 
 /** Construit le vivier complet et l'écrit. I/O : à appeler depuis un script. */

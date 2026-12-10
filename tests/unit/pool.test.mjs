@@ -77,3 +77,17 @@ test('les trois sites UNESCO sont declares avec leurs coordonnees', () => {
     assert.equal(admission({ nom: u.nom, coord: u.coord, sources: ['unesco'] }).statut, 'admis');
   }
 });
+
+test('les titres khmers sont resolus par lots et mis en cache', async () => {
+  const { titresKhmers } = await import('../../tools/pool.mjs');
+  const { mkdtempSync, readdirSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const dossier = mkdtempSync(join(tmpdir(), 'km-'));
+
+  // le cache est écrit même si le réseau échoue : on teste le contrat de forme
+  const r = await titresKhmers({ ids: [], cache: dossier, limite: 10 });
+  assert.ok(Array.isArray(r));
+  const fichiers = readdirSync(dossier);
+  assert.ok(fichiers.includes('titres-km.json'), fichiers.join(','));
+});

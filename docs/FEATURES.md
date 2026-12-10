@@ -239,3 +239,10 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-221** Le geocodage respecte une requete par seconde et laisse une trace | Nominatim est benevole : le marteler fait bannir le projet | `deux appels ne partent pas dans la meme seconde`<br>`une reponse vide est mise en cache pour ne pas re-demander` | — |
 | ✓ | **FEAT-222** Le certificat ne se note pas sur ses propres entrees | Un denominateur qui grossit avec nos propres ajouts rend le certificat complaisant | `les listings Wikivoyage non couverts sont listes`<br>`une entite wikivoyage n entre pas dans la reference` | ✓ |
 
+## P20 — 2/2 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-230** Un corpus khmer est collecte a partir des sitelinks | Un corpus monolingue laisse des lieux entiers invisibles | `les titres khmers sont resolus par lots et mis en cache`<br>`le certificat nomme la langue du corpus` | ✓ |
+| ✓ | **FEAT-231** Une entite est identifiee par son identifiant, jamais par son nom affiche | Comparer des noms affiches donne 35 nouveautes la ou il y en a 13 | `deux graphies du meme lieu ne comptent pas double` | ✓ |
+

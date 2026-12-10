@@ -30,13 +30,13 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Angkor_Vat"
       },
-      "score": 13.6,
+      "score": 13.81,
       "tier": "A",
       "trace": {
         "domaines": 74,
         "forums": 0,
         "langues": 1,
-        "mentions": 107,
+        "mentions": 136,
         "pageviews_30j": 133713,
         "sitelinks": 140
       },
@@ -66,13 +66,13 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Angkor"
       },
-      "score": 13.37,
+      "score": 13.38,
       "tier": "A",
       "trace": {
-        "domaines": 87,
+        "domaines": 86,
         "forums": 0,
         "langues": 1,
-        "mentions": 148,
+        "mentions": 151,
         "pageviews_30j": 24001,
         "sitelinks": 91
       },
@@ -109,13 +109,13 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Tuol_Sleng"
       },
-      "score": 11.83,
+      "score": 11.86,
       "tier": "A",
       "trace": {
-        "domaines": 51,
+        "domaines": 52,
         "forums": 0,
         "langues": 1,
-        "mentions": 60,
+        "mentions": 61,
         "pageviews_30j": 53373,
         "sitelinks": 43
       },
@@ -150,54 +150,15 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Bayon_(Angkor)"
       },
-      "score": 11.6,
+      "score": 11.65,
       "tier": "A",
       "trace": {
         "domaines": 53,
         "forums": 0,
         "langues": 1,
-        "mentions": 70,
+        "mentions": 75,
         "pageviews_30j": 7880,
         "sitelinks": 44
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "alias": [
-        "ប្រាសាទតាព្រហ្ម"
-      ],
-      "cat": "patrimoine",
-      "coord": [
-        103.8892,
-        13.435
-      ],
-      "foule": "très fréquenté",
-      "id": "Q592846",
-      "media": {
-        "alt": "Photographie de Ta Prohm",
-        "auteur": "Dmitry A. Mottl",
-        "card": "img/q592846-800.avif",
-        "hero": "img/q592846-1600.avif",
-        "licence": "CC BY-SA 4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Ta_Prohm.JPG",
-        "thumb": "img/q592846-320.avif"
-      },
-      "nom": "Ta Prohm",
-      "resume": "Ta Prohm, originellement appelé Rājavihara, est un temple du site d'Angkor au Cambodge, construit entre la fin du XIIe siècle et le début du XIIIe siècle. Le Ta Prohm, tout comme le Bayon, fut construit sous le règne du dernier grand roi de l'empire khmer Jayavarman VII adepte du bouddhisme mahāyāna.",
-      "resume_src": {
-        "lang": "fr",
-        "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Ta_Prohm"
-      },
-      "score": 11.14,
-      "tier": "A",
-      "trace": {
-        "domaines": 50,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 64,
-        "pageviews_30j": 7249,
-        "sitelinks": 27
       },
       "verifie": "2026-12-10"
     },
@@ -229,15 +190,54 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Angkor_Thom"
       },
-      "score": 10.9,
+      "score": 11.31,
       "tier": "A",
       "trace": {
         "domaines": 34,
         "forums": 0,
         "langues": 1,
-        "mentions": 42,
+        "mentions": 68,
         "pageviews_30j": 6891,
         "sitelinks": 55
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "alias": [
+        "ប្រាសាទតាព្រហ្ម"
+      ],
+      "cat": "patrimoine",
+      "coord": [
+        103.8892,
+        13.435
+      ],
+      "foule": "très fréquenté",
+      "id": "Q592846",
+      "media": {
+        "alt": "Photographie de Ta Prohm",
+        "auteur": "Dmitry A. Mottl",
+        "card": "img/q592846-800.avif",
+        "hero": "img/q592846-1600.avif",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ta_Prohm.JPG",
+        "thumb": "img/q592846-320.avif"
+      },
+      "nom": "Ta Prohm",
+      "resume": "Ta Prohm, originellement appelé Rājavihara, est un temple du site d'Angkor au Cambodge, construit entre la fin du XIIe siècle et le début du XIIIe siècle. Le Ta Prohm, tout comme le Bayon, fut construit sous le règne du dernier grand roi de l'empire khmer Jayavarman VII adepte du bouddhisme mahāyāna.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Ta_Prohm"
+      },
+      "score": 11.22,
+      "tier": "A",
+      "trace": {
+        "domaines": 51,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 69,
+        "pageviews_30j": 7249,
+        "sitelinks": 27
       },
       "verifie": "2026-12-10"
     },
@@ -271,13 +271,13 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Temple_de_Preah_Vihear"
       },
-      "score": 10.23,
+      "score": 10.29,
       "tier": "A",
       "trace": {
-        "domaines": 23,
+        "domaines": 24,
         "forums": 0,
         "langues": 1,
-        "mentions": 30,
+        "mentions": 31,
         "pageviews_30j": 5907,
         "sitelinks": 53
       },
@@ -311,13 +311,13 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Banteay_Srei"
       },
-      "score": 10.09,
+      "score": 10.19,
       "tier": "A",
       "trace": {
-        "domaines": 28,
+        "domaines": 27,
         "forums": 0,
         "langues": 1,
-        "mentions": 32,
+        "mentions": 37,
         "pageviews_30j": 5134,
         "sitelinks": 32
       },
@@ -350,13 +350,13 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Koh_Ker"
       },
-      "score": 9.33,
+      "score": 9.37,
       "tier": "A",
       "trace": {
         "domaines": 18,
         "forums": 0,
         "langues": 1,
-        "mentions": 21,
+        "mentions": 22,
         "pageviews_30j": 4234,
         "sitelinks": 32
       },
@@ -390,10 +390,10 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Beng_Mealea"
       },
-      "score": 9.23,
+      "score": 9.27,
       "tier": "A",
       "trace": {
-        "domaines": 22,
+        "domaines": 23,
         "forums": 0,
         "langues": 1,
         "mentions": 28,
@@ -430,13 +430,13 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Preah_Khan"
       },
-      "score": 9.06,
+      "score": 9.18,
       "tier": "A",
       "trace": {
-        "domaines": 19,
+        "domaines": 20,
         "forums": 0,
         "langues": 1,
-        "mentions": 22,
+        "mentions": 24,
         "pageviews_30j": 1915,
         "sitelinks": 24
       },
@@ -469,15 +469,57 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Phnom_Kulen"
       },
-      "score": 8.68,
+      "score": 8.73,
       "tier": "A",
       "trace": {
         "domaines": 15,
         "forums": 0,
         "langues": 1,
-        "mentions": 18,
+        "mentions": 19,
         "pageviews_30j": 1966,
         "sitelinks": 23
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "alias": [
+        "rivière aux mille Lingas",
+        "Valley of Thousand Lingas",
+        "River of 1000 Lingas",
+        "ក្បាលស្ពាន"
+      ],
+      "cat": "patrimoine",
+      "coord": [
+        104.0151,
+        13.6874
+      ],
+      "foule": "très fréquenté",
+      "id": "Q1092603",
+      "media": {
+        "alt": "Photographie de Kbal Spean",
+        "auteur": "Prerit https://www.flickr.com/people/prerit/",
+        "card": "img/q1092603-800.avif",
+        "hero": "img/q1092603-1600.avif",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:KbalSpean.jpg",
+        "thumb": "img/q1092603-320.avif"
+      },
+      "nom": "Kbal Spean",
+      "resume": "Kbal Spean est un site archéologique d'Angkor, bien connu pour son spectaculaire lit de rivière sculpté, au creux de la jungle au nord-est d'Angkor dans le parc national de Phnom Kulen, sur le plateau du Phnom Kulen, à 10 km. au nord de Banteay Srei.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Kbal_Spean"
+      },
+      "score": 8.71,
+      "tier": "A",
+      "trace": {
+        "domaines": 12,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 39,
+        "pageviews_30j": 1328,
+        "sitelinks": 13
       },
       "verifie": "2026-12-10"
     },
@@ -510,10 +552,10 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Sambor_Prei_Kuk"
       },
-      "score": 8.53,
+      "score": 8.6,
       "tier": "A",
       "trace": {
-        "domaines": 11,
+        "domaines": 12,
         "forums": 0,
         "langues": 1,
         "mentions": 16,
@@ -521,6 +563,84 @@
         "sitelinks": 32
       },
       "unesco": true,
+      "verifie": "2026-12-10"
+    },
+    {
+      "alias": [
+        "លានជល់ដំរី"
+      ],
+      "cat": "patrimoine",
+      "coord": [
+        103.8586,
+        13.4458
+      ],
+      "foule": "très fréquenté",
+      "id": "Q767080",
+      "media": {
+        "alt": "Photographie de terrasse des éléphants",
+        "auteur": "Diego Delso",
+        "card": "img/q767080-800.avif",
+        "hero": "img/q767080-1600.avif",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Terraza_de_los_Elefantes,_Angkor_Thom,_Camboya,_2013-08-16,_DD_04.jpg",
+        "thumb": "img/q767080-320.avif"
+      },
+      "nom": "terrasse des éléphants",
+      "resume": "La terrasse des Éléphants se situe près du centre de la cité d'Angkor Thom, devant les ruines du Palais Royal, sur le site d'Angkor au Cambodge. C'est un des chefs-d'œuvre de l'art khmer. De nombreux remaniements se sont échelonnés au cours de son édification, à la fin du XIIe siècle au cours du règne de Jayavarman VII. Elle se prolonge sur le côté Nord par la terrasse du Roi lépreux.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Terrasse_des_%C3%89l%C3%A9phants"
+      },
+      "score": 8.22,
+      "tier": "A",
+      "trace": {
+        "domaines": 7,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 32,
+        "pageviews_30j": 830,
+        "sitelinks": 18
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "alias": [
+        "លានស្តេចគំលង់"
+      ],
+      "cat": "patrimoine",
+      "coord": [
+        103.8589,
+        13.4476
+      ],
+      "foule": "très fréquenté",
+      "id": "Q616520",
+      "media": {
+        "alt": "Photographie de terrasse du Roi lépreux",
+        "auteur": "Olaf Tausch",
+        "card": "img/q616520-800.avif",
+        "hero": "img/q616520-1600.avif",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Angkor_Thom_Terrasse_des_Lepra-K%C3%B6nigs_03.jpg",
+        "thumb": "img/q616520-320.avif"
+      },
+      "nom": "terrasse du Roi lépreux",
+      "resume": "La terrasse du Roi lépreux est située au nord de la terrasse des Éléphants, dans l'ancienne ville d'Angkor Thom, sur le site d'Angkor, au Cambodge. Cet ensemble appartient au groupe architectural du palais royal avec le temple personnel des rois, le Phimeanakas, qui s'élève à proximité du Baphuon, le temple funéraire. Elle date du XIIe siècle, mais a eu une histoire complexe.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Terrasse_du_Roi_l%C3%A9preux"
+      },
+      "score": 7.94,
+      "tier": "A",
+      "trace": {
+        "domaines": 5,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 30,
+        "pageviews_30j": 1102,
+        "sitelinks": 17
+      },
       "verifie": "2026-12-10"
     },
     {
@@ -604,48 +724,6 @@
     },
     {
       "alias": [
-        "rivière aux mille Lingas",
-        "Valley of Thousand Lingas",
-        "River of 1000 Lingas",
-        "ក្បាលស្ពាន"
-      ],
-      "cat": "patrimoine",
-      "coord": [
-        104.0151,
-        13.6874
-      ],
-      "foule": "très fréquenté",
-      "id": "Q1092603",
-      "media": {
-        "alt": "Photographie de Kbal Spean",
-        "auteur": "Prerit https://www.flickr.com/people/prerit/",
-        "card": "img/q1092603-800.avif",
-        "hero": "img/q1092603-1600.avif",
-        "licence": "CC BY-SA 2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:KbalSpean.jpg",
-        "thumb": "img/q1092603-320.avif"
-      },
-      "nom": "Kbal Spean",
-      "resume": "Kbal Spean est un site archéologique d'Angkor, bien connu pour son spectaculaire lit de rivière sculpté, au creux de la jungle au nord-est d'Angkor dans le parc national de Phnom Kulen, sur le plateau du Phnom Kulen, à 10 km. au nord de Banteay Srei.",
-      "resume_src": {
-        "lang": "fr",
-        "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Kbal_Spean"
-      },
-      "score": 7.73,
-      "tier": "A",
-      "trace": {
-        "domaines": 11,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 13,
-        "pageviews_30j": 1328,
-        "sitelinks": 13
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "alias": [
         "parc national de Bokor",
         "Phnom Bokor National Park",
         "Bokor National Park",
@@ -695,10 +773,10 @@
       "foule": "très fréquenté",
       "id": "osm:node/469234969",
       "nom": "Angkor Wat",
-      "score": 7.65,
+      "score": 7.66,
       "tier": "A",
       "trace": {
-        "domaines": 69,
+        "domaines": 70,
         "forums": 0,
         "langues": 0,
         "mentions": 94,
@@ -734,13 +812,13 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Pr%C3%A8_Rup"
       },
-      "score": 7.47,
+      "score": 7.6,
       "tier": "A",
       "trace": {
         "domaines": 7,
         "forums": 0,
         "langues": 1,
-        "mentions": 11,
+        "mentions": 13,
         "pageviews_30j": 1103,
         "sitelinks": 20
       },
@@ -773,116 +851,54 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Banteay_Kdei"
       },
-      "score": 7.22,
+      "score": 7.59,
       "tier": "A",
       "trace": {
-        "domaines": 7,
+        "domaines": 8,
         "forums": 0,
         "langues": 1,
-        "mentions": 7,
+        "mentions": 10,
         "pageviews_30j": 915,
         "sitelinks": 25
       },
       "verifie": "2026-12-10"
     },
     {
-      "cat": "nature",
+      "alias": [
+        "ស្រះស្រង់"
+      ],
+      "cat": "patrimoine",
       "coord": [
-        106.998,
-        14.3257
+        103.9067,
+        13.431
       ],
       "foule": "très fréquenté",
-      "id": "Q2235932",
+      "id": "Q609935",
       "media": {
-        "alt": "Photographie de parc national de Virachey",
-        "auteur": "Mangoholic2 (talk)",
-        "card": "img/q2235932-800.avif",
-        "hero": "img/q2235932-1600.avif",
-        "licence": "CC BY-SA 3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Veal_thom.jpg",
-        "thumb": "img/q2235932-320.avif"
+        "alt": "Photographie de Srah Srang",
+        "auteur": "Melancholia i at English Wikipedia",
+        "card": "img/q609935-800.avif",
+        "hero": "img/q609935-1600.avif",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Srah_Srang.JPG",
+        "thumb": "img/q609935-320.avif"
       },
-      "nom": "parc national de Virachey",
-      "resume": "Le parc national de Virachey est un parc national situé au nord-est du Cambodge.",
+      "nom": "Srah Srang",
+      "resume": "Srah Srang ou « le bain royal » est un bassin parementé situé à Angkor (Cambodge), au sud du baray oriental, immédiatement à l'est du temple de Banteay Kdei. Il mesure 700 m par 350. La terrasse et les pourtours sont en grès.",
       "resume_src": {
         "lang": "fr",
         "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Virachey"
+        "url": "https://fr.wikipedia.org/wiki/Srah_Srang"
       },
-      "score": 7.15,
+      "score": 7.55,
       "tier": "A",
       "trace": {
-        "domaines": 8,
+        "domaines": 4,
         "forums": 0,
         "langues": 1,
-        "mentions": 9,
-        "pageviews_30j": 323,
-        "sitelinks": 20
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.9741,
-        13.336
-      ],
-      "foule": "très fréquenté",
-      "id": "Q788982",
-      "media": {
-        "alt": "Photographie de Bakong",
-        "auteur": "Culexx",
-        "card": "img/q788982-800.avif",
-        "hero": "img/q788982-1600.avif",
-        "licence": "CC BY-SA 3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Bakong_Wiki.jpg",
-        "thumb": "img/q788982-320.avif"
-      },
-      "nom": "Bakong",
-      "resume": "Le Bakong est le temple d'état d'Indravarman Ier, consacré en 881.",
-      "resume_src": {
-        "lang": "fr",
-        "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Bakong"
-      },
-      "score": 7.12,
-      "tier": "A",
-      "trace": {
-        "domaines": 6,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 7,
-        "pageviews_30j": 1148,
-        "sitelinks": 24
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.9722,
-        13.3419
-      ],
-      "foule": "très fréquenté",
-      "id": "Q1015194",
-      "media": {
-        "alt": "Photographie de Roluos",
-        "auteur": "Damien @ Flickr",
-        "card": "img/q1015194-800.avif",
-        "licence": "CC BY 2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Roluos_(4457989967).jpg",
-        "thumb": "img/q1015194-320.avif"
-      },
-      "nom": "Roluos",
-      "score": 7.09,
-      "tier": "B",
-      "trace": {
-        "domaines": 9,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 10,
-        "pageviews_30j": 585,
-        "sitelinks": 11
+        "mentions": 30,
+        "pageviews_30j": 444,
+        "sitelinks": 16
       },
       "verifie": "2026-12-10"
     },
@@ -901,6 +917,7 @@
         "alt": "Photographie de musée national du Cambodge",
         "auteur": "Marcin Konsek",
         "card": "img/q1929750-800.avif",
+        "hero": "img/q1929750-1600.avif",
         "licence": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Muzeum_Narodowe_Kambod%C5%BCy_(10).jpg",
         "thumb": "img/q1929750-320.avif"
@@ -912,13 +929,13 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_du_Cambodge"
       },
-      "score": 7.07,
-      "tier": "B",
+      "score": 7.3,
+      "tier": "A",
       "trace": {
-        "domaines": 6,
+        "domaines": 7,
         "forums": 0,
         "langues": 1,
-        "mentions": 6,
+        "mentions": 7,
         "pageviews_30j": 1694,
         "sitelinks": 23
       },
@@ -951,15 +968,152 @@
         "licence": "CC BY-SA 4.0",
         "url": "https://fr.wikipedia.org/wiki/Phnom_Bakheng"
       },
-      "score": 7,
+      "score": 7.27,
       "tier": "B",
       "trace": {
         "domaines": 6,
         "forums": 0,
         "langues": 1,
-        "mentions": 7,
+        "mentions": 10,
         "pageviews_30j": 1085,
         "sitelinks": 20
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9741,
+        13.336
+      ],
+      "foule": "très fréquenté",
+      "id": "Q788982",
+      "media": {
+        "alt": "Photographie de Bakong",
+        "auteur": "Culexx",
+        "card": "img/q788982-800.avif",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bakong_Wiki.jpg",
+        "thumb": "img/q788982-320.avif"
+      },
+      "nom": "Bakong",
+      "resume": "Le Bakong est le temple d'état d'Indravarman Ier, consacré en 881.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Bakong"
+      },
+      "score": 7.23,
+      "tier": "B",
+      "trace": {
+        "domaines": 6,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 8,
+        "pageviews_30j": 1148,
+        "sitelinks": 24
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9722,
+        13.3419
+      ],
+      "foule": "très fréquenté",
+      "id": "Q1015194",
+      "media": {
+        "alt": "Photographie de Roluos",
+        "auteur": "Damien @ Flickr",
+        "card": "img/q1015194-800.avif",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Roluos_(4457989967).jpg",
+        "thumb": "img/q1015194-320.avif"
+      },
+      "nom": "Roluos",
+      "score": 7.16,
+      "tier": "B",
+      "trace": {
+        "domaines": 9,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 11,
+        "pageviews_30j": 585,
+        "sitelinks": 11
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        106.998,
+        14.3257
+      ],
+      "foule": "très fréquenté",
+      "id": "Q2235932",
+      "media": {
+        "alt": "Photographie de parc national de Virachey",
+        "auteur": "Mangoholic2 (talk)",
+        "card": "img/q2235932-800.avif",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Veal_thom.jpg",
+        "thumb": "img/q2235932-320.avif"
+      },
+      "nom": "parc national de Virachey",
+      "resume": "Le parc national de Virachey est un parc national situé au nord-est du Cambodge.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Virachey"
+      },
+      "score": 7.06,
+      "tier": "B",
+      "trace": {
+        "domaines": 8,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 8,
+        "pageviews_30j": 323,
+        "sitelinks": 20
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "alias": [
+        "ប្រាសាទតាសោម"
+      ],
+      "cat": "patrimoine",
+      "coord": [
+        103.9128,
+        13.4645
+      ],
+      "foule": "fréquenté",
+      "id": "Q1092609",
+      "media": {
+        "alt": "Photographie de Ta Som",
+        "auteur": "Henry Flower at English Wikipedia",
+        "card": "img/q1092609-800.avif",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tasomeastgop3east.jpg",
+        "thumb": "img/q1092609-320.avif"
+      },
+      "nom": "Ta Som",
+      "resume": "Le Ta Som est un temple bouddhiste sur le site d'Angkor au Cambodge.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Ta_Som"
+      },
+      "score": 6.88,
+      "tier": "B",
+      "trace": {
+        "domaines": 6,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 8,
+        "pageviews_30j": 543,
+        "sitelinks": 18
       },
       "verifie": "2026-12-10"
     },
@@ -1034,44 +1188,6 @@
       "verifie": "2026-12-10"
     },
     {
-      "alias": [
-        "លានជល់ដំរី"
-      ],
-      "cat": "patrimoine",
-      "coord": [
-        103.8586,
-        13.4458
-      ],
-      "foule": "fréquenté",
-      "id": "Q767080",
-      "media": {
-        "alt": "Photographie de terrasse des éléphants",
-        "auteur": "Diego Delso",
-        "card": "img/q767080-800.avif",
-        "licence": "CC BY-SA 3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Terraza_de_los_Elefantes,_Angkor_Thom,_Camboya,_2013-08-16,_DD_04.jpg",
-        "thumb": "img/q767080-320.avif"
-      },
-      "nom": "terrasse des éléphants",
-      "resume": "La terrasse des Éléphants se situe près du centre de la cité d'Angkor Thom, devant les ruines du Palais Royal, sur le site d'Angkor au Cambodge. C'est un des chefs-d'œuvre de l'art khmer. De nombreux remaniements se sont échelonnés au cours de son édification, à la fin du XIIe siècle au cours du règne de Jayavarman VII. Elle se prolonge sur le côté Nord par la terrasse du Roi lépreux.",
-      "resume_src": {
-        "lang": "fr",
-        "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Terrasse_des_%C3%89l%C3%A9phants"
-      },
-      "score": 6.76,
-      "tier": "B",
-      "trace": {
-        "domaines": 6,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 6,
-        "pageviews_30j": 830,
-        "sitelinks": 18
-      },
-      "verifie": "2026-12-10"
-    },
-    {
       "cat": "patrimoine",
       "coord": [
         104.931,
@@ -1080,52 +1196,52 @@
       "foule": "très fréquenté",
       "id": "osm:node/3568660026",
       "nom": "Palais Royal",
-      "score": 6.67,
+      "score": 6.66,
       "tier": "B",
       "trace": {
         "domaines": 40,
         "forums": 0,
         "langues": 0,
-        "mentions": 52,
+        "mentions": 51,
         "sitelinks": 0
       },
       "verifie": "2026-12-10"
     },
     {
       "alias": [
-        "ប្រាសាទតាសោម"
+        "Preah Ko"
       ],
       "cat": "patrimoine",
       "coord": [
-        103.9128,
-        13.4645
+        103.9727,
+        13.3439
       ],
       "foule": "fréquenté",
-      "id": "Q1092609",
+      "id": "Q1092258",
       "media": {
-        "alt": "Photographie de Ta Som",
-        "auteur": "Henry Flower at English Wikipedia",
-        "card": "img/q1092609-800.avif",
-        "licence": "CC BY-SA 3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Tasomeastgop3east.jpg",
-        "thumb": "img/q1092609-320.avif"
+        "alt": "Photographie de Preah Kô",
+        "auteur": "en:User:Markh",
+        "card": "img/q1092258-800.avif",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Praeh_Ko_Markh.jpg",
+        "thumb": "img/q1092258-320.avif"
       },
-      "nom": "Ta Som",
-      "resume": "Le Ta Som est un temple bouddhiste sur le site d'Angkor au Cambodge.",
+      "nom": "Preah Kô",
+      "resume": " Le Preah Kô est le premier temple khmer construit dans la région d'Angkor au Cambodge, sur le site de la capitale d'Indravarman I. Il a été consacré en 880.",
       "resume_src": {
         "lang": "fr",
         "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Ta_Som"
+        "url": "https://fr.wikipedia.org/wiki/Preah_K%C3%B4"
       },
-      "score": 6.53,
+      "score": 6.49,
       "tier": "B",
       "trace": {
-        "domaines": 5,
+        "domaines": 4,
         "forums": 0,
         "langues": 1,
-        "mentions": 6,
-        "pageviews_30j": 543,
-        "sitelinks": 18
+        "mentions": 5,
+        "pageviews_30j": 684,
+        "sitelinks": 25
       },
       "verifie": "2026-12-10"
     },
@@ -1165,44 +1281,6 @@
         "mentions": 8,
         "pageviews_30j": 415,
         "sitelinks": 8
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "alias": [
-        "Preah Ko"
-      ],
-      "cat": "patrimoine",
-      "coord": [
-        103.9727,
-        13.3439
-      ],
-      "foule": "fréquenté",
-      "id": "Q1092258",
-      "media": {
-        "alt": "Photographie de Preah Kô",
-        "auteur": "en:User:Markh",
-        "card": "img/q1092258-800.avif",
-        "licence": "Public domain",
-        "source": "https://commons.wikimedia.org/wiki/File:Praeh_Ko_Markh.jpg",
-        "thumb": "img/q1092258-320.avif"
-      },
-      "nom": "Preah Kô",
-      "resume": " Le Preah Kô est le premier temple khmer construit dans la région d'Angkor au Cambodge, sur le site de la capitale d'Indravarman I. Il a été consacré en 880.",
-      "resume_src": {
-        "lang": "fr",
-        "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Preah_K%C3%B4"
-      },
-      "score": 6.34,
-      "tier": "B",
-      "trace": {
-        "domaines": 4,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 4,
-        "pageviews_30j": 684,
-        "sitelinks": 25
       },
       "verifie": "2026-12-10"
     },
@@ -1278,39 +1356,78 @@
     },
     {
       "alias": [
-        "លានស្តេចគំលង់"
+        "ប្រាសាទតាកែវ"
       ],
       "cat": "patrimoine",
       "coord": [
-        103.8589,
-        13.4476
+        103.882,
+        13.4447
       ],
       "foule": "fréquenté",
-      "id": "Q616520",
+      "id": "Q430246",
       "media": {
-        "alt": "Photographie de terrasse du Roi lépreux",
-        "auteur": "Olaf Tausch",
-        "card": "img/q616520-800.avif",
-        "licence": "CC BY 3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Angkor_Thom_Terrasse_des_Lepra-K%C3%B6nigs_03.jpg",
-        "thumb": "img/q616520-320.avif"
+        "alt": "Photographie de Ta Keo",
+        "auteur": "Liftold at vi.wikipedia",
+        "card": "img/q430246-800.avif",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:DEN_TAKEO.JPG",
+        "thumb": "img/q430246-320.avif"
       },
-      "nom": "terrasse du Roi lépreux",
-      "resume": "La terrasse du Roi lépreux est située au nord de la terrasse des Éléphants, dans l'ancienne ville d'Angkor Thom, sur le site d'Angkor, au Cambodge. Cet ensemble appartient au groupe architectural du palais royal avec le temple personnel des rois, le Phimeanakas, qui s'élève à proximité du Baphuon, le temple funéraire. Elle date du XIIe siècle, mais a eu une histoire complexe.",
+      "nom": "Ta Keo",
+      "resume": "Le Ta Keo est le temple d'État de Jayavarman V, construit sur le site d'Angkor au Cambodge entre la fin du xe siècle début du XIe siècle. \nLes travaux continuèrent pendant le règne de Jayavīravarman mais furent interrompus par l'accession au trône de son rival Sūryavarman Ier en 1010.",
       "resume_src": {
         "lang": "fr",
         "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Terrasse_du_Roi_l%C3%A9preux"
+        "url": "https://fr.wikipedia.org/wiki/Ta_Keo"
       },
-      "score": 6.2,
+      "score": 6.15,
       "tier": "B",
       "trace": {
-        "domaines": 4,
+        "domaines": 2,
         "forums": 0,
         "langues": 1,
-        "mentions": 4,
-        "pageviews_30j": 1102,
-        "sitelinks": 17
+        "mentions": 6,
+        "pageviews_30j": 827,
+        "sitelinks": 22
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "alias": [
+        "Spean Thmor",
+        "ស្ពានថ្ម"
+      ],
+      "cat": "patrimoine",
+      "coord": [
+        103.8775,
+        13.4447
+      ],
+      "foule": "très fréquenté",
+      "id": "Q1092616",
+      "media": {
+        "alt": "Photographie de Spean Thma",
+        "auteur": "Henry Flower at English Wikipedia",
+        "card": "img/q1092616-800.avif",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Speanthmasmall.JPG",
+        "thumb": "img/q1092616-320.avif"
+      },
+      "nom": "Spean Thma",
+      "resume": "Le Spean Thma ou Spean Thmor selon certains textes plus anciens, est un pont sur le site d'Angkor au Cambodge. Il est situé sur la voie qui part de la face Est de la ville, et à proximité des deux temples de Chau Say Tevoda et de Thommanon, en direction de Ta Keo.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Spean_Thma"
+      },
+      "score": 6.12,
+      "tier": "B",
+      "trace": {
+        "domaines": 1,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 26,
+        "pageviews_30j": 93,
+        "sitelinks": 12
       },
       "verifie": "2026-12-10"
     },
@@ -1469,26 +1586,6 @@
       "verifie": "2026-12-10"
     },
     {
-      "cat": "patrimoine",
-      "coord": [
-        103.2928,
-        10.578
-      ],
-      "foule": "très fréquenté",
-      "id": "osm:node/6521969509",
-      "nom": "Snorkeling",
-      "score": 5.69,
-      "tier": "B",
-      "trace": {
-        "domaines": 23,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 28,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
       "cat": "musee",
       "coord": [
         104.929,
@@ -1509,40 +1606,22 @@
       "verifie": "2026-12-10"
     },
     {
-      "alias": [
-        "ស្រះស្រង់"
-      ],
       "cat": "patrimoine",
       "coord": [
-        103.9067,
-        13.431
+        103.2928,
+        10.578
       ],
-      "foule": "fréquenté",
-      "id": "Q609935",
-      "media": {
-        "alt": "Photographie de Srah Srang",
-        "auteur": "Melancholia i at English Wikipedia",
-        "card": "img/q609935-800.avif",
-        "licence": "Public domain",
-        "source": "https://commons.wikimedia.org/wiki/File:Srah_Srang.JPG",
-        "thumb": "img/q609935-320.avif"
-      },
-      "nom": "Srah Srang",
-      "resume": "Srah Srang ou « le bain royal » est un bassin parementé situé à Angkor (Cambodge), au sud du baray oriental, immédiatement à l'est du temple de Banteay Kdei. Il mesure 700 m par 350. La terrasse et les pourtours sont en grès.",
-      "resume_src": {
-        "lang": "fr",
-        "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Srah_Srang"
-      },
-      "score": 5.58,
+      "foule": "très fréquenté",
+      "id": "osm:node/6521969509",
+      "nom": "Snorkeling",
+      "score": 5.62,
       "tier": "B",
       "trace": {
-        "domaines": 3,
+        "domaines": 23,
         "forums": 0,
-        "langues": 1,
-        "mentions": 3,
-        "pageviews_30j": 444,
-        "sitelinks": 16
+        "langues": 0,
+        "mentions": 26,
+        "sitelinks": 0
       },
       "verifie": "2026-12-10"
     },
@@ -1555,14 +1634,53 @@
       "foule": "très fréquenté",
       "id": "osm:way/1009008225",
       "nom": "Museum",
-      "score": 5.55,
+      "score": 5.62,
       "tier": "B",
       "trace": {
-        "domaines": 21,
+        "domaines": 22,
         "forums": 0,
         "langues": 0,
-        "mentions": 26,
+        "mentions": 27,
         "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "alias": [
+        "Vimeanakas",
+        "ប្រាសាទភិមានអាកាស"
+      ],
+      "cat": "patrimoine",
+      "coord": [
+        103.856,
+        13.4457
+      ],
+      "foule": "fréquenté",
+      "id": "Q584347",
+      "media": {
+        "alt": "Photographie de Phimeanakas",
+        "auteur": "Diego Delso",
+        "card": "img/q584347-800.avif",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phimeanakas,_Angkor_Thom,_Camboya,_2013-08-16,_DD_05.jpg",
+        "thumb": "img/q584347-320.avif"
+      },
+      "nom": "Phimeanakas",
+      "resume": " Le Phiméanakas est le temple royal hindouiste dans l'enceinte du palais royal de l'ancienne ville d'Angkor Thom sur le site d'Angkor.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Phimeanakas"
+      },
+      "score": 5.59,
+      "tier": "B",
+      "trace": {
+        "domaines": 2,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 3,
+        "pageviews_30j": 803,
+        "sitelinks": 20
       },
       "verifie": "2026-12-10"
     },
@@ -1622,6 +1740,44 @@
       "verifie": "2026-12-10"
     },
     {
+      "alias": [
+        "ប្រាសាទធម្មនន្ទ"
+      ],
+      "cat": "patrimoine",
+      "coord": [
+        103.8774,
+        13.4471
+      ],
+      "foule": "fréquenté",
+      "id": "Q597206",
+      "media": {
+        "alt": "Photographie de Thommanon",
+        "auteur": "Chris",
+        "card": "img/q597206-800.avif",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Thommanon_Temple,_Angkor,_Cambodia.jpg",
+        "thumb": "img/q597206-320.avif"
+      },
+      "nom": "Thommanon",
+      "resume": "Le Thommanon est un temple hindouiste situé à l’est d'Angkor Thom, au nord de la chaussée qui mène à la Porte de la Victoire.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Thommanon"
+      },
+      "score": 5.47,
+      "tier": "B",
+      "trace": {
+        "domaines": 2,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 3,
+        "pageviews_30j": 396,
+        "sitelinks": 21
+      },
+      "verifie": "2026-12-10"
+    },
+    {
       "cat": "temple",
       "coord": [
         104.923,
@@ -1630,26 +1786,6 @@
       "foule": "très fréquenté",
       "id": "osm:node/1701558979",
       "nom": "Wat Phnom",
-      "score": 5.45,
-      "tier": "B",
-      "trace": {
-        "domaines": 21,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 23,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.5115,
-        10.6267
-      ],
-      "foule": "très fréquenté",
-      "id": "osm:node/4508809735",
-      "nom": "Fish",
       "score": 5.37,
       "tier": "B",
       "trace": {
@@ -1663,94 +1799,59 @@
     },
     {
       "alias": [
-        "ប្រាសាទតាកែវ"
+        "ប្រាសាទចៅសាយទេវតា"
       ],
       "cat": "patrimoine",
       "coord": [
-        103.882,
-        13.4447
+        103.8778,
+        13.4453
       ],
       "foule": "fréquenté",
-      "id": "Q430246",
+      "id": "Q874573",
       "media": {
-        "alt": "Photographie de Ta Keo",
-        "auteur": "Liftold at vi.wikipedia",
-        "card": "img/q430246-800.avif",
-        "licence": "Public domain",
-        "source": "https://commons.wikimedia.org/wiki/File:DEN_TAKEO.JPG",
-        "thumb": "img/q430246-320.avif"
-      },
-      "nom": "Ta Keo",
-      "resume": "Le Ta Keo est le temple d'État de Jayavarman V, construit sur le site d'Angkor au Cambodge entre la fin du xe siècle début du XIe siècle. \nLes travaux continuèrent pendant le règne de Jayavīravarman mais furent interrompus par l'accession au trône de son rival Sūryavarman Ier en 1010.",
-      "resume_src": {
-        "lang": "fr",
-        "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Ta_Keo"
-      },
-      "score": 5.31,
-      "tier": "B",
-      "trace": {
-        "domaines": 1,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 3,
-        "pageviews_30j": 827,
-        "sitelinks": 22
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.9307,
-        11.5685
-      ],
-      "foule": "très fréquenté",
-      "id": "osm:node/2650345620",
-      "nom": "Statues",
-      "score": 5.24,
-      "tier": "B",
-      "trace": {
-        "domaines": 15,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 25,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        104.051,
-        11.3102
-      ],
-      "foule": "fréquenté",
-      "id": "Q1929766",
-      "media": {
-        "alt": "Photographie de parc national de Kirirom",
-        "auteur": "Arie at flickr",
-        "card": "img/q1929766-800.avif",
+        "alt": "Photographie de Chau Say Tevoda",
+        "auteur": "Diego Delso",
+        "card": "img/q874573-800.avif",
         "licence": "CC BY-SA 3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Kirirom_National_Park.jpg",
-        "thumb": "img/q1929766-320.avif"
+        "source": "https://commons.wikimedia.org/wiki/File:Chao_Say_Tevoda,_Angkor,_Camboya,_2013-08-16,_DD_01.JPG",
+        "thumb": "img/q874573-320.avif"
       },
-      "nom": "parc national de Kirirom",
-      "resume": "Le parc national de Kirirom est un parc national situé sur la chaîne des Cardamomes au Cambodge. Sa superficie est de 35 000 hectares.",
+      "nom": "Chau Say Tevoda",
+      "resume": "Chau Say Tevoda est un temple-montagne khmer situé au Cambodge, à l’est d'Angkor Thom.",
       "resume_src": {
         "lang": "fr",
         "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Kirirom"
+        "url": "https://fr.wikipedia.org/wiki/Chau_Say_Tevoda"
       },
-      "score": 5.24,
+      "score": 5.37,
       "tier": "B",
       "trace": {
         "domaines": 2,
         "forums": 0,
         "langues": 1,
-        "mentions": 2,
-        "pageviews_30j": 671,
-        "sitelinks": 18
+        "mentions": 3,
+        "pageviews_30j": 252,
+        "sitelinks": 21
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5115,
+        10.6267
+      ],
+      "foule": "très fréquenté",
+      "id": "osm:node/4508809735",
+      "nom": "Fish",
+      "score": 5.29,
+      "tier": "B",
+      "trace": {
+        "domaines": 19,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 21,
+        "sitelinks": 0
       },
       "verifie": "2026-12-10"
     },
@@ -1833,6 +1934,26 @@
     {
       "cat": "patrimoine",
       "coord": [
+        104.9307,
+        11.5685
+      ],
+      "foule": "très fréquenté",
+      "id": "osm:node/2650345620",
+      "nom": "Statues",
+      "score": 5.05,
+      "tier": "B",
+      "trace": {
+        "domaines": 13,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 23,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         104.8233,
         11.1844
       ],
@@ -1860,37 +1981,37 @@
       "verifie": "2026-12-10"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
-        103.2497,
-        11.1155
+        103.9667,
+        13.3333
       ],
-      "foule": "fréquenté",
-      "id": "Q4350416",
+      "foule": "modéré",
+      "id": "Q957050",
       "media": {
-        "alt": "Photographie de parc national de Botum Sakor",
-        "auteur": "Dean Croshere from Jomtien, Thailand",
-        "card": "img/q4350416-800.avif",
-        "licence": "CC BY 2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:In_the_branches.jpg",
-        "thumb": "img/q4350416-320.avif"
+        "alt": "Photographie de Hariharalaya",
+        "auteur": "Vassil",
+        "card": "img/q957050-800.avif",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Harihara_Mus%C3%A9e_Guimet_897_1.jpg",
+        "thumb": "img/q957050-320.avif"
       },
-      "nom": "parc national de Botum Sakor",
-      "resume": "Le parc national de Botum Sakor est un parc national situé dans les monts des Cardamomes, dans la province de Kaoh Kong et la province de Sihanoukville au sud-ouest du Cambodge, à proximité de l'océan et de zones de mangroves.",
+      "nom": "Hariharalaya",
+      "resume": "Hariharalaya est une ancienne capitale de l'empire khmer située près de Siem Reap au Cambodge, dans la région moderne de Roluos. Aujourd'hui, il ne reste de cette prestigieuse cité que les ruines de plusieurs temples : Preah Kô, le Bakong ou Lolei.",
       "resume_src": {
         "lang": "fr",
         "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Botum_Sakor"
+        "url": "https://fr.wikipedia.org/wiki/Hariharalaya"
       },
-      "score": 5.02,
+      "score": 4.99,
       "tier": "B",
       "trace": {
-        "domaines": 2,
+        "domaines": 1,
         "forums": 0,
         "langues": 1,
         "mentions": 2,
-        "pageviews_30j": 498,
-        "sitelinks": 14
+        "pageviews_30j": 1077,
+        "sitelinks": 18
       },
       "verifie": "2026-12-10"
     },
@@ -1923,6 +2044,41 @@
         "mentions": 2,
         "pageviews_30j": 474,
         "sitelinks": 13
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8667,
+        13.4125
+      ],
+      "foule": "modéré",
+      "id": "Q2654910",
+      "media": {
+        "alt": "Photographie de Yasodharapura",
+        "auteur": "Ziegler175",
+        "card": "img/q2654910-800.avif",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:ICPhnomBakheng05.jpg",
+        "thumb": "img/q2654910-320.avif"
+      },
+      "nom": "Yasodharapura",
+      "resume": "Yaśodharapuraa est une ville qui fut la seconde capitale de l'Empire khmer à la fin du IXe siècle après Amarendapura.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Yasodharapura"
+      },
+      "score": 4.93,
+      "tier": "B",
+      "trace": {
+        "domaines": 1,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 2,
+        "pageviews_30j": 1368,
+        "sitelinks": 15
       },
       "verifie": "2026-12-10"
     },
@@ -2076,80 +2232,6 @@
       "verifie": "2026-12-10"
     },
     {
-      "alias": [
-        "Vimeanakas",
-        "ប្រាសាទភិមានអាកាស"
-      ],
-      "cat": "patrimoine",
-      "coord": [
-        103.856,
-        13.4457
-      ],
-      "foule": "modéré",
-      "id": "Q584347",
-      "media": {
-        "alt": "Photographie de Phimeanakas",
-        "auteur": "Diego Delso",
-        "card": "img/q584347-800.avif",
-        "licence": "CC BY-SA 3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Phimeanakas,_Angkor_Thom,_Camboya,_2013-08-16,_DD_05.jpg",
-        "thumb": "img/q584347-320.avif"
-      },
-      "nom": "Phimeanakas",
-      "resume": " Le Phiméanakas est le temple royal hindouiste dans l'enceinte du palais royal de l'ancienne ville d'Angkor Thom sur le site d'Angkor.",
-      "resume_src": {
-        "lang": "fr",
-        "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Phimeanakas"
-      },
-      "score": 4.64,
-      "tier": "B",
-      "trace": {
-        "domaines": 1,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 1,
-        "pageviews_30j": 803,
-        "sitelinks": 20
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.9667,
-        13.3333
-      ],
-      "foule": "modéré",
-      "id": "Q957050",
-      "media": {
-        "alt": "Photographie de Hariharalaya",
-        "auteur": "Vassil",
-        "card": "img/q957050-800.avif",
-        "licence": "Public domain",
-        "source": "https://commons.wikimedia.org/wiki/File:Harihara_Mus%C3%A9e_Guimet_897_1.jpg",
-        "thumb": "img/q957050-320.avif"
-      },
-      "nom": "Hariharalaya",
-      "resume": "Hariharalaya est une ancienne capitale de l'empire khmer située près de Siem Reap au Cambodge, dans la région moderne de Roluos. Aujourd'hui, il ne reste de cette prestigieuse cité que les ruines de plusieurs temples : Preah Kô, le Bakong ou Lolei.",
-      "resume_src": {
-        "lang": "fr",
-        "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Hariharalaya"
-      },
-      "score": 4.64,
-      "tier": "B",
-      "trace": {
-        "domaines": 1,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 1,
-        "pageviews_30j": 1077,
-        "sitelinks": 18
-      },
-      "verifie": "2026-12-10"
-    },
-    {
       "cat": "eau",
       "coord": [
         103.8006,
@@ -2181,41 +2263,6 @@
         "mentions": 1,
         "pageviews_30j": 1287,
         "sitelinks": 17
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.8667,
-        13.4125
-      ],
-      "foule": "modéré",
-      "id": "Q2654910",
-      "media": {
-        "alt": "Photographie de Yasodharapura",
-        "auteur": "Ziegler175",
-        "card": "img/q2654910-800.avif",
-        "licence": "CC BY-SA 3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:ICPhnomBakheng05.jpg",
-        "thumb": "img/q2654910-320.avif"
-      },
-      "nom": "Yasodharapura",
-      "resume": "Yaśodharapuraa est une ville qui fut la seconde capitale de l'Empire khmer à la fin du IXe siècle après Amarendapura.",
-      "resume_src": {
-        "lang": "fr",
-        "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Yasodharapura"
-      },
-      "score": 4.58,
-      "tier": "B",
-      "trace": {
-        "domaines": 1,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 1,
-        "pageviews_30j": 1368,
-        "sitelinks": 15
       },
       "verifie": "2026-12-10"
     },
@@ -2255,40 +2302,37 @@
       "verifie": "2026-12-10"
     },
     {
-      "alias": [
-        "ប្រាសាទធម្មនន្ទ"
-      ],
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
-        103.8774,
-        13.4471
+        104.051,
+        11.3102
       ],
       "foule": "modéré",
-      "id": "Q597206",
+      "id": "Q1929766",
       "media": {
-        "alt": "Photographie de Thommanon",
-        "auteur": "Chris",
-        "card": "img/q597206-800.avif",
-        "licence": "CC BY-SA 2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Thommanon_Temple,_Angkor,_Cambodia.jpg",
-        "thumb": "img/q597206-320.avif"
+        "alt": "Photographie de parc national de Kirirom",
+        "auteur": "Arie at flickr",
+        "card": "img/q1929766-800.avif",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kirirom_National_Park.jpg",
+        "thumb": "img/q1929766-320.avif"
       },
-      "nom": "Thommanon",
-      "resume": "Le Thommanon est un temple hindouiste situé à l’est d'Angkor Thom, au nord de la chaussée qui mène à la Porte de la Victoire.",
+      "nom": "parc national de Kirirom",
+      "resume": "Le parc national de Kirirom est un parc national situé sur la chaîne des Cardamomes au Cambodge. Sa superficie est de 35 000 hectares.",
       "resume_src": {
         "lang": "fr",
         "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Thommanon"
+        "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Kirirom"
       },
-      "score": 4.52,
+      "score": 4.54,
       "tier": "B",
       "trace": {
         "domaines": 1,
         "forums": 0,
         "langues": 1,
         "mentions": 1,
-        "pageviews_30j": 396,
-        "sitelinks": 21
+        "pageviews_30j": 671,
+        "sitelinks": 18
       },
       "verifie": "2026-12-10"
     },
@@ -2331,40 +2375,69 @@
       "verifie": "2026-12-10"
     },
     {
-      "alias": [
-        "ប្រាសាទចៅសាយទេវតា"
-      ],
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
-        103.8778,
-        13.4453
+        103.2497,
+        11.1155
       ],
       "foule": "modéré",
-      "id": "Q874573",
+      "id": "Q4350416",
       "media": {
-        "alt": "Photographie de Chau Say Tevoda",
-        "auteur": "Diego Delso",
-        "card": "img/q874573-800.avif",
-        "licence": "CC BY-SA 3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Chao_Say_Tevoda,_Angkor,_Camboya,_2013-08-16,_DD_01.JPG",
-        "thumb": "img/q874573-320.avif"
+        "alt": "Photographie de parc national de Botum Sakor",
+        "auteur": "Dean Croshere from Jomtien, Thailand",
+        "card": "img/q4350416-800.avif",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:In_the_branches.jpg",
+        "thumb": "img/q4350416-320.avif"
       },
-      "nom": "Chau Say Tevoda",
-      "resume": "Chau Say Tevoda est un temple-montagne khmer situé au Cambodge, à l’est d'Angkor Thom.",
+      "nom": "parc national de Botum Sakor",
+      "resume": "Le parc national de Botum Sakor est un parc national situé dans les monts des Cardamomes, dans la province de Kaoh Kong et la province de Sihanoukville au sud-ouest du Cambodge, à proximité de l'océan et de zones de mangroves.",
       "resume_src": {
         "lang": "fr",
         "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Chau_Say_Tevoda"
+        "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Botum_Sakor"
       },
-      "score": 4.42,
+      "score": 4.32,
       "tier": "B",
       "trace": {
         "domaines": 1,
         "forums": 0,
         "langues": 1,
         "mentions": 1,
-        "pageviews_30j": 252,
-        "sitelinks": 21
+        "pageviews_30j": 498,
+        "sitelinks": 14
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "alias": [
+        "ប្រាសាទតាព្រហ្មកិល"
+      ],
+      "cat": "patrimoine",
+      "coord": [
+        103.8586,
+        13.4157
+      ],
+      "foule": "modéré",
+      "id": "Q15530942",
+      "media": {
+        "alt": "Photographie de Ta Prohm Kel",
+        "auteur": "Arabsalam",
+        "card": "img/q15530942-800.avif",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ta_Prohm_Kel4.JPG",
+        "thumb": "img/q15530942-320.avif"
+      },
+      "nom": "Ta Prohm Kel",
+      "score": 4.2,
+      "tier": "B",
+      "trace": {
+        "domaines": 1,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 5,
+        "pageviews_30j": 55,
+        "sitelinks": 5
       },
       "verifie": "2026-12-10"
     },
@@ -2636,6 +2709,26 @@
     {
       "cat": "temple",
       "coord": [
+        104.6803,
+        14.3936
+      ],
+      "foule": "modéré",
+      "id": "osm:way/98600288",
+      "nom": "Prasat Preah Vihear",
+      "score": 3.5,
+      "tier": "B",
+      "trace": {
+        "domaines": 6,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 7,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "temple",
+      "coord": [
         103.8626,
         13.3565
       ],
@@ -2669,6 +2762,26 @@
         "forums": 0,
         "langues": 0,
         "mentions": 7,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8123,
+        13.2855
+      ],
+      "foule": "très fréquenté",
+      "id": "osm:way/227956213",
+      "nom": "ភ្នំក្រោម",
+      "score": 3.46,
+      "tier": "B",
+      "trace": {
+        "domaines": 1,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 26,
         "sitelinks": 0
       },
       "verifie": "2026-12-10"
@@ -2749,26 +2862,6 @@
       "verifie": "2026-12-10"
     },
     {
-      "cat": "temple",
-      "coord": [
-        104.6803,
-        14.3936
-      ],
-      "foule": "modéré",
-      "id": "osm:way/98600288",
-      "nom": "Prasat Preah Vihear",
-      "score": 3.36,
-      "tier": "B",
-      "trace": {
-        "domaines": 5,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 7,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
       "cat": "patrimoine",
       "coord": [
         103.963,
@@ -2843,26 +2936,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        104.9147,
-        11.5837
-      ],
-      "foule": "modéré",
-      "id": "osm:node/10055228418",
-      "nom": "Portail",
-      "score": 3.2,
-      "tier": "B",
-      "trace": {
-        "domaines": 4,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 7,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         103.8608,
         13.3851
       ],
@@ -2877,6 +2950,30 @@
         "langues": 0,
         "mentions": 7,
         "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "alias": [
+        "ប្រាសាទ​ព្រៃមន្ទីរ"
+      ],
+      "cat": "temple",
+      "coord": [
+        103.971,
+        13.3276
+      ],
+      "foule": "modéré",
+      "id": "Q78150582",
+      "nom": "Prasat Prei Monti",
+      "score": 3.15,
+      "tier": "B",
+      "trace": {
+        "domaines": 1,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 3,
+        "pageviews_30j": 61,
+        "sitelinks": 1
       },
       "verifie": "2026-12-10"
     },
@@ -2896,6 +2993,26 @@
         "forums": 0,
         "langues": 0,
         "mentions": 5,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9147,
+        11.5837
+      ],
+      "foule": "modéré",
+      "id": "osm:node/10055228418",
+      "nom": "Portail",
+      "score": 3.09,
+      "tier": "B",
+      "trace": {
+        "domaines": 4,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 6,
         "sitelinks": 0
       },
       "verifie": "2026-12-10"
@@ -2998,6 +3115,26 @@
       "verifie": "2026-12-10"
     },
     {
+      "cat": "patrimoine",
+      "coord": [
+        103.8085,
+        13.5516
+      ],
+      "foule": "modéré",
+      "id": "osm:node/863086680",
+      "nom": "Preah Ko",
+      "score": 2.95,
+      "tier": "B",
+      "trace": {
+        "domaines": 4,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 5,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
       "cat": "musee",
       "coord": [
         104.9778,
@@ -3047,26 +3184,6 @@
       "foule": "modéré",
       "id": "osm:way/785451840",
       "nom": "Ta Prohm Temple",
-      "score": 2.8,
-      "tier": "B",
-      "trace": {
-        "domaines": 4,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 4,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.8085,
-        13.5516
-      ],
-      "foule": "modéré",
-      "id": "osm:node/863086680",
-      "nom": "Preah Ko",
       "score": 2.8,
       "tier": "B",
       "trace": {
@@ -3134,26 +3251,6 @@
         "forums": 0,
         "langues": 0,
         "mentions": 4,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.5222,
-        14.3672
-      ],
-      "foule": "modéré",
-      "id": "osm:way/516273681",
-      "nom": "Pinnacles",
-      "score": 2.51,
-      "tier": "C",
-      "trace": {
-        "domaines": 2,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 5,
         "sitelinks": 0
       },
       "verifie": "2026-12-10"
@@ -3289,6 +3386,26 @@
         "langues": 1,
         "mentions": 2,
         "sitelinks": 1
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5222,
+        14.3672
+      ],
+      "foule": "modéré",
+      "id": "osm:way/516273681",
+      "nom": "Pinnacles",
+      "score": 2.35,
+      "tier": "C",
+      "trace": {
+        "domaines": 2,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 4,
+        "sitelinks": 0
       },
       "verifie": "2026-12-10"
     },
@@ -3642,6 +3759,26 @@
       "verifie": "2026-12-10"
     },
     {
+      "cat": "patrimoine",
+      "coord": [
+        103.9696,
+        13.3278
+      ],
+      "foule": "modéré",
+      "id": "osm:way/993603114",
+      "nom": "ប្រាសាទ​ព្រៃមន្ទីរ",
+      "score": 1.81,
+      "tier": "C",
+      "trace": {
+        "domaines": 1,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 3,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
       "alias": [
         "ប្រាសាទព្រះប៉ាលីឡៃ"
       ],
@@ -3774,43 +3911,6 @@
       "verifie": "2026-12-10"
     },
     {
-      "alias": [
-        "Spean Thmor",
-        "ស្ពានថ្ម"
-      ],
-      "cat": "patrimoine",
-      "coord": [
-        103.8775,
-        13.4447
-      ],
-      "foule": "confidentiel",
-      "id": "Q1092616",
-      "media": {
-        "alt": "Photographie de Spean Thma",
-        "auteur": "Henry Flower at English Wikipedia",
-        "licence": "CC BY-SA 3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Speanthmasmall.JPG",
-        "thumb": "img/q1092616-320.avif"
-      },
-      "nom": "Spean Thma",
-      "resume": "Le Spean Thma ou Spean Thmor selon certains textes plus anciens, est un pont sur le site d'Angkor au Cambodge. Il est situé sur la voie qui part de la face Est de la ville, et à proximité des deux temples de Chau Say Tevoda et de Thommanon, en direction de Ta Keo.",
-      "resume_src": {
-        "lang": "fr",
-        "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Spean_Thma"
-      },
-      "score": 1.67,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 0,
-        "sitelinks": 12
-      },
-      "verifie": "2026-12-10"
-    },
-    {
       "cat": "patrimoine",
       "coord": [
         105.4176,
@@ -3914,12 +4014,52 @@
     {
       "cat": "patrimoine",
       "coord": [
+        104.8432,
+        10.6412
+      ],
+      "foule": "confidentiel",
+      "id": "osm:node/4467210190",
+      "nom": "ប្រាសាទភ្នំបាយ៉ង់",
+      "score": 1.56,
+      "tier": "C",
+      "trace": {
+        "domaines": 1,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 2,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         103.8573,
         13.3612
       ],
       "foule": "confidentiel",
       "id": "osm:node/6349216296",
       "nom": "Garuda",
+      "score": 1.56,
+      "tier": "C",
+      "trace": {
+        "domaines": 1,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 2,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.7969,
+        13.4343
+      ],
+      "foule": "confidentiel",
+      "id": "osm:relation/6983650",
+      "nom": "បារាយណ៍ទឹកថ្លា",
       "score": 1.56,
       "tier": "C",
       "trace": {
@@ -4240,26 +4380,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        104.2908,
-        10.5501
-      ],
-      "foule": "confidentiel",
-      "id": "osm:node/1650462082",
-      "nom": "White Horse",
-      "score": 1.2,
-      "tier": "C",
-      "trace": {
-        "domaines": 1,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 1,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         102.3729,
         12.3828
       ],
@@ -4460,6 +4580,86 @@
     {
       "cat": "patrimoine",
       "coord": [
+        103.8599,
+        13.3617
+      ],
+      "foule": "confidentiel",
+      "id": "osm:node/4493451289",
+      "nom": "នាងនាគ",
+      "score": 1.2,
+      "tier": "C",
+      "trace": {
+        "domaines": 1,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 1,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.9288,
+        11.7717
+      ],
+      "foule": "confidentiel",
+      "id": "osm:node/5265770722",
+      "nom": "រូបចំលាក់ស្តេចកន",
+      "score": 1.2,
+      "tier": "C",
+      "trace": {
+        "domaines": 1,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 1,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.391,
+        13.2226
+      ],
+      "foule": "confidentiel",
+      "id": "osm:node/6277708785",
+      "nom": "រង្វង់​មូល​",
+      "score": 1.2,
+      "tier": "C",
+      "trace": {
+        "domaines": 1,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 1,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.894,
+        13.435
+      ],
+      "foule": "confidentiel",
+      "id": "osm:node/7341491630",
+      "nom": "Apsara National Authority",
+      "score": 1.2,
+      "tier": "C",
+      "trace": {
+        "domaines": 1,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 1,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         103.7127,
         10.988
       ],
@@ -4580,6 +4780,26 @@
     {
       "cat": "patrimoine",
       "coord": [
+        103.9739,
+        13.3526
+      ],
+      "foule": "confidentiel",
+      "id": "osm:way/227985276",
+      "nom": "ប្រាសាទ​លលៃ",
+      "score": 1.2,
+      "tier": "C",
+      "trace": {
+        "domaines": 1,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 1,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         105.7432,
         11.7963
       ],
@@ -4686,6 +4906,26 @@
       "foule": "confidentiel",
       "id": "osm:way/807292348",
       "nom": "Battambang Museum",
+      "score": 1.2,
+      "tier": "C",
+      "trace": {
+        "domaines": 1,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 1,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8249,
+        11.1844
+      ],
+      "foule": "confidentiel",
+      "id": "osm:way/999304465",
+      "nom": "ប្រាសាទភ្នំជីសូរ",
       "score": 1.2,
       "tier": "C",
       "trace": {
@@ -5003,36 +5243,6 @@
         "thumb": "img/q2107828-320.avif"
       },
       "nom": "Prasat Chrung",
-      "score": 1.17,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 0,
-        "sitelinks": 5
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "alias": [
-        "ប្រាសាទតាព្រហ្មកិល"
-      ],
-      "cat": "patrimoine",
-      "coord": [
-        103.8586,
-        13.4157
-      ],
-      "foule": "confidentiel",
-      "id": "Q15530942",
-      "media": {
-        "alt": "Photographie de Ta Prohm Kel",
-        "auteur": "Arabsalam",
-        "licence": "CC BY-SA 3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Ta_Prohm_Kel4.JPG",
-        "thumb": "img/q15530942-320.avif"
-      },
-      "nom": "Ta Prohm Kel",
       "score": 1.17,
       "tier": "C",
       "trace": {
@@ -6028,29 +6238,6 @@
         "thumb": "img/q76871929-320.avif"
       },
       "nom": "Banteay Prei Temple",
-      "score": 0.45,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 0,
-        "sitelinks": 1
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "alias": [
-        "ប្រាសាទ​ព្រៃមន្ទីរ"
-      ],
-      "cat": "temple",
-      "coord": [
-        103.971,
-        13.3276
-      ],
-      "foule": "confidentiel",
-      "id": "Q78150582",
-      "nom": "Prasat Prei Monti",
       "score": 0.45,
       "tier": "C",
       "trace": {
@@ -7430,6 +7617,26 @@
       "foule": "confidentiel",
       "id": "osm:node/1524484407",
       "nom": "វិមានឯករាជ្យ",
+      "score": 0,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2908,
+        10.5501
+      ],
+      "foule": "confidentiel",
+      "id": "osm:node/1650462082",
+      "nom": "White Horse",
       "score": 0,
       "tier": "C",
       "trace": {
@@ -10822,26 +11029,6 @@
       "verifie": "2026-12-10"
     },
     {
-      "cat": "patrimoine",
-      "coord": [
-        104.8432,
-        10.6412
-      ],
-      "foule": "confidentiel",
-      "id": "osm:node/4467210190",
-      "nom": "ប្រាសាទភ្នំបាយ៉ង់",
-      "score": 0,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
       "cat": "nature",
       "coord": [
         104.8585,
@@ -10890,26 +11077,6 @@
       "foule": "confidentiel",
       "id": "osm:node/4493451191",
       "nom": "រង្វង់មូលគោព្រៃ",
-      "score": 0,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.8599,
-        13.3617
-      ],
-      "foule": "confidentiel",
-      "id": "osm:node/4493451289",
-      "nom": "នាងនាគ",
       "score": 0,
       "tier": "C",
       "trace": {
@@ -13424,26 +13591,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        105.9288,
-        11.7717
-      ],
-      "foule": "confidentiel",
-      "id": "osm:node/5265770722",
-      "nom": "រូបចំលាក់ស្តេចកន",
-      "score": 0,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         106.3933,
         10.5981
       ],
@@ -15324,26 +15471,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        102.391,
-        13.2226
-      ],
-      "foule": "confidentiel",
-      "id": "osm:node/6277708785",
-      "nom": "រង្វង់​មូល​",
-      "score": 0,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         102.7875,
         12.2144
       ],
@@ -16690,26 +16817,6 @@
       "foule": "confidentiel",
       "id": "osm:node/7340307886",
       "nom": "កោះចម្រើន",
-      "score": 0,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.894,
-        13.435
-      ],
-      "foule": "confidentiel",
-      "id": "osm:node/7341491630",
-      "nom": "Apsara National Authority",
       "score": 0,
       "tier": "C",
       "trace": {
@@ -23929,46 +24036,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        103.8123,
-        13.2855
-      ],
-      "foule": "confidentiel",
-      "id": "osm:way/227956213",
-      "nom": "ភ្នំក្រោម",
-      "score": 0,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.9739,
-        13.3526
-      ],
-      "foule": "confidentiel",
-      "id": "osm:way/227985276",
-      "nom": "ប្រាសាទ​លលៃ",
-      "score": 0,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         104.0221,
         13.4182
       ],
@@ -26431,26 +26498,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        103.9696,
-        13.3278
-      ],
-      "foule": "confidentiel",
-      "id": "osm:way/993603114",
-      "nom": "ប្រាសាទ​ព្រៃមន្ទីរ",
-      "score": 0,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         104.1889,
         13.4538
       ],
@@ -26497,26 +26544,6 @@
       "foule": "confidentiel",
       "id": "osm:way/996200208",
       "nom": "Prasat Preah Stung",
-      "score": 0,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.8249,
-        11.1844
-      ],
-      "foule": "confidentiel",
-      "id": "osm:way/999304465",
-      "nom": "ប្រាសាទភ្នំជីសូរ",
       "score": 0,
       "tier": "C",
       "trace": {
@@ -27783,26 +27810,6 @@
       "foule": "confidentiel",
       "id": "osm:relation/6983213",
       "nom": "Bantaey Prei temple",
-      "score": 0,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.7969,
-        13.4343
-      ],
-      "foule": "confidentiel",
-      "id": "osm:relation/6983650",
-      "nom": "បារាយណ៍ទឹកថ្លា",
       "score": 0,
       "tier": "C",
       "trace": {

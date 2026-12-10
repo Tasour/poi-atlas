@@ -51,7 +51,7 @@ export const UNESCO = {
 /**
  * Calcule le certificat. Fonction **pure** vis-à-vis des fichiers qu'on lui passe.
  */
-export function calculerCertificat({ master, pool, listings = [], saturation = null, slug = 'cambodge' }) {
+export function calculerCertificat({ master, pool, listings = [], saturation = null, khmer = null, slug = 'cambodge' }) {
   const pois = master.pois ?? [];
   const lignes = [];
   const admis = (pool?.entites ?? []).filter((e) => e.statut === 'admis');
@@ -176,8 +176,10 @@ export function calculerCertificat({ master, pool, listings = [], saturation = n
       },
       {
         id: 'langues',
-        libelle: 'Corpus : français et anglais seulement, aucun corpus khmer',
-        valeur: null,
+        libelle: khmer?.articles
+          ? `Corpus : français, anglais et khmer (${khmer.articles} articles Wikipédia en khmer)`
+          : 'Corpus : français et anglais seulement — aucun article khmer collecté',
+        valeur: khmer?.articles ?? null,
       },
     ],
   };
@@ -192,13 +194,22 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     : null;
 
   let saturation = null;
+  let khmer = null;
   if (dossier && existsSync(join(dossier, 'campagne.json'))) {
     const c = JSON.parse(readFileSync(join(dossier, 'campagne.json'), 'utf8'));
     if (c.saturation) saturation = { gain: c.saturation.dernier_gain ?? null, fenetre: c.saturation.fenetre ?? 500 };
+    if (c.khmer) khmer = c.khmer;
   }
 
   const { listings } = await listingsLieu({ cache: join(RACINE, '.cache', 'wikivoyage') });
-  const cert = calculerCertificat({ master, pool, listings: listings ?? [], saturation, slug: master.destination.slug });
+  const cert = calculerCertificat({
+    master,
+    pool,
+    listings: listings ?? [],
+    saturation,
+    khmer,
+    slug: master.destination.slug,
+  });
 
   writeFileSync(join(RACINE, 'data', 'certificat.json'), JSON.stringify(cert, null, 1));
   const bloquantes = cert.lignes.filter((l) => l.bloquant);

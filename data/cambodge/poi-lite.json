@@ -45,17 +45,6 @@
       "tier": "A"
     },
     {
-      "cat": "patrimoine",
-      "coord": [
-        103.8892,
-        13.435
-      ],
-      "id": "Q592846",
-      "nom": "Ta Prohm",
-      "thumb": "img/q592846-320.avif",
-      "tier": "A"
-    },
-    {
       "cat": "site_archeo",
       "coord": [
         103.8597,
@@ -64,6 +53,17 @@
       "id": "Q223665",
       "nom": "Angkor Thom",
       "thumb": "img/q223665-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8892,
+        13.435
+      ],
+      "id": "Q592846",
+      "nom": "Ta Prohm",
+      "thumb": "img/q592846-320.avif",
       "tier": "A"
     },
     {
@@ -135,12 +135,45 @@
     {
       "cat": "patrimoine",
       "coord": [
+        104.0151,
+        13.6874
+      ],
+      "id": "Q1092603",
+      "nom": "Kbal Spean",
+      "thumb": "img/q1092603-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         105.04,
         12.8673
       ],
       "id": "Q1818746",
       "nom": "Sambor Prei Kuk",
       "thumb": "img/q1818746-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8586,
+        13.4458
+      ],
+      "id": "Q767080",
+      "nom": "terrasse des éléphants",
+      "thumb": "img/q767080-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8589,
+        13.4476
+      ],
+      "id": "Q616520",
+      "nom": "terrasse du Roi lépreux",
+      "thumb": "img/q616520-320.avif",
       "tier": "A"
     },
     {
@@ -163,17 +196,6 @@
       "id": "Q834830",
       "nom": "Khleang",
       "thumb": "img/q834830-320.avif",
-      "tier": "A"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.0151,
-        13.6874
-      ],
-      "id": "Q1092603",
-      "nom": "Kbal Spean",
-      "thumb": "img/q1092603-320.avif",
       "tier": "A"
     },
     {
@@ -220,15 +242,37 @@
       "tier": "A"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
-        106.998,
-        14.3257
+        103.9067,
+        13.431
       ],
-      "id": "Q2235932",
-      "nom": "parc national de Virachey",
-      "thumb": "img/q2235932-320.avif",
+      "id": "Q609935",
+      "nom": "Srah Srang",
+      "thumb": "img/q609935-320.avif",
       "tier": "A"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        104.929,
+        11.5658
+      ],
+      "id": "Q1929750",
+      "nom": "musée national du Cambodge",
+      "thumb": "img/q1929750-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.856,
+        13.4238
+      ],
+      "id": "Q578075",
+      "nom": "Phnom Bakheng",
+      "thumb": "img/q578075-320.avif",
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -239,7 +283,7 @@
       "id": "Q788982",
       "nom": "Bakong",
       "thumb": "img/q788982-320.avif",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -253,25 +297,25 @@
       "tier": "B"
     },
     {
-      "cat": "musee",
+      "cat": "nature",
       "coord": [
-        104.929,
-        11.5658
+        106.998,
+        14.3257
       ],
-      "id": "Q1929750",
-      "nom": "musée national du Cambodge",
-      "thumb": "img/q1929750-320.avif",
+      "id": "Q2235932",
+      "nom": "parc national de Virachey",
+      "thumb": "img/q2235932-320.avif",
       "tier": "B"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        103.856,
-        13.4238
+        103.9128,
+        13.4645
       ],
-      "id": "Q578075",
-      "nom": "Phnom Bakheng",
-      "thumb": "img/q578075-320.avif",
+      "id": "Q1092609",
+      "nom": "Ta Som",
+      "thumb": "img/q1092609-320.avif",
       "tier": "B"
     },
     {
@@ -299,44 +343,11 @@
     {
       "cat": "patrimoine",
       "coord": [
-        103.8586,
-        13.4458
-      ],
-      "id": "Q767080",
-      "nom": "terrasse des éléphants",
-      "thumb": "img/q767080-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         104.931,
         11.563
       ],
       "id": "osm:node/3568660026",
       "nom": "Palais Royal",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.9128,
-        13.4645
-      ],
-      "id": "Q1092609",
-      "nom": "Ta Som",
-      "thumb": "img/q1092609-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        103.1398,
-        12.9511
-      ],
-      "id": "Q4018495",
-      "nom": "Vat Banon",
-      "thumb": "img/q4018495-320.avif",
       "tier": "B"
     },
     {
@@ -348,6 +359,17 @@
       "id": "Q1092258",
       "nom": "Preah Kô",
       "thumb": "img/q1092258-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.1398,
+        12.9511
+      ],
+      "id": "Q4018495",
+      "nom": "Vat Banon",
+      "thumb": "img/q4018495-320.avif",
       "tier": "B"
     },
     {
@@ -375,12 +397,23 @@
     {
       "cat": "patrimoine",
       "coord": [
-        103.8589,
-        13.4476
+        103.882,
+        13.4447
       ],
-      "id": "Q616520",
-      "nom": "terrasse du Roi lépreux",
-      "thumb": "img/q616520-320.avif",
+      "id": "Q430246",
+      "nom": "Ta Keo",
+      "thumb": "img/q430246-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8775,
+        13.4447
+      ],
+      "id": "Q1092616",
+      "nom": "Spean Thma",
+      "thumb": "img/q1092616-320.avif",
       "tier": "B"
     },
     {
@@ -437,16 +470,6 @@
       "tier": "B"
     },
     {
-      "cat": "patrimoine",
-      "coord": [
-        103.2928,
-        10.578
-      ],
-      "id": "osm:node/6521969509",
-      "nom": "Snorkeling",
-      "tier": "B"
-    },
-    {
       "cat": "musee",
       "coord": [
         104.929,
@@ -459,12 +482,11 @@
     {
       "cat": "patrimoine",
       "coord": [
-        103.9067,
-        13.431
+        103.2928,
+        10.578
       ],
-      "id": "Q609935",
-      "nom": "Srah Srang",
-      "thumb": "img/q609935-320.avif",
+      "id": "osm:node/6521969509",
+      "nom": "Snorkeling",
       "tier": "B"
     },
     {
@@ -475,6 +497,17 @@
       ],
       "id": "osm:way/1009008225",
       "nom": "Museum",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.856,
+        13.4457
+      ],
+      "id": "Q584347",
+      "nom": "Phimeanakas",
+      "thumb": "img/q584347-320.avif",
       "tier": "B"
     },
     {
@@ -499,6 +532,17 @@
       "tier": "B"
     },
     {
+      "cat": "patrimoine",
+      "coord": [
+        103.8774,
+        13.4471
+      ],
+      "id": "Q597206",
+      "nom": "Thommanon",
+      "thumb": "img/q597206-320.avif",
+      "tier": "B"
+    },
+    {
       "cat": "temple",
       "coord": [
         104.923,
@@ -511,43 +555,22 @@
     {
       "cat": "patrimoine",
       "coord": [
+        103.8778,
+        13.4453
+      ],
+      "id": "Q874573",
+      "nom": "Chau Say Tevoda",
+      "thumb": "img/q874573-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         103.5115,
         10.6267
       ],
       "id": "osm:node/4508809735",
       "nom": "Fish",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.882,
-        13.4447
-      ],
-      "id": "Q430246",
-      "nom": "Ta Keo",
-      "thumb": "img/q430246-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.9307,
-        11.5685
-      ],
-      "id": "osm:node/2650345620",
-      "nom": "Statues",
-      "tier": "B"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        104.051,
-        11.3102
-      ],
-      "id": "Q1929766",
-      "nom": "parc national de Kirirom",
-      "thumb": "img/q1929766-320.avif",
       "tier": "B"
     },
     {
@@ -575,6 +598,16 @@
     {
       "cat": "patrimoine",
       "coord": [
+        104.9307,
+        11.5685
+      ],
+      "id": "osm:node/2650345620",
+      "nom": "Statues",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         104.8233,
         11.1844
       ],
@@ -584,14 +617,14 @@
       "tier": "B"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
-        103.2497,
-        11.1155
+        103.9667,
+        13.3333
       ],
-      "id": "Q4350416",
-      "nom": "parc national de Botum Sakor",
-      "thumb": "img/q4350416-320.avif",
+      "id": "Q957050",
+      "nom": "Hariharalaya",
+      "thumb": "img/q957050-320.avif",
       "tier": "B"
     },
     {
@@ -602,6 +635,17 @@
       ],
       "id": "Q307080",
       "nom": "Baray oriental",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8667,
+        13.4125
+      ],
+      "id": "Q2654910",
+      "nom": "Yasodharapura",
+      "thumb": "img/q2654910-320.avif",
       "tier": "B"
     },
     {
@@ -658,28 +702,6 @@
       "tier": "B"
     },
     {
-      "cat": "patrimoine",
-      "coord": [
-        103.856,
-        13.4457
-      ],
-      "id": "Q584347",
-      "nom": "Phimeanakas",
-      "thumb": "img/q584347-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.9667,
-        13.3333
-      ],
-      "id": "Q957050",
-      "nom": "Hariharalaya",
-      "thumb": "img/q957050-320.avif",
-      "tier": "B"
-    },
-    {
       "cat": "eau",
       "coord": [
         103.8006,
@@ -688,17 +710,6 @@
       "id": "Q1074982",
       "nom": "Baray occidental",
       "thumb": "img/q1074982-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.8667,
-        13.4125
-      ],
-      "id": "Q2654910",
-      "nom": "Yasodharapura",
-      "thumb": "img/q2654910-320.avif",
       "tier": "B"
     },
     {
@@ -713,14 +724,14 @@
       "tier": "B"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
-        103.8774,
-        13.4471
+        104.051,
+        11.3102
       ],
-      "id": "Q597206",
-      "nom": "Thommanon",
-      "thumb": "img/q597206-320.avif",
+      "id": "Q1929766",
+      "nom": "parc national de Kirirom",
+      "thumb": "img/q1929766-320.avif",
       "tier": "B"
     },
     {
@@ -735,14 +746,25 @@
       "tier": "B"
     },
     {
+      "cat": "nature",
+      "coord": [
+        103.2497,
+        11.1155
+      ],
+      "id": "Q4350416",
+      "nom": "parc national de Botum Sakor",
+      "thumb": "img/q4350416-320.avif",
+      "tier": "B"
+    },
+    {
       "cat": "patrimoine",
       "coord": [
-        103.8778,
-        13.4453
+        103.8586,
+        13.4157
       ],
-      "id": "Q874573",
-      "nom": "Chau Say Tevoda",
-      "thumb": "img/q874573-320.avif",
+      "id": "Q15530942",
+      "nom": "Ta Prohm Kel",
+      "thumb": "img/q15530942-320.avif",
       "tier": "B"
     },
     {
@@ -843,6 +865,16 @@
     {
       "cat": "temple",
       "coord": [
+        104.6803,
+        14.3936
+      ],
+      "id": "osm:way/98600288",
+      "nom": "Prasat Preah Vihear",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
         103.8626,
         13.3565
       ],
@@ -858,6 +890,16 @@
       ],
       "id": "osm:node/798321625",
       "nom": "Wat Banan",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8123,
+        13.2855
+      ],
+      "id": "osm:way/227956213",
+      "nom": "ភ្នំក្រោម",
       "tier": "B"
     },
     {
@@ -889,16 +931,6 @@
       ],
       "id": "osm:node/2225609834",
       "nom": "Sisowath Quay",
-      "tier": "B"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        104.6803,
-        14.3936
-      ],
-      "id": "osm:way/98600288",
-      "nom": "Prasat Preah Vihear",
       "tier": "B"
     },
     {
@@ -935,21 +967,21 @@
     {
       "cat": "patrimoine",
       "coord": [
-        104.9147,
-        11.5837
-      ],
-      "id": "osm:node/10055228418",
-      "nom": "Portail",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         103.8608,
         13.3851
       ],
       "id": "osm:node/3399232518",
       "nom": "APOPO",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.971,
+        13.3276
+      ],
+      "id": "Q78150582",
+      "nom": "Prasat Prei Monti",
       "tier": "B"
     },
     {
@@ -960,6 +992,16 @@
       ],
       "id": "osm:node/1063576358",
       "nom": "Stupa",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9147,
+        11.5837
+      ],
+      "id": "osm:node/10055228418",
+      "nom": "Portail",
       "tier": "B"
     },
     {
@@ -1005,6 +1047,16 @@
       "tier": "B"
     },
     {
+      "cat": "patrimoine",
+      "coord": [
+        103.8085,
+        13.5516
+      ],
+      "id": "osm:node/863086680",
+      "nom": "Preah Ko",
+      "tier": "B"
+    },
+    {
       "cat": "musee",
       "coord": [
         104.9778,
@@ -1035,16 +1087,6 @@
       "tier": "B"
     },
     {
-      "cat": "patrimoine",
-      "coord": [
-        103.8085,
-        13.5516
-      ],
-      "id": "osm:node/863086680",
-      "nom": "Preah Ko",
-      "tier": "B"
-    },
-    {
       "cat": "temple",
       "coord": [
         104.9296,
@@ -1072,16 +1114,6 @@
       ],
       "id": "osm:node/3122721734",
       "nom": "Wat Botum",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.5222,
-        14.3672
-      ],
-      "id": "osm:way/516273681",
-      "nom": "Pinnacles",
       "tier": "C"
     },
     {
@@ -1144,6 +1176,16 @@
       "id": "Q64019746",
       "nom": "Ochheuteal Beach",
       "thumb": "img/q64019746-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5222,
+        14.3672
+      ],
+      "id": "osm:way/516273681",
+      "nom": "Pinnacles",
       "tier": "C"
     },
     {
@@ -1303,6 +1345,16 @@
     {
       "cat": "patrimoine",
       "coord": [
+        103.9696,
+        13.3278
+      ],
+      "id": "osm:way/993603114",
+      "nom": "ប្រាសាទ​ព្រៃមន្ទីរ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         103.856,
         13.4457
       ],
@@ -1347,17 +1399,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        103.8775,
-        13.4447
-      ],
-      "id": "Q1092616",
-      "nom": "Spean Thma",
-      "thumb": "img/q1092616-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         105.4176,
         12.0306
       ],
@@ -1391,11 +1432,31 @@
     {
       "cat": "patrimoine",
       "coord": [
+        104.8432,
+        10.6412
+      ],
+      "id": "osm:node/4467210190",
+      "nom": "ប្រាសាទភ្នំបាយ៉ង់",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         103.8573,
         13.3612
       ],
       "id": "osm:node/6349216296",
       "nom": "Garuda",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.7969,
+        13.4343
+      ],
+      "id": "osm:relation/6983650",
+      "nom": "បារាយណ៍ទឹកថ្លា",
       "tier": "C"
     },
     {
@@ -1509,16 +1570,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        104.2908,
-        10.5501
-      ],
-      "id": "osm:node/1650462082",
-      "nom": "White Horse",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         102.3729,
         12.3828
       ],
@@ -1619,6 +1670,46 @@
     {
       "cat": "patrimoine",
       "coord": [
+        103.8599,
+        13.3617
+      ],
+      "id": "osm:node/4493451289",
+      "nom": "នាងនាគ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.9288,
+        11.7717
+      ],
+      "id": "osm:node/5265770722",
+      "nom": "រូបចំលាក់ស្តេចកន",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.391,
+        13.2226
+      ],
+      "id": "osm:node/6277708785",
+      "nom": "រង្វង់​មូល​",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.894,
+        13.435
+      ],
+      "id": "osm:node/7341491630",
+      "nom": "Apsara National Authority",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         103.7127,
         10.988
       ],
@@ -1679,6 +1770,16 @@
     {
       "cat": "patrimoine",
       "coord": [
+        103.9739,
+        13.3526
+      ],
+      "id": "osm:way/227985276",
+      "nom": "ប្រាសាទ​លលៃ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         105.7432,
         11.7963
       ],
@@ -1734,6 +1835,16 @@
       ],
       "id": "osm:way/807292348",
       "nom": "Battambang Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8249,
+        11.1844
+      ],
+      "id": "osm:way/999304465",
+      "nom": "ប្រាសាទភ្នំជីសូរ",
       "tier": "C"
     },
     {
@@ -1886,17 +1997,6 @@
       "id": "Q2107828",
       "nom": "Prasat Chrung",
       "thumb": "img/q2107828-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.8586,
-        13.4157
-      ],
-      "id": "Q15530942",
-      "nom": "Ta Prohm Kel",
-      "thumb": "img/q15530942-320.avif",
       "tier": "C"
     },
     {
@@ -2317,16 +2417,6 @@
       "id": "Q76871929",
       "nom": "Banteay Prei Temple",
       "thumb": "img/q76871929-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        103.971,
-        13.3276
-      ],
-      "id": "Q78150582",
-      "nom": "Prasat Prei Monti",
       "tier": "C"
     },
     {
@@ -3008,6 +3098,16 @@
       ],
       "id": "osm:node/1524484407",
       "nom": "វិមានឯករាជ្យ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2908,
+        10.5501
+      ],
+      "id": "osm:node/1650462082",
+      "nom": "White Horse",
       "tier": "C"
     },
     {
@@ -4701,16 +4801,6 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
-      "coord": [
-        104.8432,
-        10.6412
-      ],
-      "id": "osm:node/4467210190",
-      "nom": "ប្រាសាទភ្នំបាយ៉ង់",
-      "tier": "C"
-    },
-    {
       "cat": "nature",
       "coord": [
         104.8585,
@@ -4738,16 +4828,6 @@
       ],
       "id": "osm:node/4493451191",
       "nom": "រង្វង់មូលគោព្រៃ",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.8599,
-        13.3617
-      ],
-      "id": "osm:node/4493451289",
-      "nom": "នាងនាគ",
       "tier": "C"
     },
     {
@@ -6003,16 +6083,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        105.9288,
-        11.7717
-      ],
-      "id": "osm:node/5265770722",
-      "nom": "រូបចំលាក់ស្តេចកន",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         106.3933,
         10.5981
       ],
@@ -6953,16 +7023,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        102.391,
-        13.2226
-      ],
-      "id": "osm:node/6277708785",
-      "nom": "រង្វង់​មូល​",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         102.7875,
         12.2144
       ],
@@ -7638,16 +7698,6 @@
       ],
       "id": "osm:node/7340307886",
       "nom": "កោះចម្រើន",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.894,
-        13.435
-      ],
-      "id": "osm:node/7341491630",
-      "nom": "Apsara National Authority",
       "tier": "C"
     },
     {
@@ -11233,26 +11283,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        103.8123,
-        13.2855
-      ],
-      "id": "osm:way/227956213",
-      "nom": "ភ្នំក្រោម",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.9739,
-        13.3526
-      ],
-      "id": "osm:way/227985276",
-      "nom": "ប្រាសាទ​លលៃ",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         104.0221,
         13.4182
       ],
@@ -12463,16 +12493,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        103.9696,
-        13.3278
-      ],
-      "id": "osm:way/993603114",
-      "nom": "ប្រាសាទ​ព្រៃមន្ទីរ",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         104.1889,
         13.4538
       ],
@@ -12498,16 +12518,6 @@
       ],
       "id": "osm:way/996200208",
       "nom": "Prasat Preah Stung",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.8249,
-        11.1844
-      ],
-      "id": "osm:way/999304465",
-      "nom": "ប្រាសាទភ្នំជីសូរ",
       "tier": "C"
     },
     {
@@ -13138,16 +13148,6 @@
       ],
       "id": "osm:relation/6983213",
       "nom": "Bantaey Prei temple",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.7969,
-        13.4343
-      ],
-      "id": "osm:relation/6983650",
-      "nom": "បារាយណ៍ទឹកថ្លា",
       "tier": "C"
     },
     {

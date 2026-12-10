@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -879,6 +879,26 @@ features:
       - tests/e2e/console-vues.test.mjs::les trois vues ne presentent aucune violation d accessibilite serieuse
     preuve: null
     garde: "Les tableaux et les zones defilantes sont les premiers oublies"
+
+  # ---- P20 · corpus khmer --------------------------------------------------
+  - id: FEAT-230
+    phase: P20
+    titre: "Un corpus khmer est collecte a partir des sitelinks"
+    statut: done
+    tests:
+      - tests/unit/pool.test.mjs::les titres khmers sont resolus par lots et mis en cache
+      - tests/contract/certificat-angles.test.mjs::le certificat nomme la langue du corpus
+    preuve: docs/evidence/P20-corpus-khmer.md
+    garde: "Un corpus monolingue laisse des lieux entiers invisibles"
+
+  - id: FEAT-231
+    phase: P20
+    titre: "Une entite est identifiee par son identifiant, jamais par son nom affiche"
+    statut: done
+    tests:
+      - tests/contract/certificat-angles.test.mjs::deux graphies du meme lieu ne comptent pas double
+    preuve: docs/evidence/P20-corpus-khmer.md
+    garde: "Comparer des noms affiches donne 35 nouveautes la ou il y en a 13"
 
   # ---- P19 · lieux hors vivier ---------------------------------------------
   - id: FEAT-220

@@ -15,13 +15,13 @@
       "z_min": 6
     },
     {
-      "count": 1186,
+      "count": 1181,
       "id": "zones-1",
       "z_max": 14,
       "z_min": 12
     },
     {
-      "count": 1185,
+      "count": 1180,
       "id": "zones-2",
       "z_max": 14,
       "z_min": 12
@@ -33,13 +33,13 @@
     "sans_media": 1211,
     "sans_resume": 1224,
     "tiers": {
-      "A": 22,
-      "B": 77,
-      "C": 1222
+      "A": 24,
+      "B": 79,
+      "C": 1218
     },
     "total": 1321,
     "unesco": 3
   },
-  "tuiles_total": 3546,
+  "tuiles_total": 3536,
   "version": "1.0"
 }

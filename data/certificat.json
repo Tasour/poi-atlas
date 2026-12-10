@@ -31,7 +31,7 @@
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "99/99 (100 %)",
+   "valeur": "103/103 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -39,15 +39,15 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "64/99 (65 %)",
+   "valeur": "66/103 (64 %)",
    "ok": false,
    "detail": [
     "sans image sur Commons : Angkor Wat",
     "sans image sur Commons : Palais Royal",
     "sans image sur Commons : killing fields",
     "sans image sur Commons : Pub Street",
-    "sans image sur Commons : Snorkeling",
     "sans image sur Commons : Musée National",
+    "sans image sur Commons : Snorkeling",
     "sans image sur Commons : Museum",
     "sans image sur Commons : Bamboo Train",
     "sans image sur Commons : Wat Phnom",
@@ -94,8 +94,8 @@
   },
   {
    "id": "langues",
-   "libelle": "Corpus : français et anglais seulement, aucun corpus khmer",
-   "valeur": null
+   "libelle": "Corpus : français, anglais et khmer (89 articles Wikipédia en khmer)",
+   "valeur": 89
   }
  ]
 }

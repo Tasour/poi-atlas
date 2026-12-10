@@ -7,7 +7,7 @@
  */
 import { join } from 'node:path';
 import { mkdirSync, writeFileSync } from 'node:fs';
-import { construirePool, ecrirePool, BBOX_CAMBOGE } from './pool.mjs';
+import { construirePool, ecrirePool, titresKhmers, BBOX_CAMBOGE } from './pool.mjs';
 import { creerClient } from './http.mjs';
 import { explorer, editeurDe } from './crawler.mjs';
 import { construireIndex, trouverMentions, contexte } from './gazetteer.mjs';
@@ -145,6 +145,26 @@ export async function lancerCampagne({
         journal.item('serp', `${stats.retenus} graines`, 0, {});
       }
       journal.ecrire({ t: 'stage.done', le: new Date().toISOString(), etage: 'serp', resume: resume.serp ?? {} });
+    }
+
+    // ---- 2ter. corpus khmer : Wikipédia en khmer, à partir des sitelinks
+    if (pays.langues.includes('km')) {
+      const notables = pool.entites
+        .filter((e) => e.statut === 'admis')
+        .sort((a, b) => (b.sitelinks ?? 0) - (a.sitelinks ?? 0))
+        .slice(0, 200)
+        .map((e) => e.id)
+        .filter((id) => id.startsWith('Q'));
+
+      const kms = await titresKhmers({ ids: notables, cache: join(racine, '.cache', 'pool') });
+      if (kms.length) {
+        const urls = kms.map((k) => `https://km.wikipedia.org/wiki/${encodeURIComponent(k.titre.replace(/ /g, '_'))}`);
+        graines = [...graines, ...urls];
+        resume.khmer = { articles: urls.length };
+        journal.log('info', `corpus khmer : ${urls.length} articles Wikipédia en khmer ajoutés`);
+      } else {
+        journal.log('warn', 'aucun article khmer trouvé pour les entités notables');
+      }
     }
 
     // ---- 3. collecte, avec arrêt sur saturation mesurée

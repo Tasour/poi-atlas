@@ -4,6 +4,19 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P20 — Corpus khmer (2026-12-11)
+
+- **Pas de Wikivoyage khmer** (`km.wikivoyage.org` → 404), mais `km.wikipedia.org` existe :
+  les sitelinks khmers des 200 entités les plus notables deviennent des graines.
+  **89 articles** ajoutés au corpus, 40 collectés.
+- Ce que le khmer apporte, mesuré **par identifiant** : **13 entités** que le corpus fr/en
+  n'avait pas — Spean Thma, Prasat Prei Monti, Ta Prohm Kel, Prasat Lolei, Phnom Bakheng.
+- **Le piège des alias** : le premier calcul annonçait 35 nouveautés, parce qu'il comparait
+  les noms affichés — « អង្គរវត្ត » est l'alias khmer d'Angkor Vat. Par identifiant : 13.
+  Même erreur que le certificat circulaire de P19, même correction.
+- Les `skos:altLabel` khmers entrent dans le gazetteer (39 entités du vivier en portent un).
+- Le certificat nomme désormais la langue du corpus au lieu d'un « aucun corpus khmer » figé.
+
 ### P19 — Les lieux que les bases ignorent (2026-12-11)
 
 - `depuisWikivoyageLieux()` : les listings `{{voir}}`/`{{faire}}` deviennent des candidats.

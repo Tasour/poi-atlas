@@ -1,5 +1,5 @@
 {
-  "empreinte": "d51e4385fe09",
+  "empreinte": "6f30dd6788ea",
   "fichiers": [
     {
       "chemin": "app/basemap/cambodge-natural-earth.geojson",
@@ -302,6 +302,11 @@
       "sha256": "86786139b164a73d"
     },
     {
+      "chemin": "data/cambodge/img/q1092616-800.avif",
+      "octets": 48803,
+      "sha256": "92c9e08db886edf8"
+    },
+    {
       "chemin": "data/cambodge/img/q1108673-320.avif",
       "octets": 4923,
       "sha256": "edcf048f7cef1eef"
@@ -320,6 +325,11 @@
       "chemin": "data/cambodge/img/q15530942-320.avif",
       "octets": 11656,
       "sha256": "b7e5901b9d2b0217"
+    },
+    {
+      "chemin": "data/cambodge/img/q15530942-800.avif",
+      "octets": 49473,
+      "sha256": "472a5f979ca305ac"
     },
     {
       "chemin": "data/cambodge/img/q15531001-320.avif",
@@ -892,14 +902,19 @@
       "sha256": "b156e2f01fc31b7b"
     },
     {
+      "chemin": "data/cambodge/img/q609935-1600.avif",
+      "octets": 30486,
+      "sha256": "4af2dadc87baf048"
+    },
+    {
       "chemin": "data/cambodge/img/q609935-320.avif",
-      "octets": 5096,
-      "sha256": "c3e687c82a65be0f"
+      "octets": 5138,
+      "sha256": "75091462d574c317"
     },
     {
       "chemin": "data/cambodge/img/q609935-800.avif",
-      "octets": 21705,
-      "sha256": "c9ae3dda15e2d8a0"
+      "octets": 21414,
+      "sha256": "fbe9e50e24a90968"
     },
     {
       "chemin": "data/cambodge/img/q616520-1600.avif",
@@ -1239,22 +1254,22 @@
     {
       "chemin": "data/cambodge/meta.json",
       "octets": 663,
-      "sha256": "afb45361c67fea37"
+      "sha256": "d9aed54cf7206d63"
     },
     {
       "chemin": "data/cambodge/offline-tiles.json",
-      "octets": 84136,
-      "sha256": "14ae368695e32ce5"
+      "octets": 83886,
+      "sha256": "c5088e85c11f25fe"
     },
     {
       "chemin": "data/cambodge/poi-full.json",
-      "octets": 631016,
-      "sha256": "5881dfe020b2a20f"
+      "octets": 631320,
+      "sha256": "a2a36694cbc40cf5"
     },
     {
       "chemin": "data/cambodge/poi-lite.json",
       "octets": 260513,
-      "sha256": "57ab22727f215cc7"
+      "sha256": "3732bb9cd40cc914"
     },
     {
       "chemin": "data/certificat.json",
@@ -1264,9 +1279,9 @@
     {
       "chemin": "data/destinations.json",
       "octets": 356,
-      "sha256": "98ae5e23dfb78125"
+      "sha256": "5890366cae567c1b"
     }
   ],
-  "total_octets": 11590234,
+  "total_octets": 11718801,
   "version": "2026-12-10"
 }
