@@ -146,7 +146,9 @@ export function appliquer(etat, e) {
         etage.ms += e.ms ?? 0;
       }
       etat.compteurs.items++;
-      etat.compteurs.pages++;
+      // « pages » compte les pages collectées, pas les pages analysées : sinon le chiffre
+      // double dès que l'étage mentions repasse sur le même corpus (63 au lieu de 30, mesuré)
+      if (e.etage === 'corpus') etat.compteurs.pages++;
       if (e.nouveaux_poi) etat.compteurs.poi += e.nouveaux_poi;
       if (e.tokens_in) etat.compteurs.tokens_in += e.tokens_in;
       if (e.tokens_out) etat.compteurs.tokens_out += e.tokens_out;

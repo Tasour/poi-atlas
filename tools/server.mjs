@@ -77,7 +77,23 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
         mode: 'local',
         version: process.env.npm_package_version ?? '0',
         destinations: Object.entries(PAYS).map(([slug, p]) => ({ slug, nom: p.nom, bbox: p.bbox })),
+        modele: await (async () => {
+          try {
+            const { disponible, MODELE } = await import('./ia.mjs');
+            return { nom: MODELE, disponible: await disponible() };
+          } catch {
+            return { nom: null, disponible: false };
+          }
+        })(),
         moteur: process.env.SEARXNG_URL ?? null,
+        recherche: await (async () => {
+          try {
+            const { disponible, SEARXNG_URL: U } = await import('./serp.mjs');
+            return { url: U, disponible: await disponible(U) };
+          } catch {
+            return { url: null, disponible: false };
+          }
+        })(),
       });
     }
 

@@ -73,13 +73,28 @@ test('le suivi en direct fait avancer la progression', async () => {
     null,
     { timeout: 20000 },
   );
-  const avant = await page.getAttribute('#progres', 'aria-valuenow');
+  // on échantillonne PENDANT que le run tourne : exiger une valeur finale exacte
+  // dépendait d'une frame de rendu, ce qui rendait le test instable
+  const valeurs = [];
+  for (let i = 0; i < 12; i++) {
+    const v = Number(await page.getAttribute('#progres', 'aria-valuenow'));
+    valeurs.push(v);
+    if (v >= 100) break;
+    await page.waitForTimeout(800);
+  }
+  assert.ok(valeurs.some((v) => v > 0), `la jauge n'a jamais bougé : ${valeurs.join(',')}`);
+
+  // un run terminé affiche 100 %, quel que soit le moment de la lecture
   await page.waitForFunction(
-    (v) => Number(document.querySelector('#progres').getAttribute('aria-valuenow')) > Number(v),
-    avant,
+    () => document.querySelector('#run-etat')?.dataset.etat === 'terminé',
+    null,
+    { timeout: 40000 },
+  );
+  await page.waitForFunction(
+    () => document.querySelector('#progres').getAttribute('aria-valuenow') === '100',
+    null,
     { timeout: 20000 },
   );
-  assert.ok(true);
 });
 
 test('figer suspend le rendu sans couper la collecte', async () => {

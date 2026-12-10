@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -879,6 +879,58 @@ features:
       - tests/e2e/console-vues.test.mjs::les trois vues ne presentent aucune violation d accessibilite serieuse
     preuve: null
     garde: "Les tableaux et les zones defilantes sont les premiers oublies"
+
+  # ---- P17 · moteur et modele local ----------------------------------------
+  - id: FEAT-200
+    phase: P17
+    titre: "Les graines viennent d un moteur de recherche local, filtre et budgete"
+    statut: done
+    tests:
+      - tests/unit/serp.test.mjs::les requetes couvrent les deux langues et le vocabulaire du voyage
+      - tests/unit/serp.test.mjs::un domaine de reservation est ecarte sans appel au modele
+      - tests/unit/serp.test.mjs::une page hors sujet est ecartee, un guide est retenu
+    preuve: docs/evidence/P17-moteur-et-ia.md
+    garde: "Sans filtre, le budget de collecte part chez Booking"
+
+  - id: FEAT-201
+    phase: P17
+    titre: "Les editions linguistiques d un meme site comptent pour un seul editeur"
+    statut: done
+    tests:
+      - tests/unit/serp.test.mjs::les editions linguistiques de wikivoyage comptent pour un seul editeur
+    preuve: null
+    garde: "24 editions de Wikivoyage ne sont pas 24 sources : le score etait gonfle d un facteur 4"
+
+  - id: FEAT-202
+    phase: P17
+    titre: "Une extraction du modele sans extrait retrouvable est rejetee"
+    statut: done
+    tests:
+      - tests/unit/ia.test.mjs::un lieu avec un extrait exact est retenu
+      - "tests/unit/ia.test.mjs::un lieu invente est rejete : l extrait ne figure pas dans le texte"
+      - tests/unit/ia.test.mjs::un extrait trop court ne prouve rien
+      - tests/unit/ia.test.mjs::une reponse mal formee ne produit rien plutot qu une erreur
+    preuve: null
+    garde: "Un modele qui invente un temple plausible est pire qu un modele absent"
+
+  - id: FEAT-203
+    phase: P17
+    titre: "Un lieu deja connu du vivier n est jamais re-propose par le modele"
+    statut: done
+    tests:
+      - tests/unit/ia.test.mjs::un lieu deja connu du vivier est ignore
+      - tests/unit/ia.test.mjs::un nom trop court ou trop long est ecarte
+    preuve: null
+    garde: "Re-proposer ce qu on sait deja fait perdre le temps de la revue"
+
+  - id: FEAT-204
+    phase: P17
+    titre: "Le nombre de pages ne double pas quand les mentions repassent sur le corpus"
+    statut: done
+    tests:
+      - tests/unit/console.test.mjs::les compteurs globaux sont exacts
+    preuve: null
+    garde: "Un compteur qui double fait croire a une collecte deux fois plus large"
 
   # ---- P16 · poste de pilotage ---------------------------------------------
   - id: FEAT-190

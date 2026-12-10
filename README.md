@@ -47,6 +47,18 @@ L'application locale est le **poste de pilotage** : formulaire de campagne, suiv
 revue, enrichissement, score, pré-vol du build. Le site publié sert la même interface en
 **lecture seule** — c'est la vitrine, pas l'outil.
 
+## Services locaux (optionnels)
+
+```bash
+docker run -d --name poi-atlas-searxng -p 8888:8080 \
+  -v $PWD/deploy/searxng:/etc/searxng:ro searxng/searxng   # découverte d'URLs
+ollama pull qwen3:4b                                       # filtre et extraction, optionnel
+```
+
+L'application détecte ces deux services et n'active les cases correspondantes que s'ils
+répondent. Sans eux, la campagne se rabat sur les pages Wikivoyage et le pipeline tourne
+normalement : **l'IA n'est jamais un prérequis**.
+
 ## Démarrage
 
 ```bash

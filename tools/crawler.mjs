@@ -20,6 +20,25 @@ export const BORNES = {
   delaiParHote: 500,
 };
 
+/**
+ * Éditeur d'une URL : c'est lui qui compte pour la popularité, pas l'hôte.
+ * Les 24 éditions linguistiques de Wikivoyage sont UN site, pas 24 sources : les compter
+ * séparément gonflait le score d'un facteur 4 (mesuré sur la campagne de 40 pages).
+ */
+export function editeurDe(url) {
+  let hote;
+  try {
+    hote = new URL(url).hostname.replace(/^www\./, '').toLowerCase();
+  } catch {
+    return null;
+  }
+  if (hote.endsWith('wikivoyage.org')) return 'wikivoyage.org';
+  if (hote.endsWith('wikipedia.org')) return 'wikipedia.org';
+  if (hote.endsWith('wikimedia.org')) return 'wikimedia.org';
+  if (hote.endsWith('wikidata.org')) return 'wikidata.org';
+  return hote;
+}
+
 /** Domaine enregistrable, sans `www.` — c'est lui qui porte le plafond. */
 export function domaineDe(url) {
   try {

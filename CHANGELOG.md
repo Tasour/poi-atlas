@@ -4,6 +4,29 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P17 — Moteur de recherche et modèle local (2026-12-10)
+
+- `deploy/searxng/settings.yml` + instance Docker : **SearXNG local** avec sortie JSON. Vérifié
+  que les alternatives sans clé sont mortes (Marginalia 000, Mojeek 403, `searx.be` corps non-JSON).
+- `tools/serp.mjs` : requêtes FR/EN, 1 s d'écart, cache disque, dédoublonnage canonique, budget,
+  et **filtre** — les domaines de réservation ne contiennent jamais de listes de lieux.
+  Mesure : 4 requêtes → 110 résultats → **73 URLs retenues**, dont routard, tourdumondiste,
+  prochain-arret.
+- `tools/ia.mjs` : Qwen3-4B local borné à trois tâches (pertinence, extraction hors-vivier,
+  catégorie). **`validerExtraction()` rejette tout lieu dont l'extrait n'est pas retrouvable mot
+  pour mot** — le modèle ne décide pas de ce qui entre dans la donnée.
+- Piège coûteux trouvé : Qwen3 « réfléchit » avant de répondre ; avec `format: json`, la réponse
+  partait dans `thinking` et `response` revenait vide — **25 s pour un `null`**. `think: false`
+  ramène à 2–4 s.
+- **Correctif « éditeurs ≠ domaines »** : `editeurDe()` ramène les éditions linguistiques de
+  Wikivoyage à un seul éditeur. La campagne de 40 pages comptait 24 « sources » qui n'en étaient
+  qu'une, gonflant le score d'un facteur 4.
+- Deux exactitudes : `pages` ne double plus quand l'étage mentions repasse sur le corpus (63 → 30),
+  et la jauge ne peut plus afficher 157 %.
+- L'app expose l'état réel du moteur et du modèle dans `/api/health` ; les cases ne s'activent que
+  si le service répond.
+- Campagne réelle lancée depuis l'app avec recherche web : 63 pages, **26 éditeurs**, 262 entités.
+
 ### P16 — Poste de pilotage (2026-12-10)
 
 - La console quitte `console/` pour **`app/console/`** : elle est publiée avec l'application, et

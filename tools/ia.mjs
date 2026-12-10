@@ -1,0 +1,164 @@
+/**
+ * tools/ia.mjs — le modèle local, borné à ce qu'il fait bien.
+ *
+ * Trois tâches, jamais le volume :
+ *   1. **pertinence** d'une page (guide de voyage ou fiche d'hôtel ?) ;
+ *   2. **extraction hors-vivier** d'un lieu cité, avec `evidence` verbatim ;
+ *   3. **type** d'un objet Overpass sans étiquette.
+ *
+ * Règle non négociable : un lieu extrait sans extrait retrouvé dans le texte est **rejeté**.
+ * Un modèle qui invente un temple plausible est pire qu'un modèle absent.
+ *
+ * Le pipeline tourne sans ce module : l'IA est un étage optionnel.
+ */
+
+export const MODELE = process.env.POI_ATLAS_MODELE ?? 'qwen3:4b';
+export const OLLAMA = process.env.OLLAMA_URL ?? 'http://127.0.0.1:11434';
+
+const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/** Le modèle répond-il ? (sonde courte, sans coût d'inférence) */
+export async function disponible(url = OLLAMA) {
+  try {
+    const r = await fetch(`${url}/api/tags`, { signal: AbortSignal.timeout(1500) });
+    if (!r.ok) return false;
+    const doc = await r.json();
+    return (doc.models ?? []).some((m) => m.name === MODELE);
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Appel borné : température 0, format JSON, délai dur.
+ * @returns {Promise<object|null>}
+ */
+export async function interroger(prompt, { url = OLLAMA, modele = MODELE, timeoutMs = 60000, format = 'json' } = {}) {
+  try {
+    const r = await fetch(`${url}/api/generate`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      signal: AbortSignal.timeout(timeoutMs),
+      body: JSON.stringify({
+        model: modele,
+        prompt,
+        stream: false,
+        format,
+        // Qwen3 « réfléchit » avant de répondre : sans ce drapeau, la réponse part dans
+        // `thinking` et `response` revient vide. Mesuré : 25 s pour un null.
+        think: false,
+        options: { temperature: 0, top_p: 0.9, num_predict: 300, num_ctx: 4096 },
+      }),
+    });
+    if (!r.ok) return null;
+    const doc = await r.json();
+    const texte = (doc.response ?? '').trim();
+    try {
+      return JSON.parse(texte);
+    } catch {
+      // un modèle qui répond en prose au lieu de JSON est un échec, pas une donnée
+      return null;
+    }
+  } catch {
+    return null;
+  }
+}
+
+/** 1. Cette page parle-t-elle de voyage, ou est-ce une page commerciale ? */
+export async function pertinence(titre, debutTexte, options = {}) {
+  const prompt = `Tu tries des pages web pour un guide de voyage.
+Réponds UNIQUEMENT par un objet JSON : {"pertinent": true|false, "raison": "..."}.
+Une page est pertinente si elle décrit des lieux à visiter (temple, site, cascade, musée, ville).
+Elle ne l'est pas si c'est une fiche d'hôtel, une agence, une réservation ou un lien mort.
+
+TITRE : ${titre}
+DÉBUT DU TEXTE : ${String(debutTexte).slice(0, 1200)}`;
+  const doc = await interroger(prompt, options);
+  if (!doc || typeof doc.pertinent !== 'boolean') return null;
+  return { pertinent: doc.pertinent, raison: String(doc.raison ?? '').slice(0, 160) };
+}
+
+/**
+ * 2. Lieux cités qui ne sont pas dans le vivier.
+ * Le contrôle d'evidence est fait ici, pas par le modèle : on rejette sans pitié.
+ */
+export async function lieuxHorsVivier(texte, connus, options = {}) {
+  const prompt = `Extrais les lieux touristiques cités dans ce texte qui ne sont pas dans la liste.
+Réponds UNIQUEMENT par {"lieux":[{"nom":"...","extrait":"..."}]}.
+"extrait" doit être une citation EXACTE du texte, de 10 à 120 caractères.
+N'invente aucun lieu : si tu n'es pas sûr, ne le mets pas.
+
+LIEUX DÉJÀ CONNUS : ${connus.slice(0, 60).join(', ')}
+
+TEXTE : ${String(texte).slice(0, 3000)}`;
+
+  const doc = await interroger(prompt, options);
+  return validerExtraction(doc, texte, connus);
+}
+
+/**
+ * Contrôle d'evidence, **pur et testable** : on ne garde que ce qui est retrouvable.
+ * C'est cette fonction, pas le modèle, qui décide de ce qui entre dans la donnée.
+ */
+export function validerExtraction(doc, texte, connus = []) {
+  if (!doc || !Array.isArray(doc.lieux)) return [];
+  const normalise = (s) => String(s ?? '').replace(/\s+/g, ' ').trim().toLowerCase();
+  const source = normalise(texte);
+  const gardes = [];
+  for (const l of doc.lieux) {
+    const nom = String(l?.nom ?? '').trim();
+    const extrait = String(l?.extrait ?? '').trim();
+    if (nom.length < 3 || nom.length > 80) continue;
+    // l'extrait doit exister mot pour mot dans le texte, sinon c'est une invention
+    if (extrait.length < 10 || !source.includes(normalise(extrait))) continue;
+    if (connus.some((c) => normalise(c) === normalise(nom))) continue;
+    gardes.push({ nom, extrait });
+  }
+  return gardes;
+}
+
+/** 3. Type d'un objet sans étiquette, parmi les catégories du schéma. */
+const CATEGORIES = ['temple', 'site_archeo', 'nature', 'musee', 'point_de_vue', 'ville', 'marche', 'plage', 'memoire', 'patrimoine', 'eau'];
+
+export async function categoriser(nom, options = {}) {
+  // le modèle recopiait les instructions quand on lui tendait une liste : on lui donne
+  // la réponse attendue en exemple, et on valide strictement le mot obtenu
+  const prompt = `Quelle est la catégorie de ce lieu cambodgien ?
+Réponds par un objet JSON de la forme {"categorie": "temple"}.
+Valeurs autorisées : ${CATEGORIES.join(' | ')}.
+
+Exemple : pour « Angkor Vat », la réponse est {"categorie": "temple"}.
+Pour « Tonlé Sap » : {"categorie": "eau"}.
+
+LIEU : ${nom}`;
+  const doc = await interroger(prompt, { ...options, timeoutMs: options.timeoutMs ?? 30000 });
+  const reponse = typeof doc?.categorie === 'string' ? doc.categorie.trim().toLowerCase() : null;
+  // on tolère un pluriel ou un accent, jamais une catégorie inventée
+  if (!reponse) return null;
+  if (CATEGORIES.includes(reponse)) return reponse;
+  const proche = CATEGORIES.find((c) => reponse.startsWith(c) || c.startsWith(reponse));
+  return proche ?? null;
+}
+
+/**
+ * Filtre une liste de pages avec le modèle, en série (l'iGPU n'aime pas la concurrence).
+ * @returns {Promise<{gardees: object[], rejetees: object[], indisponible: boolean}>}
+ */
+export async function filtrerPages(pages, { options = {}, limite = 200, surPage = null } = {}) {
+  const gardees = [];
+  const rejetees = [];
+  let indisponible = false;
+
+  for (const p of pages.slice(0, limite)) {
+    const verdict = await pertinence(p.titre ?? '', p.texte ?? '', options);
+    if (!verdict) {
+      indisponible = true;
+      break;
+    }
+    if (verdict.pertinent) gardees.push({ ...p, ia: verdict });
+    else rejetees.push({ ...p, ia: verdict });
+    surPage?.(p, verdict);
+    await attendre(0);
+  }
+  return { gardees, rejetees, indisponible };
+}

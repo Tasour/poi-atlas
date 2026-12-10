@@ -53,7 +53,9 @@ test('les etapes sont declarees a l ouverture et suivies a la fin', () => {
 test('les compteurs globaux sont exacts', () => {
   const e = projeter(JOURNAL);
   assert.equal(e.compteurs.items, 3);
-  assert.equal(e.compteurs.pages, 3);
+  // « pages » ne compte que l'étage corpus : ce journal en contient un seul
+  assert.equal(e.compteurs.pages, 1, 'seules les pages collectées comptent');
+  assert.equal(e.compteurs.items, 3, 'les items restent comptés, tous étages confondus');
   assert.equal(e.compteurs.poi, 3);
   assert.equal(e.compteurs.mentions, 2341);
   assert.equal(e.compteurs.erreurs, 1);

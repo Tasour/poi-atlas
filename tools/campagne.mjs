@@ -8,7 +8,8 @@ import { join } from 'node:path';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { construirePool, ecrirePool, BBOX_CAMBOGE } from './pool.mjs';
 import { creerClient } from './http.mjs';
-import { explorer, BORNES } from './crawler.mjs';
+import { explorer, editeurDe, BORNES } from './crawler.mjs';
+import { grainesDepuisSerp, requetesPour, disponible as serpDisponible, SEARXNG_URL } from './serp.mjs';
 import { construireIndex, trouverMentions, contexte } from './gazetteer.mjs';
 import { Journal, idDeRun } from './events.mjs';
 import { scorePopularite, foule } from './pageviews.mjs';
@@ -101,6 +102,30 @@ export async function lancerCampagne({
       resume: { total: pool.total, admis: pool.admis, erreurs: pool.erreurs },
     });
 
+    // ---- 1bis. découverte par recherche web (optionnelle)
+    let graines = pays.graines;
+    if (sources.includes('serp')) {
+      journal.ecrire({ t: 'stage.start', le: new Date().toISOString(), etage: 'serp', total: 1 });
+      const dispo = await serpDisponible(SEARXNG_URL);
+      if (!dispo) {
+        journal.log('warn', 'moteur de recherche indisponible : graines Wikivoyage seules');
+        journal.item('serp', 'moteur indisponible', 0, {});
+      } else {
+        const { urls, stats } = await grainesDepuisSerp({
+          requetes: requetesPour(pays.nom, { langues: pays.langues }),
+          cache: join(racine, '.cache', 'serp'),
+          delaiMs: 1000,
+          parRequete: 20,
+          journal,
+        });
+        resume.serp = stats;
+        graines = [...urls.slice(0, 200), ...pays.graines];
+        journal.log('info', `recherche : ${stats.retenus} URLs retenues sur ${stats.resultats} résultats`);
+        journal.item('serp', `${stats.retenus} graines`, 0, {});
+      }
+      journal.ecrire({ t: 'stage.done', le: new Date().toISOString(), etage: 'serp', resume: resume.serp ?? {} });
+    }
+
     // ---- 2. collecte
     const client = creerClient({
       cacheDir: join(racine, '.cache', 'http'),
@@ -109,7 +134,7 @@ export async function lancerCampagne({
     });
     const corpus = new Map();
     const collecte = await explorer({
-      graines: pays.graines,
+      graines,
       client,
       journal,
       bornes: { pages, profondeur, parDomaine, delaiParHote },
@@ -131,11 +156,8 @@ export async function lancerCampagne({
       for (const m of mentions) {
         const agg = parEntite.get(m.id) ?? { mentions: 0, domaines: new Set(), exemples: [] };
         agg.mentions++;
-        try {
-          agg.domaines.add(new URL(url).hostname.replace(/^www\./, ''));
-        } catch {
-          agg.domaines.add('local');
-        }
+        // on compte l'éditeur, pas l'hôte : 24 éditions de Wikivoyage = une source
+        agg.domaines.add(editeurDe(url) ?? 'local');
         if (agg.exemples.length < 3) agg.exemples.push({ url, extrait: contexte(texte, m, 6) });
         parEntite.set(m.id, agg);
       }

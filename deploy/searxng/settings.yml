@@ -1,0 +1,46 @@
+# SearXNG — instance locale pour poi-atlas
+#
+# Rôle : fournir des URLs de pages de voyage (JSON) sans clé d'API tierce.
+# Ce fichier est minimal et volontairement lisible : pas de secret, pas de tuning.
+use_default_settings: true
+
+general:
+  instance_name: "poi-atlas"
+  donation_url: false
+  contact_url: false
+
+search:
+  safe_search: 0
+  # JSON est indispensable : l'outil ne parse pas de HTML
+  formats:
+    - html
+    - json
+  # pas de limite basse : les requêtes sont espacées côté client (1/s)
+  max_page: 3
+
+server:
+  port: 8080
+  bind_address: "0.0.0.0"
+  secret_key: "poi-atlas-local-only-not-a-secret"
+  limiter: false
+  image_proxy: false
+
+ui:
+  static_use_hash: true
+
+engines:
+  # on désactive ce qui ne sert pas et ce qui bloque les instances
+  - name: wikidata
+    disabled: true
+  - name: wikimedia
+    disabled: true
+  - name: google
+    disabled: false
+  - name: duckduckgo
+    disabled: false
+  - name: bing
+    disabled: false
+  - name: qwant
+    disabled: false
+  - name: mojeek
+    disabled: false

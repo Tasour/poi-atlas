@@ -719,6 +719,19 @@ async function detecterMode() {
     return;
   }
   message.hidden = true;
+
+  // on n'active une option que si le service est réellement disponible
+  const serp = etatUI.local.recherche ?? { disponible: false, url: null };
+  const caseSerp = $('#s-serp');
+  caseSerp.disabled = !serp.disponible;
+  caseSerp.checked = Boolean(serp.disponible);
+  $('#note-serp').textContent = serp.disponible ? 'SearXNG prêt' : 'SearXNG absent (deploy/searxng)';
+
+  const ia = etatUI.local.modele ?? { disponible: false, nom: null };
+  const caseIa = $('#s-ia');
+  caseIa.disabled = !ia.disponible;
+  $('#note-ia').textContent = ia.disponible ? `${ia.nom} prêt` : 'modèle local absent';
+
   if (etatUI.local.destinations?.length) {
     const select = $('#c-slug');
     select.replaceChildren();
@@ -758,7 +771,9 @@ async function lancer() {
         sources: [
           ...($('#s-wikidata').checked ? ['wikidata'] : []),
           ...($('#s-overpass').checked ? ['overpass'] : []),
+          ...($('#s-serp').checked && !$('#s-serp').disabled ? ['serp'] : []),
         ],
+        ia: $('#s-ia').checked && !$('#s-ia').disabled,
       }),
     });
     const doc = await r.json();
@@ -852,10 +867,13 @@ function rendre(forcer = false) {
 
   const attendu = etat.etages.reduce((n, e) => n + (e.total || 0), 0);
   const fait = etat.etages.reduce((n, e) => n + e.faits, 0);
-  const pct = attendu ? Math.round((fait / attendu) * 100) : 0;
+  // un run terminé est complet par définition ; sinon on borne, car un étage peut émettre
+  // plus d'items que son total déclaré
+  const pct =
+    etat.run.etat === 'terminé' ? 100 : attendu ? Math.min(100, Math.round((fait / attendu) * 100)) : 0;
   $('#progres-remplie').style.width = `${pct}%`;
   $('#progres').setAttribute('aria-valuenow', String(pct));
-  $('#progres-texte').textContent = `${fmt(fait)} / ${fmt(attendu)} · ${pct} %`;
+  $('#progres-texte').textContent = `${fmt(Math.min(fait, attendu))} / ${fmt(attendu)} · ${pct} %`;
 
   if (etatUI.vue === 'campagne') {
     rendreCampagne(etat);

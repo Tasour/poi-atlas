@@ -211,3 +211,13 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-194** La progression d un run termine est complete, jamais bloquee a 1 % | Une barre a 1 % sur un run fini fait croire a un echec | `la projection est deterministe : deux passes donnent le meme objet`<br>`une campagne se lance depuis l app et produit un journal valide` | — |
 | ✓ | **FEAT-195** L estimation de duree annonce un ordre de grandeur, pas une promesse | Un temps annonce faux fait perdre confiance dans tout le reste | `l estimation de duree suit les champs, sans promettre de precision`<br>`le reste est calcule et reste honnete quand le debit est inconnu` | — |
 
+## P17 — 5/5 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-200** Les graines viennent d un moteur de recherche local, filtre et budgete | Sans filtre, le budget de collecte part chez Booking | `les requetes couvrent les deux langues et le vocabulaire du voyage`<br>`un domaine de reservation est ecarte sans appel au modele`<br>`une page hors sujet est ecartee, un guide est retenu` | ✓ |
+| ✓ | **FEAT-201** Les editions linguistiques d un meme site comptent pour un seul editeur | 24 editions de Wikivoyage ne sont pas 24 sources : le score etait gonfle d un facteur 4 | `les editions linguistiques de wikivoyage comptent pour un seul editeur` | — |
+| ✓ | **FEAT-202** Une extraction du modele sans extrait retrouvable est rejetee | Un modele qui invente un temple plausible est pire qu un modele absent | `un lieu avec un extrait exact est retenu`<br>`un lieu invente est rejete : l extrait ne figure pas dans le texte`<br>`un extrait trop court ne prouve rien`<br>`une reponse mal formee ne produit rien plutot qu une erreur` | — |
+| ✓ | **FEAT-203** Un lieu deja connu du vivier n est jamais re-propose par le modele | Re-proposer ce qu on sait deja fait perdre le temps de la revue | `un lieu deja connu du vivier est ignore`<br>`un nom trop court ou trop long est ecarte` | — |
+| ✓ | **FEAT-204** Le nombre de pages ne double pas quand les mentions repassent sur le corpus | Un compteur qui double fait croire a une collecte deux fois plus large | `les compteurs globaux sont exacts` | — |
+

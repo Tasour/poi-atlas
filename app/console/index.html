@@ -91,7 +91,11 @@
               <legend>Sources du vivier</legend>
               <label><input type="checkbox" id="s-wikidata" checked /> Wikidata</label>
               <label><input type="checkbox" id="s-overpass" checked /> OpenStreetMap</label>
-              <label><input type="checkbox" id="s-serp" disabled /> Recherche web <span class="note">(P17)</span></label>
+              <label><input type="checkbox" id="s-serp" /> Recherche web <span class="note" id="note-serp">SearXNG</span></label>
+            </fieldset>
+            <fieldset class="campagne-sources">
+              <legend>Modèle local</legend>
+              <label><input type="checkbox" id="s-ia" /> Filtrer les pages avec Qwen <span class="note" id="note-ia"></span></label>
             </fieldset>
             <p class="campagne-estimation" id="campagne-estimation">—</p>
             <div class="campagne-actions">
