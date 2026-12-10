@@ -57,6 +57,26 @@ douteux ne doit pas produire un état douteux.
 Toutes les 100 pages, on calcule `nouveaux_poi / pages_parcourues` sur la fenêtre glissante de 500.
 Sous 2 %, le run s'arrête et le rapporte. L'exhaustivité n'est pas prouvable : la saturation, oui.
 
+## Couche réseau
+
+`tools/http.mjs` est le **seul** endroit qui appelle `fetch`. Il porte :
+
+| Règle | Mise en œuvre |
+|---|---|
+| User-Agent identifiable | `poi-atlas/0.1 (+https://github.com/Tasour/poi-atlas; collecte de POI)` |
+| cache disque | `.cache/http/<sha256(url)>.json` — une URL n'est jamais retéléchargée |
+| reprises | 3 tentatives, `Retry-After` respecté, sinon 250 ms × 2ⁿ |
+| politesse | délai minimum par hôte (500 ms par défaut) |
+| robots.txt | `Disallow`/`Allow` du groupe nous, sinon `*` ; la règle la plus longue gagne |
+| borne de taille | 4 Mo par document |
+
+`tools/crawler.mjs` porte les bornes : une URL canonique une seule fois (fragment, `utm_*`,
+barre finale, casse de l'hôte), un contenu identique compté une fois (empreinte du texte),
+un plafond par domaine, une profondeur maximale, et une **frontière persistée** —
+sans elle, une reprise repartirait de zéro.
+
+L'identité d'une page est son **URL finale** : une redirection 301 ne crée pas deux pages.
+
 ## Ce que le pipeline ne fait jamais
 
 - Inventer un lieu non présent dans le texte (contrôle d'evidence obligatoire).

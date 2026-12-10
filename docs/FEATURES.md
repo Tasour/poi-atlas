@@ -155,3 +155,19 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-137** Le pre-vol du build distingue bloquant et avertissement | Un avertissement presente comme bloquant fait corriger ce qui n empeche rien | `le pre-vol du build distingue bloquant et avertissement` | ✓ |
 | ✓ | **FEAT-138** Les quatre vues de la revue passent l audit d accessibilite | Les curseurs et les listes de controles sont rarement audites | `les quatre nouvelles vues passent l audit d accessibilite` | — |
 
+## P11 — 11/11 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-140** Une seule couche reseau, avec User-Agent, cache disque et reprises | Un fetch ailleurs dans le code contourne toutes les regles de politesse | `le crawl respecte robots, dedoublonne et gere les pieges`<br>`une seconde passe ne retelecharge rien : le cache fait foi` | ✓ |
+| ✓ | **FEAT-141** robots.txt est respecte, la regle la plus longue gagnant | Ignorer robots.txt fait bannir le projet, et c est merite | `robots.txt interdit un prefixe et autorise une exception plus longue` | — |
+| ✓ | **FEAT-142** Une URL canonique n est collectee qu une fois | Le meme contenu sous deux URLs double le budget sans rien apporter | `une url canonique perd fragment, traces et barre finale`<br>`les parametres sont tries, pour que deux liens equivalents se rejoignent`<br>`une url relative est resolue contre sa base`<br>`une url non http est refusee` | — |
+| ✓ | **FEAT-143** Un contenu identique n est compte qu une fois | Deux pages miroir comptees deux fois faussent le score de popularite | `une empreinte identifie le meme contenu, pas deux contenus differents`<br>`un texte trop court n a pas d empreinte` | — |
+| ✓ | **FEAT-144** Le plafond par domaine arrete la collecte et le journalise | Sans plafond, un seul blog mange les 3000 pages | `le plafond par domaine arrete la collecte et le dit` | — |
+| ✓ | **FEAT-145** La profondeur maximale est respectee | Au-dela de trois sauts, le corpus devient du bruit | `la profondeur maximale est respectee` | — |
+| ✓ | **FEAT-146** La frontiere est persistee : la reprise ne refait pas le travail | Sauver ce qui est fait sans sauver ce qui reste oblige a tout refaire | `la reprise repart de l etat sauvegarde sans refaire le travail` | — |
+| ✓ | **FEAT-147** Une redirection ne cree pas deux pages | Compter l URL demandee au lieu de l URL finale double les redirections | `le crawl respecte robots, dedoublonne et gere les pieges` | — |
+| ✓ | **FEAT-148** Le texte principal ignore navigation, scripts et pied de page | Un menu compte comme du contenu et fait exploser les faux positifs | `le texte principal ignore navigation, scripts et pied de page`<br>`le texte normalise les blancs et les entites`<br>`les liens sont extraits, canonises et dedupliques`<br>`le domaine enregistrable ignore www et la casse` | — |
+| ✓ | **FEAT-149** Une erreur reseau est journalisee sans arreter le crawl | Un timeout sur une page ne doit pas emporter les 2999 autres | `un echec reseau est journalise sans casser le crawl` | — |
+| ✓ | **FEAT-150** Le runner bascule sur la vraie collecte quand on lui donne des graines | Deux chemins separes (simule et reel) divergent a la premiere correction | `le runner bascule sur la vraie collecte quand on lui donne des graines` | — |
+

@@ -4,6 +4,22 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P11 — Collecte réelle (2026-12-10)
+
+- `tools/http.mjs` : seule couche réseau. User-Agent identifiable, **cache disque** par URL,
+  3 tentatives avec `Retry-After`, délai minimum par hôte, **respect de robots.txt** (la règle
+  la plus longue gagne), borne de 4 Mo, `statut: 0` pour une absence de réponse réseau.
+- `tools/crawler.mjs` : URL canonique (fragment, `utm_*`, barre finale, casse), **empreinte de
+  contenu** pour ne pas compter deux fois la même page, plafond par domaine, profondeur bornée,
+  **frontière persistée** et reprise sans retéléchargement. L'identité d'une page est son URL
+  finale : une redirection ne crée pas deux pages.
+- Câblage : `lancerRun({ graines })` remplace l'étage `corpus` simulé par la collecte réelle.
+- Tests : 10 unitaires (canonicalisation, extraction de liens, texte, empreinte) et **8
+  d'intégration sur un site local piégé** — `robots.txt` avec exception `Allow`, 429 puis 200,
+  redirection 301, `content-encoding: gzip`, `?utm_source` et barre finale, plafond de domaine,
+  profondeur, port mort, reprise après budget épuisé, seconde passe à zéro requête réseau.
+- Le site de test n'est jamais joint par le réseau externe : tout passe par un serveur local.
+
 ### P10 — Revue et pré-vol (2026-12-10)
 
 - **Revue** : trois files (doublons, hors-pool, manquants), comparaison côte à côte avec

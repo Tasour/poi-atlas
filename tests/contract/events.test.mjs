@@ -33,7 +33,9 @@ test('un evenement invalide est refuse et n est pas ecrit', () => {
       { t: 'run.start', le: new Date().toISOString(), slug: 'Cambodge!', etages: ['pool'] },
       { t: 'stage.start', le: new Date().toISOString(), etage: 'pool' }, // total manquant
       { t: 'item.done', le: new Date().toISOString(), etage: 'pool', id: 'a', ms: -5, statut: 'ok' },
-      { t: 'item.error', le: new Date().toISOString(), etage: 'pool', id: 'a', statut: 42, message: 'x' },
+      // 0 est admis (aucune réponse HTTP) mais pas un statut hors bornes
+      { t: 'item.error', le: new Date().toISOString(), etage: 'pool', id: 'a', statut: 700, message: 'x' },
+      { t: 'item.error', le: new Date().toISOString(), etage: 'pool', id: 'a', statut: -1, message: 'x' },
       { t: 'log', le: 'hier', niveau: 'info', msg: 'x' },
       { t: 'log', le: new Date().toISOString(), niveau: 'catastrophe', msg: 'x' },
     ];

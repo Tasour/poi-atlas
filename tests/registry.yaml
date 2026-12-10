@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -879,6 +879,114 @@ features:
       - tests/e2e/console-vues.test.mjs::les trois vues ne presentent aucune violation d accessibilite serieuse
     preuve: null
     garde: "Les tableaux et les zones defilantes sont les premiers oublies"
+
+  # ---- P11 · collecte reelle -----------------------------------------------
+  - id: FEAT-140
+    phase: P11
+    titre: "Une seule couche reseau, avec User-Agent, cache disque et reprises"
+    statut: done
+    tests:
+      - tests/integration/crawl.test.mjs::le crawl respecte robots, dedoublonne et gere les pieges
+      - "tests/integration/crawl.test.mjs::une seconde passe ne retelecharge rien : le cache fait foi"
+    preuve: docs/evidence/P11-collecte.md
+    garde: "Un fetch ailleurs dans le code contourne toutes les regles de politesse"
+
+  - id: FEAT-141
+    phase: P11
+    titre: "robots.txt est respecte, la regle la plus longue gagnant"
+    statut: done
+    tests:
+      - tests/integration/crawl.test.mjs::robots.txt interdit un prefixe et autorise une exception plus longue
+    preuve: null
+    garde: "Ignorer robots.txt fait bannir le projet, et c est merite"
+
+  - id: FEAT-142
+    phase: P11
+    titre: "Une URL canonique n est collectee qu une fois"
+    statut: done
+    tests:
+      - tests/unit/crawler.test.mjs::une url canonique perd fragment, traces et barre finale
+      - tests/unit/crawler.test.mjs::les parametres sont tries, pour que deux liens equivalents se rejoignent
+      - tests/unit/crawler.test.mjs::une url relative est resolue contre sa base
+      - tests/unit/crawler.test.mjs::une url non http est refusee
+    preuve: null
+    garde: "Le meme contenu sous deux URLs double le budget sans rien apporter"
+
+  - id: FEAT-143
+    phase: P11
+    titre: "Un contenu identique n est compte qu une fois"
+    statut: done
+    tests:
+      - tests/unit/crawler.test.mjs::une empreinte identifie le meme contenu, pas deux contenus differents
+      - tests/unit/crawler.test.mjs::un texte trop court n a pas d empreinte
+    preuve: null
+    garde: "Deux pages miroir comptees deux fois faussent le score de popularite"
+
+  - id: FEAT-144
+    phase: P11
+    titre: "Le plafond par domaine arrete la collecte et le journalise"
+    statut: done
+    tests:
+      - tests/integration/crawl.test.mjs::le plafond par domaine arrete la collecte et le dit
+    preuve: null
+    garde: "Sans plafond, un seul blog mange les 3000 pages"
+
+  - id: FEAT-145
+    phase: P11
+    titre: "La profondeur maximale est respectee"
+    statut: done
+    tests:
+      - tests/integration/crawl.test.mjs::la profondeur maximale est respectee
+    preuve: null
+    garde: "Au-dela de trois sauts, le corpus devient du bruit"
+
+  - id: FEAT-146
+    phase: P11
+    titre: "La frontiere est persistee : la reprise ne refait pas le travail"
+    statut: done
+    tests:
+      - tests/integration/crawl.test.mjs::la reprise repart de l etat sauvegarde sans refaire le travail
+    preuve: null
+    garde: "Sauver ce qui est fait sans sauver ce qui reste oblige a tout refaire"
+
+  - id: FEAT-147
+    phase: P11
+    titre: "Une redirection ne cree pas deux pages"
+    statut: done
+    tests:
+      - tests/integration/crawl.test.mjs::le crawl respecte robots, dedoublonne et gere les pieges
+    preuve: null
+    garde: "Compter l URL demandee au lieu de l URL finale double les redirections"
+
+  - id: FEAT-148
+    phase: P11
+    titre: "Le texte principal ignore navigation, scripts et pied de page"
+    statut: done
+    tests:
+      - tests/unit/crawler.test.mjs::le texte principal ignore navigation, scripts et pied de page
+      - tests/unit/crawler.test.mjs::le texte normalise les blancs et les entites
+      - tests/unit/crawler.test.mjs::les liens sont extraits, canonises et dedupliques
+      - tests/unit/crawler.test.mjs::le domaine enregistrable ignore www et la casse
+    preuve: null
+    garde: "Un menu compte comme du contenu et fait exploser les faux positifs"
+
+  - id: FEAT-149
+    phase: P11
+    titre: "Une erreur reseau est journalisee sans arreter le crawl"
+    statut: done
+    tests:
+      - tests/integration/crawl.test.mjs::un echec reseau est journalise sans casser le crawl
+    preuve: null
+    garde: "Un timeout sur une page ne doit pas emporter les 2999 autres"
+
+  - id: FEAT-150
+    phase: P11
+    titre: "Le runner bascule sur la vraie collecte quand on lui donne des graines"
+    statut: done
+    tests:
+      - tests/integration/crawl.test.mjs::le runner bascule sur la vraie collecte quand on lui donne des graines
+    preuve: null
+    garde: "Deux chemins separes (simule et reel) divergent a la premiere correction"
 
   # ---- P10 · revue ---------------------------------------------------------
   - id: FEAT-080

@@ -8,6 +8,8 @@
 import { mulberry32 } from '../build/console.mjs';
 import { Journal, idDeRun } from './events.mjs';
 import { join } from 'node:path';
+import { creerClient } from './http.mjs';
+import { explorer } from './crawler.mjs';
 
 /** Étages simulés : volume, latence, taux d'erreur et apport de POI par page. */
 export const ETAGES_SIMULES = [
@@ -106,6 +108,9 @@ export async function lancerRun({
   surEvenement = null,
   journal: journalExistant = null,
   dossierRuns = null,
+  graines = null,
+  cacheHttp = null,
+  bornes = {},
 }) {
   const base = dossierRuns ?? join(racine, 'runs');
   const fichier = journalExistant?.fichier ?? join(base, id, 'events.jsonl');
@@ -125,7 +130,31 @@ export async function lancerRun({
   journal.log('info', `run ${id} démarré (graine ${graine}, volume ${volume})`);
 
   let poi = 0;
+  let pagesReelles = null;
+
   for (const etage of ETAGES_SIMULES) {
+    // collecte réelle : le crawler borné remplace la simulation de l'étage corpus
+    if (etage.id === 'corpus' && Array.isArray(graines) && graines.length) {
+      const client = creerClient({
+        cacheDir: cacheHttp ?? join(base, 'http'),
+        delaiParHote: bornes.delaiParHote ?? 500,
+        surEvenement: (e) => journal.log('warn', `reprise ${e.statut} sur ${e.url} (${e.attente} ms)`),
+      });
+      const resultat = await explorer({
+        graines,
+        client,
+        journal,
+        bornes,
+        fichierEtat: join(base, id, 'crawl-state.json'),
+      });
+      pagesReelles = resultat;
+      journal.log(
+        'info',
+        `collecte réelle : ${resultat.pages} pages, écartées ${JSON.stringify(resultat.ecartees)}, arrêt ${resultat.arret}`,
+      );
+      continue;
+    }
+
     const total = Math.max(1, Math.round(etage.total * volume));
     journal.ecrire({ t: 'stage.start', le: new Date().toISOString(), etage: etage.id, total });
 
@@ -304,8 +333,12 @@ export async function lancerRun({
   journal.ecrire({ t: 'metric', le: new Date().toISOString(), etage: 'score', cle: 'tier', valeur: 'C:2' });
   journal.ecrire({ t: 'metric', le: new Date().toISOString(), etage: 'mentions', cle: 'mentions', valeur: '2341' });
 
-  journal.ecrire({ t: 'run.done', le: new Date().toISOString(), resume: { poi, etages: ETAGES_SIMULES.length } });
-  return { id, fichier, journal };
+  journal.ecrire({
+    t: 'run.done',
+    le: new Date().toISOString(),
+    resume: { poi, etages: ETAGES_SIMULES.length, ...(pagesReelles ? { pages_reelles: pagesReelles.pages } : {}) },
+  });
+  return { id, fichier, journal, collecte: pagesReelles };
 }
 
 /** Rejoue un journal à vitesse accélérée, pour les tests et la mise au point. */

@@ -37,7 +37,7 @@ export function renderFeaturesMd(features) {
     lignes.push('| | Feature | Garde | Tests | Preuve |');
     lignes.push('|---|---|---|---|---|');
     for (const f of liste) {
-      const tests = f.tests.length === 0 ? '—' : f.tests.map((t) => '`' + t.split('::')[1] + '`').join('<br>');
+      const tests = f.tests.length === 0 ? '—' : f.tests.map((t) => '`' + String(t).split('::')[1] + '`').join('<br>');
       lignes.push(
         `| ${icon[f.statut] ?? '?'} | **${f.id}** ${f.titre} | ${f.garde} | ${tests} | ${f.preuve ? '✓' : '—'} |`,
       );
