@@ -32,7 +32,7 @@ before(async () => {
   run = (await r.json()).id;
 
   // on attend la fin : les trois vues doivent être remplies avant d'être testées
-  await page.goto(`${serveur.url}/console/?run=${encodeURIComponent(run)}`, { waitUntil: 'domcontentloaded' });
+  await page.goto(`${serveur.url}/app/console/?run=${encodeURIComponent(run)}`, { waitUntil: 'domcontentloaded' });
   await page.waitForSelector('.etape');
   await page.waitForFunction(() => document.querySelector('#run-etat')?.dataset.etat === 'terminé', null, {
     timeout: 40000,
@@ -52,11 +52,12 @@ async function vue(nom) {
 
 test('les onglets existent, dans l ordre attendu, et un seul panneau est visible', async () => {
   const onglets = await page.locator('[role="tab"]').allTextContents();
-  assert.ok(onglets.length >= 4, `${onglets.length} onglets`);
-  assert.match(onglets[0], /Vue d'ensemble/);
-  assert.match(onglets[1], /Vivier/);
-  assert.match(onglets[2], /Collecte/);
-  assert.match(onglets[3], /Mentions/);
+  assert.ok(onglets.length >= 5, `${onglets.length} onglets`);
+  assert.match(onglets[0], /Campagne/);
+  assert.match(onglets[1], /Vue d'ensemble/);
+  assert.match(onglets[2], /Vivier/);
+  assert.match(onglets[3], /Collecte/);
+  assert.match(onglets[4], /Mentions/);
 
   // chaque onglet contrôle un panneau qui existe
   const controles = await page.locator('[role="tab"]').evaluateAll((t) => t.map((x) => x.getAttribute('aria-controls')));
@@ -79,7 +80,8 @@ test('le clavier navigue entre les onglets', async () => {
   const dernier = await page.locator('[role="tab"]').last().getAttribute('id');
   assert.equal(await page.getAttribute(`#${dernier}`, 'aria-selected'), 'true');
   await page.keyboard.press('Home');
-  assert.equal(await page.getAttribute('#tab-apercu', 'aria-selected'), 'true');
+  const premier = await page.locator('[role="tab"]').first().getAttribute('id');
+  assert.equal(await page.getAttribute(`#${premier}`, 'aria-selected'), 'true');
   // un seul onglet est dans l'ordre de tabulation
   const tabindex = await page.locator('[role="tab"]').evaluateAll((t) => t.map((x) => x.tabIndex));
   assert.equal(tabindex.filter((v) => v === 0).length, 1, tabindex.join(','));
@@ -163,7 +165,7 @@ test('le filtre des mentions se limite aux pages sans entite', async () => {
 });
 
 test('la vue choisie est conservee dans l URL', async () => {
-  await page.goto(`${serveur.url}/console/?run=${encodeURIComponent(run)}&vue=mentions`, {
+  await page.goto(`${serveur.url}/app/console/?run=${encodeURIComponent(run)}&vue=mentions`, {
     waitUntil: 'domcontentloaded',
   });
   await page.waitForSelector('.mention', { timeout: 15000 });

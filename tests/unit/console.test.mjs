@@ -8,7 +8,7 @@ import {
   mulberry32,
   projeter,
   reste,
-} from '../../build/console.mjs';
+} from '../../app/js/projection.mjs';
 
 const ev = (t, extra = {}, le = '2026-12-10T12:00:00.000Z') => ({ t, le, ...extra });
 

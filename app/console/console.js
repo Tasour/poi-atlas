@@ -5,7 +5,7 @@
  * deux choses : suivre un run en direct par SSE, ou rejouer un journal terminé à
  * une vitesse choisie — et l'état affiché est le même dans les deux cas.
  */
-import { casRestants, histogramme, projeter, repartitionTiers, rejouerDecisions } from '../build/console.mjs';
+import { casRestants, histogramme, projeter, repartitionTiers, rejouerDecisions } from '../js/projection.mjs';
 
 const $ = (sel) => document.querySelector(sel);
 const d3 = window.d3;
@@ -18,13 +18,14 @@ const etatUI = {
   source: null,
   annonceDerniere: 0,
   annonceTexte: '',
-  vue: 'apercu',
+  vue: 'campagne',
+  local: null,
   fileActive: 'doublon',
   decisions: [],
   seuils: { A: 7.5, B: 4.5 },
 };
 
-const VUES = ['apercu', 'pool', 'crawl', 'mentions', 'revue', 'enrich', 'score', 'build'];
+const VUES = ['campagne', 'apercu', 'pool', 'crawl', 'mentions', 'revue', 'enrich', 'score', 'build'];
 const el = (balise, classe, texte) => {
   const n = document.createElement(balise);
   if (classe) n.className = classe;
@@ -696,6 +697,102 @@ function rendreBuild(etat) {
   }
 }
 
+// ---------------------------------------------------------------- campagne
+
+/** Le serveur local répond-il ? Sinon on est sur le site publié, en lecture seule. */
+async function detecterMode() {
+  try {
+    const r = await fetch('/api/health', { cache: 'no-store', signal: AbortSignal.timeout(1500) });
+    if (!r.ok) throw new Error('pas de serveur local');
+    etatUI.local = await r.json();
+  } catch {
+    etatUI.local = null;
+  }
+  const message = $('#mode-message');
+  if (!etatUI.local) {
+    message.hidden = false;
+    message.textContent =
+      'Site publié : la console est en lecture seule. Pour lancer une campagne, ouvre l’application locale (raccourci poi-atlas).';
+    for (const el of document.querySelectorAll('#form-campagne select, #form-campagne input, #lancer, #reprendre')) {
+      el.disabled = true;
+    }
+    return;
+  }
+  message.hidden = true;
+  if (etatUI.local.destinations?.length) {
+    const select = $('#c-slug');
+    select.replaceChildren();
+    for (const d of etatUI.local.destinations) {
+      const o = document.createElement('option');
+      o.value = d.slug;
+      o.textContent = d.nom;
+      select.append(o);
+    }
+  }
+}
+
+function decrireCampagne(etat) {
+  const pages = Number($('#c-pages').value) || 0;
+  const delai = Number($('#c-delai').value) || 0;
+  const profondeur = Number($('#c-profondeur').value) || 1;
+  // estimation volontairement grossière : elle sert à éviter les valeurs absurdes
+  const minutes = Math.round((pages * Math.max(120, delai + 400)) / 60000);
+  $('#campagne-estimation').textContent =
+    `≈ ${pages} pages · profondeur ${profondeur} · ${delai} ms par hôte · ordre de grandeur : ${minutes} min de collecte, hors vivier.`;
+}
+
+async function lancer() {
+  const bouton = $('#lancer');
+  bouton.disabled = true;
+  bouton.textContent = 'Démarrage…';
+  try {
+    const r = await fetch('/campagne', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        slug: $('#c-slug').value,
+        pages: Number($('#c-pages').value),
+        profondeur: Number($('#c-profondeur').value),
+        parDomaine: Number($('#c-par-domaine').value),
+        delaiParHote: Number($('#c-delai').value),
+        sources: [
+          ...($('#s-wikidata').checked ? ['wikidata'] : []),
+          ...($('#s-overpass').checked ? ['overpass'] : []),
+        ],
+      }),
+    });
+    const doc = await r.json();
+    if (!r.ok) throw new Error(doc.erreur ?? `HTTP ${r.status}`);
+
+    await chargerRuns();
+    $('#runs').value = doc.id;
+    $('#vitesse').value = '0';
+    await ouvrir(doc.id);
+    montrerVue('apercu');
+  } catch (e) {
+    const message = $('#mode-message');
+    message.hidden = false;
+    message.textContent = `La campagne n’a pas pu démarrer : ${e.message}`;
+  } finally {
+    bouton.disabled = false;
+    bouton.textContent = 'Lancer la campagne';
+  }
+}
+
+function rendreCampagne(etat) {
+  const dl = $('#campagne-etat');
+  dl.replaceChildren();
+  const lignes = [
+    ['run', etat.run.id ?? '—'],
+    ['état', etat.run.etat],
+    ['pages', fmt(etat.compteurs.pages)],
+    ['vivier', fmt(etat.pool.length)],
+    ['entités citées', fmt(etat.mentionsResume.spans)],
+    ['tiers', `A ${etat.tiers.A} · B ${etat.tiers.B} · C ${etat.tiers.C}`],
+  ];
+  for (const [k, v] of lignes) dl.append(el('dt', null, k), el('dd', null, String(v)));
+}
+
 // ---------------------------------------------------------------- onglets
 
 /** Écrit run et vue dans l'URL, sans jamais en perdre un. */
@@ -760,7 +857,9 @@ function rendre(forcer = false) {
   $('#progres').setAttribute('aria-valuenow', String(pct));
   $('#progres-texte').textContent = `${fmt(fait)} / ${fmt(attendu)} · ${pct} %`;
 
-  if (etatUI.vue === 'apercu') {
+  if (etatUI.vue === 'campagne') {
+    rendreCampagne(etat);
+  } else if (etatUI.vue === 'apercu') {
     rendreEtapes(etat);
     rendreCompteurs(etat);
     rendreSante(etat);
@@ -910,6 +1009,18 @@ for (const sel of ['#filtre-pool-statut', '#filtre-pool-source', '#filtre-mentio
 }
 brancherOnglets();
 
+$('#form-campagne').addEventListener('submit', (e) => {
+  e.preventDefault();
+  if (!etatUI.local) return;
+  lancer();
+});
+for (const sel of ['#c-pages', '#c-profondeur', '#c-par-domaine', '#c-delai']) {
+  $(sel).addEventListener('input', decrireCampagne);
+  $(sel).addEventListener('change', decrireCampagne);
+}
+decrireCampagne();
+detecterMode();
+
 // raccourcis de la revue : actifs seulement sur cette vue, jamais dans un champ de saisie
 const RACCOURCIS = { f: 'fusionner', k: 'garder', s: 'partiel', r: 'rejeter', u: 'annuler' };
 document.addEventListener('keydown', (e) => {
@@ -945,8 +1056,10 @@ window.addEventListener('resize', d3.debounce ? () => rendre(true) : () => rendr
   const runs = await chargerRuns();
   const params = new URLSearchParams(location.search);
   const vue = params.get('vue');
-  if (VUES.includes(vue)) montrerVue(vue);
   const demande = params.get('run');
+  // on arrive avec un run → on le regarde ; on arrive à froid → on propose d'en lancer un
+  if (VUES.includes(vue)) montrerVue(vue);
+  else montrerVue(demande ? 'apercu' : 'campagne');
   const id = demande && runs.some((r) => r.id === demande) ? demande : runs[0]?.id;
   if (!id) {
     $('#liste-etapes').innerHTML = '<li class="message">Aucun run. Lance « Nouveau run » pour voir la console en action.</li>';
@@ -956,4 +1069,4 @@ window.addEventListener('resize', d3.debounce ? () => rendre(true) : () => rendr
   await ouvrir(id);
 })();
 
-window.__console = { etatUI, rendre, projeter, montrerVue };
+window.__console = { etatUI, rendre, projeter, montrerVue, detecterMode };

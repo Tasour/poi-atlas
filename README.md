@@ -36,6 +36,17 @@ Pourquoi cet ordre : le texte d'un blog est bruité et citationnel, les bases st
 propres. On **normalise d'abord**, puis la collecte textuelle sert à mesurer la popularité — pas
 à inventer des lieux. La preuve chiffrée est dans [`docs/evidence/P14-rapport.md`](docs/evidence/P14-rapport.md).
 
+## L'application
+
+```bash
+npm run app        # ouvre le poste de pilotage sur 127.0.0.1:4173
+./deploy/installer.sh   # service systemd + raccourci, une fois
+```
+
+L'application locale est le **poste de pilotage** : formulaire de campagne, suivi en direct,
+revue, enrichissement, score, pré-vol du build. Le site publié sert la même interface en
+**lecture seule** — c'est la vitrine, pas l'outil.
+
 ## Démarrage
 
 ```bash

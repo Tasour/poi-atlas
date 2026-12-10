@@ -200,3 +200,14 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-181** La preuve est recalculee depuis les donnees, jamais recopiee | Une preuve recopiee a la main ne survit pas a la campagne suivante | `le rapport de preuve porte ses mesures et ses limites`<br>`le rappel UNESCO est calcule, pas affirme` | ✓ |
 | ✓ | **FEAT-182** Chaque image publiee porte auteur, licence et source | Une image sans licence dans un depot public est un manquement | `le meta compte les trous reels, sans les inventer`<br>`media sans licence rejete` | ✓ |
 
+## P16 — 6/6 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-190** L application est le poste de pilotage : on lance une campagne depuis l app | Un outil qui exige un terminal n est pas une application | `l app detecte le mode pilotage et propose de lancer une campagne`<br>`une campagne se lance depuis l app et produit un journal valide` | ✓ |
+| ✓ | **FEAT-191** La console publiee reste en lecture seule hors du poste de pilotage | Un bouton qui echoue silencieusement sur le site publie est pire qu un bouton absent | `l app detecte le mode pilotage et propose de lancer une campagne` | — |
+| ✓ | **FEAT-192** Le service worker est desactive en mode pilotage | Un SW actif sert du HTML perime et avale les POST de campagne | `le service worker est desactive en mode pilotage`<br>`le service worker s installe et precache tout le contenu` | — |
+| ✓ | **FEAT-193** La campagne tourne cote serveur : fermer l onglet ne l arrete pas | Une campagne liee a un onglet meurt au premier rafraichissement | `une campagne se lance depuis l app et produit un journal valide`<br>`la reprise repart de l etat sauvegarde sans refaire le travail` | — |
+| ✓ | **FEAT-194** La progression d un run termine est complete, jamais bloquee a 1 % | Une barre a 1 % sur un run fini fait croire a un echec | `la projection est deterministe : deux passes donnent le meme objet`<br>`une campagne se lance depuis l app et produit un journal valide` | — |
+| ✓ | **FEAT-195** L estimation de duree annonce un ordre de grandeur, pas une promesse | Un temps annonce faux fait perdre confiance dans tout le reste | `l estimation de duree suit les champs, sans promettre de precision`<br>`le reste est calcule et reste honnete quand le debit est inconnu` | — |
+

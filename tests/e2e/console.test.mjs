@@ -43,7 +43,7 @@ after(async () => {
 });
 
 async function ouvrir(run) {
-  await page.goto(`${serveur.url}/console/?run=${encodeURIComponent(run)}`, { waitUntil: 'domcontentloaded' });
+  await page.goto(`${serveur.url}/app/console/?run=${encodeURIComponent(run)}`, { waitUntil: 'domcontentloaded' });
   await page.waitForSelector('.etape', { timeout: 15000 });
 }
 
@@ -146,7 +146,7 @@ test('un run termine se rejoue sans perdre l etat final', async () => {
     return e.run.etat === 'terminé';
   }, id, { timeout: 30000 });
 
-  await page.goto(`${serveur.url}/console/?run=${encodeURIComponent(id)}`, { waitUntil: 'domcontentloaded' });
+  await page.goto(`${serveur.url}/app/console/?run=${encodeURIComponent(id)}`, { waitUntil: 'domcontentloaded' });
   await page.waitForSelector('.etape');
   await page.selectOption('#vitesse', '60');
   await page.dispatchEvent('#vitesse', 'change');

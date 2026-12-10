@@ -31,7 +31,7 @@ before(async () => {
   });
   run = (await r.json()).id;
 
-  await page.goto(`${serveur.url}/console/?run=${encodeURIComponent(run)}&vue=revue`, {
+  await page.goto(`${serveur.url}/app/console/?run=${encodeURIComponent(run)}&vue=revue`, {
     waitUntil: 'domcontentloaded',
   });
   await page.waitForSelector('.duel', { timeout: 30000 });

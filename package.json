@@ -22,7 +22,8 @@
     "gate": "node scripts/gate.mjs",
     "gate:full": "node scripts/gate.mjs --lane=full",
     "fixtures": "node fixtures/build-fixtures.mjs",
-    "console": "node scripts/console.mjs"
+    "console": "node scripts/app.mjs",
+    "app": "node scripts/app.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",

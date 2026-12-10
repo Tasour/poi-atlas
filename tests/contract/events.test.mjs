@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { Journal, idDeRun } from '../../tools/events.mjs';
 import { lancerRun } from '../../tools/runner.mjs';
-import { projeter } from '../../build/console.mjs';
+import { projeter } from '../../app/js/projection.mjs';
 
 const dossier = () => mkdtempSync(join(tmpdir(), 'poi-atlas-runs-'));
 

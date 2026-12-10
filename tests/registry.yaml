@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -879,6 +879,66 @@ features:
       - tests/e2e/console-vues.test.mjs::les trois vues ne presentent aucune violation d accessibilite serieuse
     preuve: null
     garde: "Les tableaux et les zones defilantes sont les premiers oublies"
+
+  # ---- P16 · poste de pilotage ---------------------------------------------
+  - id: FEAT-190
+    phase: P16
+    titre: "L application est le poste de pilotage : on lance une campagne depuis l app"
+    statut: done
+    tests:
+      - tests/e2e/app-campagne.test.mjs::l app detecte le mode pilotage et propose de lancer une campagne
+      - tests/e2e/app-campagne.test.mjs::une campagne se lance depuis l app et produit un journal valide
+    preuve: docs/evidence/P16-poste-de-pilotage.md
+    garde: "Un outil qui exige un terminal n est pas une application"
+
+  - id: FEAT-191
+    phase: P16
+    titre: "La console publiee reste en lecture seule hors du poste de pilotage"
+    statut: done
+    tests:
+      - tests/e2e/app-campagne.test.mjs::l app detecte le mode pilotage et propose de lancer une campagne
+    preuve: null
+    garde: "Un bouton qui echoue silencieusement sur le site publie est pire qu un bouton absent"
+
+  - id: FEAT-192
+    phase: P16
+    titre: "Le service worker est desactive en mode pilotage"
+    statut: done
+    tests:
+      - tests/e2e/app-campagne.test.mjs::le service worker est desactive en mode pilotage
+      - tests/e2e/hors-ligne.test.mjs::le service worker s installe et precache tout le contenu
+    preuve: null
+    garde: "Un SW actif sert du HTML perime et avale les POST de campagne"
+
+  - id: FEAT-193
+    phase: P16
+    titre: "La campagne tourne cote serveur : fermer l onglet ne l arrete pas"
+    statut: done
+    tests:
+      - tests/e2e/app-campagne.test.mjs::une campagne se lance depuis l app et produit un journal valide
+      - tests/integration/crawl.test.mjs::la reprise repart de l etat sauvegarde sans refaire le travail
+    preuve: null
+    garde: "Une campagne liee a un onglet meurt au premier rafraichissement"
+
+  - id: FEAT-194
+    phase: P16
+    titre: "La progression d un run termine est complete, jamais bloquee a 1 %"
+    statut: done
+    tests:
+      - "tests/unit/console.test.mjs::la projection est deterministe : deux passes donnent le meme objet"
+      - tests/e2e/app-campagne.test.mjs::une campagne se lance depuis l app et produit un journal valide
+    preuve: null
+    garde: "Une barre a 1 % sur un run fini fait croire a un echec"
+
+  - id: FEAT-195
+    phase: P16
+    titre: "L estimation de duree annonce un ordre de grandeur, pas une promesse"
+    statut: done
+    tests:
+      - tests/e2e/app-campagne.test.mjs::l estimation de duree suit les champs, sans promettre de precision
+      - tests/unit/hors-ligne.test.mjs::le reste est calcule et reste honnete quand le debit est inconnu
+    preuve: null
+    garde: "Un temps annonce faux fait perdre confiance dans tout le reste"
 
   # ---- P14 · preuve --------------------------------------------------------
   - id: FEAT-180

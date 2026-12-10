@@ -4,6 +4,25 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P16 — Poste de pilotage (2026-12-10)
+
+- La console quitte `console/` pour **`app/console/`** : elle est publiée avec l'application, et
+  la projection (`build/console.mjs` → **`app/js/projection.mjs`**) devient partageable.
+- `tools/campagne.mjs` : la campagne devient un **job serveur** (vivier → collecte → mentions →
+  score) qui écrit le même journal que la démonstration, donc les vues existantes fonctionnent
+  sans modification.
+- `scripts/app.mjs` + `deploy/poi-atlas.service` + `deploy/installer.sh` : service utilisateur
+  systemd et raccourci Omarchy qui ouvre **l'application locale**, plus le site publié.
+- Onglet **Campagne** en tête : formulaire (destination, pages, profondeur, pages/domaine, délai,
+  sources) et estimation annoncée comme **ordre de grandeur**.
+- Deux modes : local (pilotage) et publié (lecture seule, bandeau explicite). Le drapeau est
+  **injecté par le serveur** dans la page — pas de sonde réseau, donc aucun 404 dans la console.
+- Service worker **désactivé en pilotage** (il servait du HTML périmé et avalait les POST), et
+  toujours testé sur le site publié.
+- **Progression** : un run terminé est à 100 %, plus bloqué à 1 % par les étages de masse.
+- Tests : 5 e2e sur le lancement depuis l'app (journal produit, SW, a11y), 6 fonctionnalités au
+  registre.
+
 ### P14 — Preuve et licences (2026-12-10)
 
 - `scripts/preuve.mjs` : recalcule depuis le journal et le pool — volumes, **rappel UNESCO**

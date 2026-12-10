@@ -1,0 +1,16 @@
+[Unit]
+Description=poi-atlas — poste de pilotage local
+Documentation=https://github.com/Tasour/poi-atlas
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Projects/poi-atlas
+ExecStart=/usr/bin/node scripts/app.mjs --port 4173
+Restart=on-failure
+RestartSec=3
+# une campagne peut tourner des heures : on ne la tue pas à la déconnexion
+KillMode=process
+
+[Install]
+WantedBy=default.target

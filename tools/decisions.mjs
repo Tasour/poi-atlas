@@ -7,7 +7,7 @@
 import { appendFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { validateWith } from '../scripts/validate.mjs';
-import { ACTIONS_REVUE, rejouerDecisions } from '../build/console.mjs';
+import { ACTIONS_REVUE, rejouerDecisions } from '../app/js/projection.mjs';
 
 export const cheminDecisions = (dossierRun) => join(dossierRun, 'decisions.jsonl');
 

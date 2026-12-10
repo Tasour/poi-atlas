@@ -15,8 +15,9 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { Journal, idDeRun } from './events.mjs';
 import { ajouterDecision, etatArbitrage, lireDecisions } from './decisions.mjs';
+import { lancerCampagne, PAYS } from './campagne.mjs';
 import { lancerRun } from './runner.mjs';
-import { projeter } from '../build/console.mjs';
+import { projeter } from '../app/js/projection.mjs';
 import { MIME, resoudre } from '../scripts/serve.mjs';
 
 /** Journaux vivants, par identifiant de run. */
@@ -68,6 +69,17 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
   const RACINE_RUNS = dossierRuns ?? join(racine, 'runs');
   const serveur = createServer(async (req, res) => {
     const url = new URL(req.url ?? '/', `http://${host}`);
+
+    // sonde de mode : la console s'en sert pour savoir si elle peut piloter
+    if (url.pathname === '/api/health') {
+      return json(res, 200, {
+        ok: true,
+        mode: 'local',
+        version: process.env.npm_package_version ?? '0',
+        destinations: Object.entries(PAYS).map(([slug, p]) => ({ slug, nom: p.nom, bbox: p.bbox })),
+        moteur: process.env.SEARXNG_URL ?? null,
+      });
+    }
 
     if (url.pathname === '/api/runs') {
       return json(res, 200, { runs: listerRuns(RACINE_RUNS) });
@@ -161,6 +173,51 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
       return json(res, r.ecrit ? 201 : 200, r);
     }
 
+    // lancement d'une vraie campagne (et non du run simulé de démonstration)
+    if (url.pathname === '/campagne' && req.method === 'POST') {
+      let corps = '';
+      for await (const morceau of req) corps += morceau;
+      let o = {};
+      try {
+        o = JSON.parse(corps || '{}');
+      } catch {
+        return json(res, 400, { erreur: 'corps JSON invalide' });
+      }
+      const slug = o.slug ?? 'cambodge';
+      if (!PAYS[slug]) return json(res, 400, { erreur: `destination inconnue : ${slug}` });
+
+      const id = idDeRun(slug);
+      const fichier = join(RACINE_RUNS, id, 'events.jsonl');
+      let journal;
+      try {
+        journal = new Journal({ fichier });
+      } catch (e) {
+        return json(res, 500, { erreur: e.message });
+      }
+      journaux.set(id, journal);
+
+      // on rend la main tout de suite : la campagne dure des heures, la page doit pouvoir suivre
+      lancerCampagne({
+        racine,
+        slug,
+        pages: Math.min(6000, Number(o.pages) || 60),
+        profondeur: Math.min(3, Number(o.profondeur) || 2),
+        parDomaine: Math.min(200, Number(o.parDomaine) || 40),
+        delaiParHote: Number(o.delaiParHote ?? 250),
+        sources: Array.isArray(o.sources) && o.sources.length ? o.sources : ['wikidata', 'overpass'],
+        id,
+        journal,
+        cachePool: join(racine, '.cache', 'pool'),
+      })
+        .then((r) => journal.log('info', `campagne ${r.id} terminée : ${r.resume.pages} pages`))
+        .catch((e) => {
+          journaux.delete(id);
+          console.error(`campagne ${id} interrompue :`, e.message);
+        });
+
+      return json(res, 201, { id, pages: o.pages ?? 60, slug });
+    }
+
     if (url.pathname === '/run' && req.method === 'POST') {
       let corps = '';
       for await (const morceau of req) corps += morceau;
@@ -206,7 +263,13 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
       res.writeHead(404, { 'content-type': 'text/plain; charset=utf-8' });
       return res.end('404 — ' + url.pathname);
     }
-    const corps = readFileSync(trouve.chemin);
+    let corps = readFileSync(trouve.chemin);
+    // en mode pilotage, la page doit savoir qu'elle peut appeler l'API : le drapeau est
+    // injecté ici, pas deviné par une sonde qui laisserait un 404 dans la console
+    if (trouve.chemin.endsWith('.html')) {
+      const texte = corps.toString('utf8').replace('<head>', '<head>\n    <script>window.__POI_ATLAS_LOCAL__=true;</script>');
+      corps = Buffer.from(texte, 'utf8');
+    }
     res.writeHead(200, {
       'content-type': MIME[trouve.chemin.slice(trouve.chemin.lastIndexOf('.'))] ?? 'application/octet-stream',
       'content-length': corps.length,

@@ -914,3 +914,90 @@ kbd {
   font-size: 0.7rem;
   color: var(--doux);
 }
+
+/* ---------- campagne ---------- */
+
+.campagne {
+  display: grid;
+  gap: var(--e4);
+}
+
+.campagne-champs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: var(--e3);
+  font-size: 0.82rem;
+  color: var(--doux);
+}
+
+.campagne-champs label {
+  display: grid;
+  gap: 4px;
+}
+
+.campagne-champs input,
+.campagne-champs select {
+  min-height: 40px;
+  padding: 0 var(--e2);
+  border: 1px solid var(--bord);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--encre);
+  font: inherit;
+}
+
+.campagne-sources {
+  border: 1px solid var(--bord);
+  border-radius: 6px;
+  padding: var(--e3);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e4);
+  font-size: 0.82rem;
+}
+
+.campagne-sources legend {
+  padding: 0 var(--e2);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--doux);
+}
+
+.campagne-sources label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+}
+
+.campagne-sources .note {
+  color: var(--doux);
+  font-size: 0.72rem;
+}
+
+.campagne-estimation {
+  margin: 0;
+  font-family: var(--f-mono);
+  font-size: 0.78rem;
+  color: var(--doux);
+}
+
+.campagne-actions {
+  display: flex;
+  gap: var(--e2);
+}
+
+.campagne-actions .bouton {
+  min-height: 44px;
+  padding: 0 var(--e5);
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.campagne-actions .bouton[disabled] {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

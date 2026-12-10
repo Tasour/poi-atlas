@@ -4,7 +4,7 @@ import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { ajouterDecision, etatArbitrage, lireDecisions } from '../../tools/decisions.mjs';
-import { rejouerDecisions } from '../../build/console.mjs';
+import { rejouerDecisions } from '../../app/js/projection.mjs';
 
 const dossier = () => mkdtempSync(join(tmpdir(), 'poi-atlas-dec-'));
 

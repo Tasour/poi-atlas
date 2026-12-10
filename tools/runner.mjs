@@ -5,7 +5,7 @@
  * permet d'écrire et de tester la console sans attendre trois heures, et de rejouer un
  * run à l'identique. Les vrais étages se branchent en P11 sur la même interface.
  */
-import { mulberry32 } from '../build/console.mjs';
+import { mulberry32 } from '../app/js/projection.mjs';
 import { Journal, idDeRun } from './events.mjs';
 import { join } from 'node:path';
 import { creerClient } from './http.mjs';

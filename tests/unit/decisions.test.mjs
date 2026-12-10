@@ -6,7 +6,7 @@ import {
   histogramme,
   repartitionTiers,
   rejouerDecisions,
-} from '../../build/console.mjs';
+} from '../../app/js/projection.mjs';
 
 const d = (cas, action, le = '2026-12-10T12:00:00.000Z') => ({ cas, action, le });
 

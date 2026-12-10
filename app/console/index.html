@@ -6,7 +6,7 @@
     <title>Console — poi-atlas</title>
     <meta name="description" content="Suivi en direct de la collecte : étapes, débit, saturation, santé, journal." />
     <link rel="stylesheet" href="console.css" />
-    <link rel="icon" href="../app/icon.svg" type="image/svg+xml" />
+    <link rel="icon" href="../icon.svg" type="image/svg+xml" />
   </head>
   <body>
     <a class="saut" href="#vues">Aller aux vues</a>
@@ -45,7 +45,8 @@
 
     <nav class="onglets" aria-label="Vues de la console">
       <div role="tablist" aria-label="Vues de la console" class="onglets-liste" id="onglets">
-        <button role="tab" id="tab-apercu" aria-controls="vue-apercu" aria-selected="true" tabindex="0">Vue d'ensemble</button>
+        <button role="tab" id="tab-campagne" aria-controls="vue-campagne" aria-selected="true" tabindex="0">Campagne</button>
+        <button role="tab" id="tab-apercu" aria-controls="vue-apercu" aria-selected="false" tabindex="-1">Vue d'ensemble</button>
         <button role="tab" id="tab-pool" aria-controls="vue-pool" aria-selected="false" tabindex="-1">Vivier <span class="compte" id="compte-pool">0</span></button>
         <button role="tab" id="tab-crawl" aria-controls="vue-crawl" aria-selected="false" tabindex="-1">Collecte <span class="compte" id="compte-crawl">0</span></button>
         <button role="tab" id="tab-mentions" aria-controls="vue-mentions" aria-selected="false" tabindex="-1">Mentions <span class="compte" id="compte-mentions">0</span></button>
@@ -57,8 +58,57 @@
     </nav>
 
     <main id="vues">
+      <!-- campagne : lancement et état -->
+      <div class="panneaux" role="tabpanel" id="vue-campagne" aria-labelledby="tab-campagne" tabindex="0">
+        <section class="carte large" aria-labelledby="t-campagne">
+          <h2 id="t-campagne">Lancer une campagne</h2>
+
+          <p class="message" id="mode-message" hidden></p>
+
+          <form class="campagne" id="form-campagne" novalidate>
+            <div class="campagne-champs">
+              <label>Destination
+                <select id="c-slug"><option value="cambodge">Cambodge</option></select>
+              </label>
+              <label>Pages
+                <input type="number" id="c-pages" value="300" min="5" max="6000" step="5" />
+              </label>
+              <label>Profondeur
+                <select id="c-profondeur">
+                  <option value="1">1 saut</option>
+                  <option value="2" selected>2 sauts</option>
+                  <option value="3">3 sauts</option>
+                </select>
+              </label>
+              <label>Pages par domaine
+                <input type="number" id="c-par-domaine" value="40" min="5" max="200" step="5" />
+              </label>
+              <label>Délai par hôte (ms)
+                <input type="number" id="c-delai" value="250" min="0" max="5000" step="50" />
+              </label>
+            </div>
+            <fieldset class="campagne-sources">
+              <legend>Sources du vivier</legend>
+              <label><input type="checkbox" id="s-wikidata" checked /> Wikidata</label>
+              <label><input type="checkbox" id="s-overpass" checked /> OpenStreetMap</label>
+              <label><input type="checkbox" id="s-serp" disabled /> Recherche web <span class="note">(P17)</span></label>
+            </fieldset>
+            <p class="campagne-estimation" id="campagne-estimation">—</p>
+            <div class="campagne-actions">
+              <button type="submit" class="bouton" id="lancer">Lancer la campagne</button>
+              <button type="button" class="bouton bouton-discret" id="reprendre" hidden>Reprendre</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="carte" aria-labelledby="t-etat-campagne">
+          <h2 id="t-etat-campagne">État</h2>
+          <dl class="compteurs" id="campagne-etat"></dl>
+        </section>
+      </div>
+
       <!-- vue d'ensemble -->
-      <div class="panneaux" role="tabpanel" id="vue-apercu" aria-labelledby="tab-apercu" tabindex="0">
+      <div class="panneaux" role="tabpanel" id="vue-apercu" aria-labelledby="tab-apercu" tabindex="0" hidden>
         <section class="carte etapes" aria-labelledby="t-etapes">
           <h2 id="t-etapes">Étapes</h2>
           <ol id="liste-etapes" class="liste-etapes"></ol>
@@ -237,7 +287,7 @@
       </div>
     </main>
 
-    <script src="../app/vendor/d3/d3.min.js"></script>
+    <script src="../vendor/d3/d3.min.js"></script>
     <script type="module" src="console.js"></script>
   </body>
 </html>

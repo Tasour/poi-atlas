@@ -1,5 +1,5 @@
 /**
- * build/console.mjs — projection du journal d'événements. Pur, sans E/S.
+ * app/js/projection.mjs — projection du journal d'événements. Pur, sans E/S.
  *
  * Le journal est la vérité ; cet état n'est qu'une vue. On peut donc rejouer un run
  * (F5, crash, replay ×60) et retrouver exactement le même tableau de bord.
@@ -329,7 +329,9 @@ export function finaliser(etat) {
   etat.run.total = etat.compteurs.pages;
   const attendu = etat.etages.reduce((n, e) => n + (e.total || 0), 0);
   const fait = etat.etages.reduce((n, e) => n + e.faits, 0);
-  etat.run.progression = attendu ? Math.min(1, fait / attendu) : 0;
+  // un run terminé est complet par définition : sinon la barre reste bloquée à 1 %
+  // parce que les étages de masse (score sur 1 300 entités) écrasent le dénominateur
+  etat.run.progression = etat.run.etat === 'terminé' ? 1 : attendu ? Math.min(1, fait / attendu) : 0;
   return etat;
 }
 

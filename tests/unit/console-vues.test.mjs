@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { appliquer, etatVide, projeter } from '../../build/console.mjs';
+import { appliquer, etatVide, projeter } from '../../app/js/projection.mjs';
 
 const ev = (t, extra = {}) => ({ t, le: '2026-12-10T12:00:00.000Z', ...extra });
 
