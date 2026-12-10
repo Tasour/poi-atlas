@@ -1,0 +1,46 @@
+name: Pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deployer:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.mise-en-ligne.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # On publie exactement l'arborescence testée en local : app/ à la racine du site,
+      # data/ et kml/ à côté, pour que les chemins relatifs de l'application restent valides.
+      - name: Assembler le site
+        run: |
+          set -eu
+          mkdir -p _site
+          cp index.html _site/
+          cp .nojekyll _site/
+          cp sw-manifest.json _site/
+          cp -r app data kml _site/
+          du -sh _site
+          find _site -type f | wc -l
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: mise-en-ligne
+        uses: actions/deploy-pages@v4
