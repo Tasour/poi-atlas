@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://poi-atlas.local/schemas/destinations.schema.json",
+  "title": "destinations.json — le manifeste du catalogue",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "destinations"],
+  "properties": {
+    "version": { "type": "string" },
+    "destinations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["slug", "nom", "bbox", "count", "tiers", "maj"],
+        "properties": {
+          "slug": { "type": "string", "pattern": "^[a-z][a-z0-9-]{1,39}$" },
+          "nom": { "type": "string" },
+          "bbox": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": "number" } },
+          "count": { "type": "integer", "minimum": 0 },
+          "tiers": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["A", "B", "C"],
+            "properties": {
+              "A": { "type": "integer", "minimum": 0 },
+              "B": { "type": "integer", "minimum": 0 },
+              "C": { "type": "integer", "minimum": 0 }
+            }
+          },
+          "maj": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "cover": { "type": "string", "pattern": "^img/" },
+          "hors_ligne": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

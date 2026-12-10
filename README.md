@@ -1,0 +1,81 @@
+# poi-atlas
+
+**Un catalogue de lieux, pas une liste de liens.**
+
+Chaque recherche (un pays, une région) devient une tuile. On l'ouvre, on obtient une carte
+plein écran de POI touristiques — fuites, temples, points de vue — chacun avec une fiche faite
+pour décider *j'y vais ou pas* : le premier paragraphe de Wikipédia, ce qu'en disent les
+voyageurs, et le pratique (durée, tarif, horaires, accès).
+
+- **Hors ligne total** : PWA installable, contenu précaché, fond de carte schématique embarqué.
+- **Exportable** : un `.kmz` multi-listes à importer dans Organic Maps avant de partir.
+- **Traçable** : chaque fait porte sa source, chaque image sa licence, chaque score ses composantes.
+
+Banc de test : le Cambodge (15 POI de référence dans `fixtures/`).
+
+## Démarrage
+
+```bash
+npm install
+npm run gate          # docs + registre + contrats + tests unitaires
+npm run check:contract # valide fixtures/master-15.json contre les schémas
+```
+
+Rien à compiler : l'application est en modules ES natifs. Les dépendances sont vendorisées.
+
+## Statut des phases
+
+| Phase | Objet | État |
+|---|---|---|
+| P0 | Documents et structure | ✓ fermée |
+| P1 | Contrats et fixtures | ✓ fermée |
+| P2 | Build et artefacts | en cours |
+| P3–P7 | Catalogue, carte, fiche, PWA, KMZ | à venir |
+| P8–P10 | Console d'acquisition | à venir |
+| P11–P13 | Pipeline de collecte | à venir |
+| P14–P15 | Run Cambodge et durcissement | à venir |
+
+Le plan complet vit hors du dépôt : `plan-poi-atlas.md` (conception) et
+`plan-poi-atlas-implementation.md` (phases et vagues de tests).
+
+## Structure
+
+```
+schemas/      JSON Schema — source des validateurs
+src/          master.json, seule source éditée à la main
+fixtures/     jeux de test figés et reproductibles
+build/        fonctions pures (aucune E/S à l'import)
+tools/        pipeline, seule couche réseau
+app/          client sans build (ES modules natifs)
+data/         GÉNÉRÉ — jamais édité (gate de fraîcheur)
+tests/        unitaires, contrats, golden, e2e, visuel
+scripts/      gates
+docs/         schéma de données, design, pipeline, tests, ADR
+```
+
+Les frontières sont décrites dans [`ARCHITECTURE.md`](ARCHITECTURE.md) et ne sont pas négociables :
+`build/` est pur, `tools/` seul parle au réseau, `data/` est généré.
+
+## Documentation
+
+| Fichier | Contenu |
+|---|---|
+| [`ARCHITECTURE.md`](ARCHITECTURE.md) | modules, frontières, flux |
+| [`docs/DATA-SCHEMA.md`](docs/DATA-SCHEMA.md) | contrat de données, règles anti-invention |
+| [`docs/DESIGN.md`](docs/DESIGN.md) | tokens, layouts, les 5 états, accessibilité |
+| [`docs/PIPELINE.md`](docs/PIPELINE.md) | les 10 étages, événements, reprise |
+| [`docs/OFFLINE.md`](docs/OFFLINE.md) | les 3 niveaux hors ligne, budget de tuiles |
+| [`docs/TESTING.md`](docs/TESTING.md) | trois voies, gates, test de retrait |
+| [`docs/FEATURES.md`](docs/FEATURES.md) | registre des features |
+| [`docs/ADR/`](docs/ADR/) | décisions d'architecture datées |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | commits, branches, checklist |
+| [`AGENTS.md`](AGENTS.md) | règles pour les agents |
+
+## Licences
+
+Code MIT. Textes Wikipédia sous CC BY-SA 4.0, photographies sous leur licence propre
+(auteur et licence affichés dans chaque fiche), données OpenStreetMap sous ODbL,
+tuiles OpenFreeMap avec attribution OSM + OpenMapTiles. Détail dans [`LICENSES.md`](LICENSES.md).
+
+Chaque image du dépôt est référencée avec son auteur, sa licence et son URL source :
+c'est vérifié par le gate `licences`.

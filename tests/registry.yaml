@@ -1,0 +1,229 @@
+# tests/registry.yaml — LA MÉMOIRE DU PROJET
+#
+# Chaque feature doit avoir : un id, une phase, un titre, un statut, ses tests, sa garde.
+# Une feature `done` sans test fait échouer `npm run check:registry`.
+# Le nom du test doit apparaître littéralement dans le fichier (`name` en ASCII, sans apostrophe).
+#
+# Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
+# puis `npm run gen:features`.
+
+phases_fermees: [P0, P1]
+
+features:
+  # ---- P0 · documents et structure -----------------------------------------
+  - id: FEAT-001
+    phase: P0
+    titre: "Tous les liens relatifs de la documentation résolvent"
+    statut: done
+    tests:
+      - tests/unit/docs.test.mjs::aucun lien relatif casse
+    preuve: null
+    garde: "Une doc qui pointe un fichier absent est une doc morte"
+
+  - id: FEAT-002
+    phase: P0
+    titre: "Chaque ADR porte un statut et une date"
+    statut: done
+    tests:
+      - tests/unit/docs.test.mjs::chaque adr a un statut et une date
+    preuve: null
+    garde: "Une décision sans date ne peut pas etre perimee, donc jamais revue"
+
+  - id: FEAT-003
+    phase: P0
+    titre: "Le registre refuse une feature done sans test"
+    statut: done
+    tests:
+      - tests/unit/registry.test.mjs::feature done sans test refusee
+    preuve: null
+    garde: "Sans ce gate, supprimer un test devient invisible"
+
+  - id: FEAT-004
+    phase: P0
+    titre: "Le registre refuse un test de skip ou todo"
+    statut: done
+    tests:
+      - tests/unit/registry.test.mjs::test skip refuse
+    preuve: null
+    garde: "Un skip committe desactive la garde en silence"
+
+  - id: FEAT-005
+    phase: P0
+    titre: "Le registre refuse un test refere qui n existe pas"
+    statut: done
+    tests:
+      - tests/unit/registry.test.mjs::test inexistant refuse
+    preuve: null
+    garde: "Un test fantome protege autant qu une serrure dessinee"
+
+  - id: FEAT-006
+    phase: P0
+    titre: "Le registre refuse une feature planned dans une phase fermee"
+    statut: done
+    tests:
+      - tests/unit/registry.test.mjs::feature planned en phase fermee refusee
+    preuve: null
+    garde: "Une phase fermee avec du travail en attente est un mensonge de planning"
+
+  # ---- P1 · contrats et fixtures -------------------------------------------
+  - id: FEAT-010
+    phase: P1
+    titre: "La fixture master-15 valide contre le schema"
+    statut: done
+    tests:
+      - tests/contract/master.test.mjs::fixture valide
+    preuve: null
+    garde: "Si la fixture ne valide plus, rien d autre ne veut dire grand chose"
+
+  - id: FEAT-011
+    phase: P1
+    titre: "Une coordonnee hors bbox est rejetee"
+    statut: done
+    tests:
+      - tests/contract/master.test.mjs::coord hors bbox rejetee
+    preuve: null
+    garde: "Hors bbox = erreur de geocodage, pas une donnee exotique"
+
+  - id: FEAT-012
+    phase: P1
+    titre: "Une coordonnee a plus de 4 decimales est rejetee"
+    statut: done
+    tests:
+      - tests/contract/master.test.mjs::coordonnee a 5 decimales rejetee
+    preuve: null
+    garde: "La fausse precision coute cher et ne sert a rien"
+
+  - id: FEAT-013
+    phase: P1
+    titre: "Un identifiant duplique est rejete"
+    statut: done
+    tests:
+      - tests/contract/master.test.mjs::id duplique rejete
+    preuve: null
+    garde: "Deux fois le meme QID = deux fiches pour un lieu"
+
+  - id: FEAT-014
+    phase: P1
+    titre: "Un resume sans source est rejete"
+    statut: done
+    tests:
+      - tests/contract/master.test.mjs::resume sans resume_src rejete
+    preuve: null
+    garde: "Un resume sans provenance est un resume invente"
+
+  - id: FEAT-015
+    phase: P1
+    titre: "Un media sans licence complete est rejete"
+    statut: done
+    tests:
+      - tests/contract/master.test.mjs::media sans licence rejete
+    preuve: null
+    garde: "Sans attribution, l image n a pas le droit d etre la"
+
+  - id: FEAT-016
+    phase: P1
+    titre: "Un verbatim sans source est rejete"
+    statut: done
+    tests:
+      - tests/contract/master.test.mjs::verbatim sans source rejete
+    preuve: null
+    garde: "Une citation sans source est une citation fabriquee"
+
+  - id: FEAT-017
+    phase: P1
+    titre: "Un null explicite est rejete, le champ doit etre omis"
+    statut: done
+    tests:
+      - tests/contract/master.test.mjs::null explicite rejete
+    preuve: null
+    garde: "null affiche un trou a l ecran, l omission n affiche rien"
+
+  - id: FEAT-018
+    phase: P1
+    titre: "Les enums tier et cat sont stricts"
+    statut: done
+    tests:
+      - tests/contract/master.test.mjs::valeur d enum inconnue rejetee
+    preuve: null
+    garde: "Une categorie libre casse les filtres et les icones"
+
+  - id: FEAT-019
+    phase: P1
+    titre: "La fixture contient les cas degrades declares"
+    statut: done
+    tests:
+      - tests/contract/fixtures.test.mjs::les trous volontaires existent
+      - tests/contract/fixtures.test.mjs::les entrees synthetiques sont declarees
+    preuve: null
+    garde: "Si un trou disparait, l etat degrade de l interface n est plus teste"
+
+  - id: FEAT-020
+    phase: P1
+    titre: "docs/FEATURES.md est genere et a jour"
+    statut: done
+    tests:
+      - tests/unit/registry.test.mjs::features md a jour
+    preuve: null
+    garde: "Deux registres divergents valent moins qu un seul"
+
+  # ---- P2 · build et artefacts ---------------------------------------------
+  - id: FEAT-030
+    phase: P2
+    titre: "Deux builds consecutifs produisent des octets identiques"
+    statut: planned
+    tests: []
+    preuve: null
+    garde: "Sans determinisme, aucune comparaison de diff ne veut dire quelque chose"
+
+  - id: FEAT-031
+    phase: P2
+    titre: "Les budgets de poids de poi-lite et poi-full sont respectes"
+    statut: planned
+    tests: []
+    preuve: null
+    garde: "Un fichier qui grossit lentement finit par bloquer le premier affichage"
+
+  # ---- P3 · catalogue ------------------------------------------------------
+  - id: FEAT-040
+    phase: P3
+    titre: "Le catalogue implemente les cinq etats de chargement"
+    statut: planned
+    tests: []
+    preuve: null
+    garde: "Un ecran vide sans message est un bug qu on prend pour une lenteur"
+
+  # ---- P4 · carte ----------------------------------------------------------
+  - id: FEAT-050
+    phase: P4
+    titre: "Les filtres sont persistes dans le hash d URL et restaures au rechargement"
+    statut: planned
+    tests: []
+    preuve: null
+    garde: "Un lien partage qui perd ses filtres est un lien casse"
+
+  # ---- P6 · hors ligne -----------------------------------------------------
+  - id: FEAT-060
+    phase: P6
+    titre: "En mode avion, la carte affiche le fond schematique et toutes les fiches"
+    statut: planned
+    tests: []
+    preuve: null
+    garde: "Le hors ligne est la raison d etre de la PWA"
+
+  # ---- P7 · export ---------------------------------------------------------
+  - id: FEAT-070
+    phase: P7
+    titre: "Le KMZ contient une liste par KML interne et des couleurs par tier"
+    statut: planned
+    tests: []
+    preuve: null
+    garde: "Un export qui sort tout en rouge n a pas ete livre"
+
+  # ---- P10 · revue ---------------------------------------------------------
+  - id: FEAT-080
+    phase: P10
+    titre: "Les decisions de la revue sont idempotentes au rejeu"
+    statut: planned
+    tests: []
+    preuve: null
+    garde: "Une decision non idempotente corrompt tout le build suivant"

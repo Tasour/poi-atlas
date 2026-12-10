@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://poi-atlas.local/schemas/master.schema.json",
+  "title": "master.json — source éditée",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "destination", "genere_le", "pois"],
+  "properties": {
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+$" },
+    "destination": { "$ref": "#/$defs/destination" },
+    "genere_le": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "pois": { "type": "array", "items": { "$ref": "#/$defs/poi" } }
+  },
+  "$defs": {
+    "destination": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["slug", "nom", "bbox", "langues"],
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[a-z][a-z0-9-]{1,39}$" },
+        "nom": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "bbox": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": { "type": "number" },
+          "description": "[ouest, sud, est, nord]"
+        },
+        "langues": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "pattern": "^[a-z]{2,3}$" }
+        },
+        "pays_qid": { "type": "string", "pattern": "^Q[1-9][0-9]*$" }
+      }
+    },
+    "coord": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "type": "number", "minimum": -180, "maximum": 180 },
+      "description": "[longitude, latitude], 4 décimales maximum (règle sémantique)"
+    },
+    "media_src": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["commons_fichier", "auteur", "licence", "source"],
+      "properties": {
+        "commons_fichier": { "type": "string", "minLength": 3 },
+        "auteur": { "type": "string", "minLength": 1 },
+        "licence": { "type": "string", "minLength": 2 },
+        "source": { "type": "string", "pattern": "^https://" }
+      }
+    },
+    "resume_src": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lang", "url", "licence"],
+      "properties": {
+        "lang": { "type": "string", "pattern": "^[a-z]{2,3}$" },
+        "url": { "type": "string", "pattern": "^https://" },
+        "licence": { "type": "string", "minLength": 2 }
+      }
+    },
+    "verbatim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["txt", "src", "date", "lang"],
+      "properties": {
+        "txt": { "type": "string", "minLength": 10, "maxLength": 200 },
+        "src": { "type": "string", "minLength": 3, "description": "domaine source" },
+        "date": { "type": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$" },
+        "lang": { "type": "string", "pattern": "^[a-z]{2,3}$" }
+      }
+    },
+    "pratique": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "duree": { "type": "string", "maxLength": 40 },
+        "tarif": { "type": "string", "maxLength": 60 },
+        "horaires": { "type": "string", "maxLength": 80 },
+        "acces": { "type": "string", "maxLength": 120 },
+        "effort": { "enum": ["facile", "moyen", "difficile"] },
+        "saison": { "type": "string", "maxLength": 80 }
+      }
+    },
+    "liens": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "wikipedia": { "type": "string", "pattern": "^https://" },
+        "commons": { "type": "string", "pattern": "^https://" },
+        "site": { "type": "string", "pattern": "^https?://" },
+        "osm": { "type": "string", "pattern": "^https://" }
+      }
+    },
+    "trace": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mentions", "domaines", "forums", "langues", "sitelinks"],
+      "properties": {
+        "mentions": { "type": "integer", "minimum": 0 },
+        "domaines": { "type": "integer", "minimum": 0 },
+        "forums": { "type": "integer", "minimum": 0 },
+        "langues": { "type": "integer", "minimum": 0 },
+        "sitelinks": { "type": "integer", "minimum": 0 },
+        "pageviews_30j": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "poi": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "nom", "cat", "tier", "score", "foule", "trace", "verifie"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^(Q[1-9][0-9]*|osm:(node|way|relation)/[0-9]+)$" },
+        "nom": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "nom_local": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "alias": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "cat": {
+          "enum": ["temple", "site_archeo", "nature", "musee", "point_de_vue",
+                   "ville", "marche", "plage", "memoire", "patrimoine", "eau"]
+        },
+        "tier": { "enum": ["A", "B", "C"] },
+        "score": { "type": "number", "minimum": 0, "maximum": 10 },
+        "coord": { "$ref": "#/$defs/coord" },
+        "media_src": { "$ref": "#/$defs/media_src" },
+        "resume": { "type": "string", "minLength": 60, "maxLength": 900 },
+        "resume_src": { "$ref": "#/$defs/resume_src" },
+        "pourquoi": { "type": "string", "minLength": 20, "maxLength": 300 },
+        "verbatims": { "type": "array", "maxItems": 3, "items": { "$ref": "#/$defs/verbatim" } },
+        "foule": { "enum": ["très fréquenté", "fréquenté", "modéré", "confidentiel"] },
+        "unesco": { "type": "boolean" },
+        "pratique": { "$ref": "#/$defs/pratique" },
+        "pratique_src": { "type": "array", "items": { "type": "string" } },
+        "province": { "type": "string", "maxLength": 60 },
+        "proche_de": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["nom", "km"],
+          "properties": {
+            "nom": { "type": "string", "maxLength": 60 },
+            "km": { "type": "number", "minimum": 0, "maximum": 1000 }
+          }
+        },
+        "liens": { "$ref": "#/$defs/liens" },
+        "trace": { "$ref": "#/$defs/trace" },
+        "verifie": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+      }
+    }
+  }
+}

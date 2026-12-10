@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://poi-atlas.local/schemas/registry.schema.json",
+  "title": "tests/registry.yaml — la mémoire du projet",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["phases_fermees", "features"],
+  "properties": {
+    "phases_fermees": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^P[0-9]{1,2}$" }
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "phase", "titre", "statut", "tests", "garde"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^FEAT-[0-9]{3}$" },
+          "phase": { "type": "string", "pattern": "^P[0-9]{1,2}$" },
+          "titre": { "type": "string", "minLength": 10, "maxLength": 120 },
+          "statut": { "enum": ["planned", "wip", "done", "retiré"] },
+          "tests": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^tests/.+\\.mjs::.+$" }
+          },
+          "preuve": { "type": ["string", "null"] },
+          "garde": { "type": "string", "minLength": 10, "maxLength": 240 }
+        },
+        "allOf": [
+          {
+            "if": { "properties": { "statut": { "const": "done" } } },
+            "then": { "properties": { "tests": { "minItems": 1 } } }
+          }
+        ]
+      }
+    }
+  }
+}

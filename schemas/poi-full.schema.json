@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://poi-atlas.local/schemas/poi-full.schema.json",
+  "title": "poi-full — la fiche, telle que l'application l'affiche",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "slug", "pois"],
+  "properties": {
+    "version": { "type": "string" },
+    "slug": { "type": "string" },
+    "pois": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "nom", "coord", "cat", "tier", "score", "foule"],
+        "properties": {
+          "id": { "type": "string" },
+          "nom": { "type": "string" },
+          "nom_local": { "type": "string" },
+          "alias": { "type": "array", "items": { "type": "string" } },
+          "cat": { "type": "string" },
+          "tier": { "enum": ["A", "B", "C"] },
+          "score": { "type": "number" },
+          "coord": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "number" } },
+          "media": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["thumb", "alt", "auteur", "licence", "source"],
+            "properties": {
+              "thumb": { "type": "string", "pattern": "^img/" },
+              "card": { "type": "string", "pattern": "^img/" },
+              "hero": { "type": "string", "pattern": "^img/" },
+              "alt": { "type": "string", "minLength": 3 },
+              "auteur": { "type": "string" },
+              "licence": { "type": "string" },
+              "source": { "type": "string", "pattern": "^https://" }
+            }
+          },
+          "resume": { "type": "string" },
+          "resume_src": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["lang", "url", "licence"],
+            "properties": {
+              "lang": { "type": "string" },
+              "url": { "type": "string" },
+              "licence": { "type": "string" }
+            }
+          },
+          "pourquoi": { "type": "string" },
+          "verbatims": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["txt", "src", "date"],
+              "properties": {
+                "txt": { "type": "string" },
+                "src": { "type": "string" },
+                "date": { "type": "string" },
+                "lang": { "type": "string" }
+              }
+            }
+          },
+          "foule": { "enum": ["très fréquenté", "fréquenté", "modéré", "confidentiel"] },
+          "unesco": { "type": "boolean" },
+          "pratique": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "duree": { "type": "string" },
+              "tarif": { "type": "string" },
+              "horaires": { "type": "string" },
+              "acces": { "type": "string" },
+              "effort": { "enum": ["facile", "moyen", "difficile"] },
+              "saison": { "type": "string" }
+            }
+          },
+          "province": { "type": "string" },
+          "proche_de": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "nom": { "type": "string" },
+              "km": { "type": "number" }
+            }
+          },
+          "liens": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "wikipedia": { "type": "string" },
+              "commons": { "type": "string" },
+              "site": { "type": "string" },
+              "osm": { "type": "string" }
+            }
+          },
+          "trace": { "type": "object" },
+          "verifie": { "type": "string" }
+        }
+      }
+    }
+  }
+}

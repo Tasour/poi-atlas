@@ -1,0 +1,25 @@
+{
+  "name": "poi-atlas",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Catalogue de POI touristiques en PWA hors ligne, avec export Organic Maps",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node scripts/gate.mjs --lane=fast",
+    "check:docs": "node scripts/check-docs.mjs",
+    "check:registry": "node scripts/check-registry.mjs",
+    "check:contract": "node scripts/validate.mjs fixtures/master-15.json",
+    "gen:features": "node scripts/gen-features.mjs",
+    "test": "node --test tests/",
+    "gate": "node scripts/gate.mjs",
+    "gate:full": "node scripts/gate.mjs --lane=full",
+    "fixtures": "node fixtures/build-fixtures.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "js-yaml": "^4.3.3"
+  }
+}

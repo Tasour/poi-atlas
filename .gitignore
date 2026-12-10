@@ -1,0 +1,24 @@
+# généré — jamais édité à la main
+data/
+kml/*.kmz
+
+# runs du pipeline (échantillons committés explicitement)
+runs/*
+!runs/.gitkeep
+fixtures/runs/*.jsonl
+
+# médias
+src/img-origin/
+*.avif
+!tests/baselines/**
+
+# outils
+node_modules/
+.cache/
+*.log
+
+# OS / éditeurs
+.DS_Store
+*.swp
+.idea/
+.vscode/

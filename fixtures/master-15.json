@@ -1,0 +1,631 @@
+{
+  "version": "1.0",
+  "destination": {
+    "slug": "cambodge",
+    "nom": "Cambodge",
+    "bbox": [
+      102.3,
+      10.4,
+      107.7,
+      14.8
+    ],
+    "langues": [
+      "fr",
+      "en",
+      "km"
+    ],
+    "pays_qid": "Q424"
+  },
+  "genere_le": "2026-12-10",
+  "pois": [
+    {
+      "id": "osm:node/999001",
+      "nom": "Prasat Ta Prohm",
+      "alias": [],
+      "cat": "temple",
+      "tier": "C",
+      "score": 1.2,
+      "coord": [
+        103.8896,
+        13.4352
+      ],
+      "resume": "Ta Prohm, originellement appelé Rājavihara, est un temple du site d'Angkor au Cambodge, construit entre la fin du XIIe siècle et le début du XIIIe siècle. Le Ta Prohm, tout comme le Bayon, fut construit sous le règne du dernier grand roi de l'empire khmer Jayavarman VII adepte du bouddhisme mahāyāna.",
+      "resume_src": {
+        "lang": "fr",
+        "url": "https://fr.wikipedia.org/wiki/Ta_Prohm",
+        "licence": "CC BY-SA 4.0"
+      },
+      "verbatims": [],
+      "foule": "très fréquenté",
+      "pratique": {},
+      "pratique_src": [
+        "wikidata"
+      ],
+      "liens": {
+        "wikipedia": "https://fr.wikipedia.org/wiki/Ta_Prohm",
+        "commons": "https://commons.wikimedia.org/wiki/File:Ta_Prohm.JPG"
+      },
+      "trace": {
+        "mentions": 2,
+        "domaines": 1,
+        "forums": 0,
+        "langues": 1,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "id": "osm:node/999002",
+      "nom": "Prasat Kravan",
+      "alias": [],
+      "cat": "temple",
+      "tier": "C",
+      "score": 2.1,
+      "coord": [
+        103.9129,
+        13.4218
+      ],
+      "verbatims": [],
+      "foule": "confidentiel",
+      "pratique": {},
+      "pratique_src": [
+        "osm"
+      ],
+      "liens": {
+        "osm": "https://www.openstreetmap.org/node/999002"
+      },
+      "trace": {
+        "mentions": 1,
+        "domaines": 1,
+        "forums": 0,
+        "langues": 1,
+        "sitelinks": 0
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "id": "Q1066013",
+      "nom": "Neak Pean",
+      "alias": [
+        "Neak Poan",
+        "Neak Pean Temple"
+      ],
+      "cat": "temple",
+      "tier": "B",
+      "score": 3.9,
+      "coord": [
+        103.8944,
+        13.4631
+      ],
+      "media_src": {
+        "commons_fichier": "NeakPean.jpg",
+        "auteur": "Tajai https://www.flickr.com/people/cayce/",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:NeakPean.jpg"
+      },
+      "resume": "Le Neak Pean est un petit temple hindou à Preah Khan. Ce sanctuaire est plus qu'un simple édifice religieux, c'est un véritable hôpital, un lieu où les maladies sont soignées grâce aux propriétés thérapeutiques de l'eau. Il est construit et modifié par Jayavarman VII à la fin du XIIe siècle.",
+      "resume_src": {
+        "lang": "fr",
+        "url": "https://fr.wikipedia.org/wiki/Neak_Pean",
+        "licence": "CC BY-SA 4.0"
+      },
+      "verbatims": [],
+      "foule": "confidentiel",
+      "pratique": {},
+      "pratique_src": [
+        "wikidata"
+      ],
+      "liens": {
+        "wikipedia": "https://fr.wikipedia.org/wiki/Neak_Pean",
+        "commons": "https://commons.wikimedia.org/wiki/File:NeakPean.jpg"
+      },
+      "trace": {
+        "mentions": 0,
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "sitelinks": 18
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "id": "Q1075734",
+      "nom": "Choeung Ek",
+      "alias": [],
+      "cat": "memoire",
+      "tier": "A",
+      "score": 6.3,
+      "coord": [
+        104.902,
+        11.4844
+      ],
+      "media_src": {
+        "commons_fichier": "Buddhist Stupa at Choeung Ek killing fields, Cambodia.JPG",
+        "auteur": "Timgray200",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Buddhist_Stupa_at_Choeung_Ek_killing_fields,_Cambodia.JPG"
+      },
+      "resume": "Choeung Ek était le principal lieu d'exécution et charnier de prisonniers du Kampuchéa démocratique, le régime des Khmers rouges, lorsque celui-ci présidait aux destinées du Cambodge, de 1975 à 1979. Il se trouve à 17 km au sud-ouest de Phnom Penh et s'étend sur deux hectares.",
+      "resume_src": {
+        "lang": "fr",
+        "url": "https://fr.wikipedia.org/wiki/Choeung_Ek",
+        "licence": "CC BY-SA 4.0"
+      },
+      "verbatims": [],
+      "foule": "fréquenté",
+      "pratique": {},
+      "pratique_src": [
+        "wikidata"
+      ],
+      "liens": {
+        "wikipedia": "https://fr.wikipedia.org/wiki/Choeung_Ek",
+        "commons": "https://commons.wikimedia.org/wiki/File:Buddhist_Stupa_at_Choeung_Ek_killing_fields%2C_Cambodia.JPG"
+      },
+      "trace": {
+        "mentions": 0,
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "sitelinks": 27
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "id": "Q1818746",
+      "nom": "Sambor Prei Kuk",
+      "alias": [],
+      "cat": "site_archeo",
+      "tier": "B",
+      "score": 4.7,
+      "coord": [
+        105.04,
+        12.8673
+      ],
+      "media_src": {
+        "commons_fichier": "600 CE Ashram Maha Rishi Hindu temple, N17 Kuk Vihear Prasat Asram Maha Rusei, Sambour Kuk Cambodia 01.jpg",
+        "auteur": "Ms Sarah Welch",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:600_CE_Ashram_Maha_Rishi_Hindu_temple,_N17_Kuk_Vihear_Prasat_Asram_Maha_Rusei,_Sambour_Kuk_Cambodia_01.jpg"
+      },
+      "resume": "Sambor Prei Kuk est un site archéologique préangkorien situé au Cambodge. Le site archéologique, identifié comme Içanapura, l'ancienne capitale du royaume de Chenla, est classé en 2017 comme patrimoine mondial de l'UNESCO.",
+      "resume_src": {
+        "lang": "fr",
+        "url": "https://fr.wikipedia.org/wiki/Sambor_Prei_Kuk",
+        "licence": "CC BY-SA 4.0"
+      },
+      "verbatims": [],
+      "foule": "modéré",
+      "unesco": true,
+      "pratique": {},
+      "pratique_src": [
+        "wikidata"
+      ],
+      "liens": {
+        "wikipedia": "https://fr.wikipedia.org/wiki/Sambor_Prei_Kuk",
+        "commons": "https://commons.wikimedia.org/wiki/File:600_CE_Ashram_Maha_Rishi_Hindu_temple%2C_N17_Kuk_Vihear_Prasat_Asram_Maha_Rusei%2C_Sambour_Kuk_Cambodia_01.jpg"
+      },
+      "trace": {
+        "mentions": 0,
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "sitelinks": 32
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "id": "Q18207676",
+      "nom": "Sihanoukville",
+      "alias": [],
+      "cat": "ville",
+      "tier": "B",
+      "score": 3.6,
+      "coord": [
+        103.5,
+        10.6333
+      ],
+      "media_src": {
+        "commons_fichier": "Panoramic View of Sihanoukville August 2022.jpg",
+        "auteur": "Kiensvay",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Panoramic_View_of_Sihanoukville_August_2022.jpg"
+      },
+      "resume": "Sihanoukville est une ville du sud-Cambodge, capitale de la province de Sihanoukville. Donnant sur le golfe de Thaïlande, la ville est le seul port maritime en eau profonde du pays. Auparavant désignée Kampong Saom, elle est rebaptisée en 1958 en l'honneur de Norodom Sihanouk, ancien roi du Cambodge.",
+      "resume_src": {
+        "lang": "fr",
+        "url": "https://fr.wikipedia.org/wiki/Sihanoukville",
+        "licence": "CC BY-SA 4.0"
+      },
+      "verbatims": [],
+      "foule": "confidentiel",
+      "pratique": {},
+      "pratique_src": [
+        "wikidata"
+      ],
+      "liens": {
+        "wikipedia": "https://fr.wikipedia.org/wiki/Sihanoukville",
+        "commons": "https://commons.wikimedia.org/wiki/File:Panoramic_View_of_Sihanoukville_August_2022.jpg"
+      },
+      "trace": {
+        "mentions": 0,
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "sitelinks": 48
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "id": "Q199938",
+      "nom": "Tonlé Sap",
+      "alias": [],
+      "cat": "eau",
+      "tier": "A",
+      "score": 5.8,
+      "coord": [
+        104.0667,
+        12.8833
+      ],
+      "media_src": {
+        "commons_fichier": "Tonlesap.jpg",
+        "auteur": "NASA/Johnson Space Center",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Tonlesap.jpg"
+      },
+      "resume": "Le Tonlé Sap est un système hydrologique combinant lac et rivière portant ce même nom, d'une importance capitale pour le Cambodge. Le lac est le plus grand lac d'eau douce d'Asie du Sud-Est et un site de première importance du point de vue écologique, reconnu en tant que réserve de biosphère par l'Unesco en 1997. Le lac est situé en plein centre du Cambodge, avec une orientation nord-ouest sud-est. Le site historique d'Angkor se trouve tout près de son bord nord. L'émissaire du même nom et de même orientation relie le lac au Mékong, le confluent étant à Phnom Penh.",
+      "resume_src": {
+        "lang": "fr",
+        "url": "https://fr.wikipedia.org/wiki/Tonl%C3%A9_Sap",
+        "licence": "CC BY-SA 4.0"
+      },
+      "verbatims": [],
+      "foule": "fréquenté",
+      "pratique": {},
+      "pratique_src": [
+        "wikidata"
+      ],
+      "liens": {
+        "wikipedia": "https://fr.wikipedia.org/wiki/Tonl%C3%A9_Sap",
+        "commons": "https://commons.wikimedia.org/wiki/File:Tonlesap.jpg"
+      },
+      "trace": {
+        "mentions": 0,
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "sitelinks": 64
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "id": "Q223665",
+      "nom": "Angkor Thom",
+      "alias": [],
+      "cat": "site_archeo",
+      "tier": "A",
+      "score": 6.1,
+      "coord": [
+        103.8597,
+        13.4433
+      ],
+      "media_src": {
+        "commons_fichier": "Bayon-temple.JPG",
+        "auteur": "Charles J Sharp",
+        "licence": "CC BY 2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Bayon-temple.JPG"
+      },
+      "resume": "Angkor Thom est la cité royale construite par Jayavarman VII, roi bouddhiste de l'Empire khmer, à la fin du XIIe siècle et au début du XIIIe siècle, après la conquête et la destruction d'Angkor par les Chams. Son nom actuel, Angkor Thom, signifie la « grande cité » ; son nom sanskrit était Mahānagara. Elle est le témoin de la grandeur de l'empire.",
+      "resume_src": {
+        "lang": "fr",
+        "url": "https://fr.wikipedia.org/wiki/Angkor_Thom",
+        "licence": "CC BY-SA 4.0"
+      },
+      "verbatims": [],
+      "foule": "fréquenté",
+      "pratique": {},
+      "pratique_src": [
+        "wikidata"
+      ],
+      "liens": {
+        "wikipedia": "https://fr.wikipedia.org/wiki/Angkor_Thom",
+        "commons": "https://commons.wikimedia.org/wiki/File:Bayon-temple.JPG"
+      },
+      "trace": {
+        "mentions": 0,
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "sitelinks": 55
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "id": "Q43473",
+      "nom": "Angkor Vat",
+      "alias": [],
+      "cat": "temple",
+      "tier": "A",
+      "score": 7.4,
+      "coord": [
+        103.8667,
+        13.4125
+      ],
+      "media_src": {
+        "commons_fichier": "Angkor Wat.jpg",
+        "auteur": "Bjørn Christian Tørrissen",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg"
+      },
+      "resume": "Angkor Vat ou Angkor Wat est le plus grand temple du complexe monumental d'Angkor, au Cambodge, réparti sur un site de 162,6 hectares. Il fut construit par le roi khmer Suryavarman II au début du XIIe siècle à Yaśodharapura, capitale de l'empire khmer, en tant que « temple d'État » et éventuel mausolée.\nTemple le mieux préservé d'Angkor, l'une des plus grandes villes médiévales du monde, il est le seul à être resté un important centre religieux depuis sa fondation, initialement hindou et dédié au dieu Vishnou pour l'empire khmer, rompant avec la tradition Shaiva des rois précédents. Il a progressivement été transformé en temple bouddhiste vers la fin du XIIe siècle.",
+      "resume_src": {
+        "lang": "fr",
+        "url": "https://fr.wikipedia.org/wiki/Angkor_Vat",
+        "licence": "CC BY-SA 4.0"
+      },
+      "verbatims": [],
+      "foule": "très fréquenté",
+      "pratique": {},
+      "pratique_src": [
+        "wikidata"
+      ],
+      "liens": {
+        "wikipedia": "https://fr.wikipedia.org/wiki/Angkor_Vat",
+        "commons": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg"
+      },
+      "trace": {
+        "mentions": 0,
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "sitelinks": 140
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "id": "Q45949",
+      "nom": "Preah Vihear",
+      "alias": [],
+      "cat": "temple",
+      "tier": "A",
+      "score": 6.5,
+      "coord": [
+        104.6803,
+        14.3906
+      ],
+      "media_src": {
+        "commons_fichier": "03 Prasat Preah Vihear-nX-06478.jpg",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:03_Prasat_Preah_Vihear-nX-06478.jpg"
+      },
+      "resume": "Le temple de Preah Vihear, est un temple du Cambodge érigé durant l'Empire khmer au sommet d'une colline des monts Dângrêk, à plus de 500 mètres d'altitude. Dédié au dieu hindou Shiva, et aujourd'hui temple bouddhiste, il se compose d'une série de sanctuaires reliés par un système de chaussées et d'escaliers s’étendant sur un axe nord-sud de 800 mètres. Le temple actuel date de la première moitié du XIe siècle, bien que le site ait été occupé par un ermitage dès le IXe siècle.",
+      "resume_src": {
+        "lang": "fr",
+        "url": "https://fr.wikipedia.org/wiki/Temple_de_Preah_Vihear",
+        "licence": "CC BY-SA 4.0"
+      },
+      "verbatims": [
+        {
+          "txt": "L’accès depuis le côté cambodgien est long mais la vue depuis l’escalier est inoubliable.",
+          "src": "commons.wikimedia.org",
+          "date": "2024-03",
+          "lang": "fr"
+        }
+      ],
+      "foule": "très fréquenté",
+      "unesco": true,
+      "pratique": {},
+      "pratique_src": [
+        "wikidata"
+      ],
+      "liens": {
+        "wikipedia": "https://fr.wikipedia.org/wiki/Temple_de_Preah_Vihear",
+        "commons": "https://commons.wikimedia.org/wiki/File:03_Prasat_Preah_Vihear-nX-06478.jpg"
+      },
+      "trace": {
+        "mentions": 0,
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "sitelinks": 53
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "id": "Q592846",
+      "nom": "Ta Prohm",
+      "alias": [],
+      "cat": "temple",
+      "tier": "A",
+      "score": 6.9,
+      "coord": [
+        103.8892,
+        13.435
+      ],
+      "resume": "Ta Prohm, originellement appelé Rājavihara, est un temple du site d'Angkor au Cambodge, construit entre la fin du XIIe siècle et le début du XIIIe siècle. Le Ta Prohm, tout comme le Bayon, fut construit sous le règne du dernier grand roi de l'empire khmer Jayavarman VII adepte du bouddhisme mahāyāna.",
+      "resume_src": {
+        "lang": "fr",
+        "url": "https://fr.wikipedia.org/wiki/Ta_Prohm",
+        "licence": "CC BY-SA 4.0"
+      },
+      "verbatims": [],
+      "foule": "très fréquenté",
+      "pratique": {},
+      "pratique_src": [
+        "wikidata"
+      ],
+      "liens": {
+        "wikipedia": "https://fr.wikipedia.org/wiki/Ta_Prohm",
+        "commons": "https://commons.wikimedia.org/wiki/File:Ta_Prohm.JPG"
+      },
+      "trace": {
+        "mentions": 0,
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "sitelinks": 27
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "id": "Q654024",
+      "nom": "Bayon",
+      "alias": [],
+      "cat": "temple",
+      "tier": "A",
+      "score": 6.8,
+      "media_src": {
+        "commons_fichier": "Trusty Tuk Tuk .jpg",
+        "auteur": "Trusty Tuk Tuk",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Trusty_Tuk_Tuk_.jpg"
+      },
+      "resume": "Le Bayon est situé au centre de l'ancienne ville d'Angkor Thom, capitale des souverains khmers XIIe siècle, au début XIIIe siècle.\nPrasat Bàyon fut construit, tout comme les temples Ta Prohm, Banteay Kdei ou Neak Pean, sous le règne du roi khmer Jayavarman VII adepte du bouddhisme mahāyāna, connu comme étant le dernier grand roi de l'Empire Khmer, né vers 1150 et qui régna jusqu'en 1218.\nL'architecture du Bayon est de type temple-montagne tout comme le Bakong, Baphûon, Pre Rup, Ta Keo et Angkor Vat.",
+      "resume_src": {
+        "lang": "fr",
+        "url": "https://fr.wikipedia.org/wiki/Bayon_(Angkor)",
+        "licence": "CC BY-SA 4.0"
+      },
+      "verbatims": [],
+      "foule": "très fréquenté",
+      "pratique": {},
+      "pratique_src": [
+        "wikidata"
+      ],
+      "liens": {
+        "wikipedia": "https://fr.wikipedia.org/wiki/Bayon_(Angkor)",
+        "commons": "https://commons.wikimedia.org/wiki/File:Trusty_Tuk_Tuk_.jpg",
+        "osm": "https://www.openstreetmap.org/node/291900243"
+      },
+      "trace": {
+        "mentions": 0,
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "sitelinks": 44
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "id": "Q790099",
+      "nom": "Banteay Srei",
+      "alias": [],
+      "cat": "temple",
+      "tier": "A",
+      "score": 6.2,
+      "coord": [
+        103.9629,
+        13.5989
+      ],
+      "media_src": {
+        "commons_fichier": "Banteay Srei full2.jpg",
+        "auteur": "Tsui",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Banteay_Srei_full2.jpg"
+      },
+      "verbatims": [],
+      "foule": "fréquenté",
+      "pratique": {},
+      "pratique_src": [
+        "wikidata"
+      ],
+      "liens": {
+        "wikipedia": "https://fr.wikipedia.org/wiki/Banteay_Srei",
+        "commons": "https://commons.wikimedia.org/wiki/File:Banteay_Srei_full2.jpg"
+      },
+      "trace": {
+        "mentions": 0,
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "sitelinks": 32
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "id": "Q850268",
+      "nom": "Tuol Sleng",
+      "alias": [],
+      "cat": "memoire",
+      "tier": "A",
+      "score": 6.6,
+      "coord": [
+        104.9178,
+        11.5494
+      ],
+      "media_src": {
+        "commons_fichier": "Tuol Sleng.jpg",
+        "auteur": "Michael Gruijters at Dutch Wikipedia",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tuol_Sleng.jpg"
+      },
+      "resume": "Tuol Sleng est un musée situé à Phnom Penh, la capitale du Cambodge. Il traite des crimes du régime khmer rouge et du génocide commis entre 1975 et 1979 lors de la période du Kampuchéa démocratique.",
+      "resume_src": {
+        "lang": "fr",
+        "url": "https://fr.wikipedia.org/wiki/Tuol_Sleng",
+        "licence": "CC BY-SA 4.0"
+      },
+      "verbatims": [],
+      "foule": "très fréquenté",
+      "pratique": {},
+      "pratique_src": [
+        "wikidata"
+      ],
+      "liens": {
+        "wikipedia": "https://fr.wikipedia.org/wiki/Tuol_Sleng",
+        "commons": "https://commons.wikimedia.org/wiki/File:Tuol_Sleng.jpg",
+        "site": "http://www.tuolsleng.gov.kh"
+      },
+      "trace": {
+        "mentions": 0,
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "sitelinks": 43
+      },
+      "verifie": "2026-12-10"
+    },
+    {
+      "id": "Q944217",
+      "nom": "Preah Khan",
+      "alias": [],
+      "cat": "temple",
+      "tier": "B",
+      "score": 4.4,
+      "coord": [
+        103.8716,
+        13.462
+      ],
+      "media_src": {
+        "commons_fichier": "Preah Khan, Angkor, Camboya, 2013-08-17, DD 26.JPG",
+        "auteur": "Diego Delso",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Preah_Khan,_Angkor,_Camboya,_2013-08-17,_DD_26.JPG"
+      },
+      "resume": "Le Preah Khan est un temple bouddhiste construit par le roi khmer Jayavarman VII vers 1191 au nord de la cité d'Angkor Thom, sur le site d'Angkor au Cambodge.",
+      "resume_src": {
+        "lang": "fr",
+        "url": "https://fr.wikipedia.org/wiki/Preah_Khan",
+        "licence": "CC BY-SA 4.0"
+      },
+      "verbatims": [],
+      "foule": "modéré",
+      "pratique": {},
+      "pratique_src": [
+        "wikidata"
+      ],
+      "liens": {
+        "wikipedia": "https://fr.wikipedia.org/wiki/Preah_Khan",
+        "commons": "https://commons.wikimedia.org/wiki/File:Preah_Khan%2C_Angkor%2C_Camboya%2C_2013-08-17%2C_DD_26.JPG"
+      },
+      "trace": {
+        "mentions": 0,
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "sitelinks": 24
+      },
+      "verifie": "2026-12-10"
+    }
+  ]
+}

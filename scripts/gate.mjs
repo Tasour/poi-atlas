@@ -1,0 +1,90 @@
+#!/usr/bin/env node
+/**
+ * gate.mjs — la porte. Rien ne se ferme sans elle.
+ *
+ *   --lane=fast   docs + registre + contrats + tests unitaires        (< 90 s)
+ *   --lane=full   la même chose, plus tard : e2e, visuel, budgets     (< 6 min)
+ */
+import { spawnSync } from 'node:child_process';
+import { existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { readFileSync } from 'node:fs';
+import { checkDocs } from './check-docs.mjs';
+import { checkRegistry } from './check-registry.mjs';
+import { validateMaster } from './validate.mjs';
+
+const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
+const lane = (process.argv.find((a) => a.startsWith('--lane=')) ?? '--lane=fast').split('=')[1];
+
+const resultats = [];
+const noter = (nom, ok, detail = '') => {
+  resultats.push({ nom, ok, detail });
+  console.log(`${ok ? '✓' : '✗'} ${nom}${detail ? ' — ' + detail : ''}`);
+};
+
+// 1. documentation
+{
+  const { ok, errors } = checkDocs(RACINE);
+  noter('docs', ok, ok ? '' : `${errors.length} problème(s)`);
+  for (const e of errors) console.error(`   ${e.fichier} — ${e.message}`);
+}
+
+// 2. registre de features
+{
+  const { ok, errors, registre } = checkRegistry(RACINE);
+  const n = registre?.features?.length ?? 0;
+  const done = registre?.features?.filter((f) => f.statut === 'done').length ?? 0;
+  noter('registre', ok, ok ? `${done}/${n} testées` : `${errors.length} problème(s)`);
+  if (!ok) for (const e of errors) console.error(`   ${e.id} — ${e.message}`);
+}
+
+// 3. contrats sur les fixtures
+{
+  const fixtures = ['fixtures/master-15.json'].filter((f) => existsSync(join(RACINE, f)));
+  let ok = fixtures.length > 0;
+  const details = [];
+  for (const f of fixtures) {
+    const doc = JSON.parse(readFileSync(join(RACINE, f), 'utf8'));
+    const r = validateMaster(doc);
+    if (!r.ok) {
+      ok = false;
+      details.push(`${f}: ${r.errors.length} erreur(s)`);
+      for (const e of r.errors) console.error(`   [${e.rule}] ${e.path} — ${e.message}`);
+    } else {
+      details.push(`${f}: ${doc.pois.length} POI`);
+    }
+  }
+  noter('contrats', ok, details.join(' · '));
+}
+
+// 4. tests
+{
+  const r = spawnSync(process.execPath, ['--test', 'tests/'], {
+    cwd: RACINE,
+    encoding: 'utf8',
+    stdio: 'pipe',
+  });
+  const sortie = (r.stdout ?? '') + (r.stderr ?? '');
+  const nb = (motif) =>
+    new RegExp(`^(?:# |ℹ )${motif} (\\d+)$`, 'm').exec(sortie)?.[1] ?? '?';
+  const pass = nb('pass');
+  const fail = nb('fail');
+  const ok = r.status === 0;
+  noter('tests', ok, `${pass} réussis, ${fail} échoués`);
+  if (!ok) console.error(sortie.split('\n').slice(-40).join('\n'));
+}
+
+if (lane === 'full') {
+  noter('e2e', true, 'non implémenté avant P3 (attendu)');
+}
+
+const echecs = resultats.filter((r) => !r.ok);
+console.log('');
+if (echecs.length === 0) {
+  console.log(`gate(${lane}) — vert`);
+  process.exit(0);
+} else {
+  console.log(`gate(${lane}) — ${echecs.length} étape(s) en échec : ${echecs.map((e) => e.nom).join(', ')}`);
+  process.exit(1);
+}
