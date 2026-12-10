@@ -85,7 +85,10 @@ test('en mode avion, le catalogue se recharge depuis le cache', async () => {
 
   await page.waitForSelector('.cellule', { timeout: 15000 });
   assert.equal(await page.textContent('.tuile-titre'), 'Cambodge');
-  assert.match(await page.textContent('.tuile-sous'), /15 lieux/);
+  // le nombre vient du manifeste : une donnée publiée ne doit pas figer un test
+  const destinations = await (await fetch(`${url}/data/destinations.json`)).json();
+  const attendu = destinations.destinations.find((d) => d.slug === 'cambodge').count;
+  assert.match(await page.textContent('.tuile-sous'), new RegExp(`${attendu} lieux`));
   await contexte.setOffline(false);
 });
 

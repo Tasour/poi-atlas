@@ -122,7 +122,7 @@
                    "ville", "marche", "plage", "memoire", "patrimoine", "eau"]
         },
         "tier": { "enum": ["A", "B", "C"] },
-        "score": { "type": "number", "minimum": 0, "maximum": 10 },
+        "score": { "type": "number", "minimum": 0, "maximum": 20 },
         "coord": { "$ref": "#/$defs/coord" },
         "media_src": { "$ref": "#/$defs/media_src" },
         "resume": { "type": "string", "minLength": 60, "maxLength": 900 },

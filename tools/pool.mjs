@@ -68,16 +68,18 @@ async function requete(url, options, { cache, nom, tentatives = 3, timeout = 180
 export async function depuisWikidata({ cache, bbox = BBOX_CAMBOGE }) {
   const valeurs = Object.keys(CLASSES).map((q) => `wd:${q}`).join(' ');
   const requeteSparql = `
-SELECT ?item ?itemLabel ?coord ?image ?sitelinks (GROUP_CONCAT(DISTINCT ?alt; separator="|") AS ?alias) WHERE {
+SELECT ?item ?itemLabel ?coord ?image ?sitelinks ?frwiki ?enwiki (GROUP_CONCAT(DISTINCT ?alt; separator="|") AS ?alias) WHERE {
   VALUES ?racine { ${valeurs} }
   ?item wdt:P31/wdt:P279* ?racine .
   ?item wdt:P17 wd:Q424 ; wdt:P625 ?coord .
   ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 1)
   OPTIONAL { ?item wdt:P18 ?image }
   OPTIONAL { ?item skos:altLabel ?alt . FILTER(LANG(?alt) IN ("fr", "en")) }
+  OPTIONAL { ?frwiki schema:about ?item ; schema:isPartOf <https://fr.wikipedia.org/> . }
+  OPTIONAL { ?enwiki schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
 }
-GROUP BY ?item ?itemLabel ?coord ?image ?sitelinks
+GROUP BY ?item ?itemLabel ?coord ?image ?sitelinks ?frwiki ?enwiki
 LIMIT 3000`;
   const doc = await requete(
     'https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(requeteSparql),
@@ -96,6 +98,8 @@ LIMIT 3000`;
       // les libellés alternatifs portent les variantes orthographiques : « Angkor Wat »
       // à côté de « Angkor Vat ». Sans eux, le gazetteer rate la moitié des mentions.
       alias: b.alias?.value ? b.alias.value.split('|').filter(Boolean) : [],
+      frwiki: b.frwiki?.value ? decodeURIComponent(b.frwiki.value.split('/wiki/')[1] ?? '').replace(/_/g, ' ') : null,
+      enwiki: b.enwiki?.value ? decodeURIComponent(b.enwiki.value.split('/wiki/')[1] ?? '').replace(/_/g, ' ') : null,
     };
   });
 }

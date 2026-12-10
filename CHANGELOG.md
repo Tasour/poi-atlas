@@ -4,6 +4,23 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P13 — Score calibré et production (2026-12-10)
+
+- `tools/pageviews.mjs` : vues Wikimedia mensuelles par article (fr + en), mises en cache, et
+  score composite auditable — mentions, domaines, forums, langues, sitelinks, **vues**.
+- `scripts/produire.mjs` : journal → vues → score → **calibration** → `src/master.json` avec
+  résumé Wikipédia (880 c. max, coupé sur une phrase) et image avec auteur, licence et page source.
+- Campagne produite : **40 POI (7 A / 17 B / 16 C), 34 images, 32 résumés**, 40 lieux sur la
+  carte, KMZ 3 listes.
+- **Ce que les vues changent** : Tuol Sleng (6 mentions, 53 373 vues) passe devant Ta Prohm
+  (6 mentions, 7 249 vues). Sans ce signal, le classement ne mesurerait que le référencement.
+- Échelle du score ouverte jusqu'à 20 (c'était 10) : les seuils la rendent lisible, pas une
+  normalisation arbitraire. Console ajustée.
+- **Défaut trouvé par un test** : `scorePopularite` renvoyait `NaN` dès qu'un champ valait `NaN`.
+  Les entrées non finies valent maintenant zéro.
+- Les attendus des tests e2e se lisent désormais **dans les données publiées** : figer « 14 lieux »
+  cassait à la première campagne réelle. Baselines visuelles régénérées après vérification.
+
 ### P12 — Vivier réel et gazetteer (2026-12-10)
 
 - `tools/pool.mjs` : vivier construit sur des sources structurées — Wikidata (P31 + sous-classes,

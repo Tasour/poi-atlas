@@ -21,7 +21,7 @@ const etatUI = {
   vue: 'apercu',
   fileActive: 'doublon',
   decisions: [],
-  seuils: { A: 6, B: 4 },
+  seuils: { A: 7.5, B: 4.5 },
 };
 
 const VUES = ['apercu', 'pool', 'crawl', 'mentions', 'revue', 'enrich', 'score', 'build'];

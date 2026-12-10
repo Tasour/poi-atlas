@@ -3,92 +3,6 @@
     {
       "cat": "temple",
       "coord": [
-        103.8896,
-        13.4352
-      ],
-      "id": "osm:node/999001",
-      "nom": "Prasat Ta Prohm",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        103.9129,
-        13.4218
-      ],
-      "id": "osm:node/999002",
-      "nom": "Prasat Kravan",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        103.8944,
-        13.4631
-      ],
-      "id": "Q1066013",
-      "nom": "Neak Pean",
-      "thumb": "img/q1066013-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "memoire",
-      "coord": [
-        104.902,
-        11.4844
-      ],
-      "id": "Q1075734",
-      "nom": "Choeung Ek",
-      "thumb": "img/q1075734-320.avif",
-      "tier": "A"
-    },
-    {
-      "cat": "site_archeo",
-      "coord": [
-        105.04,
-        12.8673
-      ],
-      "id": "Q1818746",
-      "nom": "Sambor Prei Kuk",
-      "thumb": "img/q1818746-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "ville",
-      "coord": [
-        103.5,
-        10.6333
-      ],
-      "id": "Q18207676",
-      "nom": "Sihanoukville",
-      "thumb": "img/q18207676-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "eau",
-      "coord": [
-        104.0667,
-        12.8833
-      ],
-      "id": "Q199938",
-      "nom": "Tonlé Sap",
-      "thumb": "img/q199938-320.avif",
-      "tier": "A"
-    },
-    {
-      "cat": "site_archeo",
-      "coord": [
-        103.8597,
-        13.4433
-      ],
-      "id": "Q223665",
-      "nom": "Angkor Thom",
-      "thumb": "img/q223665-320.avif",
-      "tier": "A"
-    },
-    {
-      "cat": "temple",
-      "coord": [
         103.8667,
         13.4125
       ],
@@ -98,7 +12,18 @@
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "site_archeo",
+      "coord": [
+        103.8333,
+        13.4333
+      ],
+      "id": "Q163607",
+      "nom": "Angkor",
+      "thumb": "img/q163607-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
       "coord": [
         104.6803,
         14.3906
@@ -109,24 +34,25 @@
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
-        103.8892,
-        13.435
+        103.8587,
+        13.4413
       ],
-      "id": "Q592846",
-      "nom": "Ta Prohm",
+      "id": "Q654024",
+      "nom": "Bayon",
+      "thumb": "img/q654024-320.avif",
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
-        103.9629,
-        13.5989
+        104.5473,
+        13.7499
       ],
-      "id": "Q790099",
-      "nom": "Banteay Srei",
-      "thumb": "img/q790099-320.avif",
+      "id": "Q1778458",
+      "nom": "Koh Ker",
+      "thumb": "img/q1778458-320.avif",
       "tier": "A"
     },
     {
@@ -141,7 +67,40 @@
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
+      "coord": [
+        103.8892,
+        13.435
+      ],
+      "id": "Q592846",
+      "nom": "Ta Prohm",
+      "thumb": "img/q592846-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "site_archeo",
+      "coord": [
+        103.8597,
+        13.4433
+      ],
+      "id": "Q223665",
+      "nom": "Angkor Thom",
+      "thumb": "img/q223665-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.0322,
+        10.862
+      ],
+      "id": "Q4930319",
+      "nom": "parc national de Preah Monivong",
+      "thumb": "img/q4930319-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
       "coord": [
         103.8716,
         13.462
@@ -150,6 +109,330 @@
       "nom": "Preah Khan",
       "thumb": "img/q944217-320.avif",
       "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.04,
+        12.8673
+      ],
+      "id": "Q1818746",
+      "nom": "Sambor Prei Kuk",
+      "thumb": "img/q1818746-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.2383,
+        13.4764
+      ],
+      "id": "Q817162",
+      "nom": "Beng Mealea",
+      "thumb": "img/q817162-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9205,
+        13.4355
+      ],
+      "id": "Q1075826",
+      "nom": "Prè Rup",
+      "thumb": "img/q1075826-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9629,
+        13.5989
+      ],
+      "id": "Q790099",
+      "nom": "Banteay Srei",
+      "thumb": "img/q790099-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8122,
+        13.2857
+      ],
+      "id": "Q960387",
+      "nom": "Phnom Krom",
+      "thumb": "img/q960387-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8562,
+        13.4438
+      ],
+      "id": "Q790118",
+      "nom": "Baphûon",
+      "thumb": "img/q790118-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9819,
+        13.4661
+      ],
+      "id": "Q1927205",
+      "nom": "Phnom Bok",
+      "thumb": "img/q1927205-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9722,
+        13.3419
+      ],
+      "id": "Q1015194",
+      "nom": "Roluos",
+      "thumb": "img/q1015194-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9741,
+        13.336
+      ],
+      "id": "Q788982",
+      "nom": "Bakong",
+      "thumb": "img/q788982-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9727,
+        13.3439
+      ],
+      "id": "Q1092258",
+      "nom": "Preah Kô",
+      "thumb": "img/q1092258-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.856,
+        13.4238
+      ],
+      "id": "Q578075",
+      "nom": "Phnom Bakheng",
+      "thumb": "img/q578075-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.92,
+        13.4465
+      ],
+      "id": "Q307181",
+      "nom": "Mebon oriental",
+      "thumb": "img/q307181-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8003,
+        13.4342
+      ],
+      "id": "Q807293",
+      "nom": "Baray",
+      "thumb": "img/q807293-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8006,
+        13.4342
+      ],
+      "id": "Q1074982",
+      "nom": "Baray occidental",
+      "thumb": "img/q1074982-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        103.86,
+        13.3666
+      ],
+      "id": "Q15961573",
+      "nom": "Musée national d'Angkor",
+      "thumb": "img/q15961573-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9128,
+        13.4645
+      ],
+      "id": "Q1092609",
+      "nom": "Ta Som",
+      "thumb": "img/q1092609-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9219,
+        13.4476
+      ],
+      "id": "Q307080",
+      "nom": "Baray oriental",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8233,
+        11.1844
+      ],
+      "id": "Q1628273",
+      "nom": "Phnom Chisor",
+      "thumb": "img/q1628273-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1125,
+        13.6128
+      ],
+      "id": "Q956515",
+      "nom": "Phnom Kulen",
+      "thumb": "img/q956515-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        104.929,
+        11.5658
+      ],
+      "id": "Q1929750",
+      "nom": "musée national du Cambodge",
+      "thumb": "img/q1929750-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8983,
+        13.4298
+      ],
+      "id": "Q601605",
+      "nom": "Banteay Kdei",
+      "thumb": "img/q601605-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        103.9455,
+        13.5396
+      ],
+      "id": "Q5025157",
+      "nom": "musée cambodgien des mines terrestres",
+      "thumb": "img/q5025157-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1001,
+        14.0707
+      ],
+      "id": "osm:way/988190370",
+      "nom": "Banteay Chhmar",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        103.8806,
+        13.3776
+      ],
+      "id": "Q111170133",
+      "nom": "Angkor Panorama Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.959,
+        13.4421
+      ],
+      "id": "Q604708",
+      "nom": "Banteay Samré",
+      "thumb": "img/q604708-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "ville",
+      "coord": [
+        103.8581,
+        13.4252
+      ],
+      "id": "Q789081",
+      "nom": "Baksei Chamkrong",
+      "thumb": "img/q789081-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.941,
+        13.5087
+      ],
+      "id": "Q28146533",
+      "nom": "Banteay Srey Butterfly Centre",
+      "thumb": "img/q28146533-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        105.8509,
+        14.4322
+      ],
+      "id": "osm:node/12363546601",
+      "nom": "Temple",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.7579,
+        13.4109
+      ],
+      "id": "osm:node/1467625337",
+      "nom": "Buddha",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.792,
+        14.1564
+      ],
+      "id": "osm:node/3693213502",
+      "nom": "Buddha",
+      "tier": "C"
     }
   ],
   "slug": "cambodge",

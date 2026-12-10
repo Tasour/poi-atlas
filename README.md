@@ -42,6 +42,16 @@ Vivier structuré (Wikidata + Overpass + UNESCO), collecte bornée, mentions par
 score, puis `runs/<id>/rapport.md` avec les volumes, les tiers et **les entités jamais citées**.
 Tout est mis en cache : relancer ne retélécharge rien.
 
+## Production
+
+```bash
+node scripts/produire.mjs --run <id> --top 40
+```
+
+Journal → vues Wikimedia → score calibré → `src/master.json` (résumé Wikipédia, image avec
+auteur et licence) → build. Les seuils proposés sont écrits dans `calibration.md`.
+Le site en ligne sert ce que ce pipeline produit.
+
 ## Console d'acquisition
 
 ```bash
@@ -78,7 +88,8 @@ Rien à compiler : l'application est en modules ES natifs. Les dépendances sont
 | P10 | Revue et pré-vol | ✓ fermée |
 | P11 | Collecte réelle | ✓ fermée |
 | P12 | Vivier et gazetteer | ✓ fermée |
-| P13–P15 | Score calibré, production | P13 en cours |
+| P13 | Score calibré et production | ✓ fermée |
+| P14–P15 | Rapport final, durcissement | P14 en cours |
 | P8–P10 | Console d'acquisition | à venir |
 | P11–P13 | Pipeline de collecte | à venir |
 | P14–P15 | Run Cambodge et durcissement | à venir |

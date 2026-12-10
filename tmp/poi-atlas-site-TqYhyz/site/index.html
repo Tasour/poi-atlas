@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>poi-atlas</title>
+    <meta name="description" content="Un catalogue de lieux à voir, lisible hors ligne et exportable pour Organic Maps." />
+    <meta http-equiv="refresh" content="0; url=./app/" />
+    <link rel="canonical" href="./app/" />
+    <link rel="icon" href="./app/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./app/icon-192.png" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --fond: #fbfaf8;
+        --encre: #17171a;
+        --doux: #5b5b66;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --fond: #121213;
+          --encre: #f2f1ee;
+          --doux: #a3a3ad;
+        }
+      }
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        background: var(--fond);
+        color: var(--encre);
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        text-align: center;
+        padding: 24px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+        font-weight: 400;
+        font-size: clamp(1.6rem, 5vw, 2.4rem);
+      }
+      p {
+        margin: 0 0 20px;
+        color: var(--doux);
+        font-size: 0.95rem;
+      }
+      a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 20px;
+        border-radius: 999px;
+        background: var(--encre);
+        color: var(--fond);
+        text-decoration: none;
+        font-size: 0.95rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>poi-atlas</h1>
+      <p>Des lieux, pas des liens. Redirection en cours…</p>
+      <a href="./app/">Ouvrir le catalogue</a>
+    </main>
+  </body>
+</html>

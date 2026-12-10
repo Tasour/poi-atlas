@@ -183,3 +183,12 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-165** Une ambiguite de nom est signalee, jamais tranchee seule | Choisir silencieusement entre deux homonymes fabrique une fausse certitude | `un alias ambigu est signale`<br>`la position de la mention permet de retrouver le nom dans le texte`<br>`le contexte donne une fenetre lisible autour de la mention` | — |
 | ✓ | **FEAT-166** La campagne produit un rapport chiffre, avec ses faux negatifs | Un classement sans taux de couverture se croit complet | `le rapport de campagne porte les volumes et les tiers`<br>`les entites jamais citees sont listees, pas cachees` | ✓ |
 
+## P13 — 4/4 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-170** Le score est monotone, borne et insensible aux valeurs absentes | Un NaN dans un seul champ rend tout le classement inutilisable | `le score est monotone : plus de signaux, jamais moins de score`<br>`le score reste borne et arrondi`<br>`les valeurs negatives ou absentes ne cassent pas le score`<br>`la frequentation suit le score et les mentions` | ✓ |
+| ✓ | **FEAT-171** Les vues Wikimedia sont un signal de notoriete, pas un doublon du SEO | Sans signal independant, le classement ne mesure que le referencement | `le score est monotone : plus de signaux, jamais moins de score` | ✓ |
+| ✓ | **FEAT-172** Le master produit ne contient que des donnees sourcees | Une image sans licence publiee est un manquement, pas un detail | `le meta compte les trous reels, sans les inventer`<br>`score hors bornes rejete` | ✓ |
+| ✓ | **FEAT-173** Les attendus des tests viennent des donnees publiees, pas d une fixture | Un test qui fige 15 POI casse a la premiere campagne reelle | `la tuile porte les trois tiers en chiffres, pas seulement en couleur`<br>`la carte affiche les lieux et la liste`<br>`le filtre de tier reduit la source et met a jour le hash`<br>`une fiche sans image montre un aplat typographique` | — |
+

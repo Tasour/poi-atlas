@@ -25,7 +25,7 @@ function fichiers(dir) {
   return out;
 }
 
-export async function checkGenerated(racine = RACINE, masterPath = 'fixtures/master-15.json') {
+export async function checkGenerated(racine = RACINE, masterPath = 'src/master.json') {
   const master = JSON.parse(readFileSync(join(racine, masterPath), 'utf8'));
   const tmp = mkdtempSync(join(tmpdir(), 'poi-atlas-gen-'));
   const erreurs = [];

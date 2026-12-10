@@ -1,0 +1,1358 @@
+{
+ "version": "1.0",
+ "destination": {
+  "slug": "cambodge",
+  "nom": "Cambodge",
+  "bbox": [
+   102.3,
+   10.4,
+   107.6,
+   14.7
+  ],
+  "langues": [
+   "fr",
+   "en",
+   "km"
+  ],
+  "pays_qid": "Q424"
+ },
+ "genere_le": "2026-12-10",
+ "pois": [
+  {
+   "id": "Q43473",
+   "nom": "Angkor Vat",
+   "alias": [
+    "Vrah Viṣṇuloka",
+    "Vrah Visnuloka",
+    "Temple City",
+    "Prasat Angkor Wat"
+   ],
+   "cat": "temple",
+   "tier": "A",
+   "score": 10.54,
+   "coord": [
+    103.8667,
+    13.4125
+   ],
+   "media_src": {
+    "commons_fichier": "Angkor wat temple.jpg",
+    "auteur": "The original uploader was Fuzheado at English Wikipedia.",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Angkor_wat_temple.jpg"
+   },
+   "resume": "Angkor Vat ou Angkor Wat est le plus grand temple du complexe monumental d'Angkor, au Cambodge, réparti sur un site de 162,6 hectares. Il fut construit par le roi khmer Suryavarman II au début du XIIe siècle à Yaśodharapura, capitale de l'empire khmer, en tant que « temple d'État » et éventuel mausolée.\nTemple le mieux préservé d'Angkor, l'une des plus grandes villes médiévales du monde, il est le seul à être resté un important centre religieux depuis sa fondation, initialement hindou et dédié au dieu Vishnou pour l'empire khmer, rompant avec la tradition Shaiva des rois précédents. Il a progressivement été transformé en temple bouddhiste vers la fin du XIIe siècle.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Angkor_Vat",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 16,
+    "domaines": 13,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 140,
+    "pageviews_30j": 133713
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q163607",
+   "nom": "Angkor",
+   "cat": "site_archeo",
+   "tier": "A",
+   "score": 10.01,
+   "coord": [
+    103.8333,
+    13.4333
+   ],
+   "media_src": {
+    "commons_fichier": "Angkor Wat W-Seite.jpg",
+    "auteur": "Manfred Werner (talk · contribs)",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_W-Seite.jpg"
+   },
+   "resume": "Angkor est un vaste site archéologique du Cambodge, composé d’environ 200 temples et d’importants aménagements hydrauliques répartis sur plus de 400 km². Capitale de l’Empire khmer du IXe au XIVe siècle, l’ensemble - dont les pôles majeurs sont Angkor Vat et Angkor Thom - constitue le plus important corpus monumental de l’art khmer.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Angkor",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "très fréquenté",
+   "unesco": true,
+   "trace": {
+    "mentions": 20,
+    "domaines": 12,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 91,
+    "pageviews_30j": 24001
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q45949",
+   "nom": "Preah Vihear",
+   "alias": [
+    "temple de Preah Vihear",
+    "Temple de Phra Viharn",
+    "ប្រាសាទព្រះវិហារ",
+    "Prasat Preah Vihear"
+   ],
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 8.87,
+   "coord": [
+    104.6803,
+    14.3906
+   ],
+   "media_src": {
+    "commons_fichier": "03 Prasat Preah Vihear-nX-06478.jpg",
+    "auteur": "PsamatheM",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:03_Prasat_Preah_Vihear-nX-06478.jpg"
+   },
+   "resume": "Le temple de Preah Vihear, est un temple du Cambodge érigé durant l'Empire khmer au sommet d'une colline des monts Dângrêk, à plus de 500 mètres d'altitude. Dédié au dieu hindou Shiva, et aujourd'hui temple bouddhiste, il se compose d'une série de sanctuaires reliés par un système de chaussées et d'escaliers s’étendant sur un axe nord-sud de 800 mètres. Le temple actuel date de la première moitié du XIe siècle, bien que le site ait été occupé par un ermitage dès le IXe siècle.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Temple_de_Preah_Vihear",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 12,
+    "domaines": 11,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 53,
+    "pageviews_30j": 5907
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q654024",
+   "nom": "Bayon",
+   "alias": [
+    "Prasat Bayon",
+    "Madhyadri",
+    "ប្រាសាទបាយ័ន"
+   ],
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 8.32,
+   "coord": [
+    103.8587,
+    13.4413
+   ],
+   "media_src": {
+    "commons_fichier": "Trusty Tuk Tuk .jpg",
+    "auteur": "Trusty Tuk Tuk",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Trusty_Tuk_Tuk_.jpg"
+   },
+   "resume": "Le Bayon est situé au centre de l'ancienne ville d'Angkor Thom, capitale des souverains khmers XIIe siècle, au début XIIIe siècle.\nPrasat Bàyon fut construit, tout comme les temples Ta Prohm, Banteay Kdei ou Neak Pean, sous le règne du roi khmer Jayavarman VII adepte du bouddhisme mahāyāna, connu comme étant le dernier grand roi de l'Empire Khmer, né vers 1150 et qui régna jusqu'en 1218.\nL'architecture du Bayon est de type temple-montagne tout comme le Bakong, Baphûon, Pre Rup, Ta Keo et Angkor Vat. Le temple-montagne donne une représentation symbolique du mythique Mont Meru, qui offre une visualisation terrestre des dieux, centre du monde, aussi bien dans la mythologie Hindou que Bouddhiste.\nLe style du Bayon comporte des tours de pierre symbolisant des visages monumentaux du Bodhisattva Avalokiteśvara, bouddha de la compassion ultime.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Bayon_(Angkor)",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 10,
+    "domaines": 7,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 44,
+    "pageviews_30j": 7880
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q1778458",
+   "nom": "Koh Ker",
+   "alias": [
+    "កោះកេរ្តិ៍"
+   ],
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 8.25,
+   "coord": [
+    104.5473,
+    13.7499
+   ],
+   "media_src": {
+    "commons_fichier": "Prasat Thom 1.jpg",
+    "auteur": "Du Hangst from Osimo, Italia",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Prasat_Thom_1.jpg"
+   },
+   "resume": "Koh Ker est une ancienne capitale khmère, de 928 à 944, sous le règne de Jayavarman IV. Ses ruines se trouvent à 80 km au nord-est d'Angkor, province de Siem Reap, au Cambodge. Les temples se situent dans la forêt à une altitude comprise entre 70 et 80 m ; le paysage environnant ne présente qu'un faible relief entre 50 et 160 m. Un grand nombre d'édifices khmers conservent des témoignages de l'ancien Cambodge mais ils ont été largement pillés dans les années 1970 et le début des années 1980. À l'intérieur de cette ville, le complexe du Prasat Thom a fait l'objet d'une étude très précise révélatrice des ensembles sculptés disparus, dont la plus grande sculpture de tout l'espace khmer, celle de Shiva « Seigneur des trois mondes », reconnu dès lors comme la divinité tutélaire de la royauté angkorienne.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Koh_Ker",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 11,
+    "domaines": 9,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 32,
+    "pageviews_30j": 4234
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q850268",
+   "nom": "Tuol Sleng",
+   "alias": [
+    "Tuol Svay Prey",
+    "Prison S21",
+    "Musée Tuol Sleng",
+    "Musee Tuol Sleng"
+   ],
+   "cat": "memoire",
+   "tier": "A",
+   "score": 8.21,
+   "coord": [
+    104.9178,
+    11.5494
+   ],
+   "media_src": {
+    "commons_fichier": "Tuol Sleng.jpg",
+    "auteur": "Michael Gruijters at Dutch Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tuol_Sleng.jpg"
+   },
+   "resume": "Tuol Sleng est un musée situé à Phnom Penh, la capitale du Cambodge. Il traite des crimes du régime khmer rouge et du génocide commis entre 1975 et 1979 lors de la période du Kampuchéa démocratique.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Tuol_Sleng",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 6,
+    "domaines": 6,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 43,
+    "pageviews_30j": 53373
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q592846",
+   "nom": "Ta Prohm",
+   "alias": [
+    "ប្រាសាទតាព្រហ្ម"
+   ],
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 7.35,
+   "coord": [
+    103.8892,
+    13.435
+   ],
+   "media_src": {
+    "commons_fichier": "Ta Prohm.JPG",
+    "auteur": "Dmitry A. Mottl",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ta_Prohm.JPG"
+   },
+   "resume": "Ta Prohm, originellement appelé Rājavihara, est un temple du site d'Angkor au Cambodge, construit entre la fin du XIIe siècle et le début du XIIIe siècle. Le Ta Prohm, tout comme le Bayon, fut construit sous le règne du dernier grand roi de l'empire khmer Jayavarman VII adepte du bouddhisme mahāyāna.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Ta_Prohm",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 6,
+    "domaines": 5,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 27,
+    "pageviews_30j": 7249
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q223665",
+   "nom": "Angkor Thom",
+   "alias": [
+    "Nokor Thom",
+    "អង្គរធំ"
+   ],
+   "cat": "site_archeo",
+   "tier": "B",
+   "score": 6.95,
+   "coord": [
+    103.8597,
+    13.4433
+   ],
+   "media_src": {
+    "commons_fichier": "Bayon-temple.JPG",
+    "auteur": "Charles J Sharp",
+    "licence": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Bayon-temple.JPG"
+   },
+   "resume": "Angkor Thom est la cité royale construite par Jayavarman VII, roi bouddhiste de l'Empire khmer, à la fin du XIIe siècle et au début du XIIIe siècle, après la conquête et la destruction d'Angkor par les Chams. Son nom actuel, Angkor Thom, signifie la « grande cité » ; son nom sanskrit était Mahānagara. Elle est le témoin de la grandeur de l'empire.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Angkor_Thom",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 3,
+    "domaines": 3,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 55,
+    "pageviews_30j": 6891
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q4930319",
+   "nom": "parc national de Preah Monivong",
+   "alias": [
+    "parc national de Bokor",
+    "Phnom Bokor National Park",
+    "Bokor National Park",
+    "Phnum Bokor National Park"
+   ],
+   "cat": "nature",
+   "tier": "B",
+   "score": 6.3,
+   "coord": [
+    104.0322,
+    10.862
+   ],
+   "media_src": {
+    "commons_fichier": "Crinum asiaticum 1.jpg",
+    "auteur": "Franz Xaver",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Crinum_asiaticum_1.jpg"
+   },
+   "resume": "Le parc national de Preah Monivong appelé aussi parc national de Bokor est un parc national situé au sud du Cambodge. Ses principales attractions sont la station d'altitude de Bokor et sa riche biodiversité.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Preah_Monivong",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 4,
+    "domaines": 4,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 25,
+    "pageviews_30j": 592
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q944217",
+   "nom": "Preah Khan",
+   "alias": [
+    "Prah Khan",
+    "ប្រាសាទព្រះខ័ន"
+   ],
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 6.15,
+   "coord": [
+    103.8716,
+    13.462
+   ],
+   "media_src": {
+    "commons_fichier": "Preah Khan, Angkor, Camboya, 2013-08-17, DD 26.JPG",
+    "auteur": "Diego Delso",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Preah_Khan,_Angkor,_Camboya,_2013-08-17,_DD_26.JPG"
+   },
+   "resume": "Le Preah Khan est un temple bouddhiste construit par le roi khmer Jayavarman VII vers 1191 au nord de la cité d'Angkor Thom, sur le site d'Angkor au Cambodge.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Preah_Khan",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 3,
+    "domaines": 3,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 24,
+    "pageviews_30j": 1915
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q1818746",
+   "nom": "Sambor Prei Kuk",
+   "alias": [
+    "Sambour Group of temples",
+    "Ishanapura",
+    "Isanapur Khmer"
+   ],
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 5.82,
+   "coord": [
+    105.04,
+    12.8673
+   ],
+   "media_src": {
+    "commons_fichier": "600 CE Ashram Maha Rishi Hindu temple, N17 Kuk Vihear Prasat Asram Maha Rusei, Sambour Kuk Cambodia 01.jpg",
+    "auteur": "Ms Sarah Welch",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:600_CE_Ashram_Maha_Rishi_Hindu_temple,_N17_Kuk_Vihear_Prasat_Asram_Maha_Rusei,_Sambour_Kuk_Cambodia_01.jpg"
+   },
+   "resume": "Sambor Prei Kuk est un site archéologique préangkorien situé au Cambodge. Le site archéologique, identifié comme Içanapura, l'ancienne capitale du royaume de Chenla, est classé en 2017 comme patrimoine mondial de l'UNESCO.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Sambor_Prei_Kuk",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "fréquenté",
+   "unesco": true,
+   "trace": {
+    "mentions": 2,
+    "domaines": 2,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 32,
+    "pageviews_30j": 1847
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q817162",
+   "nom": "Beng Mealea",
+   "alias": [
+    "Boeng Mealea",
+    "ប្រាសាទបឹងមាលា"
+   ],
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 5.74,
+   "coord": [
+    104.2383,
+    13.4764
+   ],
+   "media_src": {
+    "commons_fichier": "Beng Mealea ប្រាសាទបឹងមាលា ベンメリア DSCF4686.jpg",
+    "auteur": "松岡明芳",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beng_Mealea_%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%B6%E1%9E%9F%E1%9E%B6%E1%9E%91%E1%9E%94%E1%9E%B9%E1%9E%84%E1%9E%98%E1%9E%B6%E1%9E%9B%E1%9E%B6_%E3%83%99%E3%83%B3%E3%83%A1%E3%83%AA%E3%82%A2_DSCF4686.jpg"
+   },
+   "resume": "Beng Méaléa est un temple cambodgien qui aurait été construit sous le règne de Suryavarman II, entre 1112 et 1152.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Beng_Mealea",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 3,
+    "domaines": 2,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 20,
+    "pageviews_30j": 1583
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q1075826",
+   "nom": "Prè Rup",
+   "alias": [
+    "Pre Rup",
+    "ប្រាសាទប្រែរូប"
+   ],
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 5.41,
+   "coord": [
+    103.9205,
+    13.4355
+   ],
+   "media_src": {
+    "commons_fichier": "Pre Rup, Angkor, Camboya, 2013-08-16, DD 13.JPG",
+    "auteur": "Diego Delso",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pre_Rup,_Angkor,_Camboya,_2013-08-16,_DD_13.JPG"
+   },
+   "resume": "Prè Rup est le temple d'État de Rajendravarman II, construit vers 961 au sud du baray oriental sur le site d'Angkor au Cambodge.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Pr%C3%A8_Rup",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 2,
+    "domaines": 2,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 20,
+    "pageviews_30j": 1103
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q790099",
+   "nom": "Banteay Srei",
+   "alias": [
+    "ប្រាសាទបន្ទាយស្រី"
+   ],
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 5.34,
+   "coord": [
+    103.9629,
+    13.5989
+   ],
+   "media_src": {
+    "commons_fichier": "Banteay Srei full2.jpg",
+    "auteur": "Tsui",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Banteay_Srei_full2.jpg"
+   },
+   "resume": "Le temple de Banteay Srei est situé sur le site de l'ancienne ville d'Iśvarapura à 20 km au nord-est d'Angkor au Cambodge. Banteay Srei est situé à 20 km au nord-est de Bayon, dans le site de l’ancienne ville d’Isvarapura, près de la montagne de Phnom Dei qui possède également un temple en son sommet édifié un peu antérieurement.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Banteay_Srei",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 32,
+    "pageviews_30j": 5134
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q960387",
+   "nom": "Phnom Krom",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 5.27,
+   "coord": [
+    103.8122,
+    13.2857
+   ],
+   "media_src": {
+    "commons_fichier": "Phnom Krom 006.jpg",
+    "auteur": "Stefan Fussan",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Phnom_Krom_006.jpg"
+   },
+   "resume": "Le Phnom Krom est un temple hindouiste aurait été construit soit sous le règne de Yaśovarman I (889-910) ou sous le règne de Yaśovarman II sur une colline naturelle d'une altitude de 140m au sud-ouest du site d'Angkor au Cambodge.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Phnom_Krom",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 3,
+    "domaines": 2,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 18,
+    "pageviews_30j": 246
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q790118",
+   "nom": "Baphûon",
+   "alias": [
+    "Baphuon",
+    "ប្រាសាទ​បាពួន"
+   ],
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 5.1,
+   "coord": [
+    103.8562,
+    13.4438
+   ],
+   "media_src": {
+    "commons_fichier": "BaphuonEasternFacade2011.jpg",
+    "auteur": "Jean-Pierre Dalbéra from Paris, France",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BaphuonEasternFacade2011.jpg"
+   },
+   "resume": "Le Baphûon est un temple dédié à Shiva, construit sous le règne de Udayādityavarman II dans le complexe monumental d'Angkor au Cambodge. Également appelé montagne d'or (svarnādrī), le Baphûon est construit sur une colline artificielle. Il se situe dans l'enceinte d'Angkor Thom, entre le Palais Royal et le Bayon.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Baph%C3%BBon",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 32,
+    "pageviews_30j": 1692
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q1927205",
+   "nom": "Phnom Bok",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 4.99,
+   "coord": [
+    103.9819,
+    13.4661
+   ],
+   "media_src": {
+    "commons_fichier": "Phnom Bok5.JPG",
+    "auteur": "Xufanc",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Phnom_Bok5.JPG"
+   },
+   "resume": "Phnom Bok est une colline au nord-est du Baray oriental au Cambodge où est bâti un temple à son sommet.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Phnom_Bok",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 3,
+    "domaines": 2,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 12,
+    "pageviews_30j": 212
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q1015194",
+   "nom": "Roluos",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 4.91,
+   "coord": [
+    103.9722,
+    13.3419
+   ],
+   "media_src": {
+    "commons_fichier": "Roluos (4457989967).jpg",
+    "auteur": "Damien @ Flickr",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roluos_(4457989967).jpg"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 2,
+    "domaines": 2,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 11,
+    "pageviews_30j": 585
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q788982",
+   "nom": "Bakong",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 4.83,
+   "coord": [
+    103.9741,
+    13.336
+   ],
+   "media_src": {
+    "commons_fichier": "Bakong Wiki.jpg",
+    "auteur": "Culexx",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bakong_Wiki.jpg"
+   },
+   "resume": "Le Bakong est le temple d'état d'Indravarman Ier, consacré en 881.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Bakong",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 24,
+    "pageviews_30j": 1148
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q1092258",
+   "nom": "Preah Kô",
+   "alias": [
+    "Preah Ko"
+   ],
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 4.74,
+   "coord": [
+    103.9727,
+    13.3439
+   ],
+   "media_src": {
+    "commons_fichier": "Praeh Ko Markh.jpg",
+    "auteur": "en:User:Markh",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Praeh_Ko_Markh.jpg"
+   },
+   "resume": " Le Preah Kô est le premier temple khmer construit dans la région d'Angkor au Cambodge, sur le site de la capitale d'Indravarman I. Il a été consacré en 880.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Preah_K%C3%B4",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 25,
+    "pageviews_30j": 684
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q578075",
+   "nom": "Phnom Bakheng",
+   "alias": [
+    "Yasodharapura",
+    "ប្រាសាទភ្នំបាខែង"
+   ],
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 4.71,
+   "coord": [
+    103.856,
+    13.4238
+   ],
+   "media_src": {
+    "commons_fichier": "Phnom Bakheng.jpg",
+    "auteur": "Helt",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Phnom_Bakheng.jpg"
+   },
+   "resume": "Phnom Bakeng est le premier temple bâti sur le site d'Angkor proprement dit, édifié vers 900.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Phnom_Bakheng",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 20,
+    "pageviews_30j": 1085
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q307181",
+   "nom": "Mebon oriental",
+   "alias": [
+    "ប្រាសាទ​មេបុណ្យ​ខាង​កើត"
+   ],
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 4.69,
+   "coord": [
+    103.92,
+    13.4465
+   ],
+   "media_src": {
+    "commons_fichier": "Eastmebon.jpg",
+    "auteur": "Writer128 at English Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eastmebon.jpg"
+   },
+   "resume": "Le Mebon oriental est un temple datant du Xe siècle à Angkor, Cambodge. Construit sous le règne du roi Rajendravarman II, il se distingue en ce sens qu’il est construit sur ce qui était une île artificielle au centre d’un réservoir aujourd'hui à sec : le Baray oriental.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Mebon_oriental",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 19,
+    "pageviews_30j": 1180
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q807293",
+   "nom": "Baray",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 4.66,
+   "coord": [
+    103.8003,
+    13.4342
+   ],
+   "media_src": {
+    "commons_fichier": "WestBaray.jpg",
+    "auteur": "DARIO SEVERI",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:WestBaray.jpg"
+   },
+   "resume": "Un baray, barai ou baraï (\\ba.ʁaj\\) est, dans l'empire khmer, un vaste quadrilatère de digues puissantes pouvant atteindre des dimensions considérables. Le baray occidental, le troisième et le plus élaboré des réservoirs d'Angkor, mesure ainsi 8 km de long et 2,2 km de large. Les temples disposaient aussi de plus ou moins vastes bassins rectangulaires. La fonction religieuse et symbolique de ces étendues d'eau est certaine. Ainsi, les douves d'Angkor Vat représentent l'Océan primordial tandis que le temple représente le Mont Méru, et la succession des enceintes symbolise les massifs montagneux des textes.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Baray",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 19,
+    "pageviews_30j": 1026
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q1074982",
+   "nom": "Baray occidental",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 4.64,
+   "coord": [
+    103.8006,
+    13.4342
+   ],
+   "media_src": {
+    "commons_fichier": "Westernbaraygcmarino.jpg",
+    "auteur": "Gabriella Clare Marino Gcmarino",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Westernbaraygcmarino.jpg"
+   },
+   "resume": "Le Baray occidental est un baray, ou réservoir d’eau à Angkor, Cambodge.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Baray_occidental",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 17,
+    "pageviews_30j": 1287
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q15961573",
+   "nom": "Musée national d'Angkor",
+   "alias": [
+    "Angkor National Museum"
+   ],
+   "cat": "musee",
+   "tier": "C",
+   "score": 4.56,
+   "coord": [
+    103.86,
+    13.3666
+   ],
+   "media_src": {
+    "commons_fichier": "Siem Reap Museum.jpg",
+    "auteur": "Jensre",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Siem_Reap_Museum.jpg"
+   },
+   "resume": "Le musée national d'Angkor est un musée archéologique à Siem Reap, au Cambodge, consacré à la préservation et à la présentation de pièces angkoriennes. Il présente au visiteur des panneaux d'information et des activités pédagogiques sur l'art et les usages de la civilisation khmère. Les pièces de sa collection permanente datent principalement de la période angkorienne de l'Empire khmer, soit du IXe au XIVe siècle environ ; la plupart d'entre elles ont été découvertes sur les sites archéologiques d'Angkor et dans leurs environs.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_d'Angkor",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 2,
+    "domaines": 2,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 588
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q1092609",
+   "nom": "Ta Som",
+   "alias": [
+    "ប្រាសាទតាសោម"
+   ],
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 4.49,
+   "coord": [
+    103.9128,
+    13.4645
+   ],
+   "media_src": {
+    "commons_fichier": "Tasomeastgop3east.jpg",
+    "auteur": "Henry Flower at English Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tasomeastgop3east.jpg"
+   },
+   "resume": "Le Ta Som est un temple bouddhiste sur le site d'Angkor au Cambodge.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Ta_Som",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 18,
+    "pageviews_30j": 543
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q307080",
+   "nom": "Baray oriental",
+   "alias": [
+    "Bārāy oriental",
+    "Eastern Baray",
+    "Thnal Baray   (Ancient Reservoir)"
+   ],
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 4.26,
+   "coord": [
+    103.9219,
+    13.4476
+   ],
+   "resume": "Le Baray oriental est un plan d’eau artificiel ou réservoir aujourd’hui à sec, à Angkor, au Cambodge. Il est orienté est-ouest et situé directement à l'est de la ville fortifiée d'Angkor Thom.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Baray_oriental",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 13,
+    "pageviews_30j": 474
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q1628273",
+   "nom": "Phnom Chisor",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 4.07,
+   "coord": [
+    104.8233,
+    11.1844
+   ],
+   "media_src": {
+    "commons_fichier": "Phnom Chisor stairs.jpg",
+    "auteur": "Christina Andrada from Sacramento, California, USA",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Phnom_Chisor_stairs.jpg"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 10,
+    "pageviews_30j": 402
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q956515",
+   "nom": "Phnom Kulen",
+   "alias": [
+    "Koulen Mountain"
+   ],
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 3.72,
+   "coord": [
+    104.1125,
+    13.6128
+   ],
+   "media_src": {
+    "commons_fichier": "Phnom Kulen8.JPG",
+    "auteur": "Xufanc",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Phnom_Kulen8.JPG"
+   },
+   "resume": "Le Phnom Kulen est un massif qui culmine à 487 mètres d'altitude, situé au nord-est immédiat du site archéologique d'Angkor, au Cambodge.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Phnom_Kulen",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 23,
+    "pageviews_30j": 1966
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q1929750",
+   "nom": "musée national du Cambodge",
+   "alias": [
+    "សារមន្ទីរ​ជាតិ"
+   ],
+   "cat": "musee",
+   "tier": "C",
+   "score": 3.68,
+   "coord": [
+    104.929,
+    11.5658
+   ],
+   "media_src": {
+    "commons_fichier": "2016 Phnom Penh, Muzeum Narodowe Kambodży (10).jpg",
+    "auteur": "Marcin Konsek",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Muzeum_Narodowe_Kambod%C5%BCy_(10).jpg"
+   },
+   "resume": "Le musée national du Cambodge, situé au nord du palais royal de Phnom Penh, capitale du pays, est le principal musée historique et archéologique du Cambodge.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_du_Cambodge",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 23,
+    "pageviews_30j": 1694
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q601605",
+   "nom": "Banteay Kdei",
+   "alias": [
+    "ប្រាសាទបន្ទាយក្តី"
+   ],
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 3.6,
+   "coord": [
+    103.8983,
+    13.4298
+   ],
+   "media_src": {
+    "commons_fichier": "Banteay Kdei, Angkor, Camboya, 2013-08-16, DD 10.JPG",
+    "auteur": "Diego Delso",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Banteay_Kdei,_Angkor,_Camboya,_2013-08-16,_DD_10.JPG"
+   },
+   "resume": "Le Banteay Kdei est un temple d'inspiration bouddhique édifié par Jayavarman VII vers 1185 sur le site d'Angkor au Cambodge. Il est situé à 2 km à l'est d'Angkor Thom, au sud du baray oriental.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Banteay_Kdei",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 25,
+    "pageviews_30j": 915
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q5025157",
+   "nom": "musée cambodgien des mines terrestres",
+   "alias": [
+    "Landmine Museum"
+   ],
+   "cat": "musee",
+   "tier": "C",
+   "score": 3.59,
+   "coord": [
+    103.9455,
+    13.5396
+   ],
+   "media_src": {
+    "commons_fichier": "Akira and Amatak Father and Son clearing Landmines at Cambodia Landmine Museum.jpg",
+    "auteur": "Akiraclmmrf",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Akira_and_Amatak_Father_and_Son_clearing_Landmines_at_Cambodia_Landmine_Museum.jpg"
+   },
+   "resume": "Le Musée cambodgien des mines terrestres est un musée situé au nord de Siem Reap au Cambodge.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_cambodgien_des_mines_terrestres",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 276
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "osm:way/988190370",
+   "nom": "Banteay Chhmar",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 3.5,
+   "coord": [
+    103.1001,
+    14.0707
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 7,
+    "domaines": 6,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q111170133",
+   "nom": "Angkor Panorama Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 3.47,
+   "coord": [
+    103.8806,
+    13.3776
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3,
+    "pageviews_30j": 537
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q604708",
+   "nom": "Banteay Samré",
+   "alias": [
+    "Banteay Samre"
+   ],
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 3.41,
+   "coord": [
+    103.959,
+    13.4421
+   ],
+   "media_src": {
+    "commons_fichier": "Banteay Samre.JPG",
+    "auteur": "The original uploader was RichardSocher at English Wikipedia.",
+    "licence": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Banteay_Samre.JPG"
+   },
+   "resume": "Le Banteay Samrè est un temple hindouiste sur le site d'Angkor au Cambodge.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Banteay_Samr%C3%A9",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 23,
+    "pageviews_30j": 483
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q789081",
+   "nom": "Baksei Chamkrong",
+   "alias": [
+    "Prasat Baksei Chamkrong"
+   ],
+   "cat": "ville",
+   "tier": "C",
+   "score": 3.29,
+   "coord": [
+    103.8581,
+    13.4252
+   ],
+   "media_src": {
+    "commons_fichier": "Baksei Chamkrong 3.jpg",
+    "auteur": "Baldiri",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baksei_Chamkrong_3.jpg"
+   },
+   "resume": "Le Baksei Chamkrong est un temple hindouiste sur le site d'Angkor au Cambodge, près du Phnom Bakheng au sud-ouest de la porte Sud d'Angkor Thom.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Baksei_Chamkrong",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 23,
+    "pageviews_30j": 274
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "Q28146533",
+   "nom": "Banteay Srey Butterfly Centre",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 3.03,
+   "coord": [
+    103.941,
+    13.5087
+   ],
+   "media_src": {
+    "commons_fichier": "Dysphania sagana (3).JPG",
+    "auteur": "Sneha Abhyankar",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dysphania_sagana_(3).JPG"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3,
+    "pageviews_30j": 68
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "osm:node/12363546601",
+   "nom": "Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 3.01,
+   "coord": [
+    105.8509,
+    14.4322
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 7,
+    "domaines": 3,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "osm:node/1467625337",
+   "nom": "Buddha",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.6,
+   "coord": [
+    104.7579,
+    13.4109
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 4,
+    "domaines": 3,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-10"
+  },
+  {
+   "id": "osm:node/3693213502",
+   "nom": "Buddha",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.6,
+   "coord": [
+    105.792,
+    14.1564
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 4,
+    "domaines": 3,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-10"
+  }
+ ]
+}

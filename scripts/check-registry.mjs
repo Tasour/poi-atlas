@@ -69,7 +69,7 @@ export function checkRegistry(racine = RACINE) {
     }
     for (const ref of f.tests) {
       if (typeof ref !== 'string' || !ref.includes('::')) {
-        problemes.push(`${f.id} — référence de test mal formée : ${JSON.stringify(ref)}`);
+        errors.push({ id: f.id, message: `référence de test mal formée : ${JSON.stringify(ref)}` });
         continue;
       }
       const [chemin, nom] = ref.split('::');

@@ -17,7 +17,8 @@ const full = lire(`data/${SLUG}/poi-full.json`);
 const destinations = lire('data/destinations.json');
 const tuiles = lire(`data/${SLUG}/offline-tiles.json`);
 const meta = lire(`data/${SLUG}/meta.json`);
-const master = lire('fixtures/master-15.json');
+// data/ est produit depuis src/master.json : c'est cette source qu'il faut confronter
+const master = lire('src/master.json');
 
 test('poi-lite respecte son contrat', () => {
   assert.ok(lite, 'data/cambodge/poi-lite.json absent — lancer npm run build');
@@ -68,9 +69,22 @@ test('chaque pack de tuiles reste sous le plafond du fournisseur', () => {
   }
 });
 
-test('le meta compte les trous de la fixture', () => {
+test('le meta compte les trous reels, sans les inventer', () => {
   assert.equal(meta.stats.total, master.pois.length);
-  assert.equal(meta.stats.sans_coord, 1, 'Bayon doit être compté sans coordonnée');
-  assert.equal(meta.stats.sans_media, 3, 'Ta Prohm, Prasat Ta Prohm et Prasat Kravan');
-  assert.equal(meta.stats.sans_resume, 2, 'Banteay Srei et Prasat Kravan');
+
+  // les compteurs doivent refléter les données, quelles qu'elles soient
+  const sansCoord = master.pois.filter((p) => !p.coord).length;
+  const sansMedia = master.pois.filter((p) => !p.media_src).length;
+  const sansResume = master.pois.filter((p) => !p.resume).length;
+  assert.equal(meta.stats.sans_coord, sansCoord);
+  assert.equal(meta.stats.sans_media, sansMedia);
+  assert.equal(meta.stats.sans_resume, sansResume);
+
+  // et un POI sans coordonnée ne doit pas figurer dans le fichier de carte
+  if (sansCoord > 0) {
+    const sansCoordIds = master.pois.filter((p) => !p.coord).map((p) => p.id);
+    for (const id of sansCoordIds) {
+      assert.ok(!lite.pois.some((p) => p.id === id), `${id} est mappable alors qu'il n'a pas de coordonnée`);
+    }
+  }
 });

@@ -72,9 +72,14 @@ test('valeur d enum inconnue rejetee', () => {
 });
 
 test('score hors bornes rejete', () => {
+  // l'échelle du score est ouverte jusqu'à 20 : au-delà, c'est une erreur de calcul
   const doc = clone();
-  doc.pois[0].score = 11;
+  doc.pois[0].score = 21;
   assert.ok(regles(doc).includes('schema'));
+
+  const negatif = clone();
+  negatif.pois[0].score = -1;
+  assert.ok(regles(negatif).includes('schema'));
 });
 
 test('identifiant malforme rejete', () => {

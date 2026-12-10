@@ -13,17 +13,20 @@ after(async () => {
 });
 
 test('le catalogue affiche la destination en etat pret', async () => {
-  const { page, catalogue } = ctx;
+  const { page, catalogue, url } = ctx;
   await page.goto(catalogue, { waitUntil: 'networkidle' });
   assert.equal(await page.locator('.cellule').count(), 1);
   assert.equal(await page.textContent('.tuile-titre'), 'Cambodge');
-  assert.match(await page.textContent('.tuile-sous'), /15 lieux/);
+  // le nombre vient du manifeste : une donnée publiée ne doit pas figer un test
+  const manifeste = await (await fetch(`${url}/data/destinations.json`)).json();
+  const attendu = manifeste.destinations.find((d) => d.slug === 'cambodge').count;
+  assert.match(await page.textContent('.tuile-sous'), new RegExp(`${attendu} lieux`));
   assert.match(await page.textContent('#etat'), /1 destination/);
   assert.equal(await page.getAttribute('#grille', 'aria-busy'), 'false');
 });
 
 test('les squelettes disparaissent apres le rendu', async () => {
-  const { page, catalogue } = ctx;
+  const { page, catalogue, url } = ctx;
   await page.goto(catalogue, { waitUntil: 'networkidle' });
   await page.waitForSelector('.cellule');
   await page.waitForFunction(() => document.querySelectorAll('.squelette').length === 0);
@@ -108,14 +111,16 @@ test('le badge hors ligne apparait et disparait selon le reseau', async () => {
 });
 
 test('la tuile porte les trois tiers en chiffres, pas seulement en couleur', async () => {
-  const { page, catalogue } = ctx;
+  const { page, catalogue, url } = ctx;
   await page.goto(catalogue, { waitUntil: 'networkidle' });
   const points = page.locator('.point');
   assert.equal(await points.count(), 3);
   const textes = (await points.allTextContents()).map((t) => t.trim());
+  const manifeste = await (await fetch(`${url}/data/destinations.json`)).json();
+  const tiers = manifeste.destinations.find((d) => d.slug === 'cambodge').tiers;
   assert.deepEqual(
     textes.map((t) => t.split(' ')[0]),
-    ['9', '4', '2'],
+    [String(tiers.A), String(tiers.B), String(tiers.C)],
   );
   // le sens est porté par du texte, pas par la seule couleur
   assert.match(textes.join(' '), /immanquables/);
@@ -124,7 +129,7 @@ test('la tuile porte les trois tiers en chiffres, pas seulement en couleur', asy
 });
 
 test('le QR s ouvre, se dessine et se ferme', async () => {
-  const { page, catalogue } = ctx;
+  const { page, catalogue, url } = ctx;
   await page.goto(catalogue, { waitUntil: 'networkidle' });
   await page.click('#bouton-qr');
   const dialogue = page.locator('#dialogue-qr');
@@ -157,7 +162,7 @@ test('aucune erreur console', async () => {
 });
 
 test('les cibles tactiles font au moins 44 px', async () => {
-  const { page, catalogue } = ctx;
+  const { page, catalogue, url } = ctx;
   await page.goto(catalogue, { waitUntil: 'networkidle' });
   for (const sel of ['#bouton-qr', 'a.tuile']) {
     const box = await page.locator(sel).first().boundingBox();
@@ -166,7 +171,7 @@ test('les cibles tactiles font au moins 44 px', async () => {
 });
 
 test('aucune violation d accessibilite serieuse', async () => {
-  const { page, catalogue } = ctx;
+  const { page, catalogue, url } = ctx;
   await page.goto(catalogue, { waitUntil: 'networkidle' });
   const violations = await auditA11y(page);
   assert.deepEqual(violations, [], JSON.stringify(violations, null, 2));

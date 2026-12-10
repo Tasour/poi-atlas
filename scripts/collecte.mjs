@@ -117,7 +117,7 @@ for (const [url, texte] of corpus) {
     url,
     texte: texte.slice(0, 380),
     longueur: texte.length,
-    entites: mentions.slice(0, 20).map((m) => ({ nom: m.nom, debut: m.debut, fin: m.fin, ambigu: m.ambigu })),
+    entites: mentions.slice(0, 20).map((m) => ({ id: m.id, nom: m.nom, debut: m.debut, fin: m.fin, ambigu: m.ambigu })),
   });
   journal.item('mentions', url, 0, { nouveaux_poi: 0 });
 }

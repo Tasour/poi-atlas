@@ -25,12 +25,32 @@ async function ouvrir(url = carte) {
 /** Nombre de lieux après filtrage, via l'API publique exposée par la page. */
 const nombreDansLaSource = () => ctx.page.evaluate(() => window.__carte.filtre().length);
 
+/**
+ * Les attendus viennent des données publiées, pas d'un souvenir de fixture :
+ * le nombre de POI, leurs tiers et leurs catégories changent à chaque campagne.
+ */
+let attendus;
+async function chargerAttendus() {
+  if (attendus) return attendus;
+  const lite = await (await fetch(`${ctx.url}/data/cambodge/poi-lite.json`)).json();
+  const pois = lite.pois;
+  attendus = {
+    total: pois.length,
+    tiers: pois.reduce((a, p) => ({ ...a, [p.tier]: (a[p.tier] ?? 0) + 1 }), {}),
+    parCat: pois.reduce((a, p) => ({ ...a, [p.cat]: (a[p.cat] ?? 0) + 1 }), {}),
+    // un lieu dont le nom contient « Tonlé » sert au test d'accents, s'il existe
+    accent: pois.find((p) => /[éèê]/.test(p.nom))?.nom ?? null,
+  };
+  return attendus;
+}
+
 test('la carte affiche les lieux et la liste', async () => {
   await ouvrir();
   assert.equal(await ctx.page.textContent('#titre-destination'), 'Cambodge');
-  assert.match(await ctx.page.textContent('#sous-titre'), /mis à jour le 10 décembre 2026/);
-  assert.equal(await ctx.page.textContent('#compte'), '14 lieux');
-  assert.equal(await ctx.page.locator('.ligne').count(), 14);
+  assert.match(await ctx.page.textContent('#sous-titre'), /mis à jour le /);
+  const { total } = await chargerAttendus();
+  assert.match(await ctx.page.textContent('#compte'), new RegExp(`${total} lieux`));
+  assert.equal(await ctx.page.locator('.ligne').count(), total);
 });
 
 test('les marqueurs sont rendus sans aucune tuile', async () => {
@@ -49,12 +69,12 @@ test('le filtre de tier reduit la source et met a jour le hash', async () => {
   await ctx.page.click('.filtres-tiers input[value="C"]');
   await ctx.page.waitForFunction(() => window.__carte.etat.tiers.size === 1);
 
+  const { tiers, total } = await chargerAttendus();
   const n = await nombreDansLaSource();
-  // 9 POI de tier A dans la fixture, mais Bayon n'a pas de coordonnée : 8 sur la carte
-  assert.equal(n, 8, `8 immanquables attendus, ${n} dans la source`);
-  assert.match(await ctx.page.textContent('#compte'), /8 sur 14 lieux/);
+  assert.equal(n, tiers.A, `${tiers.A} immanquables attendus, ${n} dans la source`);
+  assert.match(await ctx.page.textContent('#compte'), new RegExp(`${tiers.A} sur ${total} lieux`));
   assert.equal(await ctx.page.evaluate(() => location.hash), '#t=a');
-  assert.equal(await ctx.page.locator('.ligne').count(), 8);
+  assert.equal(await ctx.page.locator('.ligne').count(), tiers.A);
 });
 
 test('le hash est restaure au rechargement', async () => {
@@ -74,11 +94,18 @@ test('le hash est restaure au rechargement', async () => {
 });
 
 test('la recherche ignore les accents', async () => {
+  const { accent } = await chargerAttendus();
+  if (!accent) return; // jeu de données sans nom accentué : rien à prouver
   await ctx.page.goto(carte, { waitUntil: 'domcontentloaded' });
   await ctx.page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 20000 });
-  await ctx.page.fill('#recherche', 'tonle');
-  await ctx.page.waitForFunction(() => document.querySelectorAll('.ligne').length === 1);
-  assert.equal(await ctx.page.textContent('.ligne-nom'), 'Tonlé Sap');
+
+  const sansAccent = accent.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  await ctx.page.fill('#recherche', sansAccent.slice(0, Math.max(4, sansAccent.length - 2)));
+  await ctx.page.waitForFunction(
+    (nom) => [...document.querySelectorAll('.ligne-nom')].some((n) => n.textContent === nom),
+    accent,
+    { timeout: 10000 },
+  );
 });
 
 test('le filtre de categorie se combine au tier', async () => {
@@ -86,8 +113,9 @@ test('le filtre de categorie se combine au tier', async () => {
   await ctx.page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 20000 });
   await ctx.page.selectOption('#categorie', 'temple');
   await ctx.page.waitForFunction(() => window.__carte.etat.cat === 'temple');
+  const { parCat } = await chargerAttendus();
   const n = await nombreDansLaSource();
-  assert.equal(n, 8, `${n} temples dans la fixture`);
+  assert.equal(n, parCat.temple ?? 0, `${n} temples, ${parCat.temple ?? 0} attendus`);
   assert.match(await ctx.page.evaluate(() => location.hash), /c=temple/);
 });
 

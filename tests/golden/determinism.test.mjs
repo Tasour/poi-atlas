@@ -71,6 +71,7 @@ test('le build ne depend pas de l heure du jour', async () => {
 
 test('data/ committe correspond au build', async () => {
   const { checkGenerated } = await import('../../scripts/check-generated.mjs');
-  const { ok, erreurs } = await checkGenerated(RACINE);
+  // on vérifie la fraîcheur de ce qui est publié (src/master.json), pas de la fixture
+  const { ok, erreurs } = await checkGenerated(RACINE, 'src/master.json');
   assert.ok(ok, erreurs.map((e) => `${e.fichier} — ${e.message}`).join(' | '));
 });

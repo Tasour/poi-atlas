@@ -47,9 +47,14 @@ test('la fiche montre photo, credit, titre, tier et resume source', async () => 
   assert.equal(await img.count(), 1);
   assert.match(await img.getAttribute('srcset'), /q43473-1600\.avif 1600w/);
 
+  // l'auteur et la licence viennent de la donnée du POI, pas d'un souvenir de fixture
+  const pois = (await (await fetch(`${ctx.url}/data/cambodge/poi-full.json`)).json()).pois;
+  const poi = pois.find((p) => p.nom === 'Angkor Vat') ?? pois[0];
   const credit = await ctx.page.textContent('.fiche-credit');
-  assert.match(credit, /Bjørn Christian Tørrissen/);
-  assert.match(credit, /CC BY-SA 4\.0/);
+  if (poi.media) {
+    assert.ok(credit.includes(poi.media.auteur.split(/[,(]/)[0].trim()), credit);
+    assert.ok(credit.includes(poi.media.licence), credit);
+  }
   // le lien vers Commons est porté par l'élément, pas par son texte
   const lienCredit = await ctx.page.getAttribute('.fiche-credit a', 'href');
   assert.match(lienCredit, /commons\.wikimedia\.org/);
@@ -71,9 +76,12 @@ test('aucun champ absent n est rendu comme un trou', async () => {
 
 test('une fiche sans image montre un aplat typographique', async () => {
   await ouvrir();
-  await ouvrirFicheDe('Prasat Kravan');
+  const pois = (await (await fetch(`${ctx.url}/data/cambodge/poi-full.json`)).json()).pois;
+  const sansImage = pois.find((p) => !p.media);
+  if (!sansImage) return; // toutes les fiches ont une image : rien à prouver
+  await ouvrirFicheDe(sansImage.nom);
   assert.equal(await ctx.page.locator('.fiche-heros img').count(), 0);
-  assert.equal(await ctx.page.textContent('.fiche-heros-sans'), 'Prasat Kravan');
+  assert.equal(await ctx.page.textContent('.fiche-heros-sans'), sansImage.nom);
   assert.equal(await ctx.page.locator('.fiche-credit').count(), 0, 'aucun crédit sans photo');
 });
 

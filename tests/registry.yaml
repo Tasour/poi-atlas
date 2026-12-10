@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -879,6 +879,50 @@ features:
       - tests/e2e/console-vues.test.mjs::les trois vues ne presentent aucune violation d accessibilite serieuse
     preuve: null
     garde: "Les tableaux et les zones defilantes sont les premiers oublies"
+
+  # ---- P13 · production ----------------------------------------------------
+  - id: FEAT-170
+    phase: P13
+    titre: "Le score est monotone, borne et insensible aux valeurs absentes"
+    statut: done
+    tests:
+      - "tests/unit/pageviews.test.mjs::le score est monotone : plus de signaux, jamais moins de score"
+      - tests/unit/pageviews.test.mjs::le score reste borne et arrondi
+      - tests/unit/pageviews.test.mjs::les valeurs negatives ou absentes ne cassent pas le score
+      - tests/unit/pageviews.test.mjs::la frequentation suit le score et les mentions
+    preuve: docs/evidence/P13-production.md
+    garde: "Un NaN dans un seul champ rend tout le classement inutilisable"
+
+  - id: FEAT-171
+    phase: P13
+    titre: "Les vues Wikimedia sont un signal de notoriete, pas un doublon du SEO"
+    statut: done
+    tests:
+      - "tests/unit/pageviews.test.mjs::le score est monotone : plus de signaux, jamais moins de score"
+    preuve: docs/evidence/P13-calibration.md
+    garde: "Sans signal independant, le classement ne mesure que le referencement"
+
+  - id: FEAT-172
+    phase: P13
+    titre: "Le master produit ne contient que des donnees sourcees"
+    statut: done
+    tests:
+      - tests/contract/generated.test.mjs::le meta compte les trous reels, sans les inventer
+      - tests/contract/master.test.mjs::score hors bornes rejete
+    preuve: docs/evidence/P13-calibration.md
+    garde: "Une image sans licence publiee est un manquement, pas un detail"
+
+  - id: FEAT-173
+    phase: P13
+    titre: "Les attendus des tests viennent des donnees publiees, pas d une fixture"
+    statut: done
+    tests:
+      - tests/e2e/catalogue.test.mjs::la tuile porte les trois tiers en chiffres, pas seulement en couleur
+      - tests/e2e/carte.test.mjs::la carte affiche les lieux et la liste
+      - tests/e2e/carte.test.mjs::le filtre de tier reduit la source et met a jour le hash
+      - tests/e2e/fiche.test.mjs::une fiche sans image montre un aplat typographique
+    preuve: null
+    garde: "Un test qui fige 15 POI casse a la premiere campagne reelle"
 
   # ---- P12 · vivier et gazetteer -------------------------------------------
   - id: FEAT-160
