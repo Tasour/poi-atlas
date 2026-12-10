@@ -12,6 +12,21 @@ const COLLECTIONS = {
   C: 'Si sur place',
 };
 
+/**
+ * Couleurs de marqueur d'Organic Maps.
+ *
+ * Spécification lue dans le code source d'OM (libs/kml/serdes.cpp, `SaveStyle` et
+ * `GetStyleForPredefinedColor`) : la couleur est portée par un `<Style id="placemark-…">`
+ * référencé par `<styleUrl>`, avec le `<color>` en AABBGGRR et l'icône
+ * `https://omaps.app/placemarks/placemark-…png`. Ce n'est pas une supposition : c'est
+ * la mécanique que le lecteur d'OM applique à l'import.
+ */
+export const COULEURS_OM = {
+  A: { id: 'placemark-red', abgr: 'FF231BE5' },
+  B: { id: 'placemark-orange', abgr: 'FF0096FF' },
+  C: { id: 'placemark-bluegray', abgr: 'FF807359' },
+};
+
 const PREFIXES = { A: '01', B: '02', C: '03' };
 
 const echapper = (txt) =>
@@ -77,9 +92,11 @@ export function description(poi) {
 
 export function placemark(poi) {
   const coord = poi.coord;
+  const couleur = COULEURS_OM[poi.tier];
   const morceaux = [
     '    <Placemark>',
     `      <name>${echapper(poi.tier + ' · ' + poi.nom)}</name>`,
+    ...(couleur ? [`      <styleUrl>#${couleur.id}</styleUrl>`] : []),
     `      <description>${cdata(description(poi))}</description>`,
     '      <ExtendedData>',
     `        <Data name="id"><value>${echapper(poi.id)}</value></Data>`,
@@ -99,14 +116,35 @@ export function placemark(poi) {
   return morceaux.join('\n');
 }
 
+/** Déclaration d'une couleur, au format exact qu'Organic Maps écrit et relit. */
+export function styleOm(tier) {
+  const c = COULEURS_OM[tier];
+  if (!c) return '';
+  return [
+    `    <Style id="${c.id}">`,
+    '      <IconStyle>',
+    `        <color>${c.abgr}</color>`,
+    '        <Icon>',
+    `          <href>https://omaps.app/placemarks/${c.id}.png</href>`,
+    '        </Icon>',
+    '      </IconStyle>',
+    '    </Style>',
+  ].join('\n');
+}
+
 /** KML d'une collection (un tier). */
 export function kml({ nom, pois }) {
   const avecCoord = pois.filter((p) => Array.isArray(p.coord));
+  const tiers = [...new Set(avecCoord.map((p) => p.tier))].filter((t) => COULEURS_OM[t]);
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
-    '<kml xmlns="http://www.opengis.net/kml/2.2">',
+    '<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">',
     '  <Document>',
     `    <name>${echapper(nom)}</name>`,
+    '    <ExtendedData>',
+    `      <mwm:name><mwm:lang code="default">${echapper(nom)}</mwm:lang></mwm:name>`,
+    '    </ExtendedData>',
+    ...tiers.map(styleOm),
     ...avecCoord.map(placemark),
     '  </Document>',
     '</kml>',

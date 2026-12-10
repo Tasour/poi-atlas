@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -626,11 +626,54 @@ features:
   # ---- P7 · export ---------------------------------------------------------
   - id: FEAT-070
     phase: P7
-    titre: "Le KMZ contient une liste par KML interne et des couleurs par tier"
-    statut: planned
-    tests: []
-    preuve: null
+    titre: "Le KMZ livre contient une liste par tier, nommee et bien formee"
+    statut: done
+    tests:
+      - tests/contract/kmz.test.mjs::le kmz livre contient une liste par tier
+      - tests/contract/kmz.test.mjs::chaque liste porte son nom au format lu par organic maps
+    preuve: docs/evidence/P7-export-organic-maps.md
     garde: "Un export qui sort tout en rouge n a pas ete livre"
+
+  - id: FEAT-071
+    phase: P7
+    titre: "Les couleurs Organic Maps sont declarees et referencees, une par tier"
+    statut: done
+    tests:
+      - tests/contract/kmz.test.mjs::les couleurs sont declarees et referencees, une par tier
+      - tests/unit/kmz.test.mjs::un style declare la couleur, l icone officielle et le bon ordre de canaux
+      - tests/unit/kmz.test.mjs::chaque marqueur reference le style de son tier
+    preuve: null
+    garde: "Aucun marqueur ne doit rester sans style : sinon retour au rouge par defaut"
+
+  - id: FEAT-072
+    phase: P7
+    titre: "La table des couleurs est epinglee aux valeurs du code source d OM"
+    statut: done
+    tests:
+      - tests/unit/kmz.test.mjs::les couleurs viennent de la table d Organic Maps
+    preuve: null
+    garde: "Une couleur inventee ne sera pas relue au meme endroit qu une couleur officielle"
+
+  - id: FEAT-073
+    phase: P7
+    titre: "Chaque marqueur exporte porte une description exploitable hors ligne"
+    statut: done
+    tests:
+      - tests/contract/kmz.test.mjs::chaque marqueur a une description exploitable
+      - tests/unit/kmz.test.mjs::la description porte les elements de decision
+    preuve: null
+    garde: "Un pin sans description oblige a revenir en ligne pour decider"
+
+  - id: FEAT-074
+    phase: P7
+    titre: "Le KMZ reste leger et son XML est sur contre les contenus hostiles"
+    statut: done
+    tests:
+      - tests/contract/kmz.test.mjs::le kmz reste leger
+      - tests/unit/kmz.test.mjs::le xml echappe les caracteres dangereux
+      - tests/unit/kmz.test.mjs::le cdata ne peut pas etre ferme par le contenu
+    preuve: null
+    garde: "Une apostrophe ou un ]]> dans un resume casse le fichier entier"
 
   # ---- P10 · revue ---------------------------------------------------------
   - id: FEAT-080

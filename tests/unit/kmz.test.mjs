@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { description, entreesKmz, kml, placemark, premierePhrase } from '../../build/kmz.mjs';
+import { COULEURS_OM, description, entreesKmz, kml, placemark, premierePhrase, styleOm } from '../../build/kmz.mjs';
 
 const poi = {
   id: 'Q43473',
@@ -74,10 +74,36 @@ test('un poi sans coordonnee ne produit pas de point', () => {
 test('le kml est bien forme et porte le nom du document', () => {
   const doc = kml({ nom: 'Immanquables', pois: [poi] });
   assert.match(doc, /^<\?xml version="1\.0" encoding="UTF-8"\?>/);
-  assert.match(doc, /<kml xmlns="http:\/\/www\.opengis\.net\/kml\/2\.2">/);
+  assert.match(doc, /<kml xmlns="http:\/\/www\.opengis\.net\/kml\/2\.2" xmlns:gx="/);
   assert.match(doc, /<name>Immanquables<\/name>/);
+  // le nom de la liste, au format lu par Organic Maps (Document > ExtendedData > mwm:name)
+  assert.match(doc, /<mwm:name><mwm:lang code="default">Immanquables<\/mwm:lang><\/mwm:name>/);
   assert.equal((doc.match(/<Placemark>/g) ?? []).length, 1);
   assert.match(doc, /<coordinates>103\.8667,13\.4125,0<\/coordinates>/);
+});
+
+test('les couleurs viennent de la table d Organic Maps', () => {
+  // valeurs AABBGGRR lues dans libs/kml/serdes.cpp et dans la table du mainteneur
+  assert.deepEqual(COULEURS_OM.A, { id: 'placemark-red', abgr: 'FF231BE5' });
+  assert.deepEqual(COULEURS_OM.B, { id: 'placemark-orange', abgr: 'FF0096FF' });
+  assert.deepEqual(COULEURS_OM.C, { id: 'placemark-bluegray', abgr: 'FF807359' });
+});
+
+test('un style declare la couleur, l icone officielle et le bon ordre de canaux', () => {
+  const style = styleOm('A');
+  assert.match(style, /<Style id="placemark-red">/);
+  assert.match(style, /<color>FF231BE5<\/color>/);
+  assert.match(style, /<href>https:\/\/omaps\.app\/placemarks\/placemark-red\.png<\/href>/);
+  assert.equal(styleOm('inconnu'), '');
+});
+
+test('chaque marqueur reference le style de son tier', () => {
+  const doc = kml({ nom: 'Immanquables', pois: [poi, { ...poi, id: 'Q2', tier: 'B' }, { ...poi, id: 'Q3', tier: 'C' }] });
+  assert.match(doc, /<styleUrl>#placemark-red<\/styleUrl>/);
+  assert.match(doc, /<styleUrl>#placemark-orange<\/styleUrl>/);
+  assert.match(doc, /<styleUrl>#placemark-bluegray<\/styleUrl>/);
+  // un style par couleur utilisée, pas un par marqueur
+  assert.equal((doc.match(/<Style id=/g) ?? []).length, 3);
 });
 
 test('le kmz produit une liste par tier non vide', () => {

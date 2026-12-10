@@ -4,6 +4,21 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P7 — Export Organic Maps (2026-12-10)
+
+- `build/kmz.mjs` : un `<Style>` par couleur de tier, référencé par `<styleUrl>` sur chaque
+  marqueur, et `<mwm:name><mwm:lang code="default">` pour que la liste porte son nom à l'import.
+- Spécification **lue dans le code source d'Organic Maps** (`libs/kml/serdes.cpp`), pas devinée :
+  `<color>` en AABBGGRR, icône `https://omaps.app/placemarks/placemark-<couleur>.png`. Table
+  épinglée par un test.
+- Couleurs : A `placemark-red` `FF231BE5`, B `placemark-orange` `FF0096FF`,
+  C `placemark-bluegray` `FF807359`.
+- Tests : 5 de contrat sur **l'artefact livré** (dézippé, pas la fonction), 10 unitaires sur le
+  générateur (échappement XML, CDATA incassable, description).
+- ADR-0004 passe de « provisoire » à « confirmé par le code source », avec la section explicite
+  « ce qui n'a pas été vérifié » : l'import réel sur appareil reste à faire, et la capture qui
+  l'attestera aussi.
+
 ### P6 — PWA et hors ligne (2026-12-10)
 
 - `sw.js` à la **racine** du site (portée `/`), précache de tout le contenu depuis

@@ -100,11 +100,15 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-067** Le site assemble contient tous les fichiers critiques | Un fichier oublie dans l assemblage est un 404 en production, invisible en local | `le site assemble contient tous les fichiers critiques`<br>`le service worker est declare une seule fois, a la racine` | — |
 | ✓ | **FEAT-068** Toute ressource referencee par une page existe dans le site publie | Les chemins relatifs se cassent au premier demenagement de fichier | `toute ressource referencee par une page existe dans le site`<br>`le manifeste du service worker ne cite que des fichiers presents` | — |
 
-## P7 — 0/1 terminées
+## P7 — 5/5 terminées
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
-| ○ | **FEAT-070** Le KMZ contient une liste par KML interne et des couleurs par tier | Un export qui sort tout en rouge n a pas ete livre | — | — |
+| ✓ | **FEAT-070** Le KMZ livre contient une liste par tier, nommee et bien formee | Un export qui sort tout en rouge n a pas ete livre | `le kmz livre contient une liste par tier`<br>`chaque liste porte son nom au format lu par organic maps` | ✓ |
+| ✓ | **FEAT-071** Les couleurs Organic Maps sont declarees et referencees, une par tier | Aucun marqueur ne doit rester sans style : sinon retour au rouge par defaut | `les couleurs sont declarees et referencees, une par tier`<br>`un style declare la couleur, l icone officielle et le bon ordre de canaux`<br>`chaque marqueur reference le style de son tier` | — |
+| ✓ | **FEAT-072** La table des couleurs est epinglee aux valeurs du code source d OM | Une couleur inventee ne sera pas relue au meme endroit qu une couleur officielle | `les couleurs viennent de la table d Organic Maps` | — |
+| ✓ | **FEAT-073** Chaque marqueur exporte porte une description exploitable hors ligne | Un pin sans description oblige a revenir en ligne pour decider | `chaque marqueur a une description exploitable`<br>`la description porte les elements de decision` | — |
+| ✓ | **FEAT-074** Le KMZ reste leger et son XML est sur contre les contenus hostiles | Une apostrophe ou un ]]> dans un resume casse le fichier entier | `le kmz reste leger`<br>`le xml echappe les caracteres dangereux`<br>`le cdata ne peut pas etre ferme par le contenu` | — |
 
 ## P10 — 0/1 terminées
 
