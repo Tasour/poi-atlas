@@ -68,9 +68,23 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-052** Le style distant injoignable bascule sur le fond schematique embarque | Un fournisseur qui tombe ne doit pas emporter la carte avec lui | `le style distant injoignable bascule sur le fond schematique` | — |
 | ✓ | **FEAT-053** La carte reste bornee a la destination | Sans bornes, un glissement malheureux montre l ocean et on ne retrouve plus rien | `la carte est bornee a la destination` | — |
 | ✓ | **FEAT-054** Les filtres se combinent et la recherche ignore les accents | Personne ne tape les accents dans un champ de recherche | `filtrer applique les trois criteres ensemble`<br>`normaliser ignore accents casse et espaces`<br>`la recherche ignore les accents`<br>`le filtre de categorie se combine au tier` | — |
-| ✓ | **FEAT-055** Cliquer une ligne recentre la carte et ouvre la bulle du lieu | Une liste qui ne montre pas ou se trouve le lieu ne sert a rien | `cliquer une ligne ouvre une bulle et centre la carte` | — |
+| ✓ | **FEAT-055** Cliquer une ligne recentre la carte et ouvre la fiche du lieu | Une liste qui ne montre pas ou se trouve le lieu ne sert a rien | `cliquer une ligne ouvre la fiche et recentre la carte` | — |
 | ✓ | **FEAT-056** La carte ne produit aucune violation d accessibilite serieuse | Les controles MapLibre font 29 px par defaut : sous la cible tactile | `aucune violation d accessibilite serieuse sur la carte`<br>`les commandes de la carte font au moins 44 px`<br>`aucune erreur console sur la carte` | — |
 | ✓ | **FEAT-057** Deux references visuelles verrouillent la carte en fond schematique | Une carte qui se degrade ne se voit qu a l usage | `la carte mobile correspond a sa reference`<br>`la carte desktop correspond a sa reference` | ✓ |
+
+## P5 — 9/9 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-090** La fiche ordonne ses blocs selon la decision, pas selon la donnee | Une fiche ordonnee par la disponibilite des donnees ne sert a rien | `une fiche complete ordonne les blocs pour la decision`<br>`le pratique ne garde que les champs renseignes, dans l ordre declare`<br>`le contexte porte la province, la ville proche, la foule et l unesco` | ✓ |
+| ✓ | **FEAT-091** Un champ absent est omis, jamais affiche comme un trou | Un tiret a la place d'une duree inconnue est un mensonge poli | `aucun bloc ne contient de valeur vide`<br>`un champ pratique vide ou blanc ne produit rien`<br>`aucun champ absent n est rendu comme un trou` | — |
+| ✓ | **FEAT-092** Toute image porte son auteur, sa licence et le lien vers sa source | Une photo sans attribution n'a pas le droit d'etre publiee | `la fiche montre photo, credit, titre, tier et resume source`<br>`le srcset suit les tailles disponibles` | — |
+| ✓ | **FEAT-093** Une fiche sans image montre un aplat typographique, pas une image cassee | Une icone d'image cassee dit au lecteur que le site est casse | `une fiche sans image montre un aplat typographique`<br>`une fiche sans image n a pas de bloc media, mais garde son nom` | — |
+| ✓ | **FEAT-094** La fiche s'ouvre en apercu puis se complete quand les donnees arrivent | Une fiche qui attend toutes ses donnees avant de s'afficher parait en panne | `une fiche sans resume est en apercu et le dit`<br>`une fiche sans resume est en mode apercu, sans bloc resume` | — |
+| ✓ | **FEAT-095** Le resume vient de Wikipedia, en verbatim, avec sa licence | Un resume reformule n'est plus attribuable, donc plus publiable | `un verbatim sans source est ecarte`<br>`trois verbatims au maximum` | — |
+| ✓ | **FEAT-096** Les details techniques sont replies et le focus va au titre | Une ouverture de panneau qui laisse le focus derriere est injoignable au clavier | `les details techniques restent replies`<br>`le focus passe sur le titre a l ouverture`<br>`le bouton Liste ramene a la liste` | — |
+| ✓ | **FEAT-097** La fiche ne produit aucune violation d accessibilite serieuse | Le contraste et les noms accessibles se degradent a chaque retouche | `aucune violation d accessibilite serieuse sur la fiche` | — |
+| ✓ | **FEAT-098** Deux references visuelles verrouillent la fiche | Une fiche qui se degrade ne se voit qu'a l'usage | `la fiche mobile correspond a sa reference`<br>`la fiche desktop correspond a sa reference` | ✓ |
 
 ## P6 — 0/1 terminées
 

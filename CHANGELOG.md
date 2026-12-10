@@ -4,6 +4,23 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P5 — Fiche (2026-12-10)
+
+- `app/js/fiche.mjs` : modèle pur, testable sans DOM. Les blocs suivent l'ordre de la décision
+  (accroche, résumé, pourquoi, pratique, verbatims, contexte, liens, détails repliés).
+- Rendu dans le panneau : photo AVIF en `srcset` 320/800/1600, crédit cliquable vers Commons,
+  badge de tier, résumé Wikipédia **verbatim** avec sa licence, verbatims sourcés.
+- Un champ absent est **omis** : ni `null`, ni « — », ni bloc vide. Une image manquante devient
+  un aplat typographique, jamais une image cassée.
+- Aperçu immédiat depuis les données de carte, complété dès l'arrivée du `poi-full`.
+- Accessibilité : le focus passe sur le titre à l'ouverture, retour « Liste » explicite,
+  détails techniques repliés, zéro violation axe sérieuse.
+- 13 tests unitaires, 8 e2e, 2 baselines visuelles.
+- **Baselines P4 régénérées** : le message de repli est raccourci à « Fond schématique »
+  (la raison technique passe en `title`), et sur mobile il descend sous les filtres au lieu de
+  chevaucher le champ de recherche. Écart mesuré : 0,61 % desktop, 6,36 % mobile — dû
+  exclusivement à ce déplacement, vérifié sur la capture avant validation.
+
 ### P4 — Carte plein écran (2026-12-10)
 
 - `app/carte.html`, `app/css/carte.css`, `app/js/carte.js`, `app/js/filtres.mjs` : MapLibre GL JS

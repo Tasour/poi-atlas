@@ -15,6 +15,7 @@ import {
 // le worker est vendorisé à côté du module : on le déclare explicitement plutôt
 // que de compter sur une résolution automatique qui dépend du bundler
 setWorkerUrl(new URL('../vendor/maplibre/maplibre-gl-worker.mjs', import.meta.url).href);
+import { modeleFiche, srcset } from './fiche.mjs';
 import {
   categoriesPresentes,
   compterParTier,
@@ -45,6 +46,8 @@ const modeleLigne = $('#modele-ligne');
 
 let carte = null;
 let messageFond = '';
+let fiches = new Map();
+let chargerFichesEnCours = null;
 let pois = [];
 let etat = lireHash(location.hash);
 let filtreActuel = [];
@@ -257,28 +260,209 @@ function rendreListe() {
 }
 
 function allerA(p) {
-  carte.flyTo({ center: p.coord, zoom: Math.max(carte.getZoom(), 13), speed: 1.2 });
-  ouvrirBulle(p);
-  if (window.matchMedia('(max-width: 1023px)').matches) panneau.classList.remove('ouvert');
+  carte.easeTo({ center: p.coord, zoom: Math.max(carte.getZoom(), 13), duration: 800 });
+  ouvrirFiche(p);
 }
 
-function ouvrirBulle(p) {
-  const html = document.createElement('div');
-  html.className = 'bulle';
-  const tier = document.createElement('span');
-  tier.className = 'bulle-tier';
-  tier.style.background = COULEURS[p.tier];
-  tier.textContent = p.tier;
-  const h = document.createElement('h2');
-  h.textContent = p.nom;
-  const sous = document.createElement('p');
-  sous.textContent = `${libelle(p.cat)} · ${p.coord[1].toFixed(4)}, ${p.coord[0].toFixed(4)}`;
-  html.append(tier, h, sous);
+// ---------------------------------------------------------------- fiche
 
-  new Popup({ closeButton: true, maxWidth: '260px', offset: 12 })
-    .setLngLat(p.coord)
-    .setDOMContent(html)
-    .addTo(carte);
+async function chargerFiches() {
+  if (chargerFichesEnCours) return chargerFichesEnCours;
+  chargerFichesEnCours = (async () => {
+    try {
+      const r = await fetch(`../data/${slug}/poi-full.json`);
+      if (!r.ok) return;
+      const doc = await r.json();
+      fiches = new Map(doc.pois.map((p) => [p.id, p]));
+      if (ficheCourante) rendreFiche(fiches.get(ficheCourante.id) ?? ficheCourante);
+    } catch {
+      /* la fiche restera en aperçu : ce n'est pas une erreur bloquante */
+    }
+  })();
+  return chargerFichesEnCours;
+}
+
+let ficheCourante = null;
+
+const el = (balise, classe, texte) => {
+  const n = document.createElement(balise);
+  if (classe) n.className = classe;
+  if (texte !== undefined) n.textContent = texte;
+  return n;
+};
+
+/** Construit la fiche dans le panneau, dans l'ordre du modèle. */
+function rendreFiche(poi) {
+  ficheCourante = poi;
+  const modele = modeleFiche(poi);
+  const base = `../data/${slug}`;
+  const conteneur = $('#fiche');
+  conteneur.replaceChildren();
+
+  const entete = el('div', 'fiche-entete');
+  const retour = el('button', 'fiche-retour', 'Liste');
+  retour.type = 'button';
+  retour.addEventListener('click', fermerFiche);
+  entete.append(retour);
+  conteneur.append(entete);
+
+  for (const bloc of modele.blocs) {
+    if (bloc.type === 'entete') {
+      if (modele.media) {
+        const heros = el('div', 'fiche-heros');
+        const img = document.createElement('img');
+        img.alt = modele.media.alt ?? '';
+        img.src = `${base}/${modele.media.thumb}`;
+        const jeu = srcset(modele.media, base);
+        if (jeu) {
+          img.srcset = jeu;
+          img.sizes = '(max-width: 1023px) 100vw, 396px';
+        }
+        img.loading = 'eager';
+        img.decoding = 'async';
+        heros.append(img);
+        conteneur.append(heros);
+
+        const credit = el('p', 'fiche-credit');
+        credit.append(document.createTextNode('Photo : '));
+        if (modele.media.source) {
+          const a = el('a', null, modele.media.auteur ?? 'auteur inconnu');
+          a.href = modele.media.source;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          credit.append(a);
+        } else {
+          credit.append(document.createTextNode(modele.media.auteur ?? ''));
+        }
+        credit.append(document.createTextNode(` · ${modele.media.licence ?? ''}`));
+        conteneur.append(credit);
+      } else {
+        const heros = el('div', 'fiche-heros');
+        heros.append(el('span', 'fiche-heros-sans', modele.nom));
+        conteneur.append(heros);
+      }
+
+      const corps = el('div', 'fiche-corps');
+      const titre = el('h2', 'fiche-titre', modele.nom);
+      titre.tabIndex = -1;
+      corps.append(titre);
+      if (modele.nom_local) corps.append(el('p', 'fiche-sous', modele.nom_local));
+      const badges = el('div', 'fiche-badges');
+      const badgeTier = el('span', 'badge', `${modele.tier} · ${modele.tierLibelle}`);
+      badgeTier.style.background = COULEURS[modele.tier] ?? '#5b6b7c';
+      badges.append(badgeTier);
+      if (modele.unesco) badges.append(el('span', 'badge badge-unesco', 'UNESCO'));
+      corps.append(badges);
+      conteneur.append(corps);
+    }
+
+    if (bloc.type === 'resume') {
+      const corps = conteneur.querySelector('.fiche-corps');
+      corps.append(el('p', null, bloc.texte));
+      if (bloc.source) {
+        const src = el('span', 'fiche-source');
+        src.append(document.createTextNode('Source : '));
+        const a = el('a', null, 'Wikipédia');
+        a.href = bloc.source.url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        src.append(a, document.createTextNode(` (${bloc.source.licence})`));
+        corps.append(src);
+      }
+    }
+
+    if (bloc.type === 'pourquoi') {
+      conteneur.querySelector('.fiche-corps').append(el('p', null, bloc.texte));
+    }
+
+    if (bloc.type === 'pratique') {
+      const corps = conteneur.querySelector('.fiche-corps');
+      corps.append(el('h3', null, 'Pratique'));
+      const dl = el('dl', 'pratique');
+      for (const e of bloc.elements) {
+        dl.append(el('dt', null, e.libelle), el('dd', null, e.valeur));
+      }
+      corps.append(dl);
+    }
+
+    if (bloc.type === 'verbatims') {
+      const corps = conteneur.querySelector('.fiche-corps');
+      corps.append(el('h3', null, 'Ce qu’en disent les voyageurs'));
+      for (const v of bloc.elements) {
+        const b = el('blockquote', 'verbatim', `« ${v.txt} »`);
+        const cite = el('cite', null, `${v.src}${v.date ? ' · ' + v.date : ''}`);
+        b.append(cite);
+        corps.append(b);
+      }
+    }
+
+    if (bloc.type === 'contexte') {
+      const corps = conteneur.querySelector('.fiche-corps');
+      const dl = el('dl', 'pratique');
+      for (const e of bloc.elements) dl.append(el('dt', null, e.libelle), el('dd', null, e.valeur));
+      corps.append(dl);
+    }
+
+    if (bloc.type === 'liens') {
+      const corps = conteneur.querySelector('.fiche-corps');
+      corps.append(el('h3', null, 'Pour aller plus loin'));
+      const ul = el('ul', 'liens');
+      for (const l of bloc.elements) {
+        const a = el('a', null, l.libelle);
+        a.href = l.url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        const li = document.createElement('li');
+        li.append(a);
+        ul.append(li);
+      }
+      corps.append(ul);
+    }
+
+    if (bloc.type === 'details') {
+      const corps = conteneur.querySelector('.fiche-corps');
+      const d = el('details', 'details');
+      d.append(el('summary', null, 'Détails techniques'));
+      const dl = document.createElement('dl');
+      for (const e of bloc.elements) dl.append(el('dt', null, e.libelle), el('dd', null, e.valeur));
+      d.append(dl);
+      corps.append(d);
+    }
+  }
+
+  if (modele.mode === 'apercu') {
+    const corps = conteneur.querySelector('.fiche-corps');
+    corps.append(el('p', 'fiche-chargement', 'Chargement de la fiche complète…'));
+  }
+
+  listeEl.hidden = true;
+  poignee.hidden = true;
+  etatEl.hidden = true;
+  conteneur.hidden = false;
+  panneau.classList.add('ouvert');
+  poignee.setAttribute('aria-expanded', 'true');
+  conteneur.scrollTop = 0;
+  titreFocus(conteneur);
+}
+
+function titreFocus(conteneur) {
+  const titre = conteneur.querySelector('.fiche-titre');
+  if (titre) titre.focus({ preventScroll: true });
+}
+
+function fermerFiche() {
+  ficheCourante = null;
+  $('#fiche').hidden = true;
+  $('#fiche').replaceChildren();
+  listeEl.hidden = false;
+  poignee.hidden = false;
+  etatEl.hidden = false;
+}
+
+function ouvrirFiche(p) {
+  rendreFiche(fiches.get(p.id) ?? p);
+  carte.easeTo({ center: p.coord, zoom: Math.max(carte.getZoom(), 13), duration: 800 });
+  if (!fiches.size) chargerFiches();
 }
 
 // ---------------------------------------------------------------- filtres UI
@@ -394,7 +578,7 @@ function construireCarte(fond, meta) {
     const f = carte.queryRenderedFeatures(e.point, { layers: ['points'] })[0];
     if (!f) return;
     const poi = pois.find((p) => p.id === f.properties.id);
-    if (poi) ouvrirBulle(poi);
+    if (poi) ouvrirFiche(poi);
   });
 
   for (const couche of ['grappes', 'points']) {
@@ -403,8 +587,9 @@ function construireCarte(fond, meta) {
   }
 
   if (fond.schema) {
-    messageFond = `Fond schématique — ${fond.raison}`;
+    messageFond = 'Fond schématique';
     dire(messageFond);
+    etatEl.title = `Fond de carte schématique : ${fond.raison}`;
   }
 }
 
@@ -438,9 +623,8 @@ async function demarrer() {
     dire(messageFond);
 
     // la fiche complète arrive ensuite : la carte n'attend pas après elle
-    requestIdleCallback?.(() => {
-      fetch(`../data/${slug}/poi-full.json`).catch(() => {});
-    });
+    if (typeof requestIdleCallback === 'function') requestIdleCallback(() => chargerFiches());
+    else setTimeout(() => chargerFiches(), 400);
   } catch (e) {
     dire(`La carte n'a pas pu être chargée (${e.message}).`, 'erreur');
     compteEl.textContent = 'Aucun lieu';

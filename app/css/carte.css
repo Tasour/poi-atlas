@@ -167,6 +167,19 @@
   display: none;
 }
 
+/* mobile : les filtres tiennent deux lignes, on descend le message sous eux,
+   en bas de la carte plutôt que par-dessus le champ de recherche */
+@media (max-width: 1023px) {
+  .etat-carte {
+    top: auto;
+    bottom: 74px;
+    left: var(--e3);
+    right: var(--e3);
+    transform: none;
+    max-width: none;
+  }
+}
+
 /* ---------- panneau ---------- */
 
 .panneau {
@@ -386,4 +399,230 @@
   padding: 1px 7px;
   border-radius: 999px;
   color: #fff;
+}
+
+/* ---------- fiche ---------- */
+
+.fiche {
+  overflow-y: auto;
+  padding-bottom: var(--e6);
+}
+
+.fiche-entete {
+  display: flex;
+  align-items: center;
+  gap: var(--e3);
+  padding: var(--e3) var(--e4);
+  border-bottom: 1px solid var(--bord);
+  position: sticky;
+  top: 0;
+  background: var(--surface);
+  z-index: 1;
+}
+
+.fiche-retour {
+  min-height: 36px;
+  padding: 0 var(--e3);
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--encre);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.fiche-heros {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: linear-gradient(150deg, var(--tier-c), var(--encre) 120%);
+}
+
+.fiche-heros img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.fiche-heros-sans {
+  display: flex;
+  align-items: flex-end;
+  height: 100%;
+  padding: var(--e4);
+  font-family: var(--f-titre);
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.fiche-credit {
+  margin: 0;
+  padding: var(--e2) var(--e4);
+  font-size: 0.7rem;
+  color: var(--encre-doux);
+  border-bottom: 1px solid var(--bord);
+}
+
+.fiche-credit a {
+  color: inherit;
+}
+
+.fiche-corps {
+  padding: var(--e4);
+}
+
+.fiche-titre {
+  margin: 0;
+  font-family: var(--f-titre);
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+.fiche-titre:focus {
+  outline: none;
+}
+
+.fiche-sous {
+  margin: var(--e1) 0 0;
+  font-size: 0.82rem;
+  color: var(--encre-doux);
+}
+
+.fiche-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e2);
+  margin-top: var(--e3);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-family: var(--f-mono);
+  color: #fff;
+}
+
+.badge-unesco {
+  background: #6b5b95;
+}
+
+.fiche p {
+  margin: var(--e4) 0 0;
+}
+
+.fiche-source {
+  display: block;
+  margin-top: var(--e2);
+  font-size: 0.72rem;
+  color: var(--encre-doux);
+}
+
+.fiche-source a {
+  color: inherit;
+}
+
+.fiche h3 {
+  margin: var(--e5) 0 var(--e2);
+  font-size: 0.72rem;
+  font-family: var(--f-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--encre-doux);
+  font-weight: 400;
+}
+
+.pratique {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--e2) var(--e4);
+  margin: 0;
+  padding: var(--e3) 0 0;
+  border-top: 1px solid var(--bord);
+}
+
+.pratique dt {
+  font-size: 0.8rem;
+  color: var(--encre-doux);
+}
+
+.pratique dd {
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.verbatim {
+  margin: var(--e3) 0 0;
+  padding-left: var(--e3);
+  border-left: 2px solid var(--bord);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.verbatim cite {
+  display: block;
+  margin-top: var(--e2);
+  font-size: 0.72rem;
+  font-style: normal;
+  color: var(--encre-doux);
+}
+
+.liens {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e2);
+}
+
+.liens a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 var(--e3);
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  text-decoration: none;
+}
+
+.details {
+  margin-top: var(--e5);
+  border-top: 1px solid var(--bord);
+  padding-top: var(--e3);
+  font-size: 0.8rem;
+}
+
+.details summary {
+  cursor: pointer;
+  color: var(--encre-doux);
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+}
+
+.details dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px var(--e3);
+  margin: var(--e3) 0 0;
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  color: var(--encre-doux);
+}
+
+.details dd {
+  margin: 0;
+}
+
+.fiche-chargement {
+  padding: var(--e4);
+  font-size: 0.84rem;
+  color: var(--encre-doux);
 }

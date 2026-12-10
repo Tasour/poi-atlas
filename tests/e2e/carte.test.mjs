@@ -91,14 +91,15 @@ test('le filtre de categorie se combine au tier', async () => {
   assert.match(await ctx.page.evaluate(() => location.hash), /c=temple/);
 });
 
-test('cliquer une ligne ouvre une bulle et centre la carte', async () => {
+test('cliquer une ligne ouvre la fiche et recentre la carte', async () => {
   await ctx.page.goto(carte, { waitUntil: 'domcontentloaded' });
   await ctx.page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 20000 });
   const avant = await ctx.page.evaluate(() => window.__carte.carte.getCenter().lng);
+  const nomVise = await ctx.page.textContent('.ligne-nom');
   await ctx.page.locator('.ligne').first().click();
-  await ctx.page.waitForSelector('.maplibregl-popup-content .bulle', { timeout: 5000 });
-  assert.match(await ctx.page.textContent('.bulle h2'), /Prasat|Angkor|Ta Prohm|Neak|Choeung|Sambor|Sihanouk|Tonlé|Preah|Tuol|Banteay/);
-  await ctx.page.waitForTimeout(900);
+  await ctx.page.waitForSelector('.fiche-titre', { timeout: 5000 });
+  assert.equal(await ctx.page.textContent('.fiche-titre'), nomVise);
+  await ctx.page.waitForTimeout(1000);
   const apres = await ctx.page.evaluate(() => window.__carte.carte.getCenter().lng);
   assert.notEqual(avant.toFixed(3), apres.toFixed(3), 'la carte ne s’est pas recentrée');
 });

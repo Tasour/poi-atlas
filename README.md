@@ -32,7 +32,8 @@ Rien à compiler : l'application est en modules ES natifs. Les dépendances sont
 | P2 | Build et artefacts | ✓ fermée |
 | P3 | Catalogue | ✓ fermée |
 | P4 | Carte plein écran | ✓ fermée |
-| P5–P7 | Fiche, PWA, KMZ | P5 en cours |
+| P5 | Fiche | ✓ fermée |
+| P6–P7 | PWA hors ligne, KMZ | P6 en cours |
 | P8–P10 | Console d'acquisition | à venir |
 | P11–P13 | Pipeline de collecte | à venir |
 | P14–P15 | Run Cambodge et durcissement | à venir |

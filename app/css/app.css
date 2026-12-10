@@ -65,6 +65,11 @@
   box-sizing: border-box;
 }
 
+/* un élément [hidden] doit rester caché, même si une classe lui donne un display */
+[hidden] {
+  display: none !important;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
 }

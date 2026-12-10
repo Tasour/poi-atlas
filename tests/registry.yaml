@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4]
+phases_fermees: [P0, P1, P2, P3, P4, P5]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -412,10 +412,10 @@ features:
 
   - id: FEAT-055
     phase: P4
-    titre: "Cliquer une ligne recentre la carte et ouvre la bulle du lieu"
+    titre: "Cliquer une ligne recentre la carte et ouvre la fiche du lieu"
     statut: done
     tests:
-      - tests/e2e/carte.test.mjs::cliquer une ligne ouvre une bulle et centre la carte
+      - tests/e2e/carte.test.mjs::cliquer une ligne ouvre la fiche et recentre la carte
     preuve: null
     garde: "Une liste qui ne montre pas ou se trouve le lieu ne sert a rien"
 
@@ -439,6 +439,100 @@ features:
       - tests/visual/carte.test.mjs::la carte desktop correspond a sa reference
     preuve: docs/evidence/P4-carte-390.png
     garde: "Une carte qui se degrade ne se voit qu a l usage"
+
+  # ---- P5 · fiche ----------------------------------------------------------
+  # numérotation 090+ : les tranches 040-080 sont déjà prises par d'autres phases
+  - id: FEAT-090
+    phase: P5
+    titre: "La fiche ordonne ses blocs selon la decision, pas selon la donnee"
+    statut: done
+    tests:
+      - tests/unit/fiche.test.mjs::une fiche complete ordonne les blocs pour la decision
+      - tests/unit/fiche.test.mjs::le pratique ne garde que les champs renseignes, dans l ordre declare
+      - tests/unit/fiche.test.mjs::le contexte porte la province, la ville proche, la foule et l unesco
+    preuve: docs/evidence/P5-fiche.md
+    garde: "Une fiche ordonnee par la disponibilite des donnees ne sert a rien"
+
+  - id: FEAT-091
+    phase: P5
+    titre: "Un champ absent est omis, jamais affiche comme un trou"
+    statut: done
+    tests:
+      - tests/unit/fiche.test.mjs::aucun bloc ne contient de valeur vide
+      - tests/unit/fiche.test.mjs::un champ pratique vide ou blanc ne produit rien
+      - tests/e2e/fiche.test.mjs::aucun champ absent n est rendu comme un trou
+    preuve: null
+    garde: "Un tiret a la place d'une duree inconnue est un mensonge poli"
+
+  - id: FEAT-092
+    phase: P5
+    titre: "Toute image porte son auteur, sa licence et le lien vers sa source"
+    statut: done
+    tests:
+      - tests/e2e/fiche.test.mjs::la fiche montre photo, credit, titre, tier et resume source
+      - tests/unit/fiche.test.mjs::le srcset suit les tailles disponibles
+    preuve: null
+    garde: "Une photo sans attribution n'a pas le droit d'etre publiee"
+
+  - id: FEAT-093
+    phase: P5
+    titre: "Une fiche sans image montre un aplat typographique, pas une image cassee"
+    statut: done
+    tests:
+      - tests/e2e/fiche.test.mjs::une fiche sans image montre un aplat typographique
+      - tests/unit/fiche.test.mjs::une fiche sans image n a pas de bloc media, mais garde son nom
+    preuve: null
+    garde: "Une icone d'image cassee dit au lecteur que le site est casse"
+
+  - id: FEAT-094
+    phase: P5
+    titre: "La fiche s'ouvre en apercu puis se complete quand les donnees arrivent"
+    statut: done
+    tests:
+      - tests/e2e/fiche.test.mjs::une fiche sans resume est en apercu et le dit
+      - tests/unit/fiche.test.mjs::une fiche sans resume est en mode apercu, sans bloc resume
+    preuve: null
+    garde: "Une fiche qui attend toutes ses donnees avant de s'afficher parait en panne"
+
+  - id: FEAT-095
+    phase: P5
+    titre: "Le resume vient de Wikipedia, en verbatim, avec sa licence"
+    statut: done
+    tests:
+      - tests/unit/fiche.test.mjs::un verbatim sans source est ecarte
+      - tests/unit/fiche.test.mjs::trois verbatims au maximum
+    preuve: null
+    garde: "Un resume reformule n'est plus attribuable, donc plus publiable"
+
+  - id: FEAT-096
+    phase: P5
+    titre: "Les details techniques sont replies et le focus va au titre"
+    statut: done
+    tests:
+      - tests/e2e/fiche.test.mjs::les details techniques restent replies
+      - tests/e2e/fiche.test.mjs::le focus passe sur le titre a l ouverture
+      - tests/e2e/fiche.test.mjs::le bouton Liste ramene a la liste
+    preuve: null
+    garde: "Une ouverture de panneau qui laisse le focus derriere est injoignable au clavier"
+
+  - id: FEAT-097
+    phase: P5
+    titre: "La fiche ne produit aucune violation d accessibilite serieuse"
+    statut: done
+    tests:
+      - tests/e2e/fiche.test.mjs::aucune violation d accessibilite serieuse sur la fiche
+    preuve: null
+    garde: "Le contraste et les noms accessibles se degradent a chaque retouche"
+
+  - id: FEAT-098
+    phase: P5
+    titre: "Deux references visuelles verrouillent la fiche"
+    statut: done
+    tests:
+      - tests/visual/fiche.test.mjs::la fiche mobile correspond a sa reference
+      - tests/visual/fiche.test.mjs::la fiche desktop correspond a sa reference
+    preuve: docs/evidence/P5-fiche-390.png
+    garde: "Une fiche qui se degrade ne se voit qu'a l'usage"
 
   # ---- P6 · hors ligne -----------------------------------------------------
   - id: FEAT-060
