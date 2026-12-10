@@ -9,7 +9,7 @@
     <link rel="icon" href="../app/icon.svg" type="image/svg+xml" />
   </head>
   <body>
-    <a class="saut" href="#panneaux">Aller aux panneaux</a>
+    <a class="saut" href="#vues">Aller aux vues</a>
 
     <header class="barre">
       <div class="barre-titre">
@@ -43,60 +43,144 @@
 
     <p class="sr" id="annonce" role="status" aria-live="polite"></p>
 
-    <main id="panneaux" class="panneaux">
-      <section class="carte etapes" aria-labelledby="t-etapes">
-        <h2 id="t-etapes">Étapes</h2>
-        <ol id="liste-etapes" class="liste-etapes"></ol>
-      </section>
+    <nav class="onglets" aria-label="Vues de la console">
+      <div role="tablist" aria-label="Vues de la console" class="onglets-liste" id="onglets">
+        <button role="tab" id="tab-apercu" aria-controls="vue-apercu" aria-selected="true" tabindex="0">Vue d'ensemble</button>
+        <button role="tab" id="tab-pool" aria-controls="vue-pool" aria-selected="false" tabindex="-1">Vivier <span class="compte" id="compte-pool">0</span></button>
+        <button role="tab" id="tab-crawl" aria-controls="vue-crawl" aria-selected="false" tabindex="-1">Collecte <span class="compte" id="compte-crawl">0</span></button>
+        <button role="tab" id="tab-mentions" aria-controls="vue-mentions" aria-selected="false" tabindex="-1">Mentions <span class="compte" id="compte-mentions">0</span></button>
+      </div>
+    </nav>
 
-      <section class="carte" aria-labelledby="t-compteurs">
-        <h2 id="t-compteurs">Progression</h2>
-        <dl class="compteurs" id="compteurs"></dl>
-      </section>
+    <main id="vues">
+      <!-- vue d'ensemble -->
+      <div class="panneaux" role="tabpanel" id="vue-apercu" aria-labelledby="tab-apercu" tabindex="0">
+        <section class="carte etapes" aria-labelledby="t-etapes">
+          <h2 id="t-etapes">Étapes</h2>
+          <ol id="liste-etapes" class="liste-etapes"></ol>
+        </section>
 
-      <section class="carte" aria-labelledby="t-debit">
-        <h2 id="t-debit">Débit</h2>
-        <p class="valeur" id="debit-valeur">—</p>
-        <svg id="graphe-debit" class="graphe" role="img" aria-label="Pages par minute dans le temps"></svg>
-      </section>
+        <section class="carte" aria-labelledby="t-compteurs">
+          <h2 id="t-compteurs">Progression</h2>
+          <dl class="compteurs" id="compteurs"></dl>
+        </section>
 
-      <section class="carte" aria-labelledby="t-saturation">
-        <h2 id="t-saturation">Saturation</h2>
-        <p class="valeur" id="saturation-valeur">—</p>
-        <svg id="graphe-saturation" class="graphe" role="img" aria-label="Points d'intérêt uniques cumulés en fonction des pages collectées"></svg>
-      </section>
+        <section class="carte" aria-labelledby="t-debit">
+          <h2 id="t-debit">Débit</h2>
+          <p class="valeur" id="debit-valeur">—</p>
+          <svg id="graphe-debit" class="graphe" role="img" aria-label="Pages par minute dans le temps"></svg>
+        </section>
 
-      <section class="carte" aria-labelledby="t-tiers">
-        <h2 id="t-tiers">Tiers</h2>
-        <svg id="graphe-tiers" class="graphe" role="img" aria-label="Nombre de lieux par tier"></svg>
-      </section>
+        <section class="carte" aria-labelledby="t-saturation">
+          <h2 id="t-saturation">Saturation</h2>
+          <p class="valeur" id="saturation-valeur">—</p>
+          <svg id="graphe-saturation" class="graphe" role="img" aria-label="Points d'intérêt uniques cumulés en fonction des pages collectées"></svg>
+        </section>
 
-      <section class="carte" aria-labelledby="t-sante">
-        <h2 id="t-sante">Santé</h2>
-        <dl class="compteurs" id="sante"></dl>
-      </section>
+        <section class="carte" aria-labelledby="t-tiers">
+          <h2 id="t-tiers">Tiers</h2>
+          <svg id="graphe-tiers" class="graphe" role="img" aria-label="Nombre de lieux par tier"></svg>
+        </section>
 
-      <section class="carte flux" aria-labelledby="t-flux">
-        <h2 id="t-flux">Derniers éléments</h2>
-        <ul id="flux" class="flux-liste" tabindex="0" aria-label="Derniers éléments collectés"></ul>
-      </section>
+        <section class="carte" aria-labelledby="t-sante">
+          <h2 id="t-sante">Santé</h2>
+          <dl class="compteurs" id="sante"></dl>
+        </section>
 
-      <section class="carte journal" aria-labelledby="t-journal">
-        <h2 id="t-journal">Journal</h2>
-        <div class="journal-filtres">
-          <label>Niveau
-            <select id="filtre-niveau">
-              <option value="">tous</option>
-              <option value="info">info</option>
-              <option value="warn">avertissement</option>
-              <option value="error">erreur</option>
-            </select>
-          </label>
-          <label class="bascule"><input type="checkbox" id="suivre" checked /><span>suivre</span></label>
-          <button type="button" class="bouton bouton-discret" id="vider">vider l'affichage</button>
-        </div>
-        <ol id="log" class="log" tabindex="0" aria-label="Journal du run"></ol>
-      </section>
+        <section class="carte flux" aria-labelledby="t-flux">
+          <h2 id="t-flux">Derniers éléments</h2>
+          <ul id="flux" class="flux-liste" tabindex="0" aria-label="Derniers éléments collectés"></ul>
+        </section>
+
+        <section class="carte journal" aria-labelledby="t-journal">
+          <h2 id="t-journal">Journal</h2>
+          <div class="journal-filtres">
+            <label>Niveau
+              <select id="filtre-niveau">
+                <option value="">tous</option>
+                <option value="info">info</option>
+                <option value="warn">avertissement</option>
+                <option value="error">erreur</option>
+              </select>
+            </label>
+            <label class="bascule"><input type="checkbox" id="suivre" checked /><span>suivre</span></label>
+            <button type="button" class="bouton bouton-discret" id="vider">vider l'affichage</button>
+          </div>
+          <ol id="log" class="log" tabindex="0" aria-label="Journal du run"></ol>
+        </section>
+      </div>
+
+      <!-- vivier -->
+      <div class="panneaux" role="tabpanel" id="vue-pool" aria-labelledby="tab-pool" tabindex="0" hidden>
+        <section class="carte large" aria-labelledby="t-pool">
+          <h2 id="t-pool">Vivier de candidats</h2>
+          <div class="filtres">
+            <label>Statut
+              <select id="filtre-pool-statut">
+                <option value="">tous</option>
+                <option value="admis">admis</option>
+                <option value="exclu">exclus</option>
+              </select>
+            </label>
+            <label>Source
+              <select id="filtre-pool-source">
+                <option value="">toutes</option>
+                <option value="wikidata">Wikidata</option>
+                <option value="osm">OpenStreetMap</option>
+                <option value="wikivoyage">Wikivoyage</option>
+                <option value="unesco">UNESCO</option>
+                <option value="crawl">Collecte</option>
+                <option value="review">Revue</option>
+              </select>
+            </label>
+            <span class="filtres-compte" id="pool-compte">—</span>
+          </div>
+          <div class="tableau-defilement" tabindex="0" role="region" aria-label="Candidats du vivier">
+            <table class="tableau" id="table-pool">
+              <thead>
+                <tr><th scope="col">Nom</th><th scope="col">Source</th><th scope="col">Statut</th><th scope="col">Raison d'exclusion</th><th scope="col">Coordonnées</th></tr>
+              </thead>
+              <tbody id="corps-pool"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="carte" aria-labelledby="t-pool-raisons">
+          <h2 id="t-pool-raisons">Raisons d'exclusion</h2>
+          <dl class="compteurs" id="pool-raisons"></dl>
+        </section>
+      </div>
+
+      <!-- collecte -->
+      <div class="panneaux" role="tabpanel" id="vue-crawl" aria-labelledby="tab-crawl" tabindex="0" hidden>
+        <section class="carte large" aria-labelledby="t-crawl">
+          <h2 id="t-crawl">Collecte par domaine</h2>
+          <div class="colonnes" id="colonnes-crawl"></div>
+        </section>
+
+        <section class="carte" aria-labelledby="t-crawl-resume">
+          <h2 id="t-crawl-resume">Résumé</h2>
+          <dl class="compteurs" id="crawl-resume"></dl>
+        </section>
+      </div>
+
+      <!-- mentions -->
+      <div class="panneaux" role="tabpanel" id="vue-mentions" aria-labelledby="tab-mentions" tabindex="0" hidden>
+        <section class="carte large" aria-labelledby="t-mentions">
+          <h2 id="t-mentions">Mentions détectées</h2>
+          <div class="filtres">
+            <label>Filtrer
+              <select id="filtre-mentions">
+                <option value="">toutes les pages</option>
+                <option value="ambigu">avec ambiguïté</option>
+                <option value="vide">sans entité</option>
+              </select>
+            </label>
+            <span class="filtres-compte" id="mentions-compte">—</span>
+          </div>
+          <div class="mentions" id="liste-mentions" tabindex="0" role="region" aria-label="Pages avec mentions détectées"></div>
+        </section>
+      </div>
     </main>
 
     <script src="../app/vendor/d3/d3.min.js"></script>

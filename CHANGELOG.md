@@ -4,6 +4,24 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P9 — Vues avancées de la console (2026-12-10)
+
+- Console en **quatre onglets** : Vue d'ensemble, Vivier, Collecte, Mentions. `tablist` complet
+  (flèches, Home/End, boucle, un seul onglet dans l'ordre de tabulation), vue conservée dans l'URL.
+- **Vivier** : table des candidats (nom, source, statut, raison d'exclusion, coordonnées), filtres
+  par statut et par source, histogramme des raisons d'exclusion. Borné à 2 000 lignes affichées
+  sans fausser les compteurs.
+- **Collecte** : barres par domaine distinguant succès, erreurs et **plafonds** — un plafond
+  volontaire n'est pas un bug —, file d'attente déduite de l'étage, résumé.
+- **Mentions** : extraits surlignés construits par découpage de texte, **jamais** par `innerHTML`,
+  avec ambiguïtés visibles et filtre « pages sans entité ».
+- Schéma d'événements étendu : `pool.item`, `crawl.item`, `mentions.item` (validés comme les autres).
+- Tests : 11 unitaires sur la projection des nouvelles vues, 9 e2e (onglets clavier, filtres,
+  surlignage, a11y des trois vues).
+- Deux corrections : `--alerte` (#b7791f) ne passait pas le contraste sur blanc (3,6:1) — ajout
+  d'une variable `--alerte-texte` à 5,9:1 ; la zone des mentions était défilante sans être
+  atteignable au clavier.
+
 ### P8 — Console d'acquisition (2026-12-10)
 
 - `tools/events.mjs` : journal **append-only** (`runs/<id>/events.jsonl`), chaque événement validé

@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -787,6 +787,98 @@ features:
       - tests/e2e/console.test.mjs::un run termine se rejoue sans perdre l etat final
     preuve: null
     garde: "Sans rejeu, on ne peut pas mettre au point la console sans relancer une collecte"
+
+  # ---- P9 · vues avancees ---------------------------------------------------
+  - id: FEAT-120
+    phase: P9
+    titre: "La console a quatre vues en onglets accessibles au clavier"
+    statut: done
+    tests:
+      - tests/e2e/console-vues.test.mjs::les quatre onglets existent et un seul panneau est visible
+      - tests/e2e/console-vues.test.mjs::le clavier navigue entre les onglets
+      - tests/e2e/console-vues.test.mjs::la vue choisie est conservee dans l URL
+    preuve: docs/evidence/P9-vivier.png
+    garde: "Un onglet sans navigation clavier n existe pas vraiment"
+
+  - id: FEAT-121
+    phase: P9
+    titre: "Le vivier liste les candidats avec source, statut et raison d exclusion"
+    statut: done
+    tests:
+      - tests/e2e/console-vues.test.mjs::le vivier liste les candidats avec source, statut et raison
+      - tests/unit/console-vues.test.mjs::les candidats admis et exclus sont comptes separement
+      - tests/unit/console-vues.test.mjs::un candidat exclu sans raison ne casse rien
+    preuve: null
+    garde: "Un candidat exclu sans raison visible est un candidat perdu en silence"
+
+  - id: FEAT-122
+    phase: P9
+    titre: "Le filtre du vivier reduit la liste et affiche ce qu il fait"
+    statut: done
+    tests:
+      - tests/e2e/console-vues.test.mjs::le filtre du vivier reduit la liste et le dit
+    preuve: null
+    garde: "Un filtre muet laisse croire que la collecte n a rien trouve"
+
+  - id: FEAT-123
+    phase: P9
+    titre: "Le vivier est borne sans fausser les compteurs"
+    statut: done
+    tests:
+      - tests/unit/console-vues.test.mjs::le vivier est borne a 2000 candidats
+      - tests/unit/console-vues.test.mjs::un etat vide expose des collections utilisables par l interface
+    preuve: null
+    garde: "Borner l affichage sans borner le compteur inverse les deux nombres"
+
+  - id: FEAT-124
+    phase: P9
+    titre: "La collecte agrege par domaine et distingue succes, erreur et plafond"
+    statut: done
+    tests:
+      - tests/unit/console-vues.test.mjs::la collecte agrege par domaine et distingue cap et erreur
+      - tests/unit/console-vues.test.mjs::les domaines sont tries par volume decroissant
+      - tests/e2e/console-vues.test.mjs::la collecte montre les domaines, les plafonds et la file
+    preuve: docs/evidence/P9-collecte.png
+    garde: "Confondre un plafond volontaire avec une erreur fait chercher un bug inexistant"
+
+  - id: FEAT-125
+    phase: P9
+    titre: "La file d attente est deduite de l etage de collecte"
+    statut: done
+    tests:
+      - tests/unit/console-vues.test.mjs::la file d attente vient de l etage corpus
+    preuve: null
+    garde: "Une file affichee a zero alors qu il reste du travail endort la surveillance"
+
+  - id: FEAT-126
+    phase: P9
+    titre: "Les mentions surlignent les entites sans innerHTML"
+    statut: done
+    tests:
+      - tests/e2e/console-vues.test.mjs::les mentions surlignent les entites et signalent les ambiguites
+      - tests/unit/console-vues.test.mjs::les mentions gardent le texte necessaire au surlignage
+      - tests/unit/console-vues.test.mjs::les mentions comptent pages, spans et ambiguites
+    preuve: docs/evidence/P9-mentions.png
+    garde: "Du texte venu d une page tierce ne doit jamais etre injecte en HTML"
+
+  - id: FEAT-127
+    phase: P9
+    titre: "Le filtre des mentions isole les ambiguites et les pages sans entite"
+    statut: done
+    tests:
+      - tests/e2e/console-vues.test.mjs::le filtre des mentions se limite aux pages sans entite
+      - tests/unit/console-vues.test.mjs::les mentions sont bornees a 500 pages
+    preuve: null
+    garde: "Sans filtre, la sur-detection du gazetteer passe inapercue"
+
+  - id: FEAT-128
+    phase: P9
+    titre: "Les trois vues avancees passent l audit d accessibilite"
+    statut: done
+    tests:
+      - tests/e2e/console-vues.test.mjs::les trois vues ne presentent aucune violation d accessibilite serieuse
+    preuve: null
+    garde: "Les tableaux et les zones defilantes sont les premiers oublies"
 
   # ---- P10 · revue ---------------------------------------------------------
   - id: FEAT-080

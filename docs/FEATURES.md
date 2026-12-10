@@ -126,6 +126,20 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-109** La ligne de statut est annoncee sans inonder un lecteur d ecran | Dix annonces par seconde rendent la page inutilisable au lecteur d ecran | `la ligne de statut aria-live est throttlee a une seconde`<br>`la console ne presente aucune violation d accessibilite serieuse` | — |
 | ✓ | **FEAT-110** Un run termine se rejoue a vitesse choisie sans perdre son etat final | Sans rejeu, on ne peut pas mettre au point la console sans relancer une collecte | `un run termine se rejoue sans perdre l etat final` | — |
 
+## P9 — 9/9 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-120** La console a quatre vues en onglets accessibles au clavier | Un onglet sans navigation clavier n existe pas vraiment | `les quatre onglets existent et un seul panneau est visible`<br>`le clavier navigue entre les onglets`<br>`la vue choisie est conservee dans l URL` | ✓ |
+| ✓ | **FEAT-121** Le vivier liste les candidats avec source, statut et raison d exclusion | Un candidat exclu sans raison visible est un candidat perdu en silence | `le vivier liste les candidats avec source, statut et raison`<br>`les candidats admis et exclus sont comptes separement`<br>`un candidat exclu sans raison ne casse rien` | — |
+| ✓ | **FEAT-122** Le filtre du vivier reduit la liste et affiche ce qu il fait | Un filtre muet laisse croire que la collecte n a rien trouve | `le filtre du vivier reduit la liste et le dit` | — |
+| ✓ | **FEAT-123** Le vivier est borne sans fausser les compteurs | Borner l affichage sans borner le compteur inverse les deux nombres | `le vivier est borne a 2000 candidats`<br>`un etat vide expose des collections utilisables par l interface` | — |
+| ✓ | **FEAT-124** La collecte agrege par domaine et distingue succes, erreur et plafond | Confondre un plafond volontaire avec une erreur fait chercher un bug inexistant | `la collecte agrege par domaine et distingue cap et erreur`<br>`les domaines sont tries par volume decroissant`<br>`la collecte montre les domaines, les plafonds et la file` | ✓ |
+| ✓ | **FEAT-125** La file d attente est deduite de l etage de collecte | Une file affichee a zero alors qu il reste du travail endort la surveillance | `la file d attente vient de l etage corpus` | — |
+| ✓ | **FEAT-126** Les mentions surlignent les entites sans innerHTML | Du texte venu d une page tierce ne doit jamais etre injecte en HTML | `les mentions surlignent les entites et signalent les ambiguites`<br>`les mentions gardent le texte necessaire au surlignage`<br>`les mentions comptent pages, spans et ambiguites` | ✓ |
+| ✓ | **FEAT-127** Le filtre des mentions isole les ambiguites et les pages sans entite | Sans filtre, la sur-detection du gazetteer passe inapercue | `le filtre des mentions se limite aux pages sans entite`<br>`les mentions sont bornees a 500 pages` | — |
+| ✓ | **FEAT-128** Les trois vues avancees passent l audit d accessibilite | Les tableaux et les zones defilantes sont les premiers oublies | `les trois vues ne presentent aucune violation d accessibilite serieuse` | — |
+
 ## P10 — 0/1 terminées
 
 | | Feature | Garde | Tests | Preuve |

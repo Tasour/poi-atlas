@@ -78,6 +78,11 @@ export function etatVide() {
     debit: { parSeconde: null, pagesParMin: null, latenceP50: null, eta: null },
     log: [],
     derniers: [],
+    pool: [],
+    poolResume: { admis: 0, exclus: 0, raisons: {} },
+    crawl: { pages: 0, domaines: {}, file: 0, capAtteint: 0 },
+    mentions: [],
+    mentionsResume: { pages: 0, spans: 0, ambigus: 0 },
   };
 }
 
@@ -187,6 +192,48 @@ export function appliquer(etat, e) {
       etat.run.etat = 'terminé';
       break;
 
+    case 'pool.item': {
+      etat.pool.unshift({
+        id: e.id,
+        nom: e.nom,
+        source: e.source,
+        statut: e.statut,
+        raison: e.raison ?? null,
+        coord: e.coord ?? null,
+        le: e.le,
+      });
+      etat.pool.length = Math.min(etat.pool.length, 2000);
+      if (e.statut === 'admis') etat.poolResume.admis++;
+      else {
+        etat.poolResume.exclus++;
+        const r = e.raison ?? 'sans raison';
+        etat.poolResume.raisons[r] = (etat.poolResume.raisons[r] ?? 0) + 1;
+      }
+      break;
+    }
+
+    case 'crawl.item': {
+      etat.crawl.pages++;
+      const d = (etat.crawl.domaines[e.domaine] ??= { ok: 0, erreur: 0, cap: 0, ms: 0 });
+      if (e.statut === 'ok') d.ok++;
+      else if (e.statut === 'erreur') d.erreur++;
+      else if (e.statut === 'cap') {
+        d.cap++;
+        etat.crawl.capAtteint++;
+      }
+      d.ms += e.ms ?? 0;
+      break;
+    }
+
+    case 'mentions.item': {
+      etat.mentions.unshift({ url: e.url, entites: e.entites, texte: e.texte ?? '', longueur: e.longueur ?? 0, le: e.le });
+      etat.mentions.length = Math.min(etat.mentions.length, 500);
+      etat.mentionsResume.pages++;
+      etat.mentionsResume.spans += e.entites.length;
+      etat.mentionsResume.ambigus += e.entites.filter((x) => x.ambigu).length;
+      break;
+    }
+
     case 'log':
       etat.log.unshift({ le: e.le, niveau: e.niveau, etage: e.etage ?? null, msg: e.msg });
       etat.log.length = Math.min(etat.log.length, 5000);
@@ -221,6 +268,12 @@ export function finaliser(etat) {
 
   const latences = etat.etages.map((e) => (e.faits ? e.ms / e.faits : null)).filter((v) => v !== null);
   etat.debit.latenceP50 = mediane(latences);
+
+  const corpus = etat.etages.find((e) => e.id === 'corpus');
+  etat.crawl.file = corpus && corpus.total ? Math.max(0, corpus.total - corpus.faits) : 0;
+  etat.crawl.domaines = Object.fromEntries(
+    Object.entries(etat.crawl.domaines).sort((a, b) => b[1].ok + b[1].erreur - (a[1].ok + a[1].erreur)),
+  );
 
   etat.run.total = etat.compteurs.pages;
   const attendu = etat.etages.reduce((n, e) => n + (e.total || 0), 0);

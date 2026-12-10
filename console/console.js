@@ -18,6 +18,15 @@ const etatUI = {
   source: null,
   annonceDerniere: 0,
   annonceTexte: '',
+  vue: 'apercu',
+};
+
+const VUES = ['apercu', 'pool', 'crawl', 'mentions'];
+const el = (balise, classe, texte) => {
+  const n = document.createElement(balise);
+  if (classe) n.className = classe;
+  if (texte !== undefined) n.textContent = texte;
+  return n;
 };
 
 const fmt = (n) => (Number.isFinite(n) ? new Intl.NumberFormat('fr-FR').format(n) : '—');
@@ -244,6 +253,217 @@ function grapheTiers(etat) {
     .text((d) => `${d.tier} · ${d.n}`);
 }
 
+// ---------------------------------------------------------------- vivier
+
+const SOURCES_NOMS = {
+  wikidata: 'Wikidata',
+  osm: 'OpenStreetMap',
+  wikivoyage: 'Wikivoyage',
+  unesco: 'UNESCO',
+  crawl: 'Collecte',
+  review: 'Revue',
+};
+
+function rendrePool(etat) {
+  $('#compte-pool').textContent = String(etat.pool.length);
+
+  const statut = $('#filtre-pool-statut').value;
+  const source = $('#filtre-pool-source').value;
+  const lignes = etat.pool.filter(
+    (p) => (!statut || p.statut === statut) && (!source || p.source === source),
+  );
+
+  $('#pool-compte').textContent = `${lignes.length} candidat(s) affiché(s) sur ${etat.pool.length}`;
+
+  const corps = $('#corps-pool');
+  corps.replaceChildren();
+  for (const p of lignes.slice(0, 400)) {
+    const tr = el('tr');
+    tr.dataset.statut = p.statut;
+    tr.append(
+      el('td', null, p.nom),
+      el('td', null, SOURCES_NOMS[p.source] ?? p.source),
+      el('td', 't-statut', p.statut),
+      el('td', null, p.raison ?? '—'),
+      el('td', 't-statut', Array.isArray(p.coord) ? `${p.coord[1].toFixed(4)}, ${p.coord[0].toFixed(4)}` : '—'),
+    );
+    corps.append(tr);
+  }
+  if (!lignes.length) {
+    const tr = el('tr');
+    const td = el('td', 'message', 'Aucun candidat ne correspond au filtre.');
+    td.colSpan = 5;
+    tr.append(td);
+    corps.append(tr);
+  }
+
+  const dl = $('#pool-raisons');
+  dl.replaceChildren();
+  const raisons = Object.entries(etat.poolResume.raisons).sort((a, b) => b[1] - a[1]);
+  const lignesResume = [
+    ['admis', etat.poolResume.admis],
+    ['exclus', etat.poolResume.exclus],
+    ...raisons,
+  ];
+  for (const [k, v] of lignesResume) {
+    dl.append(el('dt', null, k), el('dd', null, fmt(v)));
+  }
+}
+
+// ---------------------------------------------------------------- collecte
+
+function rendreCrawl(etat) {
+  $('#compte-crawl').textContent = String(etat.crawl.pages);
+
+  const domaines = Object.entries(etat.crawl.domaines).slice(0, 12);
+  const max = Math.max(1, ...domaines.map(([, d]) => d.ok + d.erreur + d.cap));
+
+  const zone = $('#colonnes-crawl');
+  zone.replaceChildren();
+
+  if (!domaines.length) {
+    zone.append(el('p', 'message', 'Aucune page collectée pour le moment.'));
+  } else {
+    const colonne = el('div', 'colonne');
+    colonne.append(el('h3', null, 'Domaines'));
+    for (const [nom, d] of domaines) {
+      const ligne = el('div', 'barre-domaine');
+      ligne.append(el('span', 'd-nom', nom));
+      ligne.append(el('span', 'd-chiffres', `${d.ok}${d.erreur ? ` · ${d.erreur} err` : ''}${d.cap ? ` · ${d.cap} cap` : ''}`));
+      const barre = el('span', 'd-barre');
+      for (const [classe, n] of [
+        ['d-ok', d.ok],
+        ['d-err', d.erreur],
+        ['d-cap', d.cap],
+      ]) {
+        if (!n) continue;
+        const part = el('span', classe);
+        part.style.width = `${(n / max) * 100}%`;
+        barre.append(part);
+      }
+      ligne.append(barre);
+      colonne.append(ligne);
+    }
+    zone.append(colonne);
+
+    const statut = el('div', 'colonne');
+    statut.append(el('h3', null, 'Statut'));
+    const ok = domaines.reduce((n, [, d]) => n + d.ok, 0);
+    const err = domaines.reduce((n, [, d]) => n + d.erreur, 0);
+    const cap = domaines.reduce((n, [, d]) => n + d.cap, 0);
+    const liste = el('ul', 'flux-liste');
+    for (const [k, v] of [
+      ['pages collectées', etat.crawl.pages],
+      ['succès', ok],
+      ['erreurs', err],
+      ['domaines plafonnés', cap],
+      ['file d’attente', etat.crawl.file],
+    ]) {
+      liste.append(el('li', null, `${k} : ${fmt(v)}`));
+    }
+    statut.append(liste);
+    zone.append(statut);
+  }
+
+  const dl = $('#crawl-resume');
+  dl.replaceChildren();
+  for (const [k, v] of [
+    ['domaines', Object.keys(etat.crawl.domaines).length],
+    ['file d’attente', etat.crawl.file],
+    ['cap atteint', etat.crawl.capAtteint],
+    ['mentions trouvées', etat.mentionsResume.spans],
+  ]) {
+    dl.append(el('dt', null, k), el('dd', null, fmt(v)));
+  }
+}
+
+// ---------------------------------------------------------------- mentions
+
+function rendreMentions(etat) {
+  $('#compte-mentions').textContent = String(etat.mentionsResume.spans);
+
+  const filtre = $('#filtre-mentions').value;
+  const pages = etat.mentions.filter((m) => {
+    if (filtre === 'ambigu') return m.entites.some((e) => e.ambigu);
+    if (filtre === 'vide') return m.entites.length === 0;
+    return true;
+  });
+
+  $('#mentions-compte').textContent =
+    `${pages.length} page(s) · ${fmt(etat.mentionsResume.spans)} mentions · ${fmt(etat.mentionsResume.ambigus)} ambiguë(s)`;
+
+  const zone = $('#liste-mentions');
+  zone.replaceChildren();
+
+  if (!pages.length) {
+    zone.append(el('p', 'message', 'Aucune page avec mention pour le moment.'));
+    return;
+  }
+
+  for (const page of pages.slice(0, 60)) {
+    const carte = el('article', 'mention');
+    carte.append(el('p', 'mention-url', page.url));
+
+    const texte = el('p', 'mention-texte');
+    if (!page.entites.length || !page.texte) {
+      texte.append(el('span', 'mention-vide', page.texte || 'page sans entité connue'));
+    } else {
+      // on découpe le texte selon les bornes des entités : aucun innerHTML, donc
+      // aucune injection possible depuis une page collectée
+      let curseur = 0;
+      const triees = [...page.entites].sort((a, b) => a.debut - b.debut);
+      for (const e of triees) {
+        const debut = Math.max(curseur, Math.min(e.debut, page.texte.length));
+        const fin = Math.max(debut, Math.min(e.fin, page.texte.length));
+        if (debut > curseur) texte.append(document.createTextNode(page.texte.slice(curseur, debut)));
+        const marque = el('mark', null, page.texte.slice(debut, fin) || e.nom);
+        marque.dataset.ambigu = String(Boolean(e.ambigu));
+        marque.title = e.qid ? `${e.nom} (${e.qid})` : e.nom;
+        texte.append(marque);
+        curseur = fin;
+      }
+      if (curseur < page.texte.length) texte.append(document.createTextNode(page.texte.slice(curseur)));
+    }
+    carte.append(texte);
+    zone.append(carte);
+  }
+}
+
+// ---------------------------------------------------------------- onglets
+
+function montrerVue(vue) {
+  etatUI.vue = vue;
+  for (const v of VUES) {
+    const onglet = $(`#tab-${v}`);
+    const panneau = $(`#vue-${v}`);
+    const actif = v === vue;
+    onglet.setAttribute('aria-selected', String(actif));
+    onglet.tabIndex = actif ? 0 : -1;
+    panneau.hidden = !actif;
+  }
+  history.replaceState(null, '', `?run=${encodeURIComponent(etatUI.run ?? '')}&vue=${vue}`);
+  rendre(true);
+}
+
+function brancherOnglets() {
+  const onglets = [...document.querySelectorAll('[role="tab"]')];
+  for (const onglet of onglets) {
+    onglet.addEventListener('click', () => montrerVue(onglet.id.replace('tab-', '')));
+    onglet.addEventListener('keydown', (e) => {
+      const i = onglets.indexOf(onglet);
+      let cible = null;
+      if (e.key === 'ArrowRight') cible = onglets[(i + 1) % onglets.length];
+      if (e.key === 'ArrowLeft') cible = onglets[(i - 1 + onglets.length) % onglets.length];
+      if (e.key === 'Home') cible = onglets[0];
+      if (e.key === 'End') cible = onglets.at(-1);
+      if (!cible) return;
+      e.preventDefault();
+      cible.focus();
+      montrerVue(cible.id.replace('tab-', ''));
+    });
+  }
+}
+
 // ---------------------------------------------------------------- état
 
 let dernierRendu = 0;
@@ -265,14 +485,27 @@ function rendre(forcer = false) {
   $('#progres').setAttribute('aria-valuenow', String(pct));
   $('#progres-texte').textContent = `${fmt(fait)} / ${fmt(attendu)} · ${pct} %`;
 
-  rendreEtapes(etat);
-  rendreCompteurs(etat);
-  rendreSante(etat);
-  rendreFlux(etat);
-  rendreJournal(etat);
-  grapheDebit(etat);
-  grapheSaturation(etat);
-  grapheTiers(etat);
+  if (etatUI.vue === 'apercu') {
+    rendreEtapes(etat);
+    rendreCompteurs(etat);
+    rendreSante(etat);
+    rendreFlux(etat);
+    rendreJournal(etat);
+    grapheDebit(etat);
+    grapheSaturation(etat);
+    grapheTiers(etat);
+  } else if (etatUI.vue === 'pool') {
+    rendrePool(etat);
+  } else if (etatUI.vue === 'crawl') {
+    rendreCrawl(etat);
+  } else if (etatUI.vue === 'mentions') {
+    rendreMentions(etat);
+  }
+
+  // les compteurs d'onglets sont utiles quelle que soit la vue
+  $('#compte-pool').textContent = String(etat.pool.length);
+  $('#compte-crawl').textContent = String(etat.crawl.pages);
+  $('#compte-mentions').textContent = String(etat.mentionsResume.spans);
 
   annoncer(etat);
 }
@@ -385,6 +618,10 @@ $('#vitesse').addEventListener('change', () => {
 $('#runs').addEventListener('change', (e) => ouvrir(e.target.value));
 $('#nouveau').addEventListener('click', demarrerRun);
 $('#filtre-niveau').addEventListener('change', () => rendre(true));
+for (const sel of ['#filtre-pool-statut', '#filtre-pool-source', '#filtre-mentions']) {
+  $(sel).addEventListener('change', () => rendre(true));
+}
+brancherOnglets();
 $('#vider').addEventListener('click', () => {
   etatUI.evenements = etatUI.evenements.filter((e) => e.t !== 'log');
   rendre(true);
@@ -394,7 +631,10 @@ window.addEventListener('resize', d3.debounce ? () => rendre(true) : () => rendr
 
 (async () => {
   const runs = await chargerRuns();
-  const demande = new URLSearchParams(location.search).get('run');
+  const params = new URLSearchParams(location.search);
+  const vue = params.get('vue');
+  if (VUES.includes(vue)) montrerVue(vue);
+  const demande = params.get('run');
   const id = demande && runs.some((r) => r.id === demande) ? demande : runs[0]?.id;
   if (!id) {
     $('#liste-etapes').innerHTML = '<li class="message">Aucun run. Lance « Nouveau run » pour voir la console en action.</li>';
@@ -404,4 +644,4 @@ window.addEventListener('resize', d3.debounce ? () => rendre(true) : () => rendr
   await ouvrir(id);
 })();
 
-window.__console = { etatUI, rendre, projeter };
+window.__console = { etatUI, rendre, projeter, montrerVue };

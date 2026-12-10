@@ -1,0 +1,23 @@
+{
+  "destinations": [
+    {
+      "bbox": [
+        102.3,
+        10.4,
+        107.7,
+        14.8
+      ],
+      "count": 15,
+      "cover": "img/q43473-800.avif",
+      "maj": "2026-12-10",
+      "nom": "Cambodge",
+      "slug": "cambodge",
+      "tiers": {
+        "A": 9,
+        "B": 4,
+        "C": 2
+      }
+    }
+  ],
+  "version": "1.0"
+}

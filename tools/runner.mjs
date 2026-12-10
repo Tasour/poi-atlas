@@ -39,6 +39,50 @@ const SOURCES = [
 
 const source = (n) => `${SOURCES[n % SOURCES.length]}#${n}`;
 
+/** Candidats du vivier : noms réels du Cambodge, sources et exclusions plausibles. */
+const CANDIDATS = [
+  ['Q43473', 'Angkor Vat', 'wikidata', 103.8667, 13.4125],
+  ['Q1803382', 'Ta Prohm', 'wikidata', 103.8899, 13.4348],
+  ['Q1059258', 'Bayon', 'wikidata', 103.8585, 13.4414],
+  ['Q1089024', 'Banteay Srei', 'wikidata', 103.9631, 13.5986],
+  ['Q7286917', 'Sambor Prei Kuk', 'unesco', 105.0426, 12.8654],
+  ['Q752291', 'Preah Vihear', 'unesco', 104.6803, 14.3906],
+  ['Q1066049', 'Tonlé Sap', 'wikidata', 104.0, 12.9],
+  ['Q2289226', 'Koh Ker', 'osm', 104.5397, 13.7833],
+  ['Q1519569', 'Neak Pean', 'wikidata', 103.8717, 13.4594],
+  ['Q660936', 'Sihanoukville', 'wikivoyage', 103.5, 10.6333],
+  ['Q1328646', 'Kampot', 'wikivoyage', 104.1833, 10.6],
+  ['Q3663419', 'Choeung Ek', 'osm', 104.9017, 11.4844],
+  ['Q1004343', 'Tuol Sleng', 'wikidata', 104.9178, 11.5497],
+  ['Q3113369', 'Kratie', 'crawl', 106.0167, 12.4833],
+  ['Q1466499', 'Banlung', 'crawl', 106.9833, 13.7333],
+];
+
+const EXCLUSIONS = [
+  'sans coordonnée vérifiable',
+  'moins de 2 domaines indépendants',
+  'hors du périmètre du voyage',
+  'doublon probable (similarité 0,91)',
+  'type exclu : hôtel ou restaurant',
+];
+
+const GABARITS = [
+  (s) => `Le site de ${s} se visite tôt le matin. Depuis Siem Reap, comptez 40 minutes de route.`,
+  (s) => `${s} figure dans presque tous les itinéraires de dix jours. Prévoir une demi-journée.`,
+  (s) => `On atteint ${s} en tuk-tuk ; l'entrée est comprise dans le pass de trois jours.`,
+  (s) => `Beaucoup de voyageurs regrettent de ne pas avoir passé plus de temps à ${s}.`,
+];
+
+/** Extrait de page réaliste pour la vue Mentions. */
+function extrait(sujet, n = 0) {
+  const texte = GABARITS[n % GABARITS.length](sujet);
+  const debut = texte.indexOf(sujet);
+  return {
+    texte,
+    entites: [{ nom: sujet, debut, fin: debut + sujet.length, ambigu: debut < 0 }],
+  };
+}
+
 /**
  * Lance un run simulé.
  * @param {object} options
@@ -85,6 +129,22 @@ export async function lancerRun({
     const total = Math.max(1, Math.round(etage.total * volume));
     journal.ecrire({ t: 'stage.start', le: new Date().toISOString(), etage: etage.id, total });
 
+    if (etage.id === 'pool') {
+      CANDIDATS.slice(0, total).forEach(([id, nom, src, lon, lat], i) => {
+        const exclu = i % 7 === 6;
+        journal.ecrire({
+          t: 'pool.item',
+          le: new Date().toISOString(),
+          id,
+          nom,
+          source: src,
+          statut: exclu ? 'exclu' : 'admis',
+          coord: [lon, lat],
+          ...(exclu ? { raison: EXCLUSIONS[i % EXCLUSIONS.length] } : {}),
+        });
+      });
+    }
+
     for (let i = 1; i <= total; i++) {
       // durée prévisible pour les tests, aléatoire pour la démonstration
       const attente = latenceFixe ?? entre(etage.latence) / acceleration;
@@ -94,6 +154,31 @@ export async function lancerRun({
         const statut = alea() < 0.5 ? 429 : 503;
         journal.erreur(etage.id, source(i), statut, statut === 429 ? 'débit limité' : 'service indisponible');
       } else {
+        if (etage.id === 'corpus') {
+          const domaine = SOURCES[i % SOURCES.length].split('/')[0];
+          journal.ecrire({
+            t: 'crawl.item',
+            le: new Date().toISOString(),
+            id: source(i),
+            domaine,
+            statut: alea() < 0.04 ? 'cap' : 'ok',
+            profondeur: 1 + (i % 3),
+            liens: Math.round(alea() * 24),
+            ms: Math.round(entre(etage.latence)),
+          });
+        }
+        if (etage.id === 'mentions' && alea() < 0.6) {
+          const sujet = CANDIDATS[i % CANDIDATS.length][1];
+          const ex = extrait(sujet, i);
+          journal.ecrire({
+            t: 'mentions.item',
+            le: new Date().toISOString(),
+            url: source(i),
+            texte: ex.texte,
+            longueur: ex.texte.length,
+            entites: ex.entites,
+          });
+        }
         const nouveaux = etage.poi > 0 && alea() < 0.5 ? Math.round(alea() * 2) : 0;
         poi += nouveaux;
         journal.item(etage.id, source(i), entre(etage.latence), {

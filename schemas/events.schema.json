@@ -3,105 +3,451 @@
   "$id": "https://poi-atlas.local/schemas/events.schema.json",
   "title": "events.jsonl — une ligne = un événement",
   "oneOf": [
-    { "$ref": "#/$defs/run_start" },
-    { "$ref": "#/$defs/stage_start" },
-    { "$ref": "#/$defs/item_done" },
-    { "$ref": "#/$defs/item_error" },
-    { "$ref": "#/$defs/metric" },
-    { "$ref": "#/$defs/stage_done" },
-    { "$ref": "#/$defs/run_done" },
-    { "$ref": "#/$defs/log" }
+    {
+      "$ref": "#/$defs/run_start"
+    },
+    {
+      "$ref": "#/$defs/stage_start"
+    },
+    {
+      "$ref": "#/$defs/item_done"
+    },
+    {
+      "$ref": "#/$defs/item_error"
+    },
+    {
+      "$ref": "#/$defs/metric"
+    },
+    {
+      "$ref": "#/$defs/stage_done"
+    },
+    {
+      "$ref": "#/$defs/run_done"
+    },
+    {
+      "$ref": "#/$defs/log"
+    },
+    {
+      "$ref": "#/$defs/pool_item"
+    },
+    {
+      "$ref": "#/$defs/crawl_item"
+    },
+    {
+      "$ref": "#/$defs/mentions_item"
+    }
   ],
   "$defs": {
     "base": {
       "type": "object",
-      "required": ["t", "le"],
+      "required": [
+        "t",
+        "le"
+      ],
       "properties": {
-        "t": { "type": "string" },
-        "le": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.]+Z$" },
-        "run": { "type": "string" }
+        "t": {
+          "type": "string"
+        },
+        "le": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.]+Z$"
+        },
+        "run": {
+          "type": "string"
+        }
       }
     },
     "run_start": {
-      "allOf": [{ "$ref": "#/$defs/base" }],
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        }
+      ],
       "properties": {
-        "t": { "const": "run.start" },
-        "slug": { "type": "string", "pattern": "^[a-z][a-z0-9-]{1,39}$" },
-        "etages": { "type": "array", "minItems": 1, "items": { "type": "string" } }
+        "t": {
+          "const": "run.start"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]{1,39}$"
+        },
+        "etages": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
       },
-      "required": ["slug", "etages"]
+      "required": [
+        "slug",
+        "etages"
+      ]
     },
     "stage_start": {
-      "allOf": [{ "$ref": "#/$defs/base" }],
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        }
+      ],
       "properties": {
-        "t": { "const": "stage.start" },
-        "etage": { "type": "string" },
-        "total": { "type": "integer", "minimum": 0 }
+        "t": {
+          "const": "stage.start"
+        },
+        "etage": {
+          "type": "string"
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        }
       },
-      "required": ["etage", "total"]
+      "required": [
+        "etage",
+        "total"
+      ]
     },
     "item_done": {
-      "allOf": [{ "$ref": "#/$defs/base" }],
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        }
+      ],
       "properties": {
-        "t": { "const": "item.done" },
-        "etage": { "type": "string" },
-        "id": { "type": "string" },
-        "ms": { "type": "integer", "minimum": 0 },
-        "statut": { "const": "ok" },
-        "nouveaux_poi": { "type": "integer", "minimum": 0 },
-        "tokens_in": { "type": "integer", "minimum": 0 },
-        "tokens_out": { "type": "integer", "minimum": 0 }
+        "t": {
+          "const": "item.done"
+        },
+        "etage": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "statut": {
+          "const": "ok"
+        },
+        "nouveaux_poi": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tokens_in": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tokens_out": {
+          "type": "integer",
+          "minimum": 0
+        }
       },
-      "required": ["etage", "id", "ms", "statut"]
+      "required": [
+        "etage",
+        "id",
+        "ms",
+        "statut"
+      ]
     },
     "item_error": {
-      "allOf": [{ "$ref": "#/$defs/base" }],
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        }
+      ],
       "properties": {
-        "t": { "const": "item.error" },
-        "etage": { "type": "string" },
-        "id": { "type": "string" },
-        "statut": { "type": "integer", "minimum": 100, "maximum": 599 },
-        "message": { "type": "string" },
-        "ms": { "type": "integer", "minimum": 0 }
+        "t": {
+          "const": "item.error"
+        },
+        "etage": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "statut": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 599
+        },
+        "message": {
+          "type": "string"
+        },
+        "ms": {
+          "type": "integer",
+          "minimum": 0
+        }
       },
-      "required": ["etage", "id", "statut", "message"]
+      "required": [
+        "etage",
+        "id",
+        "statut",
+        "message"
+      ]
     },
     "metric": {
-      "allOf": [{ "$ref": "#/$defs/base" }],
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        }
+      ],
       "properties": {
-        "t": { "const": "metric" },
-        "etage": { "type": "string" },
-        "cle": { "type": "string" },
-        "valeur": { "type": ["number", "string", "boolean"] }
+        "t": {
+          "const": "metric"
+        },
+        "etage": {
+          "type": "string"
+        },
+        "cle": {
+          "type": "string"
+        },
+        "valeur": {
+          "type": [
+            "number",
+            "string",
+            "boolean"
+          ]
+        }
       },
-      "required": ["etage", "cle", "valeur"]
+      "required": [
+        "etage",
+        "cle",
+        "valeur"
+      ]
     },
     "stage_done": {
-      "allOf": [{ "$ref": "#/$defs/base" }],
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        }
+      ],
       "properties": {
-        "t": { "const": "stage.done" },
-        "etage": { "type": "string" },
-        "resume": { "type": "object" }
+        "t": {
+          "const": "stage.done"
+        },
+        "etage": {
+          "type": "string"
+        },
+        "resume": {
+          "type": "object"
+        }
       },
-      "required": ["etage", "resume"]
+      "required": [
+        "etage",
+        "resume"
+      ]
     },
     "run_done": {
-      "allOf": [{ "$ref": "#/$defs/base" }],
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        }
+      ],
       "properties": {
-        "t": { "const": "run.done" },
-        "resume": { "type": "object" }
+        "t": {
+          "const": "run.done"
+        },
+        "resume": {
+          "type": "object"
+        }
       },
-      "required": ["resume"]
+      "required": [
+        "resume"
+      ]
     },
     "log": {
-      "allOf": [{ "$ref": "#/$defs/base" }],
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        }
+      ],
       "properties": {
-        "t": { "const": "log" },
-        "niveau": { "enum": ["debug", "info", "warn", "error"] },
-        "etage": { "type": "string" },
-        "msg": { "type": "string" }
+        "t": {
+          "const": "log"
+        },
+        "niveau": {
+          "enum": [
+            "debug",
+            "info",
+            "warn",
+            "error"
+          ]
+        },
+        "etage": {
+          "type": "string"
+        },
+        "msg": {
+          "type": "string"
+        }
       },
-      "required": ["niveau", "msg"]
+      "required": [
+        "niveau",
+        "msg"
+      ]
+    },
+    "pool_item": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        }
+      ],
+      "properties": {
+        "t": {
+          "const": "pool.item"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nom": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "enum": [
+            "wikidata",
+            "osm",
+            "wikivoyage",
+            "unesco",
+            "crawl",
+            "review"
+          ]
+        },
+        "statut": {
+          "enum": [
+            "admis",
+            "exclu"
+          ]
+        },
+        "raison": {
+          "type": "string"
+        },
+        "coord": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "required": [
+        "id",
+        "nom",
+        "source",
+        "statut"
+      ]
+    },
+    "crawl_item": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        }
+      ],
+      "properties": {
+        "t": {
+          "const": "crawl.item"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "domaine": {
+          "type": "string",
+          "pattern": "^[a-z0-9.-]+\\.[a-z]{2,}$"
+        },
+        "statut": {
+          "enum": [
+            "ok",
+            "erreur",
+            "cap"
+          ]
+        },
+        "profondeur": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "liens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "statut_http": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 599
+        }
+      },
+      "required": [
+        "id",
+        "domaine",
+        "statut"
+      ]
+    },
+    "mentions_item": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        }
+      ],
+      "properties": {
+        "t": {
+          "const": "mentions.item"
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "longueur": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "entites": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "nom": {
+                "type": "string",
+                "minLength": 1
+              },
+              "debut": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "fin": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "qid": {
+                "type": "string",
+                "pattern": "^Q[0-9]+$"
+              },
+              "ambigu": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "nom",
+              "debut",
+              "fin"
+            ]
+          }
+        },
+        "texte": {
+          "type": "string",
+          "maxLength": 400
+        }
+      },
+      "required": [
+        "url",
+        "entites"
+      ]
     }
   }
 }
