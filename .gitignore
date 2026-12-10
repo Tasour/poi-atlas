@@ -1,21 +1,15 @@
-# généré — jamais édité à la main
-data/
-kml/*.kmz
-
-# runs du pipeline (échantillons committés explicitement)
-runs/*
-!runs/.gitkeep
-fixtures/runs/*.jsonl
-
-# médias
+# originaux téléchargés depuis Commons — jamais publiés
 src/img-origin/
-*.avif
-!tests/baselines/**
 
-# outils
+# dépendances et caches
 node_modules/
 .cache/
 *.log
+
+# runs du pipeline : seuls les échantillons déclarés sont committés
+runs/*
+!runs/.gitkeep
+fixtures/runs/
 
 # OS / éditeurs
 .DS_Store

@@ -23,19 +23,34 @@ Rendu comme une source GeoJSON locale dans MapLibre, activé automatiquement :
 Le pack n'est pas « le pays » : c'est une **liste d'identifiants énumérée à la compilation**.
 
 ```
-pack = tuiles(bbox, z6…z11) ∪ tuiles(buffer_2km(poi), z12…z14)
+pack = tuiles(bbox, z6…z11) ∪ tuiles(buffer_2km(poi), z12…zMax(poi))
 ```
+
+Le zoom maximal dépend du tier : un **A** mérite z14 (on y va, on s'y gare), un **B/C** se contente
+de z13. Sans cette différenciation, 300 POI à z14 dépassent 4 000 tuiles (mesuré : 3 073 avec,
+~5 000 sans).
 
 | Zoom | Cambodge (bbox) | Cumul |
 |---|---|---|
-| 6–8 | ~30 | 30 |
-| 9 | ~47 | 77 |
-| 10 | ~195 | 272 |
-| 11 | ~750 | ~1 020 |
-| 12–14 (buffers) | ~1 800 | ~2 820 |
+| 6 | 4 | 4 |
+| 7 | 9 | 13 |
+| 8 | 20 | 33 |
+| 9 | 72 | 105 |
+| 10 | 238 | 343 |
+| 11 | 864 | **1 207** |
 
-Trois sous-packs : `base` (z6–11), `zones-1`, `zones-2`. Chacun affiche sa **taille mesurée**
-avant téléchargement.
+Avec 300 POI répartis dans le pays : **~3 100 tuiles, 3 paquets** (1 contexte + 2 zones).
+
+## Deux plafonds, pas un
+
+| Plafond | Valeur | Ce que ça impose |
+|---|---|---|
+| tuiles par téléchargement | 3 000 | rarement atteint |
+| octets par téléchargement | 50 Mo | **c'est lui qui mord** : ~1 600 tuiles de 30 Ko |
+
+D'où `MAX_PAR_PACK = 1600`. Le découpage est automatique : un paquet ne peut pas dépasser
+1 600 tuiles, donc la destination se répartit en autant de paquets que nécessaire, chacun
+déclenché par l'utilisateur.
 
 ## Règles du fournisseur (OpenFreeMap)
 

@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1]
+phases_fermees: [P0, P1, P2]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -170,18 +170,103 @@ features:
   - id: FEAT-030
     phase: P2
     titre: "Deux builds consecutifs produisent des octets identiques"
-    statut: planned
-    tests: []
+    statut: done
+    tests:
+      - tests/golden/determinism.test.mjs::deux builds consecutifs donnent des octets identiques
+      - tests/golden/determinism.test.mjs::le build ne depend pas de l heure du jour
     preuve: null
     garde: "Sans determinisme, aucune comparaison de diff ne veut dire quelque chose"
 
   - id: FEAT-031
     phase: P2
-    titre: "Les budgets de poids de poi-lite et poi-full sont respectes"
-    statut: planned
-    tests: []
+    titre: "Les budgets de poids du lite, du full et des images sont respectes"
+    statut: done
+    tests:
+      - tests/budgets/poids.test.mjs::poi-lite tient dans son budget
+      - tests/budgets/poids.test.mjs::poi-full tient dans son budget
+      - tests/budgets/poids.test.mjs::chaque image respecte le budget de sa taille
+      - tests/budgets/poids.test.mjs::le dossier image reste sous 20 Mo
+      - tests/budgets/poids.test.mjs::le KMZ reste sous 300 Ko
     preuve: null
     garde: "Un fichier qui grossit lentement finit par bloquer le premier affichage"
+
+  - id: FEAT-032
+    phase: P2
+    titre: "data committe correspond exactement a un build frais"
+    statut: done
+    tests:
+      - tests/golden/determinism.test.mjs::data/ committe correspond au build
+    preuve: null
+    garde: "Sans ce gate, editer le genere a la main passe inapercu"
+
+  - id: FEAT-033
+    phase: P2
+    titre: "L enumeration des tuiles tient le budget du fournisseur"
+    statut: done
+    tests:
+      - tests/unit/tiles.test.mjs::une destination de 300 POI tient en quelques paquets
+      - tests/unit/tiles.test.mjs::le zoom 14 sur 300 POI depasserait le plafond
+      - tests/unit/tiles.test.mjs::aucune tuile n est presente dans deux paquets
+      - tests/unit/tiles.test.mjs::l enumeration est deterministe
+      - tests/contract/generated.test.mjs::chaque pack de tuiles reste sous le plafond du fournisseur
+    preuve: null
+    garde: "Depasser 3000 tuiles par telechargement sort des regles OpenFreeMap"
+
+  - id: FEAT-034
+    phase: P2
+    titre: "Le ZIP interne du KMZ est lisible et deterministe"
+    statut: done
+    tests:
+      - tests/unit/zip.test.mjs::une archive a un seul fichier se relit
+      - tests/unit/zip.test.mjs::l archive est deterministe a epoch fixe
+      - tests/unit/zip.test.mjs::crc32 est stable et connu
+    preuve: null
+    garde: "Un KMZ corrompu ne s ouvre pas dans Organic Maps, sans message clair"
+
+  - id: FEAT-035
+    phase: P2
+    titre: "L encodage AVIF tient les budgets et reste deterministe"
+    statut: done
+    tests:
+      - tests/unit/media.test.mjs::l encodage tient les budgets
+      - tests/unit/media.test.mjs::l encodage est deterministe
+      - tests/unit/media.test.mjs::une image plus petite que la cible n est pas agrandie
+    preuve: null
+    garde: "Une image agrandie est floue et lourde a la fois"
+
+  - id: FEAT-036
+    phase: P2
+    titre: "Les sorties generees respectent leurs contrats et ne contiennent aucun null"
+    statut: done
+    tests:
+      - tests/contract/generated.test.mjs::poi-lite respecte son contrat
+      - tests/contract/generated.test.mjs::poi-full respecte son contrat
+      - tests/contract/generated.test.mjs::aucun null ni undefined dans les sorties
+      - tests/contract/generated.test.mjs::aucun poi de la carte n est sans coordonnee
+    preuve: null
+    garde: "Une fiche avec un trou est pire qu une fiche absente"
+
+  - id: FEAT-037
+    phase: P2
+    titre: "Le KMZ porte une liste par tier avec une description de decision"
+    statut: done
+    tests:
+      - tests/unit/kmz.test.mjs::le kmz produit une liste par tier non vide
+      - tests/unit/kmz.test.mjs::la description porte les elements de decision
+      - tests/unit/kmz.test.mjs::le xml echappe les caracteres dangereux
+      - tests/unit/kmz.test.mjs::le cdata ne peut pas etre ferme par le contenu
+    preuve: null
+    garde: "Un exporter qui casse sur une apostrophe est un export inutilisable"
+
+  - id: FEAT-038
+    phase: P2
+    titre: "Toute image publiee porte son attribution et figure au manifeste"
+    statut: done
+    tests:
+      - tests/contract/generated.test.mjs::toute image publiee porte son attribution
+      - tests/budgets/poids.test.mjs::le manifeste du service worker couvre toutes les donnees
+    preuve: null
+    garde: "Une image sans licence est une image interdite de publication"
 
   # ---- P3 · catalogue ------------------------------------------------------
   - id: FEAT-040

@@ -13,17 +13,20 @@
 Le pack est une **liste d'identifiants énumérée à la compilation**, pas un téléchargement de région :
 
 ```
-pack = tuiles(bbox, z6…z11) ∪ tuiles(buffer_2km(poi), z12…z14)
+pack = tuiles(bbox, z6…z11) ∪ tuiles(buffer_2km(poi), z12…zMax(tier))
 ```
 
-Découpé en trois sous-packs, chacun sous les plafonds.
+`zMax` dépend du tier : 14 pour un A, 13 sinon. Découpé automatiquement en paquets de 1 600 tuiles
+maximum, chacun sous les deux plafonds du fournisseur.
 
 ## Raisons
 
 - On ne télécharge que ce qui **sert** : approcher un POI, le situer, se repérer autour.
 - Le compte est **exact avant tout téléchargement**, parce qu'on énumère au lieu d'estimer.
-- Le découpage respecte les règles du fournisseur (3 000 tuiles / 50 Mo / 4 parallèles / UA unique).
-- Les glyphes et sprites sont cachés avec les tuiles : sans eux, la carte hors ligne perd ses libellés.
+- Le plafond contraignant n'est pas 3 000 tuiles mais **50 Mo** : à 30 Ko la tuile, cela fait
+  ~1 600 tuiles. C'est cette limite, et non l'autre, qui fixe la taille des paquets.
+- Différencier le zoom par tier divise le volume par deux : sans cela, 300 POI à z14 dépassent
+  5 000 tuiles ; avec, ~3 100 et trois paquets.
 
 ## Conséquences
 

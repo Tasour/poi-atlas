@@ -31,12 +31,19 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-019** La fixture contient les cas degrades declares | Si un trou disparait, l etat degrade de l interface n est plus teste | `les trous volontaires existent`<br>`les entrees synthetiques sont declarees` | — |
 | ✓ | **FEAT-020** docs/FEATURES.md est genere et a jour | Deux registres divergents valent moins qu un seul | `features md a jour` | — |
 
-## P2 — 0/2 terminées
+## P2 — 9/9 terminées
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
-| ○ | **FEAT-030** Deux builds consecutifs produisent des octets identiques | Sans determinisme, aucune comparaison de diff ne veut dire quelque chose | — | — |
-| ○ | **FEAT-031** Les budgets de poids de poi-lite et poi-full sont respectes | Un fichier qui grossit lentement finit par bloquer le premier affichage | — | — |
+| ✓ | **FEAT-030** Deux builds consecutifs produisent des octets identiques | Sans determinisme, aucune comparaison de diff ne veut dire quelque chose | `deux builds consecutifs donnent des octets identiques`<br>`le build ne depend pas de l heure du jour` | — |
+| ✓ | **FEAT-031** Les budgets de poids du lite, du full et des images sont respectes | Un fichier qui grossit lentement finit par bloquer le premier affichage | `poi-lite tient dans son budget`<br>`poi-full tient dans son budget`<br>`chaque image respecte le budget de sa taille`<br>`le dossier image reste sous 20 Mo`<br>`le KMZ reste sous 300 Ko` | — |
+| ✓ | **FEAT-032** data committe correspond exactement a un build frais | Sans ce gate, editer le genere a la main passe inapercu | `data/ committe correspond au build` | — |
+| ✓ | **FEAT-033** L enumeration des tuiles tient le budget du fournisseur | Depasser 3000 tuiles par telechargement sort des regles OpenFreeMap | `une destination de 300 POI tient en quelques paquets`<br>`le zoom 14 sur 300 POI depasserait le plafond`<br>`aucune tuile n est presente dans deux paquets`<br>`l enumeration est deterministe`<br>`chaque pack de tuiles reste sous le plafond du fournisseur` | — |
+| ✓ | **FEAT-034** Le ZIP interne du KMZ est lisible et deterministe | Un KMZ corrompu ne s ouvre pas dans Organic Maps, sans message clair | `une archive a un seul fichier se relit`<br>`l archive est deterministe a epoch fixe`<br>`crc32 est stable et connu` | — |
+| ✓ | **FEAT-035** L encodage AVIF tient les budgets et reste deterministe | Une image agrandie est floue et lourde a la fois | `l encodage tient les budgets`<br>`l encodage est deterministe`<br>`une image plus petite que la cible n est pas agrandie` | — |
+| ✓ | **FEAT-036** Les sorties generees respectent leurs contrats et ne contiennent aucun null | Une fiche avec un trou est pire qu une fiche absente | `poi-lite respecte son contrat`<br>`poi-full respecte son contrat`<br>`aucun null ni undefined dans les sorties`<br>`aucun poi de la carte n est sans coordonnee` | — |
+| ✓ | **FEAT-037** Le KMZ porte une liste par tier avec une description de decision | Un exporter qui casse sur une apostrophe est un export inutilisable | `le kmz produit une liste par tier non vide`<br>`la description porte les elements de decision`<br>`le xml echappe les caracteres dangereux`<br>`le cdata ne peut pas etre ferme par le contenu` | — |
+| ✓ | **FEAT-038** Toute image publiee porte son attribution et figure au manifeste | Une image sans licence est une image interdite de publication | `toute image publiee porte son attribution`<br>`le manifeste du service worker couvre toutes les donnees` | — |
 
 ## P3 — 0/1 terminées
 

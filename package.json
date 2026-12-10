@@ -8,10 +8,14 @@
     "node": ">=22"
   },
   "scripts": {
+    "build": "node scripts/build.mjs --master fixtures/master-15.json",
+    "build:master": "node scripts/build.mjs",
+    "build:force-media": "node scripts/build.mjs --master fixtures/master-15.json --force-media",
     "check": "node scripts/gate.mjs --lane=fast",
     "check:docs": "node scripts/check-docs.mjs",
     "check:registry": "node scripts/check-registry.mjs",
     "check:contract": "node scripts/validate.mjs fixtures/master-15.json",
+    "check:generated": "node scripts/check-generated.mjs",
     "gen:features": "node scripts/gen-features.mjs",
     "test": "node --test tests/",
     "gate": "node scripts/gate.mjs",
@@ -20,6 +24,7 @@
   },
   "devDependencies": {
     "ajv": "^8.20.0",
-    "js-yaml": "^4.3.3"
+    "js-yaml": "^4.3.3",
+    "sharp": "^0.35.6"
   }
 }
