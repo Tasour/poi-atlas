@@ -10,6 +10,7 @@
   "scripts": {
     "build": "node scripts/build.mjs --master fixtures/master-15.json",
     "build:master": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
     "build:force-media": "node scripts/build.mjs --master fixtures/master-15.json --force-media",
     "check": "node scripts/gate.mjs --lane=fast",
     "check:docs": "node scripts/check-docs.mjs",
