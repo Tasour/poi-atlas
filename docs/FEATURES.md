@@ -86,7 +86,7 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-097** La fiche ne produit aucune violation d accessibilite serieuse | Le contraste et les noms accessibles se degradent a chaque retouche | `aucune violation d accessibilite serieuse sur la fiche` | — |
 | ✓ | **FEAT-098** Deux references visuelles verrouillent la fiche | Une fiche qui se degrade ne se voit qu'a l'usage | `la fiche mobile correspond a sa reference`<br>`la fiche desktop correspond a sa reference` | ✓ |
 
-## P6 — 7/7 terminées
+## P6 — 9/9 terminées
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
@@ -97,6 +97,8 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-064** Les plafonds du fournisseur sont verifies avant de proposer un pack | Un paquet hors plafond sera refuse par le fournisseur, apres 30 Mo deja telecharges | `les plafonds du fournisseur sont verifies`<br>`un paquet mal forme est refuse` | — |
 | ✓ | **FEAT-065** Le temps restant est annonce seulement quand le debit est connu | Un ETA invente est pire que pas d ETA | `le reste est calcule et reste honnete quand le debit est inconnu`<br>`les tailles sont formatees en francais`<br>`les durees sont lisibles` | — |
 | ✓ | **FEAT-066** La page hors ligne ne presente aucune violation serieuse | Les pages de reglage sont souvent oubliees par les audits d accessibilite | `la page hors ligne ne presente aucune violation serieuse` | — |
+| ✓ | **FEAT-067** Le site assemble contient tous les fichiers critiques | Un fichier oublie dans l assemblage est un 404 en production, invisible en local | `le site assemble contient tous les fichiers critiques`<br>`le service worker est declare une seule fois, a la racine` | — |
+| ✓ | **FEAT-068** Toute ressource referencee par une page existe dans le site publie | Les chemins relatifs se cassent au premier demenagement de fichier | `toute ressource referencee par une page existe dans le site`<br>`le manifeste du service worker ne cite que des fichiers presents` | — |
 
 ## P7 — 0/1 terminées
 

@@ -603,6 +603,26 @@ features:
     preuve: null
     garde: "Les pages de reglage sont souvent oubliees par les audits d accessibilite"
 
+  - id: FEAT-067
+    phase: P6
+    titre: "Le site assemble contient tous les fichiers critiques"
+    statut: done
+    tests:
+      - tests/contract/deploy.test.mjs::le site assemble contient tous les fichiers critiques
+      - tests/contract/deploy.test.mjs::le service worker est declare une seule fois, a la racine
+    preuve: null
+    garde: "Un fichier oublie dans l assemblage est un 404 en production, invisible en local"
+
+  - id: FEAT-068
+    phase: P6
+    titre: "Toute ressource referencee par une page existe dans le site publie"
+    statut: done
+    tests:
+      - tests/contract/deploy.test.mjs::toute ressource referencee par une page existe dans le site
+      - tests/contract/deploy.test.mjs::le manifeste du service worker ne cite que des fichiers presents
+    preuve: null
+    garde: "Les chemins relatifs se cassent au premier demenagement de fichier"
+
   # ---- P7 · export ---------------------------------------------------------
   - id: FEAT-070
     phase: P7

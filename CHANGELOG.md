@@ -19,6 +19,12 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
   simultanées, purge), 9 unitaires sur les helpers (gabarits, plafonds, formatage, ETA honnête).
 - Deux bugs corrigés : `caches.open()` recréait un cache vide après purge, et deux routes
   Playwright empilées donnaient la priorité à la mauvaise.
+- **Bug de déploiement trouvé en production** : le workflow copiait `app/`, `data/`, `kml/`,
+  `index.html` et le manifeste, mais pas `sw.js` — le service worker était en 404 sur le site
+  publié alors que tous les tests locaux passaient (le serveur de test sert la racine du dépôt).
+  L'assemblage vit maintenant dans `scripts/assemble.mjs`, appelé par le workflow **et** par un
+  test de contrat qui vérifie la présence des fichiers critiques, la résolution de toutes les
+  ressources référencées par les pages, et que le manifeste ne cite que des fichiers existants.
 - **Baselines catalogue régénérées** : le pied de page gagne le lien « Gérer le hors ligne ».
   Le service worker est désormais bloqué par défaut dans les tests e2e — sinon il répond depuis
   son cache et les routes Playwright ne voient plus rien, ce qui rendait les tests d'états faux.
