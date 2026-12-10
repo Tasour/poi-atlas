@@ -11,7 +11,26 @@ voyageurs, et le pratique (durée, tarif, horaires, accès).
 - **Exportable** : un `.kmz` multi-listes à importer dans Organic Maps avant de partir.
 - **Traçable** : chaque fait porte sa source, chaque image sa licence, chaque score ses composantes.
 
+**En ligne : <https://tasour.github.io/poi-atlas/>**
+
 Banc de test : le Cambodge (15 POI de référence dans `fixtures/`).
+
+## Mise en ligne
+
+Chaque `git push` sur `master` déclenche `.github/workflows/pages.yml` : le site est assemblé
+dans `_site/` (index, `app/`, `data/`, `kml/`, manifeste du service worker, `.nojekyll`) puis
+déployé par artifact. Les données ne sont pas dupliquées dans git : l'arborescence publiée est
+exactement celle testée en local, donc les chemins relatifs restent valides.
+
+*Piège connu* : relancer un run déjà terminé ré-uploade un second artefact `github-pages` et le
+déploiement refuse (« Multiple artifacts »). Purger les artefacts du run avant de le relancer :
+
+```bash
+for id in $(gh api repos/Tasour/poi-atlas/actions/runs/<id>/artifacts -q '.artifacts[].id'); do
+  gh api -X DELETE repos/Tasour/poi-atlas/actions/artifacts/$id
+done
+gh run rerun <id> --failed
+```
 
 ## Démarrage
 

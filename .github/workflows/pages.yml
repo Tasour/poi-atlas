@@ -1,3 +1,9 @@
+# Publication du site sur GitHub Pages (build_type=workflow).
+#
+# Piège : relancer un run déjà terminé ré-uploade un artefact « github-pages » et le
+# déploiement échoue (« Multiple artifacts »). Purger les artefacts du run avant de le
+# relancer (voir README, section « Mise en ligne »). Un simple push crée un run neuf
+# et ne pose pas ce problème.
 name: Pages
 
 on:
