@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -879,6 +879,47 @@ features:
       - tests/e2e/console-vues.test.mjs::les trois vues ne presentent aucune violation d accessibilite serieuse
     preuve: null
     garde: "Les tableaux et les zones defilantes sont les premiers oublies"
+
+  # ---- P21 · qualite de la fusion ------------------------------------------
+  - id: FEAT-240
+    phase: P21
+    titre: "Deux graphies du meme lieu fusionnent, deux lieux voisins non"
+    statut: done
+    tests:
+      - tests/unit/fusion-wikivoyage.test.mjs::Angkor Wat et Angkor Vat se rejoignent
+      - tests/unit/fusion-wikivoyage.test.mjs::deux lieux voisins aux noms differents restent distincts
+      - tests/unit/fusion-wikivoyage.test.mjs::une graphie wikivoyage proche fusionne dans l entite des bases
+    preuve: docs/evidence/P21-qualite-fusion.md
+    garde: "Publier deux fois Angkor Vat sur une carte de voyage est une faute visible"
+
+  - id: FEAT-241
+    phase: P21
+    titre: "Un nom descriptif proche du meme lieu fusionne, meme sans mot commun"
+    statut: done
+    tests:
+      - tests/unit/fusion-wikivoyage.test.mjs::un nom descriptif proche du meme lieu fusionne, meme sans mot commun
+      - tests/unit/fusion-wikivoyage.test.mjs::un nom descriptif lointain ne fusionne pas
+    preuve: null
+    garde: "killing fields et Choeung Ek a 44 m sont le meme endroit"
+
+  - id: FEAT-242
+    phase: P21
+    titre: "Une etiquette OSM faible ne fait pas un lieu de voyage"
+    statut: done
+    tests:
+      - tests/unit/fusion-wikivoyage.test.mjs::une etiquette OSM faible ne fait pas un lieu de voyage
+    preuve: docs/evidence/P21-qualite-fusion.md
+    garde: "Des garages et des boutiques tagues attraction polluaient 300 points"
+
+  - id: FEAT-243
+    phase: P21
+    titre: "Une fiche sans photo Wikidata peut prendre l image de son article Wikipedia"
+    statut: done
+    tests:
+      - tests/contract/generated.test.mjs::le meta compte les trous reels, sans les inventer
+      - tests/contract/master.test.mjs::media sans licence rejete
+    preuve: null
+    garde: "Se priver d une image licenciee par ignorance de la source est un manque"
 
   # ---- P20 · corpus khmer --------------------------------------------------
   - id: FEAT-230

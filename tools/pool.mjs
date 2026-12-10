@@ -108,6 +108,20 @@ LIMIT 3000`;
 }
 
 /** Overpass : ce que les contributeurs OSM cartographient vraiment sur le terrain. */
+/** Étiquettes OSM qui suffisent à faire un lieu de voyage. */
+export function etiquetteSolide(tags = {}) {
+  if (tags.historic) return 'historic';
+  if (tags.waterway === 'waterfall') return 'waterfall';
+  if (tags.tourism === 'museum' || tags.tourism === 'viewpoint') return 'tourism';
+  if (tags.natural) return 'natural';
+  if (tags.leisure === 'park' || tags.leisure === 'nature_reserve') return 'leisure';
+  if (tags.amenity === 'place_of_worship') return 'worship';
+  // « attraction » posé sur un garage ou une boutique existe : sans wikidata ni historic,
+  // ce n'est pas une preuve
+  if (tags.tourism === 'attraction' && tags.wikidata) return 'attraction+wikidata';
+  return null;
+}
+
 export async function depuisOverpass({ cache, bbox = BBOX_CAMBOGE }) {
   const [o, s, e, n] = bbox;
   const corps = `[out:json][timeout:120];
@@ -123,7 +137,7 @@ out center tags 2000;`;
     { cache, nom: 'overpass' },
   );
   return (doc.elements ?? [])
-    .filter((x) => x.tags?.name)
+    .filter((x) => x.tags?.name && etiquetteSolide(x.tags))
     .map((x) => ({
       id: x.tags.wikidata ? x.tags.wikidata : `osm:${x.type}/${x.id}`,
       nom: x.tags.name,
@@ -270,6 +284,97 @@ function existing_candidat_nom(existant, c) {
   if (nomComparable(c.nom) !== nomComparable(existant.nom)) existant.alias.add(c.nom);
 }
 
+/**
+ * Similarité de deux noms : jetons communs, et préfixe. « Angkor Wat » et « Angkor Vat »
+ * doivent se rejoindre ; « Ta Prohm » et « Banteay Kdei » non.
+ */
+/** Distance d'édition : « Wat » et « Vat » sont à 1, « Angkor » et « Banteay » à 7. */
+export function distanceEdition(a, b) {
+  const m = a.length;
+  const n = b.length;
+  if (!m) return n;
+  if (!n) return m;
+  let precedente = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i++) {
+    const courante = [i];
+    for (let j = 1; j <= n; j++) {
+      courante[j] = Math.min(
+        precedente[j] + 1,
+        courante[j - 1] + 1,
+        precedente[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1),
+      );
+    }
+    precedente = courante;
+  }
+  return precedente[n];
+}
+
+export function nomsProches(a, b) {
+  const ja = new Set(nomComparable(a).split(' ').filter((x) => x.length > 1));
+  const jb = new Set(nomComparable(b).split(' ').filter((x) => x.length > 1));
+  if (!ja.size || !jb.size) return false;
+  // deux jetons se correspondent à une faute près : « Wat » / « Vat », « Bayon » / « Bayonn »
+  const correspond = (x, y) => x === y || (x.length >= 3 && y.length >= 3 && distanceEdition(x, y) <= 1);
+  let communs = 0;
+  for (const t of ja) if ([...jb].some((u) => correspond(t, u))) communs++;
+  const jaccard = communs / (ja.size + jb.size - communs);
+  if (jaccard >= 0.5) return true;
+  const [court, long] = nomComparable(a).length < nomComparable(b).length
+    ? [nomComparable(a), nomComparable(b)]
+    : [nomComparable(b), nomComparable(a)];
+  return court.length >= 6 && long.startsWith(court);
+}
+
+/**
+ * Fusionne les candidats Wikivoyage dans l'entité de base la plus proche.
+ *
+ * Les listings Wikivoyage arrivent avec des graphies libres (« Angkor Wat », « Musée
+ * National », « killing fields ») alors que les bases écrivent « Angkor Vat ». Sans ce
+ * passage, la carte publie deux fois le même lieu — mesuré : 36 fiches A+B sans image,
+ * dont plusieurs doublons.
+ */
+const DESCRIPTIF = /\b(fields?|street|market|museum|palace|train|bridge|temple|beach|island|waterfall|park|stupa)\b/i;
+
+export function fusionnerWikivoyage(entites, { rayonM = 1500, rayonDescriptifM = 120 } = {}) {
+  const base = entites.filter((e) => !(e.sources ?? []).includes('wikivoyage') || (e.sources ?? []).length > 1);
+  const seulementWiki = entites.filter((e) => (e.sources ?? []).length === 1 && e.sources.includes('wikivoyage'));
+  const fusionnes = [];
+
+  for (const w of seulementWiki) {
+    const cible = base.find((b) => {
+      if (!b.coord || !w.coord) return false;
+      const d = distanceEntre(b.coord, w.coord);
+      if (d <= rayonM && nomsProches(b.nom, w.nom)) return true;
+      // « killing fields » et « Choeung Ek Skull Stupa » ne partagent aucun mot mais sont
+      // à 44 m : un nom descriptif à moins de 120 m décrit le même lieu
+      return d <= rayonDescriptifM && DESCRIPTIF.test(w.nom);
+    });
+    if (!cible) {
+      fusionnes.push(w);
+      continue;
+    }
+    // l'alias peut être un Set (passage interne) ou un tableau (entité déjà construite)
+    if (nomComparable(cible.nom) !== nomComparable(w.nom)) {
+      if (cible.alias instanceof Set) cible.alias.add(w.nom);
+      else cible.alias = [...new Set([...(cible.alias ?? []), w.nom])];
+    }
+    if (!cible.sources.includes('wikivoyage')) cible.sources.push('wikivoyage');
+    cible.image ??= w.image ?? null;
+  }
+
+  return [...base, ...fusionnes];
+}
+
+const distanceEntre = (a, b) => {
+  const R = 6371000;
+  const rad = Math.PI / 180;
+  const dLat = (b[1] - a[1]) * rad;
+  const dLon = (b[0] - a[0]) * rad;
+  const h =
+    Math.sin(dLat / 2) ** 2 + Math.cos(a[1] * rad) * Math.cos(b[1] * rad) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+};
+
 /** Admet ou exclut un candidat, avec la raison. Fonction pure. */
 export function admission(entite, { bbox = BBOX_CAMBOGE, minSources = 1 } = {}) {
   if (!entite.coord) return { statut: 'exclu', raison: 'sans coordonnée' };
@@ -397,8 +502,16 @@ export async function construirePool({ cache, bbox = BBOX_CAMBOGE, sources = ['w
     bruts.push({ id: u.id, nom: u.nom, source: 'unesco', coord: u.coord, qid: u.id });
   }
 
-  const fusionnes = fusionner(bruts);
-  const avecStatut = fusionnes.map((e) => ({ ...e, ...admission(e, { bbox }) }));
+  const premiere = fusionner(bruts);
+  // les graphies libres de Wikivoyage rejoignent l'entité des bases la plus proche
+  const fusionnes = fusionnerWikivoyage(
+    premiere.map((e) => ({ ...e, alias: new Set(e.alias), sources: [...e.sources] })),
+  );
+  const avecStatut = fusionnes.map((e) => ({
+    ...e,
+    alias: [...(e.alias ?? [])],
+    ...admission(e, { bbox }),
+  }));
 
   return {
     bbox,

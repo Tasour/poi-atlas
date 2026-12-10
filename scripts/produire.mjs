@@ -176,6 +176,34 @@ async function mediaSrc(fichier) {
   }
 }
 
+/**
+ * Image de tête de l'article Wikipédia, quand Wikidata n'en donne pas.
+ * Beaucoup d'entités ont un article illustré sans propriété P18 — on ne s'en privait pas
+ * par choix, mais par ignorance de cette source.
+ */
+async function imageArticle(titre) {
+  if (!titre) return null;
+  const f = join(cacheApi, `pageimage-${titre.replace(/[^\w-]+/g, '_').slice(0, 60)}.json`);
+  if (existsSync(f)) {
+    const doc = JSON.parse(readFileSync(f, 'utf8'));
+    return doc.fichier ?? null;
+  }
+  try {
+    const url =
+      'https://fr.wikipedia.org/w/api.php?action=query&prop=pageimages&piprop=name&format=json&origin=*' +
+      `&titles=${encodeURIComponent(titre)}`;
+    const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(15000) });
+    if (!r.ok) return null;
+    const doc = await r.json();
+    const page = Object.values(doc.query?.pages ?? {})[0];
+    const fichier = page?.pageimage ?? null;
+    writeFileSync(f, JSON.stringify({ fichier }));
+    return fichier;
+  } catch {
+    return null;
+  }
+}
+
 // ---------------------------------------------------------------- score et seuils
 
 const titres = await titresWiki(candidats.filter((e) => e.id.startsWith('Q')).map((e) => e.id));
@@ -256,8 +284,15 @@ for (const e of RETENUS) {
   const nom = e.nom.length > 80 ? `${e.nom.slice(0, 77).trimEnd()}…` : e.nom;
 
   const tier = e.score >= seuils.A ? 'A' : e.score >= seuils.B ? 'B' : 'C';
-  const resume = await resumeFr(titres[e.id]?.frwiki);
-  const media = await mediaSrc(e.image);
+  const titreFr = titres[e.id]?.frwiki ?? null;
+  const resume = await resumeFr(titreFr);
+
+  // 1. la photo de Wikidata ; 2. à défaut, l'image de tête de l'article Wikipédia
+  let media = await mediaSrc(e.image);
+  if (!media) {
+    const fichier = await imageArticle(titreFr);
+    if (fichier) media = await mediaSrc(fichier.replace(/^Fichier:/, ''));
+  }
 
   pois.push({
     id: e.id,

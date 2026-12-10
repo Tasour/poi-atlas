@@ -31,7 +31,7 @@
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "103/103 (100 %)",
+   "valeur": "94/94 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -39,26 +39,26 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "66/103 (64 %)",
-   "ok": false,
+   "valeur": "67/94 (71 %)",
+   "ok": true,
    "detail": [
-    "sans image sur Commons : Angkor Wat",
     "sans image sur Commons : Palais Royal",
-    "sans image sur Commons : killing fields",
-    "sans image sur Commons : Pub Street",
-    "sans image sur Commons : Musée National",
+    "sans image sur Commons : Choeung Ek Skull Stupa",
     "sans image sur Commons : Snorkeling",
     "sans image sur Commons : Museum",
     "sans image sur Commons : Bamboo Train",
     "sans image sur Commons : Wat Phnom",
-    "sans image sur Commons : Fish"
+    "sans image sur Commons : Fish",
+    "sans image sur Commons : Ganesha Statue",
+    "sans image sur Commons : Phnom Chhnork",
+    "sans image sur Commons : Pagoda"
    ]
   },
   {
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "24/24 (100 %)",
+   "valeur": "20/20 (100 %)",
    "ok": true,
    "detail": []
   }
@@ -67,7 +67,7 @@
   {
    "id": "listings-hors-vivier",
    "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
-   "valeur": 117
+   "valeur": 121
   },
   {
    "id": "sans-coordonnee",
@@ -78,18 +78,18 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 1286
+   "valeur": 973
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 9,
+   "valeur": 5,
    "exemple": [
     "វិមានឯករាជ្យ",
     "หิน",
     "หิน",
-    "Voi",
-    "Xe"
+    "Xe",
+    "អង្ក្រង (ភូមិ)"
    ]
   },
   {

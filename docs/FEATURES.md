@@ -246,3 +246,12 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-230** Un corpus khmer est collecte a partir des sitelinks | Un corpus monolingue laisse des lieux entiers invisibles | `les titres khmers sont resolus par lots et mis en cache`<br>`le certificat nomme la langue du corpus` | ✓ |
 | ✓ | **FEAT-231** Une entite est identifiee par son identifiant, jamais par son nom affiche | Comparer des noms affiches donne 35 nouveautes la ou il y en a 13 | `deux graphies du meme lieu ne comptent pas double` | ✓ |
 
+## P21 — 4/4 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-240** Deux graphies du meme lieu fusionnent, deux lieux voisins non | Publier deux fois Angkor Vat sur une carte de voyage est une faute visible | `Angkor Wat et Angkor Vat se rejoignent`<br>`deux lieux voisins aux noms differents restent distincts`<br>`une graphie wikivoyage proche fusionne dans l entite des bases` | ✓ |
+| ✓ | **FEAT-241** Un nom descriptif proche du meme lieu fusionne, meme sans mot commun | killing fields et Choeung Ek a 44 m sont le meme endroit | `un nom descriptif proche du meme lieu fusionne, meme sans mot commun`<br>`un nom descriptif lointain ne fusionne pas` | — |
+| ✓ | **FEAT-242** Une etiquette OSM faible ne fait pas un lieu de voyage | Des garages et des boutiques tagues attraction polluaient 300 points | `une etiquette OSM faible ne fait pas un lieu de voyage` | ✓ |
+| ✓ | **FEAT-243** Une fiche sans photo Wikidata peut prendre l image de son article Wikipedia | Se priver d une image licenciee par ignorance de la source est un manque | `le meta compte les trous reels, sans les inventer`<br>`media sans licence rejete` | — |
+

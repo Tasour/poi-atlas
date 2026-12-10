@@ -4,6 +4,22 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P21 — Qualité de la fusion (2026-12-11)
+
+- **Doublons de graphie** : « Angkor Wat » / « Angkor Vat » se rejoignent par distance
+  d'édition (≤ 1 sur un jeton), pas par égalité de chaîne.
+- **Fusion par proximité descriptive** : « killing fields » et « Choeung Ek Skull Stupa » ne
+  partagent aucun mot mais sont à **44 m** — un nom contenant un descripteur (fields, street,
+  museum, bridge…) à moins de 120 m décrit le même lieu.
+- **Bruit OSM éliminé** : `tourism=attraction` seul n'est plus une preuve (des garages en
+  portent). Retenus : `historic`, `waterfall`, `museum|viewpoint`, `natural`, `leisure`,
+  `place_of_worship`, et `attraction` **avec** `wikidata`. **~300 points de bruit en moins.**
+- **Image de secours** : l'image de tête de l'article Wikipédia (`pageimages`) quand Wikidata
+  n'a pas de `P18`, avec la même exigence de licence.
+- Résultat : **1 020 POI** (23 A / 71 B / 926 C), **0 bruit**, images A+B **71 %**, et le
+  certificat passe à **6/6 conditions vertes**.
+- Tests : 5 nouveaux sur la fusion (variantes, descriptifs, étiquettes OSM).
+
 ### P20 — Corpus khmer (2026-12-11)
 
 - **Pas de Wikivoyage khmer** (`km.wikivoyage.org` → 404), mais `km.wikipedia.org` existe :
