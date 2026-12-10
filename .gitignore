@@ -11,6 +11,9 @@ runs/*
 !runs/.gitkeep
 fixtures/runs/
 
+# répertoires temporaires créés par les tests
+/tmp/
+
 # OS / éditeurs
 .DS_Store
 *.swp
