@@ -1,0 +1,547 @@
+{
+  "empreinte": "06d210dc9570",
+  "fichiers": [
+    {
+      "chemin": "app/basemap/cambodge-natural-earth.geojson",
+      "octets": 33950,
+      "sha256": "30d0b4c72d895713"
+    },
+    {
+      "chemin": "app/carte.html",
+      "octets": 3149,
+      "sha256": "69f34a3d976072ad"
+    },
+    {
+      "chemin": "app/css/app.css",
+      "octets": 9609,
+      "sha256": "7fa60393ff47710a"
+    },
+    {
+      "chemin": "app/css/carte.css",
+      "octets": 10921,
+      "sha256": "ca336f853b694af9"
+    },
+    {
+      "chemin": "app/hors-ligne.html",
+      "octets": 2325,
+      "sha256": "eed7a3fa2b062ab3"
+    },
+    {
+      "chemin": "app/icon-192.png",
+      "octets": 3298,
+      "sha256": "c5869b9e982d69d5"
+    },
+    {
+      "chemin": "app/icon-512.png",
+      "octets": 9708,
+      "sha256": "16599f85020b8db8"
+    },
+    {
+      "chemin": "app/icon-maskable-512.png",
+      "octets": 7705,
+      "sha256": "2ccaaface05bb60c"
+    },
+    {
+      "chemin": "app/icon.svg",
+      "octets": 540,
+      "sha256": "e1dd6a68d2e3ec12"
+    },
+    {
+      "chemin": "app/index.html",
+      "octets": 3752,
+      "sha256": "7aa0ff00f4022d36"
+    },
+    {
+      "chemin": "app/js/carte.js",
+      "octets": 20227,
+      "sha256": "b05ac717c30a9e11"
+    },
+    {
+      "chemin": "app/js/enregistrement.mjs",
+      "octets": 1170,
+      "sha256": "8c35c1754cfd6e35"
+    },
+    {
+      "chemin": "app/js/fiche.mjs",
+      "octets": 5246,
+      "sha256": "2587684b7bb43c02"
+    },
+    {
+      "chemin": "app/js/filtres.mjs",
+      "octets": 3016,
+      "sha256": "c10e68b7b396d71f"
+    },
+    {
+      "chemin": "app/js/hors-ligne-page.mjs",
+      "octets": 8714,
+      "sha256": "8e1e516cb9fe0613"
+    },
+    {
+      "chemin": "app/js/hors-ligne.mjs",
+      "octets": 3824,
+      "sha256": "16a0e340b2201dac"
+    },
+    {
+      "chemin": "app/js/menu.js",
+      "octets": 6384,
+      "sha256": "59b047bce502c2fa"
+    },
+    {
+      "chemin": "app/manifest.webmanifest",
+      "octets": 583,
+      "sha256": "5e8ed6e6b76ae8aa"
+    },
+    {
+      "chemin": "app/vendor/d3/d3.min.js",
+      "octets": 280622,
+      "sha256": "912111098ea99503"
+    },
+    {
+      "chemin": "app/vendor/d3/LICENSE.txt",
+      "octets": 731,
+      "sha256": "2a6d2d5f32ba0b75"
+    },
+    {
+      "chemin": "app/vendor/maplibre/LICENSE.txt",
+      "octets": 5984,
+      "sha256": "ee5fc05a0677eaf6"
+    },
+    {
+      "chemin": "app/vendor/maplibre/maplibre-gl-worker.mjs",
+      "octets": 524310,
+      "sha256": "ca8f8620e73ccfbb"
+    },
+    {
+      "chemin": "app/vendor/maplibre/maplibre-gl.css",
+      "octets": 71596,
+      "sha256": "a90798a195301779"
+    },
+    {
+      "chemin": "app/vendor/maplibre/maplibre-gl.mjs",
+      "octets": 1124871,
+      "sha256": "4e2ae64b895d3e78"
+    },
+    {
+      "chemin": "app/vendor/qr/LICENSE.txt",
+      "octets": 192,
+      "sha256": "a2cc0caca04e7160"
+    },
+    {
+      "chemin": "app/vendor/qr/qrcode.mjs",
+      "octets": 51907,
+      "sha256": "ea91d7118a539528"
+    },
+    {
+      "chemin": "data/cambodge/img/q1015194-320.avif",
+      "octets": 10098,
+      "sha256": "3329c634eb342a57"
+    },
+    {
+      "chemin": "data/cambodge/img/q1015194-800.avif",
+      "octets": 45856,
+      "sha256": "70b07a13ebe7fb10"
+    },
+    {
+      "chemin": "data/cambodge/img/q1066013-320.avif",
+      "octets": 9537,
+      "sha256": "6051b58437b69657"
+    },
+    {
+      "chemin": "data/cambodge/img/q1066013-800.avif",
+      "octets": 55732,
+      "sha256": "20b053ba80017711"
+    },
+    {
+      "chemin": "data/cambodge/img/q1074982-320.avif",
+      "octets": 6192,
+      "sha256": "41a04d802428d822"
+    },
+    {
+      "chemin": "data/cambodge/img/q1074982-800.avif",
+      "octets": 31600,
+      "sha256": "9984207847863011"
+    },
+    {
+      "chemin": "data/cambodge/img/q1075734-1600.avif",
+      "octets": 117448,
+      "sha256": "4000f2a174cf01e4"
+    },
+    {
+      "chemin": "data/cambodge/img/q1075734-320.avif",
+      "octets": 5980,
+      "sha256": "348acc30073760a7"
+    },
+    {
+      "chemin": "data/cambodge/img/q1075734-800.avif",
+      "octets": 30713,
+      "sha256": "d39b953729f3caae"
+    },
+    {
+      "chemin": "data/cambodge/img/q1075826-320.avif",
+      "octets": 5068,
+      "sha256": "88a66627af1d167c"
+    },
+    {
+      "chemin": "data/cambodge/img/q1075826-800.avif",
+      "octets": 30312,
+      "sha256": "328b7f0c2529d602"
+    },
+    {
+      "chemin": "data/cambodge/img/q1092258-320.avif",
+      "octets": 9142,
+      "sha256": "59ee82d7dca8f90c"
+    },
+    {
+      "chemin": "data/cambodge/img/q1092258-800.avif",
+      "octets": 46187,
+      "sha256": "642c1d3ec1393b87"
+    },
+    {
+      "chemin": "data/cambodge/img/q1092609-320.avif",
+      "octets": 10514,
+      "sha256": "abb635263592bab6"
+    },
+    {
+      "chemin": "data/cambodge/img/q15961573-320.avif",
+      "octets": 7406,
+      "sha256": "c1d5a41ee4af6884"
+    },
+    {
+      "chemin": "data/cambodge/img/q1628273-320.avif",
+      "octets": 11455,
+      "sha256": "ffdb0f751072e4ba"
+    },
+    {
+      "chemin": "data/cambodge/img/q163607-1600.avif",
+      "octets": 61072,
+      "sha256": "ee4867d0f91b8612"
+    },
+    {
+      "chemin": "data/cambodge/img/q163607-320.avif",
+      "octets": 8793,
+      "sha256": "34f373afcbfcc235"
+    },
+    {
+      "chemin": "data/cambodge/img/q163607-800.avif",
+      "octets": 45765,
+      "sha256": "69a7b8974a6ae8f6"
+    },
+    {
+      "chemin": "data/cambodge/img/q1778458-1600.avif",
+      "octets": 29245,
+      "sha256": "5331a996decc0b1c"
+    },
+    {
+      "chemin": "data/cambodge/img/q1778458-320.avif",
+      "octets": 7823,
+      "sha256": "35f95ae1f2f3f4a8"
+    },
+    {
+      "chemin": "data/cambodge/img/q1778458-800.avif",
+      "octets": 29245,
+      "sha256": "5331a996decc0b1c"
+    },
+    {
+      "chemin": "data/cambodge/img/q1818746-320.avif",
+      "octets": 11307,
+      "sha256": "e05d834ff6630a3f"
+    },
+    {
+      "chemin": "data/cambodge/img/q1818746-800.avif",
+      "octets": 49490,
+      "sha256": "9ff46e0346ddb1d9"
+    },
+    {
+      "chemin": "data/cambodge/img/q18207676-320.avif",
+      "octets": 4114,
+      "sha256": "c996e085ff451dea"
+    },
+    {
+      "chemin": "data/cambodge/img/q18207676-800.avif",
+      "octets": 22423,
+      "sha256": "5bda2998294a7c16"
+    },
+    {
+      "chemin": "data/cambodge/img/q1927205-320.avif",
+      "octets": 4713,
+      "sha256": "0653d2c0036f1a66"
+    },
+    {
+      "chemin": "data/cambodge/img/q1927205-800.avif",
+      "octets": 8538,
+      "sha256": "fabaff90d344d2d0"
+    },
+    {
+      "chemin": "data/cambodge/img/q1929750-320.avif",
+      "octets": 8096,
+      "sha256": "f14018d361268302"
+    },
+    {
+      "chemin": "data/cambodge/img/q199938-1600.avif",
+      "octets": 147752,
+      "sha256": "07922b71659c992f"
+    },
+    {
+      "chemin": "data/cambodge/img/q199938-320.avif",
+      "octets": 11757,
+      "sha256": "ea8213a929ce2964"
+    },
+    {
+      "chemin": "data/cambodge/img/q199938-800.avif",
+      "octets": 43076,
+      "sha256": "8fc99af1267efb49"
+    },
+    {
+      "chemin": "data/cambodge/img/q223665-1600.avif",
+      "octets": 150142,
+      "sha256": "e95600a4f065e36c"
+    },
+    {
+      "chemin": "data/cambodge/img/q223665-320.avif",
+      "octets": 9204,
+      "sha256": "056228041fa7aaa5"
+    },
+    {
+      "chemin": "data/cambodge/img/q223665-800.avif",
+      "octets": 55191,
+      "sha256": "5b7da6bee1bc7325"
+    },
+    {
+      "chemin": "data/cambodge/img/q28146533-320.avif",
+      "octets": 6819,
+      "sha256": "fa097719a9a97a20"
+    },
+    {
+      "chemin": "data/cambodge/img/q307181-320.avif",
+      "octets": 9131,
+      "sha256": "e231ed9d2ce1d4ee"
+    },
+    {
+      "chemin": "data/cambodge/img/q307181-800.avif",
+      "octets": 50307,
+      "sha256": "a6c985fc1975c4f8"
+    },
+    {
+      "chemin": "data/cambodge/img/q43473-1600.avif",
+      "octets": 147090,
+      "sha256": "38cd806dec0eb516"
+    },
+    {
+      "chemin": "data/cambodge/img/q43473-320.avif",
+      "octets": 8399,
+      "sha256": "0b9af606ff2ebe02"
+    },
+    {
+      "chemin": "data/cambodge/img/q43473-800.avif",
+      "octets": 46469,
+      "sha256": "48a4557af4d3466f"
+    },
+    {
+      "chemin": "data/cambodge/img/q45949-1600.avif",
+      "octets": 137686,
+      "sha256": "13748719578be5ce"
+    },
+    {
+      "chemin": "data/cambodge/img/q45949-320.avif",
+      "octets": 7523,
+      "sha256": "d962c890db794f2c"
+    },
+    {
+      "chemin": "data/cambodge/img/q45949-800.avif",
+      "octets": 46254,
+      "sha256": "f5dbf2da56c0f298"
+    },
+    {
+      "chemin": "data/cambodge/img/q4930319-320.avif",
+      "octets": 8747,
+      "sha256": "214432d93edfcb81"
+    },
+    {
+      "chemin": "data/cambodge/img/q4930319-800.avif",
+      "octets": 56154,
+      "sha256": "520d61b5c758afae"
+    },
+    {
+      "chemin": "data/cambodge/img/q5025157-320.avif",
+      "octets": 11863,
+      "sha256": "99a8fffed5e57d74"
+    },
+    {
+      "chemin": "data/cambodge/img/q578075-320.avif",
+      "octets": 9255,
+      "sha256": "e83179cdcc923c36"
+    },
+    {
+      "chemin": "data/cambodge/img/q578075-800.avif",
+      "octets": 41644,
+      "sha256": "671f0c7870a45b4d"
+    },
+    {
+      "chemin": "data/cambodge/img/q592846-1600.avif",
+      "octets": 155605,
+      "sha256": "699dafbff2162009"
+    },
+    {
+      "chemin": "data/cambodge/img/q592846-320.avif",
+      "octets": 11284,
+      "sha256": "efa60c1033fff99e"
+    },
+    {
+      "chemin": "data/cambodge/img/q592846-800.avif",
+      "octets": 48284,
+      "sha256": "9ea842df9cb169a5"
+    },
+    {
+      "chemin": "data/cambodge/img/q601605-320.avif",
+      "octets": 9889,
+      "sha256": "6daaa2061d00458f"
+    },
+    {
+      "chemin": "data/cambodge/img/q604708-320.avif",
+      "octets": 10151,
+      "sha256": "995fb6556c4b4482"
+    },
+    {
+      "chemin": "data/cambodge/img/q654024-1600.avif",
+      "octets": 154120,
+      "sha256": "c32dfb8e89ff38a9"
+    },
+    {
+      "chemin": "data/cambodge/img/q654024-320.avif",
+      "octets": 9738,
+      "sha256": "c702aa49a35d4d70"
+    },
+    {
+      "chemin": "data/cambodge/img/q654024-800.avif",
+      "octets": 55137,
+      "sha256": "185d1f14dbaac3d6"
+    },
+    {
+      "chemin": "data/cambodge/img/q788982-320.avif",
+      "octets": 5342,
+      "sha256": "3171bb651988a3db"
+    },
+    {
+      "chemin": "data/cambodge/img/q788982-800.avif",
+      "octets": 25125,
+      "sha256": "8fa9535d9021a711"
+    },
+    {
+      "chemin": "data/cambodge/img/q789081-320.avif",
+      "octets": 11999,
+      "sha256": "35f5bcd93e51a720"
+    },
+    {
+      "chemin": "data/cambodge/img/q790099-1600.avif",
+      "octets": 165321,
+      "sha256": "89439b5331731fd4"
+    },
+    {
+      "chemin": "data/cambodge/img/q790099-320.avif",
+      "octets": 10254,
+      "sha256": "e6a7b1482cbf4480"
+    },
+    {
+      "chemin": "data/cambodge/img/q790099-800.avif",
+      "octets": 43787,
+      "sha256": "859051ee3dd0b4b0"
+    },
+    {
+      "chemin": "data/cambodge/img/q790118-320.avif",
+      "octets": 8831,
+      "sha256": "3074261c6be05d45"
+    },
+    {
+      "chemin": "data/cambodge/img/q790118-800.avif",
+      "octets": 50201,
+      "sha256": "5acdde42e317e5ea"
+    },
+    {
+      "chemin": "data/cambodge/img/q807293-320.avif",
+      "octets": 4435,
+      "sha256": "877d6024a012b95f"
+    },
+    {
+      "chemin": "data/cambodge/img/q807293-800.avif",
+      "octets": 25473,
+      "sha256": "091a5e8f7d73bfb5"
+    },
+    {
+      "chemin": "data/cambodge/img/q817162-320.avif",
+      "octets": 7787,
+      "sha256": "1587691cd36bce91"
+    },
+    {
+      "chemin": "data/cambodge/img/q817162-800.avif",
+      "octets": 40551,
+      "sha256": "1f4f02243ebf5b00"
+    },
+    {
+      "chemin": "data/cambodge/img/q850268-1600.avif",
+      "octets": 60147,
+      "sha256": "ae59e49b058fc999"
+    },
+    {
+      "chemin": "data/cambodge/img/q850268-320.avif",
+      "octets": 7004,
+      "sha256": "ce802ce1a55a367e"
+    },
+    {
+      "chemin": "data/cambodge/img/q850268-800.avif",
+      "octets": 37281,
+      "sha256": "f50a49265826f4e6"
+    },
+    {
+      "chemin": "data/cambodge/img/q944217-320.avif",
+      "octets": 9142,
+      "sha256": "6a169fb97c639e7e"
+    },
+    {
+      "chemin": "data/cambodge/img/q944217-800.avif",
+      "octets": 49936,
+      "sha256": "f7c055d74df97027"
+    },
+    {
+      "chemin": "data/cambodge/img/q956515-320.avif",
+      "octets": 3462,
+      "sha256": "cf90148db6432a0c"
+    },
+    {
+      "chemin": "data/cambodge/img/q960387-320.avif",
+      "octets": 9635,
+      "sha256": "5f337667b06a273e"
+    },
+    {
+      "chemin": "data/cambodge/img/q960387-800.avif",
+      "octets": 46289,
+      "sha256": "ef00d4efb0c9ee8f"
+    },
+    {
+      "chemin": "data/cambodge/meta.json",
+      "octets": 555,
+      "sha256": "1d9ea18048563988"
+    },
+    {
+      "chemin": "data/cambodge/offline-tiles.json",
+      "octets": 29986,
+      "sha256": "2730c52f88ad8b24"
+    },
+    {
+      "chemin": "data/cambodge/poi-full.json",
+      "octets": 41973,
+      "sha256": "8ac1c257e889e3b4"
+    },
+    {
+      "chemin": "data/cambodge/poi-lite.json",
+      "octets": 7499,
+      "sha256": "6687a8d9775689e7"
+    },
+    {
+      "chemin": "data/destinations.json",
+      "octets": 351,
+      "sha256": "c69cf949688a7c0e"
+    }
+  ],
+  "total_octets": 5079235,
+  "version": "2026-12-10"
+}

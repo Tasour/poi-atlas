@@ -42,6 +42,16 @@ Vivier structuré (Wikidata + Overpass + UNESCO), collecte bornée, mentions par
 score, puis `runs/<id>/rapport.md` avec les volumes, les tiers et **les entités jamais citées**.
 Tout est mis en cache : relancer ne retélécharge rien.
 
+## Preuve
+
+```bash
+node scripts/preuve.mjs --run <id>
+```
+
+Rappel contre l'UNESCO et contre les entités les plus notables, courbe de saturation, complétude
+des fiches. Le rapport archivé est `docs/evidence/P14-rapport.md`, avec sa relecture de précision
+et ses limites.
+
 ## Production
 
 ```bash
@@ -89,7 +99,8 @@ Rien à compiler : l'application est en modules ES natifs. Les dépendances sont
 | P11 | Collecte réelle | ✓ fermée |
 | P12 | Vivier et gazetteer | ✓ fermée |
 | P13 | Score calibré et production | ✓ fermée |
-| P14–P15 | Rapport final, durcissement | P14 en cours |
+| P14 | Preuve et licences | ✓ fermée |
+| P15 | Version publiée | à faire |
 | P8–P10 | Console d'acquisition | à venir |
 | P11–P13 | Pipeline de collecte | à venir |
 | P14–P15 | Run Cambodge et durcissement | à venir |

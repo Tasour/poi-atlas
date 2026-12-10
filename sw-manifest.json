@@ -1,5 +1,5 @@
 {
-  "empreinte": "8cabff03ec39",
+  "empreinte": "06d210dc9570",
   "fichiers": [
     {
       "chemin": "app/basemap/cambodge-natural-earth.geojson",
@@ -13,8 +13,8 @@
     },
     {
       "chemin": "app/css/app.css",
-      "octets": 9480,
-      "sha256": "28b9b4ca816b0616"
+      "octets": 9609,
+      "sha256": "7fa60393ff47710a"
     },
     {
       "chemin": "app/css/carte.css",
@@ -519,29 +519,29 @@
     {
       "chemin": "data/cambodge/meta.json",
       "octets": 555,
-      "sha256": "e69769c3f06cf5b3"
+      "sha256": "1d9ea18048563988"
     },
     {
       "chemin": "data/cambodge/offline-tiles.json",
-      "octets": 30394,
-      "sha256": "4b8749b52c004eed"
+      "octets": 29986,
+      "sha256": "2730c52f88ad8b24"
     },
     {
       "chemin": "data/cambodge/poi-full.json",
-      "octets": 44652,
-      "sha256": "6231dc42cc6da8bd"
+      "octets": 41973,
+      "sha256": "8ac1c257e889e3b4"
     },
     {
       "chemin": "data/cambodge/poi-lite.json",
-      "octets": 8241,
-      "sha256": "8860b5054f3504f4"
+      "octets": 7499,
+      "sha256": "6687a8d9775689e7"
     },
     {
       "chemin": "data/destinations.json",
       "octets": 351,
-      "sha256": "4b6e0d3e404dc1ee"
+      "sha256": "c69cf949688a7c0e"
     }
   ],
-  "total_octets": 5082935,
+  "total_octets": 5079235,
   "version": "2026-12-10"
 }

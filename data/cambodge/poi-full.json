@@ -812,7 +812,7 @@
       "alias": [
         "ប្រាសាទ​មេបុណ្យ​ខាង​កើត"
       ],
-      "cat": "patrimoine",
+      "cat": "eau",
       "coord": [
         103.92,
         13.4465
@@ -847,42 +847,7 @@
       "verifie": "2026-12-10"
     },
     {
-      "cat": "patrimoine",
-      "coord": [
-        103.8003,
-        13.4342
-      ],
-      "foule": "modéré",
-      "id": "Q807293",
-      "media": {
-        "alt": "Photographie de Baray",
-        "auteur": "DARIO SEVERI",
-        "card": "img/q807293-800.avif",
-        "licence": "CC BY-SA 3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:WestBaray.jpg",
-        "thumb": "img/q807293-320.avif"
-      },
-      "nom": "Baray",
-      "resume": "Un baray, barai ou baraï (\\ba.ʁaj\\) est, dans l'empire khmer, un vaste quadrilatère de digues puissantes pouvant atteindre des dimensions considérables. Le baray occidental, le troisième et le plus élaboré des réservoirs d'Angkor, mesure ainsi 8 km de long et 2,2 km de large. Les temples disposaient aussi de plus ou moins vastes bassins rectangulaires. La fonction religieuse et symbolique de ces étendues d'eau est certaine. Ainsi, les douves d'Angkor Vat représentent l'Océan primordial tandis que le temple représente le Mont Méru, et la succession des enceintes symbolise les massifs montagneux des textes.",
-      "resume_src": {
-        "lang": "fr",
-        "licence": "CC BY-SA 4.0",
-        "url": "https://fr.wikipedia.org/wiki/Baray"
-      },
-      "score": 4.66,
-      "tier": "B",
-      "trace": {
-        "domaines": 1,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 1,
-        "pageviews_30j": 1026,
-        "sitelinks": 19
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
+      "cat": "eau",
       "coord": [
         103.8006,
         13.4342
@@ -996,7 +961,7 @@
         "Eastern Baray",
         "Thnal Baray   (Ancient Reservoir)"
       ],
-      "cat": "patrimoine",
+      "cat": "eau",
       "coord": [
         103.9219,
         13.4476
@@ -1280,7 +1245,7 @@
       "alias": [
         "Prasat Baksei Chamkrong"
       ],
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         103.8581,
         13.4252
@@ -1338,66 +1303,6 @@
         "mentions": 1,
         "pageviews_30j": 68,
         "sitelinks": 3
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        105.8509,
-        14.4322
-      ],
-      "foule": "modéré",
-      "id": "osm:node/12363546601",
-      "nom": "Temple",
-      "score": 3.01,
-      "tier": "C",
-      "trace": {
-        "domaines": 3,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 7,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.7579,
-        13.4109
-      ],
-      "foule": "modéré",
-      "id": "osm:node/1467625337",
-      "nom": "Buddha",
-      "score": 2.6,
-      "tier": "C",
-      "trace": {
-        "domaines": 3,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 4,
-        "sitelinks": 0
-      },
-      "verifie": "2026-12-10"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        105.792,
-        14.1564
-      ],
-      "foule": "modéré",
-      "id": "osm:node/3693213502",
-      "nom": "Buddha",
-      "score": 2.6,
-      "tier": "C",
-      "trace": {
-        "domaines": 3,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 4,
-        "sitelinks": 0
       },
       "verifie": "2026-12-10"
     }

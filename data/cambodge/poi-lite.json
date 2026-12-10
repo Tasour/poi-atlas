@@ -232,7 +232,7 @@
       "tier": "B"
     },
     {
-      "cat": "patrimoine",
+      "cat": "eau",
       "coord": [
         103.92,
         13.4465
@@ -243,18 +243,7 @@
       "tier": "B"
     },
     {
-      "cat": "patrimoine",
-      "coord": [
-        103.8003,
-        13.4342
-      ],
-      "id": "Q807293",
-      "nom": "Baray",
-      "thumb": "img/q807293-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
+      "cat": "eau",
       "coord": [
         103.8006,
         13.4342
@@ -287,7 +276,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "eau",
       "coord": [
         103.9219,
         13.4476
@@ -383,7 +372,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         103.8581,
         13.4252
@@ -402,36 +391,6 @@
       "id": "Q28146533",
       "nom": "Banteay Srey Butterfly Centre",
       "thumb": "img/q28146533-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        105.8509,
-        14.4322
-      ],
-      "id": "osm:node/12363546601",
-      "nom": "Temple",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.7579,
-        13.4109
-      ],
-      "id": "osm:node/1467625337",
-      "nom": "Buddha",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        105.792,
-        14.1564
-      ],
-      "id": "osm:node/3693213502",
-      "nom": "Buddha",
       "tier": "C"
     }
   ],

@@ -4,6 +4,23 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P14 — Preuve et licences (2026-12-10)
+
+- `scripts/preuve.mjs` : recalcule depuis le journal et le pool — volumes, **rappel UNESCO**
+  (2/3 en A, 3/3 en A+B), **couverture des 20 entités les plus notables** (20/20 présentes,
+  15/20 en A+B), **courbe de saturation** (55 entités uniques sur 40 pages, +7,8 % sur le
+  dernier tiers : la courbe ne s'aplatit pas, et le rapport le dit), complétude des fiches.
+- `docs/evidence/P14-rapport.md` : le rapport archivé, avec sa **relecture de précision** —
+  32/36 strict, 4 « limite » (barays, Roluos), 0 faux.
+- `LICENSES.md` : Wikidata CC0, OSM ODbL, Wikipédia et Wikivoyage CC BY-SA 4.0, Natural Earth
+  domaine public, MapLibre BSD-3, D3 ISC. Une image sans licence ou sans source est écartée.
+- **La relecture a corrigé quatre défauts avant publication** : `Temple`, `Buddha` ×2 et `Baray`
+  publiés comme destinations (filtre de noms génériques), `Baksei Chamkrong` classé « ville »
+  à cause de `krong` dans « Chamkrong », les accents cassant les bornes de mot (`Tonlé Sap`
+  restait « patrimoine »), et la règle « ville » morte qui ne reconnaissait pas « Sihanoukville ».
+- `tools/categories.mjs` extrait du script pour être testable ; 4 tests unitaires.
+- Master ramené de 40 à 36 POI après filtrage, données et baselines régénérées.
+
 ### P13 — Score calibré et production (2026-12-10)
 
 - `tools/pageviews.mjs` : vues Wikimedia mensuelles par article (fr + en), mises en cache, et

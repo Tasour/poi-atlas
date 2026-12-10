@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -879,6 +879,38 @@ features:
       - tests/e2e/console-vues.test.mjs::les trois vues ne presentent aucune violation d accessibilite serieuse
     preuve: null
     garde: "Les tableaux et les zones defilantes sont les premiers oublies"
+
+  # ---- P14 · preuve --------------------------------------------------------
+  - id: FEAT-180
+    phase: P14
+    titre: "Un nom generique ou un doublon exact n est jamais publie"
+    statut: done
+    tests:
+      - tests/unit/production.test.mjs::un nom generique est ecarte, un nom precis est garde
+      - tests/unit/production.test.mjs::la categorie s ancre sur des mots entiers
+      - tests/unit/production.test.mjs::les reservoirs et etendues d eau sont classees en eau
+    preuve: docs/evidence/P14-rapport.md
+    garde: "Publier « Buddha » comme destination, c est publier une etiquette"
+
+  - id: FEAT-181
+    phase: P14
+    titre: "La preuve est recalculee depuis les donnees, jamais recopiee"
+    statut: done
+    tests:
+      - tests/contract/preuve.test.mjs::le rapport de preuve porte ses mesures et ses limites
+      - tests/contract/preuve.test.mjs::le rappel UNESCO est calcule, pas affirme
+    preuve: docs/evidence/P14-rapport.md
+    garde: "Une preuve recopiee a la main ne survit pas a la campagne suivante"
+
+  - id: FEAT-182
+    phase: P14
+    titre: "Chaque image publiee porte auteur, licence et source"
+    statut: done
+    tests:
+      - tests/contract/generated.test.mjs::le meta compte les trous reels, sans les inventer
+      - tests/contract/master.test.mjs::media sans licence rejete
+    preuve: LICENSES.md
+    garde: "Une image sans licence dans un depot public est un manquement"
 
   # ---- P13 · production ----------------------------------------------------
   - id: FEAT-170

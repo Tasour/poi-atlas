@@ -192,3 +192,11 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-172** Le master produit ne contient que des donnees sourcees | Une image sans licence publiee est un manquement, pas un detail | `le meta compte les trous reels, sans les inventer`<br>`score hors bornes rejete` | ✓ |
 | ✓ | **FEAT-173** Les attendus des tests viennent des donnees publiees, pas d une fixture | Un test qui fige 15 POI casse a la premiere campagne reelle | `la tuile porte les trois tiers en chiffres, pas seulement en couleur`<br>`la carte affiche les lieux et la liste`<br>`le filtre de tier reduit la source et met a jour le hash`<br>`une fiche sans image montre un aplat typographique` | — |
 
+## P14 — 3/3 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-180** Un nom generique ou un doublon exact n est jamais publie | Publier « Buddha » comme destination, c est publier une etiquette | `un nom generique est ecarte, un nom precis est garde`<br>`la categorie s ancre sur des mots entiers`<br>`les reservoirs et etendues d eau sont classees en eau` | ✓ |
+| ✓ | **FEAT-181** La preuve est recalculee depuis les donnees, jamais recopiee | Une preuve recopiee a la main ne survit pas a la campagne suivante | `le rapport de preuve porte ses mesures et ses limites`<br>`le rappel UNESCO est calcule, pas affirme` | ✓ |
+| ✓ | **FEAT-182** Chaque image publiee porte auteur, licence et source | Une image sans licence dans un depot public est un manquement | `le meta compte les trous reels, sans les inventer`<br>`media sans licence rejete` | ✓ |
+

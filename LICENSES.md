@@ -1,55 +1,59 @@
-# Licences
+# Licences et attributions
 
-## Code
-
-MIT — voir [`LICENSE`](LICENSE).
+Le dépôt est public : tout ce qui est publié doit pouvoir l'être. Ce fichier recense les
+sources, leur licence, et comment l'attribution est rendue visible.
 
 ## Données
 
-| Source | Licence | Obligation |
+| Source | Usage | Licence | Attribution dans le produit |
+|---|---|---|---|
+| **Wikidata** | identifiants, coordonnées, libellés, alias, sitelinks | CC0 1.0 (domaine public) | aucune obligation ; le QID est affiché dans les détails techniques |
+| **OpenStreetMap** (via Overpass) | attractions, sites historiques, cascades, musées | **ODbL 1.0** | « © OpenStreetMap contributors » dans le pied de carte et `LICENSES.md` |
+| **Wikipédia** (fr) | résumés d'article (extrait d'introduction) | **CC BY-SA 4.0** | sous chaque résumé : lien vers l'article + licence |
+| **Wikivoyage** (fr, en) | pages servant de corpus de collecte | **CC BY-SA 4.0** | cité dans `docs/PIPELINE.md` et le rapport de campagne |
+| **UNESCO** | trois sites inscrits, année d'inscription | usage informatif | lien `whc.unesco.org` dans la fiche |
+
+## Images
+
+Les photos viennent de **Wikimedia Commons**, via `Special:FilePath`. Chaque image publiée
+porte, dans la donnée et dans la fiche :
+
+- le nom du fichier Commons (`commons_fichier`) ;
+- l'**auteur** (`auteur`) ;
+- la **licence** (`licence`, ex. CC BY-SA 4.0) ;
+- l'**URL de la page source** (`source`).
+
+Une image sans licence ou sans page source est **écartée** : le build ne la publie pas, et le
+contrôle de schéma refuse un `media_src` incomplet. Aucune image n'est publiée sans attribution.
+
+## Fonds de carte
+
+| Élément | Source | Licence |
 |---|---|---|
-| Wikidata | CC0 | aucune attribution obligatoire (on l'affiche quand même) |
-| Wikipédia (extraits) | CC BY-SA 4.0 | attribution + lien vers l'article + mention de la licence |
-| OpenStreetMap | ODbL 1.0 | « © OpenStreetMap contributors » + lien |
-| UNESCU / listes publiques | données factuelles | aucune |
+| fond schématique embarqué (`app/basemap/cambodge-natural-earth.geojson`) | Natural Earth 1:50m | **domaine public** |
+| fond détaillé en ligne | OpenFreeMap (styles liberty et dérivés) | données © OpenStreetMap (ODbL) ; styles sous licence du projet |
 
-Les extraits Wikipédia sont **verbatim** : ils sont donc soumis à CC BY-SA 4.0. La fiche affiche
-`sources : Wikipédia (CC BY-SA 4.0)` avec un lien vers l'article d'origine. Pas de reformulation,
-donc pas de « partage à l'identique » ambigu à gérer.
+Le fond schématique est la seule dépendance graphique embarquée : il permet à la carte de
+fonctionner sans réseau, sans redistribuer de tuiles.
 
-## Médias
+## Bibliothèques
 
-Chaque photographie porte sa propre licence (souvent CC BY-SA 4.0 ou CC0 sur Commons).
-L'attribution est **stockée dans la donnée**, pas seulement sur la page :
+| Bibliothèque | Version | Licence | Où |
+|---|---|---|---|
+| MapLibre GL JS | 6.x | BSD-3-Clause | `app/vendor/maplibre/` |
+| D3 | 7.x | ISC | `app/vendor/d3/` (console locale uniquement) |
+| qrcode (module) | voir `app/vendor/qr/` | MIT | `app/vendor/qr/` |
 
-```jsonc
-"media_src": {
-  "commons_fichier": "Angkor Wat in 2019.jpg",
-  "auteur": "…",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:…"
-}
-```
+Chaque dossier vendorisé contient son fichier `LICENSE`.
 
-Le build refuse de produire une image dont l'un des quatre champs manque. Un gate
-(`licences`) vérifie qu'aucun fichier de `data/*/img/` n'est orphelin d'attribution.
+## Ce que le dépôt ne contient pas
 
-L'interface affiche l'auteur et la licence sous chaque image, avec le lien vers la page Commons.
-Ce n'est pas de la politesse : c'est la condition d'usage.
+- Aucune tuile de carte : ni raster, ni vectorielle. Elles sont téléchargées à la demande, ou
+  par l'utilisateur pour son usage hors ligne.
+- Aucun texte d'article Wikipédia au-delà de l'extrait d'introduction, et toujours attribué.
+- Aucune image dont la licence n'a pas été lue.
 
-## Fond de carte
+## Signaler un problème
 
-- Tuiles et styles : [OpenFreeMap](https://openfreemap.org/) (MIT pour le logiciel).
-- Données : © OpenStreetMap contributors, ODbL.
-- Schéma de tuiles : © [OpenMapTiles](https://openmaptiles.org/).
-- L'attribution est affichée en permanence sur la carte et **ne peut pas être masquée**.
-
-## Fond schématique local
-
-`app/basemap/*.geojson` est dérivé de [Natural Earth](https://www.naturalearthdata.com/) (domaine public).
-
-## Outils
-
-`maplibre-gl` (BSD-3-Clause), `d3` (ISC), `ajv` (MIT), `js-yaml` (MIT), `sharp` (Apache-2.0),
-`playwright` (Apache-2.0). Tous vendorisés ou en dépendance de développement, jamais chargés
-depuis un CDN.
+Une attribution manquante ou erronée est un défaut bloquant. Ouvrir une issue sur
+`github.com/Tasour/poi-atlas` : elle sera traitée comme un bug, pas comme une remarque.

@@ -17,6 +17,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { scorePopularite, foule, vuesEntite } from '../tools/pageviews.mjs';
+import { categorie, nomExploitable } from '../tools/categories.mjs';
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
 const arg = (nom, defaut) => {
@@ -124,18 +125,7 @@ console.log(calibration.split('\n').slice(0, 4).join('\n'));
 
 // 4. master.json pour les N premiers
 const RETENUS = avecVues.slice(0, top);
-const CATS = [
-  [/musée|museum/i, 'musee'],
-  [/plage|beach/i, 'plage'],
-  [/cascade|waterfall|parc national|réserve/i, 'nature'],
-  [/lac|fleuve|rivière|tonlé/i, 'eau'],
-  [/ville|city|krong/i, 'ville'],
-  [/marché|market/i, 'marche'],
-  [/tuol|sleng|choeung|mémorial/i, 'memoire'],
-  [/temple|prasat|vat|wat|pagode/i, 'temple'],
-  [/archéologique|angkor|ruine/i, 'site_archeo'],
-];
-const categorie = (nom) => CATS.find(([r]) => r.test(nom))?.[1] ?? 'patrimoine';
+
 
 
 /** Coupe sur une fin de phrase si possible, sans jamais dépasser la limite du schéma. */
@@ -226,7 +216,16 @@ async function titresWiki(ids) {
 
 
 const pois = [];
+const vus = new Set();
+let ecartes = 0;
 for (const e of RETENUS) {
+  // un nom générique ou un doublon exact n'est pas un lieu : on l'écarte en le comptant
+  const cle = e.nom.trim().toLowerCase();
+  if (!nomExploitable(e.nom) || vus.has(cle)) {
+    ecartes++;
+    continue;
+  }
+  vus.add(cle);
   const tier = e.score >= seuils.A ? 'A' : e.score >= seuils.B ? 'B' : 'C';
   const resume = await resumeFr(titres[e.id]?.frwiki);
   const media = await mediaSrc(e.image);
@@ -276,4 +275,5 @@ console.log(r.stdout.trim() || r.stderr.trim());
 if (r.status !== 0) process.exit(1);
 
 console.log(`master : ${pois.length} POI (${pois.filter((p) => p.tier === 'A').length} A, ${pois.filter((p) => p.tier === 'B').length} B, ${pois.filter((p) => p.tier === 'C').length} C)`);
+if (ecartes) console.log(`écartés pour nom inexploitable ou doublon : ${ecartes}`);
 console.log(`avec image : ${pois.filter((p) => p.media_src).length} · avec résumé : ${pois.filter((p) => p.resume).length}`);

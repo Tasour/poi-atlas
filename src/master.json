@@ -783,7 +783,7 @@
    "alias": [
     "ប្រាសាទ​មេបុណ្យ​ខាង​កើត"
    ],
-   "cat": "patrimoine",
+   "cat": "eau",
    "tier": "B",
    "score": 4.69,
    "coord": [
@@ -814,42 +814,9 @@
    "verifie": "2026-12-10"
   },
   {
-   "id": "Q807293",
-   "nom": "Baray",
-   "cat": "patrimoine",
-   "tier": "B",
-   "score": 4.66,
-   "coord": [
-    103.8003,
-    13.4342
-   ],
-   "media_src": {
-    "commons_fichier": "WestBaray.jpg",
-    "auteur": "DARIO SEVERI",
-    "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:WestBaray.jpg"
-   },
-   "resume": "Un baray, barai ou baraï (\\ba.ʁaj\\) est, dans l'empire khmer, un vaste quadrilatère de digues puissantes pouvant atteindre des dimensions considérables. Le baray occidental, le troisième et le plus élaboré des réservoirs d'Angkor, mesure ainsi 8 km de long et 2,2 km de large. Les temples disposaient aussi de plus ou moins vastes bassins rectangulaires. La fonction religieuse et symbolique de ces étendues d'eau est certaine. Ainsi, les douves d'Angkor Vat représentent l'Océan primordial tandis que le temple représente le Mont Méru, et la succession des enceintes symbolise les massifs montagneux des textes.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Baray",
-    "licence": "CC BY-SA 4.0"
-   },
-   "foule": "modéré",
-   "trace": {
-    "mentions": 1,
-    "domaines": 1,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 19,
-    "pageviews_30j": 1026
-   },
-   "verifie": "2026-12-10"
-  },
-  {
    "id": "Q1074982",
    "nom": "Baray occidental",
-   "cat": "patrimoine",
+   "cat": "eau",
    "tier": "B",
    "score": 4.64,
    "coord": [
@@ -959,7 +926,7 @@
     "Eastern Baray",
     "Thnal Baray   (Ancient Reservoir)"
    ],
-   "cat": "patrimoine",
+   "cat": "eau",
    "tier": "C",
    "score": 4.26,
    "coord": [
@@ -1237,7 +1204,7 @@
    "alias": [
     "Prasat Baksei Chamkrong"
    ],
-   "cat": "ville",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 3.29,
    "coord": [
@@ -1291,66 +1258,6 @@
     "langues": 1,
     "sitelinks": 3,
     "pageviews_30j": 68
-   },
-   "verifie": "2026-12-10"
-  },
-  {
-   "id": "osm:node/12363546601",
-   "nom": "Temple",
-   "cat": "temple",
-   "tier": "C",
-   "score": 3.01,
-   "coord": [
-    105.8509,
-    14.4322
-   ],
-   "foule": "modéré",
-   "trace": {
-    "mentions": 7,
-    "domaines": 3,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-10"
-  },
-  {
-   "id": "osm:node/1467625337",
-   "nom": "Buddha",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 2.6,
-   "coord": [
-    104.7579,
-    13.4109
-   ],
-   "foule": "modéré",
-   "trace": {
-    "mentions": 4,
-    "domaines": 3,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-10"
-  },
-  {
-   "id": "osm:node/3693213502",
-   "nom": "Buddha",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 2.6,
-   "coord": [
-    105.792,
-    14.1564
-   ],
-   "foule": "modéré",
-   "trace": {
-    "mentions": 4,
-    "domaines": 3,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
    },
    "verifie": "2026-12-10"
   }
