@@ -1,5 +1,5 @@
 {
-  "empreinte": "4d6b581aa1a1",
+  "empreinte": "d51e4385fe09",
   "fichiers": [
     {
       "chemin": "app/basemap/cambodge-natural-earth.geojson",
@@ -537,6 +537,11 @@
       "sha256": "d14dd243f6761503"
     },
     {
+      "chemin": "data/cambodge/img/q2399488-800.avif",
+      "octets": 46907,
+      "sha256": "73851c46c35d0a33"
+    },
+    {
       "chemin": "data/cambodge/img/q24745-320.avif",
       "octets": 10296,
       "sha256": "cfb0bd4c7f9c8446"
@@ -860,6 +865,11 @@
       "chemin": "data/cambodge/img/q599465-320.avif",
       "octets": 11570,
       "sha256": "46ec32f74c2de70a"
+    },
+    {
+      "chemin": "data/cambodge/img/q601605-1600.avif",
+      "octets": 138164,
+      "sha256": "65fcf29032b56ca6"
     },
     {
       "chemin": "data/cambodge/img/q601605-320.avif",
@@ -1228,35 +1238,35 @@
     },
     {
       "chemin": "data/cambodge/meta.json",
-      "octets": 657,
-      "sha256": "2f3048940c236fca"
+      "octets": 663,
+      "sha256": "afb45361c67fea37"
     },
     {
       "chemin": "data/cambodge/offline-tiles.json",
-      "octets": 68811,
-      "sha256": "0b0208ce699b6627"
+      "octets": 84136,
+      "sha256": "14ae368695e32ce5"
     },
     {
       "chemin": "data/cambodge/poi-full.json",
-      "octets": 397908,
-      "sha256": "dcd71e570a2ff334"
+      "octets": 631016,
+      "sha256": "5881dfe020b2a20f"
     },
     {
       "chemin": "data/cambodge/poi-lite.json",
-      "octets": 153996,
-      "sha256": "27d1f41c9bcd3e53"
+      "octets": 260513,
+      "sha256": "57ab22727f215cc7"
     },
     {
       "chemin": "data/certificat.json",
-      "octets": 2308,
-      "sha256": "a2d35f23aaa42050"
+      "octets": 2288,
+      "sha256": "e5925fef486bb0c7"
     },
     {
       "chemin": "data/destinations.json",
-      "octets": 354,
-      "sha256": "1050231f94bf022c"
+      "octets": 356,
+      "sha256": "98ae5e23dfb78125"
     }
   ],
-  "total_octets": 11050225,
+  "total_octets": 11590234,
   "version": "2026-12-10"
 }

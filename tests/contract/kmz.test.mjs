@@ -94,7 +94,9 @@ test('chaque marqueur a une description exploitable', () => {
 
 test('le kmz reste leger, proportionnellement au nombre de lieux', () => {
   const taille = statSync(KMZ).size;
-  const n = Number(process.env.POI_ATLAS_NB_POI ?? 780);
+  // on lit le nombre réel plutôt que de le fixer : il change à chaque campagne
+  const lite = JSON.parse(readFileSync(join(RACINE, 'data', 'cambodge', 'poi-lite.json'), 'utf8'));
+  const n = lite.pois.length;
   assert.ok(taille / n <= 800, `${Math.round(taille / n)} o/POI`);
   assert.ok(taille < 2 * 1024 * 1024, `${taille} octets`);
 });

@@ -9,7 +9,7 @@ pratique (durée, tarif, horaires, accès).
 
 > **En ligne : <https://tasour.github.io/poi-atlas/>**
 >
-> **Cambodge, 780 lieux** — 19 immanquables · 55 à voir · 706 si sur place ·
+> **Cambodge, 1 321 lieux** — 22 immanquables · 77 à voir · 1 222 si sur place ·
 > 100 % géolocalisés · certificat de complétude 4/4 conditions bloquantes vertes
 
 - **Hors ligne total** : PWA installable, contenu précaché, fond de carte schématique embarqué

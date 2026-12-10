@@ -102,6 +102,20 @@ test('les angles morts sont comptes, jamais tus', () => {
   assert.equal(horsCarte.valeur, 2);
 });
 
+test('une entite wikivoyage n entre pas dans la reference', () => {
+  // sinon le dénominateur grossit avec nos propres ajouts et le certificat se félicite
+  const cert = calculerCertificat({
+    master: master([POI('Angkor Vat')]),
+    pool: pool([
+      { id: 'Q1', nom: 'Angkor Vat', statut: 'admis', coord: [104, 12], sources: ['wikidata'], sitelinks: 140 },
+      { id: 'osm:node/9', nom: 'Angkor Vat', statut: 'admis', coord: [104, 12], sources: ['wikivoyage'] },
+    ]),
+    listings: [{ nom: 'Angkor Vat' }],
+  });
+  const l = cert.lignes.find((x) => x.id === 'wikivoyage');
+  assert.equal(l.valeur.startsWith('1/1'), true, l.valeur);
+});
+
 test('les listings Wikivoyage non couverts sont listes', () => {
   const cert = calculerCertificat({
     master: master([POI('Angkor Vat')]),

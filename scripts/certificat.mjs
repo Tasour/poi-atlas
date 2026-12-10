@@ -117,10 +117,14 @@ export function calculerCertificat({ master, pool, listings = [], saturation = n
     detail: ab.filter((p) => !p.media_src).slice(0, 10).map((p) => `sans image sur Commons : ${p.nom}`),
   });
 
+  // Référence : ce que les BASES savent (Wikidata, OSM, UNESCO), jamais les entités
+  // Wikivoyage qu'on vient d'ajouter au vivier — sinon on se note sur sa propre entrée.
+  const admisBases = admis.filter((e) => !(e.sources ?? []).includes('wikivoyage'));
+
   // Les listings Wikivoyage incluent des restaurants et des galeries qui n'ont pas leur
-  // place dans un atlas de POI : on mesure la couverture de ceux qui **existent dans le
-  // vivier**, et on compte les autres comme angle mort des sources.
-  const listingsDansVivier = listings.filter((l) => admis.some((e) => memeLieu(e.nom, l.nom)));
+  // place dans un atlas de POI : on mesure la couverture de ceux que les bases connaissent,
+  // et on compte les autres comme angle mort des sources.
+  const listingsDansVivier = listings.filter((l) => admisBases.some((e) => memeLieu(e.nom, l.nom)));
   const listingsCouverts = listingsDansVivier.filter((l) => pois.some((p) => memeLieu(p.nom, l.nom)));
   const tauxListings = listingsDansVivier.length ? listingsCouverts.length / listingsDansVivier.length : 1;
   lignes.push({

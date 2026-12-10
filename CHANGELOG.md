@@ -4,6 +4,24 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P19 — Les lieux que les bases ignorent (2026-12-11)
+
+- `depuisWikivoyageLieux()` : les listings `{{voir}}`/`{{faire}}` deviennent des candidats.
+  Filtrage des commerces (restaurant, hôtel, boutique, agence), nettoyage des titres de section
+  (« Le Bayon : »), coordonnées du wiki conservées, sinon **géocodage Nominatim tracé**.
+  Résultat : **78 candidats**, 30 avec coordonnées du wiki, 48 géocodés.
+- `tools/geocoder.mjs` : une requête par seconde, cache y compris pour les réponses vides,
+  User-Agent identifiable. Testé contre un faux Nominatim local.
+- **Publication portée à 1 321 POI** (22 A / 77 B / 1 222 C), 1 321 sur la carte, 3 546 tuiles,
+  KMZ 720 Ko. `--all` publie désormais tout le vivier admis.
+- **Le certificat ne se note plus sur ses propres entrées** : la référence est limitée aux
+  entités des bases (Wikidata, OSM, UNESCO). Avant correctif : « 72/87 (83 %) » — circulaire.
+  Après : « 24/24 (100 %) ».
+- Correctif : un nom Wikidata de plus de 80 caractères faisait échouer le schéma ; il est
+  tronqué, pas rejeté — perdre un lieu pour un titre trop long serait absurde.
+- Tests : 9 nouveaux (filtrage des commerces, coordonnées wiki vs géocodage, politesse du
+  géocodeur, cache des réponses vides, référence non circulaire).
+
 ### P18 — Saturation, publication intégrale, certificat (2026-12-11)
 
 - **Saturation mesurée** : le crawl s'arrête quand les nouveaux candidats *notables* (≥ 5

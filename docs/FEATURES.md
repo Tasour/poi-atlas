@@ -231,3 +231,11 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-213** Les listings Wikivoyage servent de reference de rappel, pas de liste a recopier | Recopier des restaurants dans un atlas de lieux, c est perdre le lecteur | `les listings Wikivoyage non couverts sont listes`<br>`un modele voir est decoupe en parametres nommes`<br>`un lien wiki devient du texte lisible`<br>`les listings sans nom sont ignores` | — |
 | ✓ | **FEAT-214** Une publication complete produit tout le vivier admis, avec des fiches honnetes | Une fiche sans photo n est pas une fiche cassee : c est une fiche honnete | `le meta compte les trous reels, sans les inventer`<br>`un nom generique est ecarte, un nom precis est garde` | ✓ |
 
+## P19 — 3/3 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-220** Les listings Wikivoyage deviennent des candidats, sans les commerces | Un atlas de lieux qui recopie des restaurants perd son lecteur | `un restaurant ou une boutique n est pas un lieu`<br>`un lieu avec coordonnees wiki est admis tel quel`<br>`un lieu sans coordonnee est geocode, et sa trace le dit` | ✓ |
+| ✓ | **FEAT-221** Le geocodage respecte une requete par seconde et laisse une trace | Nominatim est benevole : le marteler fait bannir le projet | `deux appels ne partent pas dans la meme seconde`<br>`une reponse vide est mise en cache pour ne pas re-demander` | — |
+| ✓ | **FEAT-222** Le certificat ne se note pas sur ses propres entrees | Un denominateur qui grossit avec nos propres ajouts rend le certificat complaisant | `les listings Wikivoyage non couverts sont listes`<br>`une entite wikivoyage n entre pas dans la reference` | ✓ |
+

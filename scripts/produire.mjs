@@ -80,7 +80,7 @@ const preliminaire = admis
 
 // Les vues coûtent une requête par entité et par projet : on ne les demande que pour les
 // entités réellement citées. Au-delà, le score reste porté par les sitelinks.
-const candidats = preliminaire.slice(0, Math.max(Number.isFinite(top) ? top : 800, 60));
+const candidats = preliminaire.slice(0, Math.max(Number.isFinite(top) ? top : 2000, 60));
 
 // ---------------------------------------------------------------- API Wikimedia
 
@@ -209,6 +209,10 @@ function calibrer(liste) {
 const seuils = calibrer(avecVues);
 
 const table = avecVues.slice(0, 25).map((e, i) => {
+  // le schéma borne le nom à 80 caractères : un titre Wikidata interminable est tronqué,
+  // pas rejeté — perdre un lieu pour un nom trop long serait absurde
+  const nom = e.nom.length > 80 ? `${e.nom.slice(0, 77).trimEnd()}…` : e.nom;
+
   const tier = e.score >= seuils.A ? 'A' : e.score >= seuils.B ? 'B' : 'C';
   return `| ${i + 1} | ${e.nom} | ${e.score} | ${e.mentions} | ${e.domaines} | ${e.pageviews} | ${e.sitelinks} | ${tier} |`;
 });
@@ -247,13 +251,17 @@ for (const e of RETENUS) {
   }
   vus.add(cle);
 
+  // le schéma borne le nom à 80 caractères : un titre Wikidata interminable est tronqué,
+  // pas rejeté — perdre un lieu pour un nom trop long serait absurde
+  const nom = e.nom.length > 80 ? `${e.nom.slice(0, 77).trimEnd()}…` : e.nom;
+
   const tier = e.score >= seuils.A ? 'A' : e.score >= seuils.B ? 'B' : 'C';
   const resume = await resumeFr(titres[e.id]?.frwiki);
   const media = await mediaSrc(e.image);
 
   pois.push({
     id: e.id,
-    nom: e.nom,
+    nom,
     ...(e.alias?.length ? { alias: e.alias.slice(0, 4) } : {}),
     cat: categorie(e.nom),
     tier,

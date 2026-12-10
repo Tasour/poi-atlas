@@ -9,6 +9,7 @@
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { createHash } from 'node:crypto';
 
 export const BBOX_CAMBOGE = [102.3, 10.4, 107.6, 14.7];
 
@@ -280,6 +281,54 @@ export function admission(entite, { bbox = BBOX_CAMBOGE, minSources = 1 } = {}) 
   return { statut: 'admis', raison: null };
 }
 
+/**
+ * Listings Wikivoyage « Voir » et « Faire » : ce sont les lieux qu'un voyageur regrette de
+ * ne pas avoir vus, et les bases ne les connaissent pas toujours (galeries, ateliers,
+ * marchés locaux). On les admet avec une coordonnée quand le wiki en donne une, sinon par
+ * géocodage — et on écarte ceux qui ne sont pas des lieux.
+ */
+const PAS_UN_LIEU = /\b(restaurant|h[oô]tel|guesthouse|bar|pub|boutique|magasin|shopping|spa|massage|agence|location de|dormir|manger|boire|achat)\b/i;
+
+export async function depuisWikivoyageLieux({ cache, nomPays = 'Cambodge', geocoder = null } = {}) {
+  const { listingsLieu } = await import('./wikivoyage.mjs');
+  const { listings: trouves } = await listingsLieu({
+    slug: 'cambodge',
+    cache: cache ? join(cache, '..', 'wikivoyage') : null,
+  });
+
+  const candidats = [];
+  for (const l of trouves) {
+    // un restaurant ou une boutique n'est pas un point d'intérêt de voyage
+    if (PAS_UN_LIEU.test(`${l.nom} ${l.description ?? ''}`)) continue;
+
+    let coord = l.lat && l.lon ? [l.lon, l.lat] : null;
+    let origine = 'wikivoyage';
+
+    if (!coord && geocoder) {
+      const r = await geocoder(l.nom, { pays: nomPays, cache });
+      if (r) {
+        coord = r.coord;
+        origine = 'nominatim';
+      }
+    }
+    if (!coord) continue;
+
+    // les titres de section laissent des deux-points traînants : « Le Bayon : »
+    const nom = String(l.nom).replace(/\s*[:·–—-]+\s*$/, '').trim();
+
+    candidats.push({
+      id: `osm:node/${Math.abs(parseInt(createHash('sha1').update(nom).digest('hex').slice(0, 8), 16))}`,
+      nom,
+      source: 'wikivoyage',
+      coord,
+      description: l.description ?? null,
+      // on garde la trace de l'origine pour ne pas faire passer un géocodage pour un relevé
+      geocodage: origine === 'nominatim' ? 'nominatim' : null,
+    });
+  }
+  return candidats;
+}
+
 /** Construit le vivier complet et l'écrit. I/O : à appeler depuis un script. */
 export async function construirePool({ cache, bbox = BBOX_CAMBOGE, sources = ['wikidata', 'overpass'] } = {}) {
   const bruts = [];
@@ -287,7 +336,8 @@ export async function construirePool({ cache, bbox = BBOX_CAMBOGE, sources = ['w
   const chargeurs = {
     wikidata: () => depuisWikidata({ cache, bbox }),
     overpass: () => depuisOverpass({ cache, bbox }),
-    wikivoyage: () => depuisWikivoyage({ cache }),
+    wikivoyage: () =>
+      depuisWikivoyageLieux({ cache, geocoder: (nom, o) => import('./geocoder.mjs').then((g) => g.geocoder(nom, o)) }),
   };
 
   for (const nom of sources) {

@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -879,6 +879,38 @@ features:
       - tests/e2e/console-vues.test.mjs::les trois vues ne presentent aucune violation d accessibilite serieuse
     preuve: null
     garde: "Les tableaux et les zones defilantes sont les premiers oublies"
+
+  # ---- P19 · lieux hors vivier ---------------------------------------------
+  - id: FEAT-220
+    phase: P19
+    titre: "Les listings Wikivoyage deviennent des candidats, sans les commerces"
+    statut: done
+    tests:
+      - tests/unit/pool-wikivoyage.test.mjs::un restaurant ou une boutique n est pas un lieu
+      - tests/unit/pool-wikivoyage.test.mjs::un lieu avec coordonnees wiki est admis tel quel
+      - tests/unit/pool-wikivoyage.test.mjs::un lieu sans coordonnee est geocode, et sa trace le dit
+    preuve: docs/evidence/P19-lieux-hors-vivier.md
+    garde: "Un atlas de lieux qui recopie des restaurants perd son lecteur"
+
+  - id: FEAT-221
+    phase: P19
+    titre: "Le geocodage respecte une requete par seconde et laisse une trace"
+    statut: done
+    tests:
+      - tests/unit/geocoder.test.mjs::deux appels ne partent pas dans la meme seconde
+      - tests/unit/geocoder.test.mjs::une reponse vide est mise en cache pour ne pas re-demander
+    preuve: null
+    garde: "Nominatim est benevole : le marteler fait bannir le projet"
+
+  - id: FEAT-222
+    phase: P19
+    titre: "Le certificat ne se note pas sur ses propres entrees"
+    statut: done
+    tests:
+      - tests/unit/certificat.test.mjs::les listings Wikivoyage non couverts sont listes
+      - tests/unit/certificat.test.mjs::une entite wikivoyage n entre pas dans la reference
+    preuve: docs/evidence/P19-lieux-hors-vivier.md
+    garde: "Un denominateur qui grossit avec nos propres ajouts rend le certificat complaisant"
 
   # ---- P18 · saturation et publication -------------------------------------
   - id: FEAT-210

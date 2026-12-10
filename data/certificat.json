@@ -31,7 +31,7 @@
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "74/74 (100 %)",
+   "valeur": "99/99 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -39,37 +39,35 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "59/74 (80 %)",
-   "ok": true,
+   "valeur": "64/99 (65 %)",
+   "ok": false,
    "detail": [
+    "sans image sur Commons : Angkor Wat",
+    "sans image sur Commons : Palais Royal",
+    "sans image sur Commons : killing fields",
     "sans image sur Commons : Pub Street",
-    "sans image sur Commons : Museum",
     "sans image sur Commons : Snorkeling",
-    "sans image sur Commons : Baray oriental",
-    "sans image sur Commons : Fish",
-    "sans image sur Commons : Phnom Chhnork",
-    "sans image sur Commons : Pagoda",
-    "sans image sur Commons : Waterfall",
-    "sans image sur Commons : Banteay Chhmar",
-    "sans image sur Commons : Stupa"
+    "sans image sur Commons : Musée National",
+    "sans image sur Commons : Museum",
+    "sans image sur Commons : Bamboo Train",
+    "sans image sur Commons : Wat Phnom",
+    "sans image sur Commons : Fish"
    ]
   },
   {
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "44/45 (98 %)",
+   "valeur": "24/24 (100 %)",
    "ok": true,
-   "detail": [
-    "manquant : Galaxy Web"
-   ]
+   "detail": []
   }
  ],
  "angles_morts": [
   {
    "id": "listings-hors-vivier",
    "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
-   "valeur": 96
+   "valeur": 117
   },
   {
    "id": "sans-coordonnee",
@@ -80,12 +78,12 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 1238
+   "valeur": 1286
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 478,
+   "valeur": 9,
    "exemple": [
     "វិមានឯករាជ្យ",
     "หิน",
