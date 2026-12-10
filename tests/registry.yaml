@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2]
+phases_fermees: [P0, P1, P2, P3]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -272,10 +272,90 @@ features:
   - id: FEAT-040
     phase: P3
     titre: "Le catalogue implemente les cinq etats de chargement"
-    statut: planned
-    tests: []
-    preuve: null
+    statut: done
+    tests:
+      - tests/e2e/catalogue.test.mjs::le catalogue affiche la destination en etat pret
+      - tests/e2e/catalogue.test.mjs::l etat de chargement montre des squelettes, pas un spinner
+      - tests/e2e/catalogue.test.mjs::l etat d erreur propose une reprise
+      - tests/e2e/catalogue.test.mjs::l etat vide est explicite
+      - tests/e2e/catalogue.test.mjs::hors ligne sans cache, le message le dit
+    preuve: docs/evidence/P3-catalogue.md
     garde: "Un ecran vide sans message est un bug qu on prend pour une lenteur"
+
+  - id: FEAT-041
+    phase: P3
+    titre: "Les squelettes ont le format final et disparaissent au rendu"
+    statut: done
+    tests:
+      - tests/e2e/catalogue.test.mjs::les squelettes disparaissent apres le rendu
+    preuve: null
+    garde: "Un squelette qui reste est un faux chargement qui ne finit jamais"
+
+  - id: FEAT-042
+    phase: P3
+    titre: "Le badge hors ligne suit l etat reel du reseau"
+    statut: done
+    tests:
+      - tests/e2e/catalogue.test.mjs::le badge hors ligne apparait et disparait selon le reseau
+    preuve: null
+    garde: "Le hors ligne est un mode, pas une erreur : il doit se voir"
+
+  - id: FEAT-043
+    phase: P3
+    titre: "Les tiers sont lisibles en chiffres et en texte, jamais par la couleur seule"
+    statut: done
+    tests:
+      - tests/e2e/catalogue.test.mjs::la tuile porte les trois tiers en chiffres, pas seulement en couleur
+    preuve: null
+    garde: "Une info portee par la couleur disparait pour un daltonien"
+
+  - id: FEAT-044
+    phase: P3
+    titre: "Le QR code ouvre la page sur telephone et se referme proprement"
+    statut: done
+    tests:
+      - tests/e2e/catalogue.test.mjs::le QR s ouvre, se dessine et se ferme
+    preuve: null
+    garde: "Un QR sans module suffisant ne scanne pas"
+
+  - id: FEAT-045
+    phase: P3
+    titre: "Le catalogue ne fait aucune requete hors du serveur local"
+    statut: done
+    tests:
+      - tests/e2e/catalogue.test.mjs::aucune requete hors du serveur local
+      - tests/e2e/catalogue.test.mjs::aucune erreur console
+    preuve: null
+    garde: "Un CDN qui s invite est une dependance qu on n a pas choisie"
+
+  - id: FEAT-046
+    phase: P3
+    titre: "Zero violation d accessibilite serieuse et cibles tactiles de 44 px"
+    statut: done
+    tests:
+      - tests/e2e/catalogue.test.mjs::aucune violation d accessibilite serieuse
+      - tests/e2e/catalogue.test.mjs::les cibles tactiles font au moins 44 px
+    preuve: null
+    garde: "Le contraste et le nom accessible se degradent a chaque retouche visuelle"
+
+  - id: FEAT-047
+    phase: P3
+    titre: "Le catalogue tient ses budgets sur profil mobile bride"
+    statut: done
+    tests:
+      - tests/e2e/catalogue.test.mjs::la fiche respecte les budgets de chargement sur profil bride
+    preuve: null
+    garde: "Sans mesure, un budget n est qu une intention"
+
+  - id: FEAT-048
+    phase: P3
+    titre: "Deux references visuelles verrouillent le catalogue"
+    statut: done
+    tests:
+      - tests/visual/catalogue.test.mjs::la vue catalogue-390x844 correspond a sa reference
+      - tests/visual/catalogue.test.mjs::la vue catalogue-1366x768 correspond a sa reference
+    preuve: docs/evidence/P3-catalogue-390.png
+    garde: "Une regression visuelle silencieuse ne se voit qu en production"
 
   # ---- P4 · carte ----------------------------------------------------------
   - id: FEAT-050

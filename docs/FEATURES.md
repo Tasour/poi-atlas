@@ -45,11 +45,19 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-037** Le KMZ porte une liste par tier avec une description de decision | Un exporter qui casse sur une apostrophe est un export inutilisable | `le kmz produit une liste par tier non vide`<br>`la description porte les elements de decision`<br>`le xml echappe les caracteres dangereux`<br>`le cdata ne peut pas etre ferme par le contenu` | — |
 | ✓ | **FEAT-038** Toute image publiee porte son attribution et figure au manifeste | Une image sans licence est une image interdite de publication | `toute image publiee porte son attribution`<br>`le manifeste du service worker couvre toutes les donnees` | — |
 
-## P3 — 0/1 terminées
+## P3 — 9/9 terminées
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
-| ○ | **FEAT-040** Le catalogue implemente les cinq etats de chargement | Un ecran vide sans message est un bug qu on prend pour une lenteur | — | — |
+| ✓ | **FEAT-040** Le catalogue implemente les cinq etats de chargement | Un ecran vide sans message est un bug qu on prend pour une lenteur | `le catalogue affiche la destination en etat pret`<br>`l etat de chargement montre des squelettes, pas un spinner`<br>`l etat d erreur propose une reprise`<br>`l etat vide est explicite`<br>`hors ligne sans cache, le message le dit` | ✓ |
+| ✓ | **FEAT-041** Les squelettes ont le format final et disparaissent au rendu | Un squelette qui reste est un faux chargement qui ne finit jamais | `les squelettes disparaissent apres le rendu` | — |
+| ✓ | **FEAT-042** Le badge hors ligne suit l etat reel du reseau | Le hors ligne est un mode, pas une erreur : il doit se voir | `le badge hors ligne apparait et disparait selon le reseau` | — |
+| ✓ | **FEAT-043** Les tiers sont lisibles en chiffres et en texte, jamais par la couleur seule | Une info portee par la couleur disparait pour un daltonien | `la tuile porte les trois tiers en chiffres, pas seulement en couleur` | — |
+| ✓ | **FEAT-044** Le QR code ouvre la page sur telephone et se referme proprement | Un QR sans module suffisant ne scanne pas | `le QR s ouvre, se dessine et se ferme` | — |
+| ✓ | **FEAT-045** Le catalogue ne fait aucune requete hors du serveur local | Un CDN qui s invite est une dependance qu on n a pas choisie | `aucune requete hors du serveur local`<br>`aucune erreur console` | — |
+| ✓ | **FEAT-046** Zero violation d accessibilite serieuse et cibles tactiles de 44 px | Le contraste et le nom accessible se degradent a chaque retouche visuelle | `aucune violation d accessibilite serieuse`<br>`les cibles tactiles font au moins 44 px` | — |
+| ✓ | **FEAT-047** Le catalogue tient ses budgets sur profil mobile bride | Sans mesure, un budget n est qu une intention | `la fiche respecte les budgets de chargement sur profil bride` | — |
+| ✓ | **FEAT-048** Deux references visuelles verrouillent le catalogue | Une regression visuelle silencieuse ne se voit qu en production | `la vue catalogue-390x844 correspond a sa reference`<br>`la vue catalogue-1366x768 correspond a sa reference` | ✓ |
 
 ## P4 — 0/1 terminées
 

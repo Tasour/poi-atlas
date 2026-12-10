@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>poi-atlas — des lieux, pas des liens</title>
+    <meta
+      name="description"
+      content="Un catalogue de lieux à voir : le résumé Wikipédia, ce qu'en disent les voyageurs, la durée, le tarif et les horaires. Lisible hors ligne, exportable pour Organic Maps."
+    />
+    <meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121213" media="(prefers-color-scheme: dark)" />
+    <link rel="stylesheet" href="css/app.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <a class="saut" href="#catalogue">Aller au catalogue</a>
+
+    <header class="entete">
+      <p class="marque">poi-atlas</p>
+      <h1>Des lieux, pas des liens.</h1>
+      <p class="chapeau">
+        Une destination, une tuile. On l'ouvre, on voit ce qui vaut le détour, pourquoi, et ce que
+        ça coûte en temps et en argent. Lisible hors ligne.
+      </p>
+      <div class="actions">
+        <button id="bouton-qr" class="bouton bouton-discret" type="button">
+          Ouvrir sur téléphone
+        </button>
+        <button id="bouton-installer" class="bouton" type="button" hidden>
+          Installer l'application
+        </button>
+      </div>
+    </header>
+
+    <main id="catalogue" class="catalogue">
+      <p id="etat" class="etat" role="status" aria-live="polite"></p>
+
+      <ul id="grille" class="grille" aria-busy="true" aria-label="Destinations">
+        <li class="squelette" aria-hidden="true"><div class="squelette-image"></div><div class="squelette-ligne"></div><div class="squelette-ligne court"></div></li>
+        <li class="squelette" aria-hidden="true"><div class="squelette-image"></div><div class="squelette-ligne"></div><div class="squelette-ligne court"></div></li>
+        <li class="squelette" aria-hidden="true"><div class="squelette-image"></div><div class="squelette-ligne"></div><div class="squelette-ligne court"></div></li>
+      </ul>
+
+      <noscript>
+        <p class="message">
+          Ce catalogue se construit dans le navigateur. Sans JavaScript, il ne peut pas afficher
+          ses destinations.
+        </p>
+      </noscript>
+    </main>
+
+    <footer class="pied">
+      <p>
+        Données : Wikidata, Wikipédia (CC BY-SA 4.0), OpenStreetMap (ODbL). Photos : Wikimedia
+        Commons, attribution dans chaque fiche. Fond de carte : OpenFreeMap.
+      </p>
+      <p><a href="../kml/cambodge.kmz" download>Export Organic Maps (.kmz)</a></p>
+    </footer>
+
+    <template id="modele-tuile">
+      <li class="cellule">
+        <a class="tuile" href="#">
+          <span class="tuile-image"><img alt="" width="800" height="600" loading="lazy" decoding="async" /></span>
+          <span class="tuile-corps">
+            <span class="tuile-titre"></span>
+            <span class="tuile-sous"></span>
+            <span class="tuile-tiers"></span>
+            <span class="tuile-actions"></span>
+          </span>
+        </a>
+      </li>
+    </template>
+
+    <dialog id="dialogue-qr" class="dialogue" aria-labelledby="titre-qr">
+      <h2 id="titre-qr">Ouvrir sur téléphone</h2>
+      <div id="qr-cible" class="qr"></div>
+      <p class="dialogue-url" id="qr-url"></p>
+      <form method="dialog">
+        <button class="bouton">Fermer</button>
+      </form>
+    </dialog>
+
+    <script type="module" src="js/menu.js"></script>
+  </body>
+</html>

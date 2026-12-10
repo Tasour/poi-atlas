@@ -4,6 +4,22 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P3 — Catalogue (2026-12-10)
+
+- `app/index.html`, `app/css/app.css`, `app/js/menu.js` : catalogue de tuiles, grille 1/2/3
+  colonnes (et une seule colonne quand il n'y a qu'une destination), tokens du design system,
+  thème sombre automatique.
+- Les cinq états câblés : chargement (squelettes au format final), prêt, vide, erreur avec
+  bouton de reprise, hors ligne (badge daté). Aucun spinner plein écran.
+- QR code vendorisé (`qrcode-generator`, MIT) dans une `<dialog>` native, avec l'URL en clair.
+- Bandeau d'installation via `beforeinstallprompt`, masqué si l'app est déjà installée.
+- `scripts/serve.mjs` : serveur statique de développement et de test (MIME AVIF, pas de cache).
+- Tests : 14 e2e (états, QR, réseau, clavier, cibles 44 px), axe sans violation sérieuse,
+  budgets LCP/transfert sur profil bridé, 2 baselines visuelles.
+- Corrections imposées par l'audit : contraste de l'accent (#1f6feb → #1a5fcc), et nom accessible
+  des tuiles (les tiers sont désormais lus « 9 immanquables » au lieu d'être masqués).
+- Le gate sérialise les tests navigateur : deux Chromium en parallèle le rendaient instable.
+
 ### P2 — Build et artefacts (2026-12-10)
 
 - `build/` : quatre modules purs — `tiles` (énumération Web Mercator, buffers de 2 km,

@@ -1,0 +1,192 @@
+import { test, before, after } from 'node:test';
+import assert from 'node:assert/strict';
+import { demarrer, auditA11y, mesures, sondeLcp } from './aide.mjs';
+
+let ctx;
+
+before(async () => {
+  ctx = await demarrer();
+});
+
+after(async () => {
+  await ctx?.fermer();
+});
+
+test('le catalogue affiche la destination en etat pret', async () => {
+  const { page, catalogue } = ctx;
+  await page.goto(catalogue, { waitUntil: 'networkidle' });
+  assert.equal(await page.locator('.cellule').count(), 1);
+  assert.equal(await page.textContent('.tuile-titre'), 'Cambodge');
+  assert.match(await page.textContent('.tuile-sous'), /15 lieux/);
+  assert.match(await page.textContent('#etat'), /1 destination/);
+  assert.equal(await page.getAttribute('#grille', 'aria-busy'), 'false');
+});
+
+test('les squelettes disparaissent apres le rendu', async () => {
+  const { page, catalogue } = ctx;
+  await page.goto(catalogue, { waitUntil: 'networkidle' });
+  await page.waitForSelector('.cellule');
+  await page.waitForFunction(() => document.querySelectorAll('.squelette').length === 0);
+  assert.equal(await page.locator('.squelette').count(), 0);
+});
+
+test('l etat de chargement montre des squelettes, pas un spinner', async () => {
+  const { page, catalogue } = ctx;
+  let liberer;
+  const verrou = new Promise((r) => (liberer = r));
+  await page.route('**/destinations.json', async (route) => {
+    await verrou;
+    await route.continue();
+  });
+  await page.goto(catalogue, { waitUntil: 'domcontentloaded' });
+  assert.equal(await page.locator('.squelette').count(), 3);
+  assert.equal(await page.getAttribute('#grille', 'aria-busy'), 'true');
+  assert.match(await page.textContent('#etat'), /Chargement/);
+  liberer();
+  await page.waitForSelector('.cellule');
+  assert.equal(await page.locator('.squelette').count(), 0);
+  await page.unroute('**/destinations.json');
+});
+
+test('l etat d erreur propose une reprise', async () => {
+  const { page, catalogue } = ctx;
+  await page.route('**/destinations.json', (route) => route.fulfill({ status: 500, body: 'boom' }));
+  await page.goto(catalogue, { waitUntil: 'domcontentloaded' });
+  await page.waitForSelector('#etat[data-type="erreur"]');
+  const texte = await page.textContent('#etat');
+  assert.match(texte, /n'a pas pu être chargé/);
+  assert.match(texte, /500|réponse/);
+  const bouton = page.locator('#etat button');
+  assert.equal(await bouton.count(), 1, 'aucune action de reprise');
+  assert.equal(await bouton.textContent(), 'Réessayer');
+  assert.equal(await page.locator('.squelette').count(), 0);
+  await page.unroute('**/destinations.json');
+});
+
+test('l etat vide est explicite', async () => {
+  const { page, catalogue } = ctx;
+  await page.route('**/destinations.json', (route) =>
+    route.fulfill({ status: 200, contentType: 'application/json', body: '{"version":"1.0","destinations":[]}' }),
+  );
+  await page.goto(catalogue, { waitUntil: 'domcontentloaded' });
+  await page.waitForSelector('#etat[data-type="vide"]');
+  assert.match(await page.textContent('#etat'), /Aucune destination/);
+  assert.equal(await page.locator('.cellule').count(), 0);
+  await page.unroute('**/destinations.json');
+});
+
+test('hors ligne sans cache, le message le dit', async () => {
+  // page dédiée : un init script reste attaché à sa page pour toutes ses navigations
+  const page = await ctx.navigateur.newPage();
+  try {
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, 'onLine', { get: () => false, configurable: true });
+    });
+    await page.route('**/destinations.json', (route) => route.abort('internetdisconnected'));
+    await page.goto(ctx.catalogue, { waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('#etat[data-type="erreur"]');
+    assert.match(await page.textContent('#etat'), /Hors ligne/);
+  } finally {
+    await page.close();
+  }
+});
+
+test('le badge hors ligne apparait et disparait selon le reseau', async () => {
+  const { page, catalogue, contexte } = ctx;
+  await page.goto(catalogue, { waitUntil: 'networkidle' });
+  assert.equal(await page.locator('.badge-hors-ligne').count(), 0);
+
+  // vraie coupure réseau : navigator.onLine passe à false, puis on notifie
+  await contexte.setOffline(true);
+  await page.evaluate(() => window.dispatchEvent(new Event('offline')));
+  await page.waitForSelector('.badge-hors-ligne');
+  assert.match(await page.textContent('.badge-hors-ligne'), /hors ligne · version du 10 décembre 2026/);
+
+  await contexte.setOffline(false);
+  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await page.waitForFunction(() => !document.querySelector('.badge-hors-ligne'));
+});
+
+test('la tuile porte les trois tiers en chiffres, pas seulement en couleur', async () => {
+  const { page, catalogue } = ctx;
+  await page.goto(catalogue, { waitUntil: 'networkidle' });
+  const points = page.locator('.point');
+  assert.equal(await points.count(), 3);
+  const textes = (await points.allTextContents()).map((t) => t.trim());
+  assert.deepEqual(
+    textes.map((t) => t.split(' ')[0]),
+    ['9', '4', '2'],
+  );
+  // le sens est porté par du texte, pas par la seule couleur
+  assert.match(textes.join(' '), /immanquables/);
+  assert.match(textes.join(' '), /à voir/);
+  assert.match(textes.join(' '), /si sur place/);
+});
+
+test('le QR s ouvre, se dessine et se ferme', async () => {
+  const { page, catalogue } = ctx;
+  await page.goto(catalogue, { waitUntil: 'networkidle' });
+  await page.click('#bouton-qr');
+  const dialogue = page.locator('#dialogue-qr');
+  assert.equal(await dialogue.evaluate((d) => d.open), true);
+  const rects = await page.locator('#qr-cible svg rect').count();
+  assert.ok(rects > 100, `QR trop pauvre : ${rects} modules`);
+  assert.match(await page.textContent('#qr-url'), /^http:\/\/127\.0\.0\.1:\d+\/app\/$/);
+  await page.click('#dialogue-qr button');
+  // l'événement `close` est asynchrone : on attend le nettoyage au lieu de le supposer
+  await page.waitForFunction(
+    () => !document.querySelector('#dialogue-qr').open && !document.querySelector('#qr-cible svg'),
+  );
+  assert.equal(await dialogue.evaluate((d) => d.open), false);
+  assert.equal(await page.locator('#qr-cible svg').count(), 0);
+});
+
+test('aucune requete hors du serveur local', async () => {
+  const { page, catalogue, url } = ctx;
+  ctx.requetes.length = 0;
+  await page.goto(catalogue, { waitUntil: 'networkidle' });
+  const externes = ctx.requetes.filter((u) => !u.startsWith(url) && !u.startsWith('data:'));
+  assert.deepEqual(externes, [], `requêtes externes : ${externes.join(', ')}`);
+});
+
+test('aucune erreur console', async () => {
+  const { page, catalogue, erreurs } = ctx;
+  erreurs.length = 0;
+  await page.goto(catalogue, { waitUntil: 'networkidle' });
+  assert.deepEqual(erreurs, []);
+});
+
+test('les cibles tactiles font au moins 44 px', async () => {
+  const { page, catalogue } = ctx;
+  await page.goto(catalogue, { waitUntil: 'networkidle' });
+  for (const sel of ['#bouton-qr', 'a.tuile']) {
+    const box = await page.locator(sel).first().boundingBox();
+    assert.ok(box.height >= 44, `${sel} : ${box.height} px de haut`);
+  }
+});
+
+test('aucune violation d accessibilite serieuse', async () => {
+  const { page, catalogue } = ctx;
+  await page.goto(catalogue, { waitUntil: 'networkidle' });
+  const violations = await auditA11y(page);
+  assert.deepEqual(violations, [], JSON.stringify(violations, null, 2));
+});
+
+test('la fiche respecte les budgets de chargement sur profil bride', async () => {
+  const { page, catalogue } = ctx;
+  await page.addInitScript(sondeLcp);
+  const cdp = await ctx.contexte.newCDPSession(page);
+  await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 });
+  await cdp.send('Network.emulateNetworkConditions', {
+    offline: false,
+    latency: 150,
+    downloadThroughput: (1.6 * 1024 * 1024) / 8,
+    uploadThroughput: (750 * 1024) / 8,
+  });
+  await page.goto(catalogue, { waitUntil: 'networkidle' });
+  const m = await mesures(page);
+  await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
+  assert.ok(m.lcp > 0, 'LCP non mesuré');
+  assert.ok(m.lcp < 2500, `LCP ${m.lcp} ms > 2500 ms`);
+  assert.ok(m.transfert < 400 * 1024, `transfert ${Math.round(m.transfert / 1024)} Ko > 400 Ko`);
+});

@@ -58,25 +58,27 @@ const noter = (nom, ok, detail = '') => {
   noter('contrats', ok, details.join(' · '));
 }
 
-// 4. tests
-{
-  const r = spawnSync(process.execPath, ['--test', 'tests/'], {
+/** Lance une suite de tests et rapporte le compte. */
+function lancer(nom, chemins, options = []) {
+  const r = spawnSync(process.execPath, ['--test', ...options, ...chemins], {
     cwd: RACINE,
     encoding: 'utf8',
     stdio: 'pipe',
   });
   const sortie = (r.stdout ?? '') + (r.stderr ?? '');
-  const nb = (motif) =>
-    new RegExp(`^(?:# |ℹ )${motif} (\\d+)$`, 'm').exec(sortie)?.[1] ?? '?';
-  const pass = nb('pass');
-  const fail = nb('fail');
+  const nb = (motif) => new RegExp(`^(?:# |ℹ )${motif} (\\d+)$`, 'm').exec(sortie)?.[1] ?? '?';
   const ok = r.status === 0;
-  noter('tests', ok, `${pass} réussis, ${fail} échoués`);
+  noter(nom, ok, `${nb('pass')} réussis, ${nb('fail')} échoués`);
   if (!ok) console.error(sortie.split('\n').slice(-40).join('\n'));
 }
 
-if (lane === 'full') {
-  noter('e2e', true, 'non implémenté avant P3 (attendu)');
+// 4. tests purs, en parallèle
+lancer('tests', ['tests/unit', 'tests/contract', 'tests/golden', 'tests/budgets']);
+
+// 5. tests navigateur, sérialisés : deux Chromium en parallèle rendent le gate instable,
+//    et un gate instable finit par être ignoré.
+if (lane === 'full' || lane === 'fast') {
+  lancer('navigateur', ['tests/e2e', 'tests/visual'], ['--test-concurrency=1']);
 }
 
 const echecs = resultats.filter((r) => !r.ok);
