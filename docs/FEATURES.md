@@ -110,6 +110,22 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-073** Chaque marqueur exporte porte une description exploitable hors ligne | Un pin sans description oblige a revenir en ligne pour decider | `chaque marqueur a une description exploitable`<br>`la description porte les elements de decision` | — |
 | ✓ | **FEAT-074** Le KMZ reste leger et son XML est sur contre les contenus hostiles | Une apostrophe ou un ]]> dans un resume casse le fichier entier | `le kmz reste leger`<br>`le xml echappe les caracteres dangereux`<br>`le cdata ne peut pas etre ferme par le contenu` | — |
 
+## P8 — 11/11 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-100** Le journal est append-only et refuse tout evenement invalide | Un journal permissif produit un tableau de bord sur lequel on ne peut pas compter | `le journal accepte un evenement conforme et l ecrit`<br>`un evenement invalide est refuse et n est pas ecrit`<br>`relire reprend apres une sequence donnee` | ✓ |
+| ✓ | **FEAT-101** La projection du journal est pure, deterministe et sans effet de bord | Une projection impure rend le rejeu et le direct divergents | `la projection est deterministe : deux passes donnent le meme objet`<br>`appliquer est sans effet de bord sur l evenement`<br>`un evenement inconnu ne casse pas la projection` | — |
+| ✓ | **FEAT-102** Un run rejoue a la meme graine redonne les memes evenements | Sans determinisme, aucun test de la console ne peut etre fiable | `un run rejoue a la meme graine redonne les memes evenements`<br>`le generateur pseudo-aleatoire est reproductible` | — |
+| ✓ | **FEAT-103** Les compteurs, la sante et le flux sont exacts | Un compteur faux discrédite tout l affichage | `les compteurs globaux sont exacts`<br>`la sante separe les familles de codes et compte les reprises`<br>`le flux garde les douze derniers elements`<br>`les tiers sont lus depuis les metriques` | — |
+| ✓ | **FEAT-104** Le debit et le reste sont calcules, jamais inventes | Un ETA invente est pire que pas d ETA | `le debit et le reste sont calcules, jamais inventes`<br>`reste vaut null sans debit connu et zero quand il ne reste rien`<br>`ewma lisse et mediane resiste aux extremes` | — |
+| ✓ | **FEAT-105** La console affiche les dix etapes et suit la progression en direct | Sans suivi en direct, on relance a l aveugle pendant trois heures | `la console affiche les dix etapes et leurs compteurs`<br>`le suivi en direct fait avancer la progression` | ✓ |
+| ✓ | **FEAT-106** Figer suspend le rendu sans couper la collecte | Une console qui bouge pendant la lecture est illisible | `figer suspend le rendu sans couper la collecte` | — |
+| ✓ | **FEAT-107** Le journal de la console est horodate et filtrable par niveau | Un journal non filtrable noie l erreur qu on cherche | `le journal affiche des lignes horodatées filtrées par niveau`<br>`le journal est ordonne du plus recent au plus ancien et borne` | — |
+| ✓ | **FEAT-108** Les graphes de debit, saturation et tiers sont dessines en D3 | Une courbe de saturation plate est la seule preuve qu on ne rate rien | `les graphes sont dessines` | — |
+| ✓ | **FEAT-109** La ligne de statut est annoncee sans inonder un lecteur d ecran | Dix annonces par seconde rendent la page inutilisable au lecteur d ecran | `la ligne de statut aria-live est throttlee a une seconde`<br>`la console ne presente aucune violation d accessibilite serieuse` | — |
+| ✓ | **FEAT-110** Un run termine se rejoue a vitesse choisie sans perdre son etat final | Sans rejeu, on ne peut pas mettre au point la console sans relancer une collecte | `un run termine se rejoue sans perdre l etat final` | — |
+
 ## P10 — 0/1 terminées
 
 | | Feature | Garde | Tests | Preuve |

@@ -32,6 +32,15 @@ done
 gh run rerun <id> --failed
 ```
 
+## Console d'acquisition
+
+```bash
+npm run console        # http://127.0.0.1:4173/console/
+```
+
+Outil **local**, non publié. Suivi en direct (SSE) ou rejeu à vitesse choisie, gel de l'affichage,
+journal filtrable. Le journal est la vérité : `runs/<id>/events.jsonl`, append-only et validé.
+
 ## Démarrage
 
 ```bash
@@ -54,7 +63,8 @@ Rien à compiler : l'application est en modules ES natifs. Les dépendances sont
 | P5 | Fiche | ✓ fermée |
 | P6 | PWA et hors ligne | ✓ fermée |
 | P7 | Export KMZ | ✓ fermée |
-| P8–P10 | Console d'acquisition | P8 en cours |
+| P8 | Console d'acquisition | ✓ fermée |
+| P9–P10 | Vues avancées, revue | P9 en cours |
 | P8–P10 | Console d'acquisition | à venir |
 | P11–P13 | Pipeline de collecte | à venir |
 | P14–P15 | Run Cambodge et durcissement | à venir |

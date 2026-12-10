@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 
 const RACINE = join(fileURLToPath(import.meta.url), '..', '..');
 
-const MIME = {
+export const MIME = {
   '.html': 'text/html; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
   '.mjs': 'text/javascript; charset=utf-8',
@@ -29,7 +29,7 @@ const MIME = {
 };
 
 /** Résout une URL vers un fichier, en refusant toute sortie de la racine. */
-async function resoudre(urlPath) {
+export async function resoudre(urlPath) {
   const propre = decodeURIComponent(urlPath.split('?')[0]);
   const relatif = normalize(propre).replace(/^(\.\.[/\\])+/, '').replace(/^[/\\]+/, '');
   const candidats = [join(RACINE, relatif)];

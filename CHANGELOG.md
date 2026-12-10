@@ -4,6 +4,25 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P8 — Console d'acquisition (2026-12-10)
+
+- `tools/events.mjs` : journal **append-only** (`runs/<id>/events.jsonl`), chaque événement validé
+  contre `schemas/events.schema.json` avant écriture. Un événement invalide **arrête** le run.
+- `build/console.mjs` : projection **pure** du journal — état, séries, EWMA, médiane, reste estimé,
+  générateur déterministe. Le direct et le rejeu donnent donc exactement le même affichage.
+- `tools/runner.mjs` : orchestrateur à dix étages, **simulé de façon déterministe** en P8 (graine
+  fixe, latence fixe possible) pour mettre au point la console sans attendre trois heures.
+- `tools/server.mjs` : `/api/runs`, `/api/events`, `/api/state`, `/events` (SSE avec reprise par
+  `Last-Event-ID`), `POST /run`. Le run ne bloque pas la réponse : l'identifiant revient tout de
+  suite, sinon la console ne peut pas s'y abonner.
+- `console/` : barre (état, progression, **figer**, vitesse), dix étapes, compteurs, débit,
+  **courbe de saturation**, santé, flux, journal filtrable. D3 vendorisé (274 Ko, licence jointe).
+- Tests : 15 unitaires (projection, EWMA, déterminisme), 7 de contrat (journal, refus, rejeu),
+  8 e2e (direct, gel, journal, graphes, a11y, rejeu).
+- Trois bugs corrigés : `dossierRuns` ignoré par `POST /run` (les runs partaient ailleurs),
+  `lireJournal` référençait une variable hors de sa portée, et le `role="log"` sur un `<ol>`
+  cassait la liste pour axe (`listitem` sérieux).
+
 ### P7 — Export Organic Maps (2026-12-10)
 
 - `build/kmz.mjs` : un `<Style>` par couleur de tier, référencé par `<styleUrl>` sur chaque

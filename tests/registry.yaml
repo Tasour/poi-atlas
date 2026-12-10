@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -674,6 +674,119 @@ features:
       - tests/unit/kmz.test.mjs::le cdata ne peut pas etre ferme par le contenu
     preuve: null
     garde: "Une apostrophe ou un ]]> dans un resume casse le fichier entier"
+
+  # ---- P8 · console --------------------------------------------------------
+  - id: FEAT-100
+    phase: P8
+    titre: "Le journal est append-only et refuse tout evenement invalide"
+    statut: done
+    tests:
+      - tests/contract/events.test.mjs::le journal accepte un evenement conforme et l ecrit
+      - tests/contract/events.test.mjs::un evenement invalide est refuse et n est pas ecrit
+      - tests/contract/events.test.mjs::relire reprend apres une sequence donnee
+    preuve: docs/evidence/P8-console.md
+    garde: "Un journal permissif produit un tableau de bord sur lequel on ne peut pas compter"
+
+  - id: FEAT-101
+    phase: P8
+    titre: "La projection du journal est pure, deterministe et sans effet de bord"
+    statut: done
+    tests:
+      - "tests/unit/console.test.mjs::la projection est deterministe : deux passes donnent le meme objet"
+      - tests/unit/console.test.mjs::appliquer est sans effet de bord sur l evenement
+      - tests/unit/console.test.mjs::un evenement inconnu ne casse pas la projection
+    preuve: null
+    garde: "Une projection impure rend le rejeu et le direct divergents"
+
+  - id: FEAT-102
+    phase: P8
+    titre: "Un run rejoue a la meme graine redonne les memes evenements"
+    statut: done
+    tests:
+      - tests/contract/events.test.mjs::un run rejoue a la meme graine redonne les memes evenements
+      - tests/unit/console.test.mjs::le generateur pseudo-aleatoire est reproductible
+    preuve: null
+    garde: "Sans determinisme, aucun test de la console ne peut etre fiable"
+
+  - id: FEAT-103
+    phase: P8
+    titre: "Les compteurs, la sante et le flux sont exacts"
+    statut: done
+    tests:
+      - tests/unit/console.test.mjs::les compteurs globaux sont exacts
+      - tests/unit/console.test.mjs::la sante separe les familles de codes et compte les reprises
+      - tests/unit/console.test.mjs::le flux garde les douze derniers elements
+      - tests/unit/console.test.mjs::les tiers sont lus depuis les metriques
+    preuve: null
+    garde: "Un compteur faux discrédite tout l affichage"
+
+  - id: FEAT-104
+    phase: P8
+    titre: "Le debit et le reste sont calcules, jamais inventes"
+    statut: done
+    tests:
+      - tests/unit/console.test.mjs::le debit et le reste sont calcules, jamais inventes
+      - tests/unit/console.test.mjs::reste vaut null sans debit connu et zero quand il ne reste rien
+      - tests/unit/console.test.mjs::ewma lisse et mediane resiste aux extremes
+    preuve: null
+    garde: "Un ETA invente est pire que pas d ETA"
+
+  - id: FEAT-105
+    phase: P8
+    titre: "La console affiche les dix etapes et suit la progression en direct"
+    statut: done
+    tests:
+      - tests/e2e/console.test.mjs::la console affiche les dix etapes et leurs compteurs
+      - tests/e2e/console.test.mjs::le suivi en direct fait avancer la progression
+    preuve: docs/evidence/P8-console.png
+    garde: "Sans suivi en direct, on relance a l aveugle pendant trois heures"
+
+  - id: FEAT-106
+    phase: P8
+    titre: "Figer suspend le rendu sans couper la collecte"
+    statut: done
+    tests:
+      - tests/e2e/console.test.mjs::figer suspend le rendu sans couper la collecte
+    preuve: null
+    garde: "Une console qui bouge pendant la lecture est illisible"
+
+  - id: FEAT-107
+    phase: P8
+    titre: "Le journal de la console est horodate et filtrable par niveau"
+    statut: done
+    tests:
+      - tests/e2e/console.test.mjs::le journal affiche des lignes horodatées filtrées par niveau
+      - tests/unit/console.test.mjs::le journal est ordonne du plus recent au plus ancien et borne
+    preuve: null
+    garde: "Un journal non filtrable noie l erreur qu on cherche"
+
+  - id: FEAT-108
+    phase: P8
+    titre: "Les graphes de debit, saturation et tiers sont dessines en D3"
+    statut: done
+    tests:
+      - tests/e2e/console.test.mjs::les graphes sont dessines
+    preuve: null
+    garde: "Une courbe de saturation plate est la seule preuve qu on ne rate rien"
+
+  - id: FEAT-109
+    phase: P8
+    titre: "La ligne de statut est annoncee sans inonder un lecteur d ecran"
+    statut: done
+    tests:
+      - tests/e2e/console.test.mjs::la ligne de statut aria-live est throttlee a une seconde
+      - tests/e2e/console.test.mjs::la console ne presente aucune violation d accessibilite serieuse
+    preuve: null
+    garde: "Dix annonces par seconde rendent la page inutilisable au lecteur d ecran"
+
+  - id: FEAT-110
+    phase: P8
+    titre: "Un run termine se rejoue a vitesse choisie sans perdre son etat final"
+    statut: done
+    tests:
+      - tests/e2e/console.test.mjs::un run termine se rejoue sans perdre l etat final
+    preuve: null
+    garde: "Sans rejeu, on ne peut pas mettre au point la console sans relancer une collecte"
 
   # ---- P10 · revue ---------------------------------------------------------
   - id: FEAT-080

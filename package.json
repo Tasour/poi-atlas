@@ -21,11 +21,13 @@
     "test": "node --test tests/",
     "gate": "node scripts/gate.mjs",
     "gate:full": "node scripts/gate.mjs --lane=full",
-    "fixtures": "node fixtures/build-fixtures.mjs"
+    "fixtures": "node fixtures/build-fixtures.mjs",
+    "console": "node scripts/console.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
     "ajv": "^8.20.0",
+    "d3": "^7.9.2",
     "js-yaml": "^4.3.3",
     "maplibre-gl": "^6.21.0",
     "playwright": "^1.65.2",

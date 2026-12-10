@@ -1,0 +1,237 @@
+/**
+ * build/console.mjs — projection du journal d'événements. Pur, sans E/S.
+ *
+ * Le journal est la vérité ; cet état n'est qu'une vue. On peut donc rejouer un run
+ * (F5, crash, replay ×60) et retrouver exactement le même tableau de bord.
+ */
+
+export const ORDRE_ETAGES = [
+  'pool',
+  'prior',
+  'corpus',
+  'texte',
+  'mentions',
+  'score',
+  'fusion',
+  'enrich',
+  'artifacts',
+  'proof',
+];
+
+export const NOMS = {
+  pool: 'Vivier',
+  prior: 'Priorisation',
+  corpus: 'Collecte',
+  texte: 'Extraction texte',
+  mentions: 'Mentions',
+  score: 'Score',
+  fusion: 'Fusion',
+  enrich: 'Enrichissement',
+  artifacts: 'Artefacts',
+  proof: 'Preuve',
+};
+
+/** Générateur pseudo-aléatoire déterministe : même graine, même run. */
+export function mulberry32(graine) {
+  let a = graine >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+const ms = (iso) => new Date(iso).getTime();
+
+/** Moyenne mobile exponentielle — le débit instantané ment trop. */
+export function ewma(valeurs, alpha = 0.2) {
+  let m = null;
+  for (const v of valeurs) m = m === null ? v : alpha * v + (1 - alpha) * m;
+  return m;
+}
+
+/** Médiane d'une liste de nombres (sans trier l'entrée). */
+export function mediane(valeurs) {
+  if (!valeurs.length) return null;
+  const t = [...valeurs].sort((a, b) => a - b);
+  const m = Math.floor(t.length / 2);
+  return t.length % 2 ? t[m] : (t[m - 1] + t[m]) / 2;
+}
+
+/** Reste à faire, en secondes. `null` si le débit est inconnu. */
+export function reste(restant, parSeconde) {
+  if (!Number.isFinite(restant) || restant <= 0) return 0;
+  if (!Number.isFinite(parSeconde) || parSeconde <= 0) return null;
+  return restant / parSeconde;
+}
+
+/** État initial, avant tout événement. */
+export function etatVide() {
+  return {
+    run: { id: null, slug: null, etat: 'inconnu', debut: null, fin: null, total: 0 },
+    etages: [],
+    compteurs: { items: 0, pages: 0, poi: 0, mentions: 0, tokens_in: 0, tokens_out: 0, erreurs: 0 },
+    sante: { codes: {}, retries: 0 },
+    tiers: { A: 0, B: 0, C: 0 },
+    series: { progres: [], poi: [], saturation: [] },
+    debit: { parSeconde: null, pagesParMin: null, latenceP50: null, eta: null },
+    log: [],
+    derniers: [],
+  };
+}
+
+const etageDe = (etat, id) => etat.etages.find((e) => e.id === id);
+
+function ajouterEtage(etat, id, total, le) {
+  if (etageDe(etat, id)) return;
+  etat.etages.push({
+    id,
+    nom: NOMS[id] ?? id,
+    total,
+    faits: 0,
+    erreurs: 0,
+    debut: le,
+    fin: null,
+    ms: 0,
+    etat: 'en cours',
+  });
+}
+
+/** Applique un événement à l'état. Exporté pour tester chaque type isolément. */
+export function appliquer(etat, e) {
+  switch (e.t) {
+    case 'run.start':
+      etat.run = { id: e.run ?? etat.run.id, slug: e.slug, etat: 'en cours', debut: e.le, fin: null, total: 0 };
+      for (const id of e.etages ?? []) {
+        etat.etages.push({
+          id,
+          nom: NOMS[id] ?? id,
+          total: 0,
+          faits: 0,
+          erreurs: 0,
+          debut: null,
+          fin: null,
+          ms: 0,
+          etat: 'attente',
+        });
+      }
+      break;
+
+    case 'stage.start': {
+      ajouterEtage(etat, e.etage, e.total, e.le);
+      const etage = etageDe(etat, e.etage);
+      if (etage) {
+        etage.total = e.total;
+        etage.debut ??= e.le;
+        etage.etat = 'en cours';
+      }
+      break;
+    }
+
+    case 'item.done': {
+      const etage = etageDe(etat, e.etage);
+      if (etage) {
+        etage.faits++;
+        etage.ms += e.ms ?? 0;
+      }
+      etat.compteurs.items++;
+      etat.compteurs.pages++;
+      if (e.nouveaux_poi) etat.compteurs.poi += e.nouveaux_poi;
+      if (e.tokens_in) etat.compteurs.tokens_in += e.tokens_in;
+      if (e.tokens_out) etat.compteurs.tokens_out += e.tokens_out;
+      etat.sante.codes['2xx'] = (etat.sante.codes['2xx'] ?? 0) + 1;
+      etat.series.progres.push({ le: e.le, n: etat.compteurs.pages });
+      etat.series.poi.push({ le: e.le, n: etat.compteurs.poi });
+      if (e.id) {
+        etat.derniers.unshift({ id: e.id, le: e.le, poi: e.nouveaux_poi ?? 0 });
+        etat.derniers.length = Math.min(etat.derniers.length, 12);
+      }
+      break;
+    }
+
+    case 'item.error': {
+      const etage = etageDe(etat, e.etage);
+      if (etage) etage.erreurs++;
+      etat.compteurs.erreurs++;
+      if (e.statut === 429) etat.sante.retries++;
+      const famille = `${String(e.statut)[0]}xx`;
+      etat.sante.codes[famille] = (etat.sante.codes[famille] ?? 0) + 1;
+      break;
+    }
+
+    case 'metric': {
+      if (e.cle === 'tier') {
+        const [tier, n] = String(e.valeur).split(':');
+        if (tier in etat.tiers) etat.tiers[tier] = Number(n) || 0;
+      }
+      if (e.cle === 'mentions') etat.compteurs.mentions = Number(e.valeur) || 0;
+      if (e.cle === 'saturation') {
+        etat.series.saturation.push({ le: e.le, n: etat.compteurs.poi, pages: etat.compteurs.pages });
+      }
+      break;
+    }
+
+    case 'stage.done': {
+      const etage = etageDe(etat, e.etage);
+      if (etage) {
+        etage.fin = e.le;
+        etage.etat = 'terminé';
+        if (etage.debut) etage.ms = ms(e.le) - ms(etage.debut);
+      }
+      break;
+    }
+
+    case 'run.done':
+      etat.run.fin = e.le;
+      etat.run.etat = 'terminé';
+      break;
+
+    case 'log':
+      etat.log.unshift({ le: e.le, niveau: e.niveau, etage: e.etage ?? null, msg: e.msg });
+      etat.log.length = Math.min(etat.log.length, 5000);
+      break;
+
+    default:
+      break;
+  }
+}
+
+/** Calcule les valeurs dérivées (débit, ETA, progression) une fois le journal appliqué. */
+export function finaliser(etat) {
+  const series = etat.series.progres;
+  if (series.length >= 2) {
+    const premier = series[0];
+    const dernier = series[series.length - 1];
+    const secondes = (ms(dernier.le) - ms(premier.le)) / 1000;
+    const faites = dernier.n - premier.n;
+    const parSeconde = secondes > 0 ? faites / secondes : null;
+    etat.debit.parSeconde = parSeconde;
+    etat.debit.pagesParMin = parSeconde === null ? null : parSeconde * 60;
+
+    const debitRecent = [];
+    for (let i = 1; i < series.length; i++) {
+      const dt = (ms(series[i].le) - ms(series[i - 1].le)) / 1000;
+      if (dt > 0) debitRecent.push(1 / dt);
+    }
+    const lisse = ewma(debitRecent.slice(-50));
+    const enCours = etat.etages.find((e) => e.etat === 'en cours' && e.total);
+    etat.debit.eta = enCours ? reste(enCours.total - enCours.faits, lisse) : null;
+  }
+
+  const latences = etat.etages.map((e) => (e.faits ? e.ms / e.faits : null)).filter((v) => v !== null);
+  etat.debit.latenceP50 = mediane(latences);
+
+  etat.run.total = etat.compteurs.pages;
+  const attendu = etat.etages.reduce((n, e) => n + (e.total || 0), 0);
+  const fait = etat.etages.reduce((n, e) => n + e.faits, 0);
+  etat.run.progression = attendu ? Math.min(1, fait / attendu) : 0;
+  return etat;
+}
+
+/** Journal complet → état projeté. */
+export function projeter(evenements) {
+  const etat = etatVide();
+  for (const e of evenements) appliquer(etat, e);
+  return finaliser(etat);
+}
