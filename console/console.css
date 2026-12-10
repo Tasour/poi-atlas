@@ -672,3 +672,245 @@ select,
   text-align: center;
   color: var(--doux);
 }
+
+/* ---------- revue ---------- */
+
+.files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e2);
+  margin-bottom: var(--e3);
+}
+
+.files button {
+  font: inherit;
+  font-size: 0.8rem;
+  min-height: 36px;
+  padding: 0 var(--e3);
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--doux);
+  cursor: pointer;
+}
+
+.files button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.revue-compte {
+  font-family: var(--f-mono);
+  font-size: 0.8rem;
+  color: var(--doux);
+  margin: 0 0 var(--e3);
+}
+
+.duel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--e3);
+}
+
+@media (max-width: 720px) {
+  .duel {
+    grid-template-columns: 1fr;
+  }
+}
+
+.duel-cote {
+  border: 1px solid var(--bord);
+  border-radius: 8px;
+  padding: var(--e3);
+}
+
+.duel-cote h3 {
+  margin: 0 0 4px;
+  font-family: var(--f-titre);
+  font-size: 1.05rem;
+  font-weight: 400;
+}
+
+.duel-cote dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px var(--e2);
+  margin: var(--e2) 0 0;
+  font-size: 0.78rem;
+}
+
+.duel-cote dt {
+  color: var(--doux);
+}
+
+.duel-cote dd {
+  margin: 0;
+  font-family: var(--f-mono);
+  text-align: right;
+}
+
+.duel-mesure {
+  margin: var(--e3) 0;
+  font-family: var(--f-mono);
+  font-size: 0.8rem;
+  color: var(--doux);
+}
+
+.duel-mesure strong {
+  color: var(--encre);
+  font-weight: 400;
+}
+
+.revue-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e2);
+  margin-top: var(--e3);
+}
+
+.revue-actions button {
+  font: inherit;
+  font-size: 0.82rem;
+  min-height: 40px;
+  padding: 0 var(--e4);
+  border: 1px solid var(--bord);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--encre);
+  cursor: pointer;
+}
+
+.revue-actions button:hover {
+  border-color: var(--accent);
+}
+
+.revue-actions button[data-action="fusionner"] {
+  border-color: var(--ok);
+  color: var(--ok);
+}
+
+.revue-raccourcis {
+  margin: var(--e3) 0 0;
+  font-size: 0.76rem;
+  color: var(--doux);
+}
+
+kbd {
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  border: 1px solid var(--bord);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  padding: 0 4px;
+  color: var(--encre);
+}
+
+/* ---------- enrichissement ---------- */
+
+.grille-pastilles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--e2);
+  margin-top: var(--e3);
+}
+
+.pastilles-ligne {
+  border: 1px solid var(--bord);
+  border-radius: 6px;
+  padding: var(--e2) var(--e3);
+  font-size: 0.78rem;
+}
+
+.pastilles-ligne .p-nom {
+  display: block;
+  font-family: var(--f-mono);
+  font-size: 0.74rem;
+  color: var(--doux);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-bottom: 2px;
+}
+
+.pastille-ok {
+  color: var(--ok);
+}
+
+.pastille-ko {
+  color: var(--alerte-texte);
+}
+
+.legende {
+  margin: var(--e3) 0 0;
+  font-size: 0.76rem;
+  color: var(--doux);
+}
+
+/* ---------- score ---------- */
+
+.graphe.grand {
+  height: 140px;
+}
+
+.seuils {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--e3);
+  margin: var(--e3) 0;
+  font-size: 0.82rem;
+  color: var(--doux);
+}
+
+.seuils output {
+  font-family: var(--f-mono);
+  color: var(--encre);
+  min-width: 3ch;
+}
+
+.seuils input[type="range"] {
+  width: 160px;
+  accent-color: var(--accent);
+}
+
+/* ---------- build ---------- */
+
+.controles {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--e2);
+}
+
+.controles li {
+  display: grid;
+  grid-template-columns: 24px 1fr auto;
+  gap: var(--e2);
+  align-items: baseline;
+  font-size: 0.84rem;
+  padding: 6px 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--bord) 45%, transparent);
+}
+
+.controles .c-marque {
+  font-family: var(--f-mono);
+}
+
+.controles li[data-ok="true"] .c-marque {
+  color: var(--ok);
+}
+
+.controles li[data-ok="false"][data-bloquant="true"] .c-marque {
+  color: var(--erreur);
+}
+
+.controles li[data-ok="false"][data-bloquant="false"] .c-marque {
+  color: var(--alerte-texte);
+}
+
+.controles .c-tag {
+  font-family: var(--f-mono);
+  font-size: 0.7rem;
+  color: var(--doux);
+}

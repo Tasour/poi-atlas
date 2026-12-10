@@ -14,6 +14,7 @@ import { createServer } from 'node:http';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { Journal, idDeRun } from './events.mjs';
+import { ajouterDecision, etatArbitrage, lireDecisions } from './decisions.mjs';
 import { lancerRun } from './runner.mjs';
 import { projeter } from '../build/console.mjs';
 import { MIME, resoudre } from '../scripts/serve.mjs';
@@ -79,6 +80,15 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
       return json(res, 200, { run: id, evenements });
     }
 
+    if (url.pathname === '/api/decisions') {
+      const id = url.searchParams.get('run');
+      const dossierRun = join(RACINE_RUNS, id);
+      if (!existsSync(dossierRun)) return json(res, 404, { erreur: `run inconnu : ${id}` });
+      const evenements = lireJournal(RACINE_RUNS, id) ?? [];
+      const cas = projeter(evenements).revue.cas;
+      return json(res, 200, { run: id, ...etatArbitrage(dossierRun, cas), lignes: lireDecisions(dossierRun) });
+    }
+
     if (url.pathname === '/api/state') {
       const id = url.searchParams.get('run');
       const evenements = lireJournal(RACINE_RUNS, id);
@@ -131,6 +141,24 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
         desabonner();
       });
       return;
+    }
+
+    if (url.pathname === '/decision' && req.method === 'POST') {
+      let corps = '';
+      for await (const morceau of req) corps += morceau;
+      let d = {};
+      try {
+        d = JSON.parse(corps || '{}');
+      } catch {
+        return json(res, 400, { erreur: 'corps JSON invalide' });
+      }
+      if (!d.run) return json(res, 400, { erreur: 'run manquant' });
+      const dossierRun = join(RACINE_RUNS, d.run);
+      if (!existsSync(join(dossierRun, 'events.jsonl'))) {
+        return json(res, 404, { erreur: `run inconnu : ${d.run}` });
+      }
+      const r = ajouterDecision(dossierRun, { cas: d.cas, action: d.action, motif: d.motif });
+      return json(res, r.ecrit ? 201 : 200, r);
     }
 
     if (url.pathname === '/run' && req.method === 'POST') {

@@ -4,6 +4,25 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P10 — Revue et pré-vol (2026-12-10)
+
+- **Revue** : trois files (doublons, hors-pool, manquants), comparaison côte à côte avec
+  similarité, seuil et écart en mètres, arbitrage au clavier `F` / `K` / `S` / `R` / `U`.
+  File **FIFO** : le cas le plus ancien passe en premier, sinon on arbitre deux fois le même.
+- **`decisions.jsonl`** append-only par run, validé, **idempotent** : réémettre la même décision
+  n'écrit rien, et `annuler` remet le cas dans la file sans effacer l'historique.
+- **Enrichissement** : une pastille par champ (coordonnées, image, résumé, horaires) et les
+  pourcentages — un taux global cache quel champ manque.
+- **Score** : histogramme en D3 coloré par tier, curseurs de seuil A/B qui recalculent la
+  répartition en direct, sans perdre un point (A ne peut pas passer sous B).
+- **Build** : pré-vol avec `✓` / `⚠` / `✗`, verdict explicite « build impossible » seulement
+  s'il reste un bloquant.
+- Tests : 10 unitaires sur l'arbitrage et la répartition, 7 de contrat sur `decisions.jsonl`,
+  11 e2e (clavier, persistance, rechargement, seuils, a11y des quatre vues).
+- Correctifs : la file n'était pas FIFO (horodatages identiques, tri instable) — la projection
+  empile maintenant dans l'ordre d'émission ; et `ouvrir()` écrasait `vue` dans l'URL, donc un
+  rechargement ramenait toujours sur la vue d'ensemble.
+
 ### P9 — Vues avancées de la console (2026-12-10)
 
 - Console en **quatre onglets** : Vue d'ensemble, Vivier, Collecte, Mentions. `tablist` complet

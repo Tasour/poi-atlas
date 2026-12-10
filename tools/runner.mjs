@@ -205,6 +205,97 @@ export async function lancerRun({
       cle: 'saturation',
       valeur: `${etage.id}:${poi}`,
     });
+
+    // après le vivier : les cas d'arbitrage que la revue humaine devra trancher
+    if (etage.id === 'pool') {
+      const cas = [
+        {
+          id: 'cas-ta-prohm',
+          type: 'doublon',
+          a: { id: 'Q1803382', nom: 'Ta Prohm', source: 'wikidata', mentions: 14, domaines: 9, image: true, resume: true },
+          b: { id: 'osm:node/4421', nom: 'Prasat Ta Prohm', source: 'osm', mentions: 2, domaines: 1, image: false, resume: false },
+          similarite: 0.91,
+          distance_m: 45,
+          seuil: 0.85,
+        },
+        {
+          id: 'cas-angkor-granularite',
+          type: 'doublon',
+          a: { id: 'Q43473', nom: 'Angkor Vat', source: 'wikidata', mentions: 41, domaines: 18, image: true, resume: true },
+          b: { id: 'Q163607', nom: 'Parc archéologique d’Angkor', source: 'wikidata', mentions: 33, domaines: 15, image: false, resume: true },
+          similarite: 0.72,
+          distance_m: 900,
+          seuil: 0.85,
+        },
+        {
+          id: 'cas-prasat-kravan',
+          type: 'hors_pool',
+          a: { id: 'Q1004343', nom: 'Prasat Kravan', source: 'crawl', mentions: 3, domaines: 2, image: false, resume: false },
+          similarite: 0,
+          seuil: 0.85,
+        },
+        {
+          id: 'cas-koh-ker',
+          type: 'hors_pool',
+          a: { id: 'Q2289226', nom: 'Koh Ker', source: 'crawl', mentions: 5, domaines: 3, image: true, resume: true },
+          similarite: 0,
+          seuil: 0.85,
+        },
+        {
+          id: 'cas-manquant-banteay-chmar',
+          type: 'manquant',
+          a: { id: 'Q806166', nom: 'Banteay Chhmar', source: 'wikivoyage', mentions: 4, domaines: 3, image: true, resume: true },
+          similarite: 0,
+          seuil: 0.85,
+        },
+      ];
+      for (const c of cas) {
+        journal.ecrire({ t: 'review.case', le: new Date().toISOString(), ...c });
+      }
+    }
+
+    // enrichissement : une pastille par POI
+    if (etage.id === 'enrich') {
+      CANDIDATS.slice(0, total).forEach(([id], i) => {
+        journal.ecrire({
+          t: 'enrich.item',
+          le: new Date().toISOString(),
+          id,
+          coord: i % 11 !== 10,
+          image: i % 4 !== 3,
+          resume: i % 3 !== 2,
+          horaires: i % 5 < 2,
+        });
+      });
+    }
+
+    // score : une ligne par POI, répartie pour que les seuils 6 / 4 donnent 9 / 4 / 2
+    if (etage.id === 'score') {
+      const notes = [8.9, 8.4, 8.1, 7.6, 7.2, 6.9, 6.4, 6.2, 6.1, 5.8, 5.4, 4.6, 4.1, 3.2, 2.4];
+      CANDIDATS.forEach(([id, nom], i) => {
+        const score = notes[i % notes.length];
+        journal.ecrire({
+          t: 'score.item',
+          le: new Date().toISOString(),
+          id,
+          nom,
+          score,
+          tier: score >= 6 ? 'A' : score >= 4 ? 'B' : 'C',
+        });
+      });
+    }
+
+    // pré-vol du build : les contrôles bloquants et les avertissements
+    if (etage.id === 'artifacts') {
+      const controles = [
+        { id: 'coordonnees', ok: true, bloquant: true, message: '14 lieux sur 15 ont des coordonnées dans la bbox' },
+        { id: 'images', ok: false, bloquant: false, message: '3 lieux sans image : fiches dégradées mais publiables' },
+        { id: 'attribution', ok: true, bloquant: true, message: 'toutes les images portent auteur et licence' },
+        { id: 'budget', ok: true, bloquant: true, message: '3,5 Mo pour un plafond de 8 Mo' },
+        { id: 'resumes', ok: false, bloquant: false, message: '2 lieux sans résumé Wikipédia' },
+      ];
+      for (const c of controles) journal.ecrire({ t: 'build.check', le: new Date().toISOString(), ...c });
+    }
   }
 
   // répartition des tiers, telle que le score la produirait

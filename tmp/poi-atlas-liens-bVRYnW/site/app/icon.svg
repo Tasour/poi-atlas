@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="poi-atlas">
+  <rect width="512" height="512" rx="112" fill="#17171a"/>
+  <!-- trois cercles de taille décroissante : la légende des tiers -->
+  <circle cx="196" cy="180" r="58" fill="#e2493a"/>
+  <circle cx="300" cy="256" r="42" fill="#d9a33a"/>
+  <circle cx="372" cy="330" r="26" fill="#8fa3b8"/>
+  <!-- la ligne d'horizon de la carte -->
+  <path d="M96 400h320" stroke="#fbfaf8" stroke-opacity="0.22" stroke-width="14" stroke-linecap="round"/>
+</svg>

@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -794,7 +794,7 @@ features:
     titre: "La console a quatre vues en onglets accessibles au clavier"
     statut: done
     tests:
-      - tests/e2e/console-vues.test.mjs::les quatre onglets existent et un seul panneau est visible
+      - tests/e2e/console-vues.test.mjs::les onglets existent, dans l ordre attendu, et un seul panneau est visible
       - tests/e2e/console-vues.test.mjs::le clavier navigue entre les onglets
       - tests/e2e/console-vues.test.mjs::la vue choisie est conservee dans l URL
     preuve: docs/evidence/P9-vivier.png
@@ -884,7 +884,101 @@ features:
   - id: FEAT-080
     phase: P10
     titre: "Les decisions de la revue sont idempotentes au rejeu"
-    statut: planned
-    tests: []
-    preuve: null
+    statut: done
+    tests:
+      - tests/unit/decisions.test.mjs::rejouer le meme journal donne le meme resultat
+      - tests/contract/decisions.test.mjs::le rejeu des decisions est idempotent, meme fichier lu deux fois
+      - tests/contract/decisions.test.mjs::la meme decision deux fois n ecrit rien la seconde fois
+    preuve: docs/evidence/P10-revue.png
     garde: "Une decision non idempotente corrompt tout le build suivant"
+
+  - id: FEAT-130
+    phase: P10
+    titre: "La revue compare deux candidats avec similarite, seuil et ecart"
+    statut: done
+    tests:
+      - tests/e2e/console-revue.test.mjs::la revue montre un cas a comparer, avec ses mesures
+      - tests/e2e/console-revue.test.mjs::les trois files sont proposees avec leur compte
+    preuve: null
+    garde: "Arbitrer sans voir la mesure revient a tirer a pile ou face"
+
+  - id: FEAT-131
+    phase: P10
+    titre: "La file se vide par le cas le plus ancien"
+    statut: done
+    tests:
+      - "tests/e2e/console-revue.test.mjs::la file est FIFO : le cas le plus ancien passe en premier"
+    preuve: null
+    garde: "Une file qui change d ordre fait arbitrer deux fois le meme cas"
+
+  - id: FEAT-132
+    phase: P10
+    titre: "Le clavier arbitre (F, K, S, R, U) et rien d autre"
+    statut: done
+    tests:
+      - tests/e2e/console-revue.test.mjs::la touche F enregistre une fusion et avance la file
+      - tests/e2e/console-revue.test.mjs::U annule la derniere decision et remet le cas dans la file
+      - tests/e2e/console-revue.test.mjs::les raccourcis sont inactifs hors de la vue revue
+    preuve: null
+    garde: "Un raccourci global qui ecrit dans un champ de saisie est un piege"
+
+  - id: FEAT-133
+    phase: P10
+    titre: "Une decision survit au rechargement et un annuler remet le cas dans la file"
+    statut: done
+    tests:
+      - tests/e2e/console-revue.test.mjs::la decision survit a un rechargement de la page
+      - tests/unit/decisions.test.mjs::annuler retire le cas sans effacer les autres
+      - tests/contract/decisions.test.mjs::annuler apres coup remet le cas dans la file
+    preuve: null
+    garde: "Se tromper doit etre rattrapable : sinon personne n ose arbitrer"
+
+  - id: FEAT-134
+    phase: P10
+    titre: "Une action inconnue ou une ligne mal formee est ignoree, jamais devinee"
+    statut: done
+    tests:
+      - tests/unit/decisions.test.mjs::une action inconnue est ignoree, jamais devinee
+      - tests/unit/decisions.test.mjs::une ligne mal formee ne casse pas le rejeu
+      - tests/contract/decisions.test.mjs::une action inconnue ou un cas vide est refuse
+    preuve: null
+    garde: "Deviner une action transforme une erreur de saisie en decision"
+
+  - id: FEAT-135
+    phase: P10
+    titre: "Les seuils du score recalculent la repartition sans perdre un point"
+    statut: done
+    tests:
+      - tests/e2e/console-revue.test.mjs::les seuils du score recalculent la repartition en direct
+      - tests/unit/decisions.test.mjs::la repartition suit les seuils, A au-dessus de B
+      - tests/unit/decisions.test.mjs::les seuils egaux ne perdent aucun point
+      - tests/unit/decisions.test.mjs::l histogramme couvre toutes les valeurs et se termine sur la plus haute
+    preuve: docs/evidence/P10-score.png
+    garde: "Une repartition qui perd des points cache des lieux hors carte"
+
+  - id: FEAT-136
+    phase: P10
+    titre: "L enrichissement montre la completude champ par champ"
+    statut: done
+    tests:
+      - tests/e2e/console-revue.test.mjs::l enrichissement affiche une pastille par champ et les pourcentages
+    preuve: docs/evidence/P10-enrichissement.png
+    garde: "Un taux global cache quel champ manque"
+
+  - id: FEAT-137
+    phase: P10
+    titre: "Le pre-vol du build distingue bloquant et avertissement"
+    statut: done
+    tests:
+      - tests/e2e/console-revue.test.mjs::le pre-vol du build distingue bloquant et avertissement
+    preuve: docs/evidence/P10-build.png
+    garde: "Un avertissement presente comme bloquant fait corriger ce qui n empeche rien"
+
+  - id: FEAT-138
+    phase: P10
+    titre: "Les quatre vues de la revue passent l audit d accessibilite"
+    statut: done
+    tests:
+      - tests/e2e/console-revue.test.mjs::les quatre nouvelles vues passent l audit d accessibilite
+    preuve: null
+    garde: "Les curseurs et les listes de controles sont rarement audites"

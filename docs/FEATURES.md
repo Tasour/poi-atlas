@@ -130,7 +130,7 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
-| ✓ | **FEAT-120** La console a quatre vues en onglets accessibles au clavier | Un onglet sans navigation clavier n existe pas vraiment | `les quatre onglets existent et un seul panneau est visible`<br>`le clavier navigue entre les onglets`<br>`la vue choisie est conservee dans l URL` | ✓ |
+| ✓ | **FEAT-120** La console a quatre vues en onglets accessibles au clavier | Un onglet sans navigation clavier n existe pas vraiment | `les onglets existent, dans l ordre attendu, et un seul panneau est visible`<br>`le clavier navigue entre les onglets`<br>`la vue choisie est conservee dans l URL` | ✓ |
 | ✓ | **FEAT-121** Le vivier liste les candidats avec source, statut et raison d exclusion | Un candidat exclu sans raison visible est un candidat perdu en silence | `le vivier liste les candidats avec source, statut et raison`<br>`les candidats admis et exclus sont comptes separement`<br>`un candidat exclu sans raison ne casse rien` | — |
 | ✓ | **FEAT-122** Le filtre du vivier reduit la liste et affiche ce qu il fait | Un filtre muet laisse croire que la collecte n a rien trouve | `le filtre du vivier reduit la liste et le dit` | — |
 | ✓ | **FEAT-123** Le vivier est borne sans fausser les compteurs | Borner l affichage sans borner le compteur inverse les deux nombres | `le vivier est borne a 2000 candidats`<br>`un etat vide expose des collections utilisables par l interface` | — |
@@ -140,9 +140,18 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-127** Le filtre des mentions isole les ambiguites et les pages sans entite | Sans filtre, la sur-detection du gazetteer passe inapercue | `le filtre des mentions se limite aux pages sans entite`<br>`les mentions sont bornees a 500 pages` | — |
 | ✓ | **FEAT-128** Les trois vues avancees passent l audit d accessibilite | Les tableaux et les zones defilantes sont les premiers oublies | `les trois vues ne presentent aucune violation d accessibilite serieuse` | — |
 
-## P10 — 0/1 terminées
+## P10 — 10/10 terminées
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
-| ○ | **FEAT-080** Les decisions de la revue sont idempotentes au rejeu | Une decision non idempotente corrompt tout le build suivant | — | — |
+| ✓ | **FEAT-080** Les decisions de la revue sont idempotentes au rejeu | Une decision non idempotente corrompt tout le build suivant | `rejouer le meme journal donne le meme resultat`<br>`le rejeu des decisions est idempotent, meme fichier lu deux fois`<br>`la meme decision deux fois n ecrit rien la seconde fois` | ✓ |
+| ✓ | **FEAT-130** La revue compare deux candidats avec similarite, seuil et ecart | Arbitrer sans voir la mesure revient a tirer a pile ou face | `la revue montre un cas a comparer, avec ses mesures`<br>`les trois files sont proposees avec leur compte` | — |
+| ✓ | **FEAT-131** La file se vide par le cas le plus ancien | Une file qui change d ordre fait arbitrer deux fois le meme cas | `la file est FIFO : le cas le plus ancien passe en premier` | — |
+| ✓ | **FEAT-132** Le clavier arbitre (F, K, S, R, U) et rien d autre | Un raccourci global qui ecrit dans un champ de saisie est un piege | `la touche F enregistre une fusion et avance la file`<br>`U annule la derniere decision et remet le cas dans la file`<br>`les raccourcis sont inactifs hors de la vue revue` | — |
+| ✓ | **FEAT-133** Une decision survit au rechargement et un annuler remet le cas dans la file | Se tromper doit etre rattrapable : sinon personne n ose arbitrer | `la decision survit a un rechargement de la page`<br>`annuler retire le cas sans effacer les autres`<br>`annuler apres coup remet le cas dans la file` | — |
+| ✓ | **FEAT-134** Une action inconnue ou une ligne mal formee est ignoree, jamais devinee | Deviner une action transforme une erreur de saisie en decision | `une action inconnue est ignoree, jamais devinee`<br>`une ligne mal formee ne casse pas le rejeu`<br>`une action inconnue ou un cas vide est refuse` | — |
+| ✓ | **FEAT-135** Les seuils du score recalculent la repartition sans perdre un point | Une repartition qui perd des points cache des lieux hors carte | `les seuils du score recalculent la repartition en direct`<br>`la repartition suit les seuils, A au-dessus de B`<br>`les seuils egaux ne perdent aucun point`<br>`l histogramme couvre toutes les valeurs et se termine sur la plus haute` | ✓ |
+| ✓ | **FEAT-136** L enrichissement montre la completude champ par champ | Un taux global cache quel champ manque | `l enrichissement affiche une pastille par champ et les pourcentages` | ✓ |
+| ✓ | **FEAT-137** Le pre-vol du build distingue bloquant et avertissement | Un avertissement presente comme bloquant fait corriger ce qui n empeche rien | `le pre-vol du build distingue bloquant et avertissement` | ✓ |
+| ✓ | **FEAT-138** Les quatre vues de la revue passent l audit d accessibilite | Les curseurs et les listes de controles sont rarement audites | `les quatre nouvelles vues passent l audit d accessibilite` | — |
 

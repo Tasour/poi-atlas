@@ -5,7 +5,7 @@
  * deux choses : suivre un run en direct par SSE, ou rejouer un journal terminé à
  * une vitesse choisie — et l'état affiché est le même dans les deux cas.
  */
-import { projeter } from '../build/console.mjs';
+import { casRestants, histogramme, projeter, repartitionTiers, rejouerDecisions } from '../build/console.mjs';
 
 const $ = (sel) => document.querySelector(sel);
 const d3 = window.d3;
@@ -19,9 +19,12 @@ const etatUI = {
   annonceDerniere: 0,
   annonceTexte: '',
   vue: 'apercu',
+  fileActive: 'doublon',
+  decisions: [],
+  seuils: { A: 6, B: 4 },
 };
 
-const VUES = ['apercu', 'pool', 'crawl', 'mentions'];
+const VUES = ['apercu', 'pool', 'crawl', 'mentions', 'revue', 'enrich', 'score', 'build'];
 const el = (balise, classe, texte) => {
   const n = document.createElement(balise);
   if (classe) n.className = classe;
@@ -381,6 +384,9 @@ function rendreCrawl(etat) {
 
 function rendreMentions(etat) {
   $('#compte-mentions').textContent = String(etat.mentionsResume.spans);
+  $('#compte-revue').textContent = String(
+    casRestants(etat.revue.cas, etatUI.decisions).length,
+  );
 
   const filtre = $('#filtre-mentions').value;
   const pages = etat.mentions.filter((m) => {
@@ -429,7 +435,276 @@ function rendreMentions(etat) {
   }
 }
 
+// ---------------------------------------------------------------- revue
+
+const TYPES_FILES = [
+  ['doublon', 'Doublons'],
+  ['hors_pool', 'Hors-pool'],
+  ['manquant', 'Manquants'],
+];
+
+async function chargerDecisions() {
+  if (!etatUI.run) return;
+  try {
+    const r = await fetch(`/api/decisions?run=${encodeURIComponent(etatUI.run)}`);
+    if (!r.ok) return;
+    const d = await r.json();
+    etatUI.decisions = d.lignes ?? [];
+  } catch {
+    /* hors ligne : on garde ce qu'on a */
+  }
+}
+
+function casDeLaFile(etat) {
+  // la projection empile dans l'ordre d'émission : la file se vide par le plus ancien
+  return etat.revue.cas.filter((c) => c.type === etatUI.fileActive);
+}
+
+function rendreRevue(etat) {
+  const cas = casDeLaFile(etat);
+  const pris = rejouerDecisions(etatUI.decisions);
+  const restants = casRestants(cas, etatUI.decisions);
+  const arbitres = cas.length - restants.length;
+
+  $('#compte-revue').textContent = String(restants.length);
+
+  const files = $('#files-revue');
+  files.replaceChildren();
+  for (const [type, libelle] of TYPES_FILES) {
+    const n = etat.revue.cas.filter((c) => c.type === type).length;
+    const b = el('button', null, `${libelle} ${n}`);
+    b.type = 'button';
+    b.setAttribute('aria-pressed', String(type === etatUI.fileActive));
+    b.addEventListener('click', () => {
+      etatUI.fileActive = type;
+      rendre(true);
+    });
+    files.append(b);
+  }
+
+  $('#revue-compte').textContent = `${arbitres} arbitré(s) sur ${cas.length} · ${restants.length} restant(s) dans cette file`;
+
+  const zone = $('#carte-revue');
+  zone.replaceChildren();
+
+  if (!restants.length) {
+    const p = el('p', 'message', cas.length ? 'File vide : tout est arbitré.' : 'Aucun cas dans cette file.');
+    zone.append(p);
+    return;
+  }
+
+  const c = restants[0];
+  const duel = el('div', 'duel');
+  for (const cote of [c.a, c.b].filter(Boolean)) {
+    const boite = el('div', 'duel-cote');
+    boite.append(el('h3', null, cote.nom));
+    const dl = el('dl');
+    for (const [k, v] of [
+      ['identifiant', cote.id],
+      ['source', SOURCES_NOMS[cote.source] ?? cote.source],
+      ['mentions', cote.mentions ?? '—'],
+      ['domaines', cote.domaines ?? '—'],
+      ['image', cote.image ? 'oui' : 'non'],
+      ['résumé', cote.resume ? 'oui' : 'non'],
+    ]) {
+      dl.append(el('dt', null, k), el('dd', null, String(v)));
+    }
+    boite.append(dl);
+    duel.append(boite);
+  }
+  zone.append(duel);
+
+  const mesure = el('p', 'duel-mesure');
+  if (c.similarite !== null) {
+    mesure.append(
+      document.createTextNode('similarité '),
+      el('strong', null, c.similarite.toFixed(2).replace('.', ',')),
+      document.createTextNode(` · seuil ${String(c.seuil).replace('.', ',')}`),
+    );
+  }
+  if (c.distance_m !== null) {
+    mesure.append(document.createTextNode(` · écart ${fmt(c.distance_m)} m`));
+  }
+  if (c.type === 'hors_pool') {
+    mesure.append(document.createTextNode('candidat hors vivier structuré · décision attendue : intégrer ou rejeter'));
+  }
+  zone.append(mesure);
+
+  const actions = el('div', 'revue-actions');
+  for (const [action, libelle] of [
+    ['fusionner', 'Fusionner'],
+    ['garder', 'Garder distincts'],
+    ['partiel', 'Fusion partielle'],
+    ['rejeter', 'Rejeter'],
+    ['annuler', 'Annuler la dernière'],
+  ]) {
+    const b = el('button', null, libelle);
+    b.type = 'button';
+    b.dataset.action = action;
+    b.addEventListener('click', () => decider(action));
+    actions.append(b);
+  }
+  zone.append(actions);
+  void pris;
+}
+
+async function decider(action) {
+  const etat = etatUI.dernierEtat;
+  if (!etat || !etatUI.run) return;
+  const restants = casRestants(casDeLaFile(etat), etatUI.decisions);
+
+  if (action === 'annuler') {
+    // on annule la dernière décision de cette file, sans effacer le journal
+    const derniere = [...etatUI.decisions]
+      .reverse()
+      .find((d) => casDeLaFile(etat).some((c) => c.id === d.cas));
+    if (!derniere) return;
+    await envoyerDecision(derniere.cas, 'annuler');
+    return;
+  }
+
+  const cible = restants[0];
+  if (!cible) return;
+  await envoyerDecision(cible.id, action);
+}
+
+async function envoyerDecision(cas, action) {
+  const r = await fetch('/decision', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ run: etatUI.run, cas, action }),
+  });
+  if (!r.ok) return;
+  const { ecrit, decision } = await r.json();
+  if (ecrit) etatUI.decisions.push(decision);
+  rendre(true);
+}
+
+// ---------------------------------------------------------------- enrichissement
+
+function rendreEnrich(etat) {
+  const dl = $('#enrich-resume');
+  dl.replaceChildren();
+  const r = etat.enrichResume;
+  const pct = (n) => (r.total ? `${Math.round((n / r.total) * 100)} %` : '—');
+  for (const [k, v] of [
+    ['lieux enrichis', r.total],
+    ['coordonnées', `${r.coord} (${pct(r.coord)})`],
+    ['image', `${r.image} (${pct(r.image)})`],
+    ['résumé', `${r.resume} (${pct(r.resume)})`],
+    ['horaires', `${r.horaires} (${pct(r.horaires)})`],
+  ]) {
+    dl.append(el('dt', null, k), el('dd', null, fmt(v).replace(/^\s+|\s+$/g, '')));
+  }
+
+  const grille = $('#grille-enrich');
+  grille.replaceChildren();
+  for (const item of etat.enrich.slice(0, 200)) {
+    const ligne = el('div', 'pastilles-ligne');
+    ligne.append(el('span', 'p-nom', item.id));
+    const marques = el('span');
+    for (const [cle, symbole] of [
+      ['coord', 'c'],
+      ['image', 'i'],
+      ['resume', 'r'],
+      ['horaires', 'h'],
+    ]) {
+      const pastille = el('span', item[cle] ? 'pastille-ok' : 'pastille-ko', item[cle] ? '●' : '○');
+      pastille.title = `${cle} : ${item[cle] ? 'renseigné' : 'manquant'}`;
+      marques.append(pastille, document.createTextNode(` ${symbole} `));
+    }
+    ligne.append(marques);
+    grille.append(ligne);
+  }
+  if (!etat.enrich.length) grille.append(el('p', 'message', 'Aucun enrichissement encore.'));
+}
+
+// ---------------------------------------------------------------- score
+
+function rendreScore(etat) {
+  const seuils = etatUI.seuils;
+  $('#seuil-a').value = String(seuils.A);
+  $('#seuil-b').value = String(seuils.B);
+  $('#seuil-a-valeur').textContent = seuils.A.toFixed(1).replace('.', ',');
+  $('#seuil-b-valeur').textContent = seuils.B.toFixed(1).replace('.', ',');
+
+  const tranches = histogramme(etat.scores, 0.5);
+  const svg = d3.select('#graphe-score');
+  svg.selectAll('*').remove();
+  const largeur = svg.node().clientWidth || 800;
+  const hauteur = 140;
+
+  if (tranches.length) {
+    const x = d3.scaleBand().domain(tranches.map((t) => t.de)).range([0, largeur]).padding(0.15);
+    const y = d3.scaleLinear().domain([0, d3.max(tranches, (t) => t.n) || 1]).range([hauteur - 24, 4]);
+    svg
+      .selectAll('rect')
+      .data(tranches)
+      .join('rect')
+      .attr('x', (t) => x(t.de))
+      .attr('y', (t) => y(t.n))
+      .attr('width', x.bandwidth())
+      .attr('height', (t) => hauteur - 24 - y(t.n))
+      .attr('fill', (t) => (t.de + 0.5 >= seuils.A ? 'var(--tier-a)' : t.de + 0.5 >= seuils.B ? 'var(--tier-b)' : 'var(--tier-c)'));
+    svg
+      .selectAll('text')
+      .data(tranches)
+      .join('text')
+      .attr('x', (t) => x(t.de) + x.bandwidth() / 2)
+      .attr('y', hauteur - 8)
+      .attr('text-anchor', 'middle')
+      .text((t) => t.de.toFixed(1).replace('.', ','));
+  }
+
+  const rep = repartitionTiers(etat.scores, seuils);
+  const dl = $('#score-repartition');
+  dl.replaceChildren();
+  for (const [k, v] of Object.entries(rep)) dl.append(el('dt', null, `tier ${k}`), el('dd', null, fmt(v)));
+}
+
+// ---------------------------------------------------------------- build
+
+function rendreBuild(etat) {
+  const { contrôles, bloquants, avertissements } = etat.build;
+  const verdict = $('#build-verdict');
+  if (!contrôles.length) {
+    verdict.textContent = 'Aucun contrôle exécuté.';
+    verdict.dataset.etat = 'attente';
+  } else if (bloquants) {
+    verdict.textContent = `${bloquants} contrôle(s) bloquant(s) : build impossible`;
+    verdict.dataset.etat = 'erreur';
+  } else if (avertissements) {
+    verdict.textContent = `${avertissements} avertissement(s), aucun bloquant : build possible`;
+    verdict.dataset.etat = 'alerte';
+  } else {
+    verdict.textContent = 'Tous les contrôles passent.';
+    verdict.dataset.etat = 'ok';
+  }
+
+  const liste = $('#liste-controles');
+  liste.replaceChildren();
+  for (const c of contrôles) {
+    const li = el('li');
+    li.dataset.ok = String(c.ok);
+    li.dataset.bloquant = String(c.bloquant);
+    li.append(
+      el('span', 'c-marque', c.ok ? '✓' : c.bloquant ? '✗' : '⚠'),
+      el('span', null, c.message),
+      el('span', 'c-tag', c.bloquant ? 'bloquant' : 'avertissement'),
+    );
+    liste.append(li);
+  }
+}
+
 // ---------------------------------------------------------------- onglets
+
+/** Écrit run et vue dans l'URL, sans jamais en perdre un. */
+function majUrl() {
+  const p = new URLSearchParams();
+  if (etatUI.run) p.set('run', etatUI.run);
+  p.set('vue', etatUI.vue);
+  history.replaceState(null, '', `?${p.toString()}`);
+}
 
 function montrerVue(vue) {
   etatUI.vue = vue;
@@ -441,7 +716,7 @@ function montrerVue(vue) {
     onglet.tabIndex = actif ? 0 : -1;
     panneau.hidden = !actif;
   }
-  history.replaceState(null, '', `?run=${encodeURIComponent(etatUI.run ?? '')}&vue=${vue}`);
+  majUrl();
   rendre(true);
 }
 
@@ -500,12 +775,23 @@ function rendre(forcer = false) {
     rendreCrawl(etat);
   } else if (etatUI.vue === 'mentions') {
     rendreMentions(etat);
+  } else if (etatUI.vue === 'revue') {
+    rendreRevue(etat);
+  } else if (etatUI.vue === 'enrich') {
+    rendreEnrich(etat);
+  } else if (etatUI.vue === 'score') {
+    rendreScore(etat);
+  } else if (etatUI.vue === 'build') {
+    rendreBuild(etat);
   }
 
   // les compteurs d'onglets sont utiles quelle que soit la vue
   $('#compte-pool').textContent = String(etat.pool.length);
   $('#compte-crawl').textContent = String(etat.crawl.pages);
   $('#compte-mentions').textContent = String(etat.mentionsResume.spans);
+  $('#compte-revue').textContent = String(
+    casRestants(etat.revue.cas, etatUI.decisions).length,
+  );
 
   annoncer(etat);
 }
@@ -575,7 +861,8 @@ function suivre(id) {
 async function ouvrir(id) {
   const facteur = Number($('#vitesse').value);
   etatUI.run = id;
-  history.replaceState(null, '', `?run=${encodeURIComponent(id)}`);
+  majUrl();
+  await chargerDecisions();
   if (facteur > 0) await rejouer(id, facteur);
   else suivre(id);
 }
@@ -622,6 +909,31 @@ for (const sel of ['#filtre-pool-statut', '#filtre-pool-source', '#filtre-mentio
   $(sel).addEventListener('change', () => rendre(true));
 }
 brancherOnglets();
+
+// raccourcis de la revue : actifs seulement sur cette vue, jamais dans un champ de saisie
+const RACCOURCIS = { f: 'fusionner', k: 'garder', s: 'partiel', r: 'rejeter', u: 'annuler' };
+document.addEventListener('keydown', (e) => {
+  if (etatUI.vue !== 'revue') return;
+  const cible = e.target;
+  if (cible instanceof HTMLInputElement || cible instanceof HTMLSelectElement || cible instanceof HTMLTextAreaElement) return;
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const action = RACCOURCIS[e.key.toLowerCase()];
+  if (!action) return;
+  e.preventDefault();
+  decider(action);
+});
+
+for (const [id, cle] of [['#seuil-a', 'A'], ['#seuil-b', 'B']]) {
+  $(id).addEventListener('input', (e) => {
+    etatUI.seuils[cle] = Number(e.target.value);
+    // A ne peut pas descendre sous B, sinon la répartition n'a plus de sens
+    if (etatUI.seuils.A < etatUI.seuils.B) {
+      if (cle === 'A') etatUI.seuils.B = etatUI.seuils.A;
+      else etatUI.seuils.A = etatUI.seuils.B;
+    }
+    rendre(true);
+  });
+}
 $('#vider').addEventListener('click', () => {
   etatUI.evenements = etatUI.evenements.filter((e) => e.t !== 'log');
   rendre(true);

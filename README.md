@@ -65,7 +65,8 @@ Rien à compiler : l'application est en modules ES natifs. Les dépendances sont
 | P7 | Export KMZ | ✓ fermée |
 | P8 | Console d'acquisition | ✓ fermée |
 | P9 | Vues avancées | ✓ fermée |
-| P10 | File de revue | P10 en cours |
+| P10 | Revue et pré-vol | ✓ fermée |
+| P11–P13 | Pipeline réel | P11 en cours |
 | P8–P10 | Console d'acquisition | à venir |
 | P11–P13 | Pipeline de collecte | à venir |
 | P14–P15 | Run Cambodge et durcissement | à venir |

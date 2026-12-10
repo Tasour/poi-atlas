@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Carte — poi-atlas</title>
+    <meta
+      name="description"
+      content="Carte plein écran des lieux à voir, filtrable par importance et par catégorie, utilisable hors ligne."
+    />
+    <meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121213" media="(prefers-color-scheme: dark)" />
+    <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css" />
+    <link rel="stylesheet" href="css/app.css" />
+    <link rel="stylesheet" href="css/carte.css" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+  </head>
+  <body class="page-carte">
+    <a class="saut" href="#panneau">Aller à la liste des lieux</a>
+
+    <div id="carte" class="carte"></div>
+
+    <header class="bandeau">
+      <a class="retour" href="index.html">Catalogue</a>
+      <h1 id="titre-destination">Carte</h1>
+      <p id="sous-titre" class="sous-titre"></p>
+    </header>
+
+    <div class="filtres" role="group" aria-label="Filtres">
+      <fieldset class="filtres-tiers">
+        <legend class="sr">Importance</legend>
+        <label class="puce"><input type="checkbox" name="tier" value="A" checked /><span>A<em class="sr"> — immanquables</em></span></label>
+        <label class="puce"><input type="checkbox" name="tier" value="B" checked /><span>B<em class="sr"> — à voir</em></span></label>
+        <label class="puce"><input type="checkbox" name="tier" value="C" checked /><span>C<em class="sr"> — si sur place</em></span></label>
+      </fieldset>
+
+      <label class="filtres-cat">
+        <span class="sr">Catégorie</span>
+        <select id="categorie"></select>
+      </label>
+
+      <label class="filtres-recherche">
+        <span class="sr">Rechercher un lieu</span>
+        <input id="recherche" type="search" placeholder="Rechercher un lieu" autocomplete="off" />
+      </label>
+    </div>
+
+    <p id="etat" class="etat etat-carte" role="status" aria-live="polite"></p>
+
+    <aside id="panneau" class="panneau" aria-label="Liste des lieux">
+      <button id="poignee" class="poignee" type="button" aria-expanded="false" aria-controls="liste">
+        <span class="poignee-trait" aria-hidden="true"></span>
+        <span id="compte">Chargement…</span>
+      </button>
+      <ul id="liste" class="liste"></ul>
+      <div id="fiche" class="fiche" hidden></div>
+    </aside>
+
+    <template id="modele-ligne">
+      <li>
+        <button class="ligne" type="button">
+          <span class="ligne-tier" aria-hidden="true"></span>
+          <span class="ligne-nom"></span>
+          <span class="ligne-cat"></span>
+        </button>
+      </li>
+    </template>
+
+    <noscript>
+      <p class="message">La carte se construit dans le navigateur et ne peut pas s'afficher sans JavaScript.</p>
+    </noscript>
+
+    <script type="module" src="js/carte.js"></script>
+  </body>
+</html>

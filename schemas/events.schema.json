@@ -35,6 +35,18 @@
     },
     {
       "$ref": "#/$defs/mentions_item"
+    },
+    {
+      "$ref": "#/$defs/review_case"
+    },
+    {
+      "$ref": "#/$defs/enrich_item"
+    },
+    {
+      "$ref": "#/$defs/score_item"
+    },
+    {
+      "$ref": "#/$defs/build_check"
     }
   ],
   "$defs": {
@@ -447,6 +459,186 @@
       "required": [
         "url",
         "entites"
+      ]
+    },
+    "review_case": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        }
+      ],
+      "properties": {
+        "t": {
+          "const": "review.case"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "enum": [
+            "doublon",
+            "hors_pool",
+            "manquant"
+          ]
+        },
+        "a": {
+          "$ref": "#/$defs/candidat_revu"
+        },
+        "b": {
+          "$ref": "#/$defs/candidat_revu"
+        },
+        "similarite": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "distance_m": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "seuil": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "a"
+      ]
+    },
+    "candidat_revu": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "nom": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "mentions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "domaines": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "image": {
+          "type": "boolean"
+        },
+        "resume": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "nom"
+      ]
+    },
+    "enrich_item": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        }
+      ],
+      "properties": {
+        "t": {
+          "const": "enrich.item"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "coord": {
+          "type": "boolean"
+        },
+        "image": {
+          "type": "boolean"
+        },
+        "resume": {
+          "type": "boolean"
+        },
+        "horaires": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "coord",
+        "image",
+        "resume"
+      ]
+    },
+    "score_item": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        }
+      ],
+      "properties": {
+        "t": {
+          "const": "score.item"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nom": {
+          "type": "string"
+        },
+        "score": {
+          "type": "number",
+          "minimum": 0
+        },
+        "tier": {
+          "enum": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "nom",
+        "score",
+        "tier"
+      ]
+    },
+    "build_check": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        }
+      ],
+      "properties": {
+        "t": {
+          "const": "build.check"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "bloquant": {
+          "type": "boolean"
+        },
+        "message": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "ok",
+        "bloquant",
+        "message"
       ]
     }
   }

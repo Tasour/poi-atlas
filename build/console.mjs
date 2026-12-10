@@ -83,6 +83,11 @@ export function etatVide() {
     crawl: { pages: 0, domaines: {}, file: 0, capAtteint: 0 },
     mentions: [],
     mentionsResume: { pages: 0, spans: 0, ambigus: 0 },
+    revue: { cas: [], parType: { doublon: 0, hors_pool: 0, manquant: 0 } },
+    enrich: [],
+    enrichResume: { coord: 0, image: 0, resume: 0, horaires: 0, total: 0 },
+    scores: [],
+    build: { contrôles: [], bloquants: 0, avertissements: 0 },
   };
 }
 
@@ -234,6 +239,52 @@ export function appliquer(etat, e) {
       break;
     }
 
+    case 'review.case': {
+      // on empile dans l'ordre d'émission : la file se vide par le plus ancien
+      etat.revue.cas.push({
+        id: e.id,
+        type: e.type,
+        a: e.a,
+        b: e.b ?? null,
+        similarite: e.similarite ?? null,
+        distance_m: e.distance_m ?? null,
+        seuil: e.seuil ?? 0.85,
+        le: e.le,
+      });
+      if (etat.revue.cas.length > 500) etat.revue.cas.shift();
+      etat.revue.parType[e.type] = (etat.revue.parType[e.type] ?? 0) + 1;
+      break;
+    }
+
+    case 'enrich.item': {
+      etat.enrich.unshift({ id: e.id, coord: e.coord, image: e.image, resume: e.resume, horaires: e.horaires ?? false });
+      etat.enrich.length = Math.min(etat.enrich.length, 2000);
+      etat.enrichResume.total++;
+      if (e.coord) etat.enrichResume.coord++;
+      if (e.image) etat.enrichResume.image++;
+      if (e.resume) etat.enrichResume.resume++;
+      if (e.horaires) etat.enrichResume.horaires++;
+      break;
+    }
+
+    case 'score.item': {
+      etat.scores.push({ id: e.id, nom: e.nom, score: e.score, tier: e.tier });
+      etat.scores.length = Math.min(etat.scores.length, 2000);
+      break;
+    }
+
+    case 'build.check': {
+      etat.build.contrôles.push({
+        id: e.id,
+        ok: e.ok,
+        bloquant: Boolean(e.bloquant),
+        message: e.message,
+      });
+      if (!e.ok && e.bloquant) etat.build.bloquants++;
+      if (!e.ok && !e.bloquant) etat.build.avertissements++;
+      break;
+    }
+
     case 'log':
       etat.log.unshift({ le: e.le, niveau: e.niveau, etage: e.etage ?? null, msg: e.msg });
       etat.log.length = Math.min(etat.log.length, 5000);
@@ -280,6 +331,60 @@ export function finaliser(etat) {
   const fait = etat.etages.reduce((n, e) => n + e.faits, 0);
   etat.run.progression = attendu ? Math.min(1, fait / attendu) : 0;
   return etat;
+}
+
+/** Actions d'arbitrage acceptées. Toute autre valeur est ignorée, jamais devinée. */
+export const ACTIONS_REVUE = ['fusionner', 'garder', 'partiel', 'rejeter', 'annuler'];
+
+/**
+ * Rejoue les décisions d'arbitrage. Fonction pure et **idempotente** : la dernière
+ * décision d'un cas gagne, quel que soit le nombre de fois où le fichier est relu.
+ * Une décision `annuler` retire le cas de la liste des arbitrés.
+ */
+export function rejouerDecisions(lignes) {
+  const parCas = new Map();
+  for (const l of lignes) {
+    if (!l || typeof l.cas !== 'string') continue;
+    if (!ACTIONS_REVUE.includes(l.action)) continue;
+    if (l.action === 'annuler') parCas.delete(l.cas);
+    else parCas.set(l.cas, { action: l.action, le: l.le ?? null, motif: l.motif ?? null });
+  }
+  return parCas;
+}
+
+/** Reste-t-il des cas à arbitrer ? */
+export function casRestants(cas, decisions) {
+  const pris = rejouerDecisions(decisions);
+  return cas.filter((c) => !pris.has(c.id));
+}
+
+/**
+ * Répartition des tiers pour des seuils donnés, du plus haut au plus bas.
+ * Le score est croissant : A si ≥ seuilA, B si ≥ seuilB, C sinon.
+ */
+export function repartitionTiers(scores, seuils) {
+  const compte = { A: 0, B: 0, C: 0 };
+  for (const s of scores) {
+    const v = typeof s === 'number' ? s : s.score;
+    if (v >= seuils.A) compte.A++;
+    else if (v >= seuils.B) compte.B++;
+    else compte.C++;
+  }
+  return compte;
+}
+
+/** Histogramme du score, en tranches de `pas`. */
+export function histogramme(scores, pas = 0.5) {
+  const valeurs = scores.map((s) => (typeof s === 'number' ? s : s.score));
+  if (!valeurs.length) return [];
+  const max = Math.max(...valeurs);
+  const n = Math.ceil(max / pas) || 1;
+  const tranches = Array.from({ length: n }, (_, i) => ({ de: i * pas, a: (i + 1) * pas, n: 0 }));
+  for (const v of valeurs) {
+    const i = Math.min(n - 1, Math.floor(v / pas));
+    tranches[i].n++;
+  }
+  return tranches;
 }
 
 /** Journal complet → état projeté. */

@@ -49,6 +49,10 @@
         <button role="tab" id="tab-pool" aria-controls="vue-pool" aria-selected="false" tabindex="-1">Vivier <span class="compte" id="compte-pool">0</span></button>
         <button role="tab" id="tab-crawl" aria-controls="vue-crawl" aria-selected="false" tabindex="-1">Collecte <span class="compte" id="compte-crawl">0</span></button>
         <button role="tab" id="tab-mentions" aria-controls="vue-mentions" aria-selected="false" tabindex="-1">Mentions <span class="compte" id="compte-mentions">0</span></button>
+        <button role="tab" id="tab-revue" aria-controls="vue-revue" aria-selected="false" tabindex="-1">Revue <span class="compte" id="compte-revue">0</span></button>
+        <button role="tab" id="tab-enrich" aria-controls="vue-enrich" aria-selected="false" tabindex="-1">Enrichissement</button>
+        <button role="tab" id="tab-score" aria-controls="vue-score" aria-selected="false" tabindex="-1">Score</button>
+        <button role="tab" id="tab-build" aria-controls="vue-build" aria-selected="false" tabindex="-1">Build</button>
       </div>
     </nav>
 
@@ -179,6 +183,56 @@
             <span class="filtres-compte" id="mentions-compte">—</span>
           </div>
           <div class="mentions" id="liste-mentions" tabindex="0" role="region" aria-label="Pages avec mentions détectées"></div>
+        </section>
+      </div>
+      <!-- revue -->
+      <div class="panneaux" role="tabpanel" id="vue-revue" aria-labelledby="tab-revue" tabindex="0" hidden>
+        <section class="carte large" aria-labelledby="t-revue">
+          <h2 id="t-revue">File de revue</h2>
+          <div class="files" id="files-revue" role="group" aria-label="Files d'arbitrage"></div>
+          <p class="revue-compte" id="revue-compte" role="status" aria-live="polite">—</p>
+          <div id="carte-revue"></div>
+          <p class="revue-raccourcis" id="revue-raccourcis">
+            <kbd>F</kbd> fusionner · <kbd>K</kbd> garder distincts · <kbd>S</kbd> fusion partielle ·
+            <kbd>R</kbd> rejeter · <kbd>U</kbd> annuler la dernière décision
+          </p>
+        </section>
+      </div>
+
+      <!-- enrichissement -->
+      <div class="panneaux" role="tabpanel" id="vue-enrich" aria-labelledby="tab-enrich" tabindex="0" hidden>
+        <section class="carte large" aria-labelledby="t-enrich">
+          <h2 id="t-enrich">Complétude des fiches</h2>
+          <dl class="compteurs" id="enrich-resume"></dl>
+          <div class="grille-pastilles" id="grille-enrich"></div>
+          <p class="legende">
+            <span class="pastille-ok">●</span> renseigné ·
+            <span class="pastille-ko">○</span> manquant
+          </p>
+        </section>
+      </div>
+
+      <!-- score -->
+      <div class="panneaux" role="tabpanel" id="vue-score" aria-labelledby="tab-score" tabindex="0" hidden>
+        <section class="carte large" aria-labelledby="t-score">
+          <h2 id="t-score">Distribution du score</h2>
+          <svg id="graphe-score" class="graphe grand" role="img" aria-label="Histogramme des scores par tranche"></svg>
+          <div class="seuils">
+            <label>Seuil A <input type="range" id="seuil-a" min="0" max="10" step="0.1" value="6" /></label>
+            <output id="seuil-a-valeur">6,0</output>
+            <label>Seuil B <input type="range" id="seuil-b" min="0" max="10" step="0.1" value="4" /></label>
+            <output id="seuil-b-valeur">4,0</output>
+          </div>
+          <dl class="compteurs" id="score-repartition"></dl>
+        </section>
+      </div>
+
+      <!-- build -->
+      <div class="panneaux" role="tabpanel" id="vue-build" aria-labelledby="tab-build" tabindex="0" hidden>
+        <section class="carte large" aria-labelledby="t-build">
+          <h2 id="t-build">Pré-vol du build</h2>
+          <p class="valeur" id="build-verdict">—</p>
+          <ul class="controles" id="liste-controles"></ul>
         </section>
       </div>
     </main>

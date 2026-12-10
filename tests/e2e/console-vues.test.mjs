@@ -50,13 +50,19 @@ async function vue(nom) {
   await page.waitForFunction((v) => !document.querySelector(`#vue-${v}`).hidden, nom, { timeout: 5000 });
 }
 
-test('les quatre onglets existent et un seul panneau est visible', async () => {
+test('les onglets existent, dans l ordre attendu, et un seul panneau est visible', async () => {
   const onglets = await page.locator('[role="tab"]').allTextContents();
-  assert.equal(onglets.length, 4);
+  assert.ok(onglets.length >= 4, `${onglets.length} onglets`);
   assert.match(onglets[0], /Vue d'ensemble/);
   assert.match(onglets[1], /Vivier/);
   assert.match(onglets[2], /Collecte/);
   assert.match(onglets[3], /Mentions/);
+
+  // chaque onglet contrôle un panneau qui existe
+  const controles = await page.locator('[role="tab"]').evaluateAll((t) => t.map((x) => x.getAttribute('aria-controls')));
+  for (const id of controles) {
+    assert.equal(await page.locator(`#${id}`).count(), 1, `panneau manquant : ${id}`);
+  }
 
   const visibles = await page.locator('[role="tabpanel"]:not([hidden])').count();
   assert.equal(visibles, 1, 'un seul panneau doit être visible');
@@ -64,18 +70,23 @@ test('les quatre onglets existent et un seul panneau est visible', async () => {
 
 test('le clavier navigue entre les onglets', async () => {
   await page.focus('#tab-apercu');
+  const debut = await page.evaluate(() => document.activeElement?.id ?? 'aucun');
+  assert.equal(debut, 'tab-apercu', `le focus n'est pas sur l'onglet : ${debut}`);
   await page.keyboard.press('ArrowRight');
   assert.equal(await page.getAttribute('#tab-pool', 'aria-selected'), 'true');
+  // End va au dernier onglet, quel qu'en soit le nombre
   await page.keyboard.press('End');
-  assert.equal(await page.getAttribute('#tab-mentions', 'aria-selected'), 'true');
+  const dernier = await page.locator('[role="tab"]').last().getAttribute('id');
+  assert.equal(await page.getAttribute(`#${dernier}`, 'aria-selected'), 'true');
   await page.keyboard.press('Home');
   assert.equal(await page.getAttribute('#tab-apercu', 'aria-selected'), 'true');
   // un seul onglet est dans l'ordre de tabulation
   const tabindex = await page.locator('[role="tab"]').evaluateAll((t) => t.map((x) => x.tabIndex));
-  assert.deepEqual(tabindex, [0, -1, -1, -1]);
+  assert.equal(tabindex.filter((v) => v === 0).length, 1, tabindex.join(','));
+  assert.ok(tabindex.slice(1).every((v) => v === -1), tabindex.join(','));
 
   await page.keyboard.press('ArrowLeft');
-  assert.equal(await page.getAttribute('#tab-mentions', 'aria-selected'), 'true', 'la boucle doit revenir au dernier');
+  assert.equal(await page.getAttribute(`#${dernier}`, 'aria-selected'), 'true', 'la boucle doit revenir au dernier');
 });
 
 test('le vivier liste les candidats avec source, statut et raison', async () => {
