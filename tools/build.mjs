@@ -183,6 +183,18 @@ export async function construire({
   if (manifesteSw) {
     manifeste = manifesteServiceWorker({ version: maj, fichiers });
     writeFileSync(join(racine, manifesteSw), json(manifeste));
+
+    // Chaque déploiement doit produire un `sw.js` différent : sans cela le navigateur
+    // garde l'ancien service worker et sert la donnée du premier jour indéfiniment
+    // (mesuré : 15 lieux affichés sur téléphone pour 1 020 publiés).
+    const fichierSw = join(racine, 'sw.js');
+    if (existsSync(fichierSw)) {
+      const source = readFileSync(fichierSw, 'utf8');
+      const marque = /const VERSION = '[^']*';/;
+      if (marque.test(source)) {
+        writeFileSync(fichierSw, source.replace(marque, `const VERSION = '${manifeste.empreinte}';`));
+      }
+    }
   }
 
   const st = statistiques(master.pois);

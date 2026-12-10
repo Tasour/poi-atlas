@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -879,6 +879,28 @@ features:
       - tests/e2e/console-vues.test.mjs::les trois vues ne presentent aucune violation d accessibilite serieuse
     preuve: null
     garde: "Les tableaux et les zones defilantes sont les premiers oublies"
+
+  # ---- P22 · mise a jour de la PWA -----------------------------------------
+  - id: FEAT-250
+    phase: P22
+    titre: "Chaque deploiement produit un sw.js different"
+    statut: done
+    tests:
+      - "tests/e2e/mise-a-jour.test.mjs::sw.js porte la version du manifeste : un deploiement produit un fichier different"
+      - tests/e2e/mise-a-jour.test.mjs::un deploiement remplace le cache installe et purge l ancien
+    preuve: docs/evidence/P22-mise-a-jour-pwa.md
+    garde: "Un sw.js fige sert la donnee du premier jour indefiniment"
+
+  - id: FEAT-251
+    phase: P22
+    titre: "Les donnees de carte se rafraichissent, le statique reste en cache"
+    statut: done
+    tests:
+      - tests/e2e/mise-a-jour.test.mjs::une donnee modifiee apres coup est servie a la visite suivante
+      - "tests/e2e/mise-a-jour.test.mjs::le cache n est pas fige : la donnee restauree revient"
+      - tests/e2e/hors-ligne.test.mjs::en mode avion, la carte s ouvre avec le fond schematique et ses lieux
+    preuve: docs/evidence/P22-mise-a-jour-pwa.md
+    garde: "Cache-first sur une donnee quotidienne = carte figee"
 
   # ---- P21 · qualite de la fusion ------------------------------------------
   - id: FEAT-240

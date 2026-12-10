@@ -4,6 +4,20 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P22 — La PWA ne se fige plus (2026-12-11)
+
+- **Symptôme** : sur téléphone, le catalogue affichait **15 lieux** (la fixture) alors que le
+  site en publiait 1 020.
+- **Cause** : `sw.js` servait tout en cache d'abord, et son fichier **n'avait jamais changé**
+  depuis sa création — le navigateur n'installait donc aucune mise à jour. Contenu quotidien
+  derrière une stratégie immuable, avec une version de worker figée.
+- **Correctifs** : `VERSION` injectée dans `sw.js` à chaque build ; données en **réseau
+  d'abord** (200 Ko, la justesse vaut 100 ms) ; HTML en réseau d'abord ; statique en cache ;
+  reconstruction du cache et purge de l'ancien ; bandeau « Nouvelle version — Recharger ».
+- **Quatre tests nouveaux**, contre le serveur statique (le poste de pilotage désactive le
+  worker : un test mené là ne prouverait rien) — dont celui qui manquait depuis le début :
+  une donnée modifiée est servie à la visite suivante.
+
 ### P21 — Qualité de la fusion (2026-12-11)
 
 - **Doublons de graphie** : « Angkor Wat » / « Angkor Vat » se rejoignent par distance

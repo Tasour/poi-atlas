@@ -255,3 +255,10 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-242** Une etiquette OSM faible ne fait pas un lieu de voyage | Des garages et des boutiques tagues attraction polluaient 300 points | `une etiquette OSM faible ne fait pas un lieu de voyage` | ✓ |
 | ✓ | **FEAT-243** Une fiche sans photo Wikidata peut prendre l image de son article Wikipedia | Se priver d une image licenciee par ignorance de la source est un manque | `le meta compte les trous reels, sans les inventer`<br>`media sans licence rejete` | — |
 
+## P22 — 2/2 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-250** Chaque deploiement produit un sw.js different | Un sw.js fige sert la donnee du premier jour indefiniment | `sw.js porte la version du manifeste : un deploiement produit un fichier different`<br>`un deploiement remplace le cache installe et purge l ancien` | ✓ |
+| ✓ | **FEAT-251** Les donnees de carte se rafraichissent, le statique reste en cache | Cache-first sur une donnee quotidienne = carte figee | `une donnee modifiee apres coup est servie a la visite suivante`<br>`le cache n est pas fige : la donnee restauree revient`<br>`en mode avion, la carte s ouvre avec le fond schematique et ses lieux` | ✓ |
+
