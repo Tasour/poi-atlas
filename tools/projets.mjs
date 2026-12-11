@@ -20,6 +20,7 @@ export const ETATS = {
   JAMAIS: 'jamais',
   EN_COURS: 'en cours',
   COMPLET: 'complet',
+  A_ENRICHIR: 'complet · à enrichir',
   PARTIEL: 'partiel',
   INTERROMPU: 'interrompu',
 };
@@ -101,8 +102,11 @@ export function etatTuile({ enCours = false, certificat = null, derniere = null,
 
   // un certificat absent n'est pas un certificat vert
   if (!certificat) return { etat: ETATS.PARTIEL, manques: ['certificat absent'], nbPoi };
+  // un bloquant rouge = « partiel » : la carte n'est pas fiable sur ce point
   if (bloquants.length) return { etat: ETATS.PARTIEL, manques, nbPoi };
-  if (manques.length) return { etat: ETATS.PARTIEL, manques, nbPoi };
+  // bloquants verts mais lignes informatives rouges (images, listings, saturation) :
+  // le solide est là, l'enrichissement ne l'est pas. Le dire sans dégrader le label.
+  if (manques.length) return { etat: ETATS.A_ENRICHIR, manques, nbPoi };
   return { etat: ETATS.COMPLET, manques: [], nbPoi };
 }
 

@@ -1,0 +1,4457 @@
+{
+ "version": "1.0",
+ "slug": "thailande",
+ "plans": [
+  {
+   "id": "economique-60",
+   "profil": "economique",
+   "jours": 60,
+   "jours_calendrier": 82,
+   "couverture": 75.2,
+   "manquants": 112,
+   "complet": false,
+   "usd": 581,
+   "km": 11612,
+   "temps_h": 537.8,
+   "etapes": 276,
+   "A": 42,
+   "B": 234,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "nuit": null,
+     "etapes": 1,
+     "km": 317,
+     "minutes": 436
+    },
+    {
+     "jour": 2,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 501
+    },
+    {
+     "jour": 3,
+     "nuit": null,
+     "etapes": 3,
+     "km": 227,
+     "minutes": 517
+    },
+    {
+     "jour": 4,
+     "nuit": null,
+     "etapes": 4,
+     "km": 133,
+     "minutes": 505
+    },
+    {
+     "jour": 5,
+     "nuit": null,
+     "etapes": 2,
+     "km": 233,
+     "minutes": 434
+    },
+    {
+     "jour": 6,
+     "nuit": null,
+     "etapes": 2,
+     "km": 278,
+     "minutes": 484
+    },
+    {
+     "jour": 7,
+     "nuit": null,
+     "etapes": 4,
+     "km": 118,
+     "minutes": 488
+    },
+    {
+     "jour": 8,
+     "nuit": null,
+     "etapes": 3,
+     "km": 177,
+     "minutes": 463
+    },
+    {
+     "jour": 9,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 461
+    },
+    {
+     "jour": 10,
+     "nuit": null,
+     "etapes": 3,
+     "km": 222,
+     "minutes": 497
+    },
+    {
+     "jour": 11,
+     "nuit": null,
+     "etapes": 3,
+     "km": 44,
+     "minutes": 319
+    },
+    {
+     "jour": 12,
+     "nuit": null,
+     "etapes": 4,
+     "km": 115,
+     "minutes": 502
+    },
+    {
+     "jour": 13,
+     "nuit": null,
+     "etapes": 5,
+     "km": 40,
+     "minutes": 479
+    },
+    {
+     "jour": 14,
+     "nuit": null,
+     "etapes": 5,
+     "km": 5,
+     "minutes": 455
+    },
+    {
+     "jour": 15,
+     "nuit": null,
+     "etapes": 5,
+     "km": 51,
+     "minutes": 475
+    },
+    {
+     "jour": 16,
+     "nuit": null,
+     "etapes": 6,
+     "km": 36,
+     "minutes": 535
+    },
+    {
+     "jour": 17,
+     "nuit": null,
+     "etapes": 5,
+     "km": 6,
+     "minutes": 456
+    },
+    {
+     "jour": 18,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 531
+    },
+    {
+     "jour": 19,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 529
+    },
+    {
+     "jour": 20,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 517
+    },
+    {
+     "jour": 21,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 502
+    },
+    {
+     "jour": 22,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 530
+    },
+    {
+     "jour": 23,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 514
+    },
+    {
+     "jour": 24,
+     "nuit": null,
+     "etapes": 5,
+     "km": 26,
+     "minutes": 434
+    },
+    {
+     "jour": 25,
+     "nuit": null,
+     "etapes": 5,
+     "km": 49,
+     "minutes": 473
+    },
+    {
+     "jour": 26,
+     "nuit": null,
+     "etapes": 6,
+     "km": 5,
+     "minutes": 530
+    },
+    {
+     "jour": 27,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 499
+    },
+    {
+     "jour": 28,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 488
+    },
+    {
+     "jour": 29,
+     "nuit": null,
+     "etapes": 6,
+     "km": 10,
+     "minutes": 523
+    },
+    {
+     "jour": 30,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 535
+    },
+    {
+     "jour": 31,
+     "nuit": null,
+     "etapes": 6,
+     "km": 59,
+     "minutes": 527
+    },
+    {
+     "jour": 32,
+     "nuit": null,
+     "etapes": 5,
+     "km": 88,
+     "minutes": 531
+    },
+    {
+     "jour": 33,
+     "nuit": null,
+     "etapes": 5,
+     "km": 76,
+     "minutes": 533
+    },
+    {
+     "jour": 34,
+     "nuit": null,
+     "etapes": 3,
+     "km": 119,
+     "minutes": 384
+    },
+    {
+     "jour": 35,
+     "nuit": null,
+     "etapes": 3,
+     "km": 188,
+     "minutes": 535
+    },
+    {
+     "jour": 36,
+     "nuit": null,
+     "etapes": 3,
+     "km": 156,
+     "minutes": 440
+    },
+    {
+     "jour": 37,
+     "nuit": null,
+     "etapes": 2,
+     "km": 189,
+     "minutes": 431
+    },
+    {
+     "jour": 38,
+     "nuit": null,
+     "etapes": 3,
+     "km": 237,
+     "minutes": 514
+    },
+    {
+     "jour": 39,
+     "nuit": null,
+     "etapes": 3,
+     "km": 142,
+     "minutes": 470
+    },
+    {
+     "jour": 40,
+     "nuit": null,
+     "etapes": 1,
+     "km": 35,
+     "minutes": 128
+    },
+    {
+     "jour": 41,
+     "nuit": null,
+     "etapes": 1,
+     "km": 330,
+     "minutes": 450
+    },
+    {
+     "jour": 42,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 401
+    },
+    {
+     "jour": 43,
+     "nuit": null,
+     "etapes": 2,
+     "km": 215,
+     "minutes": 415
+    },
+    {
+     "jour": 44,
+     "nuit": null,
+     "etapes": 2,
+     "km": 244,
+     "minutes": 506
+    },
+    {
+     "jour": 45,
+     "nuit": null,
+     "etapes": 1,
+     "km": 465,
+     "minutes": 597
+    },
+    {
+     "jour": 46,
+     "nuit": null,
+     "etapes": 3,
+     "km": 220,
+     "minutes": 509
+    },
+    {
+     "jour": 47,
+     "nuit": null,
+     "etapes": 2,
+     "km": 145,
+     "minutes": 338
+    },
+    {
+     "jour": 48,
+     "nuit": null,
+     "etapes": 1,
+     "km": 206,
+     "minutes": 300
+    },
+    {
+     "jour": 49,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 486
+    },
+    {
+     "jour": 50,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 488
+    },
+    {
+     "jour": 51,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 502
+    },
+    {
+     "jour": 52,
+     "nuit": null,
+     "etapes": 4,
+     "km": 35,
+     "minutes": 457
+    },
+    {
+     "jour": 53,
+     "nuit": null,
+     "etapes": 4,
+     "km": 115,
+     "minutes": 485
+    },
+    {
+     "jour": 54,
+     "nuit": null,
+     "etapes": 3,
+     "km": 163,
+     "minutes": 508
+    },
+    {
+     "jour": 55,
+     "nuit": null,
+     "etapes": 2,
+     "km": 231,
+     "minutes": 491
+    },
+    {
+     "jour": 56,
+     "nuit": null,
+     "etapes": 2,
+     "km": 165,
+     "minutes": 419
+    },
+    {
+     "jour": 57,
+     "nuit": null,
+     "etapes": 2,
+     "km": 104,
+     "minutes": 353
+    },
+    {
+     "jour": 58,
+     "nuit": null,
+     "etapes": 2,
+     "km": 206,
+     "minutes": 404
+    },
+    {
+     "jour": 59,
+     "nuit": null,
+     "etapes": 3,
+     "km": 97,
+     "minutes": 436
+    },
+    {
+     "jour": 60,
+     "nuit": null,
+     "etapes": 3,
+     "km": 117,
+     "minutes": 457
+    },
+    {
+     "jour": 61,
+     "nuit": null,
+     "etapes": 2,
+     "km": 133,
+     "minutes": 445
+    },
+    {
+     "jour": 62,
+     "nuit": null,
+     "etapes": 5,
+     "km": 65,
+     "minutes": 506
+    },
+    {
+     "jour": 63,
+     "nuit": null,
+     "etapes": 3,
+     "km": 216,
+     "minutes": 506
+    },
+    {
+     "jour": 64,
+     "nuit": null,
+     "etapes": 2,
+     "km": 116,
+     "minutes": 276
+    },
+    {
+     "jour": 65,
+     "nuit": null,
+     "etapes": 2,
+     "km": 181,
+     "minutes": 437
+    },
+    {
+     "jour": 66,
+     "nuit": null,
+     "etapes": 3,
+     "km": 183,
+     "minutes": 470
+    },
+    {
+     "jour": 67,
+     "nuit": null,
+     "etapes": 2,
+     "km": 217,
+     "minutes": 416
+    },
+    {
+     "jour": 68,
+     "nuit": null,
+     "etapes": 3,
+     "km": 161,
+     "minutes": 506
+    },
+    {
+     "jour": 69,
+     "nuit": null,
+     "etapes": 5,
+     "km": 37,
+     "minutes": 491
+    },
+    {
+     "jour": 70,
+     "nuit": null,
+     "etapes": 3,
+     "km": 133,
+     "minutes": 415
+    },
+    {
+     "jour": 71,
+     "nuit": null,
+     "etapes": 2,
+     "km": 225,
+     "minutes": 485
+    },
+    {
+     "jour": 72,
+     "nuit": null,
+     "etapes": 2,
+     "km": 137,
+     "minutes": 389
+    },
+    {
+     "jour": 73,
+     "nuit": null,
+     "etapes": 2,
+     "km": 277,
+     "minutes": 482
+    },
+    {
+     "jour": 74,
+     "nuit": null,
+     "etapes": 2,
+     "km": 161,
+     "minutes": 416
+    },
+    {
+     "jour": 75,
+     "nuit": null,
+     "etapes": 1,
+     "km": 16,
+     "minutes": 167
+    },
+    {
+     "jour": 76,
+     "nuit": null,
+     "etapes": 1,
+     "km": 393,
+     "minutes": 578
+    },
+    {
+     "jour": 77,
+     "nuit": null,
+     "etapes": 2,
+     "km": 104,
+     "minutes": 415
+    },
+    {
+     "jour": 78,
+     "nuit": null,
+     "etapes": 3,
+     "km": 128,
+     "minutes": 440
+    },
+    {
+     "jour": 79,
+     "nuit": null,
+     "etapes": 4,
+     "km": 24,
+     "minutes": 446
+    },
+    {
+     "jour": 80,
+     "nuit": null,
+     "etapes": 3,
+     "km": 72,
+     "minutes": 380
+    },
+    {
+     "jour": 81,
+     "nuit": null,
+     "etapes": 2,
+     "km": 152,
+     "minutes": 406
+    },
+    {
+     "jour": 82,
+     "nuit": null,
+     "etapes": 2,
+     "km": 264,
+     "minutes": 453
+    }
+   ]
+  },
+  {
+   "id": "economique-59",
+   "profil": "economique",
+   "jours": 59,
+   "jours_calendrier": 82,
+   "couverture": 74.2,
+   "manquants": 115,
+   "complet": false,
+   "usd": 570,
+   "km": 11402,
+   "temps_h": 529.1,
+   "etapes": 273,
+   "A": 41,
+   "B": 232,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "nuit": null,
+     "etapes": 1,
+     "km": 317,
+     "minutes": 436
+    },
+    {
+     "jour": 2,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 501
+    },
+    {
+     "jour": 3,
+     "nuit": null,
+     "etapes": 3,
+     "km": 227,
+     "minutes": 517
+    },
+    {
+     "jour": 4,
+     "nuit": null,
+     "etapes": 4,
+     "km": 133,
+     "minutes": 505
+    },
+    {
+     "jour": 5,
+     "nuit": null,
+     "etapes": 2,
+     "km": 233,
+     "minutes": 434
+    },
+    {
+     "jour": 6,
+     "nuit": null,
+     "etapes": 2,
+     "km": 278,
+     "minutes": 484
+    },
+    {
+     "jour": 7,
+     "nuit": null,
+     "etapes": 4,
+     "km": 118,
+     "minutes": 488
+    },
+    {
+     "jour": 8,
+     "nuit": null,
+     "etapes": 3,
+     "km": 177,
+     "minutes": 463
+    },
+    {
+     "jour": 9,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 461
+    },
+    {
+     "jour": 10,
+     "nuit": null,
+     "etapes": 3,
+     "km": 222,
+     "minutes": 497
+    },
+    {
+     "jour": 11,
+     "nuit": null,
+     "etapes": 3,
+     "km": 44,
+     "minutes": 319
+    },
+    {
+     "jour": 12,
+     "nuit": null,
+     "etapes": 4,
+     "km": 115,
+     "minutes": 502
+    },
+    {
+     "jour": 13,
+     "nuit": null,
+     "etapes": 5,
+     "km": 40,
+     "minutes": 479
+    },
+    {
+     "jour": 14,
+     "nuit": null,
+     "etapes": 5,
+     "km": 5,
+     "minutes": 455
+    },
+    {
+     "jour": 15,
+     "nuit": null,
+     "etapes": 5,
+     "km": 51,
+     "minutes": 475
+    },
+    {
+     "jour": 16,
+     "nuit": null,
+     "etapes": 6,
+     "km": 36,
+     "minutes": 535
+    },
+    {
+     "jour": 17,
+     "nuit": null,
+     "etapes": 5,
+     "km": 6,
+     "minutes": 456
+    },
+    {
+     "jour": 18,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 531
+    },
+    {
+     "jour": 19,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 529
+    },
+    {
+     "jour": 20,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 517
+    },
+    {
+     "jour": 21,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 502
+    },
+    {
+     "jour": 22,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 530
+    },
+    {
+     "jour": 23,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 514
+    },
+    {
+     "jour": 24,
+     "nuit": null,
+     "etapes": 5,
+     "km": 26,
+     "minutes": 434
+    },
+    {
+     "jour": 25,
+     "nuit": null,
+     "etapes": 5,
+     "km": 49,
+     "minutes": 473
+    },
+    {
+     "jour": 26,
+     "nuit": null,
+     "etapes": 6,
+     "km": 5,
+     "minutes": 530
+    },
+    {
+     "jour": 27,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 499
+    },
+    {
+     "jour": 28,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 488
+    },
+    {
+     "jour": 29,
+     "nuit": null,
+     "etapes": 6,
+     "km": 10,
+     "minutes": 523
+    },
+    {
+     "jour": 30,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 535
+    },
+    {
+     "jour": 31,
+     "nuit": null,
+     "etapes": 6,
+     "km": 59,
+     "minutes": 527
+    },
+    {
+     "jour": 32,
+     "nuit": null,
+     "etapes": 5,
+     "km": 88,
+     "minutes": 531
+    },
+    {
+     "jour": 33,
+     "nuit": null,
+     "etapes": 5,
+     "km": 76,
+     "minutes": 533
+    },
+    {
+     "jour": 34,
+     "nuit": null,
+     "etapes": 3,
+     "km": 119,
+     "minutes": 384
+    },
+    {
+     "jour": 35,
+     "nuit": null,
+     "etapes": 3,
+     "km": 188,
+     "minutes": 535
+    },
+    {
+     "jour": 36,
+     "nuit": null,
+     "etapes": 2,
+     "km": 82,
+     "minutes": 270
+    },
+    {
+     "jour": 37,
+     "nuit": null,
+     "etapes": 2,
+     "km": 189,
+     "minutes": 431
+    },
+    {
+     "jour": 38,
+     "nuit": null,
+     "etapes": 3,
+     "km": 237,
+     "minutes": 514
+    },
+    {
+     "jour": 39,
+     "nuit": null,
+     "etapes": 3,
+     "km": 142,
+     "minutes": 470
+    },
+    {
+     "jour": 40,
+     "nuit": null,
+     "etapes": 1,
+     "km": 35,
+     "minutes": 128
+    },
+    {
+     "jour": 41,
+     "nuit": null,
+     "etapes": 1,
+     "km": 330,
+     "minutes": 450
+    },
+    {
+     "jour": 42,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 401
+    },
+    {
+     "jour": 43,
+     "nuit": null,
+     "etapes": 2,
+     "km": 215,
+     "minutes": 415
+    },
+    {
+     "jour": 44,
+     "nuit": null,
+     "etapes": 2,
+     "km": 244,
+     "minutes": 506
+    },
+    {
+     "jour": 45,
+     "nuit": null,
+     "etapes": 1,
+     "km": 465,
+     "minutes": 597
+    },
+    {
+     "jour": 46,
+     "nuit": null,
+     "etapes": 3,
+     "km": 220,
+     "minutes": 509
+    },
+    {
+     "jour": 47,
+     "nuit": null,
+     "etapes": 2,
+     "km": 145,
+     "minutes": 338
+    },
+    {
+     "jour": 48,
+     "nuit": null,
+     "etapes": 1,
+     "km": 206,
+     "minutes": 300
+    },
+    {
+     "jour": 49,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 486
+    },
+    {
+     "jour": 50,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 488
+    },
+    {
+     "jour": 51,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 502
+    },
+    {
+     "jour": 52,
+     "nuit": null,
+     "etapes": 4,
+     "km": 35,
+     "minutes": 457
+    },
+    {
+     "jour": 53,
+     "nuit": null,
+     "etapes": 4,
+     "km": 115,
+     "minutes": 485
+    },
+    {
+     "jour": 54,
+     "nuit": null,
+     "etapes": 3,
+     "km": 163,
+     "minutes": 508
+    },
+    {
+     "jour": 55,
+     "nuit": null,
+     "etapes": 2,
+     "km": 231,
+     "minutes": 491
+    },
+    {
+     "jour": 56,
+     "nuit": null,
+     "etapes": 2,
+     "km": 165,
+     "minutes": 419
+    },
+    {
+     "jour": 57,
+     "nuit": null,
+     "etapes": 2,
+     "km": 104,
+     "minutes": 353
+    },
+    {
+     "jour": 58,
+     "nuit": null,
+     "etapes": 2,
+     "km": 206,
+     "minutes": 404
+    },
+    {
+     "jour": 59,
+     "nuit": null,
+     "etapes": 3,
+     "km": 97,
+     "minutes": 436
+    },
+    {
+     "jour": 60,
+     "nuit": null,
+     "etapes": 2,
+     "km": 113,
+     "minutes": 303
+    },
+    {
+     "jour": 61,
+     "nuit": null,
+     "etapes": 2,
+     "km": 133,
+     "minutes": 445
+    },
+    {
+     "jour": 62,
+     "nuit": null,
+     "etapes": 5,
+     "km": 65,
+     "minutes": 506
+    },
+    {
+     "jour": 63,
+     "nuit": null,
+     "etapes": 3,
+     "km": 216,
+     "minutes": 506
+    },
+    {
+     "jour": 64,
+     "nuit": null,
+     "etapes": 2,
+     "km": 116,
+     "minutes": 276
+    },
+    {
+     "jour": 65,
+     "nuit": null,
+     "etapes": 2,
+     "km": 181,
+     "minutes": 437
+    },
+    {
+     "jour": 66,
+     "nuit": null,
+     "etapes": 3,
+     "km": 183,
+     "minutes": 470
+    },
+    {
+     "jour": 67,
+     "nuit": null,
+     "etapes": 2,
+     "km": 217,
+     "minutes": 416
+    },
+    {
+     "jour": 68,
+     "nuit": null,
+     "etapes": 3,
+     "km": 161,
+     "minutes": 506
+    },
+    {
+     "jour": 69,
+     "nuit": null,
+     "etapes": 5,
+     "km": 37,
+     "minutes": 491
+    },
+    {
+     "jour": 70,
+     "nuit": null,
+     "etapes": 3,
+     "km": 133,
+     "minutes": 415
+    },
+    {
+     "jour": 71,
+     "nuit": null,
+     "etapes": 2,
+     "km": 225,
+     "minutes": 485
+    },
+    {
+     "jour": 72,
+     "nuit": null,
+     "etapes": 2,
+     "km": 137,
+     "minutes": 389
+    },
+    {
+     "jour": 73,
+     "nuit": null,
+     "etapes": 2,
+     "km": 277,
+     "minutes": 482
+    },
+    {
+     "jour": 74,
+     "nuit": null,
+     "etapes": 2,
+     "km": 161,
+     "minutes": 416
+    },
+    {
+     "jour": 75,
+     "nuit": null,
+     "etapes": 1,
+     "km": 16,
+     "minutes": 167
+    },
+    {
+     "jour": 76,
+     "nuit": null,
+     "etapes": 1,
+     "km": 393,
+     "minutes": 578
+    },
+    {
+     "jour": 77,
+     "nuit": null,
+     "etapes": 2,
+     "km": 104,
+     "minutes": 415
+    },
+    {
+     "jour": 78,
+     "nuit": null,
+     "etapes": 3,
+     "km": 128,
+     "minutes": 440
+    },
+    {
+     "jour": 79,
+     "nuit": null,
+     "etapes": 4,
+     "km": 24,
+     "minutes": 446
+    },
+    {
+     "jour": 80,
+     "nuit": null,
+     "etapes": 3,
+     "km": 72,
+     "minutes": 380
+    },
+    {
+     "jour": 81,
+     "nuit": null,
+     "etapes": 2,
+     "km": 152,
+     "minutes": 406
+    },
+    {
+     "jour": 82,
+     "nuit": null,
+     "etapes": 1,
+     "km": 132,
+     "minutes": 219
+    }
+   ]
+  },
+  {
+   "id": "economique-58",
+   "profil": "economique",
+   "jours": 58,
+   "jours_calendrier": 80,
+   "couverture": 73.3,
+   "manquants": 119,
+   "complet": false,
+   "usd": 561,
+   "km": 11232,
+   "temps_h": 521,
+   "etapes": 269,
+   "A": 41,
+   "B": 228,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "nuit": null,
+     "etapes": 1,
+     "km": 317,
+     "minutes": 436
+    },
+    {
+     "jour": 2,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 501
+    },
+    {
+     "jour": 3,
+     "nuit": null,
+     "etapes": 3,
+     "km": 227,
+     "minutes": 517
+    },
+    {
+     "jour": 4,
+     "nuit": null,
+     "etapes": 4,
+     "km": 133,
+     "minutes": 505
+    },
+    {
+     "jour": 5,
+     "nuit": null,
+     "etapes": 2,
+     "km": 233,
+     "minutes": 434
+    },
+    {
+     "jour": 6,
+     "nuit": null,
+     "etapes": 2,
+     "km": 278,
+     "minutes": 484
+    },
+    {
+     "jour": 7,
+     "nuit": null,
+     "etapes": 4,
+     "km": 118,
+     "minutes": 488
+    },
+    {
+     "jour": 8,
+     "nuit": null,
+     "etapes": 3,
+     "km": 177,
+     "minutes": 463
+    },
+    {
+     "jour": 9,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 461
+    },
+    {
+     "jour": 10,
+     "nuit": null,
+     "etapes": 3,
+     "km": 222,
+     "minutes": 497
+    },
+    {
+     "jour": 11,
+     "nuit": null,
+     "etapes": 3,
+     "km": 44,
+     "minutes": 319
+    },
+    {
+     "jour": 12,
+     "nuit": null,
+     "etapes": 4,
+     "km": 115,
+     "minutes": 502
+    },
+    {
+     "jour": 13,
+     "nuit": null,
+     "etapes": 5,
+     "km": 40,
+     "minutes": 479
+    },
+    {
+     "jour": 14,
+     "nuit": null,
+     "etapes": 5,
+     "km": 5,
+     "minutes": 455
+    },
+    {
+     "jour": 15,
+     "nuit": null,
+     "etapes": 5,
+     "km": 51,
+     "minutes": 475
+    },
+    {
+     "jour": 16,
+     "nuit": null,
+     "etapes": 6,
+     "km": 36,
+     "minutes": 535
+    },
+    {
+     "jour": 17,
+     "nuit": null,
+     "etapes": 5,
+     "km": 6,
+     "minutes": 456
+    },
+    {
+     "jour": 18,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 531
+    },
+    {
+     "jour": 19,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 529
+    },
+    {
+     "jour": 20,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 517
+    },
+    {
+     "jour": 21,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 502
+    },
+    {
+     "jour": 22,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 530
+    },
+    {
+     "jour": 23,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 514
+    },
+    {
+     "jour": 24,
+     "nuit": null,
+     "etapes": 5,
+     "km": 26,
+     "minutes": 434
+    },
+    {
+     "jour": 25,
+     "nuit": null,
+     "etapes": 5,
+     "km": 49,
+     "minutes": 473
+    },
+    {
+     "jour": 26,
+     "nuit": null,
+     "etapes": 6,
+     "km": 5,
+     "minutes": 530
+    },
+    {
+     "jour": 27,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 499
+    },
+    {
+     "jour": 28,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 488
+    },
+    {
+     "jour": 29,
+     "nuit": null,
+     "etapes": 6,
+     "km": 10,
+     "minutes": 523
+    },
+    {
+     "jour": 30,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 535
+    },
+    {
+     "jour": 31,
+     "nuit": null,
+     "etapes": 6,
+     "km": 59,
+     "minutes": 527
+    },
+    {
+     "jour": 32,
+     "nuit": null,
+     "etapes": 5,
+     "km": 88,
+     "minutes": 531
+    },
+    {
+     "jour": 33,
+     "nuit": null,
+     "etapes": 5,
+     "km": 76,
+     "minutes": 533
+    },
+    {
+     "jour": 34,
+     "nuit": null,
+     "etapes": 3,
+     "km": 119,
+     "minutes": 384
+    },
+    {
+     "jour": 35,
+     "nuit": null,
+     "etapes": 3,
+     "km": 188,
+     "minutes": 535
+    },
+    {
+     "jour": 36,
+     "nuit": null,
+     "etapes": 2,
+     "km": 82,
+     "minutes": 270
+    },
+    {
+     "jour": 37,
+     "nuit": null,
+     "etapes": 2,
+     "km": 189,
+     "minutes": 431
+    },
+    {
+     "jour": 38,
+     "nuit": null,
+     "etapes": 3,
+     "km": 237,
+     "minutes": 514
+    },
+    {
+     "jour": 39,
+     "nuit": null,
+     "etapes": 3,
+     "km": 142,
+     "minutes": 470
+    },
+    {
+     "jour": 40,
+     "nuit": null,
+     "etapes": 1,
+     "km": 35,
+     "minutes": 128
+    },
+    {
+     "jour": 41,
+     "nuit": null,
+     "etapes": 1,
+     "km": 330,
+     "minutes": 450
+    },
+    {
+     "jour": 42,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 401
+    },
+    {
+     "jour": 43,
+     "nuit": null,
+     "etapes": 2,
+     "km": 215,
+     "minutes": 415
+    },
+    {
+     "jour": 44,
+     "nuit": null,
+     "etapes": 2,
+     "km": 244,
+     "minutes": 506
+    },
+    {
+     "jour": 45,
+     "nuit": null,
+     "etapes": 1,
+     "km": 465,
+     "minutes": 597
+    },
+    {
+     "jour": 46,
+     "nuit": null,
+     "etapes": 3,
+     "km": 220,
+     "minutes": 509
+    },
+    {
+     "jour": 47,
+     "nuit": null,
+     "etapes": 2,
+     "km": 145,
+     "minutes": 338
+    },
+    {
+     "jour": 48,
+     "nuit": null,
+     "etapes": 1,
+     "km": 206,
+     "minutes": 300
+    },
+    {
+     "jour": 49,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 486
+    },
+    {
+     "jour": 50,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 488
+    },
+    {
+     "jour": 51,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 502
+    },
+    {
+     "jour": 52,
+     "nuit": null,
+     "etapes": 4,
+     "km": 35,
+     "minutes": 457
+    },
+    {
+     "jour": 53,
+     "nuit": null,
+     "etapes": 4,
+     "km": 115,
+     "minutes": 485
+    },
+    {
+     "jour": 54,
+     "nuit": null,
+     "etapes": 3,
+     "km": 163,
+     "minutes": 508
+    },
+    {
+     "jour": 55,
+     "nuit": null,
+     "etapes": 1,
+     "km": 217,
+     "minutes": 326
+    },
+    {
+     "jour": 56,
+     "nuit": null,
+     "etapes": 2,
+     "km": 165,
+     "minutes": 419
+    },
+    {
+     "jour": 57,
+     "nuit": null,
+     "etapes": 2,
+     "km": 104,
+     "minutes": 353
+    },
+    {
+     "jour": 58,
+     "nuit": null,
+     "etapes": 2,
+     "km": 206,
+     "minutes": 404
+    },
+    {
+     "jour": 59,
+     "nuit": null,
+     "etapes": 3,
+     "km": 97,
+     "minutes": 436
+    },
+    {
+     "jour": 60,
+     "nuit": null,
+     "etapes": 2,
+     "km": 113,
+     "minutes": 303
+    },
+    {
+     "jour": 61,
+     "nuit": null,
+     "etapes": 2,
+     "km": 133,
+     "minutes": 445
+    },
+    {
+     "jour": 62,
+     "nuit": null,
+     "etapes": 5,
+     "km": 65,
+     "minutes": 506
+    },
+    {
+     "jour": 63,
+     "nuit": null,
+     "etapes": 3,
+     "km": 216,
+     "minutes": 506
+    },
+    {
+     "jour": 64,
+     "nuit": null,
+     "etapes": 2,
+     "km": 116,
+     "minutes": 276
+    },
+    {
+     "jour": 65,
+     "nuit": null,
+     "etapes": 2,
+     "km": 181,
+     "minutes": 437
+    },
+    {
+     "jour": 66,
+     "nuit": null,
+     "etapes": 3,
+     "km": 183,
+     "minutes": 470
+    },
+    {
+     "jour": 67,
+     "nuit": null,
+     "etapes": 2,
+     "km": 217,
+     "minutes": 416
+    },
+    {
+     "jour": 68,
+     "nuit": null,
+     "etapes": 3,
+     "km": 161,
+     "minutes": 506
+    },
+    {
+     "jour": 69,
+     "nuit": null,
+     "etapes": 5,
+     "km": 37,
+     "minutes": 491
+    },
+    {
+     "jour": 70,
+     "nuit": null,
+     "etapes": 3,
+     "km": 133,
+     "minutes": 415
+    },
+    {
+     "jour": 71,
+     "nuit": null,
+     "etapes": 2,
+     "km": 225,
+     "minutes": 485
+    },
+    {
+     "jour": 72,
+     "nuit": null,
+     "etapes": 2,
+     "km": 137,
+     "minutes": 389
+    },
+    {
+     "jour": 73,
+     "nuit": null,
+     "etapes": 2,
+     "km": 277,
+     "minutes": 482
+    },
+    {
+     "jour": 74,
+     "nuit": null,
+     "etapes": 2,
+     "km": 161,
+     "minutes": 416
+    },
+    {
+     "jour": 75,
+     "nuit": null,
+     "etapes": 1,
+     "km": 16,
+     "minutes": 167
+    },
+    {
+     "jour": 76,
+     "nuit": null,
+     "etapes": 1,
+     "km": 393,
+     "minutes": 578
+    },
+    {
+     "jour": 77,
+     "nuit": null,
+     "etapes": 2,
+     "km": 104,
+     "minutes": 415
+    },
+    {
+     "jour": 78,
+     "nuit": null,
+     "etapes": 3,
+     "km": 128,
+     "minutes": 440
+    },
+    {
+     "jour": 79,
+     "nuit": null,
+     "etapes": 4,
+     "km": 24,
+     "minutes": 446
+    },
+    {
+     "jour": 80,
+     "nuit": null,
+     "etapes": 3,
+     "km": 72,
+     "minutes": 380
+    }
+   ]
+  },
+  {
+   "id": "economique-57",
+   "profil": "economique",
+   "jours": 57,
+   "jours_calendrier": 77,
+   "couverture": 72.1,
+   "manquants": 123,
+   "complet": false,
+   "usd": 554,
+   "km": 11100,
+   "temps_h": 511.6,
+   "etapes": 265,
+   "A": 40,
+   "B": 225,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "nuit": null,
+     "etapes": 1,
+     "km": 317,
+     "minutes": 436
+    },
+    {
+     "jour": 2,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 501
+    },
+    {
+     "jour": 3,
+     "nuit": null,
+     "etapes": 3,
+     "km": 227,
+     "minutes": 517
+    },
+    {
+     "jour": 4,
+     "nuit": null,
+     "etapes": 4,
+     "km": 133,
+     "minutes": 505
+    },
+    {
+     "jour": 5,
+     "nuit": null,
+     "etapes": 2,
+     "km": 233,
+     "minutes": 434
+    },
+    {
+     "jour": 6,
+     "nuit": null,
+     "etapes": 2,
+     "km": 278,
+     "minutes": 484
+    },
+    {
+     "jour": 7,
+     "nuit": null,
+     "etapes": 4,
+     "km": 118,
+     "minutes": 488
+    },
+    {
+     "jour": 8,
+     "nuit": null,
+     "etapes": 3,
+     "km": 177,
+     "minutes": 463
+    },
+    {
+     "jour": 9,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 461
+    },
+    {
+     "jour": 10,
+     "nuit": null,
+     "etapes": 3,
+     "km": 222,
+     "minutes": 497
+    },
+    {
+     "jour": 11,
+     "nuit": null,
+     "etapes": 3,
+     "km": 44,
+     "minutes": 319
+    },
+    {
+     "jour": 12,
+     "nuit": null,
+     "etapes": 4,
+     "km": 115,
+     "minutes": 502
+    },
+    {
+     "jour": 13,
+     "nuit": null,
+     "etapes": 5,
+     "km": 40,
+     "minutes": 479
+    },
+    {
+     "jour": 14,
+     "nuit": null,
+     "etapes": 5,
+     "km": 5,
+     "minutes": 455
+    },
+    {
+     "jour": 15,
+     "nuit": null,
+     "etapes": 5,
+     "km": 51,
+     "minutes": 475
+    },
+    {
+     "jour": 16,
+     "nuit": null,
+     "etapes": 6,
+     "km": 36,
+     "minutes": 535
+    },
+    {
+     "jour": 17,
+     "nuit": null,
+     "etapes": 5,
+     "km": 6,
+     "minutes": 456
+    },
+    {
+     "jour": 18,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 531
+    },
+    {
+     "jour": 19,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 529
+    },
+    {
+     "jour": 20,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 517
+    },
+    {
+     "jour": 21,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 502
+    },
+    {
+     "jour": 22,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 530
+    },
+    {
+     "jour": 23,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 514
+    },
+    {
+     "jour": 24,
+     "nuit": null,
+     "etapes": 5,
+     "km": 26,
+     "minutes": 434
+    },
+    {
+     "jour": 25,
+     "nuit": null,
+     "etapes": 5,
+     "km": 49,
+     "minutes": 473
+    },
+    {
+     "jour": 26,
+     "nuit": null,
+     "etapes": 6,
+     "km": 5,
+     "minutes": 530
+    },
+    {
+     "jour": 27,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 499
+    },
+    {
+     "jour": 28,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 488
+    },
+    {
+     "jour": 29,
+     "nuit": null,
+     "etapes": 6,
+     "km": 10,
+     "minutes": 523
+    },
+    {
+     "jour": 30,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 535
+    },
+    {
+     "jour": 31,
+     "nuit": null,
+     "etapes": 6,
+     "km": 59,
+     "minutes": 527
+    },
+    {
+     "jour": 32,
+     "nuit": null,
+     "etapes": 5,
+     "km": 88,
+     "minutes": 531
+    },
+    {
+     "jour": 33,
+     "nuit": null,
+     "etapes": 5,
+     "km": 76,
+     "minutes": 533
+    },
+    {
+     "jour": 34,
+     "nuit": null,
+     "etapes": 3,
+     "km": 119,
+     "minutes": 384
+    },
+    {
+     "jour": 35,
+     "nuit": null,
+     "etapes": 3,
+     "km": 227,
+     "minutes": 518
+    },
+    {
+     "jour": 36,
+     "nuit": null,
+     "etapes": 3,
+     "km": 205,
+     "minutes": 539
+    },
+    {
+     "jour": 37,
+     "nuit": null,
+     "etapes": 3,
+     "km": 237,
+     "minutes": 514
+    },
+    {
+     "jour": 38,
+     "nuit": null,
+     "etapes": 3,
+     "km": 142,
+     "minutes": 470
+    },
+    {
+     "jour": 39,
+     "nuit": null,
+     "etapes": 1,
+     "km": 35,
+     "minutes": 128
+    },
+    {
+     "jour": 40,
+     "nuit": null,
+     "etapes": 1,
+     "km": 330,
+     "minutes": 450
+    },
+    {
+     "jour": 41,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 401
+    },
+    {
+     "jour": 42,
+     "nuit": null,
+     "etapes": 2,
+     "km": 215,
+     "minutes": 415
+    },
+    {
+     "jour": 43,
+     "nuit": null,
+     "etapes": 2,
+     "km": 244,
+     "minutes": 506
+    },
+    {
+     "jour": 44,
+     "nuit": null,
+     "etapes": 1,
+     "km": 465,
+     "minutes": 597
+    },
+    {
+     "jour": 45,
+     "nuit": null,
+     "etapes": 3,
+     "km": 220,
+     "minutes": 509
+    },
+    {
+     "jour": 46,
+     "nuit": null,
+     "etapes": 2,
+     "km": 145,
+     "minutes": 338
+    },
+    {
+     "jour": 47,
+     "nuit": null,
+     "etapes": 1,
+     "km": 206,
+     "minutes": 300
+    },
+    {
+     "jour": 48,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 486
+    },
+    {
+     "jour": 49,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 488
+    },
+    {
+     "jour": 50,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 502
+    },
+    {
+     "jour": 51,
+     "nuit": null,
+     "etapes": 4,
+     "km": 35,
+     "minutes": 457
+    },
+    {
+     "jour": 52,
+     "nuit": null,
+     "etapes": 4,
+     "km": 115,
+     "minutes": 485
+    },
+    {
+     "jour": 53,
+     "nuit": null,
+     "etapes": 3,
+     "km": 163,
+     "minutes": 508
+    },
+    {
+     "jour": 54,
+     "nuit": null,
+     "etapes": 1,
+     "km": 217,
+     "minutes": 326
+    },
+    {
+     "jour": 55,
+     "nuit": null,
+     "etapes": 2,
+     "km": 165,
+     "minutes": 419
+    },
+    {
+     "jour": 56,
+     "nuit": null,
+     "etapes": 2,
+     "km": 104,
+     "minutes": 353
+    },
+    {
+     "jour": 57,
+     "nuit": null,
+     "etapes": 2,
+     "km": 206,
+     "minutes": 404
+    },
+    {
+     "jour": 58,
+     "nuit": null,
+     "etapes": 3,
+     "km": 97,
+     "minutes": 436
+    },
+    {
+     "jour": 59,
+     "nuit": null,
+     "etapes": 2,
+     "km": 113,
+     "minutes": 303
+    },
+    {
+     "jour": 60,
+     "nuit": null,
+     "etapes": 2,
+     "km": 133,
+     "minutes": 445
+    },
+    {
+     "jour": 61,
+     "nuit": null,
+     "etapes": 5,
+     "km": 65,
+     "minutes": 506
+    },
+    {
+     "jour": 62,
+     "nuit": null,
+     "etapes": 3,
+     "km": 216,
+     "minutes": 506
+    },
+    {
+     "jour": 63,
+     "nuit": null,
+     "etapes": 2,
+     "km": 116,
+     "minutes": 276
+    },
+    {
+     "jour": 64,
+     "nuit": null,
+     "etapes": 2,
+     "km": 181,
+     "minutes": 437
+    },
+    {
+     "jour": 65,
+     "nuit": null,
+     "etapes": 3,
+     "km": 183,
+     "minutes": 470
+    },
+    {
+     "jour": 66,
+     "nuit": null,
+     "etapes": 2,
+     "km": 217,
+     "minutes": 416
+    },
+    {
+     "jour": 67,
+     "nuit": null,
+     "etapes": 3,
+     "km": 161,
+     "minutes": 506
+    },
+    {
+     "jour": 68,
+     "nuit": null,
+     "etapes": 5,
+     "km": 37,
+     "minutes": 491
+    },
+    {
+     "jour": 69,
+     "nuit": null,
+     "etapes": 3,
+     "km": 133,
+     "minutes": 415
+    },
+    {
+     "jour": 70,
+     "nuit": null,
+     "etapes": 2,
+     "km": 225,
+     "minutes": 485
+    },
+    {
+     "jour": 71,
+     "nuit": null,
+     "etapes": 2,
+     "km": 274,
+     "minutes": 479
+    },
+    {
+     "jour": 72,
+     "nuit": null,
+     "etapes": 2,
+     "km": 171,
+     "minutes": 367
+    },
+    {
+     "jour": 73,
+     "nuit": null,
+     "etapes": 2,
+     "km": 81,
+     "minutes": 388
+    },
+    {
+     "jour": 74,
+     "nuit": null,
+     "etapes": 1,
+     "km": 393,
+     "minutes": 578
+    },
+    {
+     "jour": 75,
+     "nuit": null,
+     "etapes": 3,
+     "km": 157,
+     "minutes": 532
+    },
+    {
+     "jour": 76,
+     "nuit": null,
+     "etapes": 4,
+     "km": 62,
+     "minutes": 488
+    },
+    {
+     "jour": 77,
+     "nuit": null,
+     "etapes": 3,
+     "km": 19,
+     "minutes": 291
+    }
+   ]
+  },
+  {
+   "id": "economique-56",
+   "profil": "economique",
+   "jours": 56,
+   "jours_calendrier": 76,
+   "couverture": 71.4,
+   "manquants": 126,
+   "complet": false,
+   "usd": 553,
+   "km": 11072,
+   "temps_h": 504,
+   "etapes": 262,
+   "A": 40,
+   "B": 222,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "nuit": null,
+     "etapes": 1,
+     "km": 317,
+     "minutes": 436
+    },
+    {
+     "jour": 2,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 501
+    },
+    {
+     "jour": 3,
+     "nuit": null,
+     "etapes": 3,
+     "km": 227,
+     "minutes": 517
+    },
+    {
+     "jour": 4,
+     "nuit": null,
+     "etapes": 4,
+     "km": 133,
+     "minutes": 505
+    },
+    {
+     "jour": 5,
+     "nuit": null,
+     "etapes": 2,
+     "km": 233,
+     "minutes": 434
+    },
+    {
+     "jour": 6,
+     "nuit": null,
+     "etapes": 2,
+     "km": 278,
+     "minutes": 484
+    },
+    {
+     "jour": 7,
+     "nuit": null,
+     "etapes": 4,
+     "km": 118,
+     "minutes": 488
+    },
+    {
+     "jour": 8,
+     "nuit": null,
+     "etapes": 3,
+     "km": 177,
+     "minutes": 463
+    },
+    {
+     "jour": 9,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 461
+    },
+    {
+     "jour": 10,
+     "nuit": null,
+     "etapes": 3,
+     "km": 222,
+     "minutes": 497
+    },
+    {
+     "jour": 11,
+     "nuit": null,
+     "etapes": 3,
+     "km": 44,
+     "minutes": 319
+    },
+    {
+     "jour": 12,
+     "nuit": null,
+     "etapes": 4,
+     "km": 115,
+     "minutes": 502
+    },
+    {
+     "jour": 13,
+     "nuit": null,
+     "etapes": 5,
+     "km": 40,
+     "minutes": 479
+    },
+    {
+     "jour": 14,
+     "nuit": null,
+     "etapes": 5,
+     "km": 5,
+     "minutes": 455
+    },
+    {
+     "jour": 15,
+     "nuit": null,
+     "etapes": 5,
+     "km": 51,
+     "minutes": 475
+    },
+    {
+     "jour": 16,
+     "nuit": null,
+     "etapes": 6,
+     "km": 36,
+     "minutes": 535
+    },
+    {
+     "jour": 17,
+     "nuit": null,
+     "etapes": 5,
+     "km": 6,
+     "minutes": 456
+    },
+    {
+     "jour": 18,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 531
+    },
+    {
+     "jour": 19,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 529
+    },
+    {
+     "jour": 20,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 517
+    },
+    {
+     "jour": 21,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 502
+    },
+    {
+     "jour": 22,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 530
+    },
+    {
+     "jour": 23,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 514
+    },
+    {
+     "jour": 24,
+     "nuit": null,
+     "etapes": 5,
+     "km": 26,
+     "minutes": 434
+    },
+    {
+     "jour": 25,
+     "nuit": null,
+     "etapes": 5,
+     "km": 49,
+     "minutes": 473
+    },
+    {
+     "jour": 26,
+     "nuit": null,
+     "etapes": 6,
+     "km": 5,
+     "minutes": 530
+    },
+    {
+     "jour": 27,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 499
+    },
+    {
+     "jour": 28,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 488
+    },
+    {
+     "jour": 29,
+     "nuit": null,
+     "etapes": 6,
+     "km": 10,
+     "minutes": 523
+    },
+    {
+     "jour": 30,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 535
+    },
+    {
+     "jour": 31,
+     "nuit": null,
+     "etapes": 6,
+     "km": 59,
+     "minutes": 527
+    },
+    {
+     "jour": 32,
+     "nuit": null,
+     "etapes": 5,
+     "km": 88,
+     "minutes": 531
+    },
+    {
+     "jour": 33,
+     "nuit": null,
+     "etapes": 5,
+     "km": 76,
+     "minutes": 533
+    },
+    {
+     "jour": 34,
+     "nuit": null,
+     "etapes": 3,
+     "km": 119,
+     "minutes": 384
+    },
+    {
+     "jour": 35,
+     "nuit": null,
+     "etapes": 3,
+     "km": 227,
+     "minutes": 518
+    },
+    {
+     "jour": 36,
+     "nuit": null,
+     "etapes": 3,
+     "km": 262,
+     "minutes": 526
+    },
+    {
+     "jour": 37,
+     "nuit": null,
+     "etapes": 3,
+     "km": 249,
+     "minutes": 527
+    },
+    {
+     "jour": 38,
+     "nuit": null,
+     "etapes": 3,
+     "km": 99,
+     "minutes": 437
+    },
+    {
+     "jour": 39,
+     "nuit": null,
+     "etapes": 1,
+     "km": 330,
+     "minutes": 450
+    },
+    {
+     "jour": 40,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 401
+    },
+    {
+     "jour": 41,
+     "nuit": null,
+     "etapes": 2,
+     "km": 215,
+     "minutes": 415
+    },
+    {
+     "jour": 42,
+     "nuit": null,
+     "etapes": 2,
+     "km": 244,
+     "minutes": 506
+    },
+    {
+     "jour": 43,
+     "nuit": null,
+     "etapes": 1,
+     "km": 465,
+     "minutes": 597
+    },
+    {
+     "jour": 44,
+     "nuit": null,
+     "etapes": 3,
+     "km": 220,
+     "minutes": 509
+    },
+    {
+     "jour": 45,
+     "nuit": null,
+     "etapes": 2,
+     "km": 145,
+     "minutes": 338
+    },
+    {
+     "jour": 46,
+     "nuit": null,
+     "etapes": 1,
+     "km": 206,
+     "minutes": 300
+    },
+    {
+     "jour": 47,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 486
+    },
+    {
+     "jour": 48,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 488
+    },
+    {
+     "jour": 49,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 502
+    },
+    {
+     "jour": 50,
+     "nuit": null,
+     "etapes": 5,
+     "km": 77,
+     "minutes": 533
+    },
+    {
+     "jour": 51,
+     "nuit": null,
+     "etapes": 4,
+     "km": 96,
+     "minutes": 523
+    },
+    {
+     "jour": 52,
+     "nuit": null,
+     "etapes": 1,
+     "km": 137,
+     "minutes": 240
+    },
+    {
+     "jour": 53,
+     "nuit": null,
+     "etapes": 1,
+     "km": 217,
+     "minutes": 326
+    },
+    {
+     "jour": 54,
+     "nuit": null,
+     "etapes": 2,
+     "km": 165,
+     "minutes": 419
+    },
+    {
+     "jour": 55,
+     "nuit": null,
+     "etapes": 2,
+     "km": 104,
+     "minutes": 353
+    },
+    {
+     "jour": 56,
+     "nuit": null,
+     "etapes": 2,
+     "km": 206,
+     "minutes": 404
+    },
+    {
+     "jour": 57,
+     "nuit": null,
+     "etapes": 3,
+     "km": 97,
+     "minutes": 436
+    },
+    {
+     "jour": 58,
+     "nuit": null,
+     "etapes": 2,
+     "km": 113,
+     "minutes": 303
+    },
+    {
+     "jour": 59,
+     "nuit": null,
+     "etapes": 2,
+     "km": 133,
+     "minutes": 445
+    },
+    {
+     "jour": 60,
+     "nuit": null,
+     "etapes": 5,
+     "km": 65,
+     "minutes": 506
+    },
+    {
+     "jour": 61,
+     "nuit": null,
+     "etapes": 3,
+     "km": 216,
+     "minutes": 506
+    },
+    {
+     "jour": 62,
+     "nuit": null,
+     "etapes": 2,
+     "km": 116,
+     "minutes": 276
+    },
+    {
+     "jour": 63,
+     "nuit": null,
+     "etapes": 2,
+     "km": 181,
+     "minutes": 437
+    },
+    {
+     "jour": 64,
+     "nuit": null,
+     "etapes": 3,
+     "km": 183,
+     "minutes": 470
+    },
+    {
+     "jour": 65,
+     "nuit": null,
+     "etapes": 2,
+     "km": 217,
+     "minutes": 416
+    },
+    {
+     "jour": 66,
+     "nuit": null,
+     "etapes": 3,
+     "km": 161,
+     "minutes": 506
+    },
+    {
+     "jour": 67,
+     "nuit": null,
+     "etapes": 5,
+     "km": 37,
+     "minutes": 491
+    },
+    {
+     "jour": 68,
+     "nuit": null,
+     "etapes": 3,
+     "km": 133,
+     "minutes": 415
+    },
+    {
+     "jour": 69,
+     "nuit": null,
+     "etapes": 2,
+     "km": 225,
+     "minutes": 485
+    },
+    {
+     "jour": 70,
+     "nuit": null,
+     "etapes": 2,
+     "km": 274,
+     "minutes": 479
+    },
+    {
+     "jour": 71,
+     "nuit": null,
+     "etapes": 2,
+     "km": 171,
+     "minutes": 367
+    },
+    {
+     "jour": 72,
+     "nuit": null,
+     "etapes": 1,
+     "km": 65,
+     "minutes": 221
+    },
+    {
+     "jour": 73,
+     "nuit": null,
+     "etapes": 1,
+     "km": 393,
+     "minutes": 578
+    },
+    {
+     "jour": 74,
+     "nuit": null,
+     "etapes": 3,
+     "km": 157,
+     "minutes": 532
+    },
+    {
+     "jour": 75,
+     "nuit": null,
+     "etapes": 4,
+     "km": 62,
+     "minutes": 488
+    },
+    {
+     "jour": 76,
+     "nuit": null,
+     "etapes": 3,
+     "km": 19,
+     "minutes": 291
+    }
+   ]
+  },
+  {
+   "id": "economique-55",
+   "profil": "economique",
+   "jours": 55,
+   "jours_calendrier": 73,
+   "couverture": 70.5,
+   "manquants": 130,
+   "complet": false,
+   "usd": 542,
+   "km": 10848,
+   "temps_h": 493.9,
+   "etapes": 258,
+   "A": 40,
+   "B": 218,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "nuit": null,
+     "etapes": 1,
+     "km": 317,
+     "minutes": 436
+    },
+    {
+     "jour": 2,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 501
+    },
+    {
+     "jour": 3,
+     "nuit": null,
+     "etapes": 3,
+     "km": 227,
+     "minutes": 517
+    },
+    {
+     "jour": 4,
+     "nuit": null,
+     "etapes": 4,
+     "km": 133,
+     "minutes": 505
+    },
+    {
+     "jour": 5,
+     "nuit": null,
+     "etapes": 2,
+     "km": 233,
+     "minutes": 434
+    },
+    {
+     "jour": 6,
+     "nuit": null,
+     "etapes": 2,
+     "km": 278,
+     "minutes": 484
+    },
+    {
+     "jour": 7,
+     "nuit": null,
+     "etapes": 4,
+     "km": 118,
+     "minutes": 488
+    },
+    {
+     "jour": 8,
+     "nuit": null,
+     "etapes": 3,
+     "km": 177,
+     "minutes": 463
+    },
+    {
+     "jour": 9,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 461
+    },
+    {
+     "jour": 10,
+     "nuit": null,
+     "etapes": 3,
+     "km": 222,
+     "minutes": 497
+    },
+    {
+     "jour": 11,
+     "nuit": null,
+     "etapes": 3,
+     "km": 44,
+     "minutes": 319
+    },
+    {
+     "jour": 12,
+     "nuit": null,
+     "etapes": 4,
+     "km": 115,
+     "minutes": 502
+    },
+    {
+     "jour": 13,
+     "nuit": null,
+     "etapes": 5,
+     "km": 40,
+     "minutes": 479
+    },
+    {
+     "jour": 14,
+     "nuit": null,
+     "etapes": 5,
+     "km": 5,
+     "minutes": 455
+    },
+    {
+     "jour": 15,
+     "nuit": null,
+     "etapes": 5,
+     "km": 51,
+     "minutes": 475
+    },
+    {
+     "jour": 16,
+     "nuit": null,
+     "etapes": 6,
+     "km": 36,
+     "minutes": 535
+    },
+    {
+     "jour": 17,
+     "nuit": null,
+     "etapes": 5,
+     "km": 6,
+     "minutes": 456
+    },
+    {
+     "jour": 18,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 531
+    },
+    {
+     "jour": 19,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 529
+    },
+    {
+     "jour": 20,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 517
+    },
+    {
+     "jour": 21,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 502
+    },
+    {
+     "jour": 22,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 530
+    },
+    {
+     "jour": 23,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 514
+    },
+    {
+     "jour": 24,
+     "nuit": null,
+     "etapes": 5,
+     "km": 26,
+     "minutes": 434
+    },
+    {
+     "jour": 25,
+     "nuit": null,
+     "etapes": 5,
+     "km": 49,
+     "minutes": 473
+    },
+    {
+     "jour": 26,
+     "nuit": null,
+     "etapes": 6,
+     "km": 5,
+     "minutes": 530
+    },
+    {
+     "jour": 27,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 499
+    },
+    {
+     "jour": 28,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 488
+    },
+    {
+     "jour": 29,
+     "nuit": null,
+     "etapes": 6,
+     "km": 10,
+     "minutes": 523
+    },
+    {
+     "jour": 30,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 535
+    },
+    {
+     "jour": 31,
+     "nuit": null,
+     "etapes": 6,
+     "km": 59,
+     "minutes": 527
+    },
+    {
+     "jour": 32,
+     "nuit": null,
+     "etapes": 5,
+     "km": 88,
+     "minutes": 531
+    },
+    {
+     "jour": 33,
+     "nuit": null,
+     "etapes": 5,
+     "km": 76,
+     "minutes": 533
+    },
+    {
+     "jour": 34,
+     "nuit": null,
+     "etapes": 3,
+     "km": 119,
+     "minutes": 384
+    },
+    {
+     "jour": 35,
+     "nuit": null,
+     "etapes": 3,
+     "km": 227,
+     "minutes": 518
+    },
+    {
+     "jour": 36,
+     "nuit": null,
+     "etapes": 3,
+     "km": 262,
+     "minutes": 526
+    },
+    {
+     "jour": 37,
+     "nuit": null,
+     "etapes": 3,
+     "km": 249,
+     "minutes": 527
+    },
+    {
+     "jour": 38,
+     "nuit": null,
+     "etapes": 2,
+     "km": 83,
+     "minutes": 270
+    },
+    {
+     "jour": 39,
+     "nuit": null,
+     "etapes": 1,
+     "km": 330,
+     "minutes": 450
+    },
+    {
+     "jour": 40,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 401
+    },
+    {
+     "jour": 41,
+     "nuit": null,
+     "etapes": 2,
+     "km": 215,
+     "minutes": 415
+    },
+    {
+     "jour": 42,
+     "nuit": null,
+     "etapes": 2,
+     "km": 244,
+     "minutes": 506
+    },
+    {
+     "jour": 43,
+     "nuit": null,
+     "etapes": 1,
+     "km": 465,
+     "minutes": 597
+    },
+    {
+     "jour": 44,
+     "nuit": null,
+     "etapes": 3,
+     "km": 220,
+     "minutes": 509
+    },
+    {
+     "jour": 45,
+     "nuit": null,
+     "etapes": 2,
+     "km": 145,
+     "minutes": 338
+    },
+    {
+     "jour": 46,
+     "nuit": null,
+     "etapes": 1,
+     "km": 206,
+     "minutes": 300
+    },
+    {
+     "jour": 47,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 486
+    },
+    {
+     "jour": 48,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 488
+    },
+    {
+     "jour": 49,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 502
+    },
+    {
+     "jour": 50,
+     "nuit": null,
+     "etapes": 5,
+     "km": 77,
+     "minutes": 533
+    },
+    {
+     "jour": 51,
+     "nuit": null,
+     "etapes": 4,
+     "km": 96,
+     "minutes": 523
+    },
+    {
+     "jour": 52,
+     "nuit": null,
+     "etapes": 1,
+     "km": 137,
+     "minutes": 240
+    },
+    {
+     "jour": 53,
+     "nuit": null,
+     "etapes": 2,
+     "km": 304,
+     "minutes": 511
+    },
+    {
+     "jour": 54,
+     "nuit": null,
+     "etapes": 3,
+     "km": 245,
+     "minutes": 536
+    },
+    {
+     "jour": 55,
+     "nuit": null,
+     "etapes": 3,
+     "km": 97,
+     "minutes": 436
+    },
+    {
+     "jour": 56,
+     "nuit": null,
+     "etapes": 2,
+     "km": 113,
+     "minutes": 303
+    },
+    {
+     "jour": 57,
+     "nuit": null,
+     "etapes": 2,
+     "km": 133,
+     "minutes": 445
+    },
+    {
+     "jour": 58,
+     "nuit": null,
+     "etapes": 5,
+     "km": 65,
+     "minutes": 506
+    },
+    {
+     "jour": 59,
+     "nuit": null,
+     "etapes": 3,
+     "km": 216,
+     "minutes": 506
+    },
+    {
+     "jour": 60,
+     "nuit": null,
+     "etapes": 2,
+     "km": 116,
+     "minutes": 276
+    },
+    {
+     "jour": 61,
+     "nuit": null,
+     "etapes": 2,
+     "km": 181,
+     "minutes": 437
+    },
+    {
+     "jour": 62,
+     "nuit": null,
+     "etapes": 3,
+     "km": 183,
+     "minutes": 470
+    },
+    {
+     "jour": 63,
+     "nuit": null,
+     "etapes": 2,
+     "km": 217,
+     "minutes": 416
+    },
+    {
+     "jour": 64,
+     "nuit": null,
+     "etapes": 3,
+     "km": 161,
+     "minutes": 506
+    },
+    {
+     "jour": 65,
+     "nuit": null,
+     "etapes": 5,
+     "km": 37,
+     "minutes": 491
+    },
+    {
+     "jour": 66,
+     "nuit": null,
+     "etapes": 3,
+     "km": 133,
+     "minutes": 415
+    },
+    {
+     "jour": 67,
+     "nuit": null,
+     "etapes": 2,
+     "km": 225,
+     "minutes": 485
+    },
+    {
+     "jour": 68,
+     "nuit": null,
+     "etapes": 2,
+     "km": 274,
+     "minutes": 479
+    },
+    {
+     "jour": 69,
+     "nuit": null,
+     "etapes": 2,
+     "km": 171,
+     "minutes": 367
+    },
+    {
+     "jour": 70,
+     "nuit": null,
+     "etapes": 1,
+     "km": 393,
+     "minutes": 578
+    },
+    {
+     "jour": 71,
+     "nuit": null,
+     "etapes": 3,
+     "km": 157,
+     "minutes": 532
+    },
+    {
+     "jour": 72,
+     "nuit": null,
+     "etapes": 4,
+     "km": 62,
+     "minutes": 488
+    },
+    {
+     "jour": 73,
+     "nuit": null,
+     "etapes": 3,
+     "km": 19,
+     "minutes": 291
+    }
+   ]
+  },
+  {
+   "id": "economique-54",
+   "profil": "economique",
+   "jours": 54,
+   "jours_calendrier": 72,
+   "couverture": 69.6,
+   "manquants": 134,
+   "complet": false,
+   "usd": 531,
+   "km": 10626,
+   "temps_h": 483.9,
+   "etapes": 254,
+   "A": 40,
+   "B": 214,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "nuit": null,
+     "etapes": 1,
+     "km": 317,
+     "minutes": 436
+    },
+    {
+     "jour": 2,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 501
+    },
+    {
+     "jour": 3,
+     "nuit": null,
+     "etapes": 3,
+     "km": 227,
+     "minutes": 517
+    },
+    {
+     "jour": 4,
+     "nuit": null,
+     "etapes": 4,
+     "km": 133,
+     "minutes": 505
+    },
+    {
+     "jour": 5,
+     "nuit": null,
+     "etapes": 2,
+     "km": 233,
+     "minutes": 434
+    },
+    {
+     "jour": 6,
+     "nuit": null,
+     "etapes": 2,
+     "km": 278,
+     "minutes": 484
+    },
+    {
+     "jour": 7,
+     "nuit": null,
+     "etapes": 4,
+     "km": 118,
+     "minutes": 488
+    },
+    {
+     "jour": 8,
+     "nuit": null,
+     "etapes": 3,
+     "km": 177,
+     "minutes": 463
+    },
+    {
+     "jour": 9,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 461
+    },
+    {
+     "jour": 10,
+     "nuit": null,
+     "etapes": 3,
+     "km": 222,
+     "minutes": 497
+    },
+    {
+     "jour": 11,
+     "nuit": null,
+     "etapes": 3,
+     "km": 44,
+     "minutes": 319
+    },
+    {
+     "jour": 12,
+     "nuit": null,
+     "etapes": 4,
+     "km": 115,
+     "minutes": 502
+    },
+    {
+     "jour": 13,
+     "nuit": null,
+     "etapes": 5,
+     "km": 40,
+     "minutes": 479
+    },
+    {
+     "jour": 14,
+     "nuit": null,
+     "etapes": 5,
+     "km": 5,
+     "minutes": 455
+    },
+    {
+     "jour": 15,
+     "nuit": null,
+     "etapes": 5,
+     "km": 51,
+     "minutes": 475
+    },
+    {
+     "jour": 16,
+     "nuit": null,
+     "etapes": 6,
+     "km": 36,
+     "minutes": 535
+    },
+    {
+     "jour": 17,
+     "nuit": null,
+     "etapes": 5,
+     "km": 6,
+     "minutes": 456
+    },
+    {
+     "jour": 18,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 531
+    },
+    {
+     "jour": 19,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 529
+    },
+    {
+     "jour": 20,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 517
+    },
+    {
+     "jour": 21,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 502
+    },
+    {
+     "jour": 22,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 530
+    },
+    {
+     "jour": 23,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 514
+    },
+    {
+     "jour": 24,
+     "nuit": null,
+     "etapes": 5,
+     "km": 26,
+     "minutes": 434
+    },
+    {
+     "jour": 25,
+     "nuit": null,
+     "etapes": 5,
+     "km": 49,
+     "minutes": 473
+    },
+    {
+     "jour": 26,
+     "nuit": null,
+     "etapes": 6,
+     "km": 5,
+     "minutes": 530
+    },
+    {
+     "jour": 27,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 499
+    },
+    {
+     "jour": 28,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 488
+    },
+    {
+     "jour": 29,
+     "nuit": null,
+     "etapes": 6,
+     "km": 10,
+     "minutes": 523
+    },
+    {
+     "jour": 30,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 535
+    },
+    {
+     "jour": 31,
+     "nuit": null,
+     "etapes": 6,
+     "km": 59,
+     "minutes": 527
+    },
+    {
+     "jour": 32,
+     "nuit": null,
+     "etapes": 5,
+     "km": 88,
+     "minutes": 531
+    },
+    {
+     "jour": 33,
+     "nuit": null,
+     "etapes": 5,
+     "km": 76,
+     "minutes": 533
+    },
+    {
+     "jour": 34,
+     "nuit": null,
+     "etapes": 3,
+     "km": 119,
+     "minutes": 384
+    },
+    {
+     "jour": 35,
+     "nuit": null,
+     "etapes": 3,
+     "km": 227,
+     "minutes": 518
+    },
+    {
+     "jour": 36,
+     "nuit": null,
+     "etapes": 3,
+     "km": 262,
+     "minutes": 526
+    },
+    {
+     "jour": 37,
+     "nuit": null,
+     "etapes": 3,
+     "km": 200,
+     "minutes": 473
+    },
+    {
+     "jour": 38,
+     "nuit": null,
+     "etapes": 1,
+     "km": 35,
+     "minutes": 128
+    },
+    {
+     "jour": 39,
+     "nuit": null,
+     "etapes": 1,
+     "km": 330,
+     "minutes": 450
+    },
+    {
+     "jour": 40,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 401
+    },
+    {
+     "jour": 41,
+     "nuit": null,
+     "etapes": 2,
+     "km": 215,
+     "minutes": 415
+    },
+    {
+     "jour": 42,
+     "nuit": null,
+     "etapes": 1,
+     "km": 144,
+     "minutes": 247
+    },
+    {
+     "jour": 43,
+     "nuit": null,
+     "etapes": 1,
+     "km": 465,
+     "minutes": 597
+    },
+    {
+     "jour": 44,
+     "nuit": null,
+     "etapes": 3,
+     "km": 220,
+     "minutes": 509
+    },
+    {
+     "jour": 45,
+     "nuit": null,
+     "etapes": 2,
+     "km": 145,
+     "minutes": 338
+    },
+    {
+     "jour": 46,
+     "nuit": null,
+     "etapes": 1,
+     "km": 206,
+     "minutes": 300
+    },
+    {
+     "jour": 47,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 486
+    },
+    {
+     "jour": 48,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 488
+    },
+    {
+     "jour": 49,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 502
+    },
+    {
+     "jour": 50,
+     "nuit": null,
+     "etapes": 5,
+     "km": 77,
+     "minutes": 533
+    },
+    {
+     "jour": 51,
+     "nuit": null,
+     "etapes": 4,
+     "km": 96,
+     "minutes": 523
+    },
+    {
+     "jour": 52,
+     "nuit": null,
+     "etapes": 1,
+     "km": 137,
+     "minutes": 240
+    },
+    {
+     "jour": 53,
+     "nuit": null,
+     "etapes": 2,
+     "km": 304,
+     "minutes": 511
+    },
+    {
+     "jour": 54,
+     "nuit": null,
+     "etapes": 3,
+     "km": 245,
+     "minutes": 536
+    },
+    {
+     "jour": 55,
+     "nuit": null,
+     "etapes": 3,
+     "km": 131,
+     "minutes": 412
+    },
+    {
+     "jour": 56,
+     "nuit": null,
+     "etapes": 2,
+     "km": 187,
+     "minutes": 444
+    },
+    {
+     "jour": 57,
+     "nuit": null,
+     "etapes": 5,
+     "km": 65,
+     "minutes": 506
+    },
+    {
+     "jour": 58,
+     "nuit": null,
+     "etapes": 3,
+     "km": 216,
+     "minutes": 506
+    },
+    {
+     "jour": 59,
+     "nuit": null,
+     "etapes": 2,
+     "km": 116,
+     "minutes": 276
+    },
+    {
+     "jour": 60,
+     "nuit": null,
+     "etapes": 2,
+     "km": 181,
+     "minutes": 437
+    },
+    {
+     "jour": 61,
+     "nuit": null,
+     "etapes": 3,
+     "km": 183,
+     "minutes": 470
+    },
+    {
+     "jour": 62,
+     "nuit": null,
+     "etapes": 2,
+     "km": 217,
+     "minutes": 416
+    },
+    {
+     "jour": 63,
+     "nuit": null,
+     "etapes": 3,
+     "km": 161,
+     "minutes": 506
+    },
+    {
+     "jour": 64,
+     "nuit": null,
+     "etapes": 5,
+     "km": 37,
+     "minutes": 491
+    },
+    {
+     "jour": 65,
+     "nuit": null,
+     "etapes": 3,
+     "km": 133,
+     "minutes": 415
+    },
+    {
+     "jour": 66,
+     "nuit": null,
+     "etapes": 2,
+     "km": 225,
+     "minutes": 485
+    },
+    {
+     "jour": 67,
+     "nuit": null,
+     "etapes": 2,
+     "km": 274,
+     "minutes": 479
+    },
+    {
+     "jour": 68,
+     "nuit": null,
+     "etapes": 2,
+     "km": 171,
+     "minutes": 367
+    },
+    {
+     "jour": 69,
+     "nuit": null,
+     "etapes": 1,
+     "km": 393,
+     "minutes": 578
+    },
+    {
+     "jour": 70,
+     "nuit": null,
+     "etapes": 3,
+     "km": 157,
+     "minutes": 532
+    },
+    {
+     "jour": 71,
+     "nuit": null,
+     "etapes": 4,
+     "km": 62,
+     "minutes": 488
+    },
+    {
+     "jour": 72,
+     "nuit": null,
+     "etapes": 3,
+     "km": 19,
+     "minutes": 291
+    }
+   ]
+  },
+  {
+   "id": "economique-53",
+   "profil": "economique",
+   "jours": 53,
+   "jours_calendrier": 71,
+   "couverture": 69,
+   "manquants": 137,
+   "complet": false,
+   "usd": 527,
+   "km": 10556,
+   "temps_h": 476.7,
+   "etapes": 251,
+   "A": 40,
+   "B": 211,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "nuit": null,
+     "etapes": 1,
+     "km": 317,
+     "minutes": 436
+    },
+    {
+     "jour": 2,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 501
+    },
+    {
+     "jour": 3,
+     "nuit": null,
+     "etapes": 3,
+     "km": 227,
+     "minutes": 517
+    },
+    {
+     "jour": 4,
+     "nuit": null,
+     "etapes": 4,
+     "km": 133,
+     "minutes": 505
+    },
+    {
+     "jour": 5,
+     "nuit": null,
+     "etapes": 2,
+     "km": 233,
+     "minutes": 434
+    },
+    {
+     "jour": 6,
+     "nuit": null,
+     "etapes": 2,
+     "km": 278,
+     "minutes": 484
+    },
+    {
+     "jour": 7,
+     "nuit": null,
+     "etapes": 4,
+     "km": 101,
+     "minutes": 470
+    },
+    {
+     "jour": 8,
+     "nuit": null,
+     "etapes": 2,
+     "km": 163,
+     "minutes": 358
+    },
+    {
+     "jour": 9,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 461
+    },
+    {
+     "jour": 10,
+     "nuit": null,
+     "etapes": 3,
+     "km": 222,
+     "minutes": 497
+    },
+    {
+     "jour": 11,
+     "nuit": null,
+     "etapes": 3,
+     "km": 44,
+     "minutes": 319
+    },
+    {
+     "jour": 12,
+     "nuit": null,
+     "etapes": 4,
+     "km": 115,
+     "minutes": 502
+    },
+    {
+     "jour": 13,
+     "nuit": null,
+     "etapes": 5,
+     "km": 40,
+     "minutes": 479
+    },
+    {
+     "jour": 14,
+     "nuit": null,
+     "etapes": 5,
+     "km": 5,
+     "minutes": 455
+    },
+    {
+     "jour": 15,
+     "nuit": null,
+     "etapes": 5,
+     "km": 51,
+     "minutes": 475
+    },
+    {
+     "jour": 16,
+     "nuit": null,
+     "etapes": 6,
+     "km": 36,
+     "minutes": 535
+    },
+    {
+     "jour": 17,
+     "nuit": null,
+     "etapes": 5,
+     "km": 6,
+     "minutes": 456
+    },
+    {
+     "jour": 18,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 531
+    },
+    {
+     "jour": 19,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 529
+    },
+    {
+     "jour": 20,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 517
+    },
+    {
+     "jour": 21,
+     "nuit": null,
+     "etapes": 6,
+     "km": 6,
+     "minutes": 502
+    },
+    {
+     "jour": 22,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 530
+    },
+    {
+     "jour": 23,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 514
+    },
+    {
+     "jour": 24,
+     "nuit": null,
+     "etapes": 5,
+     "km": 26,
+     "minutes": 434
+    },
+    {
+     "jour": 25,
+     "nuit": null,
+     "etapes": 5,
+     "km": 49,
+     "minutes": 473
+    },
+    {
+     "jour": 26,
+     "nuit": null,
+     "etapes": 6,
+     "km": 5,
+     "minutes": 530
+    },
+    {
+     "jour": 27,
+     "nuit": null,
+     "etapes": 6,
+     "km": 4,
+     "minutes": 499
+    },
+    {
+     "jour": 28,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 488
+    },
+    {
+     "jour": 29,
+     "nuit": null,
+     "etapes": 6,
+     "km": 10,
+     "minutes": 523
+    },
+    {
+     "jour": 30,
+     "nuit": null,
+     "etapes": 6,
+     "km": 7,
+     "minutes": 535
+    },
+    {
+     "jour": 31,
+     "nuit": null,
+     "etapes": 6,
+     "km": 59,
+     "minutes": 527
+    },
+    {
+     "jour": 32,
+     "nuit": null,
+     "etapes": 5,
+     "km": 88,
+     "minutes": 531
+    },
+    {
+     "jour": 33,
+     "nuit": null,
+     "etapes": 5,
+     "km": 76,
+     "minutes": 533
+    },
+    {
+     "jour": 34,
+     "nuit": null,
+     "etapes": 3,
+     "km": 119,
+     "minutes": 384
+    },
+    {
+     "jour": 35,
+     "nuit": null,
+     "etapes": 3,
+     "km": 227,
+     "minutes": 518
+    },
+    {
+     "jour": 36,
+     "nuit": null,
+     "etapes": 3,
+     "km": 262,
+     "minutes": 526
+    },
+    {
+     "jour": 37,
+     "nuit": null,
+     "etapes": 3,
+     "km": 200,
+     "minutes": 473
+    },
+    {
+     "jour": 38,
+     "nuit": null,
+     "etapes": 1,
+     "km": 330,
+     "minutes": 450
+    },
+    {
+     "jour": 39,
+     "nuit": null,
+     "etapes": 3,
+     "km": 120,
+     "minutes": 401
+    },
+    {
+     "jour": 40,
+     "nuit": null,
+     "etapes": 2,
+     "km": 215,
+     "minutes": 415
+    },
+    {
+     "jour": 41,
+     "nuit": null,
+     "etapes": 1,
+     "km": 144,
+     "minutes": 247
+    },
+    {
+     "jour": 42,
+     "nuit": null,
+     "etapes": 1,
+     "km": 465,
+     "minutes": 597
+    },
+    {
+     "jour": 43,
+     "nuit": null,
+     "etapes": 3,
+     "km": 220,
+     "minutes": 509
+    },
+    {
+     "jour": 44,
+     "nuit": null,
+     "etapes": 2,
+     "km": 145,
+     "minutes": 338
+    },
+    {
+     "jour": 45,
+     "nuit": null,
+     "etapes": 1,
+     "km": 206,
+     "minutes": 300
+    },
+    {
+     "jour": 46,
+     "nuit": null,
+     "etapes": 3,
+     "km": 212,
+     "minutes": 486
+    },
+    {
+     "jour": 47,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 488
+    },
+    {
+     "jour": 48,
+     "nuit": null,
+     "etapes": 3,
+     "km": 213,
+     "minutes": 502
+    },
+    {
+     "jour": 49,
+     "nuit": null,
+     "etapes": 5,
+     "km": 77,
+     "minutes": 533
+    },
+    {
+     "jour": 50,
+     "nuit": null,
+     "etapes": 3,
+     "km": 91,
+     "minutes": 368
+    },
+    {
+     "jour": 51,
+     "nuit": null,
+     "etapes": 1,
+     "km": 137,
+     "minutes": 240
+    },
+    {
+     "jour": 52,
+     "nuit": null,
+     "etapes": 2,
+     "km": 304,
+     "minutes": 511
+    },
+    {
+     "jour": 53,
+     "nuit": null,
+     "etapes": 3,
+     "km": 245,
+     "minutes": 536
+    },
+    {
+     "jour": 54,
+     "nuit": null,
+     "etapes": 3,
+     "km": 131,
+     "minutes": 412
+    },
+    {
+     "jour": 55,
+     "nuit": null,
+     "etapes": 2,
+     "km": 187,
+     "minutes": 444
+    },
+    {
+     "jour": 56,
+     "nuit": null,
+     "etapes": 5,
+     "km": 65,
+     "minutes": 506
+    },
+    {
+     "jour": 57,
+     "nuit": null,
+     "etapes": 3,
+     "km": 216,
+     "minutes": 506
+    },
+    {
+     "jour": 58,
+     "nuit": null,
+     "etapes": 2,
+     "km": 116,
+     "minutes": 276
+    },
+    {
+     "jour": 59,
+     "nuit": null,
+     "etapes": 2,
+     "km": 181,
+     "minutes": 437
+    },
+    {
+     "jour": 60,
+     "nuit": null,
+     "etapes": 3,
+     "km": 183,
+     "minutes": 470
+    },
+    {
+     "jour": 61,
+     "nuit": null,
+     "etapes": 2,
+     "km": 217,
+     "minutes": 416
+    },
+    {
+     "jour": 62,
+     "nuit": null,
+     "etapes": 3,
+     "km": 161,
+     "minutes": 506
+    },
+    {
+     "jour": 63,
+     "nuit": null,
+     "etapes": 5,
+     "km": 37,
+     "minutes": 491
+    },
+    {
+     "jour": 64,
+     "nuit": null,
+     "etapes": 3,
+     "km": 133,
+     "minutes": 415
+    },
+    {
+     "jour": 65,
+     "nuit": null,
+     "etapes": 2,
+     "km": 225,
+     "minutes": 485
+    },
+    {
+     "jour": 66,
+     "nuit": null,
+     "etapes": 2,
+     "km": 274,
+     "minutes": 479
+    },
+    {
+     "jour": 67,
+     "nuit": null,
+     "etapes": 2,
+     "km": 171,
+     "minutes": 367
+    },
+    {
+     "jour": 68,
+     "nuit": null,
+     "etapes": 1,
+     "km": 393,
+     "minutes": 578
+    },
+    {
+     "jour": 69,
+     "nuit": null,
+     "etapes": 3,
+     "km": 157,
+     "minutes": 532
+    },
+    {
+     "jour": 70,
+     "nuit": null,
+     "etapes": 4,
+     "km": 62,
+     "minutes": 488
+    },
+    {
+     "jour": 71,
+     "nuit": null,
+     "etapes": 3,
+     "km": 19,
+     "minutes": 291
+    }
+   ]
+  }
+ ]
+}

@@ -163,7 +163,9 @@ for (const qid of manquants) {
 async function titresWiki(ids) {
   const fichier = join(cacheApi, 'titres.json');
   const table = existsSync(fichier) ? JSON.parse(readFileSync(fichier, 'utf8')) : {};
-  const manquants = ids.filter((id) => !(id in table));
+  // Une entrée ancienne peut n'avoir que `frwiki` : sans cette condition, elle n'est jamais
+  // rafraîchie et le repli anglais ne s'applique pas (mesuré : 9 images en Malaisie).
+  const manquants = ids.filter((id) => !(id in table) || !('enwiki' in table[id]));
 
   for (let i = 0; i < manquants.length; i += 50) {
     const lot = manquants.slice(i, i + 50);
@@ -196,6 +198,26 @@ function couper(texte, max) {
   return fin > 200 ? coupe.slice(0, fin + 1) : coupe.trimEnd() + '…';
 }
 
+async function resumeEn(titre) {
+  if (!titre) return null;
+  const fichier = join(cacheApi, `resumeEn-${titre.replace(/[^\w-]+/g, '_').slice(0, 60)}.json`);
+  if (existsSync(fichier)) return JSON.parse(readFileSync(fichier, 'utf8'));
+  try {
+    const r = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(titre)}`, {
+      headers: UA,
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!r.ok) return null;
+    const s = await r.json();
+    if (!s.extract) return null;
+    const doc = { resume: couper(s.extract, 880), url: s.content_urls?.desktop?.page ?? null, lang: 'en' };
+    writeFileSync(fichier, JSON.stringify(doc));
+    return doc;
+  } catch {
+    return null;
+  }
+}
+
 async function resumeFr(titre) {
   if (!titre) return null;
   const fichier = join(cacheApi, `resume-${titre.replace(/[^\w-]+/g, '_').slice(0, 60)}.json`);
@@ -208,7 +230,7 @@ async function resumeFr(titre) {
     if (!r.ok) return null;
     const s = await r.json();
     if (!s.extract) return null;
-    const doc = { resume: couper(s.extract, 880), url: s.content_urls?.desktop?.page ?? null };
+    const doc = { resume: couper(s.extract, 880), url: s.content_urls?.desktop?.page ?? null, lang: 'fr' };
     writeFileSync(fichier, JSON.stringify(doc));
     return doc;
   } catch {
@@ -409,17 +431,31 @@ const enrichissements = new Map();
     const paquet = aEnrichir.slice(i, i + PARALLELE_ENRICH);
     const lot = await Promise.all(paquet.map(async (e) => {
       const titreFr = titres[e.id]?.frwiki ?? null;
+      const titreEn = titres[e.id]?.enwiki ?? null;
       const [resume, imageArticleTrouvee] = await Promise.all([
-        resumeFr(titreFr).catch(() => null),
+        // fr puis en : un résumé anglais vaut mieux que pas de résumé, à condition de le dire
+        (async () => {
+          const fr = await resumeFr(titreFr).catch(() => null);
+          if (fr) return { ...fr, lang: 'fr' };
+          return null;
+        })().then(async (fr) => fr ?? (titreEn ? resumeEn(titreEn).catch(() => null) : null)),
         (async () => {
           const media = await mediaSrc(e.image).catch(() => null);
           if (media) return { media };
-          const fichier = await imageArticle(titreFr).catch(() => null);
-          if (!fichier) return { media: null };
-          return { media: await mediaSrc(fichier.replace(/^Fichier:/, '')).catch(() => null) };
+          // image de l'article : français d'abord, anglais ensuite
+          for (const titre of [titreFr, titreEn]) {
+            if (!titre) continue;
+            const fichier = await imageArticle(titre).catch(() => null);
+            if (!fichier) continue;
+            const m = await mediaSrc(fichier.replace(/^(Fichier|File):/, '')).catch(() => null);
+            if (m) return { media: m };
+          }
+          return { media: null };
         })(),
       ]);
-      return [e.id, { resume, media: imageArticleTrouvee.media }];
+      // le schéma exige 60 caractères : un extrait plus court est une ébauche, pas un résumé
+      const utilisable = resume && typeof resume.resume === 'string' && resume.resume.length >= 60 ? resume : null;
+      return [e.id, { resume: utilisable, media: imageArticleTrouvee.media }];
     }));
     for (const [id, v] of lot) enrichissements.set(id, v);
   }
@@ -458,7 +494,7 @@ for (const e of RETENUS) {
     ...(e.coord ? { coord: [Number(e.coord[0].toFixed(4)), Number(e.coord[1].toFixed(4))] } : {}),
     ...(media ? { media_src: media } : {}),
     ...(resume
-      ? { resume: resume.resume, resume_src: { lang: 'fr', url: resume.url, licence: 'CC BY-SA 4.0' } }
+      ? { resume: resume.resume, resume_src: { lang: resume.lang ?? 'fr', url: resume.url, licence: 'CC BY-SA 4.0' } }
       : {}),
     foule: foule(e.score, e.mentions),
     // un point proche de la frontière est publié **et signalé** : on ne tranche pas à sa place
@@ -514,7 +550,7 @@ for (const e of RETENUS) {
       coord: [Number(u.coord[0].toFixed(4)), Number(u.coord[1].toFixed(4))],
       ...(enrichi.media ? { media_src: enrichi.media } : {}),
       ...(enrichi.resume
-        ? { resume: enrichi.resume.resume, resume_src: { lang: 'fr', url: enrichi.resume.url, licence: 'CC BY-SA 4.0' } }
+        ? { resume: enrichi.resume.resume, resume_src: { lang: enrichi.resume.lang ?? 'fr', url: enrichi.resume.url, licence: 'CC BY-SA 4.0' } }
         : {}),
       foule: foule(seuils.A, 0),
       unesco: true,
@@ -553,7 +589,7 @@ for (const e of RETENUS) {
       coord: [Number(e.coord[0].toFixed(4)), Number(e.coord[1].toFixed(4))],
       ...(enrichi.media ? { media_src: enrichi.media } : {}),
       ...(enrichi.resume
-        ? { resume: enrichi.resume.resume, resume_src: { lang: 'fr', url: enrichi.resume.url, licence: 'CC BY-SA 4.0' } }
+        ? { resume: enrichi.resume.resume, resume_src: { lang: enrichi.resume.lang ?? 'fr', url: enrichi.resume.url, licence: 'CC BY-SA 4.0' } }
         : {}),
       foule: foule(e.score, e.mentions ?? 0),
       // un parc marin est au large : signalé, pas prétendu terrestre

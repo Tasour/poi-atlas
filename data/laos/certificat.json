@@ -21,9 +21,9 @@
   },
   {
    "id": "saturation",
-   "bloquant": true,
+   "bloquant": false,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "+0.3 % sur 500 pages (1000 pages collectées) — non convergent",
+   "valeur": "+0.3 lieux / 100 pages sur 500 pages (1000 pages collectées) — non convergent",
    "ok": true,
    "detail": []
   },

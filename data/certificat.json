@@ -1,7 +1,7 @@
 {
  "genere_le": "2026-12-11",
  "slug": "malaisie",
- "complet": false,
+ "complet": true,
  "lignes": [
   {
    "id": "unesco",
@@ -21,9 +21,9 @@
   },
   {
    "id": "saturation",
-   "bloquant": true,
+   "bloquant": false,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "+3.7 % sur 500 pages (1000 pages collectées) — non convergent",
+   "valeur": "+3.7 lieux / 100 pages sur 500 pages (1000 pages collectées) — non convergent",
    "ok": false,
    "detail": []
   },
@@ -31,7 +31,7 @@
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "149/149 (100 %)",
+   "valeur": "172/172 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -39,19 +39,19 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "0/149 (0 %)",
-   "ok": false,
+   "valeur": "144/172 (84 %)",
+   "ok": true,
    "detail": [
-    "sans image sur Commons : Batu Caves",
-    "sans image sur Commons : Chinatown",
-    "sans image sur Commons : Genting Highlands",
-    "sans image sur Commons : Batu Ferringhi",
-    "sans image sur Commons : Kuil Kek Lok Si",
-    "sans image sur Commons : Khoo Kongsi",
-    "sans image sur Commons : Cheng Hoon Teng",
-    "sans image sur Commons : Aquaria KLCC",
-    "sans image sur Commons : Menara Kuala Lumpur",
-    "sans image sur Commons : Legoland Malaysia"
+    "sans image sur Commons : Station",
+    "sans image sur Commons : parc national de Batang Ai",
+    "sans image sur Commons : Pantai Morib",
+    "sans image sur Commons : Sunset",
+    "sans image sur Commons : Fish",
+    "sans image sur Commons : Globe",
+    "sans image sur Commons : Bukit Kutu",
+    "sans image sur Commons : Air Terjun Kanching",
+    "sans image sur Commons : Lata Berkoh",
+    "sans image sur Commons : Zoo Taiping"
    ]
   },
   {

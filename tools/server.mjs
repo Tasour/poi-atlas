@@ -145,10 +145,11 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
         const projet = lireProjet(racine, slug);
         const dossierMeta = join(racine, 'data', slug, 'meta.json');
         const meta = existsSync(dossierMeta) ? JSON.parse(readFileSync(dossierMeta, 'utf8')) : null;
-        const certFichier = join(racine, 'data', 'certificat.json');
-        const cert = slug === 'cambodge' && existsSync(certFichier)
-          ? JSON.parse(readFileSync(certFichier, 'utf8'))
-          : null;
+        // le certificat du **pays de la tuile**, pas `data/certificat.json` (celui du dernier
+        // calculé) : le Laos, vert sur ses quatre conditions bloquantes, s'affichait « partiel »
+        // avec la mention « certificat absent ».
+        const certFichier = join(racine, 'data', slug, 'certificat.json');
+        const cert = existsSync(certFichier) ? JSON.parse(readFileSync(certFichier, 'utf8')) : null;
         const runs = listerRuns(RACINE_RUNS).filter((r) => r.id.endsWith(`-${slug}`));
         // la photo de couverture vient du manifeste de la destination, pas de la fiche
         const manifeste = join(racine, 'data', 'destinations.json');

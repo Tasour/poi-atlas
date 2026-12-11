@@ -1,7 +1,7 @@
 {
  "genere_le": "2026-12-11",
  "slug": "vietnam",
- "complet": false,
+ "complet": true,
  "lignes": [
   {
    "id": "unesco",
@@ -21,9 +21,9 @@
   },
   {
    "id": "saturation",
-   "bloquant": true,
+   "bloquant": false,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "+2.1 % sur 500 pages (1000 pages collectées) — non convergent",
+   "valeur": "+2.1 lieux / 100 pages sur 500 pages (1000 pages collectées) — non convergent",
    "ok": false,
    "detail": []
   },

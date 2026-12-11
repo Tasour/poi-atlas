@@ -426,3 +426,11 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-450** Une journee porte ses etapes : heure, mode, distance, cout | Un compte d etapes ne se suit pas sur le terrain et ne se verifie pas | `v2 : chaque étape porte son mode, sa distance, sa durée et ses heures`<br>`les totaux par jour sont coherents avec les etapes` | ✓ |
 | ✓ | **FEAT-451** Une journee dit si elle est realisable avant 19 h | Une journee de 11 h n est pas une journee, c est deux | `v2 : la journée dit si elle est réalisable avant 19 h` | ✓ |
 
+## P46 — 3/3 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-460** Une tuile lit le certificat de son pays, pas celui du dernier calcule | Quatre pays affichaient « partiel » avec la mention « certificat absent » alors que leurs certificats existaient | `un certificat absent n est pas un certificat vert`<br>`un certificat tout vert est complet` | ✓ |
+| ✓ | **FEAT-461** Un bloquant rouge rend partiel, une ligne informative rend « a enrichir » | Le Cambodge etait « partiel » pour des images a 73 % alors que ses quatre bloquants etaient verts | `un bloquant rouge rend la tuile partielle meme si le reste est vert`<br>`un manque non bloquant donne « complet · à enrichir », pas « partiel »` | ✓ |
+| ✓ | **FEAT-462** L enrichissement se replie sur l anglais quand le francais manque | La Malaisie n avait que 9 images et 0 resume sur 1 628 lieux, sans que rien ne le signale | `la saturation n est plus bloquante : un corpus non converge ne degrade pas le label` | ✓ |
+

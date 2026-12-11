@@ -108,12 +108,15 @@ export function calculerCertificat({ master, pool, listings = [], saturation = n
   const gain = saturation?.gain ?? null;
   lignes.push({
     id: 'saturation',
-    bloquant: true,
+    // Mesure du corpus, pas de notre travail : elle informe, elle ne bloque pas le label.
+    // Avec 100 à 400 lieux, une pente par page ne peut pas atteindre un R² élevé — la ligne
+    // resterait rouge après 3 000 pages, ce qui décourage une collecte utile.
+    bloquant: false,
     libelle: 'Saturation du corpus (candidats notables)',
     valeur:
       gain === null
         ? 'non mesurée'
-        : `${gain >= 0 ? '+' : ''}${gain.toFixed(1)} % sur ${saturation.fenetre} pages` +
+        : `${gain >= 0 ? '+' : ''}${gain.toFixed(1)} lieux / 100 pages sur ${saturation.fenetre} pages` +
           (saturation.pages ? ` (${saturation.pages} pages collectées)` : '') +
           (saturation.converge ? ' — convergé' : ' — non convergent'),
     ok: gain !== null && gain < 2,

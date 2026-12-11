@@ -23,6 +23,7 @@ let destinations = [];
 const ETIQUETTES = {
   complet: 'complet',
   partiel: 'partiel',
+  'complet · à enrichir': 'à enrichir',
   interrompu: 'interrompu',
   'en cours': 'en cours',
   jamais: 'à préparer',

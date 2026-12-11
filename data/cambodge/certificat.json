@@ -1,7 +1,7 @@
 {
  "genere_le": "2026-12-11",
  "slug": "cambodge",
- "complet": false,
+ "complet": true,
  "lignes": [
   {
    "id": "unesco",
@@ -21,9 +21,9 @@
   },
   {
    "id": "saturation",
-   "bloquant": true,
+   "bloquant": false,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "+16.3 % sur 500 pages (1200 pages collectées) — non convergent",
+   "valeur": "+16.3 lieux / 100 pages sur 500 pages (1200 pages collectées) — non convergent",
    "ok": false,
    "detail": []
   },

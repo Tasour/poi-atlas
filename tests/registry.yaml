@@ -2263,3 +2263,32 @@ features:
     preuve: docs/evidence/P45-journees.md
     garde: "Une journee de 11 h n est pas une journee, c est deux"
 
+  # ---- P46 · label de tuile et enrichissement --------------------------------
+  - id: FEAT-460
+    phase: P46
+    titre: "Une tuile lit le certificat de son pays, pas celui du dernier calcule"
+    statut: done
+    tests:
+      - tests/unit/projets.test.mjs::un certificat absent n est pas un certificat vert
+      - tests/unit/projets.test.mjs::un certificat tout vert est complet
+    preuve: docs/evidence/P46-label.md
+    garde: "Quatre pays affichaient « partiel » avec la mention « certificat absent » alors que leurs certificats existaient"
+
+  - id: FEAT-461
+    phase: P46
+    titre: "Un bloquant rouge rend partiel, une ligne informative rend « a enrichir »"
+    statut: done
+    tests:
+      - tests/unit/projets.test.mjs::un bloquant rouge rend la tuile partielle meme si le reste est vert
+      - tests/unit/projets.test.mjs::un manque non bloquant donne « complet · à enrichir », pas « partiel »
+    preuve: docs/evidence/P46-label.md
+    garde: "Le Cambodge etait « partiel » pour des images a 73 % alors que ses quatre bloquants etaient verts"
+
+  - id: FEAT-462
+    phase: P46
+    titre: "L enrichissement se replie sur l anglais quand le francais manque"
+    statut: done
+    tests:
+      - "tests/unit/projets.test.mjs::la saturation n est plus bloquante : un corpus non converge ne degrade pas le label"
+    preuve: docs/evidence/P46-label.md
+    garde: "La Malaisie n avait que 9 images et 0 resume sur 1 628 lieux, sans que rien ne le signale"

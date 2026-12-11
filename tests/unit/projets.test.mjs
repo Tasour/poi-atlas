@@ -115,3 +115,40 @@ test('lister et relire un projet depuis le disque', () => {
     rmSync(racine, { recursive: true, force: true });
   }
 });
+
+// ---------------------------------------------------------------- états à trois niveaux
+
+test('un manque non bloquant donne « complet · à enrichir », pas « partiel »', () => {
+  const cert = {
+    lignes: [
+      { id: 'unesco', bloquant: true, ok: true },
+      { id: 'images', bloquant: false, ok: false, libelle: 'Fiches A+B avec image attribuée' },
+    ],
+  };
+  const e = etatTuile({ certificat: cert, derniere: 'run-1', nbPoi: 10 });
+  assert.equal(e.etat, ETATS.A_ENRICHIR);
+  assert.equal(e.manques.length, 1);
+});
+
+test('un bloquant rouge rend la tuile partielle meme si le reste est vert', () => {
+  const cert = {
+    lignes: [
+      { id: 'notoriete', bloquant: true, ok: false, libelle: 'Entités notables du vivier publiées' },
+      { id: 'images', bloquant: false, ok: true },
+    ],
+  };
+  const e = etatTuile({ certificat: cert, derniere: 'run-1', nbPoi: 10 });
+  assert.equal(e.etat, ETATS.PARTIEL);
+});
+
+test('la saturation n est plus bloquante : un corpus non converge ne degrade pas le label', () => {
+  const cert = {
+    lignes: [
+      { id: 'unesco', bloquant: true, ok: true },
+      { id: 'coordonnees', bloquant: true, ok: true },
+      { id: 'saturation', bloquant: false, ok: false, libelle: 'Saturation du corpus' },
+    ],
+  };
+  const e = etatTuile({ certificat: cert, derniere: 'run-1', nbPoi: 10 });
+  assert.equal(e.etat, ETATS.A_ENRICHIR);
+});
