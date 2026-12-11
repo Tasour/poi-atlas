@@ -1281,3 +1281,12 @@ body.avec-nav-flottante .filtres {
   font-size: 0.8rem;
   color: var(--encre-doux);
 }
+
+/* Mobile : les boutons de calques et de rendu se superposaient aux filtres et au titre
+   (mesuré sur 390×844). Ce sont des contrôles avancés : on les range sous la carte,
+   dans le panneau, plutôt que de les empiler sur le bandeau. */
+@media (max-width: 767px) {
+  .calques {
+    display: none;
+  }
+}
