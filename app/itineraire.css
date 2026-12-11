@@ -168,3 +168,30 @@ table.benchmark tr[data-jalon='complet'] td {
 body.avec-nav-flottante .entete-carte {
   padding-top: calc(env(safe-area-inset-top, 0px) + 62px);
 }
+
+.etape-jour {
+  margin: var(--e3) 0 var(--e1);
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--encre-doux);
+}
+
+.etape-jour:first-child {
+  margin-top: 0;
+}
+
+.lien-kmz {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: var(--e3);
+  padding: 0 var(--e4);
+  border-radius: 999px;
+  background: var(--encre);
+  color: var(--surface);
+  text-decoration: none;
+  font-size: 0.84rem;
+  font-weight: 600;
+}

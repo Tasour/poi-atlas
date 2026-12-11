@@ -163,27 +163,45 @@ const nomsProfil = (c) => ({ economique: 'Économique', rapide: 'Rapide', confor
 function rendreEtapes(doc) {
   const liste = $('#etapes');
   liste.replaceChildren();
-  const etapes = doc.itineraire.etapes;
-  let jour = 1;
-  let heures = 0;
-  for (const [i, e] of etapes.entries()) {
-    heures += (e.trajet_h ?? 0) + (e.visite_min ?? 90) / 60;
-    if (heures > doc.heures_par_jour) {
-      jour++;
-      heures = (e.trajet_h ?? 0) + (e.visite_min ?? 90) / 60;
-    }
-    const li = document.createElement('li');
-    li.className = 'etape';
-    li.dataset.tier = e.tier;
-    const titre = document.createElement('p');
-    titre.className = 'etape-nom';
-    titre.textContent = `${i + 1}. ${e.nom}`;
-    const detail = document.createElement('p');
-    detail.className = 'etape-detail';
-    detail.textContent = `Jour ${jour} · ${e.mode} · ${e.trajet_km} km · ${e.trajet_h} h · ${e.usd} $`;
-    li.append(titre, detail);
-    liste.append(li);
+  const jours = doc.itineraire.jours ?? [];
+  const parJour = new Map();
+  for (const e of doc.itineraire.etapes) {
+    const j = e.jour ?? 1;
+    if (!parJour.has(j)) parJour.set(j, []);
+    parJour.get(j).push(e);
   }
+
+  for (const [jour, etapes] of [...parJour.entries()].sort((a, b) => a[0] - b[0])) {
+    const resume = jours.find((x) => x.jour === jour);
+    const titre = document.createElement('li');
+    titre.className = 'etape-jour';
+    // la nuit dit où l'on dort : sans elle, un itinéraire n'est qu'une liste de temples
+    titre.textContent = `J${jour}${resume?.nuit ? ` · nuit à ${resume.nuit}` : ''}`;
+    liste.append(titre);
+
+    for (const [i, e] of etapes.entries()) {
+      const li = document.createElement('li');
+      li.className = 'etape';
+      li.dataset.tier = e.tier;
+      const nom = document.createElement('p');
+      nom.className = 'etape-nom';
+      nom.textContent = `${i + 1}. ${e.nom}`;
+      const detail = document.createElement('p');
+      detail.className = 'etape-detail';
+      detail.textContent = `${e.mode} · ${e.trajet_km} km · ${e.trajet_h} h · ${e.usd} $`;
+      li.append(nom, detail);
+      liste.append(li);
+    }
+  }
+}
+
+function rendreTelechargement() {
+  const lien = document.createElement('a');
+  lien.href = `../kml/itineraire-${slug}.kmz`;
+  lien.className = 'lien-kmz';
+  lien.download = `itineraire-${slug}.kmz`;
+  lien.textContent = 'Télécharger pour Organic Maps (.kmz)';
+  $('#total')?.after(lien);
 }
 
 function rendreTotal(doc) {
@@ -219,8 +237,9 @@ async function demarrer() {
   }
 
   $('#titre').textContent = doc.slug === 'cambodge' ? 'Cambodge' : doc.slug;
+  const nbJours = doc.itineraire.jours?.length ?? doc.itineraire.jours_retenus ?? 0;
   $('#sous-titre').textContent =
-    `${doc.itineraire.etapes.length} étapes · ${doc.heures_par_jour} h utiles par jour · calculé le ${doc.genere_le}`;
+    `${nbJours} jours · ${doc.itineraire.etapes.length} étapes · ${doc.heures_par_jour} h utiles par jour · calculé le ${doc.genere_le}`;
 
   const fond = await choisirFond(new URLSearchParams(location.search).get('fond'));
   const style = fond.schema ? await styleSchema() : fond.style;
@@ -259,6 +278,7 @@ async function demarrer() {
   rendreProfils(doc);
   rendreEtapes(doc);
   rendreTotal(doc);
+  rendreTelechargement();
 }
 
 demarrer().catch((e) => {

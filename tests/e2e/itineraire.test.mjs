@@ -60,9 +60,26 @@ test('changer de profil change le benchmark', async () => {
 
 test('chaque etape porte son mode, sa distance et son cout', async () => {
   const premiere = await page.locator('.etape').first().textContent();
-  assert.match(premiere, /Jour \d+/);
+  // le jour est porté par l'en-tête de journée, pas répété sur chaque étape
   assert.match(premiere, /km/);
   assert.match(premiere, /\$/);
+  const entete = await page.locator('.etape-jour').first().textContent();
+  assert.match(entete, /^J\d+/);
+});
+
+test('les journees sont groupees et nomment la nuit', async () => {
+  const jours = await page.locator('.etape-jour').allTextContents();
+  assert.ok(jours.length > 1, `${jours.length} jour(s)`);
+  assert.match(jours[0], /^J1/);
+  // au moins une nuit nommée : un plan sans nuit n'est pas exécutable
+  assert.ok(jours.some((j) => /nuit à /.test(j)), jours.slice(0, 3).join(' | '));
+});
+
+test('le kmz de l itineraire est telechargeable depuis la page', async () => {
+  const lien = page.locator('.lien-kmz');
+  assert.equal(await lien.count(), 1);
+  assert.match(await lien.getAttribute('href'), /kml\/itineraire-.*\.kmz/);
+  assert.match(await lien.textContent(), /Organic Maps/);
 });
 
 test('la preuve affiche la valeur collectee et la borne', async () => {

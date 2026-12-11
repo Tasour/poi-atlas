@@ -936,6 +936,8 @@ features:
       - tests/e2e/itineraire.test.mjs::le tracé est dessiné et coloré par mode
       - tests/e2e/itineraire.test.mjs::la preuve affiche la valeur collectee et la borne
       - tests/e2e/itineraire.test.mjs::la page ne presente aucune violation serieuse
+      - tests/e2e/itineraire.test.mjs::les journees sont groupees et nomment la nuit
+      - tests/e2e/itineraire.test.mjs::le kmz de l itineraire est telechargeable depuis la page
     preuve: docs/evidence/P23-itineraire.md
     garde: "Un itineraire sans borne affichee est une affirmation"
 
