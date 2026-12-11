@@ -1105,3 +1105,53 @@ kbd {
   margin: 0;
   font-size: 0.86rem;
 }
+
+/* étapes de publication : le clic doit être visible, la production prend des minutes */
+.publication-etapes {
+  list-style: none;
+  margin: var(--e2) 0 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+  font-family: var(--f-mono);
+  font-size: 0.76rem;
+}
+
+.publication-etapes li {
+  padding: var(--e1) 0;
+  color: var(--encre-doux);
+}
+
+.publication-etapes li.en-cours {
+  color: var(--accent);
+}
+
+.publication-etapes li.en-cours::after {
+  content: '';
+  display: inline-block;
+  width: 0.6em;
+  height: 0.6em;
+  margin-left: var(--e2);
+  border-radius: 50%;
+  background: currentColor;
+  animation: pulsation 900ms ease-in-out infinite;
+}
+
+.publication-etapes li.fait {
+  color: var(--succes);
+  font-weight: 600;
+}
+
+.publication-etapes li.echec {
+  color: var(--alerte-texte);
+  font-weight: 600;
+}
+
+@keyframes pulsation {
+  0%, 100% { opacity: 0.25; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.15); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .publication-etapes li.en-cours::after { animation: none; opacity: 1; }
+}

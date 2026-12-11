@@ -123,6 +123,23 @@ export async function lancerCampagne({
     });
     ecrirePool(dossier, pool);
 
+    // Une source qui échoue ne doit pas passer inaperçue : la Thaïlande a été construite sur
+    // un vivier à 1 279 entités OSM et 0 Wikidata (HTTP 500), donc sans sitelinks, images ni
+    // notoriété — et publiée avec 828 tier C sur 834.
+    const critiques = (pool.erreurs ?? []).filter((e) => e.source === 'wikidata');
+    if (critiques.length && sources.includes('wikidata')) {
+      journal.log(
+        'error',
+        `source critique en échec : wikidata — ${critiques.map((e) => e.message).join(' ; ')}`,
+      );
+      journal.ecrire({
+        t: 'run.done',
+        le: new Date().toISOString(),
+        resume: { ...resume, arret: 'source_incomplete', erreurs: pool.erreurs },
+      });
+      return { id: identifiant, dossier, resume: { ...resume, arret: 'source_incomplete' } };
+    }
+
     // Un vivier incohérent doit arrêter la campagne AVANT le crawl : crawler 2 000 pages
     // pour un vivier dont 100 % des entités sont exclues ne peut rien produire.
     if (pool.problemes?.length) {

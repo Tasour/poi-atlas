@@ -10,26 +10,6 @@
   "distance_km": 102.7
  },
  {
-  "id": "osm:node/3800705415",
-  "nom": "Ganesha Statue",
-  "tier": "C",
-  "coord": [
-   104.9179805,
-   11.5713042
-  ],
-  "distance_km": 216.8
- },
- {
-  "id": "osm:node/3756734613",
-  "nom": "Angkor",
-  "tier": "C",
-  "coord": [
-   103.8665921,
-   13.412521
-  ],
-  "distance_km": 105
- },
- {
   "id": "osm:node/1467625337",
   "nom": "Buddha",
   "tier": "C",
@@ -38,106 +18,6 @@
    13.4108649
   ],
   "distance_km": 95
- },
- {
-  "id": "osm:node/3568660026",
-  "nom": "Palais Royal",
-  "tier": "C",
-  "coord": [
-   104.931,
-   11.563
-  ],
-  "distance_km": 218.3
- },
- {
-  "id": "osm:node/1063576358",
-  "nom": "Stupa",
-  "tier": "C",
-  "coord": [
-   104.2844689,
-   10.5667964
-  ],
-  "distance_km": 193.8
- },
- {
-  "id": "osm:node/4199528958",
-  "nom": "Musée National",
-  "tier": "C",
-  "coord": [
-   104.929,
-   11.5658
-  ],
-  "distance_km": 218
- },
- {
-  "id": "osm:node/469234969",
-  "nom": "Angkor Wat",
-  "tier": "C",
-  "coord": [
-   103.86646,
-   13.41241
-  ],
-  "distance_km": 105.1
- },
- {
-  "id": "Q13024284",
-  "nom": "อ่าวมาหยา",
-  "tier": "C",
-  "coord": [
-   98.7661169,
-   7.6766252
-  ],
-  "distance_km": 30.5
- },
- {
-  "id": "Q7330401",
-  "nom": "Richelieu Rock",
-  "tier": "C",
-  "coord": [
-   98.0220602,
-   9.3634061
-  ],
-  "distance_km": 37.9
- },
- {
-  "id": "Q1924302",
-  "nom": "Sambor Prei Kuk",
-  "tier": "C",
-  "coord": [
-   105.0426,
-   12.8654
-  ],
-  "distance_km": 150.6
- },
- {
-  "id": "osm:node/1250725744",
-  "nom": "จุดชมวิว",
-  "tier": "C",
-  "coord": [
-   99.3806367,
-   7.2739085
-  ],
-  "distance_km": 8.6
- },
- {
-  "id": "osm:node/2463501832",
-  "nom": "Hin Muang",
-  "tier": "C",
-  "coord": [
-   98.8700202,
-   7.367387
-  ],
-  "distance_km": 26.1
- },
- {
-  "id": "osm:node/2706810234",
-  "nom": "Lookout",
-  "tier": "C",
-  "coord": [
-   97.6311314,
-   16.8945685
-  ],
-  "distance_km": 69
  },
  {
   "id": "osm:node/4508809735",
@@ -150,14 +30,984 @@
   "distance_km": 135
  },
  {
-  "id": "osm:node/4930501827",
-  "nom": "Doi Pha Tang",
+  "id": "osm:node/3800705415",
+  "nom": "Ganesha Statue",
   "tier": "C",
   "coord": [
-   100.5188273,
-   19.9312823
+   104.9179805,
+   11.5713042
   ],
-  "distance_km": 3.2
+  "distance_km": 216.8
+ },
+ {
+  "id": "Q25046183",
+  "nom": "Mu Ko Surin National Park",
+  "tier": "C",
+  "coord": [
+   97.866666944,
+   9.416666944
+  ],
+  "distance_km": 54.9
+ },
+ {
+  "id": "Q2584261",
+  "nom": "Kuang Si",
+  "tier": "C",
+  "coord": [
+   101.9913257,
+   19.7487994
+  ],
+  "distance_km": 84.7
+ },
+ {
+  "id": "osm:node/3756734613",
+  "nom": "Angkor",
+  "tier": "C",
+  "coord": [
+   103.8665921,
+   13.412521
+  ],
+  "distance_km": 105
+ },
+ {
+  "id": "osm:node/469234969",
+  "nom": "Angkor Wat",
+  "tier": "C",
+  "coord": [
+   103.86646,
+   13.41241
+  ],
+  "distance_km": 105.1
+ },
+ {
+  "id": "Q1255783",
+  "nom": "parc national de Mu Ko Ang Thong",
+  "tier": "C",
+  "coord": [
+   99.675,
+   9.62277778
+  ],
+  "distance_km": 29.9
+ },
+ {
+  "id": "Q1092603",
+  "nom": "ក្បាលស្ពាន",
+  "tier": "C",
+  "coord": [
+   104.101851,
+   13.5648318
+  ],
+  "distance_km": 88.4
+ },
+ {
+  "id": "Q2671098",
+  "nom": "Pak Ou Caves",
+  "tier": "C",
+  "coord": [
+   102.2109674,
+   20.0490739
+  ],
+  "distance_km": 118.5
+ },
+ {
+  "id": "osm:node/4720133193",
+  "nom": "Stones",
+  "tier": "C",
+  "coord": [
+   99.78691,
+   6.42296
+  ],
+  "distance_km": 17.5
+ },
+ {
+  "id": "osm:node/3568660026",
+  "nom": "Palais Royal",
+  "tier": "C",
+  "coord": [
+   104.931,
+   11.563
+  ],
+  "distance_km": 218.3
+ },
+ {
+  "id": "Q27701173",
+  "nom": "ဇွဲကပင်​​တောင်​",
+  "tier": "C",
+  "coord": [
+   97.6683928,
+   16.8245085
+  ],
+  "distance_km": 70.8
+ },
+ {
+  "id": "osm:node/1063576358",
+  "nom": "Stupa",
+  "tier": "C",
+  "coord": [
+   104.2844689,
+   10.5667964
+  ],
+  "distance_km": 193.8
+ },
+ {
+  "id": "Q15707827",
+  "nom": "parc national de Hat Nopparatthara-Mu Ko Phi Phi",
+  "tier": "C",
+  "coord": [
+   98.7657319,
+   7.8934285
+  ],
+  "distance_km": 17.9
+ },
+ {
+  "id": "Q4018495",
+  "nom": "Wat Banan",
+  "tier": "C",
+  "coord": [
+   103.1398479,
+   12.951103
+  ],
+  "distance_km": 69.2
+ },
+ {
+  "id": "Q1092616",
+  "nom": "ស្ពានថ្ម",
+  "tier": "C",
+  "coord": [
+   103.8796009,
+   13.4462131
+  ],
+  "distance_km": 101.3
+ },
+ {
+  "id": "Q1551842",
+  "nom": "parc national de Khao Laem Ya - Mu Ko Samet",
+  "tier": "C",
+  "coord": [
+   101.41694444,
+   12.59083333
+  ],
+  "distance_km": 3.6
+ },
+ {
+  "id": "Q13024284",
+  "nom": "อ่าวมาหยา",
+  "tier": "C",
+  "coord": [
+   98.7661169,
+   7.6766252
+  ],
+  "distance_km": 30.5
+ },
+ {
+  "id": "Q1463394",
+  "nom": "parc national de Mu Ko Phetra",
+  "tier": "C",
+  "coord": [
+   99.53333333,
+   6.85
+  ],
+  "distance_km": 18.2
+ },
+ {
+  "id": "Q7330401",
+  "nom": "Richelieu Rock",
+  "tier": "C",
+  "coord": [
+   98.0220602,
+   9.3634061
+  ],
+  "distance_km": 37.9
+ },
+ {
+  "id": "Q5025157",
+  "nom": "Landmine Museum",
+  "tier": "C",
+  "coord": [
+   103.9457988,
+   13.5395683
+  ],
+  "distance_km": 90.6
+ },
+ {
+  "id": "Q7711563",
+  "nom": "သရက်ချောင်း",
+  "tier": "C",
+  "coord": [
+   98.2636492,
+   13.8678756
+  ],
+  "distance_km": 62.9
+ },
+ {
+  "id": "Q24745",
+  "nom": "Kbal Chhay Waterfall",
+  "tier": "C",
+  "coord": [
+   103.6090353,
+   10.6749715
+  ],
+  "distance_km": 135.8
+ },
+ {
+  "id": "Q1897936",
+  "nom": "ហ្វារពន្លឺសិល្ប",
+  "tier": "C",
+  "coord": [
+   103.1855694,
+   13.11192
+  ],
+  "distance_km": 79.2
+ },
+ {
+  "id": "Q31755059",
+  "nom": "ဆဒ္ဒန်ဂူ",
+  "tier": "C",
+  "coord": [
+   97.7183593,
+   16.740061
+  ],
+  "distance_km": 72.8
+ },
+ {
+  "id": "Q27649782",
+  "nom": "Taman Lagenda",
+  "tier": "C",
+  "coord": [
+   99.8535349,
+   6.3154402
+  ],
+  "distance_km": 31.1
+ },
+ {
+  "id": "osm:node/4554218781",
+  "nom": "Sunrise viewpoint",
+  "tier": "C",
+  "coord": [
+   97.6688313,
+   16.8235597
+  ],
+  "distance_km": 70.8
+ },
+ {
+  "id": "osm:node/4199528958",
+  "nom": "Musée National",
+  "tier": "C",
+  "coord": [
+   104.929,
+   11.5658
+  ],
+  "distance_km": 218
+ },
+ {
+  "id": "Q110354503",
+  "nom": "USS LSM-333",
+  "tier": "C",
+  "coord": [
+   100.79329,
+   12.95622
+  ],
+  "distance_km": 11.7
+ },
+ {
+  "id": "Q131108601",
+  "nom": "Hat Chai Mao",
+  "tier": "C",
+  "coord": [
+   99.3974787,
+   7.3069283
+  ],
+  "distance_km": 4.5
+ },
+ {
+  "id": "Q1924302",
+  "nom": "Sambor Prei Kuk",
+  "tier": "C",
+  "coord": [
+   105.0426,
+   12.8654
+  ],
+  "distance_km": 150.6
+ },
+ {
+  "id": "Q131516434",
+  "nom": "Chao Lao Beach",
+  "tier": "C",
+  "coord": [
+   101.9405,
+   12.5337
+  ],
+  "distance_km": 3.3
+ },
+ {
+  "id": "osm:node/2234859383",
+  "nom": "Sunset Viewpoint",
+  "tier": "C",
+  "coord": [
+   102.3981045,
+   11.904221
+  ],
+  "distance_km": 7.5
+ },
+ {
+  "id": "osm:node/2706810234",
+  "nom": "Lookout",
+  "tier": "C",
+  "coord": [
+   97.6311314,
+   16.8945685
+  ],
+  "distance_km": 69
+ },
+ {
+  "id": "osm:node/2765402735",
+  "nom": "Sunset viewpoint",
+  "tier": "C",
+  "coord": [
+   102.1246147,
+   19.8830897
+  ],
+  "distance_km": 102.6
+ },
+ {
+  "id": "osm:node/3742437950",
+  "nom": "Crab Statue",
+  "tier": "C",
+  "coord": [
+   104.2993501,
+   10.4764268
+  ],
+  "distance_km": 201.6
+ },
+ {
+  "id": "osm:node/4550081189",
+  "nom": "Sunset Viewpoint",
+  "tier": "C",
+  "coord": [
+   101.446846,
+   12.5548123
+  ],
+  "distance_km": 7.1
+ },
+ {
+  "id": "osm:node/4613284236",
+  "nom": "Sunset viewpoint",
+  "tier": "C",
+  "coord": [
+   97.6682225,
+   16.8240917
+  ],
+  "distance_km": 70.8
+ },
+ {
+  "id": "osm:node/5250159922",
+  "nom": "Ancient tree",
+  "tier": "C",
+  "coord": [
+   105.6405476,
+   20.3167778
+  ],
+  "distance_km": 284.1
+ },
+ {
+  "id": "Q1267487",
+  "nom": "parc national des îles Similan",
+  "tier": "C",
+  "coord": [
+   97.63549805,
+   8.65383258
+  ],
+  "distance_km": 65.8
+ },
+ {
+  "id": "Q1968894",
+  "nom": "Mu Ko Ranong National Park",
+  "tier": "C",
+  "coord": [
+   98.40197539,
+   9.73681411
+  ],
+  "distance_km": 14.4
+ },
+ {
+  "id": "Q10802044",
+  "nom": "Núi Sam",
+  "tier": "C",
+  "coord": [
+   105.0766737,
+   10.6776041
+  ],
+  "distance_km": 259.8
+ },
+ {
+  "id": "Q16434263",
+  "nom": "Sai Ri beach",
+  "tier": "C",
+  "coord": [
+   99.279734,
+   10.396278
+  ],
+  "distance_km": 4.3
+ },
+ {
+  "id": "Q12687127",
+  "nom": "Gua Kelam",
+  "tier": "C",
+  "coord": [
+   100.2026603,
+   6.6442672
+  ],
+  "distance_km": 3.9
+ },
+ {
+  "id": "Q63107728",
+  "nom": "Chao Pho Khao Yai Shrine, Sichang",
+  "tier": "C",
+  "coord": [
+   100.806666,
+   13.16826
+  ],
+  "distance_km": 14
+ },
+ {
+  "id": "Q30918986",
+  "nom": "HTMS Chumphon",
+  "tier": "C",
+  "coord": [
+   99.279306,
+   10.398444
+  ],
+  "distance_km": 4.2
+ },
+ {
+  "id": "Q1635602",
+  "nom": "parc national des îles Surin",
+  "tier": "C",
+  "coord": [
+   97.866666666,
+   9.416666666
+  ],
+  "distance_km": 54.9
+ },
+ {
+  "id": "Q14210851",
+  "nom": "Haad Chao Phao",
+  "tier": "C",
+  "coord": [
+   99.96299,
+   9.76513
+  ],
+  "distance_km": 3.1
+ },
+ {
+  "id": "Q49321626",
+  "nom": "Klong Muang Beach",
+  "tier": "C",
+  "coord": [
+   98.75749,
+   8.04952
+  ],
+  "distance_km": 3.6
+ },
+ {
+  "id": "Q18816962",
+  "nom": "เกาะราชาใหญ่",
+  "tier": "C",
+  "coord": [
+   98.3670775,
+   7.6088838
+  ],
+  "distance_km": 20
+ },
+ {
+  "id": "Q124813962",
+  "nom": "Songkhla Treasury Museum",
+  "tier": "C",
+  "coord": [
+   100.596944444,
+   7.205277777
+  ],
+  "distance_km": 3.5
+ },
+ {
+  "id": "Q14854081",
+  "nom": "Pattaya Beach",
+  "tier": "C",
+  "coord": [
+   99.30405,
+   6.48634
+  ],
+  "distance_km": 35.7
+ },
+ {
+  "id": "Q49321094",
+  "nom": "Q49321094",
+  "tier": "C",
+  "coord": [
+   100.77,
+   12.918055555
+  ],
+  "distance_km": 14.1
+ },
+ {
+  "id": "Q49320933",
+  "nom": "หาดบางเสรี",
+  "tier": "C",
+  "coord": [
+   100.841944444,
+   12.743611111
+  ],
+  "distance_km": 3.1
+ },
+ {
+  "id": "Q49320939",
+  "nom": "หาดเจ็ก",
+  "tier": "C",
+  "coord": [
+   100.795277777,
+   12.689722222
+  ],
+  "distance_km": 7.9
+ },
+ {
+  "id": "Q49320951",
+  "nom": "Q49320951",
+  "tier": "C",
+  "coord": [
+   100.803333333,
+   12.703333333
+  ],
+  "distance_km": 6.6
+ },
+ {
+  "id": "Q49320948",
+  "nom": "Q49320948",
+  "tier": "C",
+  "coord": [
+   100.77,
+   12.923333333
+  ],
+  "distance_km": 14.1
+ },
+ {
+  "id": "Q49320958",
+  "nom": "Q49320958",
+  "tier": "C",
+  "coord": [
+   100.673611111,
+   12.923611111
+  ],
+  "distance_km": 24.5
+ },
+ {
+  "id": "Q49320957",
+  "nom": "Q49320957",
+  "tier": "C",
+  "coord": [
+   100.966666666,
+   12.586666666
+  ],
+  "distance_km": 4
+ },
+ {
+  "id": "Q49320960",
+  "nom": "Q49320960",
+  "tier": "C",
+  "coord": [
+   100.791111111,
+   12.684722222
+  ],
+  "distance_km": 8.5
+ },
+ {
+  "id": "Q49320979",
+  "nom": "Q49320979",
+  "tier": "C",
+  "coord": [
+   100.776388888,
+   12.682777777
+  ],
+  "distance_km": 10.1
+ },
+ {
+  "id": "Q49320976",
+  "nom": "Q49320976",
+  "tier": "C",
+  "coord": [
+   100.667222222,
+   12.9375
+  ],
+  "distance_km": 25.3
+ },
+ {
+  "id": "Q49320977",
+  "nom": "Q49320977",
+  "tier": "C",
+  "coord": [
+   100.772777777,
+   12.693055555
+  ],
+  "distance_km": 10.1
+ },
+ {
+  "id": "Q49320983",
+  "nom": "Q49320983",
+  "tier": "C",
+  "coord": [
+   100.76667,
+   12.7
+  ],
+  "distance_km": 10.6
+ },
+ {
+  "id": "Q49320981",
+  "nom": "Q49320981",
+  "tier": "C",
+  "coord": [
+   100.943055555,
+   12.578055555
+  ],
+  "distance_km": 4.9
+ },
+ {
+  "id": "Q49320984",
+  "nom": "Q49320984",
+  "tier": "C",
+  "coord": [
+   100.773055555,
+   12.900833333
+  ],
+  "distance_km": 13.7
+ },
+ {
+  "id": "Q49320992",
+  "nom": "Q49320992",
+  "tier": "C",
+  "coord": [
+   100.95,
+   12.586111111
+  ],
+  "distance_km": 3.9
+ },
+ {
+  "id": "Q49321008",
+  "nom": "Q49321008",
+  "tier": "C",
+  "coord": [
+   100.835555555,
+   12.735833333
+  ],
+  "distance_km": 3.5
+ },
+ {
+  "id": "Q49321017",
+  "nom": "Q49321017",
+  "tier": "C",
+  "coord": [
+   100.776944444,
+   12.900555555
+  ],
+  "distance_km": 13.2
+ },
+ {
+  "id": "Q49321020",
+  "nom": "Q49321020",
+  "tier": "C",
+  "coord": [
+   100.966666666,
+   12.55
+  ],
+  "distance_km": 8
+ },
+ {
+  "id": "Q49321026",
+  "nom": "Q49321026",
+  "tier": "C",
+  "coord": [
+   100.773333333,
+   12.704722222
+  ],
+  "distance_km": 9.8
+ },
+ {
+  "id": "Q49321031",
+  "nom": "Q49321031",
+  "tier": "C",
+  "coord": [
+   100.666388888,
+   12.944722222
+  ],
+  "distance_km": 25.4
+ },
+ {
+  "id": "Q49321042",
+  "nom": "Sai Kaeo beach",
+  "tier": "C",
+  "coord": [
+   98.291388888,
+   8.174444444
+  ],
+  "distance_km": 3.3
+ },
+ {
+  "id": "Q49321040",
+  "nom": "Q49321040",
+  "tier": "C",
+  "coord": [
+   101.462777777,
+   12.565555555
+  ],
+  "distance_km": 6.2
+ },
+ {
+  "id": "Q49321055",
+  "nom": "หาดสังวาล",
+  "tier": "C",
+  "coord": [
+   100.7725,
+   12.926388888
+  ],
+  "distance_km": 13.8
+ },
+ {
+  "id": "Q49321052",
+  "nom": "Q49321052",
+  "tier": "C",
+  "coord": [
+   100.77,
+   12.911388888
+  ],
+  "distance_km": 14
+ },
+ {
+  "id": "Q49321070",
+  "nom": "Q49321070",
+  "tier": "C",
+  "coord": [
+   100.784444444,
+   12.931388888
+  ],
+  "distance_km": 12.5
+ },
+ {
+  "id": "Q49321069",
+  "nom": "Q49321069",
+  "tier": "C",
+  "coord": [
+   100.783333333,
+   12.7
+  ],
+  "distance_km": 8.8
+ },
+ {
+  "id": "Q49321073",
+  "nom": "Q49321073",
+  "tier": "C",
+  "coord": [
+   100.765833333,
+   12.706666666
+  ],
+  "distance_km": 10.6
+ },
+ {
+  "id": "Q49321079",
+  "nom": "Q49321079",
+  "tier": "C",
+  "coord": [
+   100.676111111,
+   12.942777777
+  ],
+  "distance_km": 24.3
+ },
+ {
+  "id": "Q49321083",
+  "nom": "Q49321083",
+  "tier": "C",
+  "coord": [
+   100.787777777,
+   12.675277777
+  ],
+  "distance_km": 9.3
+ },
+ {
+  "id": "Q49321084",
+  "nom": "Q49321084",
+  "tier": "C",
+  "coord": [
+   100.772777777,
+   12.905
+  ],
+  "distance_km": 13.7
+ },
+ {
+  "id": "Q49321090",
+  "nom": "Q49321090",
+  "tier": "C",
+  "coord": [
+   100.674444444,
+   12.948888888
+  ],
+  "distance_km": 24.5
+ },
+ {
+  "id": "Q49321091",
+  "nom": "Q49321091",
+  "tier": "C",
+  "coord": [
+   100.956111111,
+   12.574444444
+  ],
+  "distance_km": 5.2
+ },
+ {
+  "id": "Q49321096",
+  "nom": "Q49321096",
+  "tier": "C",
+  "coord": [
+   100.682777777,
+   12.924444444
+  ],
+  "distance_km": 23.5
+ },
+ {
+  "id": "Q49321103",
+  "nom": "Q49321103",
+  "tier": "C",
+  "coord": [
+   100.783333333,
+   12.716666666
+  ],
+  "distance_km": 8.7
+ },
+ {
+  "id": "Q49321101",
+  "nom": "Q49321101",
+  "tier": "C",
+  "coord": [
+   100.950277777,
+   12.565277777
+  ],
+  "distance_km": 6.2
+ },
+ {
+  "id": "Q49321106",
+  "nom": "Q49321106",
+  "tier": "C",
+  "coord": [
+   100.795277777,
+   12.716944444
+  ],
+  "distance_km": 7.4
+ },
+ {
+  "id": "Q49321119",
+  "nom": "หาดยาว",
+  "tier": "C",
+  "coord": [
+   99.556666666,
+   7.117222222
+  ],
+  "distance_km": 6.5
+ },
+ {
+  "id": "Q49324555",
+  "nom": "Sai Ri beach",
+  "tier": "C",
+  "coord": [
+   99.8277,
+   10.10018
+  ],
+  "distance_km": 37.9
+ },
+ {
+  "id": "Q49325065",
+  "nom": "Q49325065",
+  "tier": "C",
+  "coord": [
+   98.74343,
+   8.08334
+  ],
+  "distance_km": 3.6
+ },
+ {
+  "id": "Q115086912",
+  "nom": "Tawaen Beach",
+  "tier": "C",
+  "coord": [
+   100.77807,
+   12.92495
+  ],
+  "distance_km": 13.2
+ },
+ {
+  "id": "Q115088645",
+  "nom": "Tong Lang Beach",
+  "tier": "C",
+  "coord": [
+   100.783,
+   12.9294
+  ],
+  "distance_km": 12.7
+ },
+ {
+  "id": "Q115620460",
+  "nom": "Ta Yai Beach",
+  "tier": "C",
+  "coord": [
+   100.787993,
+   12.936085
+  ],
+  "distance_km": 12.2
+ },
+ {
+  "id": "Q115865046",
+  "nom": "Samae Beach",
+  "tier": "C",
+  "coord": [
+   100.768819,
+   12.912846
+  ],
+  "distance_km": 14.2
+ },
+ {
+  "id": "Q136030198",
+  "nom": "Samila Beach",
+  "tier": "C",
+  "coord": [
+   100.595138506,
+   7.215191308
+  ],
+  "distance_km": 4.4
+ },
+ {
+  "id": "Q34889638",
+  "nom": "Sculpture Garden Chaloem Pharakiat",
+  "tier": "C",
+  "coord": [
+   100.589261111,
+   7.213969444
+  ],
+  "distance_km": 4.2
+ },
+ {
+  "id": "Q34832048",
+  "nom": "Air Terjun Temurun",
+  "tier": "C",
+  "coord": [
+   99.706787,
+   6.4318521
+  ],
+  "distance_km": 11.1
+ },
+ {
+  "id": "Q137733883",
+  "nom": "MAG UXO Visitor Centre",
+  "tier": "C",
+  "coord": [
+   103.2202135,
+   19.4501151
+  ],
+  "distance_km": 114.6
  },
  {
   "id": "osm:node/148819178",
@@ -248,36 +1098,6 @@
    12.8683179
   ],
   "distance_km": 150.2
- },
- {
-  "id": "Q2671098",
-  "nom": "Pak Ou Caves",
-  "tier": "C",
-  "coord": [
-   102.2109674,
-   20.0490739
-  ],
-  "distance_km": 118.5
- },
- {
-  "id": "Q2584261",
-  "nom": "Kuang Si",
-  "tier": "C",
-  "coord": [
-   101.9913257,
-   19.7487994
-  ],
-  "distance_km": 84.7
- },
- {
-  "id": "Q4018495",
-  "nom": "Wat Banan",
-  "tier": "C",
-  "coord": [
-   103.1398479,
-   12.951103
-  ],
-  "distance_km": 69.2
  },
  {
   "id": "osm:node/340378903",
@@ -380,16 +1200,6 @@
   "distance_km": 99.7
  },
  {
-  "id": "Q1092616",
-  "nom": "ស្ពានថ្ម",
-  "tier": "C",
-  "coord": [
-   103.8796009,
-   13.4462131
-  ],
-  "distance_km": 101.3
- },
- {
   "id": "osm:node/608676875",
   "nom": "Viewpoint 1",
   "tier": "C",
@@ -418,16 +1228,6 @@
    17.4534092
   ],
   "distance_km": 16
- },
- {
-  "id": "Q1092603",
-  "nom": "ក្បាលស្ពាន",
-  "tier": "C",
-  "coord": [
-   104.101851,
-   13.5648318
-  ],
-  "distance_km": 88.4
  },
  {
   "id": "osm:node/670442290",
@@ -558,16 +1358,6 @@
    12.8705241
   ],
   "distance_km": 150
- },
- {
-  "id": "Q5025157",
-  "nom": "Landmine Museum",
-  "tier": "C",
-  "coord": [
-   103.9457988,
-   13.5395683
-  ],
-  "distance_km": 90.6
  },
  {
   "id": "osm:node/1059596386",
@@ -710,6 +1500,16 @@
   "distance_km": 12.5
  },
  {
+  "id": "osm:node/1250725744",
+  "nom": "จุดชมวิว",
+  "tier": "C",
+  "coord": [
+   99.3806367,
+   7.2739085
+  ],
+  "distance_km": 8.6
+ },
+ {
   "id": "osm:node/1250725755",
   "nom": "แหลมโต๊ะชัย",
   "tier": "C",
@@ -738,16 +1538,6 @@
    7.2501859
   ],
   "distance_km": 11.5
- },
- {
-  "id": "Q34832048",
-  "nom": "Air Terjun Temurun",
-  "tier": "C",
-  "coord": [
-   99.706787,
-   6.4318521
-  ],
-  "distance_km": 11.1
  },
  {
   "id": "osm:node/1283627110",
@@ -940,16 +1730,6 @@
   "distance_km": 83
  },
  {
-  "id": "Q1897936",
-  "nom": "ហ្វារពន្លឺសិល្ប",
-  "tier": "C",
-  "coord": [
-   103.1855694,
-   13.11192
-  ],
-  "distance_km": 79.2
- },
- {
   "id": "osm:node/1524484407",
   "nom": "វិមានឯករាជ្យ",
   "tier": "C",
@@ -1128,16 +1908,6 @@
    9.0016862
   ],
   "distance_km": 369.3
- },
- {
-  "id": "Q27649782",
-  "nom": "Taman Lagenda",
-  "tier": "C",
-  "coord": [
-   99.8535349,
-   6.3154402
-  ],
-  "distance_km": 31.1
  },
  {
   "id": "osm:node/1805719444",
@@ -1350,16 +2120,6 @@
   "distance_km": 37
  },
  {
-  "id": "osm:node/2234859383",
-  "nom": "Sunset Viewpoint",
-  "tier": "C",
-  "coord": [
-   102.3981045,
-   11.904221
-  ],
-  "distance_km": 7.5
- },
- {
   "id": "osm:node/2244979473",
   "nom": "Dane Soung Viewpoint",
   "tier": "C",
@@ -1550,6 +2310,16 @@
   "distance_km": 24
  },
  {
+  "id": "osm:node/2463501832",
+  "nom": "Hin Muang",
+  "tier": "C",
+  "coord": [
+   98.8700202,
+   7.367387
+  ],
+  "distance_km": 26.1
+ },
+ {
   "id": "osm:node/2470089673",
   "nom": "Ko Dok Mai",
   "tier": "C",
@@ -1618,16 +2388,6 @@
    20.0747506
   ],
   "distance_km": 261.5
- },
- {
-  "id": "Q12687127",
-  "nom": "Gua Kelam",
-  "tier": "C",
-  "coord": [
-   100.2026603,
-   6.6442672
-  ],
-  "distance_km": 3.9
  },
  {
   "id": "osm:node/2612019106",
@@ -1710,16 +2470,6 @@
   "distance_km": 16.3
  },
  {
-  "id": "Q24745",
-  "nom": "Kbal Chhay Waterfall",
-  "tier": "C",
-  "coord": [
-   103.6090353,
-   10.6749715
-  ],
-  "distance_km": 135.8
- },
- {
   "id": "osm:node/2740711450",
   "nom": "ဘုရင့်နောင်ရုပ်ထု Bayintnaung Statue",
   "tier": "C",
@@ -1750,16 +2500,6 @@
   "distance_km": 78.1
  },
  {
-  "id": "osm:node/2765402735",
-  "nom": "Sunset viewpoint",
-  "tier": "C",
-  "coord": [
-   102.1246147,
-   19.8830897
-  ],
-  "distance_km": 102.6
- },
- {
   "id": "osm:node/2807798611",
   "nom": "រូបសំណាកដូនពេញ",
   "tier": "C",
@@ -1768,16 +2508,6 @@
    11.5747016
   ],
   "distance_km": 217.2
- },
- {
-  "id": "Q137733883",
-  "nom": "MAG UXO Visitor Centre",
-  "tier": "C",
-  "coord": [
-   103.2202135,
-   19.4501151
-  ],
-  "distance_km": 114.6
  },
  {
   "id": "osm:node/2815736334",
@@ -1950,16 +2680,6 @@
   "distance_km": 260.3
  },
  {
-  "id": "Q18816962",
-  "nom": "เกาะราชาใหญ่",
-  "tier": "C",
-  "coord": [
-   98.3670775,
-   7.6088838
-  ],
-  "distance_km": 20
- },
- {
   "id": "osm:node/3377796268",
   "nom": "Prasat O Keak",
   "tier": "C",
@@ -2090,16 +2810,6 @@
   "distance_km": 15.3
  },
  {
-  "id": "osm:node/3742437950",
-  "nom": "Crab Statue",
-  "tier": "C",
-  "coord": [
-   104.2993501,
-   10.4764268
-  ],
-  "distance_km": 201.6
- },
- {
   "id": "osm:node/3784030592",
   "nom": "រថយន្តបុរាណ",
   "tier": "C",
@@ -2188,16 +2898,6 @@
    10.6317938
   ],
   "distance_km": 133.9
- },
- {
-  "id": "Q27701173",
-  "nom": "ဇွဲကပင်​​တောင်​",
-  "tier": "C",
-  "coord": [
-   97.6683928,
-   16.8245085
-  ],
-  "distance_km": 70.8
  },
  {
   "id": "osm:node/3874579867",
@@ -2398,2175 +3098,5 @@
    17.4430008
   ],
   "distance_km": 7.6
- },
- {
-  "id": "osm:node/4127247589",
-  "nom": "Salt workers statue ",
-  "tier": "C",
-  "coord": [
-   104.3689753,
-   10.5289922
-  ],
-  "distance_km": 203.5
- },
- {
-  "id": "osm:node/4135759992",
-  "nom": "Old Rickety Bridge",
-  "tier": "C",
-  "coord": [
-   102.208893,
-   19.8209339
-  ],
-  "distance_km": 108.8
- },
- {
-  "id": "osm:node/4147420704",
-  "nom": "ေမာ္စီ ( ဆိုင္ကယ္ပစၥည္းအေရာင္းဆိုင္ )",
-  "tier": "C",
-  "coord": [
-   97.7288964,
-   16.2575711
-  ],
-  "distance_km": 94.6
- },
- {
-  "id": "osm:node/4165141024",
-  "nom": "จุดชมวิวราชโกษา",
-  "tier": "C",
-  "coord": [
-   100.8018383,
-   13.1632534
-  ],
-  "distance_km": 14.4
- },
- {
-  "id": "osm:node/4167342690",
-  "nom": "Lolei",
-  "tier": "C",
-  "coord": [
-   103.9744157,
-   13.3526358
-  ],
-  "distance_km": 111.2
- },
- {
-  "id": "osm:node/4184569589",
-  "nom": "Ta Vong Pagode",
-  "tier": "C",
-  "coord": [
-   103.230106,
-   13.7727157
-  ],
-  "distance_km": 49.5
- },
- {
-  "id": "osm:node/4193262465",
-  "nom": "ອະນຸສອນສະຖານ ປະທານ ສຸພານຸວົງ",
-  "tier": "C",
-  "coord": [
-   102.6289422,
-   17.9797252
-  ],
-  "distance_km": 6.5
- },
- {
-  "id": "osm:node/4227593089",
-  "nom": "House Ta Chhet Yeay Leang Takeo",
-  "tier": "C",
-  "coord": [
-   104.8797888,
-   11.0776204
-  ],
-  "distance_km": 223.2
- },
- {
-  "id": "osm:node/4227598289",
-  "nom": "House Ta Som Ceremory Prayer",
-  "tier": "C",
-  "coord": [
-   103.8750183,
-   13.332001
-  ],
-  "distance_km": 113.9
- },
- {
-  "id": "osm:node/4241588189",
-  "nom": "Istana Diraja Perlis",
-  "tier": "C",
-  "coord": [
-   100.2716503,
-   6.4309834
-  ],
-  "distance_km": 15.5
- },
- {
-  "id": "osm:node/4249921295",
-  "nom": "ទឹកជ្រោះតាប៉ន",
-  "tier": "C",
-  "coord": [
-   103.0468173,
-   11.606256
-  ],
-  "distance_km": 16.6
- },
- {
-  "id": "osm:node/4267024132",
-  "nom": "Ta Dumbong Statue - តាដំបងក្រញូង",
-  "tier": "C",
-  "coord": [
-   103.208499,
-   13.0906369
-  ],
-  "distance_km": 81.3
- },
- {
-  "id": "osm:node/4286179992",
-  "nom": "Tugu Pahlawan",
-  "tier": "C",
-  "coord": [
-   100.3729048,
-   6.1473248
-  ],
-  "distance_km": 40.6
- },
- {
-  "id": "Q10802044",
-  "nom": "Núi Sam",
-  "tier": "C",
-  "coord": [
-   105.0766737,
-   10.6776041
-  ],
-  "distance_km": 259.8
- },
- {
-  "id": "osm:node/4300677694",
-  "nom": "Istana Mahkota",
-  "tier": "C",
-  "coord": [
-   102.2710105,
-   6.0906716
-  ],
-  "distance_km": 23.8
- },
- {
-  "id": "osm:node/4303818793",
-  "nom": "Istana Negeri",
-  "tier": "C",
-  "coord": [
-   102.2789569,
-   6.0830596
-  ],
-  "distance_km": 24.7
- },
- {
-  "id": "osm:node/4309441992",
-  "nom": "Wat Indochina",
-  "tier": "C",
-  "coord": [
-   104.8433983,
-   11.4766076
-  ],
-  "distance_km": 209.7
- },
- {
-  "id": "osm:node/4316951689",
-  "nom": "ဦးခ်စ္​သူ ပန္​းျခံ",
-  "tier": "C",
-  "coord": [
-   97.6481582,
-   16.8075034
-  ],
-  "distance_km": 73.6
- },
- {
-  "id": "osm:node/4317015989",
-  "nom": "​ေ၀ွ႔႐ွမ္​းရြာ",
-  "tier": "C",
-  "coord": [
-   98.3798755,
-   16.7266169
-  ],
-  "distance_km": 10.5
- },
- {
-  "id": "osm:node/4318464900",
-  "nom": "Miniature Replicas of Angkor",
-  "tier": "C",
-  "coord": [
-   103.8632601,
-   13.3637515
-  ],
-  "distance_km": 110.4
- },
- {
-  "id": "osm:node/4319291076",
-  "nom": "Victoria Point",
-  "tier": "C",
-  "coord": [
-   98.5519155,
-   9.9744867
-  ],
-  "distance_km": 6.6
- },
- {
-  "id": "osm:node/4320164023",
-  "nom": "Guardian Angel Shinma Aung Thar",
-  "tier": "C",
-  "coord": [
-   99.0108196,
-   12.0892969
-  ],
-  "distance_km": 50.4
- },
- {
-  "id": "osm:node/4324886540",
-  "nom": "Kaysone Phomvihane Monument",
-  "tier": "C",
-  "coord": [
-   101.1376565,
-   19.8943767
-  ],
-  "distance_km": 34
- },
- {
-  "id": "osm:node/4332484315",
-  "nom": "จุดชมวิวเกาะนางยวน",
-  "tier": "C",
-  "coord": [
-   99.8139482,
-   10.1148601
-  ],
-  "distance_km": 40
- },
- {
-  "id": "osm:node/4349322489",
-  "nom": "Elephant Statue",
-  "tier": "C",
-  "coord": [
-   103.8536932,
-   13.353747
-  ],
-  "distance_km": 111.5
- },
- {
-  "id": "osm:node/4361324098",
-  "nom": "Ta Phlang Temple Ruins",
-  "tier": "C",
-  "coord": [
-   103.0998977,
-   14.0658573
-  ],
-  "distance_km": 20
- },
- {
-  "id": "osm:node/4361334490",
-  "nom": "Prasat Ta Nem",
-  "tier": "C",
-  "coord": [
-   103.0943632,
-   14.0707367
-  ],
-  "distance_km": 19.2
- },
- {
-  "id": "osm:node/4375003890",
-  "nom": "bảo tàng gò",
-  "tier": "C",
-  "coord": [
-   105.1548045,
-   10.2546073
-  ],
-  "distance_km": 290.5
- },
- {
-  "id": "osm:node/4384724640",
-  "nom": "ຕາດວັງນອງ",
-  "tier": "C",
-  "coord": [
-   102.4461863,
-   18.0274056
-  ],
-  "distance_km": 3.3
- },
- {
-  "id": "osm:node/4384724641",
-  "nom": "ຕາດວັງນໍາເຜ້ີງ",
-  "tier": "C",
-  "coord": [
-   102.4516454,
-   18.0254029
-  ],
-  "distance_km": 3.4
- },
- {
-  "id": "osm:node/4391233490",
-  "nom": "Prasat Ta Em",
-  "tier": "C",
-  "coord": [
-   103.105781,
-   14.0711068
-  ],
-  "distance_km": 20
- },
- {
-  "id": "osm:node/4391279492",
-  "nom": "Prasat Chinchem Trey",
-  "tier": "C",
-  "coord": [
-   103.0994245,
-   14.081183
-  ],
-  "distance_km": 18.8
- },
- {
-  "id": "osm:node/4391279789",
-  "nom": "Tuol Kàmnáp",
-  "tier": "C",
-  "coord": [
-   103.125766,
-   14.068045
-  ],
-  "distance_km": 21.8
- },
- {
-  "id": "osm:node/4428740690",
-  "nom": "ទឹកធ្លាក់ច្រកល្អៀង",
-  "tier": "C",
-  "coord": [
-   104.1722652,
-   12.174628
-  ],
-  "distance_km": 144.5
- },
- {
-  "id": "osm:node/4436241272",
-  "nom": "ច្រកទ្វារខាងត្បូង",
-  "tier": "C",
-  "coord": [
-   103.8669282,
-   13.4114999
-  ],
-  "distance_km": 105.2
- },
- {
-  "id": "osm:node/4439806290",
-  "nom": "Tham Nam (Water Cave)",
-  "tier": "C",
-  "coord": [
-   102.4252177,
-   19.0351853
-  ],
-  "distance_km": 96.5
- },
- {
-  "id": "osm:node/4446406400",
-  "nom": "Peah Khan View",
-  "tier": "C",
-  "coord": [
-   103.8834639,
-   13.4588487
-  ],
-  "distance_km": 99.9
- },
- {
-  "id": "osm:node/4452212813",
-  "nom": "MGC Asian Traditional Textiles Museum",
-  "tier": "C",
-  "coord": [
-   103.8802421,
-   13.3753729
-  ],
-  "distance_km": 109.1
- },
- {
-  "id": "osm:node/4452375909",
-  "nom": "សួនច្បារ អ្នកលឿង",
-  "tier": "C",
-  "coord": [
-   105.294447,
-   11.2604385
-  ],
-  "distance_km": 262
- },
- {
-  "id": "osm:node/4456927017",
-  "nom": "အာဇာနည်ကျောက်တိုင် Arzarni Tower",
-  "tier": "C",
-  "coord": [
-   98.5958352,
-   12.4387381
-  ],
-  "distance_km": 75.5
- },
- {
-  "id": "osm:node/4467210190",
-  "nom": "ប្រាសាទភ្នំបាយ៉ង់",
-  "tier": "C",
-  "coord": [
-   104.8431799,
-   10.6412136
-  ],
-  "distance_km": 239.1
- },
- {
-  "id": "osm:node/4470161864",
-  "nom": "Lata Bayu",
-  "tier": "C",
-  "coord": [
-   100.8141551,
-   5.7190034
-  ],
-  "distance_km": 19.5
- },
- {
-  "id": "osm:node/4481131789",
-  "nom": "ຫີນຄັນນາ",
-  "tier": "C",
-  "coord": [
-   102.4751896,
-   18.0577386
-  ],
-  "distance_km": 7.8
- },
- {
-  "id": "osm:node/4481296137",
-  "nom": "Bogyoke Aung San Memorial",
-  "tier": "C",
-  "coord": [
-   98.601831,
-   12.4419343
-  ],
-  "distance_km": 74.8
- },
- {
-  "id": "osm:node/4481355489",
-  "nom": "The Japanese Deathrailway Memorial for Myanmar Workers",
-  "tier": "C",
-  "coord": [
-   97.7332527,
-   15.9448383
-  ],
-  "distance_km": 89.7
- },
- {
-  "id": "osm:node/4492434295",
-  "nom": "ရန်ကင်းတောင်ဘုရား Yan Kin Taung Pagoda",
-  "tier": "C",
-  "coord": [
-   98.7006505,
-   12.4982215
-  ],
-  "distance_km": 62.4
- },
- {
-  "id": "osm:node/4493451289",
-  "nom": "នាងនាគ",
-  "tier": "C",
-  "coord": [
-   103.8598813,
-   13.3616936
-  ],
-  "distance_km": 110.7
- },
- {
-  "id": "osm:node/4509787989",
-  "nom": "Mount Taung Wine",
-  "tier": "C",
-  "coord": [
-   97.7503103,
-   16.9052864
-  ],
-  "distance_km": 58.4
- },
- {
-  "id": "osm:node/4523445939",
-  "nom": "វិមានឯករាជ្យ ក្រុងព្រះសីហនុ",
-  "tier": "C",
-  "coord": [
-   103.5068723,
-   10.6309562
-  ],
-  "distance_km": 134.4
- },
- {
-  "id": "osm:node/4536056691",
-  "nom": "nghĩa trang thị xã hồng ngư",
-  "tier": "C",
-  "coord": [
-   105.3426294,
-   10.8167296
-  ],
-  "distance_km": 280.4
- },
- {
-  "id": "osm:node/4536085190",
-  "nom": "nghĩa trang tưởng niệm",
-  "tier": "C",
-  "coord": [
-   105.3522237,
-   10.8138549
-  ],
-  "distance_km": 281.5
- },
- {
-  "id": "osm:node/4539401589",
-  "nom": "Hpa-Pu Hill",
-  "tier": "C",
-  "coord": [
-   97.6259418,
-   16.9087808
-  ],
-  "distance_km": 68.4
- },
- {
-  "id": "osm:node/4544322889",
-  "nom": "Clock tower",
-  "tier": "C",
-  "coord": [
-   98.597163,
-   12.441374
-  ],
-  "distance_km": 75.2
- },
- {
-  "id": "osm:node/4547564790",
-  "nom": "Út xìtrum",
-  "tier": "C",
-  "coord": [
-   105.1812283,
-   10.8977089
-  ],
-  "distance_km": 260.8
- },
- {
-  "id": "osm:node/4550081189",
-  "nom": "Sunset Viewpoint",
-  "tier": "C",
-  "coord": [
-   101.446846,
-   12.5548123
-  ],
-  "distance_km": 7.1
- },
- {
-  "id": "osm:node/4554218781",
-  "nom": "Sunrise viewpoint",
-  "tier": "C",
-  "coord": [
-   97.6688313,
-   16.8235597
-  ],
-  "distance_km": 70.8
- },
- {
-  "id": "osm:node/4561190691",
-  "nom": "Kubur Lama Taman Sabariah",
-  "tier": "C",
-  "coord": [
-   102.2641314,
-   6.1499448
-  ],
-  "distance_km": 20.7
- },
- {
-  "id": "osm:node/4569751338",
-  "nom": "Boulder Bay Overlook",
-  "tier": "C",
-  "coord": [
-   97.8714146,
-   10.2001649
-  ],
-  "distance_km": 85.1
- },
- {
-  "id": "osm:node/4572573499",
-  "nom": "Water fall",
-  "tier": "C",
-  "coord": [
-   98.026767,
-   12.3481266
-  ],
-  "distance_km": 136.6
- },
- {
-  "id": "osm:node/4572789731",
-  "nom": "Water fall",
-  "tier": "C",
-  "coord": [
-   98.067546,
-   12.370422
-  ],
-  "distance_km": 131.6
- },
- {
-  "id": "osm:node/4573189069",
-  "nom": "Tham None Cave",
-  "tier": "C",
-  "coord": [
-   102.4341474,
-   18.9470607
-  ],
-  "distance_km": 87.6
- },
- {
-  "id": "osm:node/4591792692",
-  "nom": "View Point 3",
-  "tier": "C",
-  "coord": [
-   99.3120276,
-   6.514337
-  ],
-  "distance_km": 33.9
- },
- {
-  "id": "osm:node/4591821691",
-  "nom": "View Point 1",
-  "tier": "C",
-  "coord": [
-   99.3149891,
-   6.5137197
-  ],
-  "distance_km": 33.6
- },
- {
-  "id": "osm:node/4591842890",
-  "nom": "View Point 2",
-  "tier": "C",
-  "coord": [
-   99.3137213,
-   6.5142038
-  ],
-  "distance_km": 33.7
- },
- {
-  "id": "osm:node/4598040190",
-  "nom": "Photocopy cảnh hào 2",
-  "tier": "C",
-  "coord": [
-   105.3431581,
-   10.8152042
-  ],
-  "distance_km": 280.5
- },
- {
-  "id": "osm:node/4599290989",
-  "nom": "The Death Railway Museum",
-  "tier": "C",
-  "coord": [
-   97.7296046,
-   15.955776
-  ],
-  "distance_km": 90.2
- },
- {
-  "id": "osm:node/4601217719",
-  "nom": "လွတ်လပ်ရေးကျောက်တိုင်",
-  "tier": "C",
-  "coord": [
-   98.1195421,
-   13.976055
-  ],
-  "distance_km": 64.5
- },
- {
-  "id": "osm:node/4613031690",
-  "nom": "Bat Cave",
-  "tier": "C",
-  "coord": [
-   104.2844665,
-   10.5654057
-  ],
-  "distance_km": 193.9
- },
- {
-  "id": "osm:node/4613284236",
-  "nom": "Sunset viewpoint",
-  "tier": "C",
-  "coord": [
-   97.6682225,
-   16.8240917
-  ],
-  "distance_km": 70.8
- },
- {
-  "id": "Q31755059",
-  "nom": "ဆဒ္ဒန်ဂူ",
-  "tier": "C",
-  "coord": [
-   97.7183593,
-   16.740061
-  ],
-  "distance_km": 72.8
- },
- {
-  "id": "osm:node/4615911189",
-  "nom": "ទឹកធ្លាក់តាយ៉ុង",
-  "tier": "C",
-  "coord": [
-   103.0596156,
-   11.6368359
-  ],
-  "distance_km": 15.7
- },
- {
-  "id": "osm:node/4643851505",
-  "nom": "น้ำตกโจรสลัด",
-  "tier": "C",
-  "coord": [
-   99.3000248,
-   6.5132518
-  ],
-  "distance_km": 35.2
- },
- {
-  "id": "osm:node/4646432089",
-  "nom": "Kampot Viewpoint",
-  "tier": "C",
-  "coord": [
-   104.2978409,
-   10.5005597
-  ],
-  "distance_km": 199.7
- },
- {
-  "id": "osm:node/4657198090",
-  "nom": "Tượng đài Chiến thắng Giồng Thị Đam",
-  "tier": "C",
-  "coord": [
-   105.5051707,
-   10.8167746
-  ],
-  "distance_km": 297
- },
- {
-  "id": "osm:node/4674620092",
-  "nom": "Kyauktalon Taung",
-  "tier": "C",
-  "coord": [
-   97.7060051,
-   16.3174414
-  ],
-  "distance_km": 94
- },
- {
-  "id": "osm:node/4683903892",
-  "nom": "បា្រសាទអាស្រមមហាឫស្សី",
-  "tier": "C",
-  "coord": [
-   104.9867917,
-   10.964135
-  ],
-  "distance_km": 238.4
- },
- {
-  "id": "osm:node/4690148294",
-  "nom": "Eagle Rock Overlook",
-  "tier": "C",
-  "coord": [
-   97.8756616,
-   10.201381
-  ],
-  "distance_km": 84.8
- },
- {
-  "id": "osm:node/4690148310",
-  "nom": "Radio Tower Viewpoint",
-  "tier": "C",
-  "coord": [
-   97.8748581,
-   10.2002675
-  ],
-  "distance_km": 84.8
- },
- {
-  "id": "osm:node/4690157336",
-  "nom": "Bamboo Bay Overlook",
-  "tier": "C",
-  "coord": [
-   97.8686586,
-   10.2025714
-  ],
-  "distance_km": 85.5
- },
- {
-  "id": "osm:node/4712745589",
-  "nom": "Nghĩa trang Liệt sỹ Dốc Bà Đắc",
-  "tier": "C",
-  "coord": [
-   105.004229,
-   10.5951946
-  ],
-  "distance_km": 257
- },
- {
-  "id": "osm:node/4720133193",
-  "nom": "Stones",
-  "tier": "C",
-  "coord": [
-   99.78691,
-   6.42296
-  ],
-  "distance_km": 17.5
- },
- {
-  "id": "osm:node/4728782828",
-  "nom": "Wat Phnom Sampov",
-  "tier": "C",
-  "coord": [
-   103.1006287,
-   13.0233678
-  ],
-  "distance_km": 68.6
- },
- {
-  "id": "osm:node/4729739430",
-  "nom": "Lying Buddha",
-  "tier": "C",
-  "coord": [
-   98.7660342,
-   11.2607169
-  ],
-  "distance_km": 46.1
- },
- {
-  "id": "osm:node/4745409394",
-  "nom": "Angkorian Statue",
-  "tier": "C",
-  "coord": [
-   104.048568,
-   11.3345227
-  ],
-  "distance_km": 128.3
- },
- {
-  "id": "osm:node/4745409395",
-  "nom": "King's Ruined Residence",
-  "tier": "C",
-  "coord": [
-   104.0407185,
-   11.3352201
-  ],
-  "distance_km": 127.4
- },
- {
-  "id": "osm:node/4745718944",
-  "nom": "Ou Traw Sek Waterfall",
-  "tier": "C",
-  "coord": [
-   104.0782859,
-   11.3106432
-  ],
-  "distance_km": 132.2
- },
- {
-  "id": "osm:node/4746011321",
-  "nom": "หินสีชมพู",
-  "tier": "C",
-  "coord": [
-   101.9492505,
-   12.5208987
-  ],
-  "distance_km": 4.3
- },
- {
-  "id": "osm:node/4757214322",
-  "nom": "Kajak Cave",
-  "tier": "C",
-  "coord": [
-   104.1845393,
-   20.4461901
-  ],
-  "distance_km": 235.5
- },
- {
-  "id": "osm:node/4757875273",
-  "nom": "ទឹកធ្លាក់ព្រៃនប់",
-  "tier": "C",
-  "coord": [
-   103.7621786,
-   10.6339792
-  ],
-  "distance_km": 149.1
- },
- {
-  "id": "osm:node/4765588496",
-  "nom": "ប្រាសាទ​ភ្នំថ្មដុះ",
-  "tier": "C",
-  "coord": [
-   104.7988484,
-   11.3038817
-  ],
-  "distance_km": 208.1
- },
- {
-  "id": "osm:node/4768898151",
-  "nom": "City Pillar Shrine",
-  "tier": "C",
-  "coord": [
-   102.6156274,
-   17.9585653
-  ],
-  "distance_km": 3.9
- },
- {
-  "id": "osm:node/4772640619",
-  "nom": "Sunset Rock",
-  "tier": "C",
-  "coord": [
-   104.2986418,
-   10.4855437
-  ],
-  "distance_km": 200.9
- },
- {
-  "id": "osm:node/4782715227",
-  "nom": "Linpin Htate Tin Dwe Memorial",
-  "tier": "C",
-  "coord": [
-   98.5974172,
-   12.439231
-  ],
-  "distance_km": 75.3
- },
- {
-  "id": "osm:node/4788891821",
-  "nom": "Believe 5D Art Museum",
-  "tier": "C",
-  "coord": [
-   99.8561662,
-   6.3113443
-  ],
-  "distance_km": 31.6
- },
- {
-  "id": "osm:node/4794896825",
-  "nom": "ကမ္းပနီ ဘုန္းႀကီးေက်ာင္း",
-  "tier": "C",
-  "coord": [
-   98.0825437,
-   14.0642242
-  ],
-  "distance_km": 61.9
- },
- {
-  "id": "osm:node/4803940568",
-  "nom": "Puncak 701",
-  "tier": "C",
-  "coord": [
-   99.6713919,
-   6.3998954
-  ],
-  "distance_km": 13.2
- },
- {
-  "id": "osm:node/4807038813",
-  "nom": "Genocide Memorial",
-  "tier": "C",
-  "coord": [
-   104.7659636,
-   10.9461285
-  ],
-  "distance_km": 216.7
- },
- {
-  "id": "osm:node/4807539834",
-  "nom": "Waterbuffalo Statue",
-  "tier": "C",
-  "coord": [
-   103.4995255,
-   10.6339419
-  ],
-  "distance_km": 133.7
- },
- {
-  "id": "osm:node/4810006123",
-  "nom": "Thác mây",
-  "tier": "C",
-  "coord": [
-   105.447872,
-   20.3652844
-  ],
-  "distance_km": 276.1
- },
- {
-  "id": "osm:node/4810859500",
-  "nom": "Starsky Restaurant & Lounge",
-  "tier": "C",
-  "coord": [
-   100.3675055,
-   6.124542
-  ],
-  "distance_km": 43.2
- },
- {
-  "id": "osm:node/4811579736",
-  "nom": "Tomb of Rebel Princess",
-  "tier": "C",
-  "coord": [
-   97.6273197,
-   16.4916726
-  ],
-  "distance_km": 94.5
- },
- {
-  "id": "osm:node/4816591324",
-  "nom": "ArtBox",
-  "tier": "C",
-  "coord": [
-   103.8320969,
-   13.3618489
-  ],
-  "distance_km": 110.6
- },
- {
-  "id": "osm:node/4855204223",
-  "nom": "Monument of The World Peace",
-  "tier": "C",
-  "coord": [
-   97.72956,
-   15.9554917
-  ],
-  "distance_km": 90.2
- },
- {
-  "id": "osm:node/4862122221",
-  "nom": "Thác Mu",
-  "tier": "C",
-  "coord": [
-   105.372641,
-   20.404631
-  ],
-  "distance_km": 275.3
- },
- {
-  "id": "osm:node/4882967409",
-  "nom": "Red Khmer Statue",
-  "tier": "C",
-  "coord": [
-   104.0697823,
-   14.337389
-  ],
-  "distance_km": 3.1
- },
- {
-  "id": "osm:node/4882970029",
-  "nom": "Pol Pot Secret House",
-  "tier": "C",
-  "coord": [
-   104.0657551,
-   14.2721731
-  ],
-  "distance_km": 10.1
- },
- {
-  "id": "osm:node/4887949153",
-  "nom": "Ta Mok Warehouse",
-  "tier": "C",
-  "coord": [
-   104.0784215,
-   14.267653
-  ],
-  "distance_km": 10.9
- },
- {
-  "id": "osm:node/4887949154",
-  "nom": "Son Sen Crematation Site",
-  "tier": "C",
-  "coord": [
-   104.0797849,
-   14.3082744
-  ],
-  "distance_km": 6.5
- },
- {
-  "id": "osm:node/4887949197",
-  "nom": "Ta Mok Warehouse",
-  "tier": "C",
-  "coord": [
-   104.0801321,
-   14.3345082
-  ],
-  "distance_km": 3.6
- },
- {
-  "id": "osm:node/4896305626",
-  "nom": "Pipe Statue",
-  "tier": "C",
-  "coord": [
-   97.5142545,
-   16.4351456
-  ],
-  "distance_km": 107.8
- },
- {
-  "id": "osm:node/4911805522",
-  "nom": "Preh Tuk Cave",
-  "tier": "C",
-  "coord": [
-   103.1392355,
-   12.9498895
-  ],
-  "distance_km": 69.1
- },
- {
-  "id": "osm:node/4923210520",
-  "nom": "Bogyoke Aung San Horse Back",
-  "tier": "C",
-  "coord": [
-   99.0142298,
-   12.0783716
-  ],
-  "distance_km": 50.4
- },
- {
-  "id": "osm:node/4934959651",
-  "nom": "Antonov 24B Plane",
-  "tier": "C",
-  "coord": [
-   103.5091234,
-   10.6378031
-  ],
-  "distance_km": 133.8
- },
- {
-  "id": "osm:node/4943570768",
-  "nom": "Talhti Taung",
-  "tier": "C",
-  "coord": [
-   98.2426302,
-   13.9758678
-  ],
-  "distance_km": 55.2
- },
- {
-  "id": "osm:node/4946873923",
-  "nom": "Thac Kem",
-  "tier": "C",
-  "coord": [
-   104.8001927,
-   18.9700521
-  ],
-  "distance_km": 114.8
- },
- {
-  "id": "osm:node/4959706958",
-  "nom": "វិមានឯករាជ្យខេត្តតាកែវ",
-  "tier": "C",
-  "coord": [
-   104.7826867,
-   10.9885053
-  ],
-  "distance_km": 216.6
- },
- {
-  "id": "osm:node/4977068129",
-  "nom": "သုဿန်",
-  "tier": "C",
-  "coord": [
-   98.1240034,
-   13.93691
-  ],
-  "distance_km": 67.1
- },
- {
-  "id": "osm:node/4978569221",
-  "nom": "tba trường tbt",
-  "tier": "C",
-  "coord": [
-   105.2374503,
-   10.5735204
-  ],
-  "distance_km": 280.6
- },
- {
-  "id": "osm:node/4982330182",
-  "nom": "Best Stream",
-  "tier": "C",
-  "coord": [
-   98.4329563,
-   14.1116855
-  ],
-  "distance_km": 30.5
- },
- {
-  "id": "osm:node/4983089121",
-  "nom": "ទឹកជ្រោះជ្រីវ",
-  "tier": "C",
-  "coord": [
-   104.2423446,
-   11.9655279
-  ],
-  "distance_km": 145.4
- },
- {
-  "id": "osm:node/4986363001",
-  "nom": "Shapely Women Statue",
-  "tier": "C",
-  "coord": [
-   102.9738231,
-   13.5836104
-  ],
-  "distance_km": 38.7
- },
- {
-  "id": "osm:node/5009280921",
-  "nom": "Tad Song Souk",
-  "tier": "C",
-  "coord": [
-   105.1790074,
-   17.6685551
-  ],
-  "distance_km": 51.9
- },
- {
-  "id": "osm:node/5020565424",
-  "nom": "Sleeping Little Whale",
-  "tier": "C",
-  "coord": [
-   99.7875432,
-   6.4231463
-  ],
-  "distance_km": 17.6
- },
- {
-  "id": "osm:node/5036806730",
-  "nom": "ព្រះគណេស",
-  "tier": "C",
-  "coord": [
-   103.2005532,
-   13.1053858
-  ],
-  "distance_km": 80.7
- },
- {
-  "id": "osm:node/5040421106",
-  "nom": "လက်ခတ်တောင်",
-  "tier": "C",
-  "coord": [
-   98.097557,
-   13.9311893
-  ],
-  "distance_km": 69.6
- },
- {
-  "id": "osm:node/5041930622",
-  "nom": "Shwe Maw Daw",
-  "tier": "C",
-  "coord": [
-   97.9757135,
-   15.3015356
-  ],
-  "distance_km": 25.5
- },
- {
-  "id": "osm:node/5047121248",
-  "nom": "Water Pond Cave",
-  "tier": "C",
-  "coord": [
-   104.4712197,
-   10.5799301
-  ],
-  "distance_km": 208.8
- },
- {
-  "id": "osm:node/5047426429",
-  "nom": "လိုင့်ထောင်ဖလာမေ့ရေတံခွန်",
-  "tier": "C",
-  "coord": [
-   97.849572,
-   15.9295081
-  ],
-  "distance_km": 77.2
- },
- {
-  "id": "Q7711563",
-  "nom": "သရက်ချောင်း",
-  "tier": "C",
-  "coord": [
-   98.2636492,
-   13.8678756
-  ],
-  "distance_km": 62.9
- },
- {
-  "id": "osm:node/5103774917",
-  "nom": "Vishnu Roundabout",
-  "tier": "C",
-  "coord": [
-   103.8562613,
-   13.3529329
-  ],
-  "distance_km": 111.6
- },
- {
-  "id": "osm:node/5105402650",
-  "nom": "Apsara Roundabout",
-  "tier": "C",
-  "coord": [
-   103.8793162,
-   13.3760774
-  ],
-  "distance_km": 109
- },
- {
-  "id": "osm:node/5121901822",
-  "nom": "ສວນພີ່ນ້ອງແມ່ແອັດ",
-  "tier": "C",
-  "coord": [
-   102.238221,
-   18.2246959
-  ],
-  "distance_km": 7.3
- },
- {
-  "id": "osm:node/5126474304",
-  "nom": "Memorial for fallen soldiers",
-  "tier": "C",
-  "coord": [
-   103.8590546,
-   13.3753899
-  ],
-  "distance_km": 109.1
- },
- {
-  "id": "osm:node/5147854722",
-  "nom": "Kubu Pertahanan Askar British Perang Dunia Ke-2",
-  "tier": "C",
-  "coord": [
-   102.1495155,
-   6.2035906
-  ],
-  "distance_km": 6.8
- },
- {
-  "id": "osm:node/5147918026",
-  "nom": "Jeti Pendaratan Askar Jepun Perang Dunia Ke-2",
-  "tier": "C",
-  "coord": [
-   102.1488024,
-   6.2072252
-  ],
-  "distance_km": 6.5
- },
- {
-  "id": "osm:node/5151049924",
-  "nom": "kantharyar",
-  "tier": "C",
-  "coord": [
-   97.631577,
-   16.8833811
-  ],
-  "distance_km": 69.7
- },
- {
-  "id": "osm:node/5179321726",
-  "nom": "CX so 50",
-  "tier": "C",
-  "coord": [
-   105.6559504,
-   10.2947227
-  ],
-  "distance_km": 335.3
- },
- {
-  "id": "osm:node/5180396814",
-  "nom": "a little pond",
-  "tier": "C",
-  "coord": [
-   102.4043009,
-   18.9398021
-  ],
-  "distance_km": 85.8
- },
- {
-  "id": "osm:node/5195467726",
-  "nom": "ផ្ទះតាហួត",
-  "tier": "C",
-  "coord": [
-   104.9049975,
-   11.2398586
-  ],
-  "distance_km": 221
- },
- {
-  "id": "osm:node/5220854523",
-  "nom": "Điểm nghe vượn",
-  "tier": "C",
-  "coord": [
-   104.6251236,
-   18.9380719
-  ],
-  "distance_km": 98.9
- },
- {
-  "id": "osm:node/5250004124",
-  "nom": "2nd Waterfall",
-  "tier": "C",
-  "coord": [
-   102.2233908,
-   19.8417664
-  ],
-  "distance_km": 110.9
- },
- {
-  "id": "osm:node/5250159922",
-  "nom": "Ancient tree",
-  "tier": "C",
-  "coord": [
-   105.6405476,
-   20.3167778
-  ],
-  "distance_km": 284.1
- },
- {
-  "id": "osm:node/5251603628",
-  "nom": "UNESCO World Heritage Monument",
-  "tier": "C",
-  "coord": [
-   102.1485086,
-   19.8900389
-  ],
-  "distance_km": 105.3
- },
- {
-  "id": "osm:node/5251674991",
-  "nom": "Nhà Bác Ba Phi",
-  "tier": "C",
-  "coord": [
-   104.8488218,
-   9.1202884
-  ],
-  "distance_km": 354.1
- },
- {
-  "id": "osm:node/5256913323",
-  "nom": "River Viewpoint",
-  "tier": "C",
-  "coord": [
-   102.4263738,
-   20.3206784
-  ],
-  "distance_km": 153.4
- },
- {
-  "id": "osm:node/5302720388",
-  "nom": "Bia ghi công Liệt sĩ",
-  "tier": "C",
-  "coord": [
-   104.8585448,
-   9.0926576
-  ],
-  "distance_km": 357.2
- },
- {
-  "id": "osm:node/5326503421",
-  "nom": "San Sidha",
-  "tier": "C",
-  "coord": [
-   105.0913148,
-   17.7533413
-  ],
-  "distance_km": 49.3
- },
- {
-  "id": "osm:node/5336423321",
-  "nom": "មជ្ឍមណ្ឌល ត្រួតពិនិត្យសំបុត្រ",
-  "tier": "C",
-  "coord": [
-   103.9666217,
-   13.5991439
-  ],
-  "distance_km": 83.9
- },
- {
-  "id": "osm:node/5337303707",
-  "nom": "Batu Peringatan Tsunami di Kuala Sala",
-  "tier": "C",
-  "coord": [
-   100.3523552,
-   5.9724408
-  ],
-  "distance_km": 58
- },
- {
-  "id": "osm:node/5344833035",
-  "nom": "Bao Tang Xo Viet Nghe-Tinh",
-  "tier": "C",
-  "coord": [
-   105.6693812,
-   18.6720782
-  ],
-  "distance_km": 164.4
- },
- {
-  "id": "osm:node/5346677124",
-  "nom": "To Quoc Ghi Cong",
-  "tier": "C",
-  "coord": [
-   105.3968683,
-   18.8106692
-  ],
-  "distance_km": 155.9
- },
- {
-  "id": "osm:node/699421401",
-  "nom": "Le Bayon",
-  "tier": "C",
-  "coord": [
-   103.85901,
-   13.44125
-  ],
-  "distance_km": 101.9
- },
- {
-  "id": "osm:node/907427842",
-  "nom": "Le Baphûon",
-  "tier": "C",
-  "coord": [
-   103.85611,
-   13.44377
-  ],
-  "distance_km": 101.6
- },
- {
-  "id": "osm:node/1804077321",
-  "nom": "La Terrasse des Éléphants",
-  "tier": "C",
-  "coord": [
-   103.85887,
-   13.44583
-  ],
-  "distance_km": 101.3
- },
- {
-  "id": "osm:node/4095236878",
-  "nom": "La Terrasse du Roi Lépreux",
-  "tier": "C",
-  "coord": [
-   103.85887,
-   13.44764
-  ],
-  "distance_km": 101.1
- },
- {
-  "id": "osm:node/3210157412",
-  "nom": "Le Phimeanakas",
-  "tier": "C",
-  "coord": [
-   103.8572,
-   13.44595
-  ],
-  "distance_km": 101.3
- },
- {
-  "id": "osm:node/1770548073",
-  "nom": "Ta Keo",
-  "tier": "C",
-  "coord": [
-   103.88243,
-   13.4447
-  ],
-  "distance_km": 101.5
- },
- {
-  "id": "osm:node/110498314",
-  "nom": "Ta Phrom",
-  "tier": "C",
-  "coord": [
-   103.88934,
-   13.43487
-  ],
-  "distance_km": 102.5
- },
- {
-  "id": "osm:node/1411523967",
-  "nom": "Banteay Kdei",
-  "tier": "C",
-  "coord": [
-   103.89871,
-   13.42982
-  ],
-  "distance_km": 103
- },
- {
-  "id": "osm:node/2601654246",
-  "nom": "Ta Som",
-  "tier": "C",
-  "coord": [
-   103.91307,
-   13.46448
-  ],
-  "distance_km": 99.1
- },
- {
-  "id": "osm:node/2161084946",
-  "nom": "Mébon oriental",
-  "tier": "C",
-  "coord": [
-   103.92024,
-   13.4465
-  ],
-  "distance_km": 101
- },
- {
-  "id": "osm:node/1457008212",
-  "nom": "Prè Rup",
-  "tier": "C",
-  "coord": [
-   103.9206,
-   13.435
-  ],
-  "distance_km": 102.3
- },
- {
-  "id": "osm:node/1018620666",
-  "nom": "Banteay Srei",
-  "tier": "C",
-  "coord": [
-   103.96312,
-   13.59897
-  ],
-  "distance_km": 84
- },
- {
-  "id": "osm:node/1623190829",
-  "nom": "Beng Mealea",
-  "tier": "C",
-  "coord": [
-   104.236772,
-   13.476583
-  ],
-  "distance_km": 100
- },
- {
-  "id": "osm:node/1860868044",
-  "nom": "Groupe Roluos",
-  "tier": "C",
-  "coord": [
-   103.97414,
-   13.33571
-  ],
-  "distance_km": 113
- },
- {
-  "id": "osm:node/1701558979",
-  "nom": "Wat Phnom",
-  "tier": "C",
-  "coord": [
-   104.923,
-   11.576
-  ],
-  "distance_km": 217.3
- },
- {
-  "id": "osm:node/2156711225",
-  "nom": "killing fields",
-  "tier": "C",
-  "coord": [
-   104.902,
-   11.484
-  ],
-  "distance_km": 215.9
- },
- {
-  "id": "osm:node/1753882037",
-  "nom": "musée du génocide Tuol Sleng",
-  "tier": "C",
-  "coord": [
-   104.9177,
-   11.5494
-  ],
-  "distance_km": 216.9
- },
- {
-  "id": "osm:node/1671706481",
-  "nom": "Le Psar Nat",
-  "tier": "C",
-  "coord": [
-   103.199,
-   13.102
-  ],
-  "distance_km": 80.5
- },
- {
-  "id": "osm:node/110073117",
-  "nom": "Les vieilles maisons coloniales",
-  "tier": "C",
-  "coord": [
-   103.2002,
-   13.105
-  ],
-  "distance_km": 80.7
- },
- {
-  "id": "osm:node/2469841983",
-  "nom": "Le musée de Battambang",
-  "tier": "C",
-  "coord": [
-   103.198,
-   13.095
-  ],
-  "distance_km": 80.3
- },
- {
-  "id": "osm:node/1868053519",
-  "nom": "Phnom Sampeu",
-  "tier": "C",
-  "coord": [
-   103.1,
-   13.024
-  ],
-  "distance_km": 68.6
- },
- {
-  "id": "osm:node/2269232084",
-  "nom": "Kamping Puoy",
-  "tier": "C",
-  "coord": [
-   102.951434,
-   13.044987
-  ],
-  "distance_km": 53
- },
- {
-  "id": "osm:node/3959831537",
-  "nom": "La zone de Samlaut",
-  "tier": "C",
-  "coord": [
-   102.857,
-   12.622
-  ],
-  "distance_km": 21.9
- },
- {
-  "id": "osm:node/336211002",
-  "nom": "Wat Aek Phnom",
-  "tier": "C",
-  "coord": [
-   103.216944,
-   13.142222
-  ],
-  "distance_km": 83.1
- },
- {
-  "id": "osm:node/481249462",
-  "nom": "Watkor",
-  "tier": "C",
-  "coord": [
-   103.2015,
-   13.072
-  ],
-  "distance_km": 80.3
- },
- {
-  "id": "osm:node/2079233707",
-  "nom": "Phare Ponleu Selpak",
-  "tier": "C",
-  "coord": [
-   103.1855694,
-   13.11192
-  ],
-  "distance_km": 79.2
- },
- {
-  "id": "osm:node/3707862494",
-  "nom": "Angkor National Museum",
-  "tier": "C",
-  "coord": [
-   103.8595273,
-   13.3664306
-  ],
-  "distance_km": 110.1
- },
- {
-  "id": "osm:node/3399232518",
-  "nom": "APOPO",
-  "tier": "C",
-  "coord": [
-   103.860821,
-   13.3851462
-  ],
-  "distance_km": 108.1
- },
- {
-  "id": "osm:node/3836594916",
-  "nom": "Angkor Botanical Garden",
-  "tier": "C",
-  "coord": [
-   103.8623512,
-   13.385457
-  ],
-  "distance_km": 108
- },
- {
-  "id": "osm:node/3247002748",
-  "nom": "Angkor Eye",
-  "tier": "C",
-  "coord": [
-   103.8329777,
-   13.3766217
-  ],
-  "distance_km": 109
- },
- {
-  "id": "osm:node/2745163247",
-  "nom": "Wat Bo",
-  "tier": "C",
-  "coord": [
-   103.8625879,
-   13.3565086
-  ],
-  "distance_km": 111.2
- },
- {
-  "id": "osm:node/3646308184",
-  "nom": "Wat Damnak",
-  "tier": "C",
-  "coord": [
-   103.8584364,
-   13.3512687
-  ],
-  "distance_km": 111.8
- },
- {
-  "id": "osm:node/1332011252",
-  "nom": "Wat Preah Prom Rath",
-  "tier": "C",
-  "coord": [
-   103.8565313,
-   13.3551504
-  ],
-  "distance_km": 111.4
- },
- {
-  "id": "osm:node/2817950600",
-  "nom": "Apsara Theatre",
-  "tier": "C",
-  "coord": [
-   103.8594411,
-   13.3539982
-  ],
-  "distance_km": 111.5
- },
- {
-  "id": "osm:node/1648482697",
-  "nom": "Phare The Cambodian Circus",
-  "tier": "C",
-  "coord": [
-   103.8389515,
-   13.3538787
-  ],
-  "distance_km": 111.5
- },
- {
-  "id": "osm:node/1586232764",
-  "nom": "Banteay Srey Butterfly Centre",
-  "tier": "C",
-  "coord": [
-   103.9409963,
-   13.5086887
-  ],
-  "distance_km": 94
- },
- {
-  "id": "osm:node/3062158613",
-  "nom": "Butterfly Paradise",
-  "tier": "C",
-  "coord": [
-   103.819137,
-   13.3505796
-  ],
-  "distance_km": 111.8
- },
- {
-  "id": "osm:node/1810584098",
-  "nom": "Phnom Bok",
-  "tier": "C",
-  "coord": [
-   103.9832664,
-   13.4661634
-  ],
-  "distance_km": 98.6
- },
- {
-  "id": "osm:node/4166402274",
-  "nom": "Phnom Krom",
-  "tier": "C",
-  "coord": [
-   103.8122464,
-   13.2859927
-  ],
-  "distance_km": 119
- },
- {
-  "id": "osm:node/1701970534",
-  "nom": "War museum",
-  "tier": "C",
-  "coord": [
-   103.8310353,
-   13.3873505
-  ],
-  "distance_km": 107.8
- },
- {
-  "id": "osm:node/3907289650",
-  "nom": "Angkor Pottery Center",
-  "tier": "C",
-  "coord": [
-   103.8453511,
-   13.325281
-  ],
-  "distance_km": 114.7
- },
- {
-  "id": "osm:node/3798313763",
-  "nom": "Kids Playground",
-  "tier": "C",
-  "coord": [
-   104.8670129,
-   11.5494513
-  ],
-  "distance_km": 211.4
- },
- {
-  "id": "osm:node/132816774",
-  "nom": "Adventures Cambodia",
-  "tier": "C",
-  "coord": [
-   103.8551198,
-   13.3504021
-  ],
-  "distance_km": 111.9
- },
- {
-  "id": "osm:node/764590140",
-  "nom": "Lemongrass Garden",
-  "tier": "C",
-  "coord": [
-   103.1979681,
-   13.1007428
-  ],
-  "distance_km": 80.4
- },
- {
-  "id": "osm:node/1579925803",
-  "nom": "Royal Angkor International Hospital",
-  "tier": "C",
-  "coord": [
-   103.8284985,
-   13.3817993
-  ],
-  "distance_km": 108.4
- },
- {
-  "id": "osm:node/277770268",
-  "nom": "Cambodia Post Office",
-  "tier": "C",
-  "coord": [
-   103.1982173,
-   13.0935078
-  ],
-  "distance_km": 80.3
- },
- {
-  "id": "osm:node/2154159034",
-  "nom": "Prasat Kravan",
-  "tier": "C",
-  "coord": [
-   103.8998814,
-   13.4196888
-  ],
-  "distance_km": 104.1
- },
- {
-  "id": "osm:node/2319353690",
-  "nom": "Neak Pean",
-  "tier": "C",
-  "coord": [
-   103.8948473,
-   13.4632367
-  ],
-  "distance_km": 99.3
- },
- {
-  "id": "osm:node/196602192",
-  "nom": "East Mebon",
-  "tier": "C",
-  "coord": [
-   103.9201826,
-   13.4466091
-  ],
-  "distance_km": 101
- },
- {
-  "id": "osm:node/3852495296",
-  "nom": "Bakong",
-  "tier": "C",
-  "coord": [
-   103.9741023,
-   13.3359276
-  ],
-  "distance_km": 113
- },
- {
-  "id": "osm:node/863086680",
-  "nom": "Preah Ko",
-  "tier": "C",
-  "coord": [
-   103.8084817,
-   13.5515999
-  ],
-  "distance_km": 89.6
- },
- {
-  "id": "osm:node/1057443804",
-  "nom": "Banteay Samre",
-  "tier": "C",
-  "coord": [
-   103.9591344,
-   13.4421683
-  ],
-  "distance_km": 101.3
- },
- {
-  "id": "osm:node/3911347264",
-  "nom": "Banteay Srey",
-  "tier": "C",
-  "coord": [
-   103.9630491,
-   13.5991582
-  ],
-  "distance_km": 83.9
- },
- {
-  "id": "osm:node/2225609834",
-  "nom": "Sisowath Quay",
-  "tier": "C",
-  "coord": [
-   104.9325657,
-   11.5655046
-  ],
-  "distance_km": 218.4
- },
- {
-  "id": "osm:node/2831079240",
-  "nom": "Olympic Stadium",
-  "tier": "C",
-  "coord": [
-   104.912172,
-   11.5583867
-  ],
-  "distance_km": 216.2
- },
- {
-  "id": "osm:node/3122721734",
-  "nom": "Wat Botum",
-  "tier": "C",
-  "coord": [
-   104.9309724,
-   11.5595606
-  ],
-  "distance_km": 218.3
- },
- {
-  "id": "osm:node/3568300336",
-  "nom": "Wat Ounalom",
-  "tier": "C",
-  "coord": [
-   104.9296391,
-   11.5679438
-  ],
-  "distance_km": 218.1
- },
- {
-  "id": "osm:node/974315223",
-  "nom": "Wat Langka",
-  "tier": "C",
-  "coord": [
-   104.9242103,
-   11.5583223
-  ],
-  "distance_km": 217.6
- },
- {
-  "id": "osm:node/1521715713",
-  "nom": "Sosoro Museum",
-  "tier": "C",
-  "coord": [
-   104.9254421,
-   11.5743548
-  ],
-  "distance_km": 217.6
- },
- {
-  "id": "osm:node/4041365210",
-  "nom": "Meta House",
-  "tier": "C",
-  "coord": [
-   104.921793,
-   11.5586419
-  ],
-  "distance_km": 217.3
- },
- {
-  "id": "osm:node/3473649162",
-  "nom": "NagaWorld Casino",
-  "tier": "C",
-  "coord": [
-   104.9372314,
-   11.5556255
-  ],
-  "distance_km": 219
- },
- {
-  "id": "osm:node/1801630534",
-  "nom": "Chenda Polyclinic",
-  "tier": "C",
-  "coord": [
-   104.9200686,
-   11.5820389
-  ],
-  "distance_km": 216.9
- },
- {
-  "id": "osm:node/1399082032",
-  "nom": "Battambang Circus",
-  "tier": "C",
-  "coord": [
-   103.1853436,
-   13.1114658
-  ],
-  "distance_km": 79.2
- },
- {
-  "id": "osm:node/2453848123",
-  "nom": "Wat Baydamram",
-  "tier": "C",
-  "coord": [
-   103.1625822,
-   12.9930915
-  ],
-  "distance_km": 74.2
- },
- {
-  "id": "osm:node/1920096461",
-  "nom": "Bamboo Train",
-  "tier": "C",
-  "coord": [
-   103.2174221,
-   13.0688854
-  ],
-  "distance_km": 81.9
- },
- {
-  "id": "osm:node/2523368438",
-  "nom": "Soksabike Tours",
-  "tier": "C",
-  "coord": [
-   103.1990594,
-   13.1010273
-  ],
-  "distance_km": 80.5
  }
 ]

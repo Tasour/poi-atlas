@@ -429,12 +429,22 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
       const journal = run ? journaux.get(run) : null;
       if (!run || !journal) return json(res, 400, { erreur: 'run inconnu' });
 
-      journal.log('info', 'publication : production du master (toutes les entités admises)');
+      // Le slug vient de l'identifiant du run : publier la Thaïlande doit construire
+      // `projets/thailande/master.json`, pas `src/master.json` (Cambodge) — sinon la tuile
+      // thaïlandaise ne change jamais.
+      const slugPublie = run.replace(/^[0-9]{8}T[0-9]{6}-/, '');
+      const masterProjet = join(racine, 'projets', slugPublie, 'master.json');
+      const masterSource = existsSync(masterProjet)
+        ? join('projets', slugPublie, 'master.json')
+        : 'src/master.json';
+
+      journal.log('info', `publication : ${slugPublie} — production du master (toutes les entités admises)`);
       const etapes = [
         ['produire', ['scripts/produire.mjs', '--run', run, '--all']],
-        ['build', ['scripts/build.mjs', '--master', 'src/master.json']],
+        ['build', ['scripts/build.mjs', '--master', masterSource]],
         ['certificat', ['scripts/certificat.mjs', '--run', run]],
       ];
+      journal.ecrire({ t: 'publication.start', le: new Date().toISOString(), run, etapes: etapes.map(([n]) => n) });
 
       (async () => {
         for (const [nom, args] of etapes) {
@@ -453,6 +463,7 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
           journal.log(code === 0 ? 'info' : 'error', `${nom} — terminé (code ${code})`);
           if (code !== 0) break;
         }
+        journal.ecrire({ t: 'publication.done', le: new Date().toISOString(), run, ok: true });
         journal.log('info', 'publication terminée');
       })();
 

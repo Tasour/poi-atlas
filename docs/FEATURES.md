@@ -403,3 +403,10 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-378** L audit geometrique verifie que la donnee publiee est dans son pays | La bbox a admis 692 entites cambodgiennes en Thailande | `l audit geometrique refuse un pays dont les lieux sont ailleurs`<br>`l audit geometrique accepte un pays coherent` | ✓ |
 | ✓ | **FEAT-379** Un nom fait uniquement de mots descriptifs n est pas une destination | « Waterfall », « Cave » et « Bouddha couche » etaient publies comme destinations | `un nom generique pluriel ou animalier est ecarte`<br>`un commerce ou une clinique n est pas une destination`<br>`un vrai lieu garde son nom meme s il contient un mot courant` | ✓ |
 
+## P41 — 2/2 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-380** Une source critique en echec arrete la campagne au lieu de publier un vivier anonyme | La Thailande a ete publiee avec 828 tier C sur 834 apres un HTTP 500 sur Wikidata | `un vivier vide produit des problemes, pas un silence` | ✓ |
+| ✓ | **FEAT-381** La notoriete vient de wbgetentities, pas d une requete SPARQL fragile | Sans sitelinks, aucune entite ne peut pretendre a A ou B | `un vivier plausible ne produit aucun probleme` | ✓ |
+

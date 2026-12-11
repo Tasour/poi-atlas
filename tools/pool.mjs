@@ -113,6 +113,64 @@ async function requete(url, options, { cache, nom, perimetre = {}, tentatives = 
   throw derniere ?? new Error('échec inconnu');
 }
 
+// ---------------------------------------------------------------- identité
+
+/**
+ * Complète les entités qui portent un QID : nombre d'éditions Wikipédia, image, libellé.
+ *
+ * Pourquoi ici et pas par SPARQL : mesuré, la requête SPARQL groupée renvoie HTTP 500 sur un
+ * grand pays et la version par classe pend plusieurs minutes. `wbgetentities` est une API
+ * d'action classique, 50 identifiants par appel, et répond en une seconde.
+ *
+ * Sans sitelinks, aucune entité ne peut prétendre à A ou B : c'est ce qui a produit une carte
+ * thaïlandaise à 828 tier C sur 834.
+ */
+export async function enrichirIdentites(entites, { cache = null, langues = 'fr,en' } = {}) {
+  const avecQid = entites.filter((e) => String(e.id).startsWith('Q') || e.qid);
+  const ids = [...new Set(avecQid.map((e) => e.qid ?? e.id))];
+  if (!ids.length) return entites;
+
+  const parQid = new Map();
+  for (let i = 0; i < ids.length; i += 50) {
+    const lot = ids.slice(i, i + 50);
+    const url =
+      'https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=sitelinks|claims|labels' +
+      `&languages=${langues}&ids=${lot.join('|')}`;
+    try {
+      const doc = await requete(url, { headers: { 'user-agent': 'poi-atlas/0.1 (+https://github.com/Tasour/poi-atlas)' } }, {
+        cache,
+        nom: 'identites',
+        perimetre: { bbox: lot },
+        timeout: 30000,
+      });
+      for (const [qid, ent] of Object.entries(doc.entities ?? {})) {
+        const image = ent.claims?.P18?.[0]?.mainsnak?.datavalue?.value ?? null;
+        const labelFr = ent.labels?.fr?.value ?? ent.labels?.en?.value ?? null;
+        parQid.set(qid, {
+          sitelinks: Object.keys(ent.sitelinks ?? {}).length,
+          image: image ? decodeURIComponent(String(image).replace(/ /g, '_')) : null,
+          label: labelFr,
+        });
+      }
+    } catch {
+      /* un lot en échec ne doit pas annuler les autres */
+    }
+  }
+
+  return entites.map((e) => {
+    const qid = e.qid ?? (String(e.id).startsWith('Q') ? e.id : null);
+    const info = qid ? parQid.get(qid) : null;
+    if (!info) return e;
+    return {
+      ...e,
+      qid,
+      sitelinks: Math.max(e.sitelinks ?? 0, info.sitelinks ?? 0),
+      image: e.image ?? info.image ?? null,
+      nom: e.nom && e.nom.length > 3 ? e.nom : (info.label ?? e.nom),
+    };
+  });
+}
+
 // ---------------------------------------------------------------- sources
 
 /**
@@ -121,30 +179,69 @@ async function requete(url, options, { cache, nom, perimetre = {}, tentatives = 
  * Le pays était codé en dur (`wd:Q424`, Cambodge) : la Malaisie recevait le vivier
  * cambodgien, 100 % exclu par sa bbox. Le QID fait désormais partie de la requête.
  */
+function requeteSparqlPour(valeurs, paysQid, languesCsv) {
+  const langues = String(languesCsv ?? 'fr,en').split(',').join('","');
+  return `
+SELECT ?item ?itemLabel ?coord ?image ?sitelinks ?frwiki ?enwiki WHERE {
+  VALUES ?racine { ${valeurs} }
+  ?item wdt:P31/wdt:P279* ?racine .
+  ?item wdt:P17 wd:${paysQid} ; wdt:P625 ?coord .
+  ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 1)
+  OPTIONAL { ?item wdt:P18 ?image }
+  OPTIONAL { ?frwiki schema:about ?item ; schema:isPartOf <https://fr.wikipedia.org/> . }
+  OPTIONAL { ?enwiki schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "${langues}", "fr,en". }
+}
+LIMIT 2000`;
+}
+
 export async function depuisWikidata({ cache, bbox = BBOX_CAMBOGE, pays_qid = 'Q424' }) {
   const valeurs = Object.keys(CLASSES).map((q) => `wd:${q}`).join(' ');
   // la langue des libellés suit le pays : le khmer n'aide pas pour la Malaisie
-  const langues = String(process.env.POI_ATLAS_LANGUES ?? 'fr,en').split(',').join('","');
-  const requeteSparql = `
-SELECT ?item ?itemLabel ?coord ?image ?sitelinks ?frwiki ?enwiki (GROUP_CONCAT(DISTINCT ?alt; separator="|") AS ?alias) WHERE {
-  VALUES ?racine { ${valeurs} }
-  ?item wdt:P31/wdt:P279* ?racine .
-  ?item wdt:P17 wd:${pays_qid} ; wdt:P625 ?coord .
-  ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 1)
-  OPTIONAL { ?item wdt:P18 ?image }
-  OPTIONAL { ?item skos:altLabel ?alt . FILTER(LANG(?alt) IN ("fr", "en", "km")) }
-  OPTIONAL { ?frwiki schema:about ?item ; schema:isPartOf <https://fr.wikipedia.org/> . }
-  OPTIONAL { ?enwiki schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "${langues}.", "fr,en". }
-}
-GROUP BY ?item ?itemLabel ?coord ?image ?sitelinks ?frwiki ?enwiki
-LIMIT 3000`;
-  const doc = await requete(
-    'https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(requeteSparql),
-    { headers: { 'user-agent': 'poi-atlas/0.1 (+https://github.com/Tasour/poi-atlas)', accept: 'application/sparql-results+json' } },
-    { cache, nom: 'wikidata', perimetre: { bbox, pays_qid } },
-  );
-  return (doc.results?.bindings ?? []).map((b) => {
+  const langues = String(process.env.POI_ATLAS_LANGUES ?? 'fr,en');
+  const requeteClasse = (ids) => requeteSparqlPour(ids, pays_qid, langues);
+
+  const enTete = {
+    headers: { 'user-agent': 'poi-atlas/0.1 (+https://github.com/Tasour/poi-atlas)', accept: 'application/sparql-results+json' },
+  };
+
+  // Une requête **par classe**, jamais une requête groupée : mesuré, la version groupée
+  // (11 classes + P279* + libellés + 3 000 lignes) renvoie HTTP 500 ou pend plusieurs minutes
+  // sur un grand pays. Onze requêtes légères, mises en cache séparément, sont reprenables.
+  const parClasse = Object.keys(CLASSES);
+  const bindings = [];
+  const echecs = [];
+  for (const q of parClasse) {
+    try {
+      const docClasse = await requete(
+        'https://query.wikidata.org/sparql?format=json&query=' +
+          encodeURIComponent(requeteClasse(`wd:${q}`)),
+        enTete,
+        { cache, nom: `wikidata-${q}`, perimetre: { bbox, pays_qid }, timeout: 60000, tentatives: 2 },
+      );
+      bindings.push(...(docClasse.results?.bindings ?? []));
+    } catch (e) {
+      echecs.push({ classe: q, message: e.message });
+    }
+  }
+
+  if (!bindings.length && echecs.length === parClasse.length) {
+    throw new Error(`Wikidata indisponible (${echecs.length} classes en échec) : ${echecs[0]?.message}`);
+  }
+  if (echecs.length) process.env.POI_ATLAS_WIKIDATA_ECHECS = JSON.stringify(echecs);
+
+  const doc = { results: { bindings } };
+
+  // une même entité peut ressortir de plusieurs classes (P279* se recouvre) et de plusieurs
+  // éditions : on dédoublonne par identifiant, sinon « palais royal » apparaît 4 fois
+  const parId = new Map();
+  for (const b of doc.results?.bindings ?? []) {
+    const id = b.item.value.split('/').pop();
+    if (parId.has(id)) continue;
+    parId.set(id, b);
+  }
+
+  return [...parId.values()].map((b) => {
     const m = b.coord.value.match(/Point\(([-\d.]+) ([-\d.]+)\)/);
     return {
       id: b.item.value.split('/').pop(),
@@ -542,6 +639,14 @@ export async function construirePool({
   sources = ['wikidata', 'overpass'],
 } = {}) {
   process.env.POI_ATLAS_LANGUES = langues;
+
+  // En test, le vivier ne doit pas dépendre du réseau : les sources distantes sont ignorées
+  // et seuls les repères locaux (UNESCO) restent. Sans cela, une campagne de test attend
+  // 200 s de requêtes Wikidata par classe et fait expirer les tests.
+  const sourcesEffectives =
+    process.env.POI_ATLAS_POOL_HORS_LIGNE === '1'
+      ? sources.filter((x) => !['wikidata', 'overpass'].includes(x))
+      : sources;
   const bruts = [];
   const erreurs = [];
   const chargeurs = {
@@ -551,7 +656,7 @@ export async function construirePool({
       depuisWikivoyageLieux({ cache, geocoder: (nom, o) => import('./geocoder.mjs').then((g) => g.geocoder(nom, o)) }),
   };
 
-  for (const nom of sources) {
+  for (const nom of sourcesEffectives) {
     try {
       const lot = await chargeurs[nom]();
       bruts.push(...lot);
@@ -570,7 +675,10 @@ export async function construirePool({
   const fusionnes = fusionnerWikivoyage(
     premiere.map((e) => ({ ...e, alias: new Set(e.alias), sources: [...e.sources] })),
   );
-  const avecStatut = fusionnes.map((e) => ({
+  // notoriété : sitelinks et image pour toute entité identifiée, via l'API d'action
+  const identifies = await enrichirIdentites(fusionnes, { cache, langues });
+
+  const avecStatut = identifies.map((e) => ({
     ...e,
     alias: [...(e.alias ?? [])],
     ...admission(e, { bbox }),

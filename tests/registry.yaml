@@ -942,6 +942,24 @@ features:
     garde: "Un itineraire sans borne affichee est une affirmation"
 
   # ---- P36 · sources, publication, tuiles, calibrage -------------------------
+  - id: FEAT-380
+    phase: P41
+    titre: "Une source critique en echec arrete la campagne au lieu de publier un vivier anonyme"
+    statut: done
+    tests:
+      - tests/unit/vivier.test.mjs::un vivier vide produit des problemes, pas un silence
+    preuve: docs/evidence/P41-notoriete.md
+    garde: "La Thailande a ete publiee avec 828 tier C sur 834 apres un HTTP 500 sur Wikidata"
+
+  - id: FEAT-381
+    phase: P41
+    titre: "La notoriete vient de wbgetentities, pas d une requete SPARQL fragile"
+    statut: done
+    tests:
+      - tests/unit/vivier.test.mjs::un vivier plausible ne produit aucun probleme
+    preuve: docs/evidence/P41-notoriete.md
+    garde: "Sans sitelinks, aucune entite ne peut pretendre a A ou B"
+
   - id: FEAT-377
     phase: P40
     titre: "Un vivier vide ou incoherent arrete la campagne avant le crawl"

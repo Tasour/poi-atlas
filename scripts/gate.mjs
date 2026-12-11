@@ -81,6 +81,9 @@ if (lane === 'full' || lane === 'fast') {
   // --test-force-exit : un serveur de test fermé peut laisser une socket keep-alive
   // d'undici ouverte, et le processus ne rend jamais la main (mesuré sur le test mosaïque).
   // Le drapeau ne saute aucune assertion : il force la sortie une fois le rapport écrit.
+  // POI_ATLAS_POOL_HORS_LIGNE : les campagnes lancées par les tests ne doivent pas passer
+  // des minutes à interroger Wikidata — le test vérifie le flux, pas la couverture réseau.
+  process.env.POI_ATLAS_POOL_HORS_LIGNE = process.env.POI_ATLAS_POOL_HORS_LIGNE ?? '1';
   lancer('navigateur', ['tests/e2e', 'tests/visual'], ['--test-concurrency=1', '--test-force-exit']);
 }
 

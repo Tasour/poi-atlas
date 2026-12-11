@@ -223,18 +223,41 @@ async function imageArticle(titre) {
 
 const titres = await titresWiki(candidats.filter((e) => e.id.startsWith('Q')).map((e) => e.id));
 
+/**
+ * Les vues sont demandées pour **toute entité identifiée**, pas seulement les citées.
+ *
+ * Mesure : un temple célèbre jamais cité par 200 pages avait un score de 0, donc tier C.
+ * La notoriété encyclopédique (vues Wikimedia) est un signal indépendant du corpus — c'est
+ * précisément ce qui doit distinguer « peu blogué mais majeur » de « inconnu ».
+ */
 const avecVues = [];
-for (const e of candidats) {
-  const vues = e.mentions > 0 ? await vuesEntite(titres[e.id] ?? {}, { cache: cacheVues }) : { total: 0 };
-  avecVues.push({
-    ...e,
-    pageviews: vues.total,
-    score: scorePopularite({
-      mentions: e.mentions,
-      domaines: e.domaines,
-      sitelinks: e.sitelinks,
-      pageviews: vues.total,
+// Les vues sont demandées pour toute entité identifiée : 1 226 requêtes en série prenaient
+// plus d'une heure (mesuré : 12/min). Par paquets de 8, l'API officielle tient le rythme.
+const PARALLELE = Number(process.env.POI_ATLAS_VUES_PARALLELE ?? 8);
+for (let i = 0; i < candidats.length; i += PARALLELE) {
+  const paquet = candidats.slice(i, i + PARALLELE);
+  const vues = await Promise.all(
+    paquet.map(async (e) => {
+      const aIdentite = e.id.startsWith('Q') && titres[e.id];
+      if (!aIdentite) return { total: 0 };
+      try {
+        return await vuesEntite(titres[e.id] ?? {}, { cache: cacheVues });
+      } catch {
+        return { total: 0 };
+      }
     }),
+  );
+  paquet.forEach((e, k) => {
+    avecVues.push({
+      ...e,
+      pageviews: vues[k].total,
+      score: scorePopularite({
+        mentions: e.mentions,
+        domaines: e.domaines,
+        sitelinks: e.sitelinks,
+        pageviews: vues[k].total,
+      }),
+    });
   });
 }
 avecVues.sort((a, b) => b.score - a.score);
@@ -316,6 +339,32 @@ const vus = new Set();
 let ecartes = 0;
 let horsFrontieres = 0;
 
+// L'enrichissement par lieu (résumé + photo) est séquentiel : sur 2 000 lieux il monopolise
+// la production. On prépare les enrichissements par paquets de 8, puis on assemble.
+const PARALLELE_ENRICH = Number(process.env.POI_ATLAS_ENRICH_PARALLELE ?? 8);
+const enrichissements = new Map();
+{
+  const aEnrichir = RETENUS.filter((e) => polys ? RETENUS_FRONT.has(e.id) : true);
+  for (let i = 0; i < aEnrichir.length; i += PARALLELE_ENRICH) {
+    const paquet = aEnrichir.slice(i, i + PARALLELE_ENRICH);
+    const lot = await Promise.all(paquet.map(async (e) => {
+      const titreFr = titres[e.id]?.frwiki ?? null;
+      const [resume, imageArticleTrouvee] = await Promise.all([
+        resumeFr(titreFr).catch(() => null),
+        (async () => {
+          const media = await mediaSrc(e.image).catch(() => null);
+          if (media) return { media };
+          const fichier = await imageArticle(titreFr).catch(() => null);
+          if (!fichier) return { media: null };
+          return { media: await mediaSrc(fichier.replace(/^Fichier:/, '')).catch(() => null) };
+        })(),
+      ]);
+      return [e.id, { resume, media: imageArticleTrouvee.media }];
+    }));
+    for (const [id, v] of lot) enrichissements.set(id, v);
+  }
+}
+
 for (const e of RETENUS) {
   if (polys && !RETENUS_FRONT.has(e.id)) {
     horsFrontieres++;
@@ -335,15 +384,9 @@ for (const e of RETENUS) {
   const nom = e.nom.length > 80 ? `${e.nom.slice(0, 77).trimEnd()}…` : e.nom;
 
   const tier = e.score >= seuils.A ? 'A' : e.score >= seuils.B ? 'B' : 'C';
-  const titreFr = titres[e.id]?.frwiki ?? null;
-  const resume = await resumeFr(titreFr);
-
-  // 1. la photo de Wikidata ; 2. à défaut, l'image de tête de l'article Wikipédia
-  let media = await mediaSrc(e.image);
-  if (!media) {
-    const fichier = await imageArticle(titreFr);
-    if (fichier) media = await mediaSrc(fichier.replace(/^Fichier:/, ''));
-  }
+  const enrichi = enrichissements.get(e.id) ?? {};
+  const resume = enrichi.resume ?? null;
+  const media = enrichi.media ?? null;
 
   pois.push({
     id: e.id,

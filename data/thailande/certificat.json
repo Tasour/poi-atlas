@@ -15,9 +15,20 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "0/0",
+   "valeur": "12/269",
    "ok": false,
-   "detail": []
+   "detail": [
+    "absente : Wat San Chao Chet",
+    "absente : Prasat Hin Phanom Wan",
+    "absente : Assumption Cathedral",
+    "absente : Prasat Ban Prasat",
+    "absente : Prasat Khao Noi",
+    "absente : Prasat Kamphaeng Yai",
+    "absente : Nativity of Our Lady Cathedral",
+    "absente : Cathedral of Our Lady of Lourdes",
+    "absente : Sacred Heart Cathedral",
+    "absente : Cathedral of the Immaculate Conception"
+   ]
   },
   {
    "id": "saturation",
@@ -60,7 +71,7 @@
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "9/9 (100 %)",
+   "valeur": "12/12 (100 %)",
    "ok": true,
    "detail": []
   }
@@ -69,7 +80,7 @@
   {
    "id": "listings-hors-vivier",
    "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
-   "valeur": 132
+   "valeur": 129
   },
   {
    "id": "sans-coordonnee",
@@ -80,18 +91,18 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 1345
+   "valeur": 2403
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 1069,
+   "valeur": 2178,
    "exemple": [
-    "Chaloem Phra Kiat Pavilion Viewpoint",
-    "Pulau Langkawi",
-    "Grand Diamond",
-    "Grand Diamond reception",
-    "Theptaro Lagoon Beach Resort"
+    "Wat San Chao Chet",
+    "Prasat Hin Phanom Wan",
+    "Assumption Cathedral",
+    "Prasat Mueang Chan",
+    "Prasat Ban Prasat"
    ]
   },
   {

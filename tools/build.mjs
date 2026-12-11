@@ -64,11 +64,24 @@ export async function construire({
   // ---------- 1. médias
   const medias = new Map();
   if (media) {
+    // Les images du tier C ne servent presque jamais (elles n'apparaissent qu'en zoom
+    // maximum sur la carte). Mesuré : 508 images AVIF prenaient plus de 40 minutes.
+    // On illustre tout A+B, et un échantillon de C — le reste garde son marqueur.
+    const PLAFOND_C = Number(process.env.POI_ATLAS_IMAGES_C ?? 150);
+    let cRestants = PLAFOND_C;
     const aTraiter = master.pois.filter((poi) => {
       if (!poi.media_src) return false;
       const tailles = taillesPourTier(poi.tier);
       const base = join(dirImg, nomFichier(poi.id));
       const tousPresents = tailles.every((t) => existsSync(`${base}-${LARGEURS[t]}.avif`));
+      if (poi.tier === 'C') {
+        if (tousPresents) {
+          medias.set(poi.id, { tailles });
+          return false;
+        }
+        if (cRestants <= 0) return false;
+        cRestants--;
+      }
       if (reutiliserMedia && tousPresents) {
         medias.set(poi.id, { tailles });
         return false;

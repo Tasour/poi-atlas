@@ -32,6 +32,26 @@ async function json(url, options = {}) {
 }
 
 /** Cherche l'entité Wikidata d'un pays par son nom. */
+/** Normalisation minimale pour comparer les noms de pays saisis. */
+const sansAccent = (s) =>
+  String(s ?? '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
+
+/** Pays courants : QID, bbox et langues stables, sans appel réseau. */
+export const PAYS_CONNUS = {
+  cambodge: { slug: 'cambodge', nom: 'Cambodge', nom_en: 'Cambodia', qid: 'Q424', bbox: [102.3, 10.4, 107.6, 14.7], langues: ['fr', 'en', 'km'], devise: 'USD' },
+  thailande: { slug: 'thailande', nom: 'Thaïlande', nom_en: 'Thailand', qid: 'Q869', bbox: [97.3, 5.6, 105.7, 20.5], langues: ['fr', 'en', 'th'], devise: 'THB' },
+  malaisie: { slug: 'malaisie', nom: 'Malaisie', nom_en: 'Malaysia', qid: 'Q833', bbox: [98.7, 0.9, 119.5, 8.4], langues: ['fr', 'en', 'ms'], devise: 'MYR' },
+  laos: { slug: 'laos', nom: 'Laos', nom_en: 'Laos', qid: 'Q819', bbox: [100.1, 13.9, 107.7, 22.5], langues: ['fr', 'en', 'lo'], devise: 'LAK' },
+  vietnam: { slug: 'vietnam', nom: 'Viêt Nam', nom_en: 'Vietnam', qid: 'Q881', bbox: [102.1, 8.2, 109.5, 23.4], langues: ['fr', 'en', 'vi'], devise: 'VND' },
+  birmanie: { slug: 'myanmar', nom: 'Birmanie', nom_en: 'Myanmar', qid: 'Q836', bbox: [92.2, 9.8, 101.2, 28.6], langues: ['fr', 'en', 'my'], devise: 'MMK' },
+  indonesie: { slug: 'indonesie', nom: 'Indonésie', nom_en: 'Indonesia', qid: 'Q252', bbox: [95.0, -11.0, 141.0, 6.1], langues: ['fr', 'en', 'id'], devise: 'IDR' },
+  nepal: { slug: 'nepal', nom: 'Népal', nom_en: 'Nepal', qid: 'Q837', bbox: [80.0, 26.3, 88.2, 30.4], langues: ['fr', 'en', 'ne'], devise: 'NPR' },
+};
+
 export async function qidDuPays(nom) {
   const url =
     'https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=fr&uselang=fr&limit=5&search=' +
@@ -40,14 +60,25 @@ export async function qidDuPays(nom) {
   const candidats = d.search ?? [];
   if (!candidats.length) return null;
 
-  // on garde le premier candidat qui est bien un pays (P31 = pays souverain ou État)
-  for (const c of candidats.slice(0, 3)) {
-    const sparql = `SELECT ?type WHERE { wd:${c.id} wdt:P31 ?type . VALUES ?type { wd:Q3624078 wd:Q6256 wd:Q7275 } } LIMIT 1`;
-    const res = await json(
-      `https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(sparql)}`,
-      { headers: { accept: 'application/sparql-results+json' } },
+  // Vérification par l'API d'action, pas par SPARQL : mesuré, une requête SPARQL par
+  // candidat fait échouer la résolution (« Malaisie n'est pas un pays reconnu ») quand
+  // l'endpoint ralentit. `wbgetentities` répond en une requête pour les 3 candidats.
+  const ids = candidats.slice(0, 3).map((c) => c.id);
+  try {
+    const doc = await json(
+      'https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels' +
+        `&languages=fr|en&ids=${ids.join('|')}`,
     );
-    if (res.results?.bindings?.length) return { qid: c.id, libelle: c.label ?? nom };
+    const EST_PAYS = new Set(['Q3624078', 'Q6256', 'Q7275']);
+    for (const c of candidats.slice(0, 3)) {
+      const ent = doc.entities?.[c.id];
+      const types = (ent?.claims?.P31 ?? []).map((x) => x.mainsnak?.datavalue?.value?.id);
+      if (types.some((t) => EST_PAYS.has(t))) {
+        return { qid: c.id, libelle: ent?.labels?.fr?.value ?? c.label ?? nom };
+      }
+    }
+  } catch {
+    /* l'API peut échouer : on tombe sur la table locale, plus bas */
   }
   return null;
 }
@@ -137,9 +168,27 @@ export async function resoudreDestination(nom, options = {}) {
   const propre = String(nom ?? '').trim();
   if (propre.length < 2) return { ok: false, raison: 'nom trop court' };
 
+  // Table locale d'abord : la résolution d'un pays courant ne doit dépendre ni de la
+  // disponibilité de Wikidata ni de la latence de Nominatim (elle est stable).
+  const local = PAYS_CONNUS[sansAccent(propre)];
+  if (local) {
+    // même forme que la résolution réseau : le client ne doit pas connaître deux contrats
+    return {
+      ok: true,
+      slug: local.slug,
+      nom: local.nom,
+      nom_en: local.nom_en,
+      pays_qid: local.qid,
+      langues: local.langues,
+      devise: local.devise ?? null,
+      bbox: { bbox: local.bbox, source: 'table-locale' },
+      source: 'table-locale',
+    };
+  }
+
   try {
     const pays = await qidDuPays(propre);
-    if (!pays) return { ok: false, raison: `« ${propre} » n’est pas un pays reconnu par Wikidata` };
+    if (!pays) return { ok: false, raison: `« ${propre} » n’est pas un pays reconnu` };
 
     const details = await detailsPays(pays.qid);
     const bbox = await bboxDuPays(details?.libelle ?? propre, options);

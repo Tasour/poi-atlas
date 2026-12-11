@@ -1249,6 +1249,44 @@ $('#publier').addEventListener('click', async () => {
   if (!etatUI.run) return;
   bouton.disabled = true;
   bouton.textContent = 'Publication…';
+
+  // Sans animation, on ne sait pas si le clic a été pris en compte : la production prend
+  // des minutes (images AVIF, build, certificat). On affiche les trois étapes et on les
+  // coche au fil des événements du journal.
+  const etapes = ['produire', 'build', 'certificat'];
+  const zone = $('#publication-etapes');
+  if (zone) {
+    zone.hidden = false;
+    zone.replaceChildren();
+    for (const e of etapes) {
+      const li = document.createElement('li');
+      li.dataset.etape = e;
+      li.textContent = `${e} · en attente`;
+      zone.append(li);
+    }
+  }
+
+  const suivrePublication = setInterval(() => {
+    if (!zone) return;
+    for (const ligne of etatUI.evenements) {
+      const msg = String(ligne.msg ?? '');
+      for (const e of etapes) {
+        const li = zone.querySelector(`[data-etape="${e}"]`);
+        if (!li) continue;
+        if (msg.startsWith(`${e} — démarrage`)) {
+          li.textContent = `${e} · en cours…`;
+          li.className = 'en-cours';
+          li.setAttribute('aria-busy', 'true');
+        } else if (msg.startsWith(`${e} — terminé`)) {
+          const ok = !/code [1-9]/.test(msg);
+          li.textContent = `${e} · ${ok ? 'terminé' : 'échec'}`;
+          li.className = ok ? 'fait' : 'echec';
+          li.removeAttribute('aria-busy');
+        }
+      }
+    }
+  }, 500);
+
   try {
     const r = await fetch('/publier', {
       method: 'POST',
@@ -1257,13 +1295,26 @@ $('#publier').addEventListener('click', async () => {
     });
     const doc = await r.json();
     if (!r.ok) throw new Error(doc.erreur ?? `HTTP ${r.status}`);
-    $('#publier-note').textContent = 'publication lancée : suis le journal ci-dessous';
+    $('#publier-note').textContent =
+      'publication lancée : production, build puis certificat — les étapes se cochent ci-dessous';
   } catch (e) {
     $('#publier-note').textContent = `échec : ${e.message}`;
+    clearInterval(suivrePublication);
+    if (zone) zone.hidden = true;
   } finally {
     bouton.disabled = false;
     bouton.textContent = 'Publier tout';
   }
+
+  // la barre disparaît une fois la publication terminée
+  const fin = setInterval(() => {
+    if (etatUI.evenements.some((x) => x.t === 'publication.done')) {
+      clearInterval(fin);
+      clearInterval(suivrePublication);
+      $('#publier-note').textContent = 'publication terminée — recharge la page des cartes';
+      setTimeout(() => { if (zone) zone.hidden = true; }, 4000);
+    }
+  }, 1000);
 });
 
 $('#form-campagne').addEventListener('submit', (e) => {
