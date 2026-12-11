@@ -62,7 +62,8 @@ after(async () => {
 
 async function ouvrir(chemin, { largeur = 1440, hauteur = 950, theme = null } = {}) {
   const contexte = await navigateur.newContext({ viewport: { width: largeur, height: hauteur }, serviceWorkers: 'block' });
-  if (theme) await contexte.addInitScript((t) => localStorage.setItem('theme', t), theme);
+  // la clé réelle du module de thème, pas une clé inventée par le test
+  if (theme) await contexte.addInitScript((t) => localStorage.setItem('poi-atlas:theme', t === 'dark' ? 'sombre' : t), theme);
   const page = await contexte.newPage();
   const erreurs = [];
   page.on('pageerror', (e) => erreurs.push(e.message));
@@ -287,7 +288,37 @@ test('le dashboard est atteignable depuis la navigation', async () => {
   try {
     await page.waitForSelector('nav a');
     const liens = await page.locator('nav a').allTextContents();
-    assert.ok(liens.some((l) => /tableau de bord/i.test(l)), `liens : ${liens.join(', ')}`);
+    assert.ok(liens.some((l) => /campagnes/i.test(l)), `liens : ${liens.join(', ')}`);
+  } finally {
+    await contexte.close();
+  }
+});
+
+test('le dashboard porte la meme barre de navigation que le reste de l app', async () => {
+  const { contexte, page } = await ouvrir(`/app/console/dash.html?run=${RUN}`);
+  try {
+    await page.waitForSelector('.nav-app');
+    const actif = await page.textContent('.nav-app-lien[aria-current="page"]');
+    assert.match(actif ?? '', /campagnes/i, `actif : ${actif}`);
+    // deux barres empilées : la nav en haut, la bande d'état juste dessous
+    const geo = await page.evaluate(() => {
+      const nav = document.querySelector('.nav-app').getBoundingClientRect();
+      const tete = document.querySelector('.dash-tete').getBoundingClientRect();
+      return { navTop: Math.round(nav.top), navBas: Math.round(nav.bottom), teteTop: Math.round(tete.top) };
+    });
+    assert.equal(geo.navTop, 0, 'la nav ne colle pas au haut de la page');
+    assert.ok(geo.teteTop >= geo.navBas - 1, `bande d'état chevauchante : ${JSON.stringify(geo)}`);
+  } finally {
+    await contexte.close();
+  }
+});
+
+test('les destinations de la navigation sont coherentes', async () => {
+  const { contexte, page } = await ouvrir(`/app/console/dash.html?run=${RUN}`);
+  try {
+    await page.waitForSelector('.nav-app-lien');
+    const liens = await page.locator('.nav-app-lien').allTextContents();
+    assert.deepEqual(liens.map((l) => l.trim()), ['Cartes', 'Campagnes', 'Détails']);
   } finally {
     await contexte.close();
   }

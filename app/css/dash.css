@@ -12,8 +12,9 @@ body.dash {
 
 body.dash {
   margin: 0;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  /* nav (56) · bande d'état (40) · grille (reste) · flux (96) : rien ne se chevauche */
+  grid-template-rows: 56px 40px minmax(0, 1fr) 112px;
   height: 100dvh;
   overflow: hidden;
   background: var(--fond);
@@ -25,6 +26,11 @@ body.dash {
   body.dash {
     height: 100vh;
   }
+}
+
+/* la nav est injectée en tête du body : elle occupe la première rangée */
+body.dash > .nav-app {
+  grid-row: 1;
 }
 
 .sr-only {
@@ -56,12 +62,12 @@ body.dash {
 
 /* ---------- barre d'état */
 .dash-tete {
-  flex: 0 0 auto;
+  grid-row: 2;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--e3);
-  height: 56px;
+  height: 40px;
   padding: 0 var(--e3);
   border-bottom: 1px solid var(--bord);
   background: var(--surface);
@@ -144,7 +150,7 @@ body.dash {
 
 /* ---------- grille */
 .dash-grille {
-  flex: 1 1 auto;
+  grid-row: 3;
   min-height: 0;
   display: grid;
   gap: var(--e3);
@@ -313,7 +319,7 @@ body.dash {
 
 /* ---------- flux */
 .flux {
-  flex: 0 0 168px;
+  grid-row: 4;
   display: flex;
   flex-direction: column;
   min-height: 0;
@@ -331,6 +337,14 @@ body.dash {
 .flux-zone:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: -2px;
+}
+
+.flux .carte-tete {
+  margin-bottom: 2px;
+}
+
+.flux .carte-tete h2 {
+  font-size: 0.66rem;
 }
 
 .flux-liste {
@@ -383,8 +397,36 @@ body.dash {
     padding-bottom: calc(var(--e2) + env(safe-area-inset-bottom));
   }
 
-  .flux {
-    flex-basis: 132px;
+  body.dash {
+    grid-template-rows: 56px 64px minmax(0, 1fr) 104px;
+  }
+
+  .dash-tete {
+    height: 64px;
+    padding: var(--e1) var(--e2);
+    gap: var(--e1);
+  }
+
+  /* sur 390 px, l'état complet ferait quatre lignes : on garde deux lignes utiles */
+  .dash-etat {
+    font-size: 0.72rem;
+    line-height: 1.25;
+  }
+
+  .dash-etat-texte-tronque {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .dash-run {
+    margin-left: 0;
+  }
+
+  .dash-select {
+    max-width: 120px;
+    font-size: 0.72rem;
   }
 
   .compteurs {

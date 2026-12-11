@@ -2223,6 +2223,9 @@ features:
       - "tests/e2e/dash.test.mjs::le dashboard est atteignable depuis la navigation"
       - "tests/e2e/dash.test.mjs::le selecteur de campagne liste les runs et navigue"
       - "tests/e2e/dash.test.mjs::l historique expose pages et tiers par run"
+      - "tests/e2e/dash.test.mjs::le dashboard porte la meme barre de navigation que le reste de l app"
+      - "tests/e2e/dash.test.mjs::les destinations de la navigation sont coherentes"
+      - "tests/e2e/dash.test.mjs::le theme sombre ne casse pas les graphes"
     preuve: docs/evidence/P42-dash.md
     garde: "Un taux rapporte aux pages reussies au lieu des tentatives affiche 635 %"
 

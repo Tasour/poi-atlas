@@ -21,8 +21,8 @@
   },
   "travel.trueid.net": {
    "premiere": "2026-12-11T10:46:31.064Z",
-   "derniere": "2026-12-11T10:46:31.064Z",
-   "pages": 1,
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 41,
    "lieux": 0
   },
   "th.trip.com": {
@@ -1080,6 +1080,186 @@
    "derniere": "2026-12-11T11:32:59.663Z",
    "pages": 1,
    "lieux": 0
+  },
+  "lespetitsbaroudeurs.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "trueid.net": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 4,
+   "lieux": 0
+  },
+  "food.trueid.net": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 41,
+   "lieux": 0
+  },
+  "page.line.me": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "apps.apple.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 42,
+   "lieux": 0
+  },
+  "play.google.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 24,
+   "lieux": 0
+  },
+  "appgallery.huawei.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "chiangmaiecolodges.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "privilege.trueid.net": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "movie.trueid.net": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 4,
+   "lieux": 0
+  },
+  "thevoice.trueid.net": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tv.trueid.net": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tatang.trueid.net": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sport.trueid.net": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "game-sphere.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "true.th": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "google.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 42,
+   "lieux": 0
+  },
+  "google.co.th": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "liff.line.me": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "apple.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 4,
+   "lieux": 0
+  },
+  "support.apple.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "policies.google.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "support.google.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 7,
+   "lieux": 0
+  },
+  "accounts.google.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "play.google": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "developer.android.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "store.google.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "cd-savoie.ffcam.fr": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "haute-savoie.gouv.fr": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "elegantthemes.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0
   }
  },
  "racines": {
@@ -1106,10 +1286,10 @@
   },
   "travel.trueid.net": {
    "premiere": "2026-12-11T10:46:31.064Z",
-   "derniere": "2026-12-11T10:46:31.064Z",
-   "pages": 1,
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 3,
    "lieux": 0,
-   "run": "20261211T103336-thailande"
+   "run": "20261211T125635-thailande"
   },
   "th.trip.com/blog": {
    "premiere": "2026-12-11T10:46:31.064Z",
@@ -2629,6 +2809,342 @@
    "pages": 1,
    "lieux": 0,
    "run": "20261211T111823-thailande"
+  },
+  "lespetitsbaroudeurs.com/blog": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "trueid.net": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "travel.trueid.net/detail": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 33,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "travel.trueid.net/travelguide": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "travel.trueid.net/place": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "food.trueid.net": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 5,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "food.trueid.net/detail": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 32,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "food.trueid.net/foodguide": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "page.line.me": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "apps.apple.com/th": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 41,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "play.google.com/store": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 23,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "appgallery.huawei.com/app": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "lespetitsbaroudeurs.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 38,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "chiangmaiecolodges.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 11,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "privilege.trueid.net/th": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "movie.trueid.net/series": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "thevoice.trueid.net": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "tv.trueid.net": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "tatang.trueid.net": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "trueid.net/watch": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "movie.trueid.net/th-th": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "sport.trueid.net": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "game-sphere.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "true.th/postpaid": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "movie.trueid.net": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "google.com/maps": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 41,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "food.trueid.net/cafeanddessert": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "google.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "google.co.th/maps": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "page.line.me/xqa1356t": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "liff.line.me/1654883656-XqwKRkd4": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "liff.line.me": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "apps.apple.com/us": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "apple.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "apple.com/legal": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "support.apple.com/th-th": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "policies.google.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "support.google.com/googleplay": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 7,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "trueid.net/th-en": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "accounts.google.com/v3": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "play.google": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "play.google.com/intl": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "developer.android.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "store.google.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "cd-savoie.ffcam.fr": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "haute-savoie.gouv.fr/contenu": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "chiangmaiecolodges.com/wp-content": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 29,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
+  },
+  "elegantthemes.com": {
+   "premiere": "2026-12-11T13:04:54.680Z",
+   "derniere": "2026-12-11T13:04:54.680Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T125635-thailande"
   }
  },
  "requetes": [

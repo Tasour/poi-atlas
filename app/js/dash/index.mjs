@@ -332,7 +332,10 @@ function dessinerDomaines() {
       .attr('fill', token('--encre', ''))
       .text(`${x.pages} p${x.plafond ? ' ⛔' : ''}`);
   });
-  $('#v-domaines').textContent = `${doc.domaines.length} domaines · ${doc.domaines.filter((x) => x.plafond).length} au plafond`;
+  const nbDomaines = doc.domaines.length;
+  const auPlafond = doc.domaines.filter((x) => x.plafond).length;
+  $('#v-domaines').textContent =
+    `${nbDomaines} domaine${nbDomaines > 1 ? 's' : ''} · ${auPlafond} au plafond`;
 }
 
 /**
@@ -608,8 +611,6 @@ document.addEventListener('visibilitychange', () => {
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => rendreTout());
 
 const run = new URLSearchParams(location.search).get('run');
-if (run) $('#lien-details').href = `/app/console/index.html?vue=apercu&run=${encodeURIComponent(run)}`;
-
 $('#btn-pause').hidden = !run;
 await remplirChoixRun();
 await rafraichir();

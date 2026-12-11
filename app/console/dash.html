@@ -23,20 +23,18 @@
   <body class="dash">
     <a class="saut-contenu" href="#dash-principal">Aller au tableau de bord</a>
 
-    <header class="dash-tete">
+    <header class="dash-tete" role="group" aria-label="État de la campagne">
       <p class="dash-etat" id="etat" role="status" aria-live="polite">
         <span class="point" aria-hidden="true"></span>
-        <span id="etat-texte">connexion…</span>
+        <span id="etat-texte" class="dash-etat-texte-tronque">connexion…</span>
       </p>
       <label class="dash-run">
         <span class="sr-only">Campagne observée</span>
         <select id="choix-run" class="dash-select"></select>
       </label>
-      <nav class="dash-actions" aria-label="Actions de campagne">
-        <a class="dash-lien" href="/app/index.html">Cartes</a>
-        <a class="dash-lien" href="/app/console/index.html" id="lien-details">Détails</a>
+      <div class="dash-actions">
         <button type="button" class="dash-bouton" id="btn-pause" aria-pressed="false" hidden>Figer</button>
-      </nav>
+      </div>
     </header>
 
     <main class="dash-grille" id="dash-principal">
@@ -123,6 +121,10 @@
     </section>
 
     <script src="/app/vendor/d3/d3.min.js"></script>
+    <script type="module">
+      import { monterNav } from '/app/js/nav.mjs';
+      monterNav();
+    </script>
     <script type="module" src="/app/js/dash/index.mjs"></script>
   </body>
 </html>

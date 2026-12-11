@@ -10,46 +10,6 @@
   "distance_km": 102.7
  },
  {
-  "id": "osm:node/1467625337",
-  "nom": "Buddha",
-  "tier": "C",
-  "coord": [
-   104.757933,
-   13.4108649
-  ],
-  "distance_km": 95
- },
- {
-  "id": "osm:node/4508809735",
-  "nom": "Fish",
-  "tier": "C",
-  "coord": [
-   103.5115357,
-   10.6267493
-  ],
-  "distance_km": 135
- },
- {
-  "id": "osm:node/3800705415",
-  "nom": "Ganesha Statue",
-  "tier": "C",
-  "coord": [
-   104.9179805,
-   11.5713042
-  ],
-  "distance_km": 216.8
- },
- {
-  "id": "Q25046183",
-  "nom": "Mu Ko Surin National Park",
-  "tier": "C",
-  "coord": [
-   97.866666944,
-   9.416666944
-  ],
-  "distance_km": 54.9
- },
- {
   "id": "Q2584261",
   "nom": "Kuang Si",
   "tier": "C",
@@ -60,24 +20,14 @@
   "distance_km": 84.7
  },
  {
-  "id": "osm:node/3756734613",
-  "nom": "Angkor",
+  "id": "Q25046183",
+  "nom": "Mu Ko Surin National Park",
   "tier": "C",
   "coord": [
-   103.8665921,
-   13.412521
+   97.866666944,
+   9.416666944
   ],
-  "distance_km": 105
- },
- {
-  "id": "osm:node/469234969",
-  "nom": "Angkor Wat",
-  "tier": "C",
-  "coord": [
-   103.86646,
-   13.41241
-  ],
-  "distance_km": 105.1
+  "distance_km": 54.9
  },
  {
   "id": "Q1255783",
@@ -110,26 +60,6 @@
   "distance_km": 118.5
  },
  {
-  "id": "osm:node/4720133193",
-  "nom": "Stones",
-  "tier": "C",
-  "coord": [
-   99.78691,
-   6.42296
-  ],
-  "distance_km": 17.5
- },
- {
-  "id": "osm:node/3568660026",
-  "nom": "Palais Royal",
-  "tier": "C",
-  "coord": [
-   104.931,
-   11.563
-  ],
-  "distance_km": 218.3
- },
- {
   "id": "Q27701173",
   "nom": "ဇွဲကပင်​​တောင်​",
   "tier": "C",
@@ -138,16 +68,6 @@
    16.8245085
   ],
   "distance_km": 70.8
- },
- {
-  "id": "osm:node/1063576358",
-  "nom": "Stupa",
-  "tier": "C",
-  "coord": [
-   104.2844689,
-   10.5667964
-  ],
-  "distance_km": 193.8
  },
  {
   "id": "Q15707827",
@@ -280,24 +200,14 @@
   "distance_km": 31.1
  },
  {
-  "id": "osm:node/4554218781",
-  "nom": "Sunrise viewpoint",
+  "id": "osm:node/4508809735",
+  "nom": "Fish",
   "tier": "C",
   "coord": [
-   97.6688313,
-   16.8235597
+   103.5115357,
+   10.6267493
   ],
-  "distance_km": 70.8
- },
- {
-  "id": "osm:node/4199528958",
-  "nom": "Musée National",
-  "tier": "C",
-  "coord": [
-   104.929,
-   11.5658
-  ],
-  "distance_km": 218
+  "distance_km": 135
  },
  {
   "id": "Q110354503",
@@ -310,14 +220,24 @@
   "distance_km": 11.7
  },
  {
-  "id": "Q131108601",
-  "nom": "Hat Chai Mao",
+  "id": "Q14854081",
+  "nom": "Pattaya Beach",
   "tier": "C",
   "coord": [
-   99.3974787,
-   7.3069283
+   99.30405,
+   6.48634
   ],
-  "distance_km": 4.5
+  "distance_km": 35.7
+ },
+ {
+  "id": "osm:node/1250725744",
+  "nom": "จุดชมวิว",
+  "tier": "C",
+  "coord": [
+   99.3806367,
+   7.2739085
+  ],
+  "distance_km": 8.6
  },
  {
   "id": "Q1924302",
@@ -340,74 +260,24 @@
   "distance_km": 3.3
  },
  {
-  "id": "osm:node/2234859383",
-  "nom": "Sunset Viewpoint",
+  "id": "osm:node/2223022699",
+  "nom": "พระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยู่หัว",
   "tier": "C",
   "coord": [
-   102.3981045,
-   11.904221
+   99.8268528,
+   10.090355
   ],
-  "distance_km": 7.5
+  "distance_km": 37
  },
  {
-  "id": "osm:node/2706810234",
-  "nom": "Lookout",
+  "id": "osm:node/3629485443",
+  "nom": "พระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยู่หัว",
   "tier": "C",
   "coord": [
-   97.6311314,
-   16.8945685
+   99.9845126,
+   9.7118497
   ],
-  "distance_km": 69
- },
- {
-  "id": "osm:node/2765402735",
-  "nom": "Sunset viewpoint",
-  "tier": "C",
-  "coord": [
-   102.1246147,
-   19.8830897
-  ],
-  "distance_km": 102.6
- },
- {
-  "id": "osm:node/3742437950",
-  "nom": "Crab Statue",
-  "tier": "C",
-  "coord": [
-   104.2993501,
-   10.4764268
-  ],
-  "distance_km": 201.6
- },
- {
-  "id": "osm:node/4550081189",
-  "nom": "Sunset Viewpoint",
-  "tier": "C",
-  "coord": [
-   101.446846,
-   12.5548123
-  ],
-  "distance_km": 7.1
- },
- {
-  "id": "osm:node/4613284236",
-  "nom": "Sunset viewpoint",
-  "tier": "C",
-  "coord": [
-   97.6682225,
-   16.8240917
-  ],
-  "distance_km": 70.8
- },
- {
-  "id": "osm:node/5250159922",
-  "nom": "Ancient tree",
-  "tier": "C",
-  "coord": [
-   105.6405476,
-   20.3167778
-  ],
-  "distance_km": 284.1
+  "distance_km": 3.6
  },
  {
   "id": "Q1267487",
@@ -528,16 +398,6 @@
    7.205277777
   ],
   "distance_km": 3.5
- },
- {
-  "id": "Q14854081",
-  "nom": "Pattaya Beach",
-  "tier": "C",
-  "coord": [
-   99.30405,
-   6.48634
-  ],
-  "distance_km": 35.7
  },
  {
   "id": "Q49321094",
@@ -970,6 +830,16 @@
   "distance_km": 14.2
  },
  {
+  "id": "Q131108601",
+  "nom": "Hat Chai Mao",
+  "tier": "C",
+  "coord": [
+   99.3974787,
+   7.3069283
+  ],
+  "distance_km": 4.5
+ },
+ {
   "id": "Q136030198",
   "nom": "Samila Beach",
   "tier": "C",
@@ -1380,6 +1250,16 @@
   "distance_km": 193.9
  },
  {
+  "id": "osm:node/1063576358",
+  "nom": "Stupa",
+  "tier": "C",
+  "coord": [
+   104.2844689,
+   10.5667964
+  ],
+  "distance_km": 193.8
+ },
+ {
   "id": "osm:node/1063630451",
   "nom": "Angkor Beach Viewpoint",
   "tier": "C",
@@ -1498,16 +1378,6 @@
    7.2328691
   ],
   "distance_km": 12.5
- },
- {
-  "id": "osm:node/1250725744",
-  "nom": "จุดชมวิว",
-  "tier": "C",
-  "coord": [
-   99.3806367,
-   7.2739085
-  ],
-  "distance_km": 8.6
  },
  {
   "id": "osm:node/1250725755",
@@ -1718,6 +1588,16 @@
    13.4230483
   ],
   "distance_km": 92.9
+ },
+ {
+  "id": "osm:node/1467625337",
+  "nom": "Buddha",
+  "tier": "C",
+  "coord": [
+   104.757933,
+   13.4108649
+  ],
+  "distance_km": 95
  },
  {
   "id": "osm:node/1478410287",
@@ -2110,14 +1990,14 @@
   "distance_km": 19.8
  },
  {
-  "id": "osm:node/2223022699",
-  "nom": "พระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยู่หัว",
+  "id": "osm:node/2234859383",
+  "nom": "Sunset Viewpoint",
   "tier": "C",
   "coord": [
-   99.8268528,
-   10.090355
+   102.3981045,
+   11.904221
   ],
-  "distance_km": 37
+  "distance_km": 7.5
  },
  {
   "id": "osm:node/2244979473",
@@ -2420,6 +2300,16 @@
   "distance_km": 104.7
  },
  {
+  "id": "osm:node/2706810234",
+  "nom": "Lookout",
+  "tier": "C",
+  "coord": [
+   97.6311314,
+   16.8945685
+  ],
+  "distance_km": 69
+ },
+ {
   "id": "osm:node/2737029406",
   "nom": "Ko’oi Fall",
   "tier": "C",
@@ -2498,6 +2388,16 @@
    16.8351619
   ],
   "distance_km": 78.1
+ },
+ {
+  "id": "osm:node/2765402735",
+  "nom": "Sunset viewpoint",
+  "tier": "C",
+  "coord": [
+   102.1246147,
+   19.8830897
+  ],
+  "distance_km": 102.6
  },
  {
   "id": "osm:node/2807798611",
@@ -2740,16 +2640,6 @@
   "distance_km": 133.1
  },
  {
-  "id": "osm:node/3629485443",
-  "nom": "พระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยู่หัว",
-  "tier": "C",
-  "coord": [
-   99.9845126,
-   9.7118497
-  ],
-  "distance_km": 3.6
- },
- {
   "id": "osm:node/3702822543",
   "nom": "Preah Noreai-Naraya Statue",
   "tier": "C",
@@ -2810,6 +2700,16 @@
   "distance_km": 15.3
  },
  {
+  "id": "osm:node/3742437950",
+  "nom": "Crab Statue",
+  "tier": "C",
+  "coord": [
+   104.2993501,
+   10.4764268
+  ],
+  "distance_km": 201.6
+ },
+ {
   "id": "osm:node/3784030592",
   "nom": "រថយន្តបុរាណ",
   "tier": "C",
@@ -2858,6 +2758,16 @@
    11.5894133
   ],
   "distance_km": 217.6
+ },
+ {
+  "id": "osm:node/3800705415",
+  "nom": "Ganesha Statue",
+  "tier": "C",
+  "coord": [
+   104.9179805,
+   11.5713042
+  ],
+  "distance_km": 216.8
  },
  {
   "id": "osm:node/3818356693",
@@ -3098,5 +3008,25 @@
    17.4430008
   ],
   "distance_km": 7.6
+ },
+ {
+  "id": "osm:node/4127247589",
+  "nom": "Salt workers statue ",
+  "tier": "C",
+  "coord": [
+   104.3689753,
+   10.5289922
+  ],
+  "distance_km": 203.5
+ },
+ {
+  "id": "osm:node/4135759992",
+  "nom": "Old Rickety Bridge",
+  "tier": "C",
+  "coord": [
+   102.208893,
+   19.8209339
+  ],
+  "distance_km": 108.8
  }
 ]
