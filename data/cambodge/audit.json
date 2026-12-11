@@ -1,0 +1,10 @@
+{
+ "verdict": "ok",
+ "entites": 813,
+ "hors": 0,
+ "exemples": [],
+ "polygone": true,
+ "seuil": 0,
+ "marge_km": 3,
+ "genere_le": "2026-12-11"
+}

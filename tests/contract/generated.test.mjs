@@ -18,7 +18,10 @@ const destinations = lire('data/destinations.json');
 const tuiles = lire(`data/${SLUG}/offline-tiles.json`);
 const meta = lire(`data/${SLUG}/meta.json`);
 // data/ est produit depuis src/master.json : c'est cette source qu'il faut confronter
-const master = lire('src/master.json');
+// `src/master.json` est l'ancien chemin ; la vérité d'un projet est `projets/<slug>/master.json`
+const master = existsSync(join(RACINE, 'projets/cambodge/master.json'))
+  ? lire('projets/cambodge/master.json')
+  : lire('src/master.json');
 
 test('poi-lite respecte son contrat', () => {
   assert.ok(lite, 'data/cambodge/poi-lite.json absent — lancer npm run build');

@@ -15,6 +15,7 @@ const boutonInstaller = $('#bouton-installer');
 
 const CATALOGUE = new URL('../../data/destinations.json', import.meta.url);
 const CARTE = new URL('../carte.html', import.meta.url);
+const CONSOLE = new URL('../console/index.html', import.meta.url);
 
 let destinations = [];
 
@@ -52,6 +53,25 @@ const ecrirePrefs = (prefs) => {
 };
 let prefs = lirePrefs();
 let montrerMasquees = false;
+
+/** Runs en cours par projet : une tuile « en cours » doit ouvrir le dashboard du run. */
+let runsEnCours = {};
+
+async function chargerRunsEnCours() {
+  if (!modeLocal) return;
+  try {
+    const r = await fetch('/api/runs', { headers: { accept: 'application/json' } });
+    if (!r.ok || !(r.headers.get('content-type') ?? '').includes('json')) return;
+    const { runs = [] } = await r.json();
+    for (const run of runs) {
+      if (run.etat !== 'en cours') continue;
+      const slug = run.id.replace(/^[0-9]{8}T[0-9]{6}-/, '');
+      runsEnCours[slug] ??= run; // le premier rencontré est le plus récent (liste triée)
+    }
+  } catch {
+    /* pas d'API : pas de tuile en cours */
+  }
+}
 
 /** Affiche un état. `reprise` ajoute un bouton d'action à côté du message. */
 function dire(texte, { type = '', reprise = null } = {}) {
@@ -100,6 +120,11 @@ function afficherHorsLigne() {
   }
 }
 
+async function rendreAvecRuns(destinations) {
+  await chargerRunsEnCours();
+  rendre(destinations);
+}
+
 function rendre(liste) {
   videLaGrille();
   const visibles = liste
@@ -116,7 +141,14 @@ function rendre(liste) {
     const lien = frag.querySelector('a.tuile');
     const img = frag.querySelector('img');
 
-    lien.href = `${CARTE.pathname}?d=${encodeURIComponent(d.slug)}`;
+    const enCours = runsEnCours[d.slug];
+    lien.href = enCours
+      ? `${CONSOLE.pathname}?run=${encodeURIComponent(enCours.id)}`
+      : `${CARTE.pathname}?d=${encodeURIComponent(d.slug)}`;
+    if (enCours) {
+      lien.setAttribute('aria-label', `${d.nom} — campagne en cours, ouvrir le suivi`);
+      frag.querySelector('.cellule').classList.add('en-cours');
+    }
     frag.querySelector('.cellule').dataset.maj = dateFr(d.maj);
 
     if (d.cover) {
@@ -129,9 +161,24 @@ function rendre(liste) {
     }
 
     frag.querySelector('.tuile-titre').textContent = d.nom;
-    frag.querySelector('.tuile-sous').textContent = d.count
-      ? `${d.count} ${d.count > 1 ? 'lieux' : 'lieu'} · mis à jour le ${dateFr(d.maj)}`
-      : 'aucune donnée publiée — lance une collecte';
+
+    // audit raté : la tuile le dit, au lieu de laisser croire que la donnée est bonne
+    if (d.invalide) {
+      frag.querySelector('.cellule').classList.add('invalide');
+      const badge = document.createElement('span');
+      badge.className = 'tuile-badge-invalide';
+      badge.textContent = `données invalides · ${d.invalide.hors}/${d.invalide.entites} hors du pays`;
+      frag.querySelector('.tuile-titre').after(badge);
+    }
+    frag.querySelector('.tuile-sous').textContent = enCours
+      ? `campagne en cours · ${enCours.pages ?? 0} pages` +
+        (enCours.etage ? ` · ${enCours.etage}` : '') +
+        (enCours.dernier
+          ? ` · il y a ${Math.max(0, Math.round((Date.now() - new Date(enCours.dernier).getTime()) / 1000))} s`
+          : '')
+      : d.count
+        ? `${d.count} ${d.count > 1 ? 'lieux' : 'lieu'} · mis à jour le ${dateFr(d.maj)}`
+        : 'aucune donnée publiée — lance une collecte';
 
     const tiers = frag.querySelector('.tuile-tiers');
     const noms = { A: 'immanquables', B: 'à voir', C: 'si sur place' };
@@ -232,6 +279,9 @@ function rendre(liste) {
 }
 
 async function charger() {
+  // lu avant tout rendu : le chemin « cache hors ligne » rend aussi des tuiles, et une
+  // tuile sans son run en cours pointerait vers la carte au lieu du suivi
+  await chargerRunsEnCours();
   grille.setAttribute('aria-busy', 'true');
   dire('Chargement du catalogue…');
   try {
@@ -270,7 +320,8 @@ async function charger() {
       return;
     }
 
-    rendre(destinations);
+    // les runs en cours sont lus avant le rendu : une tuile « en cours » ouvre le dashboard
+    await rendreAvecRuns(destinations);
     grille.setAttribute('aria-busy', 'false');
     dire(
       `${destinations.length} ${destinations.length > 1 ? 'destinations' : 'destination'}`,

@@ -15,11 +15,9 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "80/81",
+   "valeur": "0/0",
    "ok": false,
-   "detail": [
-    "absente : parc national de Ream"
-   ]
+   "detail": []
   },
   {
    "id": "saturation",
@@ -62,18 +60,16 @@
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "42/43 (98 %)",
+   "valeur": "9/9 (100 %)",
    "ok": true,
-   "detail": [
-    "manquant : Galaxy Web"
-   ]
+   "detail": []
   }
  ],
  "angles_morts": [
   {
    "id": "listings-hors-vivier",
    "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
-   "valeur": 98
+   "valeur": 132
   },
   {
    "id": "sans-coordonnee",
@@ -84,18 +80,18 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 632
+   "valeur": 1345
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 116,
+   "valeur": 1069,
    "exemple": [
-    "parc national de Ream",
-    "parc zoologique de Kaoh Kong",
-    "Independence beach",
-    "Hawaii beach",
-    "ปราสาทเมืองต่ำ"
+    "Chaloem Phra Kiat Pavilion Viewpoint",
+    "Pulau Langkawi",
+    "Grand Diamond",
+    "Grand Diamond reception",
+    "Theptaro Lagoon Beach Resort"
    ]
   },
   {

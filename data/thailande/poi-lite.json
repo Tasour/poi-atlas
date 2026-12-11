@@ -3,53 +3,168 @@
     {
       "cat": "patrimoine",
       "coord": [
-        104.6803,
-        14.3906
+        99.0007,
+        18.7867
       ],
-      "id": "Q45949",
-      "nom": "Preah Vihear",
-      "thumb": "img/q45949-320.avif",
-      "tier": "B"
+      "id": "Q5095199",
+      "nom": "Night Bazaar",
+      "tier": "A"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
-        102.9448,
-        14.5321
+        100.0683,
+        9.6744
       ],
-      "id": "osm:way/1009008225",
-      "nom": "Museum",
+      "id": "osm:node/4755445535",
+      "limite": 1,
+      "nom": "Full Moon Party",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0813,
+        20.3536
+      ],
+      "id": "Q815470",
+      "limite": 1,
+      "nom": "Golden Triangle",
+      "thumb": "img/q815470-320.avif",
       "tier": "B"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        102.5449,
-        11.6292
+        100.008,
+        9.4615
       ],
-      "id": "osm:node/5498630975",
-      "nom": "Sunset viewpoint",
+      "id": "osm:node/5295260625",
+      "nom": "na muang",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.6803,
+        14.3917
+      ],
+      "id": "Q45949",
+      "limite": 2,
+      "nom": "ប្រាសាទព្រះវិហារ",
+      "thumb": "img/q45949-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9933,
+        18.7878
+      ],
+      "id": "Q13016585",
+      "nom": "ประตูท่าแพ",
+      "tier": "B"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        98.4648,
+        19.2979
+      ],
+      "id": "osm:node/262424626",
+      "nom": "Memorial Bridge",
       "tier": "C"
     },
     {
-      "cat": "plage",
+      "cat": "patrimoine",
       "coord": [
-        102.529,
-        11.6865
+        98.0725,
+        17.535
       ],
-      "id": "osm:way/763728667",
-      "nom": "Secret Beach",
+      "id": "osm:node/798823439",
+      "nom": "Lookout",
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
-        103.2615,
-        14.3541
+        99.75,
+        20.1111
       ],
-      "id": "Q3401370",
-      "nom": "Prasat Ta Muen Toch",
-      "thumb": "img/q3401370-320.avif",
+      "id": "osm:node/2148604082",
+      "nom": "จุดชมวิว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        97.8855,
+        18.1647
+      ],
+      "id": "osm:node/3114363329",
+      "nom": "Salawin National Park",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0697,
+        6.5332
+      ],
+      "id": "osm:node/5301483284",
+      "nom": "Crab",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0694,
+        6.5339
+      ],
+      "id": "osm:node/5301483421",
+      "nom": "Fish",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9332,
+        18.7914
+      ],
+      "id": "osm:node/245227907",
+      "nom": "Chaloem Phra Kiat Pavilion Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2403,
+        8.6987
+      ],
+      "id": "osm:node/255570000",
+      "limite": 0,
+      "nom": "Grand Diamond",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2452,
+        8.6964
+      ],
+      "id": "osm:node/255570091",
+      "limite": 1,
+      "nom": "Grand Diamond reception",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2548,
+        8.6666
+      ],
+      "id": "osm:node/255575561",
+      "nom": "อนุสรณ์สถานสึนามิ เรือตรวจการณ์ หมายเลข 813 (บุเรศผดุงกิจ)",
       "tier": "C"
     },
     {
@@ -65,11 +180,954 @@
     {
       "cat": "patrimoine",
       "coord": [
-        102.3168,
-        11.9674
+        98.4875,
+        18.5885
       ],
-      "id": "osm:node/974334429",
-      "nom": "View Tower",
+      "id": "Q1140075",
+      "nom": "ดอยอินทนนท์, Doi Inthanon",
+      "thumb": "img/q1140075-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.5801,
+        18.5426
+      ],
+      "id": "osm:node/259288820",
+      "nom": "น้ำตกสิริภูมิ",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.5802,
+        18.543
+      ],
+      "id": "osm:node/259745325",
+      "nom": "Sirithan Waterfall viewing platform",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9294,
+        16.6108
+      ],
+      "id": "osm:node/260922542",
+      "nom": "Khu Prapha Chai",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.3564,
+        18.8624
+      ],
+      "id": "osm:node/261548236",
+      "nom": "น้ำตกแม่กำปอง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4677,
+        18.8422
+      ],
+      "id": "Q34845810",
+      "nom": "น้ำตกแจ้ซ้อน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8443,
+        18.7782
+      ],
+      "id": "osm:node/263197151",
+      "nom": "Doi Lium",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3034,
+        7.7589
+      ],
+      "id": "osm:node/265689795",
+      "limite": 2,
+      "nom": "แหลมพรหมเทพ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.2674,
+        16.8057
+      ],
+      "id": "osm:node/303924229",
+      "nom": "พิพิธภัณฑ์พื้นบ้านจ่าทวี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6713,
+        17.0166
+      ],
+      "id": "osm:node/303946772",
+      "nom": "วัดกำแพงหิน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0938,
+        7.4999
+      ],
+      "id": "Q55594208",
+      "limite": 0,
+      "nom": "น้ำตกคลองจาก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9067,
+        18.2615
+      ],
+      "id": "osm:node/342573335",
+      "nom": "น้ำตกถ้ำฝุ่น",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8777,
+        20.4428
+      ],
+      "id": "osm:node/361389801",
+      "limite": 2,
+      "nom": "ดอยเวา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9843,
+        12.7942
+      ],
+      "id": "Q13023446",
+      "limite": 1,
+      "nom": "หาดชะอำ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9808,
+        12.3965
+      ],
+      "id": "osm:node/369929473",
+      "nom": "หอชะคราม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.5855,
+        16.723
+      ],
+      "id": "osm:node/369930537",
+      "nom": "หอส่องสัตว์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5301,
+        13.7375
+      ],
+      "id": "Q13018177",
+      "nom": "พิพิธภัณฑสถานธรรมชาติวิทยา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.8145,
+        16.4451
+      ],
+      "id": "osm:node/375651824",
+      "nom": "หอศิลปวัฒนธรรมมหาวิทยาลัยขอนแก่น",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.8387,
+        16.4461
+      ],
+      "id": "Q15959888",
+      "nom": "พิพิธภัณฑสถานแห่งชาติ ขอนแก่น",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5165,
+        17.2277
+      ],
+      "id": "osm:node/408375194",
+      "nom": "พิพิธภัณฑ์อัฐบริขาร หลวงปู่ขาว อนาลโย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.6135,
+        16.8008
+      ],
+      "id": "osm:node/408573683",
+      "nom": "Skywalk (Und. con. 2022)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0025,
+        9.466
+      ],
+      "id": "osm:node/416628078",
+      "nom": "Kha Yai Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.039,
+        9.4518
+      ],
+      "id": "osm:node/416628083",
+      "limite": 0,
+      "nom": "หินตาหินยาย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.5092,
+        15.3978
+      ],
+      "id": "Q1968973",
+      "nom": "ผาแต้ม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.5191,
+        15.403
+      ],
+      "id": "osm:node/418091776",
+      "nom": "ผาหมอน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.5083,
+        15.4071
+      ],
+      "id": "osm:node/418594033",
+      "nom": "นำตกขัวนางนี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8224,
+        15.685
+      ],
+      "id": "osm:node/442561108",
+      "nom": "น้ำตกขั้นบันได",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2648,
+        8.859
+      ],
+      "id": "osm:node/443928091",
+      "limite": 2,
+      "nom": "สวนอนุสรณ์สึนามิบ้านน้ำเค็ม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2788,
+        8.7402
+      ],
+      "id": "osm:node/444002374",
+      "nom": "น้ำตกสายรุ้ง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2417,
+        8.6902
+      ],
+      "id": "osm:node/447441779",
+      "limite": 1,
+      "nom": "Metrological center",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.3856,
+        14.1458
+      ],
+      "id": "osm:node/475003997",
+      "nom": "จุดชมวิวผาหินซ้อน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.3435,
+        14.2406
+      ],
+      "id": "osm:node/475490483",
+      "nom": "น้ำตกวังม่วง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0415,
+        19.9406
+      ],
+      "id": "osm:node/484695661",
+      "nom": "Noi Lae Thai army installation",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.9177,
+        14.3339
+      ],
+      "id": "osm:node/485635642",
+      "nom": "Tap Lan Park Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.8961,
+        14.3442
+      ],
+      "id": "osm:node/487046522",
+      "nom": "Waterfalls - Thap Lan NP",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.0451,
+        15.0332
+      ],
+      "id": "osm:node/491531765",
+      "nom": "Khmer Prang",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.3903,
+        14.4739
+      ],
+      "id": "osm:node/501833973",
+      "nom": "จุดชมวิว กม. 30 เขาใหญ่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.407,
+        14.3656
+      ],
+      "id": "osm:node/501833975",
+      "nom": "ผาเดียวดาย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.4004,
+        14.3657
+      ],
+      "id": "osm:node/501833976",
+      "nom": "Khao Kieow",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.8955,
+        14.3446
+      ],
+      "id": "osm:node/502700455",
+      "nom": "HuiYaiTai waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.8974,
+        14.3435
+      ],
+      "id": "osm:node/502700456",
+      "nom": "ผาชมตะวัน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.476,
+        19.3074
+      ],
+      "id": "osm:node/518653698",
+      "nom": "โป่งน้ำร้อนท่าปาย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        97.7387,
+        17.9818
+      ],
+      "id": "osm:node/619229983",
+      "limite": 1,
+      "nom": "viewpoint Mae Sam Laep",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.8391,
+        16.4196
+      ],
+      "id": "osm:node/685073570",
+      "nom": "โฮงมูนมังเมืองขอนแกน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2434,
+        17.4082
+      ],
+      "id": "Q584125",
+      "nom": "แหล่งโบราณคดีบ้านเชียง",
+      "thumb": "img/q584125-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5247,
+        7.1506
+      ],
+      "id": "osm:node/713937284",
+      "limite": 2,
+      "nom": "จุดชมวิว เกาะยอ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5146,
+        16.5012
+      ],
+      "id": "osm:node/739818593",
+      "nom": "วัดพระสี่อิริยาบถ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5098,
+        16.5029
+      ],
+      "id": "osm:node/739820312",
+      "nom": "วัดช้างรอบ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7939,
+        17.4043
+      ],
+      "id": "osm:node/757352767",
+      "nom": "อนุสาวรีย์กรมหลวงประจักษ์ศิลปาคม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.782,
+        17.4123
+      ],
+      "id": "osm:node/757650160",
+      "nom": "พิพิธภัณฑ์เมืองอุดรธานี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.497,
+        7.0093
+      ],
+      "id": "osm:node/767329184",
+      "nom": "ลานพระบิดา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0816,
+        20.3515
+      ],
+      "id": "Q14650453",
+      "limite": 1,
+      "nom": "House of Opium",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.6303,
+        16.8611
+      ],
+      "id": "osm:node/795663736",
+      "nom": "น้ำตกแม่กาษา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.689,
+        16.4096
+      ],
+      "id": "Q34676208",
+      "nom": "น้ำตกนางครวญ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8573,
+        15.9609
+      ],
+      "id": "osm:node/795805537",
+      "nom": "Doi Hua Mot lookout",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3798,
+        7.8939
+      ],
+      "id": "osm:node/800471999",
+      "nom": "อนุสาวรีย์พระยารัษฎาณุประดิษฐ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        97.9897,
+        19.1717
+      ],
+      "id": "osm:node/806236706",
+      "nom": "Pha Bong Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4276,
+        19.3757
+      ],
+      "id": "osm:node/820323678",
+      "nom": "อนุสาวรีย์สมเด็จพระนเรศวรมหาราช",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.2992,
+        18.8177
+      ],
+      "id": "osm:node/842907350",
+      "nom": "น้ำตกตาดเหมย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4541,
+        19.8501
+      ],
+      "id": "osm:node/866488188",
+      "limite": 1,
+      "nom": "ภูชี้ฟ้า",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.1775,
+        18.8392
+      ],
+      "id": "osm:node/870148099",
+      "nom": "Phaphung",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.1164,
+        18.7226
+      ],
+      "id": "osm:node/884205644",
+      "nom": "บ้านจ๊างนัก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5638,
+        13.8477
+      ],
+      "id": "osm:node/891253823",
+      "nom": "สำนักพิพิธภัณฑ์และวัฒนธรรมการเกษตร",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5677,
+        13.855
+      ],
+      "id": "osm:node/891272542",
+      "nom": "พิพิธภัณฑ์สัตว์น้ำบางเขน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5342,
+        14.0197
+      ],
+      "id": "osm:node/891273702",
+      "nom": "ศาลากลางจังหวัดปทุมธานี(หลังเก่า)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5484,
+        13.8563
+      ],
+      "id": "osm:node/893975263",
+      "nom": "โรงเรียนชาลีสมุทร",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5707,
+        14.3513
+      ],
+      "id": "osm:node/894060393",
+      "nom": "วัดขุนเมืองใจ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.3659,
+        20.3497
+      ],
+      "id": "osm:node/903660664",
+      "limite": 0,
+      "nom": "จุดชมวิวห้วยทรายมาน ที่ 1",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9224,
+        18.753
+      ],
+      "id": "osm:node/935358254",
+      "nom": "หอคำหลวง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.5065,
+        15.1307
+      ],
+      "id": "osm:node/938711547",
+      "nom": "จุดชมวิวสะพานรันตี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9524,
+        14.356
+      ],
+      "id": "osm:node/947378519",
+      "nom": "ช่องเขาขาด",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4462,
+        15.1426
+      ],
+      "id": "osm:node/960961428",
+      "nom": "จุดชมทิวทัศน์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3865,
+        15.3015
+      ],
+      "id": "Q1256860",
+      "limite": 1,
+      "nom": "ด่านเจดีย์สามองค์",
+      "thumb": "img/q1256860-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1909,
+        14.7247
+      ],
+      "id": "osm:node/966242380",
+      "nom": "น้ำตกเจ็ดสาวน้อย ชั้นที่ 1",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.7703,
+        14.7453
+      ],
+      "id": "osm:node/968280866",
+      "nom": "ปราสาทตะเปรียงเตีย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9656,
+        10.1572
+      ],
+      "id": "osm:node/977276779",
+      "nom": "Hole In The Mountain Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4751,
+        10.8913
+      ],
+      "id": "osm:node/977357594",
+      "limite": 1,
+      "nom": "Thung Maha Bay Viewpoint 2",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.2514,
+        10.4384
+      ],
+      "id": "osm:node/978147592",
+      "limite": 0,
+      "nom": "Khao Matsee Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9048,
+        12.8679
+      ],
+      "id": "Q16306287",
+      "limite": 1,
+      "nom": "ตลาดน้ำ 4 ภาค พัทยา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5838,
+        13.5378
+      ],
+      "id": "osm:node/1034877297",
+      "limite": 1,
+      "nom": "ป้อมพระจุลจอมเกล้า",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.143,
+        14.3663
+      ],
+      "id": "osm:node/1036607935",
+      "nom": "ชั้นที่๔ \"อกผีเสื้อ\"",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.1424,
+        14.3619
+      ],
+      "id": "osm:node/1036607978",
+      "nom": "ชั้นที่๕ \"เบื่อไม่ลจ\"",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3653,
+        8.0283
+      ],
+      "id": "osm:node/1036882374",
+      "nom": "น้ำตกโตนไทร",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5055,
+        14.0413
+      ],
+      "id": "osm:node/1038806397",
+      "nom": "อนุสาวรีย์ไทยานุสรณ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.6345,
+        12.6751
+      ],
+      "id": "Q13023633",
+      "limite": 1,
+      "nom": "อนุสาวรีย์สุนทรภู่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.2061,
+        13.9941
+      ],
+      "id": "Q34676276",
+      "nom": "น้ำตกปางสีดา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.5543,
+        17.8195
+      ],
+      "id": "osm:node/1111283781",
+      "limite": 1,
+      "nom": "Hueang/Mekong Confluence viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4931,
+        13.7263
+      ],
+      "id": "Q13017453",
+      "nom": "พระบรมราชานุสาวรีย์ สมเด็จพระเจ้าตากสินมหาราช",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5889,
+        7.2024
+      ],
+      "id": "Q13018170",
+      "limite": 3,
+      "nom": "พิพิธภัณฑสถานแห่งชาติ สงขลา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5244,
+        7.033
+      ],
+      "id": "osm:node/1116453651",
+      "nom": "น้ำตกโตนหญ้าปล้อง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.061,
+        13.8184
+      ],
+      "id": "osm:node/1121030565",
+      "nom": "พิพิธภัณฑสถานแห่งชาติพระปฐมเจดีย์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0613,
+        13.8232
+      ],
+      "id": "osm:node/1121782389",
+      "nom": "อนุสาวรีย์พญากง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.046,
+        13.819
+      ],
+      "id": "osm:node/1123345225",
+      "nom": "อนุสาวรีย์ย่าเหล",
       "tier": "C"
     },
     {
@@ -83,13 +1141,168 @@
       "tier": "C"
     },
     {
+      "cat": "musee",
+      "coord": [
+        98.2534,
+        8.6676
+      ],
+      "id": "osm:node/1141879177",
+      "limite": 2,
+      "nom": "Tsunami Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8838,
+        10.5005
+      ],
+      "id": "osm:node/1163005201",
+      "nom": "น้ำตกชุมแสง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.6702,
+        10.0648
+      ],
+      "id": "osm:node/1163006356",
+      "limite": 2,
+      "nom": "น้ำตกปุญญบาล",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.1699,
+        6.7092
+      ],
+      "id": "osm:node/1180214643",
+      "nom": "Ya Roi Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.6401,
+        6.2715
+      ],
+      "id": "osm:node/1188082768",
+      "nom": "Si Po waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        101.2356,
+        5.8562
+      ],
+      "id": "osm:node/1192029661",
+      "nom": "Museum of CPM History",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9135,
+        12.6242
+      ],
+      "id": "Q774057",
+      "limite": 2,
+      "nom": "จักรีนฤเบศร",
+      "thumb": "img/q774057-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        101.4003,
+        6.0592
+      ],
+      "id": "osm:node/1193778532",
+      "nom": "Communist memorial",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7818,
+        19.0622
+      ],
+      "id": "osm:node/1193876837",
+      "nom": "\"Dinosaur Viewpoint\"",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.4141,
+        14.4355
+      ],
+      "id": "Q132650256",
+      "nom": "น้ำตกเหวสุวัต",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.4119,
+        14.5739
+      ],
+      "id": "osm:node/1195449739",
+      "nom": "วัดศิมาลัยทรงธรรม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4131,
+        7.5528
+      ],
+      "id": "Q34845640",
+      "nom": "น้ำ ตก อ่างทอง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.1007,
+        13.8156
+      ],
+      "id": "osm:node/1199673166",
+      "nom": "จุลประโทนเจดีย์",
+      "tier": "C"
+    },
+    {
       "cat": "patrimoine",
       "coord": [
         102.5562,
         11.6466
       ],
       "id": "Q34846575",
+      "limite": 2,
       "nom": "น้ำตกคลองเจ้า",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.4138,
+        12.6704
+      ],
+      "id": "osm:node/1201351884",
+      "nom": "เขายายดา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.5047,
+        14.9184
+      ],
+      "id": "Q34846237",
+      "nom": "น้ำตกห้วยทรายใหญ่",
       "tier": "C"
     },
     {
@@ -105,11 +1318,1391 @@
     {
       "cat": "patrimoine",
       "coord": [
+        101.5544,
+        17.8194
+      ],
+      "id": "osm:node/1208557982",
+      "limite": 1,
+      "nom": "พระใหญ่ภูคกงิ้ว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.8355,
+        16.4391
+      ],
+      "id": "osm:node/1216021974",
+      "nom": "อนุสาวรีย์ จอมพลสฤษดิ์ ธนรัชต์",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.5198,
+        18.231
+      ],
+      "id": "osm:node/1217305076",
+      "nom": "Wang Khiao Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4501,
+        18.4423
+      ],
+      "id": "osm:node/1217833324",
+      "nom": "น้ำตกห้วยโรง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.8226,
+        16.4741
+      ],
+      "id": "osm:node/1223114500",
+      "nom": "พระราชานุสาวรีย์ พระจอมเกล้าฯ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.8292,
+        16.4311
+      ],
+      "id": "osm:node/1226778776",
+      "nom": "อนุสาวรีย์ประชาธิปไตย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.6522,
+        9.6953
+      ],
+      "id": "osm:node/1252853298",
+      "nom": "น้ำตกเหวตาจันทร์ - น้ำตกเหวพลูหนัง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3968,
+        18.2713
+      ],
+      "id": "osm:node/1268221687",
+      "nom": "น้ำพร้อนเทพพนม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.5984,
+        18.542
+      ],
+      "id": "Q16902804",
+      "nom": "น้ำตกวชิรธาร",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.3542,
+        17.97
+      ],
+      "id": "osm:node/1280320495",
+      "nom": "ภูพญาพ่อ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8843,
+        18.8164
+      ],
+      "id": "osm:node/1289896144",
+      "nom": "พิพิธภัณฑ์หมู่บ้านชาวเขา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.2046,
+        7.9312
+      ],
+      "id": "osm:node/1297531633",
+      "nom": "น้ำตกร้อนคลองท่อม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.1852,
+        9.3845
+      ],
+      "id": "osm:node/1300407647",
+      "nom": "พิพิธพันธภัณฑ์ไชยา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1588,
+        13.468
+      ],
+      "id": "osm:node/1308809980",
+      "nom": "พระธาตุเมืองพระรถ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.3554,
+        17.4836
+      ],
+      "id": "osm:node/1311831567",
+      "nom": "จุดชมวิวเดโช",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.3533,
+        17.4993
+      ],
+      "id": "osm:node/1311831569",
+      "nom": "ผาซำทอง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.3482,
+        17.5087
+      ],
+      "id": "osm:node/1311831572",
+      "nom": "ผาโหล่นน้อย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8956,
+        18.8148
+      ],
+      "id": "osm:node/1319907792",
+      "nom": "วัดสันกู่(เจดีย์ร้าง)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5756,
+        13.8425
+      ],
+      "id": "osm:node/1374585057",
+      "nom": "สถานแสดงพันธุ์สัตว์น้ำจืด เกษตรกลาง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9577,
+        16.7072
+      ],
+      "id": "osm:node/1383976812",
+      "nom": "หอเกียรติยศรัฐบุรุษ พลเอกเปรม ตีณสูลานนท์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5137,
+        18.3083
+      ],
+      "id": "osm:node/1397567186",
+      "nom": "สุสานไตรลักษณ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5683,
+        6.5241
+      ],
+      "id": "osm:node/1420370098",
+      "nom": "น้ำตกโตนราชวัง",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.8007,
+        15.8552
+      ],
+      "id": "osm:node/1439861426",
+      "nom": "Ko Tha Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8573,
+        15.2302
+      ],
+      "id": "osm:node/1440408109",
+      "nom": "ทุ่งศรีเมือง",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        98.5615,
+        16.7112
+      ],
+      "id": "osm:node/1451387584",
+      "nom": "Museum of Political Prisoners at AAPP",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.508,
+        18.2941
+      ],
+      "id": "osm:node/1482298381",
+      "nom": "บ้านเสานัก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.6862,
+        19.2457
+      ],
+      "id": "osm:node/1517547080",
+      "nom": "น้ำพุร้อนโป่งเดือด",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.7531,
+        15.9265
+      ],
+      "id": "Q38225",
+      "nom": "น้ำตกทีลอซู",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7864,
+        17.4393
+      ],
+      "id": "Q38267021",
+      "nom": "วัดกุฎีราย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1922,
+        14.7276
+      ],
+      "id": "osm:node/1544106576",
+      "nom": "น้ำตกเจ็ดสาวน้อย ชั้นที่ 5",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.9072,
+        12.9553
+      ],
+      "id": "osm:node/1550011245",
+      "limite": 1,
+      "nom": "Bottle Art Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.9665,
+        16.0639
+      ],
+      "id": "Q30687477",
+      "nom": "มอหินขาว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.8786,
+        12.9288
+      ],
+      "id": "osm:node/1555845109",
+      "limite": 2,
+      "nom": "Ripley's Believe it or not",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9841,
+        9.4666
+      ],
+      "id": "osm:node/1561609726",
+      "nom": "น้ำตกหน้าเมือง ชั้น 1",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.6754,
+        8.8789
+      ],
+      "id": "osm:node/1561660901",
+      "nom": "Klong Phanom Park Viewpoint with Coffe House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.6751,
+        8.8785
+      ],
+      "id": "osm:node/1561803233",
+      "nom": "Klong Phanom Park Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0679,
+        9.6896
+      ],
+      "id": "osm:node/1561843802",
+      "limite": 0,
+      "nom": "Haad Yuan viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3022,
+        7.7973
+      ],
+      "id": "osm:node/1562239992",
+      "limite": 1,
+      "nom": "จุดชมวิวกะรน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9411,
+        13.4461
+      ],
+      "id": "Q13020714",
+      "nom": "วัดบางกุ้ง",
+      "thumb": "img/q13020714-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9452,
+        13.4606
+      ],
+      "id": "osm:node/1572174522",
+      "nom": "พิพิธภัณฑ์ตั้งเซียมฮะ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2845,
+        8.6531
+      ],
+      "id": "osm:node/1575877877",
+      "nom": "น้ำตกโตนช่องฟ้า 5",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2842,
+        8.6552
+      ],
+      "id": "osm:node/1575877909",
+      "nom": "น้ำตกโตนช่องฟ้า",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3068,
+        8.7414
+      ],
+      "id": "osm:node/1575878242",
+      "nom": "น้ำ ตก ไตน ถ้ำ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4462,
+        8.4516
+      ],
+      "id": "osm:node/1578549625",
+      "nom": "น้ำตกรามัญ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.5398,
+        8.5119
+      ],
+      "id": "osm:node/1578550064",
+      "nom": "น้ำตกนางมโนราห์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.5664,
+        8.5202
+      ],
+      "id": "osm:node/1578550081",
+      "nom": "Praya-Nakarach",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.785,
+        8.3614
+      ],
+      "id": "osm:node/1586071721",
+      "nom": "ถ้ำ แก้ว สุรกานต์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9696,
+        8.4004
+      ],
+      "id": "Q1968675",
+      "nom": "พิพิธภัณฑสถานแห่งชาติ นครศรีธรรมราช",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9688,
+        8.4144
+      ],
+      "id": "osm:node/1586071740",
+      "nom": "พิพิธภัณฑ์หนังตะลุง สุชาติ ทรัพย์สิน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9643,
+        8.4243
+      ],
+      "id": "osm:node/1586071772",
+      "nom": "หอพระนารายณ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7821,
+        8.5254
+      ],
+      "id": "Q16307063",
+      "nom": "น้ำตกพรหมโลก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7786,
+        8.5591
+      ],
+      "id": "Q16307114",
+      "nom": "น้ำตกอ้ายเขียว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9386,
+        18.8125
+      ],
+      "id": "osm:node/1595547756",
+      "nom": "ผาเงิบ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9435,
+        18.8114
+      ],
+      "id": "osm:node/1595547758",
+      "nom": "น้ำตกห้วยแก้ว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.6212,
+        13.9521
+      ],
+      "id": "osm:node/1597528308",
+      "nom": "อนุสรณ์สถานแห่งชาติ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9359,
+        12.7644
+      ],
+      "id": "osm:node/1603596577",
+      "nom": "Palm View Point",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0795,
+        19.068
+      ],
+      "id": "osm:node/1612877643",
+      "nom": "น้ำตกบัวตอง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.238,
+        18.7861
+      ],
+      "id": "osm:node/1614111156",
+      "nom": "ถ้ำเมืองออน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9868,
+        18.7876
+      ],
+      "id": "Q20446820",
+      "nom": "หอธรรม และพิพิธภัณฑ์วัดเจดีย์หลวง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5546,
+        18.7063
+      ],
+      "id": "osm:node/1629253491",
+      "nom": "อนุสาวรีย์เจ้าพ่อพญาคำลือ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5758,
+        19.8234
+      ],
+      "id": "osm:node/1636589942",
+      "nom": "Doi Chang Viewpoint/Camping",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8607,
+        15.8183
+      ],
+      "id": "osm:node/1636632275",
+      "nom": "น้ำตกปะหละทะ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8967,
+        18.9066
+      ],
+      "id": "osm:node/1638690882",
+      "nom": "น้ำตกแม่สา",
+      "tier": "C"
+    },
+    {
+      "cat": "marche",
+      "coord": [
+        100.5761,
+        13.6803
+      ],
+      "id": "Q18398194",
+      "nom": "Bang Nam Phueng Floating Market",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9533,
+        17.7054
+      ],
+      "id": "osm:node/1641043450",
+      "limite": 1,
+      "nom": "น้ำตกภูสอยดาว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.7984,
+        14.9445
+      ],
+      "id": "osm:node/1641043469",
+      "nom": "ปราสาทศีขรภูมิ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4984,
+        8.8836
+      ],
+      "id": "Q13016180",
+      "nom": "น้ำตกแม่ยาย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.7529,
+        16.5023
+      ],
+      "id": "osm:node/1642379813",
+      "nom": "น้ำตกพาเจริญ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        97.9974,
+        19.1928
+      ],
+      "id": "osm:node/1651358688",
+      "nom": "น้ำตกผาบ่อง - มีน้ำตอนฤดูฝนเท่านั้น",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4161,
+        20.266
+      ],
+      "id": "osm:node/1662548201",
+      "limite": 0,
+      "nom": "Kaysone Monument",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.2314,
+        6.9965
+      ],
+      "id": "osm:node/1668829996",
+      "nom": "น้ำตกโตนปลิว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.2319,
+        6.9466
+      ],
+      "id": "Q34677014",
+      "nom": "น้ำตกโตนงาช้าง",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.0141,
+        9.5217
+      ],
+      "id": "osm:node/1673702700",
+      "nom": "Khun Si Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0062,
+        9.502
+      ],
+      "id": "osm:node/1673702846",
+      "nom": "Pra Putta Teepangkorn",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.0676,
+        12.5849
+      ],
+      "id": "osm:node/1674579689",
+      "nom": "ค่ายเนินวง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.0403,
+        12.6092
+      ],
+      "id": "osm:node/1674589528",
+      "nom": "วัดเขาพลอยแหวน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.1059,
+        12.6052
+      ],
+      "id": "osm:node/1674619997",
+      "nom": "อนุเสาวรีย์สมเด็จพระเจ้าตากสิน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9252,
+        9.571
+      ],
+      "id": "osm:node/1674918451",
+      "limite": 2,
+      "nom": "จุดชมวิวเขาแหลมใหม่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5371,
+        13.9093
+      ],
+      "id": "osm:node/1687584773",
+      "nom": "พระบรมราชานุสาวรีย์รัชกาลที่ 7",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5317,
+        13.7465
+      ],
+      "id": "osm:node/1696984912",
+      "nom": "มาดามทุสโซ กรุงเทพฯ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5367,
+        13.7332
+      ],
+      "id": "osm:node/1697593671",
+      "nom": "พระบรมราชานุสาวรีย์พระบาทสมเด็จพระเจ้าอยู่หัวอานันทมหิดล",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9085,
+        15.8798
+      ],
+      "id": "osm:node/1700620255",
+      "nom": "ปราสาทเปือยน้อย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         104.0578,
         14.3427
       ],
       "id": "osm:node/1717690726",
+      "limite": 2,
       "nom": "Pol Pot Cremation Site",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5777,
+        14.3406
+      ],
+      "id": "osm:node/1726998192",
+      "nom": "ตึกวิลันดา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.2031,
+        12.8512
+      ],
+      "id": "osm:node/1731883529",
+      "nom": "น้ำตกเขาบรรจบ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9967,
+        18.7509
+      ],
+      "id": "osm:node/1735417852",
+      "nom": "วัดธาตุขาว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4177,
+        15.8045
+      ],
+      "id": "osm:node/1770382039",
+      "nom": "พิพิธภัณฑ์สถาน อำเภอแวงน้อย",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.726,
+        13.1913
+      ],
+      "id": "osm:node/1780667935",
+      "nom": "Ang Rue Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        102.0307,
+        12.7658
+      ],
+      "id": "osm:node/1783525059",
+      "nom": "Wat Khao Sukim",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.9684,
+        9.5202
+      ],
+      "id": "osm:node/1796188969",
+      "nom": "Secret waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9671,
+        9.5212
+      ],
+      "id": "Q34846030",
+      "nom": "น้ำตกหินลาด",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5628,
+        13.6999
+      ],
+      "id": "osm:node/1799203298",
+      "nom": "พิพิธภัณฑ์ปลากัดสยาม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.6538,
+        13.5127
+      ],
+      "id": "osm:node/1812250163",
+      "limite": 1,
+      "nom": "บางปู",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8046,
+        9.3118
+      ],
+      "id": "osm:node/1821024062",
+      "limite": 2,
+      "nom": "แหลมประทับ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0156,
+        9.7347
+      ],
+      "id": "osm:node/1822525760",
+      "limite": 1,
+      "nom": "น้ำตกแพงใหญ่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0103,
+        9.7768
+      ],
+      "id": "osm:node/1822622272",
+      "limite": 2,
+      "nom": "น้ำตกพาราไดซ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.3262,
+        9.183
+      ],
+      "id": "osm:node/1829096376",
+      "nom": "สะพานคลองฉนาก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1046,
+        14.9867
+      ],
+      "id": "Q13017441",
+      "nom": "พระบรมราชานุสาวรีย์พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0689,
+        9.7494
+      ],
+      "id": "osm:node/1833457650",
+      "limite": 0,
+      "nom": "น้ำตกแดง",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.0663,
+        9.7481
+      ],
+      "id": "Q34758396",
+      "limite": 1,
+      "nom": "Saampan Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.988,
+        12.9194
+      ],
+      "id": "osm:node/1851002013",
+      "nom": "1915 Kerr Stuart Locomotive",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9877,
+        12.9188
+      ],
+      "id": "osm:node/1851002274",
+      "nom": "Airplane",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.6952,
+        16.57
+      ],
+      "id": "osm:node/1854059804",
+      "nom": "น้ำตกธารารักษ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0574,
+        9.7473
+      ],
+      "id": "osm:node/1855200380",
+      "limite": 2,
+      "nom": "พระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยู่หัว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.834,
+        16.5748
+      ],
+      "id": "osm:node/1855306174",
+      "nom": "น้ำตกป่าหวาย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9582,
+        13.4281
+      ],
+      "id": "osm:node/1856849894",
+      "nom": "Ancient tamarind tree",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5135,
+        13.7629
+      ],
+      "id": "osm:node/1873065953",
+      "nom": "พระเจ้าบรมวงศ์เธอ กรมหลวงชุมพรเขตอุดมศักดิ์",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.9894,
+        9.4707
+      ],
+      "id": "osm:node/1876291633",
+      "nom": "Namuang 3 Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.99,
+        9.4721
+      ],
+      "id": "osm:node/1876291639",
+      "nom": "น้ำตกหน้าเมือง ชั้น 2",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.2611,
+        14.078
+      ],
+      "id": "osm:node/1880989238",
+      "nom": "ปางสีดา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4933,
+        13.7582
+      ],
+      "id": "Q13023636",
+      "nom": "อนุสาวรีย์ทหารอาสา สงครามโลกครั้งที่ 1",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4909,
+        18.2889
+      ],
+      "id": "osm:node/1921487077",
+      "nom": "หอนาฬิกา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9545,
+        12.9505
+      ],
+      "id": "osm:node/1921626640",
+      "nom": "Pattaya Milestone",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.0408,
+        15.9841
+      ],
+      "id": "osm:node/1932511257",
+      "nom": "น้ำตกตาดโตน ชัยภูมิ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.7617,
+        17.0473
+      ],
+      "id": "osm:node/1943068816",
+      "nom": "น้ำตกสวนห้อม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.7482,
+        17.0657
+      ],
+      "id": "osm:node/1953030549",
+      "nom": "น้ำตกเพียงดิน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3837,
+        7.8347
+      ],
+      "id": "osm:node/1957082023",
+      "limite": 1,
+      "nom": "จุดชมวิวเขาขาด",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9483,
+        18.8236
+      ],
+      "id": "osm:node/1974692901",
+      "nom": "ประกาส",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.2547,
+        14.3115
+      ],
+      "id": "osm:node/1978947684",
+      "nom": "น้ำตกสาริกา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3539,
+        17.7314
+      ],
+      "id": "Q12065790",
+      "nom": "อุทยานประวัติศาตร์ภูพระบาท",
+      "thumb": "img/q12065790-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.8496,
+        13.8327
+      ],
+      "id": "Q4855206",
+      "nom": "บางกอกฟุตซอลอารีนา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.3986,
+        17.9355
+      ],
+      "id": "osm:node/2025979203",
+      "nom": "Nothing To See Over Trees",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.0447,
+        13.2426
+      ],
+      "id": "osm:node/2036129600",
+      "nom": "น้ำตกชันตาเถร",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.6085,
+        14.7986
+      ],
+      "id": "osm:node/2066042909",
+      "nom": "พิพิธภัณฑ์หอโสภณศิลป์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.6117,
+        14.8023
+      ],
+      "id": "osm:node/2066042913",
+      "nom": "ปรางค์แขก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.0939,
+        14.9387
+      ],
+      "id": "osm:node/2067868492",
+      "nom": "ขากระโดง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5728,
+        14.3569
+      ],
+      "id": "osm:node/2068589206",
+      "nom": "วัดโคกม่วง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.2394,
+        13.5243
+      ],
+      "id": "osm:node/2069590686",
+      "nom": "น้ำตกเก้าชั้น",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9558,
+        13.424
+      ],
+      "id": "osm:node/2071161275",
+      "nom": "พิพิธพัณฑ์ขนมไทย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.651,
+        20.1608
+      ],
+      "id": "osm:node/2075992352",
+      "nom": "Ban Klang",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5668,
+        14.3561
+      ],
+      "id": "Q106938054",
+      "nom": "วัดนก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5607,
+        14.3561
+      ],
+      "id": "osm:node/2077509721",
+      "nom": "พระบรมราชานุสาวรีย์สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7094,
+        15.6339
+      ],
+      "id": "osm:node/2079401369",
+      "nom": "เมืองโบราณบึงคอกช้าง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2933,
+        7.8491
+      ],
+      "id": "osm:node/2082869799",
+      "limite": 2,
+      "nom": "วงเวียนกะรน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.071,
+        7.5335
+      ],
+      "id": "Q51885698",
+      "nom": "Khao Mai Kaew Cave",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9467,
+        12.5666
+      ],
+      "id": "osm:node/2089847314",
+      "nom": "จุดชมวิว 5",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0583,
+        14.2385
+      ],
+      "id": "Q38284",
+      "nom": "ไทรโยกน้อย",
       "tier": "C"
     },
     {
@@ -125,11 +2718,760 @@
     {
       "cat": "patrimoine",
       "coord": [
+        105.5897,
+        15.516
+      ],
+      "id": "osm:node/2104194884",
+      "nom": "น้ำตกแสงจันทร์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9516,
+        18.7566
+      ],
+      "id": "osm:node/2105745295",
+      "nom": "วัดเจดีย์กุด (ร้าง)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4427,
+        13.7675
+      ],
+      "id": "osm:node/2114142447",
+      "nom": "Circle of love (photo point)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4425,
+        13.7672
+      ],
+      "id": "osm:node/2114142448",
+      "nom": "take a photo point",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4426,
+        13.7673
+      ],
+      "id": "osm:node/2114186625",
+      "nom": "the circle center",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4423,
+        13.7672
+      ],
+      "id": "osm:node/2114201572",
+      "nom": "Eiffel tower condense",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4361,
+        13.9817
+      ],
+      "id": "osm:node/2118845863",
+      "nom": "วัดทองสะอาด",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4622,
+        19.1148
+      ],
+      "id": "osm:node/2121910374",
+      "nom": "น้ำพุร้อนแม่ขะจาน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4039,
+        19.3208
+      ],
+      "id": "osm:node/2122151179",
+      "nom": "น้ำตกแพมบก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.7343,
+        16.8025
+      ],
+      "id": "osm:node/2130373781",
+      "limite": 1,
+      "nom": "แก่งกะเบา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9868,
+        17.0066
+      ],
+      "id": "osm:node/2131210799",
+      "nom": "ลานหินแตก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8599,
+        20.127
+      ],
+      "id": "osm:node/2142152302",
+      "nom": "จุดชมวิวดอยนางนอน แม่จัน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7983,
+        20.1186
+      ],
+      "id": "osm:node/2147430786",
+      "nom": "น้ำพุร้อน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8442,
+        20.1249
+      ],
+      "id": "osm:node/2148568025",
+      "nom": "จุดชมวิวป่าไม้ชุมชน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8685,
+        20.1199
+      ],
+      "id": "osm:node/2155161128",
+      "nom": "ประตูเมืองทัพยั้ง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7041,
+        11.7949
+      ],
+      "id": "osm:node/2180733232",
+      "nom": "Hanging Rocks",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         102.5432,
         11.6795
       ],
       "id": "Q34846714",
+      "limite": 1,
       "nom": "น้ำตกคลองยายกี๋",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.956,
+        19.6296
+      ],
+      "id": "osm:node/2195684341",
+      "nom": "น้ำตกศรีสังวาลย์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9444,
+        19.5957
+      ],
+      "id": "osm:node/2195684344",
+      "nom": "บ่อน้ำร้อนโป่งอาง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.3665,
+        18.8544
+      ],
+      "id": "osm:node/2226179757",
+      "nom": "กิ่วฝิ่น",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7001,
+        19.9995
+      ],
+      "id": "osm:node/2227426160",
+      "nom": "Doi Bo Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.713,
+        18.8607
+      ],
+      "id": "osm:node/2229123273",
+      "nom": "ถ้ำหลวงแม่สาบ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.1841,
+        12.5297
+      ],
+      "id": "Q34676373",
+      "nom": "น้ำตกพลิ้ว​",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.5925,
+        18.4406
+      ],
+      "id": "osm:node/2262154851",
+      "nom": "น้ำตกแม่ยะ",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.5139,
+        18.5468
+      ],
+      "id": "osm:node/2262155283",
+      "nom": "Siribhume Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.0719,
+        18.1802
+      ],
+      "id": "osm:node/2262613052",
+      "nom": "น้ำตกแม่สวรรค์น้อย",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.2384,
+        12.9717
+      ],
+      "id": "osm:node/2265977385",
+      "nom": "Hin Dat Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4385,
+        19.7908
+      ],
+      "id": "osm:node/2267970690",
+      "limite": 2,
+      "nom": "Phu Pha Sawan Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8172,
+        16.0059
+      ],
+      "id": "osm:node/2279734999",
+      "nom": "น้ำตกทีลอจ่อ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.6823,
+        17.8695
+      ],
+      "id": "osm:node/2283900437",
+      "limite": 2,
+      "nom": "ภูทอก (เชียงคาน)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.1522,
+        19.8177
+      ],
+      "id": "osm:node/2295349732",
+      "nom": "คุ้มพญาเม็งราย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.7371,
+        18.5176
+      ],
+      "id": "Q28458396",
+      "nom": "ผาช่อ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.78,
+        17.4323
+      ],
+      "id": "osm:node/2301901230",
+      "nom": "วัดเขาแก้ว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.1528,
+        19.5585
+      ],
+      "id": "osm:node/2311815071",
+      "nom": "Phang Ma Pha Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5383,
+        13.7649
+      ],
+      "id": "Q2063737",
+      "nom": "อนุสาวรีย์ชัยสมรภูมิ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0793,
+        20.2735
+      ],
+      "id": "Q13570128",
+      "nom": "พิพิธภัณฑสถานแห่งชาติ เชียงแสน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0846,
+        20.2738
+      ],
+      "id": "osm:node/2326556966",
+      "nom": "วัดพระยืน",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        100.0883,
+        20.2736
+      ],
+      "id": "osm:node/2326557478",
+      "nom": "Wat Ku Kham",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7101,
+        17.0246
+      ],
+      "id": "osm:node/2333112603",
+      "nom": "วัดมุมเมือง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4991,
+        13.7568
+      ],
+      "id": "osm:node/2337055730",
+      "nom": "อนุสรณ์สถาน 14 ตุลา 16",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9772,
+        17.7307
+      ],
+      "id": "osm:node/2349272252",
+      "nom": "น้ำตกแม่พูล",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.7349,
+        16.0774
+      ],
+      "id": "osm:node/2354788512",
+      "nom": "ปรางค์กู่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.8304,
+        16.4682
+      ],
+      "id": "osm:node/2358873457",
+      "nom": "พระบรมรูปพระบรมราชชนก-ชนนี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.498,
+        13.7406
+      ],
+      "id": "Q108821678",
+      "nom": "ปฐมบรมราชานุสรณ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.7902,
+        16.8654
+      ],
+      "id": "osm:node/2377440071",
+      "nom": "ผาหมากดูก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.8086,
+        16.871
+      ],
+      "id": "osm:node/2377478132",
+      "nom": "ภูกระดึง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.8,
+        16.893
+      ],
+      "id": "osm:node/2378454589",
+      "nom": "ผานกแอ่น",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.7746,
+        16.8982
+      ],
+      "id": "osm:node/2378495614",
+      "nom": "น้ำตกเพ็ญพบใหม่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.781,
+        16.8928
+      ],
+      "id": "osm:node/2378495620",
+      "nom": "น้ำตกวังกวาง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.7737,
+        16.8917
+      ],
+      "id": "osm:node/2378501254",
+      "nom": "น้ำตกเพ็ญพบ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.7761,
+        16.8848
+      ],
+      "id": "osm:node/2378502841",
+      "nom": "น้ำตกถ้ำใหญ่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.7794,
+        16.8642
+      ],
+      "id": "osm:node/2378519303",
+      "nom": "ผานาน้อย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.7432,
+        16.8784
+      ],
+      "id": "Q34676835",
+      "nom": "น้ำตกถ้ำสอเหนือ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.7482,
+        16.8575
+      ],
+      "id": "osm:node/2378530519",
+      "nom": "ผาแดง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.7267,
+        16.8598
+      ],
+      "id": "osm:node/2378530521",
+      "nom": "ผาหล่มสัก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.7657,
+        16.8604
+      ],
+      "id": "osm:node/2378530523",
+      "nom": "ผาเหยียบเมฆ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7967,
+        11.8112
+      ],
+      "id": "osm:node/2401119016",
+      "limite": 2,
+      "nom": "ศาลหลักเมืองประจวบคีรีขันธ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6698,
+        20.0373
+      ],
+      "id": "osm:node/2401369026",
+      "nom": "Princess Gardens",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.0954,
+        14.6445
+      ],
+      "id": "osm:node/2412639952",
+      "nom": "ผาเสด็จ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.8236,
+        6.4282
+      ],
+      "id": "osm:node/2412879994",
+      "nom": "พิพิธภัณฑ์จังหวัดนราธิวาส",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9568,
+        12.5679
+      ],
+      "id": "osm:node/2415640457",
+      "nom": "โผน กิ่งเพชร",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.987,
+        18.8004
+      ],
+      "id": "osm:node/2420202264",
+      "nom": "วัดปันสาท",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3639,
+        7.981
+      ],
+      "id": "osm:node/2420388160",
+      "nom": "อนุสาวรีย์ท้าวเทพกระษัตรีและท้าวศรีสุนทร",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5337,
+        13.5161
+      ],
+      "id": "osm:node/2428409892",
+      "limite": 0,
+      "nom": "พิพิธภัณท์ท้องถิ่นบ้านขุนสมุทรจีน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.7315,
+        16.0769
+      ],
+      "id": "osm:node/2432909891",
+      "nom": "Ku Noi Ban Yang Ku",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3904,
+        8.0382
+      ],
+      "id": "osm:node/2434607516",
+      "nom": "น้ำตกบางแป",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9845,
+        9.5827
+      ],
+      "id": "osm:node/2438944868",
+      "limite": 0,
+      "nom": "King Rama V Monument",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9857,
+        16.6151
+      ],
+      "id": "osm:node/2439189994",
+      "nom": "อนุสาวรีย์ผู้เสียสละ เขาค้อ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9398,
+        16.6301
+      ],
+      "id": "Q38205",
+      "nom": "น้ำตกศรีดิษฐ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4855,
+        13.7587
+      ],
+      "id": "Q7530338",
+      "nom": "พิพิธภัณฑ์การแพทย์ศิริราช",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0114,
+        12.1976
+      ],
+      "id": "Q19730761",
+      "limite": 2,
+      "nom": "ถ้ำพระยานคร",
+      "thumb": "img/q19730761-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4591,
+        12.5368
+      ],
+      "id": "osm:node/2452260190",
+      "nom": "น้ำตกป่าละอู",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.6033,
+        15.0799
+      ],
+      "id": "osm:node/2457526307",
+      "nom": "Dharmasala Ku Sila",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7972,
+        14.8125
+      ],
+      "id": "osm:node/2457529868",
+      "nom": "Dharmasala Nong Ta Pleng",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.8362,
+        14.7183
+      ],
+      "id": "osm:node/2457529950",
+      "nom": "Dharmasala Nong Plong",
       "tier": "C"
     },
     {
@@ -165,6 +3507,500 @@
     {
       "cat": "patrimoine",
       "coord": [
+        102.7133,
+        14.9802
+      ],
+      "id": "osm:node/2457533363",
+      "nom": "Dharmasala Huai Khaen",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4422,
+        18.919
+      ],
+      "id": "osm:node/2463894313",
+      "nom": "Sala & Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.6677,
+        18.4975
+      ],
+      "id": "osm:node/2472084332",
+      "nom": "น้ำตกแม่กลาง",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.6764,
+        18.7753
+      ],
+      "id": "osm:node/2484540504",
+      "nom": "Waterfall (top)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2836,
+        16.1985
+      ],
+      "id": "osm:node/2487510837",
+      "nom": "สถาบันวิจัยศิลปะและวัฒนธรรมอีสาน มหาวิทยาลัยมหาสารคาม",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        99.349,
+        18.8657
+      ],
+      "id": "osm:node/2488959422",
+      "nom": "Maekampong Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9283,
+        13.1028
+      ],
+      "id": "osm:node/2510353917",
+      "nom": "Golden Buddha",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1906,
+        14.7252
+      ],
+      "id": "osm:node/2511826214",
+      "nom": "น้ำตกเจ็ดสาวน้อย ชั้นที่ 2",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1907,
+        14.7258
+      ],
+      "id": "osm:node/2511826226",
+      "nom": "น้ำตกเจ็ดสาวน้อย ชั้นที่ 3",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1912,
+        14.7264
+      ],
+      "id": "osm:node/2511826235",
+      "nom": "น้ำตกเจ็ดสาวน้อย ชั้นที่ 4",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1925,
+        14.728
+      ],
+      "id": "osm:node/2511826244",
+      "nom": "น้ำตกเจ็ดสาวน้อย ชั้นที่ 6",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1926,
+        14.7284
+      ],
+      "id": "osm:node/2511826252",
+      "nom": "น้ำตกเจ็ดสาวน้อย ชั้นที่ 7",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1862,
+        14.7211
+      ],
+      "id": "osm:node/2511826480",
+      "nom": "น้ำตกริมธาร",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3063,
+        7.7697
+      ],
+      "id": "osm:node/2513821648",
+      "limite": 1,
+      "nom": "Windmill Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.982,
+        9.7916
+      ],
+      "id": "osm:node/2515567261",
+      "limite": 0,
+      "nom": "น้ำตกวังไทร",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5203,
+        16.3192
+      ],
+      "id": "osm:node/2521475748",
+      "nom": "พระธาตุยาคู",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.7817,
+        18.8726
+      ],
+      "id": "osm:node/2521797663",
+      "nom": "Viewpoint of Samoeng forest",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3188,
+        19.4459
+      ],
+      "id": "osm:node/2531880018",
+      "nom": "Doi Kiew Lom Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0666,
+        7.5617
+      ],
+      "id": "osm:node/2534273752",
+      "limite": 2,
+      "nom": "Viewpoint Hill",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6625,
+        19.3167
+      ],
+      "id": "osm:node/2534928989",
+      "nom": "น้ำตกวังแก้ว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.0532,
+        16.9364
+      ],
+      "id": "osm:node/2541624852",
+      "nom": "น้ำตกหมันแดง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9918,
+        16.9931
+      ],
+      "id": "osm:node/2541783380",
+      "nom": "ผาหว้าค้ำ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.751,
+        16.8445
+      ],
+      "id": "osm:node/2541915870",
+      "nom": "น้ำตกปอย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7033,
+        17.0214
+      ],
+      "id": "osm:node/2552696897",
+      "nom": "ศาลตาผาแดง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8533,
+        18.9596
+      ],
+      "id": "osm:node/2560801452",
+      "nom": "น้ำตกตาดหมอก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0518,
+        19.8635
+      ],
+      "id": "osm:node/2570894392",
+      "nom": "จุดชมวิวม่อนสน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6096,
+        11.6286
+      ],
+      "id": "osm:node/2580280571",
+      "nom": "น้ำตกห้วยยาง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4188,
+        11.4532
+      ],
+      "id": "osm:node/2582102560",
+      "nom": "น้ำตกขาอ่อน",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.4187,
+        11.4531
+      ],
+      "id": "osm:node/2582102682",
+      "nom": "Khao On waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7803,
+        20.0877
+      ],
+      "id": "osm:node/2584822791",
+      "nom": "น้ำตกแม่ก้างปลา",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.5621,
+        11.602
+      ],
+      "id": "osm:node/2587845002",
+      "nom": "Khao Lan Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5622,
+        11.6034
+      ],
+      "id": "osm:node/2587864030",
+      "nom": "น้ำตกเขาล้าน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.835,
+        16.8716
+      ],
+      "id": "Q37818",
+      "nom": "น้ำตกแก่งโสภา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.0991,
+        14.8444
+      ],
+      "id": "osm:node/2591756600",
+      "nom": "พระพุทธรัตนมณีมหาบพิตรชลสิทธิ์มงคลชัย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7183,
+        17.0182
+      ],
+      "id": "osm:node/2592369613",
+      "nom": "วัดต้นมะขาม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5613,
+        14.3477
+      ],
+      "id": "Q51710970",
+      "nom": "วัดบรมพุทธาราม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.2902,
+        16.8245
+      ],
+      "id": "osm:node/2596976539",
+      "nom": "Black Buddha",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.706,
+        17.0071
+      ],
+      "id": "osm:node/2607935936",
+      "nom": "วัดก้อนแลง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9178,
+        18.8182
+      ],
+      "id": "osm:node/2609444756",
+      "nom": "น้ำตกไทรย้อย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0059,
+        9.7677
+      ],
+      "id": "osm:node/2609686255",
+      "limite": 2,
+      "nom": "พระโคตมพุทธเจ้า",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.6658,
+        16.9152
+      ],
+      "id": "osm:node/2610433128",
+      "nom": "Lum Gure Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6097,
+        11.6206
+      ],
+      "id": "osm:node/2612468871",
+      "nom": "น้ำ ตกห้วยยาง",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.2127,
+        10.7439
+      ],
+      "id": "osm:node/2617071422",
+      "nom": "Kra Poak national park. Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6668,
+        13.5924
+      ],
+      "id": "Q1432685",
+      "nom": "ถ้ำเขาบิน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8234,
+        19.9143
+      ],
+      "id": "osm:node/2622028405",
+      "nom": "ประตูขะด๊ำ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8346,
+        19.9125
+      ],
+      "id": "osm:node/2622028406",
+      "nom": "ประตูท่าทราย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8267,
+        19.9069
+      ],
+      "id": "osm:node/2622028407",
+      "nom": "ประตูป่าแดง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8401,
+        19.9104
+      ],
+      "id": "osm:node/2622028552",
+      "nom": "พระราชานุสาวรีย์พญามังราย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.9664,
+        13.4696
+      ],
+      "id": "osm:node/2629965206",
+      "nom": "น้ำตกเขาตะกรุบ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         102.4337,
         13.6824
       ],
@@ -185,6 +4021,232 @@
     {
       "cat": "nature",
       "coord": [
+        99.4783,
+        11.491
+      ],
+      "id": "osm:node/2633486846",
+      "nom": "Khirilom Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.2865,
+        10.6332
+      ],
+      "id": "osm:node/2636481293",
+      "nom": "จุดชมวิวเขาดินสอ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.002,
+        18.7892
+      ],
+      "id": "osm:node/2638516614",
+      "nom": "พิพิธภัณฑ์ตราไปรษณียากร เชียงใหม่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5647,
+        13.8271
+      ],
+      "id": "osm:node/2640789618",
+      "nom": "พิพิธภัณฑ์ธนาคารไทย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0073,
+        18.7788
+      ],
+      "id": "osm:node/2648427918",
+      "nom": "อนุสาวรีย์พระเจ้ากาวิละ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.7352,
+        8.1361
+      ],
+      "id": "osm:node/2648988387",
+      "limite": 2,
+      "nom": "Laem ChamukKhwai แหลมจมูกควาย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.7644,
+        8.094
+      ],
+      "id": "osm:node/2653537260",
+      "limite": 1,
+      "nom": "View Point 1",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.7652,
+        8.094
+      ],
+      "id": "osm:node/2653537261",
+      "limite": 1,
+      "nom": "View Point 2",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5565,
+        7.1585
+      ],
+      "id": "osm:node/2661220032",
+      "limite": 1,
+      "nom": "Budda",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.791,
+        11.7451
+      ],
+      "id": "osm:node/2661309253",
+      "limite": 0,
+      "nom": "Fishing Harbour",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.496,
+        15.2154
+      ],
+      "id": "osm:node/2666172209",
+      "nom": "ประตูชัย เมืองพิมาย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3955,
+        19.3689
+      ],
+      "id": "osm:node/2668138985",
+      "nom": "จุดชมวิวทะเลหมอกหยุนไหล",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.3712,
+        17.392
+      ],
+      "id": "osm:node/2674155506",
+      "nom": "น้ำตกปลาบ่า",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.3652,
+        17.2905
+      ],
+      "id": "osm:node/2674286104",
+      "nom": "Peak Mountain Top View Point",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.826,
+        18.3756
+      ],
+      "id": "osm:node/2676390502",
+      "nom": "ดอยเสมอดาว",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.8732,
+        10.4392
+      ],
+      "id": "osm:node/2678390257",
+      "nom": "Song Phraek Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.3882,
+        14.2897
+      ],
+      "id": "Q34845984",
+      "nom": "น้ำตกเหวนรก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4152,
+        20.2723
+      ],
+      "id": "osm:node/2683236091",
+      "limite": 0,
+      "nom": "Fort Carnot Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.8921,
+        18.3149
+      ],
+      "id": "osm:node/2683343843",
+      "nom": "Kang Luang Rapids Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4873,
+        18.5886
+      ],
+      "id": "osm:node/2685095263",
+      "nom": "กู่พระเจ้าอินทวิชยานนท์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.8397,
+        18.3683
+      ],
+      "id": "osm:node/2685355771",
+      "nom": "Pha Chu",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.464,
+        8.6915
+      ],
+      "id": "osm:node/2734178136",
+      "nom": "Plai Poo Hot Spring",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
         102.5812,
         11.6549
       ],
@@ -195,10 +4257,752 @@
     {
       "cat": "patrimoine",
       "coord": [
+        102.0764,
+        12.9291
+      ],
+      "id": "osm:node/2749507424",
+      "nom": "Crashed Airplane",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        101.2998,
+        12.6961
+      ],
+      "id": "osm:node/2751714706",
+      "nom": "Wat Ban Don Shadow Play Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.523,
+        8.687
+      ],
+      "id": "osm:node/2754030052",
+      "nom": "ภูตาจอ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6228,
+        7.5651
+      ],
+      "id": "osm:node/2760165016",
+      "nom": "อนุสาวรีย์พระยารัษฎานุประดิษฐมหิศรภักดี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4156,
+        19.8019
+      ],
+      "id": "osm:node/2772678121",
+      "nom": "Princess Project",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8664,
+        18.8343
+      ],
+      "id": "osm:node/2774523763",
+      "nom": "Viewpoint and Shelter",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.885,
+        12.9466
+      ],
+      "id": "osm:node/2783250295",
+      "limite": 2,
+      "nom": "Teddy Bear Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8617,
+        18.8088
+      ],
+      "id": "osm:node/2800269946",
+      "nom": "Two Stone Mounds",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.2804,
+        6.5412
+      ],
+      "id": "osm:node/2814747825",
+      "nom": "ศาลหลักเมืองยะลา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.3519,
+        18.8385
+      ],
+      "id": "osm:node/2825911022",
+      "nom": "จุดชมวิวลมแชลิวแว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.2055,
+        14.6431
+      ],
+      "id": "osm:node/2841982991",
+      "nom": "น้ำตกมวกเหล็ก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4838,
+        20.1806
+      ],
+      "id": "osm:node/2875806004",
+      "limite": 1,
+      "nom": "Mekong Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1571,
+        14.5068
+      ],
+      "id": "osm:node/2927380404",
+      "nom": "จุดชมวิวมอเครือ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1377,
+        16.6911
+      ],
+      "id": "osm:node/2928897021",
+      "nom": "Pho Phra Kan",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.7711,
+        19.1141
+      ],
+      "id": "osm:node/2933521303",
+      "nom": "น้ำตกหมอกฟ้า",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6498,
+        16.9504
+      ],
+      "id": "osm:node/2959875487",
+      "nom": "ถ้ำพระแม่ย่า",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4928,
+        17.5558
+      ],
+      "id": "osm:node/2960693555",
+      "nom": "น้ำตกตราดเดือน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5498,
+        13.753
+      ],
+      "id": "Q7709126",
+      "nom": "พิพิธภัณฑ์แรงงานไทย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.6454,
+        13.7639
+      ],
+      "id": "osm:node/2962499259",
+      "nom": "พิพิธภัณฑ์ แบทแคท มิวเซียม แอนด์ ทอยส์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.2075,
+        13.7728
+      ],
+      "id": "Q7709123",
+      "nom": "พิพิธภัณฑ์หุ่นขี้ผึ้งไทย",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        98.4724,
+        8.4288
+      ],
+      "id": "osm:node/2985577840",
+      "nom": "Wat Suwan Kuha",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.8549,
+        18.7772
+      ],
+      "id": "osm:node/3016508867",
+      "nom": "Tat Yoi Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.2363,
+        6.8778
+      ],
+      "id": "osm:node/3048977993",
+      "limite": 2,
+      "nom": "รูปปั้นพระบิดา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5136,
+        17.244
+      ],
+      "id": "osm:node/3052649066",
+      "nom": "พิพิธภัณฑ์หอยหิน 150 ล้านปี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.0765,
+        12.5314
+      ],
+      "id": "osm:node/3077769555",
+      "nom": "อู่ต่อเรือสมเด็จพระเจ้าตากสินมหาราช",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4571,
+        18.5237
+      ],
+      "id": "Q34846221",
+      "nom": "น้ำตกห้วยทรายเหลือง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4479,
+        18.5327
+      ],
+      "id": "osm:node/3081240275",
+      "nom": "นาขั้นบันไดป่าปงเปียง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3631,
+        18.3022
+      ],
+      "id": "osm:node/3085526467",
+      "nom": "สวนป่าแม่แจ่ม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3786,
+        18.46
+      ],
+      "id": "osm:node/3085530205",
+      "nom": "มนต์เมืองแจ่ม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5111,
+        13.7367
+      ],
+      "id": "Q7410108",
+      "nom": "พิพิธภัณฑ์ท้องถิ่นกรุงเทพมหานคร เขตสัมพันธวงศ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.6331,
+        14.9819
+      ],
+      "id": "Q34675980",
+      "nom": "น้ำตกเกริงกระเวีย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.3627,
+        13.4876
+      ],
+      "id": "osm:node/3112658916",
+      "limite": 1,
+      "nom": "จุดดูปลาโลมา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        97.9187,
+        18.1847
+      ],
+      "id": "osm:node/3114169629",
+      "nom": "Phra That Jom Mom",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9921,
+        18.1421
+      ],
+      "id": "osm:node/3117695331",
+      "nom": "น้ำตกถ้ำพระ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        97.959,
+        19.3001
+      ],
+      "id": "osm:node/3121613929",
+      "nom": "ดอยทูคู",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4241,
+        13.4954
+      ],
+      "id": "osm:node/3136526847",
+      "limite": 1,
+      "nom": "ทะเลกรุงเทพ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9846,
+        18.7785
+      ],
+      "id": "osm:node/3152261158",
+      "nom": "วัดหมื่นสาร",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5008,
+        18.293
+      ],
+      "id": "Q13022456",
+      "nom": "สะพานรัษฎาภิเศก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.2205,
+        17.6146
+      ],
+      "id": "osm:node/3152446962",
+      "nom": "วิวนัำวัง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5149,
+        18.2876
+      ],
+      "id": "osm:node/3176037861",
+      "nom": "อนุสาวรีย์พ่อเจ้าทิพย์ช้าง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4962,
+        13.6515
+      ],
+      "id": "osm:node/3176409880",
+      "nom": "ลานพระจอม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9192,
+        18.7593
+      ],
+      "id": "osm:node/3189640961",
+      "nom": "ลานชมวิววัดพระธาตดอยคำ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2547,
+        8.6656
+      ],
+      "id": "osm:node/3202869353",
+      "nom": "อนุสรณ์สถานสึนามิ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.3001,
+        19.4315
+      ],
+      "id": "osm:node/3202969498",
+      "nom": "จุดชมวิวดอยม่อนล้าน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8852,
+        8.0226
+      ],
+      "id": "Q136439312",
+      "limite": 1,
+      "nom": "สุสานหอย",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.7186,
+        20.003
+      ],
+      "id": "osm:node/3211600595",
+      "nom": "Huay Mae Sai waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4889,
+        19.4604
+      ],
+      "id": "osm:node/3216657259",
+      "nom": "Holy cave",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.3768,
+        19.6634
+      ],
+      "id": "osm:node/3217073003",
+      "nom": "น้ำตกภูซาง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4429,
+        19.2303
+      ],
+      "id": "osm:node/3222766705",
+      "nom": "Muang Ray Hot Spring",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8358,
+        18.9188
+      ],
+      "id": "osm:node/3243906761",
+      "nom": "Khun Loung",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.93,
+        16.611
+      ],
+      "id": "osm:node/3247810068",
+      "nom": "กู่ประภาชัย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9568,
+        12.7662
+      ],
+      "id": "osm:node/3250488935",
+      "nom": "Gold Mountain Buddha",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9638,
+        12.7604
+      ],
+      "id": "osm:node/3250488936",
+      "nom": "Vineyard",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9559,
+        12.7644
+      ],
+      "id": "osm:node/3250488937",
+      "nom": "พระพุทธรูปแกะสลักเขาชีจรรย์",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        100.1507,
+        18.1509
+      ],
+      "id": "osm:node/3263328061",
+      "nom": "Wat Chom Sawan",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.5855,
+        8.4858
+      ],
+      "id": "osm:node/3265512141",
+      "nom": "น้ำตกเต่าทอง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6865,
+        16.8704
+      ],
+      "id": "osm:node/3266908459",
+      "nom": "จุดพักชมวิว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5723,
+        7.7937
+      ],
+      "id": "Q16305489",
+      "nom": "ถ้ำเลเขากอบ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1396,
+        14.7491
+      ],
+      "id": "osm:node/3273277229",
+      "nom": "อุโมงต้นไม้",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.927,
+        12.6222
+      ],
+      "id": "osm:node/3279855331",
+      "limite": 1,
+      "nom": "Jet Fighter",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0206,
+        9.4559
+      ],
+      "id": "osm:node/3294556837",
+      "limite": 1,
+      "nom": "Mountain hut",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0221,
+        9.4554
+      ],
+      "id": "osm:node/3294556838",
+      "limite": 1,
+      "nom": "Overlap rock",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.281,
+        8.4645
+      ],
+      "id": "osm:node/3305148761",
+      "nom": "น้ำตกลำปี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.8489,
+        6.9621
+      ],
+      "id": "osm:node/3307520007",
+      "limite": 0,
+      "nom": "จุดชมวิวเขาล้อน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.983,
+        18.7966
+      ],
+      "id": "osm:node/3317920530",
+      "nom": "ศาลาลายและสวนหย่อม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0047,
+        18.7469
+      ],
+      "id": "osm:node/3331637645",
+      "nom": "วัดกู่อ้ายสี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.6083,
+        16.6543
+      ],
+      "id": "osm:node/3331836305",
+      "nom": "หินช้างสี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9151,
+        18.9193
+      ],
+      "id": "osm:node/3340144765",
+      "nom": "บ้านคำอูน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9203,
+        16.7935
+      ],
+      "id": "osm:node/3343042250",
+      "nom": "ต้นขระบากใหญ่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.569,
+        17.6572
+      ],
+      "id": "osm:node/3351176769",
+      "nom": "ต้นสักใหญ่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0356,
+        9.4588
+      ],
+      "id": "osm:node/3375703968",
+      "limite": 1,
+      "nom": "Lamai Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1369,
+        17.9839
+      ],
+      "id": "osm:node/3384165940",
+      "nom": "น้ำตกผาสวรรค์",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.139,
+        17.9852
+      ],
+      "id": "osm:node/3384171863",
+      "nom": "Tat Pho Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         102.7115,
         12.1023
       ],
       "id": "osm:node/3393821095",
+      "limite": 2,
       "nom": "น้ำตกสะพานหิน",
       "tier": "C"
     },
@@ -209,6 +5013,7 @@
         12.1183
       ],
       "id": "osm:node/3393821135",
+      "limite": 2,
       "nom": "Tha Sen Waterfall",
       "tier": "C"
     },
@@ -219,7 +5024,374 @@
         12.6187
       ],
       "id": "osm:node/3412331605",
+      "limite": 1,
       "nom": "น้ำตกคลองแก้ว",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.0156,
+        12.8803
+      ],
+      "id": "osm:node/3414110900",
+      "nom": "Krokmatai Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0042,
+        18.5747
+      ],
+      "id": "osm:node/3418499668",
+      "nom": "อนุสาวรีย์พระนางจามเทวี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8176,
+        17.5834
+      ],
+      "id": "osm:node/3419097415",
+      "nom": "น้ำตกก้อหลวง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.1937,
+        15.0251
+      ],
+      "id": "Q2084796",
+      "nom": "ปราสาทพนมวัน",
+      "thumb": "img/q2084796-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.343,
+        15.8015
+      ],
+      "id": "osm:node/3461293760",
+      "nom": "Prasat Ku Ban Daeng",
+      "tier": "C"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        98.2339,
+        8.5808
+      ],
+      "id": "osm:node/3465564857",
+      "limite": 1,
+      "nom": "Tsunami Memorial",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8936,
+        19.1714
+      ],
+      "id": "osm:node/3480525715",
+      "nom": "Ancient Port",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.1744,
+        19.0815
+      ],
+      "id": "osm:node/3485752756",
+      "nom": "พิพิธภัณฑ์สานฝันบรรพชน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.3567,
+        18.924
+      ],
+      "id": "osm:node/3497433898",
+      "nom": "น้ำตกดอยโตน",
+      "tier": "C"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        98.6062,
+        16.7359
+      ],
+      "id": "osm:node/3498710648",
+      "nom": "Sacrificers Memorial",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4752,
+        17.1931
+      ],
+      "id": "osm:node/3510112489",
+      "nom": "จุดชุมวิว ภูพานน้อย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.0315,
+        15.8069
+      ],
+      "id": "osm:node/3512350591",
+      "nom": "อนุสาวรีย์เจ้าพ่อพญาแล",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.7885,
+        19.2865
+      ],
+      "id": "osm:node/3527740405",
+      "nom": "Tat Man Waterfall View Point",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5006,
+        19.0485
+      ],
+      "id": "osm:node/3537765704",
+      "nom": "Communist Monument",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5762,
+        13.7266
+      ],
+      "id": "osm:node/3544881175",
+      "nom": "WTF Gallery",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5193,
+        13.7558
+      ],
+      "id": "osm:node/3548636595",
+      "nom": "หอเกียรติภูมินายกรัฐมนตรีไทย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0528,
+        19.9269
+      ],
+      "id": "osm:node/3559972393",
+      "nom": "Ban Kob Dong view point",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4909,
+        13.7527
+      ],
+      "id": "osm:node/3568027498",
+      "nom": "พิพิธภัณฑสถานแห่งชาติศิลป์พีระศรี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.5466,
+        14.5488
+      ],
+      "id": "osm:node/3637422038",
+      "nom": "Khao Lak Chang Bat Cave",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.5783,
+        15.4597
+      ],
+      "id": "osm:node/3699467709",
+      "nom": "น้ำตกสร้อยสวรรค์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.0691,
+        18.9393
+      ],
+      "id": "Q6729026",
+      "nom": "น้ำตกแม่สุรินทร์",
+      "thumb": "img/q6729026-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.6775,
+        18.7754
+      ],
+      "id": "osm:node/3713133900",
+      "nom": "Waterfall (base)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7044,
+        17.8824
+      ],
+      "id": "osm:node/3733839143",
+      "limite": 0,
+      "nom": "Tribal Park",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.0932,
+        19.4324
+      ],
+      "id": "osm:node/3733928093",
+      "nom": "ดอยผาผึ้ง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9518,
+        18.7945
+      ],
+      "id": "osm:node/3736824585",
+      "nom": "พระวิษณุกรรม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9944,
+        16.7696
+      ],
+      "id": "osm:node/3752849286",
+      "nom": "น้ำตกผาเท",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0025,
+        16.7735
+      ],
+      "id": "osm:node/3752849308",
+      "nom": "น้ำตกผาน้อย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8648,
+        20.3238
+      ],
+      "id": "osm:node/3761313770",
+      "nom": "ถ้ำเสาหินพญานาค",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8167,
+        20.3072
+      ],
+      "id": "osm:node/3761459720",
+      "nom": "จุดชมวิว กม.14",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4725,
+        20.3774
+      ],
+      "id": "osm:node/3770569562",
+      "limite": 2,
+      "nom": "น้ำตกปู่นาโก่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8108,
+        20.338
+      ],
+      "id": "osm:node/3771643920",
+      "nom": "แนวเขตชายแดน ไทย-เมียนมา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.3343,
+        19.8648
+      ],
+      "id": "osm:node/3781562152",
+      "nom": "จุดชมวิววนอุทยานพญาพิภักดิ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.472,
+        8.997
+      ],
+      "id": "osm:node/3791111181",
+      "nom": "น้ำตกตำหนัง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4918,
+        13.8416
+      ],
+      "id": "osm:node/3805457408",
+      "nom": "พิพิธภัณฑ์จังหวัดนนทบุรี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9144,
+        19.2523
+      ],
+      "id": "osm:node/3812097353",
+      "nom": "บ่อสิบสอง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4682,
+        20.3648
+      ],
+      "id": "osm:node/3836602399",
+      "limite": 1,
+      "nom": "น้ำตกหัวแม่คำ",
       "tier": "C"
     },
     {
@@ -229,7 +5401,414 @@
         12.0763
       ],
       "id": "Q34676858",
+      "limite": 1,
       "nom": "นำตกธารมะยม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.116,
+        12.6087
+      ],
+      "id": "osm:node/3877515455",
+      "nom": "Learning House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1729,
+        14.4926
+      ],
+      "id": "osm:node/3891202067",
+      "nom": "น้ำตกเจ็ดคตเหนือ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5285,
+        19.9602
+      ],
+      "id": "osm:node/3893195772",
+      "nom": "Doi Kat Phi Park",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.8703,
+        12.608
+      ],
+      "id": "osm:node/3894594791",
+      "limite": 0,
+      "nom": "จุดชมวิวหินโคร่ง",
+      "tier": "C"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        98.814,
+        18.6093
+      ],
+      "id": "osm:node/3912116561",
+      "nom": "Japanese WWII Memorial",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.6036,
+        13.6282
+      ],
+      "id": "osm:node/3925702847",
+      "nom": "Jesus Statue",
+      "tier": "C"
+    },
+    {
+      "cat": "eau",
+      "coord": [
+        99.5374,
+        19.6951
+      ],
+      "id": "osm:node/3929046245",
+      "nom": "Mae Suai Reservoir Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.2493,
+        20.1014
+      ],
+      "id": "osm:node/3929076677",
+      "limite": 1,
+      "nom": "Tad Luang Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7889,
+        19.9176
+      ],
+      "id": "Q24067592",
+      "nom": "วัดถ้ำพระ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.8264,
+        17.0877
+      ],
+      "id": "osm:node/3958004714",
+      "nom": "Pho Khun Si Inthrathid Monument",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6716,
+        17.0154
+      ],
+      "id": "osm:node/3960290793",
+      "nom": "วัดป่าแดง 1",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.1385,
+        18.1432
+      ],
+      "id": "osm:node/3961429157",
+      "nom": "ศาลหลักเมืองแพร่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0597,
+        17.8333
+      ],
+      "id": "osm:node/3962798660",
+      "nom": "จุดชมวิวเขาพรึง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.3275,
+        15.1181
+      ],
+      "id": "osm:node/3965510376",
+      "nom": "อนุสาวรีย์พระนางศรีสระเกศ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9456,
+        12.5659
+      ],
+      "id": "osm:node/3967382513",
+      "nom": "จุดชมวิว 4",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8205,
+        20.2012
+      ],
+      "id": "osm:node/3969000504",
+      "nom": "จุดชมวิวไร่ชาฉุยฟง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9447,
+        12.568
+      ],
+      "id": "osm:node/3969589851",
+      "nom": "จุดชมวิว 6",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9447,
+        12.5663
+      ],
+      "id": "osm:node/3969590458",
+      "nom": "พระบาทสมเด็จพระปกเกล้าเจ้าอยู่หัว รัชกาลที่ 7",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9077,
+        17.4842
+      ],
+      "id": "osm:node/3969756064",
+      "nom": "เบล่ากอบก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.5684,
+        17.0793
+      ],
+      "id": "osm:node/3981486857",
+      "nom": "น้ำตกชื่นชีวิน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2794,
+        7.9701
+      ],
+      "id": "osm:node/3983421103",
+      "limite": 1,
+      "nom": "Laem Singh viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.503,
+        13.7673
+      ],
+      "id": "osm:node/3995523989",
+      "nom": "พระพุทธศรีอริยเมตไตรย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4848,
+        18.1743
+      ],
+      "id": "osm:node/3997963039",
+      "nom": "ดอยคำ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.1246,
+        19.4744
+      ],
+      "id": "osm:node/4000782557",
+      "nom": "Zu Za",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4775,
+        18.5282
+      ],
+      "id": "osm:node/4007211146",
+      "nom": "Praying hands",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.7116,
+        17.0357
+      ],
+      "id": "osm:node/4008981441",
+      "nom": "จุดชมวิว ภูป่าเปาะ (จุดที่ 3)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.7114,
+        17.0342
+      ],
+      "id": "osm:node/4008981465",
+      "nom": "จุดชมวิว ภูป่าเปาะ (จุดที่ 4)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.7126,
+        17.041
+      ],
+      "id": "osm:node/4008981498",
+      "nom": "จุดชมวิว ภูป่าเปาะ (จุดที่ 1)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8108,
+        11.7867
+      ],
+      "id": "osm:node/4017379036",
+      "limite": 0,
+      "nom": "อนุสาวรีย์วีรชน กองบิน 5",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0233,
+        13.4292
+      ],
+      "id": "osm:node/4025046928",
+      "nom": "The Siamese Twins Bunker",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        97.9978,
+        19.0651
+      ],
+      "id": "osm:node/4032512268",
+      "nom": "วนอุทยานน้ำตกไม้ซางหนาม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0289,
+        9.7054
+      ],
+      "id": "osm:node/4032611425",
+      "limite": 0,
+      "nom": "ต้นยางนาใหญ่",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.8954,
+        12.9518
+      ],
+      "id": "osm:node/4037615267",
+      "limite": 1,
+      "nom": "Parody Art Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0313,
+        9.5561
+      ],
+      "id": "osm:node/4043138176",
+      "nom": "Monk Statue",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4133,
+        19.664
+      ],
+      "id": "osm:node/4059892471",
+      "nom": "Old Helipad",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7565,
+        8.4583
+      ],
+      "id": "osm:node/4075462655",
+      "nom": "น้ำตกสอยดาว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9676,
+        17.0646
+      ],
+      "id": "osm:node/4084718351",
+      "nom": "ผานาๆเมีน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0192,
+        17.1214
+      ],
+      "id": "osm:node/4084720275",
+      "nom": "Famous Curves",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8883,
+        19.1486
+      ],
+      "id": "osm:node/4095169135",
+      "nom": "บ้านร่องไฮ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5301,
+        16.8361
+      ],
+      "id": "osm:node/4099191630",
+      "nom": "น้ำตกสกุโณทยาน",
       "tier": "C"
     },
     {
@@ -245,11 +5824,777 @@
     {
       "cat": "patrimoine",
       "coord": [
+        103.874,
+        16.1451
+      ],
+      "id": "osm:node/4111173189",
+      "nom": "หอพักป้านาง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.5748,
+        19.6291
+      ],
+      "id": "osm:node/4113164151",
+      "nom": "น้ำตกแม่หาด",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.3237,
+        9.1452
+      ],
+      "id": "osm:node/4122113603",
+      "nom": "Tapee River Viewpoint ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.328,
+        9.1465
+      ],
+      "id": "osm:node/4122146989",
+      "nom": "ศาลเจ้าแม่กวนอิม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.6391,
+        12.6439
+      ],
+      "id": "osm:node/4122631988",
+      "limite": 3,
+      "nom": "ศาลเจ้ามรกตแม่พิมพ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.3585,
+        9.1739
+      ],
+      "id": "osm:node/4122938293",
+      "nom": "สะพานศรี​สุราษฎร์​",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.774,
+        9.2046
+      ],
+      "id": "osm:node/4123095092",
+      "nom": "ถ้ำเขาวังทอง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.3131,
+        16.4947
+      ],
+      "id": "osm:node/4131533857",
+      "nom": "น้ำตกตาดโตน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5184,
+        16.5081
+      ],
+      "id": "osm:node/4133342790",
+      "nom": "วัดอาวาสใหญ่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5109,
+        16.4968
+      ],
+      "id": "osm:node/4133342793",
+      "nom": "วัดตะแบก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5135,
+        16.5082
+      ],
+      "id": "osm:node/4133352490",
+      "nom": "วัดริมทาง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5164,
+        16.494
+      ],
+      "id": "osm:node/4133352493",
+      "nom": "วัดดงอ้อย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5203,
+        16.4875
+      ],
+      "id": "osm:node/4133355890",
+      "nom": "วัดพระธาตุ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3814,
+        7.8251
+      ],
+      "id": "osm:node/4135940348",
+      "limite": 0,
+      "nom": "Khao Khad sea view",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.997,
+        9.4707
+      ],
+      "id": "osm:node/4143980692",
+      "nom": "Free viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9468,
+        12.9528
+      ],
+      "id": "osm:node/4144201380",
+      "nom": "Air Plane",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3022,
+        8.1136
+      ],
+      "id": "osm:node/4144223791",
+      "limite": 1,
+      "nom": "จุดอันซีนภูเก็ต เครื่องบินแลนดิ้งติดหาดไม้ขาว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         102.562,
         11.6651
       ],
       "id": "osm:node/4145913695",
+      "limite": 2,
       "nom": "Forest road",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.282,
+        16.3993
+      ],
+      "id": "osm:node/4167490131",
+      "nom": "น้ำตกถ้ำโสดา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.3318,
+        19.4628
+      ],
+      "id": "osm:node/4173968089",
+      "nom": "แขวงทางหลวงเชียงรายที่2",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.8558,
+        7.3258
+      ],
+      "id": "osm:node/4187279580",
+      "nom": "Nan Sato Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.06,
+        18.2338
+      ],
+      "id": "osm:node/4198278893",
+      "limite": 2,
+      "nom": "ບ້ານສົມສະຫນຸກ,ເມືອງປາກກະດິງ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3135,
+        7.8742
+      ],
+      "id": "osm:node/4200384408",
+      "nom": "Radar hill",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4953,
+        13.7484
+      ],
+      "id": "Q134084086",
+      "nom": "อนุสาวรีย์สมเด็จพระนางเจ้าสุนันทากุมารีรัตน์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4053,
+        7.8298
+      ],
+      "id": "osm:node/4205168991",
+      "limite": 1,
+      "nom": "ท่าเรืออ่าวมะขาม",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        98.3361,
+        7.8464
+      ],
+      "id": "osm:node/4205169392",
+      "nom": "Wat Chalong Temple",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.0296,
+        13.2151
+      ],
+      "id": "osm:node/4226116289",
+      "nom": "สุสานสิงห์ทองแต้จิว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9985,
+        12.339
+      ],
+      "id": "osm:node/4232913590",
+      "limite": 1,
+      "nom": "จุดชมวิวเขากะโหลก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0486,
+        20.2621
+      ],
+      "id": "osm:node/4232920489",
+      "nom": "ทะเลสาปเชียงแสน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0559,
+        9.4914
+      ],
+      "id": "osm:node/4237520295",
+      "limite": 1,
+      "nom": "Koh Koon",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.6321,
+        16.8658
+      ],
+      "id": "Q37358",
+      "nom": "น้ำตกแก่งซอง",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        102.7386,
+        16.3755
+      ],
+      "id": "osm:node/4253473845",
+      "nom": "Prasat Ku Kaew",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        98.3926,
+        7.8834
+      ],
+      "id": "osm:node/4255737089",
+      "limite": 2,
+      "nom": "Phuket Trickeye Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5694,
+        13.7662
+      ],
+      "id": "osm:node/4258084889",
+      "nom": "Art in Paradise (Esplanade Mall)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9317,
+        18.9256
+      ],
+      "id": "osm:node/4264568393",
+      "nom": "Elephant Poopoopaper Park",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6324,
+        6.6443
+      ],
+      "id": "osm:node/4268028524",
+      "limite": 1,
+      "nom": "น้ำตกลูดู",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3951,
+        7.8965
+      ],
+      "id": "osm:node/4283530491",
+      "limite": 1,
+      "nom": "จุดชมวิวเขาโต๊ะแซะ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0578,
+        13.8196
+      ],
+      "id": "osm:node/4283658189",
+      "nom": "Viewpoint for stupa",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2931,
+        19.1193
+      ],
+      "id": "osm:node/4315418290",
+      "nom": "ชุมชนขายผ้าทอมือเผ่าปะกากะยอ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9435,
+        12.5638
+      ],
+      "id": "osm:node/4318214995",
+      "nom": "จุดชมวิว 2",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9454,
+        12.5624
+      ],
+      "id": "osm:node/4319159089",
+      "nom": "จุดชมวิว 3",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8643,
+        9.2379
+      ],
+      "id": "osm:node/4325061693",
+      "limite": 1,
+      "nom": "Old Pier (Dolphin View Point)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9886,
+        18.7897
+      ],
+      "id": "osm:node/4340850013",
+      "nom": "Chiang Mai House of Photography",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4315,
+        14.7595
+      ],
+      "id": "osm:node/4344474674",
+      "nom": "Abandoned lock gates",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.2315,
+        13.5852
+      ],
+      "id": "osm:node/4346158390",
+      "nom": "วัดบางปลา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.2657,
+        13.5781
+      ],
+      "id": "osm:node/4346158393",
+      "nom": "วัดทอง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5501,
+        13.8712
+      ],
+      "id": "osm:node/4347024040",
+      "nom": "อนุสาวรีย์ ดร.ไสว สุทธิพิทักษ์ และ อ.สนั่น เกตุทัต",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8286,
+        11.8341
+      ],
+      "id": "osm:node/4347038889",
+      "limite": 1,
+      "nom": "Khao Ta Mong Lai View Point",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9615,
+        9.5463
+      ],
+      "id": "osm:node/4350015490",
+      "nom": "น้ำตกซองเรือ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3696,
+        15.3091
+      ],
+      "id": "osm:node/4357820289",
+      "nom": "บ้านเกิด",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9506,
+        16.0682
+      ],
+      "id": "osm:node/4358908065",
+      "nom": "น้ำตกตาดใหญ่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0827,
+        20.3512
+      ],
+      "id": "osm:node/4359090389",
+      "limite": 1,
+      "nom": "สามเหลี่ยมทองคำ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9646,
+        18.7022
+      ],
+      "id": "osm:node/4361063272",
+      "nom": "วัดเก่าช้างน้ำ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.7857,
+        18.7896
+      ],
+      "id": "osm:node/4361394200",
+      "nom": "โฮงเจ้าฟองคำ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5128,
+        18.2804
+      ],
+      "id": "osm:node/4364737392",
+      "nom": "พิพิธภัณฑ์เซรามิค ธนบดี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.5522,
+        16.3138
+      ],
+      "id": "osm:node/4374927622",
+      "nom": "ผาระเบียงตะวัน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9742,
+        12.2763
+      ],
+      "id": "osm:node/4375463890",
+      "nom": "หนองข้าวเหนียว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4602,
+        17.2302
+      ],
+      "id": "osm:node/4394495092",
+      "nom": "น้ำตกเฒ่าโต้",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3892,
+        7.8848
+      ],
+      "id": "Q17063772",
+      "limite": 2,
+      "nom": "เมืองเก่าภูเก็ต",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.6041,
+        19.3138
+      ],
+      "id": "osm:node/4401893191",
+      "nom": "จุดชมวิวดอยกิ่วลม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5875,
+        13.6255
+      ],
+      "id": "osm:node/4404074609",
+      "nom": "ถ้ำจอมพล",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        99.9463,
+        9.5258
+      ],
+      "id": "osm:node/4404359890",
+      "limite": 1,
+      "nom": "Coconut Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.853,
+        14.4336
+      ],
+      "id": "osm:node/4406797091",
+      "nom": "น้ำตกไทรโยคเล็ก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3788,
+        14.6844
+      ],
+      "id": "osm:node/4406799395",
+      "nom": "น้ำตกจ๊อกกระดิ่น",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4589,
+        14.69
+      ],
+      "id": "osm:node/4406802290",
+      "nom": "Viewpoint & Parking",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9775,
+        14.6425
+      ],
+      "id": "osm:node/4408209090",
+      "nom": "น้ำตกห้วยแม่ขมิ้น ชั้น 6",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9764,
+        14.6422
+      ],
+      "id": "osm:node/4408250291",
+      "nom": "น้ำตกห้วยแม่ขมิ้น ชั้น 7",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8165,
+        14.7405
+      ],
+      "id": "osm:node/4408264591",
+      "nom": "Nearnsawan Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0169,
+        14.6728
+      ],
+      "id": "osm:node/4409720800",
+      "nom": "แพขนานยนต์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5386,
+        19.7427
+      ],
+      "id": "osm:node/4411102607",
+      "nom": "จุดชมวิว กม. 5 + 475",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.2814,
+        12.678
+      ],
+      "id": "osm:node/4417760199",
+      "nom": "หอพักถนอมรัตน์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.015,
+        18.745
+      ],
+      "id": "osm:node/4420457791",
+      "nom": "วัดบ่อนำทิพย์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0089,
+        18.7276
+      ],
+      "id": "osm:node/4421295481",
+      "nom": "วัดมะจำโฮง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0302,
+        9.5262
+      ],
+      "id": "osm:node/4421554380",
+      "nom": "Oceanis Project",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4502,
+        15.1444
+      ],
+      "id": "Q16141276",
+      "nom": "Mon bridge",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.7759,
+        14.6516
+      ],
+      "id": "osm:node/4422352092",
+      "nom": "น้ำตกผาตาด",
       "tier": "C"
     },
     {
@@ -259,7 +6604,361 @@
         11.9752
       ],
       "id": "osm:node/4428565096",
+      "limite": 0,
       "nom": "Rasta View Point",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9396,
+        16.8214
+      ],
+      "id": "osm:node/4437653012",
+      "nom": "จุดชมวิวแม้วสิบ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5143,
+        16.4722
+      ],
+      "id": "osm:node/4440293591",
+      "nom": "วัดเจดีย์กลางทุ่ง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9279,
+        19.3941
+      ],
+      "id": "osm:node/4441215452",
+      "nom": "ถ้ำเชียงดาว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.6529,
+        13.7474
+      ],
+      "id": "osm:node/4451735989",
+      "nom": "กท.กรีฑา8แยก14",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0328,
+        9.5555
+      ],
+      "id": "osm:node/4457703301",
+      "nom": "หลวงปู่ทวด",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0277,
+        9.543
+      ],
+      "id": "osm:node/4458955551",
+      "nom": "Sitting Buddha Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        100.0113,
+        9.5702
+      ],
+      "id": "osm:node/4462543893",
+      "limite": 1,
+      "nom": "Morning Glory Memorial Site",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9211,
+        8.0783
+      ],
+      "id": "Q13024492",
+      "nom": "ถ้ำเขาขนาบน้ำ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.497,
+        17.0745
+      ],
+      "id": "osm:node/4470099590",
+      "nom": "ภูเลยหง่า @ เลยวังไสย์ อ.ภูหลวง จ.เลย",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.8416,
+        19.2237
+      ],
+      "id": "osm:node/4483494819",
+      "nom": "Sagee Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9396,
+        12.8725
+      ],
+      "id": "osm:node/4485100091",
+      "nom": "จุดชมวิว ถ้ำค้างคาว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.441,
+        16.603
+      ],
+      "id": "Q13024517",
+      "nom": "เขื่อนลำปาว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.6301,
+        9.8551
+      ],
+      "id": "osm:node/4503336089",
+      "nom": "นํ้าตกหงาว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.2478,
+        14.9166
+      ],
+      "id": "osm:node/4513000190",
+      "nom": "พิพิธภัณฑสถานชุมชนบ้านโป่งมะนาว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.8107,
+        17.3888
+      ],
+      "id": "osm:node/4514325692",
+      "nom": "บ้านธีระนุกูล",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.2401,
+        18.9418
+      ],
+      "id": "osm:node/4524390210",
+      "nom": "จุดชมวิวเหมืองแร่บ้านสระ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8762,
+        19.7633
+      ],
+      "id": "osm:node/4526581196",
+      "nom": "ไร่เชิญตะวัน",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.0361,
+        16.9522
+      ],
+      "id": "osm:node/4528649193",
+      "nom": "Temple with wall paintings",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.3197,
+        14.33
+      ],
+      "id": "osm:node/4535123089",
+      "nom": "น้ำตกนางรอง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7865,
+        13.5235
+      ],
+      "id": "osm:node/4537006921",
+      "nom": "เขาแก่นจันทร์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4577,
+        19.0516
+      ],
+      "id": "osm:node/4539038790",
+      "nom": "Limelife",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.475,
+        15.3021
+      ],
+      "id": "osm:node/4547109566",
+      "nom": "Mun River Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.9073,
+        16.9806
+      ],
+      "id": "osm:node/4550103589",
+      "nom": "วัดป่าเทพมงคล",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0639,
+        13.0952
+      ],
+      "id": "osm:node/4561168595",
+      "limite": 1,
+      "nom": "Art of Salt",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7543,
+        19.935
+      ],
+      "id": "osm:node/4561505498",
+      "nom": "สถานี บ้านดอยฮาง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2681,
+        15.7066
+      ],
+      "id": "osm:node/4564310301",
+      "nom": "กู่สันตรัตน์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2719,
+        15.7029
+      ],
+      "id": "osm:node/4564641626",
+      "nom": "Ku Noi",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.1142,
+        18.116
+      ],
+      "id": "osm:node/4565898993",
+      "nom": "วัดบ้านผาสุก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.1906,
+        17.7672
+      ],
+      "id": "osm:node/4572582191",
+      "nom": "ศาลเจ้าปู่โสม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.5597,
+        8.5363
+      ],
+      "id": "osm:node/4572808804",
+      "nom": "Kao Nanhong",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9552,
+        9.5683
+      ],
+      "id": "osm:node/4581500331",
+      "limite": 1,
+      "nom": "น้ำตกบางปอ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7843,
+        7.5492
+      ],
+      "id": "osm:node/4586248191",
+      "nom": "น้ำตกกะช่อง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.6377,
+        16.6249
+      ],
+      "id": "osm:node/4590167304",
+      "nom": "น้ำตกเจดีย์โคะ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5613,
+        13.7392
+      ],
+      "id": "Q6359759",
+      "nom": "พิพิธภัณฑ์เรือนคำเที่ยง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.1857,
+        18.1242
+      ],
+      "id": "osm:node/4594125790",
+      "nom": "น้ำตกธารทิพย์",
       "tier": "C"
     },
     {
@@ -295,11 +6994,582 @@
     {
       "cat": "patrimoine",
       "coord": [
+        101.2802,
+        17.4319
+      ],
+      "id": "osm:node/4595891996",
+      "nom": "น้ำตกแก่งเกลี้ยง ຕາດແດ່ງເກີ້ຍງ",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.1064,
+        14.9679
+      ],
+      "id": "osm:node/4596616778",
+      "nom": "วัดป่าศรี​มงคล​รัตนา​ราม - Wat Pa Si Mongkhon Rattanaram",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8951,
+        20.4499
+      ],
+      "id": "osm:node/4602693589",
+      "limite": 3,
+      "nom": "မြန်မာ တိုးနယားကွင်း",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.0314,
+        16.2148
+      ],
+      "id": "osm:node/4603296690",
+      "limite": 0,
+      "nom": "Huean Hin (Stone House)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.5963,
+        15.5326
+      ],
+      "id": "osm:node/4604228139",
+      "nom": "น้ำตกทุ่งนาเมือง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.7892,
+        17.4017
+      ],
+      "id": "osm:node/4611450591",
+      "limite": 2,
+      "nom": "ตลาดอินโดจีนนครพนม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4457,
+        14.1342
+      ],
+      "id": "osm:node/4623135789",
+      "nom": "พิพิธภัณฑ์ทหารผ่านศึกเวียดนาม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.6327,
+        12.687
+      ],
+      "id": "osm:node/4623933039",
+      "nom": "พิพิธภัณฑ์บ้านครูกัง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1044,
+        16.8786
+      ],
+      "id": "osm:node/4628579941",
+      "nom": "จุดชมวิวภูทับเบิก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         102.5584,
         11.6297
       ],
       "id": "osm:node/4633790191",
       "nom": "Khao Rearub",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0594,
+        9.478
+      ],
+      "id": "osm:node/4639630500",
+      "limite": 0,
+      "nom": "Golf Club Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.8811,
+        12.5912
+      ],
+      "id": "osm:node/4640167799",
+      "limite": 1,
+      "nom": "จุดชมวิวเนินนางพญา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2059,
+        19.5818
+      ],
+      "id": "osm:node/4645410289",
+      "nom": "จุดชมวิวบ้านจาโบ่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9075,
+        8.0469
+      ],
+      "id": "osm:node/4650920459",
+      "nom": "พิพิธภัณฑ์เรือหลวงลันตา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.8316,
+        18.3694
+      ],
+      "id": "osm:node/4656414235",
+      "nom": "จุดชมจิจ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.6029,
+        14.075
+      ],
+      "id": "osm:node/4660006569",
+      "nom": "ประติมากรรม 80 ปี ธรรมศาสตร์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        97.8937,
+        19.2352
+      ],
+      "id": "osm:node/4661598389",
+      "nom": "ท่าเรือห้วยปูแกง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.1,
+        18.8828
+      ],
+      "id": "osm:node/4670189893",
+      "nom": "พิพิธภัณฑ์ วัดร้องเม็ง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3055,
+        7.762
+      ],
+      "id": "osm:node/4677165107",
+      "limite": 2,
+      "nom": "Krom Luang Chumphon Monument",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.6493,
+        16.5353
+      ],
+      "id": "Q3249165",
+      "nom": "เขื่อนจุฬาภรณ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.6861,
+        18.3861
+      ],
+      "id": "Q43852236",
+      "nom": "วัดหมื่นพริก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.4276,
+        15.8289
+      ],
+      "id": "osm:node/4690379927",
+      "nom": "จุดชมวิวเขาพังเหย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        97.9381,
+        17.5451
+      ],
+      "id": "osm:node/4692266741",
+      "limite": 2,
+      "nom": "น้ำตกทีมอโบ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6507,
+        6.6964
+      ],
+      "id": "osm:node/4701122490",
+      "limite": 0,
+      "nom": "ถ้ำจระเข้",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3051,
+        18.037
+      ],
+      "id": "osm:node/4702789875",
+      "nom": "Skywalk viewing platform",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.573,
+        13.5406
+      ],
+      "id": "Q16304373",
+      "limite": 0,
+      "nom": "ป้อมพระจุล",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8517,
+        9.1362
+      ],
+      "id": "osm:node/4730533121",
+      "nom": "Hill of death- no ride!",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9855,
+        9.7972
+      ],
+      "id": "osm:node/4731032016",
+      "limite": 0,
+      "nom": "360 bar",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.0429,
+        13.3315
+      ],
+      "id": "osm:node/4731759012",
+      "nom": "สุสานอากงอาม่า",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7694,
+        16.6553
+      ],
+      "id": "osm:node/4732243421",
+      "nom": "ปราสาท",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9936,
+        12.4064
+      ],
+      "id": "osm:node/4733435826",
+      "limite": 1,
+      "nom": "กรมหลวงชุมพรเขตอุดมศักดิ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1822,
+        5.9773
+      ],
+      "id": "osm:node/4750058924",
+      "nom": "ทะเลหมอกอัยเยอร์เวง",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        101.0715,
+        5.7699
+      ],
+      "id": "osm:node/4750664221",
+      "nom": "Betong City Museum พิพิธภัณฑ์เมืองเบตง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9505,
+        12.8391
+      ],
+      "id": "osm:node/4757358346",
+      "nom": "ทุ่งเศรษฐี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.4738,
+        14.8484
+      ],
+      "id": "osm:node/4759661526",
+      "nom": "พิพิธภัณฑ์สถานแห่งชาติ สุรินทร์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9912,
+        12.8117
+      ],
+      "id": "osm:node/4763310092",
+      "limite": 1,
+      "nom": "พระบรมราชานุสาวรีย์สมเด็จพระนเรศวรมหาราช",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0755,
+        9.7306
+      ],
+      "id": "osm:node/4780127651",
+      "limite": 0,
+      "nom": "น้ำตกธารประพาศ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.3077,
+        12.849
+      ],
+      "id": "Q34676966",
+      "nom": "น้ำตกทอทิพย์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.1276,
+        20.1129
+      ],
+      "id": "osm:node/4782251623",
+      "limite": 0,
+      "nom": "San Chu View Point",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0503,
+        9.7733
+      ],
+      "id": "osm:node/4783862606",
+      "limite": 1,
+      "nom": "น้ำตกธารประเวศ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0984,
+        7.4679
+      ],
+      "id": "osm:node/4790211939",
+      "limite": 1,
+      "nom": "แหลมโตนด",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9796,
+        12.2496
+      ],
+      "id": "osm:node/4790949758",
+      "limite": 2,
+      "nom": "พุน้อยเหนือ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3012,
+        8.2383
+      ],
+      "id": "osm:node/4792603521",
+      "limite": 0,
+      "nom": "จุดชมวิว 360องศา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9604,
+        12.1331
+      ],
+      "id": "osm:node/4794667849",
+      "limite": 1,
+      "nom": "จุดชมวิวเขาแดง",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        103.4963,
+        15.2666
+      ],
+      "id": "osm:node/4803806904",
+      "nom": "Elephant Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8756,
+        20.3871
+      ],
+      "id": "osm:node/4805716521",
+      "nom": "Unfinished House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.3462,
+        14.6564
+      ],
+      "id": "Q6583260",
+      "nom": "Farm ChokChai",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0456,
+        7.6452
+      ],
+      "id": "osm:node/4826561127",
+      "limite": 1,
+      "nom": "Lighthouse",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.3631,
+        12.8256
+      ],
+      "id": "osm:node/4827126238",
+      "nom": "จุดชมวิวพะเนินทุ่ง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.3286,
+        12.8403
+      ],
+      "id": "osm:node/4827126392",
+      "nom": "ทะเลหมอกเขาพะเนินทุ่ง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.5695,
+        7.9807
+      ],
+      "id": "osm:node/4829745224",
+      "limite": 1,
+      "nom": "หาดโล๊ะปาเหรด",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9833,
+        18.386
+      ],
+      "id": "osm:node/4829765113",
+      "nom": "เสาหินและถ้ำสาลี่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.5517,
+        18.7045
+      ],
+      "id": "osm:node/4846567843",
+      "nom": "Christ the Redeemer Statue",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.733,
+        14.8721
+      ],
+      "id": "osm:node/4853624821",
+      "nom": "วัดสมเด็จโต",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.2816,
+        19.157
+      ],
+      "id": "osm:node/4859204623",
+      "nom": "Source of Yom river",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4398,
+        19.448
+      ],
+      "id": "Q34676176",
+      "nom": "น้ำตกน้ำมิน",
       "tier": "C"
     },
     {
@@ -315,11 +7585,33 @@
     {
       "cat": "patrimoine",
       "coord": [
+        98.8563,
+        18.7818
+      ],
+      "id": "osm:node/4871841621",
+      "nom": "น้ำตกตาดครก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         104.0606,
         14.3433
       ],
       "id": "osm:node/4882967406",
+      "limite": 2,
       "nom": "Pol Pot Sentencing Site",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4183,
+        14.7484
+      ],
+      "id": "Q3401343",
+      "nom": "ปราสาทหินถนนหัก",
+      "thumb": "img/q3401343-320.avif",
       "tier": "C"
     },
     {
@@ -329,6 +7621,7 @@
         14.3505
       ],
       "id": "osm:node/4887949333",
+      "limite": 1,
       "nom": "Ta Mok Pass 808 Guardhouse",
       "tier": "C"
     },
@@ -339,6 +7632,7 @@
         14.3417
       ],
       "id": "osm:node/4887949334",
+      "limite": 2,
       "nom": "Ta Mok Choam Pass Common House",
       "tier": "C"
     },
@@ -349,6 +7643,7 @@
         14.3463
       ],
       "id": "osm:node/4887949335",
+      "limite": 3,
       "nom": "Ta Mok Middle House",
       "tier": "C"
     },
@@ -359,6 +7654,7 @@
         14.3458
       ],
       "id": "osm:node/4887949336",
+      "limite": 3,
       "nom": "Nuon Cheas House",
       "tier": "C"
     },
@@ -369,17 +7665,8 @@
         14.3445
       ],
       "id": "osm:node/4887949337",
+      "limite": 3,
       "nom": "Son Sen House",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.0913,
-        14.3502
-      ],
-      "id": "osm:node/4887949356",
-      "nom": "Political School",
       "tier": "C"
     },
     {
@@ -389,6 +7676,7 @@
         14.3512
       ],
       "id": "osm:node/4887949357",
+      "limite": 2,
       "nom": "Son Sen relatives killing site",
       "tier": "C"
     },
@@ -399,6 +7687,7 @@
         14.3516
       ],
       "id": "osm:node/4887949358",
+      "limite": 2,
       "nom": "Old Guardhouse",
       "tier": "C"
     },
@@ -409,6 +7698,7 @@
         14.3709
       ],
       "id": "osm:node/4887949360",
+      "limite": 1,
       "nom": "Kbal Tonsaong Guardhouse",
       "tier": "C"
     },
@@ -419,6 +7709,7 @@
         14.3681
       ],
       "id": "osm:node/4887949361",
+      "limite": 1,
       "nom": "Second Guardhouse",
       "tier": "C"
     },
@@ -429,6 +7720,7 @@
         14.3669
       ],
       "id": "osm:node/4887949368",
+      "limite": 1,
       "nom": "Ta Mok pigbarn",
       "tier": "C"
     },
@@ -439,6 +7731,7 @@
         14.3592
       ],
       "id": "osm:node/4887949369",
+      "limite": 2,
       "nom": "In Sopheap House",
       "tier": "C"
     },
@@ -449,6 +7742,7 @@
         14.3594
       ],
       "id": "osm:node/4887949370",
+      "limite": 2,
       "nom": "Kao Bunheng House",
       "tier": "C"
     },
@@ -459,6 +7753,7 @@
         14.3589
       ],
       "id": "osm:node/4887949371",
+      "limite": 2,
       "nom": "Mak Ben House",
       "tier": "C"
     },
@@ -469,6 +7764,7 @@
         14.3585
       ],
       "id": "osm:node/4887949372",
+      "limite": 2,
       "nom": "Thiounn Thioeun House",
       "tier": "C"
     },
@@ -479,17 +7775,8 @@
         14.3558
       ],
       "id": "osm:node/4887949373",
+      "limite": 2,
       "nom": "Kieu Samphan House",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.1198,
-        14.3553
-      ],
-      "id": "osm:node/4887993087",
-      "nom": "Kieu Samphan second Office",
       "tier": "C"
     },
     {
@@ -499,17 +7786,8 @@
         14.3538
       ],
       "id": "osm:node/4887993089",
+      "limite": 2,
       "nom": "Pol Pots Mountain Hideout",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.1212,
-        14.3544
-      ],
-      "id": "osm:node/4887993090",
-      "nom": "Khieu Samphan Office",
       "tier": "C"
     },
     {
@@ -519,6 +7797,7 @@
         14.3546
       ],
       "id": "osm:node/4887993091",
+      "limite": 2,
       "nom": "Kbal Tonsaong Communications Center",
       "tier": "C"
     },
@@ -529,17 +7808,8 @@
         14.3548
       ],
       "id": "osm:node/4887993092",
+      "limite": 2,
       "nom": "Chan Youran's House",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.1214,
-        14.3623
-      ],
-      "id": "osm:node/4887993093",
-      "nom": "Kbal Tonsaong School",
       "tier": "C"
     },
     {
@@ -549,620 +7819,700 @@
         14.3539
       ],
       "id": "osm:node/4887993094",
+      "limite": 2,
       "nom": "Old house",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        102.4943,
-        12.2502
+        98.8893,
+        18.8367
       ],
-      "id": "Q16004197",
-      "nom": "วัดบุปผาราม",
+      "id": "osm:node/4889959422",
+      "nom": "Doi Hua Mu viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3849,
+        15.2109
+      ],
+      "id": "osm:node/4894678356",
+      "nom": "อนุสรณ์สถานวีรกรรมทุ่งสัมฤทธิ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4997,
+        15.2062
+      ],
+      "id": "osm:node/4896580305",
+      "nom": "ท่านางสระผม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4913,
+        15.2201
+      ],
+      "id": "osm:node/4898733420",
+      "nom": "ประตูหิน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1278,
+        15.1016
+      ],
+      "id": "osm:node/4933564327",
+      "nom": "ปราสาทสระ​กำแพงใหญ่​",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.201,
+        18.9194
+      ],
+      "id": "osm:node/4934852822",
+      "nom": "น้ำตกห้วยต้นผึ้ง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5306,
+        14.0163
+      ],
+      "id": "Q677379",
+      "nom": "พิพิธภัณฑ์อักษะเชลยศึก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0117,
+        9.7786
+      ],
+      "id": "osm:node/4967401121",
+      "limite": 2,
+      "nom": "Viewpoint Khao Ko",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9545,
+        8.4999
+      ],
+      "id": "osm:node/4968634622",
+      "nom": "อนุสาวรีย์วีรไทย (พ่อจ่าดำ)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5212,
+        18.2768
+      ],
+      "id": "osm:node/4974363802",
+      "nom": "Doi Khun Sathan",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9903,
+        9.4733
+      ],
+      "id": "osm:node/4990170721",
+      "nom": "Viewpoint with small bath",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.3544,
+        18.3693
+      ],
+      "id": "osm:node/4996035421",
+      "nom": "ถ้ำผานางคอย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1561,
+        16.6502
+      ],
+      "id": "osm:node/5005318732",
+      "nom": "วัดวังคำ",
       "tier": "C"
     },
     {
       "cat": "nature",
       "coord": [
-        102.3506,
-        12.0085
+        99.9912,
+        9.5111
       ],
-      "id": "osm:node/6041412285",
-      "nom": "Khiri Phet Waterfall",
+      "id": "osm:node/5007276021",
+      "nom": "Tartan waterfall",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        102.3188,
-        11.9633
+        99.0057,
+        18.5818
       ],
-      "id": "osm:node/6081544888",
-      "nom": "Prince chumpon veterans Shrine",
+      "id": "osm:node/5008711021",
+      "nom": "พี่พี่ตภัณฑ์มิกกี้เมาส์",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        104.685,
-        14.3991
+        99.5271,
+        13.9552
       ],
-      "id": "osm:node/7113078277",
-      "nom": "สถูปคู่",
+      "id": "osm:node/5011390821",
+      "nom": "ต้นจามจุรียักษ์",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        102.3141,
-        12.0658
+        101.7194,
+        16.8035
       ],
-      "id": "Q34846668",
-      "nom": "น้ำตกคลองพลู",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        103.1268,
-        14.4545
-      ],
-      "id": "osm:node/7324106010",
-      "nom": "Prasat Thamo",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        103.1009,
-        14.4171
-      ],
-      "id": "osm:node/7324106011",
-      "nom": "Prasat Thong",
+      "id": "osm:node/5017168515",
+      "nom": "น้ำตกตาดฮ้อง",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        102.3048,
-        12.1132
+        102.0862,
+        12.5928
       ],
-      "id": "osm:node/7353881385",
-      "nom": "Old spa",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        102.58,
-        11.6532
-      ],
-      "id": "osm:node/7710550398",
-      "nom": "Huang Tap Guang Waterfall",
+      "id": "osm:node/5040597021",
+      "nom": "พระยืน",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        104.1214,
-        14.3678
+        102.8113,
+        16.409
       ],
-      "id": "osm:node/9448187024",
-      "nom": "Pol Pot Holiday House",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        103.6567,
-        14.6114
-      ],
-      "id": "osm:node/9592303598",
-      "nom": "Prasat Ban Prasat ?",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        103.5936,
-        14.5167
-      ],
-      "id": "osm:node/9592587934",
-      "nom": "Prasat Beng",
+      "id": "osm:node/5057864221",
+      "nom": "dino water park",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        105.185,
-        14.3527
+        100.303,
+        13.7989
       ],
-      "id": "osm:node/9836734061",
-      "nom": "เนิน500",
+      "id": "osm:node/5057927728",
+      "nom": "หอภาพยนตร์ (องค์การมหาชน)",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        105.21,
-        14.3704
+        100.468,
+        6.9009
       ],
-      "id": "osm:node/9836746195",
-      "nom": "ฐานอนุพงษ์",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.3627,
-        12.7104
-      ],
-      "id": "osm:node/9957450289",
-      "nom": "น้ำตกสายรุ้ง",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.5874,
-        14.4648
-      ],
-      "id": "osm:node/10270702411",
-      "nom": "ต้นไผ่พานิช",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        105.1956,
-        14.4257
-      ],
-      "id": "osm:node/11212239867",
-      "nom": "อ่างเก็บน้ำพลาญเสือตอนล่าง",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.7606,
-        14.3023
-      ],
-      "id": "osm:node/11212240084",
-      "nom": "ปราสาทหนองหงส์",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.3578,
-        12.0165
-      ],
-      "id": "osm:node/11256391534",
-      "nom": "Khlong Nueng",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.3322,
-        11.9843
-      ],
-      "id": "osm:node/11256464631",
-      "nom": "Prau Talay",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.3461,
-        12.1025
-      ],
-      "id": "osm:node/11256496479",
-      "nom": "น้ำตกคลอง​นนทรี",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.0586,
-        14.3917
-      ],
-      "id": "osm:node/11445493169",
-      "nom": "จุดชมวิวพญากูปรี",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.1631,
-        14.3462
-      ],
-      "id": "osm:node/11538360382",
-      "nom": "ปราสาทไบแบก",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.0568,
-        14.4461
-      ],
-      "id": "osm:node/11539325198",
-      "nom": "ปราสาทหนองตะโก",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        103.0338,
-        14.4923
-      ],
-      "id": "osm:node/11539356275",
-      "nom": "Prasat Noi / Prasat Khok Prasat",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.5273,
-        13.5839
-      ],
-      "id": "osm:node/11568574019",
-      "nom": "ปราสาทเขาน้อยสีีชมพูู",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        102.6962,
-        14.0574
-      ],
-      "id": "osm:node/11568883264",
-      "nom": "Prasat Khao Lon",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.7277,
-        14.4635
-      ],
-      "id": "osm:node/11584775500",
-      "nom": "ปราสาทบ้านโคกงิ้ว",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        104.7417,
-        14.4135
-      ],
-      "id": "osm:node/12396169501",
-      "nom": "Prasat Daun Tuan",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.9797,
-        14.4999
-      ],
-      "id": "osm:node/12465594130",
-      "nom": "Saphan Khom (retaining Wall)",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.3254,
-        13.4137
-      ],
-      "id": "osm:node/12563316486",
-      "nom": "ถ้ำเพชรโพธิ์ทอง",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.7042,
-        12.2251
-      ],
-      "id": "osm:node/12570613315",
-      "nom": "Ban Chamrak Battle Viewpoint",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.7205,
-        13.7975
-      ],
-      "id": "osm:node/12719098159",
-      "nom": "หนองคุ",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.4646,
-        14.3674
-      ],
-      "id": "osm:node/13202567002",
-      "nom": "ปราสาทคนา",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.4235,
-        14.6185
-      ],
-      "id": "osm:node/14028833497",
-      "nom": "ซุ้มประตูหลวงหาญ",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.6539,
-        14.4536
-      ],
-      "id": "osm:node/14030298002",
-      "nom": "น้ำตกภูละออ",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.4861,
-        14.5408
-      ],
-      "id": "osm:node/14031028155",
-      "nom": "ปราสาทตำหนักไทร",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.3588,
-        14.5313
-      ],
-      "id": "osm:node/14031095229",
-      "nom": "น้ำตกห้วยจันทร์",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.3404,
-        14.5316
-      ],
-      "id": "osm:node/14031095258",
-      "nom": "น้ำตกซำไทร",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.4329,
-        14.5909
-      ],
-      "id": "osm:node/14039657083",
-      "nom": "ปราสาทโคกเพชร",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.9422,
-        14.5319
-      ],
-      "id": "Q2084809",
-      "nom": "ปราสาทหินเขาพนมรุ้ง",
-      "thumb": "img/q2084809-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        104.6803,
-        14.3936
-      ],
-      "id": "osm:way/98600288",
-      "nom": "Prasat Preah Vihear",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.2615,
-        14.354
-      ],
-      "id": "osm:way/162891761",
-      "nom": "ปราสาทตาเมือนโต๊ด",
+      "id": "osm:node/5063378724",
+      "nom": "วัดวิทลคุณากร",
       "tier": "C"
     },
     {
       "cat": "musee",
       "coord": [
-        102.5155,
-        12.2423
+        100.9001,
+        12.9291
       ],
-      "id": "osm:way/232900212",
-      "nom": "Trat Museum Trat Province",
+      "id": "osm:node/5131271723",
+      "limite": 0,
+      "nom": "The bottle museum",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        102.5154,
-        12.2423
+        100.9271,
+        12.6359
       ],
-      "id": "osm:way/232906378",
-      "nom": "พิพิธภัณฑสถานเมืองตราดจังหวัดตราด",
+      "id": "osm:node/5131326821",
+      "limite": 0,
+      "nom": "ศูนย์อนุรักษ์พันธุ์เต่าทะเล กองทัพเรือ",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        102.3332,
-        11.9763
+        104.0957,
+        17.1869
       ],
-      "id": "osm:way/340536989",
-      "nom": "The Galaxy",
+      "id": "Q6630400",
+      "nom": "พระธาตุนารายณ์เจงเวง",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        102.7437,
-        14.299
+        99.7008,
+        17.0361
       ],
-      "id": "osm:way/461233032",
-      "nom": "อนุสาวรีย์เราสู้",
+      "id": "osm:node/5140778421",
+      "nom": "วัดสังฆาวาส",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        102.7373,
-        13.8435
+        100.2626,
+        15.5737
       ],
-      "id": "Q638906",
-      "nom": "ปราสาทสด๊กก๊อกธม",
+      "id": "osm:node/5142077222",
+      "nom": "มนดบ หลวงพ่อเดิม",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        104.1197,
-        14.3694
+        102.0895,
+        6.2317
       ],
-      "id": "osm:way/497200344",
-      "nom": "8 Pol Pot Guardhouses",
+      "id": "osm:node/5147923423",
+      "limite": 1,
+      "nom": "Tanjung Kubur, Pangkalan Kubor",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        103.3737,
-        14.3526
+        100.7217,
+        14.4372
       ],
-      "id": "osm:way/552231501",
-      "nom": "ปราสาทตาควาย",
+      "id": "osm:node/5150832521",
+      "nom": "บ้านพี่อ่อน",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        103.4241,
-        14.6102
+        98.5359,
+        18.5384
       ],
-      "id": "osm:way/553851585",
-      "nom": "ปราสาทบ้านพลวง",
+      "id": "osm:node/5158436330",
+      "nom": "น้ำตกผาดอกเสี้ยว",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        103.1588,
-        14.4452
+        99.1233,
+        19.0024
       ],
-      "id": "osm:way/729002296",
-      "nom": "Ancient Kilns",
+      "id": "osm:node/5162610124",
+      "nom": "Loung Cave",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        102.7768,
-        11.9779
+        98.7736,
+        8.3929
       ],
-      "id": "osm:way/758843254",
-      "nom": "Thai Red Cross Association’s Khao Lan Center",
+      "id": "osm:node/5168559821",
+      "nom": "สำนักสงฆ์ถ้ำเพชร",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        103.8877,
-        14.6193
+        99.6492,
+        11.7859
       ],
-      "id": "Q3401374",
-      "nom": "ปราสาทยายเหงา",
-      "thumb": "img/q3401374-320.avif",
+      "id": "osm:node/5174430567",
+      "nom": "The narrowest part of Thailand",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        104.649,
-        14.6393
+        98.6465,
+        16.7616
       ],
-      "id": "osm:way/909194067",
-      "nom": "อนุสาวรีย์กรมพระยาดำรงราชานุภาพ",
+      "id": "osm:node/5225789721",
+      "nom": "วัดโพธิคุณ (วัดห้วยเตย)",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        104.6412,
-        14.6462
+        99.8996,
+        19.1585
       ],
-      "id": "osm:way/934524775",
-      "nom": "ศาลหลักเมือง",
+      "id": "Q16004173",
+      "nom": "วัดติโลกอาราม",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        102.6975,
-        14.0574
+        100.9807,
+        13.3217
       ],
-      "id": "osm:way/1244549277",
-      "nom": "path, walls",
+      "id": "osm:node/5235865821",
+      "nom": "แกรนแคนยอน ชลบุรี",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        102.0996,
+        16.0791
+      ],
+      "id": "osm:node/5255553947",
+      "nom": "Wat Prong Chang Pha Sawan",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        102.3948,
-        13.7478
+        100.0765,
+        9.7351
       ],
-      "id": "osm:way/1336553405",
-      "nom": "ปราสาทบ้านน้อยห้วยพะไย",
+      "id": "osm:node/5257193421",
+      "limite": 0,
+      "nom": "Lost Paradise view",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        103.2667,
-        14.3492
+        98.4519,
+        19.3442
       ],
-      "id": "Q3401369",
-      "nom": "ปราสาทตาเมือนธม",
-      "thumb": "img/q3401369-320.avif",
+      "id": "osm:node/5259720722",
+      "nom": "พระขาวองค์ใหญ่",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        102.8118,
-        13.997
+        100.7281,
+        14.0353
       ],
-      "id": "osm:way/1419754095",
-      "nom": "ปราสาทตาเมียน",
+      "id": "osm:node/5263028895",
+      "nom": "ลานบัวเหล็ก",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        102.4344,
-        11.9548
+        102.0656,
+        14.9688
       ],
-      "id": "osm:relation/5837578",
-      "nom": "Mangrove Walk",
+      "id": "osm:node/5267212521",
+      "nom": "พิพิธภัณท์ ภาพ 3มิติ โคราช",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6099,
+        7.5568
+      ],
+      "id": "osm:node/5267704421",
+      "nom": "หอนาฬิกาตรัง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.7809,
+        13.6045
+      ],
+      "id": "osm:node/5273823922",
+      "nom": "CATERPILLAR กม.20",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.2976,
+        14.992
+      ],
+      "id": "osm:node/5278824824",
+      "nom": "Tapernkeenoi",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.2732,
+        13.5449
+      ],
+      "id": "osm:node/5281558085",
+      "nom": "ศูนย์การเรียนรู้ทางวัฒนธรรม จังหวัดสมุทรสาคร",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.0128,
+        13.1512
+      ],
+      "id": "osm:node/5282377300",
+      "nom": "Elephant riding",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.012,
+        13.1511
+      ],
+      "id": "osm:node/5282385568",
+      "nom": "Crocodile feednig",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.2584,
+        16.7881
+      ],
+      "id": "osm:node/5289776692",
+      "nom": "น้ำตกตาดฟ้า",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.2297,
+        16.6832
+      ],
+      "id": "osm:node/5289776693",
+      "nom": "Dinosaur's bones",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.2758,
+        16.7719
+      ],
+      "id": "osm:node/5289776694",
+      "nom": "Dinosaur's footprints",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.2355,
+        16.6804
+      ],
+      "id": "osm:node/5289777144",
+      "nom": "Dinosaur's bone fragments",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.6475,
+        14.0658
+      ],
+      "id": "Q6630373",
+      "nom": "มูลนิธิธรรมกาย",
+      "thumb": "img/q6630373-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.6044,
+        14.075
+      ],
+      "id": "osm:node/5295068748",
+      "nom": "Metal Art",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.0486,
+        18.9936
+      ],
+      "id": "osm:node/5295237021",
+      "nom": "Awesome view of the hills",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9519,
+        6.6156
+      ],
+      "id": "osm:node/5310005023",
+      "limite": 2,
+      "nom": "Nurul Iman Mosque",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.993,
+        15.4628
+      ],
+      "id": "osm:node/5312650580",
+      "nom": "กู่คันธนาม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.89,
+        14.3387
+      ],
+      "id": "osm:node/5326927887",
+      "nom": "สวนห้อม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.1109,
+        12.6152
+      ],
+      "id": "osm:node/5328496255",
+      "nom": "King Rama V Statue",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.1122,
+        12.6065
+      ],
+      "id": "osm:node/5329092419",
+      "nom": "อัญมณี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.6489,
+        6.33
+      ],
+      "id": "osm:node/5330086024",
+      "nom": "บ้านกำปงปาเระ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.1027,
+        12.6042
+      ],
+      "id": "osm:node/5334746207",
+      "nom": "พระบรมราชานุสาวรี​ย์พระบาทสมเด็จพระปกเกล้าเจ้าอยู่หัว รัชกาลที่ 7",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7574,
+        11.7185
+      ],
+      "id": "osm:node/5334973326",
+      "limite": 1,
+      "nom": "นุสาวรีย์ ร.4",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7588,
+        11.7214
+      ],
+      "id": "osm:node/5334978696",
+      "limite": 1,
+      "nom": "อุทยานวิทยาศาสตร์พระจอมเกล้า ณ หว้ากอ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9407,
+        18.8221
+      ],
+      "id": "osm:node/5351922721",
+      "nom": "น้ำตกซางเคี่ยน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5684,
+        13.6963
+      ],
+      "id": "osm:node/5352272122",
+      "nom": "หอดูนก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.681,
+        9.7291
+      ],
+      "id": "osm:node/5352583467",
+      "nom": "น้ำตกเหวโหลม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7812,
+        6.8367
+      ],
+      "id": "osm:node/5356421924",
+      "limite": 2,
+      "nom": "หาดบางศิลา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7372,
+        6.8485
+      ],
+      "id": "osm:node/5356469822",
+      "limite": 0,
+      "nom": "ลาน18ล้าน ตลาดนัด จุดพักผ่อน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.755,
+        6.835
+      ],
+      "id": "osm:node/5356471022",
+      "limite": 0,
+      "nom": "อุทยานแห่งชาติ  หมู่เกาะเภตรา",
       "tier": "C"
     }
   ],

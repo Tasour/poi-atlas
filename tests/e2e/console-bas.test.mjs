@@ -79,3 +79,40 @@ test('le flux porte une ligne d etat qui dit ou on en est', async () => {
     await contexte.close();
   }
 });
+
+test('une tuile dont le run tourne mene au dashboard de ce run', async () => {
+  const { chromium } = await import('playwright');
+  const { mkdtempSync, mkdirSync, writeFileSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const { lancerServeur } = await import('../../tools/server.mjs');
+
+  const dossier = mkdtempSync(join(tmpdir(), 'runs-'));
+  const id = '20990101T000000-cambodge';
+  mkdirSync(join(dossier, id), { recursive: true });
+  writeFileSync(
+    join(dossier, id, 'events.jsonl'),
+    [
+      { t: 'run.start', le: new Date().toISOString(), slug: 'cambodge', run: id },
+      { t: 'stage.start', le: new Date().toISOString(), etage: 'corpus', total: 10, run: id },
+    ]
+      .map((e) => JSON.stringify(e))
+      .join('\n') + '\n',
+  );
+
+  const s2 = await lancerServeur({ racine: process.cwd(), port: 0, dossierRuns: dossier });
+  const nav = await chromium.launch();
+  try {
+    const page = await (await nav.newContext({ viewport: { width: 1280, height: 900 } })).newPage();
+    await page.goto(`${s2.url}/app/index.html`, { waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('.cellule.en-cours', { timeout: 20000 });
+    const href = await page.locator('.cellule.en-cours a.tuile').getAttribute('href');
+    assert.match(href, new RegExp(`/app/console/index\\.html\\?run=${id}`));
+    const sous = await page.locator('.cellule.en-cours .tuile-sous').textContent();
+    assert.match(sous, /campagne en cours/);
+    assert.match(sous, /corpus/);
+  } finally {
+    await nav.close();
+    await s2.fermer();
+  }
+});

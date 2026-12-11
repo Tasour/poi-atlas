@@ -23,7 +23,7 @@
       "tier": "A"
     },
     {
-      "cat": "musee",
+      "cat": "memoire",
       "coord": [
         104.9178,
         11.5494
@@ -34,7 +34,7 @@
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8587,
         13.4413
@@ -45,7 +45,7 @@
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "site_archeo",
       "coord": [
         103.8597,
         13.4433
@@ -56,7 +56,7 @@
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8892,
         13.435
@@ -67,7 +67,7 @@
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.6803,
         14.3906
@@ -78,7 +78,7 @@
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.9629,
         13.5989
@@ -89,7 +89,7 @@
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.5473,
         13.7499
@@ -100,7 +100,7 @@
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.2383,
         13.4764
@@ -111,7 +111,7 @@
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8716,
         13.462
@@ -122,7 +122,7 @@
       "tier": "A"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.1125,
         13.6128
@@ -133,7 +133,7 @@
       "tier": "A"
     },
     {
-      "cat": "site_archeo",
+      "cat": "patrimoine",
       "coord": [
         104.0151,
         13.6874
@@ -144,7 +144,7 @@
       "tier": "A"
     },
     {
-      "cat": "site_archeo",
+      "cat": "patrimoine",
       "coord": [
         105.04,
         12.8673
@@ -177,7 +177,7 @@
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8562,
         13.4438
@@ -220,7 +220,7 @@
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.9205,
         13.4355
@@ -231,7 +231,7 @@
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8983,
         13.4298
@@ -264,7 +264,7 @@
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.856,
         13.4238
@@ -275,7 +275,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.9741,
         13.336
@@ -308,7 +308,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.9128,
         13.4645
@@ -331,7 +331,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8944,
         13.4631
@@ -352,7 +352,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.9727,
         13.3439
@@ -396,7 +396,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.882,
         13.4447
@@ -418,7 +418,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "eau",
       "coord": [
         103.92,
         13.4465
@@ -429,7 +429,7 @@
       "tier": "B"
     },
     {
-      "cat": "memoire",
+      "cat": "patrimoine",
       "coord": [
         104.902,
         11.484
@@ -450,7 +450,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.959,
         13.4421
@@ -461,7 +461,7 @@
       "tier": "B"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         103.8548,
         13.3548
@@ -481,7 +481,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.856,
         13.4457
@@ -492,7 +492,7 @@
       "tier": "B"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.2174,
         13.0689
@@ -502,7 +502,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8122,
         13.2857
@@ -513,7 +513,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8774,
         13.4471
@@ -534,7 +534,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8778,
         13.4453
@@ -545,7 +545,7 @@
       "tier": "B"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.5115,
         10.6267
@@ -556,7 +556,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.885,
         13.4522
@@ -567,7 +567,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8581,
         13.4252
@@ -580,16 +580,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        104.9307,
-        11.5685
-      ],
-      "id": "osm:node/2650345620",
-      "nom": "Statues",
-      "tier": "B"
-    },
-    {
-      "cat": "temple",
-      "coord": [
         104.8233,
         11.1844
       ],
@@ -599,7 +589,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.9667,
         13.3333
@@ -610,7 +600,7 @@
       "tier": "B"
     },
     {
-      "cat": "site_archeo",
+      "cat": "eau",
       "coord": [
         103.9219,
         13.4476
@@ -621,7 +611,7 @@
       "tier": "B"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         103.8667,
         13.4125
@@ -632,7 +622,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.6126,
         11.9206
@@ -642,7 +632,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.2701,
         10.6428
@@ -663,7 +653,7 @@
       "tier": "B"
     },
     {
-      "cat": "patrimoine",
+      "cat": "eau",
       "coord": [
         103.8003,
         13.4342
@@ -674,7 +664,7 @@
       "tier": "B"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         103.9819,
         13.4661
@@ -696,7 +686,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.9739,
         13.3527
@@ -729,7 +719,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8586,
         13.4157
@@ -751,7 +741,7 @@
       "tier": "B"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8604,
         13.4468
@@ -762,7 +752,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.4391,
         11.9999
@@ -773,7 +763,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8611,
         13.4489
@@ -784,7 +774,7 @@
       "tier": "B"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.051,
         10.6304
@@ -805,7 +795,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.1001,
         14.0707
@@ -866,7 +856,7 @@
       "tier": "B"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.8123,
         13.2855
@@ -876,7 +866,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8576,
         13.4485
@@ -897,7 +887,7 @@
       "tier": "B"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         104.9326,
         11.5655
@@ -907,7 +897,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.963,
         13.5992
@@ -928,7 +918,7 @@
       "tier": "B"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         103.8608,
         13.3851
@@ -958,16 +948,6 @@
       "tier": "B"
     },
     {
-      "cat": "ville",
-      "coord": [
-        104.9147,
-        11.5837
-      ],
-      "id": "osm:node/10055228418",
-      "nom": "Portail",
-      "tier": "B"
-    },
-    {
       "cat": "plage",
       "coord": [
         103.5206,
@@ -991,7 +971,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8893,
         13.4349
@@ -1001,7 +981,7 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8085,
         13.5516
@@ -1021,7 +1001,7 @@
       "tier": "B"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         104.9298,
         11.553
@@ -1071,7 +1051,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.1,
         13.024
@@ -1101,7 +1081,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "eau",
       "coord": [
         103.9202,
         13.4466
@@ -1123,7 +1103,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.5222,
         14.3672
@@ -1165,7 +1145,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "site_archeo",
       "coord": [
         103.8518,
         13.3526
@@ -1175,7 +1155,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         103.1987,
         13.0941
@@ -1185,7 +1165,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         104.9554,
         11.5161
@@ -1195,7 +1175,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "site_archeo",
       "coord": [
         103.8623,
         13.3848
@@ -1215,7 +1195,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         103.8594,
         13.354
@@ -1235,7 +1215,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "eau",
       "coord": [
         103.8001,
         13.4346
@@ -1257,7 +1237,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.9696,
         13.3278
@@ -1267,7 +1247,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.856,
         13.4457
@@ -1278,7 +1258,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.895,
         13.4681
@@ -1289,7 +1269,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "site_archeo",
       "coord": [
         104.9888,
         10.9643
@@ -1311,7 +1291,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.4176,
         12.0306
@@ -1322,7 +1302,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.7767,
         13.4246
@@ -1333,7 +1313,7 @@
       "tier": "C"
     },
     {
-      "cat": "site_archeo",
+      "cat": "patrimoine",
       "coord": [
         104.7485,
         13.408
@@ -1344,7 +1324,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.8432,
         10.6412
@@ -1354,7 +1334,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8573,
         13.3612
@@ -1364,7 +1344,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.7969,
         13.4343
@@ -1384,7 +1364,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8678,
         13.4436
@@ -1395,7 +1375,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.9076,
         13.4248
@@ -1461,7 +1441,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.6672,
         11.4286
@@ -1503,7 +1483,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.1023,
         14.0712
@@ -1533,7 +1513,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "site_archeo",
       "coord": [
         103.8501,
         13.4136
@@ -1543,7 +1523,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8599,
         13.3617
@@ -1553,7 +1533,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.9288,
         11.7717
@@ -1583,7 +1563,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         103.7127,
         10.988
@@ -1593,7 +1573,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.5251,
         10.481
@@ -1626,7 +1606,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.0767,
         11.2999
@@ -1636,7 +1616,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.8629,
         13.3844
@@ -1646,7 +1626,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.9739,
         13.3526
@@ -1656,7 +1636,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.7432,
         11.7963
@@ -1676,7 +1656,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.859,
         13.3629
@@ -1686,7 +1666,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.8254,
         13.2251
@@ -1696,7 +1676,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.982,
         13.4667
@@ -1716,7 +1696,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.8249,
         11.1844
@@ -1736,7 +1716,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.199,
         13.102
@@ -1756,7 +1736,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         102.9514,
         13.045
@@ -1766,7 +1746,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         102.857,
         12.622
@@ -1796,7 +1776,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.2015,
         13.072
@@ -1806,7 +1786,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "site_archeo",
       "coord": [
         103.833,
         13.3766
@@ -1826,23 +1806,13 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "site_archeo",
       "coord": [
         103.8454,
         13.3253
       ],
       "id": "osm:node/3907289650",
       "nom": "Angkor Pottery Center",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.8285,
-        13.3818
-      ],
-      "id": "osm:node/1579925803",
-      "nom": "Royal Angkor International Hospital",
       "tier": "C"
     },
     {
@@ -1856,7 +1826,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8998,
         13.434
@@ -1867,7 +1837,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8445,
         13.4546
@@ -1911,7 +1881,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.1387,
         10.6654
@@ -1921,7 +1891,7 @@
       "tier": "C"
     },
     {
-      "cat": "site_archeo",
+      "cat": "patrimoine",
       "coord": [
         102.9167,
         12.85
@@ -1931,7 +1901,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.4829,
         11.6512
@@ -1941,7 +1911,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.2615,
         14.3541
@@ -1953,7 +1923,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.8011,
         11.3006
@@ -1985,7 +1955,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.921,
         11.5732
@@ -1996,7 +1966,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         103.5165,
         10.6361
@@ -2008,7 +1978,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.9536,
         11.5665
@@ -2039,7 +2009,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.7833,
         12.2167
@@ -2081,7 +2051,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "site_archeo",
       "coord": [
         103.8558,
         13.4456
@@ -2113,7 +2083,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.5212,
         11.5411
@@ -2144,7 +2114,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         107.4675,
         13.4494
@@ -2165,7 +2135,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.207,
         13.624
@@ -2195,7 +2165,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.5383,
         11.3425
@@ -2215,7 +2185,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.4218,
         12.0301
@@ -2226,7 +2196,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.522,
         10.6351
@@ -2262,7 +2232,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "eau",
       "coord": [
         104.8456,
         11.3359
@@ -2294,7 +2264,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.1158,
         14.0033
@@ -2315,7 +2285,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.713,
         13.484
@@ -2335,7 +2305,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         106.7333,
         14.0167
@@ -2375,7 +2345,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         106.0436,
         12.9669
@@ -2385,7 +2355,7 @@
       "tier": "C"
     },
     {
-      "cat": "eau",
+      "cat": "patrimoine",
       "coord": [
         105.0399,
         12.8683
@@ -2435,7 +2405,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.0701,
         13.5598
@@ -2475,7 +2445,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.0368,
         13.5884
@@ -2495,7 +2465,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.0372,
         12.8643
@@ -2505,7 +2475,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.0422,
         12.8725
@@ -2525,7 +2495,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.5713,
         12.3004
@@ -2545,7 +2515,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.5236,
         10.6106
@@ -2596,17 +2566,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
-      "coord": [
-        104.6344,
-        12.2526
-      ],
-      "id": "osm:node/1060217951",
-      "nom": "Pottery factory",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.2845,
         10.5662
@@ -2616,7 +2576,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "plage",
       "coord": [
         104.302,
         10.4978
@@ -2627,7 +2587,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.5263,
         10.692
@@ -2647,7 +2607,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.9325,
         11.5611
@@ -2657,7 +2617,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         105.9476,
         13.938
@@ -2708,7 +2668,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.1159,
         14.0033
@@ -2748,7 +2708,7 @@
       "tier": "C"
     },
     {
-      "cat": "memoire",
+      "cat": "patrimoine",
       "coord": [
         102.9903,
         11.6212
@@ -2759,7 +2719,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.0972,
         11.587
@@ -2800,7 +2760,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.6684,
         12.251
@@ -2820,7 +2780,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         104.0285,
         10.6201
@@ -2840,7 +2800,7 @@
       "tier": "C"
     },
     {
-      "cat": "memoire",
+      "cat": "patrimoine",
       "coord": [
         104.0578,
         14.3427
@@ -2850,7 +2810,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.7774,
         10.9895
@@ -2860,7 +2820,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "site_archeo",
       "coord": [
         103.8646,
         13.3734
@@ -2870,7 +2830,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         106.9692,
         13.7358
@@ -2890,7 +2850,7 @@
       "tier": "C"
     },
     {
-      "cat": "eau",
+      "cat": "patrimoine",
       "coord": [
         105.9949,
         13.9224
@@ -2901,7 +2861,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.9387,
         13.9332
@@ -2982,7 +2942,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.5477,
         13.7666
@@ -3002,7 +2962,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.5399,
         13.7788
@@ -3012,7 +2972,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         103.5091,
         10.6377
@@ -3023,7 +2983,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.517,
         10.6083
@@ -3043,7 +3003,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.4757,
         10.4118
@@ -3054,7 +3014,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         104.0809,
         14.2405
@@ -3086,16 +3046,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        103.2417,
-        13.0201
-      ],
-      "id": "osm:node/2600871160",
-      "nom": "Brick Factory",
-      "tier": "C"
-    },
-    {
-      "cat": "eau",
-      "coord": [
         106.0223,
         12.6061
       ],
@@ -3104,7 +3054,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         107.1746,
         12.48
@@ -3154,7 +3104,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         107.0121,
         13.732
@@ -3164,7 +3114,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         106.0217,
         12.6173
@@ -3174,7 +3124,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.9226,
         11.5747
@@ -3195,7 +3145,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         104.1829,
         10.6069
@@ -3205,7 +3155,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         102.9715,
         13.5891
@@ -3215,7 +3165,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.0163,
         13.6854
@@ -3245,7 +3195,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         105.2822,
         11.2774
@@ -3275,7 +3225,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         102.7115,
         12.1023
@@ -3286,7 +3236,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         102.5771,
         12.6187
@@ -3297,7 +3247,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         103.4789,
         11.4059
@@ -3307,7 +3257,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.5311,
         11.6304
@@ -3317,7 +3267,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.4022,
         11.6596
@@ -3367,7 +3317,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.9231,
         11.5757
@@ -3377,7 +3327,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.9449,
         11.4814
@@ -3387,7 +3337,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.262,
         10.6703
@@ -3409,7 +3359,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.9352,
         11.5566
@@ -3419,7 +3369,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.9176,
         11.5727
@@ -3469,7 +3419,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.6447,
         10.5855
@@ -3490,7 +3440,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         104.9143,
         11.5324
@@ -3541,7 +3491,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         104.9918,
         11.7453
@@ -3571,7 +3521,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         102.9293,
         13.3935
@@ -3581,7 +3531,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.0212,
         13.5328
@@ -3601,7 +3551,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.3288,
         11.3779
@@ -3611,7 +3561,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.3599,
         11.3727
@@ -3621,7 +3571,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.4484,
         11.3275
@@ -3641,7 +3591,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.644,
         11.1813
@@ -3651,7 +3601,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.5426,
         11.1526
@@ -3681,7 +3631,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "temple",
       "coord": [
         103.8707,
         13.3239
@@ -3701,7 +3651,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.8798,
         11.0776
@@ -3721,7 +3671,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.0468,
         11.6063
@@ -3741,7 +3691,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.2078,
         13.1192
@@ -3751,7 +3701,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         106.0712,
         13.2606
@@ -3771,7 +3721,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "site_archeo",
       "coord": [
         103.8633,
         13.3638
@@ -3781,7 +3731,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.13,
         10.6711
@@ -3801,7 +3751,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.975,
         13.2011
@@ -3851,7 +3801,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "memoire",
       "coord": [
         103.1258,
         14.068
@@ -3861,7 +3811,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         103.8315,
         13.2941
@@ -3871,7 +3821,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.1723,
         12.1746
@@ -3891,7 +3841,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         103.8835,
         13.4588
@@ -3911,7 +3861,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.2944,
         11.2604
@@ -3931,7 +3881,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         107.1858,
         12.4602
@@ -3952,7 +3902,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         102.9073,
         11.7199
@@ -4013,7 +3963,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         103.2718,
         10.6639
@@ -4024,7 +3974,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.3033,
         10.4956
@@ -4045,7 +3995,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.0596,
         11.6368
@@ -4055,7 +4005,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         104.2978,
         10.5006
@@ -4076,7 +4026,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         107.1276,
         12.3782
@@ -4086,7 +4036,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         107.1639,
         12.3851
@@ -4096,7 +4046,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         107.1346,
         12.3872
@@ -4106,7 +4056,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.5018,
         10.9137
@@ -4116,7 +4066,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.9868,
         10.9641
@@ -4146,7 +4096,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.7653,
         11.4639
@@ -4196,7 +4146,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.7622,
         10.634
@@ -4206,7 +4156,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.7988,
         11.3039
@@ -4216,7 +4166,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         104.2986,
         10.4855
@@ -4227,7 +4177,7 @@
       "tier": "C"
     },
     {
-      "cat": "marche",
+      "cat": "patrimoine",
       "coord": [
         105.7969,
         11.0823
@@ -4247,7 +4197,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         103.8321,
         13.3618
@@ -4257,7 +4207,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.8609,
         13.2876
@@ -4267,7 +4217,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.856,
         11.5844
@@ -4277,7 +4227,7 @@
       "tier": "C"
     },
     {
-      "cat": "memoire",
+      "cat": "patrimoine",
       "coord": [
         104.0606,
         14.3433
@@ -4307,23 +4257,13 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         104.0658,
         14.2722
       ],
       "id": "osm:node/4882970029",
       "nom": "Pol Pot Secret House",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.0784,
-        14.2677
-      ],
-      "id": "osm:node/4887949153",
-      "nom": "Ta Mok Warehouse",
       "tier": "C"
     },
     {
@@ -4337,7 +4277,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         103.9735,
         14.3505
@@ -4368,7 +4308,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         104.0835,
         14.3458
@@ -4389,16 +4329,6 @@
     },
     {
       "cat": "patrimoine",
-      "coord": [
-        104.0913,
-        14.3502
-      ],
-      "id": "osm:node/4887949356",
-      "nom": "Political School",
-      "tier": "C"
-    },
-    {
-      "cat": "memoire",
       "coord": [
         104.0978,
         14.3512
@@ -4518,31 +4448,11 @@
     {
       "cat": "patrimoine",
       "coord": [
-        104.1198,
-        14.3553
-      ],
-      "id": "osm:node/4887993087",
-      "nom": "Kieu Samphan second Office",
-      "tier": "C"
-    },
-    {
-      "cat": "memoire",
-      "coord": [
         104.1212,
         14.3538
       ],
       "id": "osm:node/4887993089",
       "nom": "Pol Pots Mountain Hideout",
-      "tier": "C"
-    },
-    {
-      "cat": "ville",
-      "coord": [
-        104.1212,
-        14.3544
-      ],
-      "id": "osm:node/4887993090",
-      "nom": "Khieu Samphan Office",
       "tier": "C"
     },
     {
@@ -4556,24 +4466,13 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         104.1221,
         14.3548
       ],
       "id": "osm:node/4887993092",
       "nom": "Chan Youran's House",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.1214,
-        14.3623
-      ],
-      "id": "osm:node/4887993093",
-      "limite": 2,
-      "nom": "Kbal Tonsaong School",
       "tier": "C"
     },
     {
@@ -4587,7 +4486,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.1392,
         12.9499
@@ -4608,7 +4507,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.7827,
         10.9885
@@ -4618,7 +4517,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         104.5829,
         12.2415
@@ -4628,7 +4527,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.2423,
         11.9655
@@ -4638,7 +4537,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.9561,
         10.6141
@@ -4658,7 +4557,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.0322,
         13.6103
@@ -4668,7 +4567,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         104.9197,
         11.5491
@@ -4678,7 +4577,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.1947,
         13.0419
@@ -4688,7 +4587,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.2006,
         13.1054
@@ -4698,7 +4597,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.4712,
         10.5799
@@ -4708,7 +4607,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         103.8563,
         13.3529
@@ -4718,7 +4617,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         103.8793,
         13.3761
@@ -4738,7 +4637,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.9487,
         13.6701
@@ -4748,7 +4647,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         107.3826,
         13.7194
@@ -4758,7 +4657,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.2875,
         10.5132
@@ -4799,7 +4698,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         103.1383,
         12.9543
@@ -4819,7 +4718,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.1144,
         11.3811
@@ -4829,7 +4728,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.0966,
         13.0264
@@ -4849,7 +4748,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.119,
         12.9587
@@ -4859,7 +4758,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8142,
         13.389
@@ -4869,7 +4768,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.454,
         10.4213
@@ -4901,7 +4800,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.7362,
         10.937
@@ -4911,7 +4810,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.5468,
         13.7848
@@ -4931,7 +4830,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.5545,
         12.7067
@@ -4961,7 +4860,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.6202,
         13.7091
@@ -4981,7 +4880,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.9563,
         10.6141
@@ -5002,7 +4901,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         107.5145,
         13.5876
@@ -5012,7 +4911,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         103.8423,
         13.7182
@@ -5022,7 +4921,7 @@
       "tier": "C"
     },
     {
-      "cat": "memoire",
+      "cat": "patrimoine",
       "coord": [
         104.5978,
         12.2526
@@ -5032,7 +4931,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         107.1483,
         12.3967
@@ -5042,7 +4941,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.3985,
         11.1354
@@ -5052,7 +4951,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.1677,
         10.6408
@@ -5072,7 +4971,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.3461,
         11.4129
@@ -5092,7 +4991,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8232,
         11.235
@@ -5102,7 +5001,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.1766,
         13.0658
@@ -5112,7 +5011,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         103.6804,
         13.2231
@@ -5122,7 +5021,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.8749,
         13.6989
@@ -5142,7 +5041,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         103.8575,
         13.4438
@@ -5162,7 +5061,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.1492,
         12.586
@@ -5172,7 +5071,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.3718,
         13.8872
@@ -5182,7 +5081,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "site_archeo",
       "coord": [
         103.8651,
         13.371
@@ -5192,7 +5091,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.2996,
         10.4854
@@ -5253,7 +5152,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.1401,
         12.8621
@@ -5263,7 +5162,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         102.7875,
         12.2144
@@ -5273,7 +5172,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.6586,
         10.9977
@@ -5284,7 +5183,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.2409,
         13.5762
@@ -5294,7 +5193,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         104.1813,
         10.6095
@@ -5304,7 +5203,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8948,
         13.466
@@ -5314,7 +5213,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.5627,
         11.6837
@@ -5344,7 +5243,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.858,
         13.3567
@@ -5354,7 +5253,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.1297,
         11.7433
@@ -5384,7 +5283,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         102.5501,
         12.8335
@@ -5404,7 +5303,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         102.5746,
         12.8094
@@ -5424,7 +5323,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.472,
         12.1243
@@ -5434,7 +5333,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.5214,
         11.8042
@@ -5464,7 +5363,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.9254,
         11.5744
@@ -5474,7 +5373,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.2841,
         12.0502
@@ -5494,7 +5393,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         103.8565,
         13.4144
@@ -5504,7 +5403,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         104.1289,
         13.1463
@@ -5514,7 +5413,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         104.3005,
         10.4762
@@ -5545,7 +5444,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.685,
         14.3991
@@ -5556,7 +5455,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.8735,
         13.772
@@ -5566,7 +5465,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.0766,
         13.0228
@@ -5576,7 +5475,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.9629,
         12.528
@@ -5586,7 +5485,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.9109,
         11.5706
@@ -5596,7 +5495,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.2699,
         11.2841
@@ -5666,7 +5565,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         103.8591,
         13.4474
@@ -5686,7 +5585,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8576,
         13.4485
@@ -5706,7 +5605,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.1978,
         13.0951
@@ -5716,7 +5615,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         103.1992,
         13.0913
@@ -5726,7 +5625,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         103.1976,
         13.0911
@@ -5736,7 +5635,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.0529,
         13.6088
@@ -5746,7 +5645,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.9779,
         10.6857
@@ -5766,7 +5665,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.2415,
         10.5692
@@ -5776,7 +5675,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.5158,
         11.6248
@@ -5806,7 +5705,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.1815,
         10.6106
@@ -5826,7 +5725,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.1207,
         10.6142
@@ -5846,7 +5745,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.5294,
         12.1654
@@ -5856,7 +5755,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.4252,
         11.3008
@@ -5866,7 +5765,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.369,
         11.3937
@@ -5876,7 +5775,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.3848,
         11.379
@@ -5886,7 +5785,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         105.4676,
         11.2338
@@ -5896,7 +5795,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.138,
         13.5478
@@ -5906,7 +5805,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.6612,
         14.3782
@@ -5916,7 +5815,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.8058,
         11.7642
@@ -5926,7 +5825,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.6836,
         12.2663
@@ -5936,7 +5835,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.3674,
         11.2454
@@ -5956,7 +5855,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.4169,
         11.2173
@@ -5966,7 +5865,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.4005,
         11.2593
@@ -5976,7 +5875,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.4522,
         11.2032
@@ -5986,7 +5885,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.6095,
         11.596
@@ -5996,7 +5895,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.7536,
         11.6014
@@ -6006,7 +5905,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.7485,
         11.6137
@@ -6046,7 +5945,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.7434,
         11.6295
@@ -6056,7 +5955,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.7429,
         11.6399
@@ -6066,7 +5965,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.7341,
         11.6489
@@ -6076,7 +5975,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.7336,
         11.6745
@@ -6086,7 +5985,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.4606,
         11.6461
@@ -6096,7 +5995,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.4834,
         11.6524
@@ -6126,7 +6025,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.5915,
         11.5308
@@ -6136,7 +6035,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.5955,
         11.5153
@@ -6146,7 +6045,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.5922,
         11.5009
@@ -6166,7 +6065,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         105.5521,
         11.6172
@@ -6187,7 +6086,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.7333,
         11.3023
@@ -6197,7 +6096,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.5382,
         11.3417
@@ -6207,7 +6106,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.538,
         11.3727
@@ -6227,7 +6126,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8894,
         13.4318
@@ -6268,7 +6167,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.5857,
         10.5651
@@ -6279,7 +6178,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.6153,
         10.5327
@@ -6330,7 +6229,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         102.7603,
         12.1271
@@ -6340,7 +6239,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.9498,
         13.3614
@@ -6350,7 +6249,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.0812,
         13.2828
@@ -6381,7 +6280,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.9736,
         13.3381
@@ -6401,7 +6300,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8537,
         13.4238
@@ -6431,7 +6330,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.9594,
         13.3361
@@ -6481,7 +6380,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.1189,
         13.5355
@@ -6491,7 +6390,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8948,
         13.4351
@@ -6512,7 +6411,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8977,
         13.3397
@@ -6522,7 +6421,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.7473,
         11.797
@@ -6542,7 +6441,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.0809,
         13.6076
@@ -6552,7 +6451,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.1365,
         12.9497
@@ -6562,7 +6461,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.1586,
         10.6697
@@ -6582,7 +6481,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         104.9165,
         11.5804
@@ -6592,7 +6491,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.3389,
         11.4663
@@ -6602,7 +6501,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.3481,
         11.47
@@ -6622,7 +6521,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "plage",
       "coord": [
         104.2962,
         10.4792
@@ -6633,7 +6532,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.2963,
         10.4792
@@ -6654,7 +6553,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.1478,
         13.5254
@@ -6664,7 +6563,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.9163,
         11.5724
@@ -6674,7 +6573,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         104.7908,
         11.5634
@@ -6684,7 +6583,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         104.9037,
         11.5721
@@ -6694,7 +6593,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.9244,
         11.5766
@@ -6704,7 +6603,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.9466,
         13.9385
@@ -6715,7 +6614,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         106.6995,
         13.1587
@@ -6736,7 +6635,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         106.4976,
         13.1051
@@ -6746,7 +6645,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.1799,
         10.6049
@@ -6776,7 +6675,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         104.9265,
         11.5543
@@ -6786,7 +6685,7 @@
       "tier": "C"
     },
     {
-      "cat": "memoire",
+      "cat": "patrimoine",
       "coord": [
         104.9168,
         11.5843
@@ -6808,7 +6707,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         102.3254,
         13.4137
@@ -6819,7 +6718,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         102.7042,
         12.2251
@@ -6830,7 +6729,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.5177,
         10.6043
@@ -6841,7 +6740,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.3138,
         12.0292
@@ -6851,7 +6750,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         103.198,
         13.101
@@ -6861,7 +6760,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         102.7205,
         13.7975
@@ -6871,7 +6770,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         106.0614,
         13.9179
@@ -6882,7 +6781,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.7319,
         14.2383
@@ -6892,7 +6791,7 @@
       "tier": "C"
     },
     {
-      "cat": "memoire",
+      "cat": "patrimoine",
       "coord": [
         104.9153,
         11.5834
@@ -6909,16 +6808,6 @@
       ],
       "id": "osm:node/13083954134",
       "nom": "PPC 60M",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        104.8921,
-        11.4747
-      ],
-      "id": "osm:node/13083954139",
-      "nom": "Coffee Berry",
       "tier": "C"
     },
     {
@@ -6942,7 +6831,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         104.8921,
         11.4591
@@ -6992,7 +6881,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.7032,
         12.1665
@@ -7012,7 +6901,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "site_archeo",
       "coord": [
         103.6496,
         13.7376
@@ -7062,7 +6951,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         103.9841,
         13.4653
@@ -7092,7 +6981,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "site_archeo",
       "coord": [
         103.8552,
         13.4415
@@ -7102,7 +6991,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8724,
         13.4529
@@ -7122,7 +7011,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.9221,
         11.577
@@ -7132,7 +7021,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.95,
         11.5507
@@ -7142,7 +7031,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         105.8971,
         13.9508
@@ -7153,7 +7042,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         104.052,
         11.3857
@@ -7163,23 +7052,13 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.8619,
         13.3848
       ],
       "id": "osm:node/13711280647",
       "nom": "Ostriches",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        103.8623,
-        13.3849
-      ],
-      "id": "osm:node/13711286802",
-      "nom": "Ducks",
       "tier": "C"
     },
     {
@@ -7203,7 +7082,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.8627,
         13.3861
@@ -7213,7 +7092,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.8629,
         13.3861
@@ -7223,7 +7102,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.8622,
         13.3847
@@ -7233,7 +7112,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.8623,
         13.3845
@@ -7243,7 +7122,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.8623,
         13.3846
@@ -7253,7 +7132,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.8623,
         13.3847
@@ -7263,7 +7142,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.8623,
         13.3845
@@ -7273,7 +7152,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         104.9161,
         11.5368
@@ -7304,7 +7183,7 @@
       "tier": "C"
     },
     {
-      "cat": "marche",
+      "cat": "patrimoine",
       "coord": [
         104.9272,
         11.5741
@@ -7336,7 +7215,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "memoire",
       "coord": [
         104.902,
         11.4844
@@ -7346,7 +7225,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "marche",
       "coord": [
         103.8544,
         13.3525
@@ -7356,7 +7235,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "marche",
       "coord": [
         103.8551,
         13.3529
@@ -7366,7 +7245,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8771,
         13.4679
@@ -7406,23 +7285,13 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.7692,
         13.419
       ],
       "id": "osm:way/199655901",
       "nom": "ព្រះថ្កោល",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        103.9331,
-        11.185
-      ],
-      "id": "osm:way/199999690",
-      "nom": "Thmor Roung National Resort",
       "tier": "C"
     },
     {
@@ -7456,7 +7325,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.0999,
         14.0709
@@ -7466,7 +7335,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "eau",
       "coord": [
         103.118,
         14.0721
@@ -7476,7 +7345,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.7486,
         13.4082
@@ -7486,7 +7355,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         104.9312,
         11.5625
@@ -7506,7 +7375,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.932,
         11.5622
@@ -7516,7 +7385,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.0221,
         13.4182
@@ -7526,27 +7395,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
-      "coord": [
-        105.1934,
-        12.1895
-      ],
-      "id": "osm:way/240746749",
-      "nom": "Teuk Chha Resort",
-      "tier": "C"
-    },
-    {
-      "cat": "ville",
-      "coord": [
-        105.1471,
-        12.4908
-      ],
-      "id": "osm:way/241202802",
-      "nom": "6 Makara Stung Chinith Resort",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.0553,
         11.7239
@@ -7566,7 +7415,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.5391,
         13.7836
@@ -7606,7 +7455,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "site_archeo",
       "coord": [
         103.7452,
         13.4372
@@ -7626,7 +7475,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.9383,
         11.6401
@@ -7636,7 +7485,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         102.7373,
         13.8435
@@ -7657,7 +7506,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         106.003,
         13.5405
@@ -7677,7 +7526,7 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
+      "cat": "site_archeo",
       "coord": [
         104.0259,
         13.6782
@@ -7708,7 +7557,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         103.9011,
         13.4327
@@ -7718,7 +7567,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.9789,
         10.7034
@@ -7738,7 +7587,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.959,
         10.7128
@@ -7748,7 +7597,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.9625,
         10.6949
@@ -7768,7 +7617,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.1586,
         10.6698
@@ -7788,7 +7637,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.7833,
         11.5458
@@ -7819,7 +7668,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.1605,
         12.0498
@@ -7829,7 +7678,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.8192,
         13.3505
@@ -7859,7 +7708,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.4616,
         11.9747
@@ -7890,7 +7739,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         103.8731,
         13.4461
@@ -7940,7 +7789,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.0764,
         10.6199
@@ -7950,7 +7799,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.7576,
         11.8651
@@ -7960,7 +7809,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         105.4394,
         11.9999
@@ -7970,7 +7819,7 @@
       "tier": "C"
     },
     {
-      "cat": "point_de_vue",
+      "cat": "patrimoine",
       "coord": [
         104.9565,
         11.5169
@@ -8000,7 +7849,7 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
+      "cat": "patrimoine",
       "coord": [
         104.955,
         11.5165
@@ -8010,7 +7859,7 @@
       "tier": "C"
     },
     {
-      "cat": "eau",
+      "cat": "patrimoine",
       "coord": [
         104.9541,
         11.5171
@@ -8030,7 +7879,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.0096,
         10.6613
@@ -8050,7 +7899,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "eau",
       "coord": [
         103.9741,
         13.3515
@@ -8070,7 +7919,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.9712,
         13.3443
@@ -8080,7 +7929,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.8853,
         11.6786
@@ -8090,7 +7939,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.1889,
         13.4538
@@ -8100,7 +7949,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         104.5446,
         13.7768
@@ -8120,7 +7969,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "eau",
       "coord": [
         105.4488,
         12.0011
@@ -8130,7 +7979,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         104.9433,
         11.5419
@@ -8140,7 +7989,7 @@
       "tier": "C"
     },
     {
-      "cat": "site_archeo",
+      "cat": "patrimoine",
       "coord": [
         104.9086,
         11.4768
@@ -8200,7 +8049,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         107.5355,
         12.5377
@@ -8240,7 +8089,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.1436,
         11.4109
@@ -8261,7 +8110,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.2667,
         14.3492
@@ -8284,7 +8133,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         104.8758,
         11.4992
@@ -8334,7 +8183,7 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8698,
         12.5401
@@ -8364,7 +8213,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         104.867,
         11.5495
@@ -8374,7 +8223,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         103.8551,
         13.3504
@@ -8384,7 +8233,7 @@
       "tier": "C"
     },
     {
-      "cat": "nature",
+      "cat": "patrimoine",
       "coord": [
         103.198,
         13.1007
@@ -8394,17 +8243,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
-      "coord": [
-        103.1982,
-        13.0935
-      ],
-      "id": "osm:node/277770268",
-      "nom": "Cambodia Post Office",
-      "tier": "C"
-    },
-    {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         104.9122,
         11.5584
@@ -8444,7 +8283,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         104.9372,
         11.5556
@@ -8454,17 +8293,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
-      "coord": [
-        104.9201,
-        11.582
-      ],
-      "id": "osm:node/1801630534",
-      "nom": "Chenda Polyclinic",
-      "tier": "C"
-    },
-    {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         103.1853,
         13.1115
@@ -8484,7 +8313,7 @@
       "tier": "C"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         103.1991,
         13.101

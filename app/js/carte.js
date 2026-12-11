@@ -803,6 +803,18 @@ function monterInfobulle() {
 
   const remplir = (p) => {
     bulle.replaceChildren();
+    // la vignette rend le survol reconnaissable d'un coup d'œil ; elle n'est chargée que
+    // maintenant, donc elle ne coûte rien au chargement de la carte
+    if (p.thumb) {
+      const img = document.createElement('img');
+      img.className = 'infobulle-image';
+      img.src = `../data/${slug}/${p.thumb}`;
+      img.alt = '';
+      img.width = 120;
+      img.height = 80;
+      img.loading = 'lazy';
+      bulle.append(img);
+    }
     const titre = document.createElement('p');
     titre.className = 'infobulle-titre';
     titre.textContent = p.nom;

@@ -1073,3 +1073,12 @@ body.avec-nav-flottante .filtres {
   font-family: var(--f-mono);
   font-size: 0.7rem;
 }
+
+.infobulle-image {
+  display: block;
+  width: 168px;
+  height: 104px;
+  object-fit: cover;
+  border-radius: calc(var(--r1) - 2px);
+  margin-bottom: var(--e2);
+}

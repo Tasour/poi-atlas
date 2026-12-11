@@ -38,9 +38,42 @@ export const UNESCO = [
 
 const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function requete(url, options, { cache, nom, tentatives = 3, timeout = 180000 }) {
-  const fichier = cache ? join(cache, `${nom}.json`) : null;
-  if (fichier && existsSync(fichier)) return JSON.parse(readFileSync(fichier, 'utf8'));
+/**
+ * Empreinte courte et stable d'une demande de cache. Le nom du fichier ne peut pas être
+ * `wikidata.json` : le premier pays remplirait le cache et **tous les suivants recevraient
+ * son vivier** — mesuré : la Malaisie a hérité des 1 003 entités du Cambodge.
+ */
+function empreinteDe(valeur) {
+  return createHash('sha1').update(JSON.stringify(valeur)).digest('hex').slice(0, 12);
+}
+
+/**
+ * Lit un cache **et vérifie son manifeste**. Un cache dont le périmètre ne correspond pas
+ * à la demande est ignoré : une reconstruction coûte moins cher qu'une donnée fausse.
+ * @returns {object|null}
+ */
+function lireCacheValide(fichier, attendu) {
+  if (!fichier || !existsSync(fichier)) return null;
+  try {
+    const doc = JSON.parse(readFileSync(fichier, 'utf8'));
+    const m = doc?._manifeste;
+    if (!m) return null; // ancien cache, sans manifeste : on ne lui fait pas confiance
+    if (m.empreinte !== attendu.empreinte) return null;
+    if (JSON.stringify(m.bbox) !== JSON.stringify(attendu.bbox)) return null;
+    return doc.donnees ?? null;
+  } catch {
+    return null;
+  }
+}
+
+async function requete(url, options, { cache, nom, perimetre = {}, tentatives = 3, timeout = 180000 }) {
+  // le périmètre (bbox, pays, sources) fait partie du nom **et** du manifeste
+  const empreinte = empreinteDe({ nom, ...perimetre });
+  const fichier = cache ? join(cache, `${nom}-${empreinte}.json`) : null;
+  const attendu = { empreinte, bbox: perimetre.bbox ?? null };
+
+  const enCache = lireCacheValide(fichier, attendu);
+  if (enCache) return enCache;
 
   let derniere = null;
   for (let i = 1; i <= tentatives; i++) {
@@ -51,11 +84,26 @@ async function requete(url, options, { cache, nom, tentatives = 3, timeout = 180
         if (r.status !== 429 && r.status < 500) break;
       } else {
         const texte = await r.text();
+        const donnees = JSON.parse(texte);
         if (fichier) {
           mkdirSync(cache, { recursive: true });
-          writeFileSync(fichier, texte);
+          writeFileSync(
+            fichier,
+            JSON.stringify({
+              _manifeste: {
+                version: 2,
+                nom,
+                empreinte,
+                bbox: perimetre.bbox ?? null,
+                pays_qid: perimetre.pays_qid ?? null,
+                construit: new Date().toISOString(),
+                url,
+              },
+              donnees,
+            }),
+          );
         }
-        return JSON.parse(texte);
+        return donnees;
       }
     } catch (e) {
       derniere = e;
@@ -67,27 +115,34 @@ async function requete(url, options, { cache, nom, tentatives = 3, timeout = 180
 
 // ---------------------------------------------------------------- sources
 
-/** Wikidata : types retenus (sous-classes incluses), pays Cambodge, avec coordonnées. */
-export async function depuisWikidata({ cache, bbox = BBOX_CAMBOGE }) {
+/**
+ * Wikidata : types retenus (sous-classes incluses), **pays demandé**, avec coordonnées.
+ *
+ * Le pays était codé en dur (`wd:Q424`, Cambodge) : la Malaisie recevait le vivier
+ * cambodgien, 100 % exclu par sa bbox. Le QID fait désormais partie de la requête.
+ */
+export async function depuisWikidata({ cache, bbox = BBOX_CAMBOGE, pays_qid = 'Q424' }) {
   const valeurs = Object.keys(CLASSES).map((q) => `wd:${q}`).join(' ');
+  // la langue des libellés suit le pays : le khmer n'aide pas pour la Malaisie
+  const langues = String(process.env.POI_ATLAS_LANGUES ?? 'fr,en').split(',').join('","');
   const requeteSparql = `
 SELECT ?item ?itemLabel ?coord ?image ?sitelinks ?frwiki ?enwiki (GROUP_CONCAT(DISTINCT ?alt; separator="|") AS ?alias) WHERE {
   VALUES ?racine { ${valeurs} }
   ?item wdt:P31/wdt:P279* ?racine .
-  ?item wdt:P17 wd:Q424 ; wdt:P625 ?coord .
+  ?item wdt:P17 wd:${pays_qid} ; wdt:P625 ?coord .
   ?item wikibase:sitelinks ?sitelinks . FILTER(?sitelinks >= 1)
   OPTIONAL { ?item wdt:P18 ?image }
   OPTIONAL { ?item skos:altLabel ?alt . FILTER(LANG(?alt) IN ("fr", "en", "km")) }
   OPTIONAL { ?frwiki schema:about ?item ; schema:isPartOf <https://fr.wikipedia.org/> . }
   OPTIONAL { ?enwiki schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en,km". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "${langues}.", "fr,en". }
 }
 GROUP BY ?item ?itemLabel ?coord ?image ?sitelinks ?frwiki ?enwiki
 LIMIT 3000`;
   const doc = await requete(
     'https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(requeteSparql),
     { headers: { 'user-agent': 'poi-atlas/0.1 (+https://github.com/Tasour/poi-atlas)', accept: 'application/sparql-results+json' } },
-    { cache, nom: 'wikidata' },
+    { cache, nom: 'wikidata', perimetre: { bbox, pays_qid } },
   );
   return (doc.results?.bindings ?? []).map((b) => {
     const m = b.coord.value.match(/Point\(([-\d.]+) ([-\d.]+)\)/);
@@ -134,7 +189,7 @@ out center tags 2000;`;
   const doc = await requete(
     'https://overpass-api.de/api/interpreter',
     { method: 'POST', headers: { 'user-agent': 'poi-atlas/0.1 (+https://github.com/Tasour/poi-atlas)' }, body: 'data=' + encodeURIComponent(corps) },
-    { cache, nom: 'overpass' },
+    { cache, nom: 'overpass', perimetre: { bbox } },
   );
   return (doc.elements ?? [])
     .filter((x) => x.tags?.name && etiquetteSolide(x.tags))
@@ -479,11 +534,18 @@ export async function titresLocaux({ ids, langue = 'km', cache, limite = 200 }) 
 }
 
 /** Construit le vivier complet et l'écrit. I/O : à appeler depuis un script. */
-export async function construirePool({ cache, bbox = BBOX_CAMBOGE, sources = ['wikidata', 'overpass'] } = {}) {
+export async function construirePool({
+  cache,
+  bbox = BBOX_CAMBOGE,
+  pays_qid = 'Q424',
+  langues = 'fr,en',
+  sources = ['wikidata', 'overpass'],
+} = {}) {
+  process.env.POI_ATLAS_LANGUES = langues;
   const bruts = [];
   const erreurs = [];
   const chargeurs = {
-    wikidata: () => depuisWikidata({ cache, bbox }),
+    wikidata: () => depuisWikidata({ cache, bbox, pays_qid }),
     overpass: () => depuisOverpass({ cache, bbox }),
     wikivoyage: () =>
       depuisWikivoyageLieux({ cache, geocoder: (nom, o) => import('./geocoder.mjs').then((g) => g.geocoder(nom, o)) }),
@@ -514,8 +576,43 @@ export async function construirePool({ cache, bbox = BBOX_CAMBOGE, sources = ['w
     ...admission(e, { bbox }),
   }));
 
+  // Invariants vérifiés avant toute requête : un vivier vide ou incohérent ne doit pas
+  // lancer un crawl de 2 000 pages. Mesure : la Malaisie a crawlée 2 233 pages sur un
+  // vivier dont 100 % des entités étaient exclues pour la même raison.
+  const admis = avecStatut.filter((e) => e.statut === 'admis');
+  const raisons = {};
+  for (const e of avecStatut) {
+    if (e.statut === 'admis') continue;
+    raisons[e.raison ?? 'inconnu'] = (raisons[e.raison ?? 'inconnu'] ?? 0) + 1;
+  }
+  const total = avecStatut.length;
+  const [raisonDominante, compteDominant] = Object.entries(raisons).sort((a, b) => b[1] - a[1])[0] ?? [null, 0];
+
+  const problemes = [];
+  if (total > 0 && admis.length === 0) {
+    problemes.push({
+      code: 'vivier_vide',
+      message: `0 entité admise sur ${total} — ${raisonDominante ?? 'aucune raison'}`,
+    });
+  }
+  if (total > 0 && compteDominant / total > 0.95 && raisonDominante) {
+    problemes.push({
+      code: 'vivier_incoherent',
+      message: `${Math.round((compteDominant / total) * 100)} % des entités exclues pour « ${raisonDominante} » — périmètre probablement faux`,
+    });
+  }
+  const sansCoord = admis.filter((e) => !Array.isArray(e.coord)).length;
+  if (admis.length && sansCoord / admis.length > 0.5) {
+    problemes.push({
+      code: 'vivier_sans_coordonnees',
+      message: `${sansCoord}/${admis.length} entités admises sans coordonnées`,
+    });
+  }
+
   return {
     bbox,
+    admis: admis.length,
+    problemes,
     construit: new Date().toISOString(),
     // le nom affiché est celui de la source, pas celui du chargeur (overpass → osm)
     sources: sources.map((s) => ({

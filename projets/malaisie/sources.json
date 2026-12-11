@@ -1,0 +1,21 @@
+{
+ "version": "1.0",
+ "domaines": {
+  "fr.wikivoyage.org": {
+   "premiere": "2026-12-11T10:32:18.780Z",
+   "derniere": "2026-12-11T10:32:18.780Z",
+   "pages": 5,
+   "lieux": 0
+  }
+ },
+ "racines": {
+  "fr.wikivoyage.org/wiki": {
+   "premiere": "2026-12-11T10:32:18.780Z",
+   "derniere": "2026-12-11T10:32:18.780Z",
+   "pages": 5,
+   "lieux": 0,
+   "run": "20261211T103004-malaisie"
+  }
+ },
+ "requetes": []
+}

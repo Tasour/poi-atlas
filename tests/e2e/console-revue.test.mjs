@@ -70,17 +70,23 @@ test('la file est FIFO : le cas le plus ancien passe en premier', async () => {
 });
 
 test('la touche F enregistre une fusion et avance la file', async () => {
-  const avant = await page.textContent('#revue-compte');
-  assert.match(avant, /0 arbitré/);
+  // On n'asserte pas un compte absolu : le run simulé avance pendant le test et fait
+  // varier les totaux. On vérifie ce qui compte — le cas à l'écran est arbitré et quitte
+  // la file.
+  const cas = await page.getAttribute('.duel', 'data-cas');
+  assert.ok(cas, 'le cas affiché doit porter son identifiant');
 
   await page.keyboard.press('f');
-  await page.waitForFunction(() => /1 arbitré/.test(document.querySelector('#revue-compte').textContent), null, {
-    timeout: 10000,
-  });
+  await page.waitForFunction(
+    (id) => document.querySelector('.duel')?.dataset.cas !== id,
+    cas,
+    { timeout: 10000 },
+  );
 
   const d = await (await fetch(`${serveur.url}/api/decisions?run=${run}`)).json();
-  assert.equal(d.arbitres, 1);
-  assert.equal(d.lignes[0].action, 'fusionner');
+  const ligne = d.lignes.find((l) => l.cas === cas);
+  assert.ok(ligne, `aucune décision enregistrée pour ${cas}`);
+  assert.equal(ligne.action, 'fusionner');
 });
 
 test('la decision survit a un rechargement de la page', async () => {

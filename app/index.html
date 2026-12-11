@@ -89,7 +89,13 @@
     </template>
 
     <script type="module" src="js/menu.js"></script>
-      <script type="module">import { monterNav } from './js/nav.mjs';
-monterNav({ flottante: false });</script>
+      <script type="module">
+        import { monterNav } from './js/nav.mjs';
+        import { monterRechercheGlobale } from './js/recherche.mjs';
+
+        monterNav({ flottante: false });
+        // ⌘K : la recherche globale survit à toutes les pages du catalogue
+        monterRechercheGlobale();
+      </script>
   </body>
 </html>

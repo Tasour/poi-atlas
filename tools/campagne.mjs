@@ -117,9 +117,31 @@ export async function lancerCampagne({
     const pool = await construirePool({
       cache: cachePool ?? join(racine, '.cache', 'pool'),
       bbox: pays.bbox,
+      pays_qid: pays.pays_qid,
+      langues: (pays.langues ?? ['fr', 'en']).join(','),
       sources: sources.filter((s) => s !== 'serp'),
     });
     ecrirePool(dossier, pool);
+
+    // Un vivier incohérent doit arrêter la campagne AVANT le crawl : crawler 2 000 pages
+    // pour un vivier dont 100 % des entités sont exclues ne peut rien produire.
+    if (pool.problemes?.length) {
+      for (const p of pool.problemes) {
+        journal.log('error', `vivier : ${p.code} — ${p.message}`);
+      }
+      journal.ecrire({
+        t: 'stage.done',
+        le: new Date().toISOString(),
+        etage: 'pool',
+        resume: { total: pool.total, admis: pool.admis, problemes: pool.problemes },
+      });
+      journal.ecrire({
+        t: 'run.done',
+        le: new Date().toISOString(),
+        resume: { ...resume, arret: 'vivier_invalide', problemes: pool.problemes },
+      });
+      return { id: identifiant, dossier, resume: { ...resume, arret: 'vivier_invalide' } };
+    }
 
     for (const e of pool.entites) {
       journal.ecrire({
@@ -392,6 +414,40 @@ export async function lancerCampagne({
       });
       journal.item('mentions', url, 0, { nouveaux_poi: 0 });
     }
+    resume.entites = parEntite.size;
+
+    // ---- 5bis. lieux cités que le vivier ne connaît pas.
+    // On ne demande au modèle que pour les pages que le gazetteer n'a pas expliquées :
+    // c'est exactement là qu'il est utile, et cela borne le coût.
+    if (ia && corpus.size) {
+      const ta = await import('./ia.mjs');
+      if (await ta.disponible()) {
+        const connus = new Set(admis.map((e) => e.nom));
+        const muettes = [...corpus.entries()].filter(([url]) => !parEntite.has(url)).slice(0, 40);
+        let trouves = 0;
+        for (const [url, texte] of muettes) {
+          const lieux = await ta.lieuxHorsVivier(texte.slice(0, 3000), [...connus]);
+          if (!lieux?.length) continue;
+          for (const l of lieux.slice(0, 5)) {
+            // `lieuxHorsVivier` a déjà vérifié l'extrait verbatim ; on ajoute en file de revue,
+            // jamais en admission directe
+            pool.entites.push({
+              id: `modele-${l.nom.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 40)}`,
+              nom: l.nom,
+              statut: 'a_verifier',
+              source: 'modele',
+              evidence: { extrait: l.extrait, source_url: url },
+            });
+            connus.add(l.nom);
+            trouves++;
+          }
+        }
+        resume.modele_hors_vivier = trouves;
+        journal.log('info', `${trouves} lieu(x) hors vivier proposé(s) par le modèle, en file de revue`);
+        journal.item('mentions', `${trouves} hors vivier`, 0, {});
+      }
+    }
+
     resume.entites = parEntite.size;
     journal.ecrire({
       t: 'stage.done',

@@ -7,15 +7,15 @@
         107.6,
         14.7
       ],
-      "count": 830,
+      "count": 813,
       "cover": "img/q43473-800.avif",
       "maj": "2026-12-11",
       "nom": "Cambodge",
       "slug": "cambodge",
       "tiers": {
         "A": 24,
-        "B": 74,
-        "C": 732
+        "B": 72,
+        "C": 717
       }
     },
     {
@@ -25,15 +25,15 @@
         105.7,
         20.5
       ],
-      "count": 116,
-      "cover": "img/q45949-800.avif",
+      "count": 834,
+      "cover": "img/q815470-800.avif",
       "maj": "2026-12-11",
       "nom": "Thaïlande",
       "slug": "thailande",
       "tiers": {
-        "A": 0,
-        "B": 2,
-        "C": 114
+        "A": 2,
+        "B": 4,
+        "C": 828
       }
     }
   ],

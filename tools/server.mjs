@@ -23,6 +23,9 @@ import { projeter } from '../app/js/projection.mjs';
 import { MIME, resoudre } from '../scripts/serve.mjs';
 import { listerSlugs, lireProjet, resumeTuile, validerProjet, ecrireProjet } from './projets.mjs';
 
+/** Projections réutilisées tant que le journal n'a pas bougé. */
+const cacheProjections = new Map();
+
 /** Journaux vivants, par identifiant de run. */
 const journaux = new Map();
 
@@ -35,6 +38,29 @@ function lireJournal(dossierRuns, id) {
     .map((l, i) => ({ ...JSON.parse(l), _seq: i + 1 }));
 }
 
+/**
+ * Projection d'un run, réutilisée tant que le journal n'a pas bougé.
+ *
+ * Mesure : `/api/runs` projetait **tous** les journaux à chaque appel — dont un de 3 Mo —
+ * et l'ouverture de la console prenait 24 secondes. Le cache est la correction, pas un
+ * allègement de l'affichage.
+ */
+function projectionDe(dossierRuns, id) {
+  const fichier = join(dossierRuns, id, 'events.jsonl');
+  if (!existsSync(fichier)) return null;
+  const st = statSync(fichier);
+  const cle = `${id}:${st.size}:${st.mtimeMs}`;
+  const cache = cacheProjections.get(cle);
+  if (cache) return { evenements: cache.evenements, projection: cache.projection };
+
+  const evenements = lireJournal(dossierRuns, id);
+  if (!evenements) return null;
+  const projection = projeter(evenements);
+  cacheProjections.set(cle, { evenements, projection });
+  if (cacheProjections.size > 32) cacheProjections.delete(cacheProjections.keys().next().value);
+  return { evenements, projection };
+}
+
 function listerRuns(dossierRuns) {
   const dir = dossierRuns;
   if (!existsSync(dir)) return [];
@@ -43,8 +69,9 @@ function listerRuns(dossierRuns) {
     .sort()
     .reverse()
     .map((id) => {
-      const evenements = lireJournal(dossierRuns, id);
-      const etat = projeter(evenements ?? []);
+      const lu = projectionDe(dossierRuns, id);
+      const evenements = lu?.evenements ?? [];
+      const etat = lu?.projection ?? projeter([]);
       // Une campagne tuée (crash, redémarrage, SIGKILL) reste « en cours » pour toujours,
       // et bloque la relance du projet. On la déclare interrompue après 15 min de silence.
       let etatRun = etat.run.etat;
@@ -63,6 +90,10 @@ function listerRuns(dossierRuns) {
         pages: etat.compteurs.pages,
         poi: etat.compteurs.poi,
         erreurs: etat.compteurs.erreurs,
+        // l'étage en cours et l'âge du dernier événement : de quoi savoir si ça avance
+        // sans ouvrir le dashboard
+        etage: (etat.etages ?? []).find((e) => e.etat === 'en cours')?.id ?? null,
+        dernier: (evenements ?? []).at(-1)?.le ?? null,
       };
     });
 }
@@ -228,9 +259,14 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
 
     if (url.pathname === '/api/state') {
       const id = url.searchParams.get('run');
-      const evenements = lireJournal(RACINE_RUNS, id);
-      if (!evenements) return json(res, 404, { erreur: `run inconnu : ${id}` });
-      return json(res, 200, projeter(evenements));
+      const fichier = join(RACINE_RUNS, id, 'events.jsonl');
+      if (!existsSync(fichier)) return json(res, 404, { erreur: `run inconnu : ${id}` });
+
+      // Un journal de 3 Mo reparsé à chaque requête coûte cher pour rien : la projection est
+      // réutilisée tant que le fichier n'a pas bougé (taille + mtime).
+      const lu = projectionDe(RACINE_RUNS, id);
+      if (!lu) return json(res, 404, { erreur: `run inconnu : ${id}` });
+      return json(res, 200, lu.projection);
     }
 
     if (url.pathname === '/events') {
@@ -246,13 +282,20 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
       });
       res.write(': connecté\n\n');
 
-      const depuis = Number(req.headers['last-event-id'] ?? 0) || 0;
+      const veutTout = url.searchParams.get('depuis') === 'debut';
+      const depuisEntete = Number(req.headers['last-event-id'] ?? 0) || 0;
       const envoi = (e, seq) => {
         res.write(`id: ${seq}\ndata: ${JSON.stringify(e)}\n\n`);
       };
 
-      // rattrapage : tout ce qui a été écrit avant la connexion
+      // Mesure : le journal d'un run de 1 673 pages fait 13 188 événements. Les rejouer
+      // tous à l'ouverture faisait geler la console (un rendu par message). Par défaut on
+      // démarre donc à la fin ; `?depuis=debut` reste disponible pour le mode rejeu.
       const existants = lireJournal(RACINE_RUNS, id) ?? [];
+      const depuis = Math.max(
+        depuisEntete,
+        veutTout ? 0 : Math.max(0, existants.length - 200),
+      );
       for (const e of existants) if (e._seq > depuis) envoi(e, e._seq);
 
       // puis deux sources possibles : le journal vivant, ou la fin de fichier
@@ -344,6 +387,16 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
         plafond: Math.min(6000, Number(o.plafond) || 6000),
         id,
       };
+
+      // Une seule campagne lourde à la fois : le modèle local, Valhalla et le réseau sont
+      // partagés. Deux campagnes en parallèle se disputent le même GPU et le même Nominatim.
+      const enCours = listerRuns(RACINE_RUNS).filter((r) => r.etat === 'en cours');
+      if (enCours.length) {
+        return json(res, 409, {
+          erreur: 'une campagne est déjà en cours',
+          details: enCours.map((r) => ({ id: r.id, pages: r.pages, depuis: r.debut })),
+        });
+      }
 
       const enfant = spawn(process.execPath, ['scripts/campagne-cli.mjs', JSON.stringify(options)], {
         cwd: racine,

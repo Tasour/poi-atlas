@@ -8,6 +8,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSy
 import { isAbsolute, join } from 'node:path';
 import { LARGEURS, nomFichier, statistiques, taillesPourTier, versFull, versLite } from '../build/poi.mjs';
 import { entreeDestination, manifesteServiceWorker, metaDestination } from '../build/manifeste.mjs';
+import { auditerPays } from './audit-pays.mjs';
 
 /** Fusionne une destination dans un catalogue existant, par slug, trié par slug.
  *  Construire la Thaïlande ne doit pas effacer le Cambodge. */
@@ -46,7 +47,7 @@ export async function construire({
   kmlDir = 'kml',
   log = () => {},
 }) {
-  const dest = master.destination;
+  let dest = master.destination;
   const racineData = isAbsolute(sortie) ? sortie : join(racine, sortie);
   const dirData = join(racineData, dest.slug);
   const dirImg = join(dirData, 'img');
@@ -156,6 +157,17 @@ export async function construire({
       existant = null;
     }
   }
+
+  // audit géométrique : la bbox a déjà laissé passer 692 entités cambodgiennes en Thaïlande
+  const audit = auditerPays(master, racine);
+  writeFileSync(
+    join(racineData, master.destination.slug, 'audit.json'),
+    JSON.stringify({ ...audit, genere_le: new Date().toISOString().slice(0, 10) }, null, 1),
+  );
+  if (audit.verdict === 'invalide') {
+    log(`  ⚠ audit : ${audit.hors}/${audit.entites} entité(s) hors du pays — tuile marquée`);
+  }
+  dest = { ...dest, audit };
 
   const entree = entreeDestination({
     destination: dest,

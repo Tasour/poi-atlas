@@ -942,6 +942,95 @@ features:
     garde: "Un itineraire sans borne affichee est une affirmation"
 
   # ---- P36 · sources, publication, tuiles, calibrage -------------------------
+  - id: FEAT-377
+    phase: P40
+    titre: "Un vivier vide ou incoherent arrete la campagne avant le crawl"
+    statut: done
+    tests:
+      - tests/unit/vivier.test.mjs::un vivier vide produit des problemes, pas un silence
+      - tests/unit/vivier.test.mjs::un vivier plausible ne produit aucun probleme
+    preuve: docs/evidence/P40-vivier.md
+    garde: "La Malaisie a crawle 2 233 pages sur un vivier dont 100 % des entites etaient exclues"
+
+  - id: FEAT-378
+    phase: P40
+    titre: "L audit geometrique verifie que la donnee publiee est dans son pays"
+    statut: done
+    tests:
+      - tests/unit/vivier.test.mjs::l audit geometrique refuse un pays dont les lieux sont ailleurs
+      - tests/unit/vivier.test.mjs::l audit geometrique accepte un pays coherent
+    preuve: docs/evidence/P40-vivier.md
+    garde: "La bbox a admis 692 entites cambodgiennes en Thailande"
+
+  - id: FEAT-379
+    phase: P40
+    titre: "Un nom fait uniquement de mots descriptifs n est pas une destination"
+    statut: done
+    tests:
+      - tests/unit/categories.test.mjs::un nom generique pluriel ou animalier est ecarte
+      - tests/unit/categories.test.mjs::un commerce ou une clinique n est pas une destination
+      - tests/unit/categories.test.mjs::un vrai lieu garde son nom meme s il contient un mot courant
+    preuve: docs/evidence/P40-vivier.md
+    garde: "« Waterfall », « Cave » et « Bouddha couche » etaient publies comme destinations"
+
+  - id: FEAT-375
+    phase: P39
+    titre: "La console ne gèle plus sur un journal de plusieurs milliers d evenements"
+    statut: done
+    tests:
+      - tests/e2e/console-bas.test.mjs::le flux porte une ligne d etat qui dit ou on en est
+      - tests/e2e/console-bas.test.mjs::flux et journal sont cote a cote sur grand ecran
+    preuve: docs/evidence/P39-console.md
+    garde: "13 188 evenements rejoues avec un rendu par message figeaient l onglet 24 s"
+
+  - id: FEAT-376
+    phase: P39
+    titre: "Une tuile dont la campagne tourne mene au dashboard de ce run"
+    statut: done
+    tests:
+      - tests/e2e/console-bas.test.mjs::une tuile dont le run tourne mene au dashboard de ce run
+    preuve: docs/evidence/P39-console.md
+    garde: "Cliquer pour savoir ou en est une campagne est un aller-retour inutile"
+
+  - id: FEAT-371
+    phase: P38
+    titre: "Le modele propose les lieux hors vivier, en file de revue, jamais en admission"
+    statut: done
+    tests:
+      - "tests/unit/ia.test.mjs::un lieu invente est rejete : l extrait ne figure pas dans le texte"
+      - tests/unit/ia.test.mjs::un lieu avec un extrait exact est retenu
+    preuve: docs/evidence/P38-reste.md
+    garde: "Un lieu invente par le modele est pire qu un lieu manquant"
+
+  - id: FEAT-372
+    phase: P38
+    titre: "Un commerce ou une clinique n est jamais publie comme destination"
+    statut: done
+    tests:
+      - tests/unit/categories.test.mjs::un commerce ou une clinique n est pas une destination
+      - tests/unit/categories.test.mjs::un nom generique pluriel ou animalier est ecarte
+      - tests/unit/categories.test.mjs::un vrai lieu garde son nom meme s il contient un mot courant
+    preuve: docs/evidence/P38-reste.md
+    garde: "« Chenda Polyclinic » et « Coffee Berry » etaient publies comme destinations"
+
+  - id: FEAT-373
+    phase: P38
+    titre: "Une seule campagne lourde a la fois, tous projets confondus"
+    statut: done
+    tests:
+      - tests/e2e/app-campagne.test.mjs::une campagne se lance depuis l app et produit un journal valide
+    preuve: docs/evidence/P38-reste.md
+    garde: "Deux campagnes se disputent le meme GPU et le meme Nominatim"
+
+  - id: FEAT-374
+    phase: P38
+    titre: "La recherche globale ⌘K trouve une destination ou un lieu"
+    statut: done
+    tests:
+      - tests/e2e/catalogue.test.mjs::⌘K ouvre la recherche globale et filtre les destinations
+    preuve: docs/evidence/P38-reste.md
+    garde: "Trouver Tonlé Sap parmi 813 lieux a la main n est pas une recherche"
+
   - id: FEAT-369
     phase: P37
     titre: "Le pre-filtre ecarte le commercial sans appeler le modele"

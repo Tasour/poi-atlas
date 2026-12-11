@@ -1,0 +1,1262 @@
+{
+ "version": "1.0",
+ "domaines": {
+  "tourlane.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 39,
+   "lieux": 0
+  },
+  "tourdumondiste.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 39,
+   "lieux": 0
+  },
+  "thailande-pratique.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "travel.trueid.net": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "th.trip.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "touropia.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "youtube.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 4,
+   "lieux": 0
+  },
+  "kintiewkaan.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "checkinchill.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "generationvoyage.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "voyagetips.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "voyageavecnous.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "petitfute.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lebonroadtrip.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyageursdumonde.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "lesdeuxpetitsbaroudeurs.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "lestrekurieux.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "routard.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 8,
+   "lieux": 0
+  },
+  "lavalisebretonne.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tourismethai.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "levoyaging.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyagefamily.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vietnamdecouverte.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "voyagesautenteo.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "routes-de-thailande.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 4,
+   "lieux": 0
+  },
+  "fram.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "perspectives-de-voyage.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyagesetenfants.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lonelyplanet.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "stippl.io": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "maytimeaway.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "jipsee.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "roadtrip.kap2cap.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "bb-joh.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "blog-trotteuses.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "evaneos.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "myatlas.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "mesptitsboutsdumonde.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "partir.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "chouetteworld.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lagirafequivole.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "la-poze-travel.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "siamroutes.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyageforum.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 9,
+   "lieux": 0
+  },
+  "thai-passion.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "thailandbybus.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "expat.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "l-albatros.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "amoureux-du-monde.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "asiakingtravel.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "tourradar.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "anouveausurlaroute.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "mon-escapade.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sensationsvoyage.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "decathlontravel.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vivreenthailand.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "doublesens.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "noscurieuxvoyageurs.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "noscoeursvoyageurs.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "nomade-aventure.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "maisonsduvoyage.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "befrenchie.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tui.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "selectour.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tourinthailand.travel": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "thailande-et-asie.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "birdsandbicycles.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "bonjourthailande.info": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "komoot.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vivre-en-thailande.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyagethailande.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "phanganist.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "virtual-trip.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "temple-thai.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "mylittlepipedream.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lessecretsdusiam.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "randogpx.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "terdav.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "fr.wikivoyage.org": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "en.wikivoyage.org": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "cm.tourlane.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "linkedin.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "kununu.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "careers.tourlane.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "support.tourlane.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0
+  }
+ },
+ "racines": {
+  "tourlane.fr/asie": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 15,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "tourdumondiste.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 39,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "thailande-pratique.fr/destinations": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "travel.trueid.net": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "th.trip.com/blog": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "touropia.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "youtube.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 4,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "kintiewkaan.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "checkinchill.com/content": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "generationvoyage.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "voyagetips.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "voyageavecnous.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "petitfute.com/actualite": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "lebonroadtrip.fr/article": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "voyageursdumonde.fr/voyage-sur-mesure": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "lesdeuxpetitsbaroudeurs.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "lestrekurieux.fr/voyages-thailande": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "routard.com/fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 5,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "lavalisebretonne.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "tourismethai.fr/actualites": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "levoyaging.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "voyagefamily.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "vietnamdecouverte.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "voyagesautenteo.com/thailande": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "routes-de-thailande.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "generationvoyage.fr/activites": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "fram.fr/thailande": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "perspectives-de-voyage.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "voyagesetenfants.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "lonelyplanet.fr/article": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "stippl.io/fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "maytimeaway.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "thailande-pratique.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "jipsee.fr/asie": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "roadtrip.kap2cap.fr/voyage": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "bb-joh.fr/2025": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "blog-trotteuses.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "evaneos.fr/thailande": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "myatlas.com/LesVir%C3%A9esDesSwan": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "mesptitsboutsdumonde.com/project": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "partir.com/Thailande": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "chouetteworld.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "lagirafequivole.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "la-poze-travel.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "siamroutes.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "voyageforum.com/forum": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 7,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "routard.com/forums": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "voyageforum.com/rechercher": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "thai-passion.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "thailandbybus.com/fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "expat.com/fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "l-albatros.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "routes-de-thailande.com/agence-locale": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "lonelyplanet.fr/destinations": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "amoureux-du-monde.com/destinations": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "asiakingtravel.fr/blog": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "tourradar.fr/n": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "anouveausurlaroute.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "mon-escapade.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "sensationsvoyage.com/destinations": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "decathlontravel.com/blog": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "routes-de-thailande.com/tag": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "vivreenthailand.fr/voyage": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "doublesens.fr/blog": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "noscurieuxvoyageurs.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "noscoeursvoyageurs.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "nomade-aventure.com/voyage-aventure": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "maisonsduvoyage.com/asie": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "routes-de-thailande.com/envie": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "befrenchie.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "tui.fr/bons-plans-voyage": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "selectour.com/magazine": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "tourinthailand.travel/fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "thailande-et-asie.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "birdsandbicycles.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "bonjourthailande.info": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "komoot.com/fr-fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "vivre-en-thailande.com/top-10-plus-belles-cascades-en-thailande-un-voyage-a-travers-des-merveilles-naturelles": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "voyagethailande.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "phanganist.com/fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "virtual-trip.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "temple-thai.com/roi-et": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "mylittlepipedream.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "lessecretsdusiam.com/activite": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "randogpx.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "terdav.com/ps-thailande": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "fr.wikivoyage.org/wiki": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "en.wikivoyage.org/wiki": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "tourlane.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 16,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "cm.tourlane.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "tourlane.fr/l": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "linkedin.com/company": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "kununu.com/de": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "careers.tourlane.com": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "support.tourlane.fr": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "tourlane.fr/afrique": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "tourlane.fr/amerique-centrale": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "tourlane.fr/amerique-du-nord": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  },
+  "tourlane.fr/europe": {
+   "premiere": "2026-12-11T10:46:31.064Z",
+   "derniere": "2026-12-11T10:46:31.064Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T103336-thailande"
+  }
+ },
+ "requetes": [
+  {
+   "requete": "Thaïlande ที่เที่ยว",
+   "run": "20261211T103336-thailande",
+   "le": "2026-12-11T10:39:13.482Z"
+  },
+  {
+   "requete": "Thaïlande เที่ยวไหนดี",
+   "run": "20261211T103336-thailande",
+   "le": "2026-12-11T10:39:13.482Z"
+  },
+  {
+   "requete": "voyage Thaïlande que faire",
+   "run": "20261211T103336-thailande",
+   "le": "2026-12-11T10:39:13.482Z"
+  },
+  {
+   "requete": "Thaïlande roadtrip itinéraire",
+   "run": "20261211T103336-thailande",
+   "le": "2026-12-11T10:39:13.482Z"
+  },
+  {
+   "requete": "Thaïlande à voir incontournables",
+   "run": "20261211T103336-thailande",
+   "le": "2026-12-11T10:39:13.482Z"
+  },
+  {
+   "requete": "Thaïlande forum voyage conseils",
+   "run": "20261211T103336-thailande",
+   "le": "2026-12-11T10:39:13.482Z"
+  },
+  {
+   "requete": "que visiter Thaïlande en 10 jours",
+   "run": "20261211T103336-thailande",
+   "le": "2026-12-11T10:39:13.482Z"
+  },
+  {
+   "requete": "Thaïlande hors des sentiers battus",
+   "run": "20261211T103336-thailande",
+   "le": "2026-12-11T10:39:13.482Z"
+  },
+  {
+   "requete": "meilleure période visiter Thaïlande",
+   "run": "20261211T103336-thailande",
+   "le": "2026-12-11T10:39:13.482Z"
+  },
+  {
+   "requete": "Thaïlande temples cascades nature",
+   "run": "20261211T103336-thailande",
+   "le": "2026-12-11T10:39:13.482Z"
+  }
+ ]
+}

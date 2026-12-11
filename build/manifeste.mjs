@@ -19,6 +19,15 @@ export function entreeDestination({ destination, pois, maj, cover }) {
     maj,
   };
   if (cover) out.cover = cover;
+  // un audit géométrique raté se voit sur la tuile : une donnée fausse visible vaut mieux
+  // qu'une donnée fausse silencieuse
+  if (destination.audit?.verdict === 'invalide') {
+    out.invalide = {
+      hors_pays: destination.audit.hors,
+      entites: destination.audit.entites,
+      exemples: (destination.audit.exemples ?? []).slice(0, 3),
+    };
+  }
   return out;
 }
 

@@ -156,6 +156,53 @@ function rendreBandeauPublier(etat) {
   bandeau.hidden = !(termine && local);
 }
 
+/**
+ * L'historique des campagnes du projet : chaque run avec ses chiffres, pour comparer.
+ * Sans cela, on ne sait jamais si un réglage (requêtes, pré-filtre, seuils) a amélioré
+ * quelque chose — on ne voit que le dernier état.
+ */
+let historiqueCharge = false;
+
+async function rendreHistorique(etat) {
+  const ul = $('#historique');
+  if (!ul) return;
+  const slug = (etat.run?.id ?? '').replace(/^[0-9]{8}T[0-9]{6}-/, '');
+  let runs = [];
+  try {
+    const r = await fetch('/api/runs', { headers: { accept: 'application/json' } });
+    if (!r.ok || !(r.headers.get('content-type') ?? '').includes('json')) return;
+    runs = (await r.json()).runs ?? [];
+  } catch {
+    return; // mode publié : pas d'API, la section reste vide sans erreur
+  }
+
+  const duProjet = runs.filter((x) => !slug || x.id.endsWith(`-${slug}`)).slice(0, 8);
+  ul.replaceChildren();
+  for (const x of duProjet) {
+    const li = document.createElement('li');
+    li.className = 'historique-item';
+    const id = document.createElement('span');
+    id.className = 'historique-id';
+    id.textContent = x.id;
+    const chiffres = document.createElement('span');
+    chiffres.className = 'historique-chiffres';
+    chiffres.textContent =
+      `${x.pages ?? 0} pages · ${x.entites ?? 0} entités · ` +
+      `A ${x.tiers?.A ?? 0} / B ${x.tiers?.B ?? 0} / C ${x.tiers?.C ?? 0}`;
+    const etatEl = document.createElement('span');
+    etatEl.className = 'historique-etat';
+    etatEl.textContent = x.etat ?? '';
+    li.append(id, chiffres, etatEl);
+    ul.append(li);
+  }
+  if (!duProjet.length) {
+    const li = document.createElement('li');
+    li.className = 'note';
+    li.textContent = 'Aucune campagne enregistrée pour ce projet.';
+    ul.append(li);
+  }
+}
+
 function rendreFlux(etat) {
   const ul = $('#flux');
   ul.replaceChildren();
@@ -550,6 +597,9 @@ function rendreRevue(etat) {
 
   const c = restants[0];
   const duel = el('div', 'duel');
+  // identifiant du cas : permet aux tests (et au debug) de savoir quel cas est à l'écran
+  // sans dépendre de son libellé
+  duel.dataset.cas = c.id;
   for (const cote of [c.a, c.b].filter(Boolean)) {
     const boite = el('div', 'duel-cote');
     boite.append(el('h3', null, cote.nom));
@@ -994,6 +1044,10 @@ function rendre(forcer = false) {
     rendreSante(etat);
     rendreFlux(etat);
   rendreBandeauPublier(etat);
+  if (!historiqueCharge) {
+    historiqueCharge = true;
+    rendreHistorique(etat);
+  }
     rendreJournal(etat);
     grapheDebit(etat);
     grapheSaturation(etat);
@@ -1048,13 +1102,21 @@ async function chargerRuns() {
   // et `r.json()` lève « Unexpected non-whitespace character after JSON »
   const r = await fetch('/api/runs');
   if (!r.ok || !(r.headers.get('content-type') ?? '').includes('json')) return [];
-  const { runs } = await r.json();
+  const tous = (await r.json()).runs ?? [];
+  const runs = [...new Map(tous.map((x) => [x.id, x])).values()];
   const select = $('#runs');
   select.replaceChildren();
   for (const r of runs) {
     const o = document.createElement('option');
     o.value = r.id;
-    o.textContent = `${r.id} · ${r.etat} · ${r.pages} pages · ${r.poi} POI`;
+    const age = r.dernier
+      ? Math.max(0, Math.round((Date.now() - new Date(r.dernier).getTime()) / 1000))
+      : null;
+    o.textContent =
+      `${r.id} · ${r.etat} · ${r.pages} pages · ${r.poi} POI` +
+      (r.etat === 'en cours' && age !== null
+        ? ` · ${r.etage ?? ''} · dernier il y a ${age < 90 ? `${age} s` : `${Math.round(age / 60)} min`}`
+        : '');
     select.append(o);
   }
   return runs;
@@ -1063,30 +1125,57 @@ async function chargerRuns() {
 async function rejouer(id, facteur) {
   fermerSource();
   etatUI.evenements = [];
-  const reponse = await fetch(`/api/events?run=${encodeURIComponent(id)}`);
+  // Un journal de 13 000 événements rejoué à 200 ms l'événement prenait 24 secondes.
+  // On borne le rejeu aux derniers événements : au-delà, c'est le direct qui compte.
+  const reponse = await fetch(`/api/events?run=${encodeURIComponent(id)}&limite=1500`);
   if (!reponse.ok || !(reponse.headers.get('content-type') ?? '').includes('json')) return;
   const { evenements } = await reponse.json();
   let precedent = null;
+  let vus = 0;
   for (const e of evenements) {
     if (precedent && facteur > 0) {
       const delta = Math.max(0, (new Date(e.le) - new Date(precedent)) / facteur);
-      if (delta > 0) await new Promise((r) => setTimeout(r, Math.min(delta, 200)));
+      if (delta > 0) await new Promise((r) => setTimeout(r, Math.min(delta, 120)));
     }
     precedent = e.le;
     etatUI.evenements.push(e);
-    if (etatUI.evenements.length % 12 === 0) rendre();
+    // rendu groupé : tous les 40 événements, pas tous les 12 — 13 000 rendus figeaient l'onglet
+    if (++vus % 40 === 0) rendre();
   }
   rendre(true);
 }
 
-function suivre(id) {
+async function suivre(id) {
   fermerSource();
   etatUI.evenements = [];
-  const source = new EventSource(`/events?run=${encodeURIComponent(id)}`);
+
+  // Le direct ne rejoue pas 13 000 événements, mais le journal a besoin d'un historique :
+  // on charge les 1 500 derniers une fois, puis on se branche sur le flux.
+  try {
+    const r = await fetch(`/api/events?run=${encodeURIComponent(id)}&limite=1500`);
+    if (r.ok && (r.headers.get('content-type') ?? '').includes('json')) {
+      const { evenements } = await r.json();
+      etatUI.evenements.push(...evenements);
+      rendre(true);
+    }
+  } catch {
+    /* pas d'historique : le flux seul suffit */
+  }
+
+  // ?depuis=fin : un run vivant n'a pas besoin de rejouer 13 000 événements
+  const source = new EventSource(`/events?run=${encodeURIComponent(id)}&depuis=fin`);
   etatUI.source = source;
   source.onmessage = (m) => {
     etatUI.evenements.push(JSON.parse(m.data));
-    rendre();
+    // Un rendu par message faisait geler la console sur un journal de 3 Mo. On accumule et
+    // on rend au plus 4 fois par seconde : l'écran reste vivant sans saturer le navigateur.
+    if (!etatUI.renduPrevu) {
+      etatUI.renduPrevu = true;
+      setTimeout(() => {
+        etatUI.renduPrevu = false;
+        rendre();
+      }, 250);
+    }
   };
   source.onerror = () => {
     // erreur réseau : le navigateur retente seul, avec Last-Event-ID
@@ -1098,8 +1187,12 @@ async function ouvrir(id) {
   etatUI.run = id;
   majUrl();
   await chargerDecisions();
-  if (facteur > 0) await rejouer(id, facteur);
-  else suivre(id);
+
+  // un run en cours se suit en direct : le rejouer n'aurait aucun sens
+  const runs = await chargerRuns().catch(() => []);
+  const courant = runs.find((x) => x.id === id);
+  if (courant?.etat === 'en cours' || facteur === 0) await suivre(id);
+  else await rejouer(id, facteur);
 }
 
 async function demarrerRun() {

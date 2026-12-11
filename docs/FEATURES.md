@@ -379,3 +379,27 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-370** Le modele juge plusieurs pages par requete, avec verdict indexe | Un verdict attribue a la mauvaise page est pire qu aucune reponse | `un lot rend un verdict par page, indexe par URL`<br>`une reponse decalee est rejetee plutot que devinee`<br>`un index hors bornes est ignore sans casser le lot` | ✓ |
 | ✓ | **FEAT-368** Les requetes SERP tournent : la campagne suivante n en repose aucune | Une requete identique ramene les memes domaines : la campagne suivante ne trouverait rien | `les requetes posees ne sont pas reposees par la campagne suivante`<br>`le registre retient les requetes et refuse les doublons` | ✓ |
 
+## P38 — 4/4 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-371** Le modele propose les lieux hors vivier, en file de revue, jamais en admission | Un lieu invente par le modele est pire qu un lieu manquant | `un lieu invente est rejete : l extrait ne figure pas dans le texte`<br>`un lieu avec un extrait exact est retenu` | ✓ |
+| ✓ | **FEAT-372** Un commerce ou une clinique n est jamais publie comme destination | « Chenda Polyclinic » et « Coffee Berry » etaient publies comme destinations | `un commerce ou une clinique n est pas une destination`<br>`un nom generique pluriel ou animalier est ecarte`<br>`un vrai lieu garde son nom meme s il contient un mot courant` | ✓ |
+| ✓ | **FEAT-373** Une seule campagne lourde a la fois, tous projets confondus | Deux campagnes se disputent le meme GPU et le meme Nominatim | `une campagne se lance depuis l app et produit un journal valide` | ✓ |
+| ✓ | **FEAT-374** La recherche globale ⌘K trouve une destination ou un lieu | Trouver Tonlé Sap parmi 813 lieux a la main n est pas une recherche | `⌘K ouvre la recherche globale et filtre les destinations` | ✓ |
+
+## P39 — 2/2 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-375** La console ne gèle plus sur un journal de plusieurs milliers d evenements | 13 188 evenements rejoues avec un rendu par message figeaient l onglet 24 s | `le flux porte une ligne d etat qui dit ou on en est`<br>`flux et journal sont cote a cote sur grand ecran` | ✓ |
+| ✓ | **FEAT-376** Une tuile dont la campagne tourne mene au dashboard de ce run | Cliquer pour savoir ou en est une campagne est un aller-retour inutile | `une tuile dont le run tourne mene au dashboard de ce run` | ✓ |
+
+## P40 — 3/3 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-377** Un vivier vide ou incoherent arrete la campagne avant le crawl | La Malaisie a crawle 2 233 pages sur un vivier dont 100 % des entites etaient exclues | `un vivier vide produit des problemes, pas un silence`<br>`un vivier plausible ne produit aucun probleme` | ✓ |
+| ✓ | **FEAT-378** L audit geometrique verifie que la donnee publiee est dans son pays | La bbox a admis 692 entites cambodgiennes en Thailande | `l audit geometrique refuse un pays dont les lieux sont ailleurs`<br>`l audit geometrique accepte un pays coherent` | ✓ |
+| ✓ | **FEAT-379** Un nom fait uniquement de mots descriptifs n est pas une destination | « Waterfall », « Cave » et « Bouddha couche » etaient publies comme destinations | `un nom generique pluriel ou animalier est ecarte`<br>`un commerce ou une clinique n est pas une destination`<br>`un vrai lieu garde son nom meme s il contient un mot courant` | ✓ |
+

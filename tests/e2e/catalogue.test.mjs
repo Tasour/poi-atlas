@@ -189,3 +189,21 @@ test('la fiche respecte les budgets de chargement sur profil bride', async () =>
   assert.ok(m.lcp < 2500, `LCP ${m.lcp} ms > 2500 ms`);
   assert.ok(m.transfert < 400 * 1024, `transfert ${Math.round(m.transfert / 1024)} Ko > 400 Ko`);
 });
+
+test('⌘K ouvre la recherche globale et filtre les destinations', async () => {
+  const { page, catalogue } = ctx;
+  await page.goto(catalogue, { waitUntil: 'networkidle' });
+  await page.keyboard.press('Control+k');
+  await page.waitForSelector('.dialogue-recherche[open]');
+
+  await page.fill('#recherche-globale', 'tha');
+  await page.waitForFunction(() => document.querySelectorAll('.resultat').length > 0);
+  const titres = await page.locator('.resultat-titre').allTextContents();
+  assert.ok(
+    titres.some((t) => /tha/i.test(t)),
+    `aucun résultat pertinent : ${titres.join(',')}`,
+  );
+
+  await page.keyboard.press('Escape');
+  assert.equal(await page.evaluate(() => document.querySelector('.dialogue-recherche').open), false);
+});

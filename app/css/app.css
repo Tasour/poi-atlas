@@ -646,3 +646,89 @@ a {
   font-size: 0.82rem;
   cursor: pointer;
 }
+
+/* recherche globale (⌘K) */
+.dialogue-recherche {
+  width: min(620px, calc(100vw - 32px));
+  max-height: 72dvh;
+  padding: var(--e4);
+  border: 1px solid var(--bord);
+  border-radius: var(--r2);
+  background: var(--surface);
+  color: var(--encre);
+}
+
+.dialogue-recherche::backdrop {
+  background: var(--voile-forte);
+}
+
+.dialogue-recherche input {
+  width: 100%;
+  min-height: 52px;
+  padding: 0 var(--e3);
+  border: 1px solid var(--bord);
+  border-radius: var(--r1);
+  background: var(--fond);
+  color: var(--encre);
+  font: inherit;
+  font-size: 1.02rem;
+}
+
+.resultats-recherche {
+  list-style: none;
+  margin: var(--e3) 0 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+  overflow: auto;
+  max-height: 48dvh;
+}
+
+.resultat {
+  display: grid;
+  gap: 2px;
+  padding: var(--e2) var(--e3);
+  border-radius: var(--r1);
+  cursor: pointer;
+  min-height: var(--tap-min);
+  align-content: center;
+}
+
+.resultat:hover,
+.resultat[aria-selected='true'] {
+  background: var(--surface-2);
+}
+
+.resultat-titre {
+  font-size: 0.9rem;
+}
+
+.resultat-sous {
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  color: var(--encre-doux);
+}
+
+/* tuile dont une campagne tourne : elle mène au suivi, pas à la carte */
+.cellule.en-cours {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.cellule.en-cours .tuile-sous {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* tuile dont l'audit géographique a échoué */
+.cellule.invalide {
+  border-color: var(--alerte);
+}
+
+.tuile-badge-invalide {
+  display: block;
+  margin-top: var(--e1);
+  font-family: var(--f-mono);
+  font-size: 0.7rem;
+  color: var(--alerte-texte);
+}
