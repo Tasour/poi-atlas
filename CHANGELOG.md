@@ -4,6 +4,13 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P32 — Plusieurs projets dans un catalogue (2026-12-11)
+
+- `data/destinations.json` était **écrasé** à chaque build : construire la Thaïlande aurait fait
+  disparaître le Cambodge de la mosaïque. `fusionnerCatalogue()` remplace l'entrée du même slug,
+  garde les autres et trie par slug (sans ordre stable, « deux builds identiques » tomberait).
+- Un catalogue illisible ne fait pas échouer le build : il repart d'un catalogue neuf.
+
 ### P31 — Frontière de Pareto, itinéraire automatique, relance depuis la carte (2026-12-11)
 
 - **La frontière de Pareto** (`frontierePareto`) : un plan est dominé si un autre couvre au

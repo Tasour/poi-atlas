@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29, P30, P31]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29, P30, P31, P32]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -940,6 +940,20 @@ features:
       - tests/e2e/itineraire.test.mjs::le kmz de l itineraire est telechargeable depuis la page
     preuve: docs/evidence/P23-itineraire.md
     garde: "Un itineraire sans borne affichee est une affirmation"
+
+  # ---- P32 · plusieurs projets dans un catalogue ------------------------------
+  - id: FEAT-340
+    phase: P32
+    titre: "Construire une destination met a jour son entree sans effacer les autres"
+    statut: done
+    tests:
+      - tests/unit/catalogue.test.mjs::le premier projet cree le catalogue
+      - tests/unit/catalogue.test.mjs::un second projet s ajoute sans effacer le premier
+      - tests/unit/catalogue.test.mjs::reconstruire un projet met a jour son entree, sans doublon
+      - tests/unit/catalogue.test.mjs::le catalogue est trie, donc le build reste deterministe
+      - tests/unit/catalogue.test.mjs::un catalogue illisible ne fait pas echouer le build
+    preuve: docs/evidence/P32-catalogue.md
+    garde: "Ecraser le catalogue en construisant la Thailande effacerait le Cambodge"
 
   # ---- P31 · frontiere de Pareto et relance ----------------------------------
   - id: FEAT-330

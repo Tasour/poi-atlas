@@ -8,6 +8,14 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSy
 import { isAbsolute, join } from 'node:path';
 import { LARGEURS, nomFichier, statistiques, taillesPourTier, versFull, versLite } from '../build/poi.mjs';
 import { entreeDestination, manifesteServiceWorker, metaDestination } from '../build/manifeste.mjs';
+
+/** Fusionne une destination dans un catalogue existant, par slug, trié par slug.
+ *  Construire la Thaïlande ne doit pas effacer le Cambodge. */
+export function fusionnerCatalogue(existant, entree) {
+  const liste = Array.isArray(existant?.destinations) ? existant.destinations : [];
+  const autres = liste.filter((d) => d.slug !== entree.slug);
+  return [...autres, entree].sort((a, b) => a.slug.localeCompare(b.slug));
+}
 import { estimerOctets, enumererPacks } from '../build/tiles.mjs';
 import { entreesKmz } from '../build/kmz.mjs';
 import { json } from '../build/json.mjs';
@@ -137,19 +145,27 @@ export async function construire({
   );
 
   const vedette = master.pois.filter((p) => p.media_src).sort((a, b) => b.score - a.score)[0];
+  // Plusieurs projets cohabitent : on met à jour **l'entrée de ce slug**, on ne remplace pas
+  // le catalogue. Écraser aurait fait disparaître le Cambodge en construisant la Thaïlande.
+  const cheminCatalogue = join(racineData, 'destinations.json');
+  let existant = null;
+  if (existsSync(cheminCatalogue)) {
+    try {
+      existant = JSON.parse(readFileSync(cheminCatalogue, 'utf8'));
+    } catch {
+      existant = null;
+    }
+  }
+
+  const entree = entreeDestination({
+    destination: dest,
+    pois: master.pois,
+    maj,
+    cover: vedette ? `img/${nomFichier(vedette.id)}-800.avif` : undefined,
+  });
   writeFileSync(
-    join(racineData, 'destinations.json'),
-    json({
-      version: '1.0',
-      destinations: [
-        entreeDestination({
-          destination: dest,
-          pois: master.pois,
-          maj,
-          cover: vedette ? `img/${nomFichier(vedette.id)}-800.avif` : undefined,
-        }),
-      ],
-    }),
+    cheminCatalogue,
+    json({ version: '1.0', destinations: fusionnerCatalogue(existant, entree) }),
   );
 
   // ---------- 5. KMZ

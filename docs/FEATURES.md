@@ -336,3 +336,9 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-331** Les plans sont cliquables et annoncent ce qu ils ne couvrent pas | Un plan presente comme complet alors qu il manque un lieu est un mensonge | `la frontiere de Pareto est dessinee et cliquable`<br>`chaque plan annonce ce qu il couvre, et jamais un faux complet` | ✓ |
 | ✓ | **FEAT-332** Une campagne relancee depuis la carte, avec d autres presets | Relancer depuis la carte evite de repasser par un formulaire complet | `le bouton de relance n apparait qu en mode local`<br>`la relance refuse une seconde campagne en cours`<br>`le dialogue de relance est un vrai dialogue modal accessible` | ✓ |
 
+## P32 — 1/1 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-340** Construire une destination met a jour son entree sans effacer les autres | Ecraser le catalogue en construisant la Thailande effacerait le Cambodge | `le premier projet cree le catalogue`<br>`un second projet s ajoute sans effacer le premier`<br>`reconstruire un projet met a jour son entree, sans doublon`<br>`le catalogue est trie, donc le build reste deterministe`<br>`un catalogue illisible ne fait pas echouer le build` | ✓ |
+
