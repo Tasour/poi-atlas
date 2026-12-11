@@ -101,6 +101,12 @@ function ajouterCouches() {
     clusterRadius: 48,
     clusterMaxZoom: 12,
     promoteId: 'id',
+    // une grappe qui contient un immanquable doit se voir : sans cela, Angkor et dix
+    // bars de nuit se ressemblent. Les compteurs sont agrégés par MapLibre.
+    clusterProperties: {
+      nA: ['+', ['case', ['==', ['get', 'tier'], 'A'], 1, 0]],
+      nB: ['+', ['case', ['==', ['get', 'tier'], 'B'], 1, 0]],
+    },
   });
 
   // le calque de l'itinéraire : source vide au départ, remplie dès que la géométrie arrive.
@@ -190,7 +196,14 @@ function ajouterCouches() {
     source: 'pois',
     filter: ['has', 'point_count'],
     paint: {
-      'circle-color': token('--grappe-fond'),
+      'circle-color': [
+        'case',
+        ['>', ['get', 'nA'], 0],
+        token('--tier-a'),
+        ['>', ['get', 'nB'], 0],
+        token('--tier-b'),
+        token('--grappe-fond'),
+      ],
       'circle-opacity': 0.86,
       'circle-radius': ['step', ['get', 'point_count'], 16, 5, 20, 15, 26],
       'circle-stroke-width': 2,
