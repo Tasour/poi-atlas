@@ -40,7 +40,7 @@ export async function choisirFond(force = null, theme = document.documentElement
 }
 
 /** Style schématique local : aucune tuile, aucun glyphe, donc lisible hors ligne. */
-export async function styleSchema() {
+export async function styleSchema(nomPays = null) {
   const r = await fetch('basemap/cambodge-natural-earth.geojson');
   if (!r.ok) throw new Error(`fond schématique indisponible (${r.status})`);
   const data = await r.json();
@@ -49,6 +49,20 @@ export async function styleSchema() {
     sources: { schema: { type: 'geojson', data } },
     layers: [
       { id: 'fond', type: 'background', paint: { 'background-color': token('--carte-fond') } },
+      // A1 : les pays voisins passent en blanc — la mer reste la mer, puisqu'elle est le
+      // fond du style et non un polygone. Sans ce filtre, la Thaïlande se lisait mal au
+      // milieu du Laos et du Vietnam.
+      ...(nomPays
+        ? [
+            {
+              id: 'schema-hors-pays',
+              type: 'fill',
+              source: 'schema',
+              filter: ['all', ['==', ['get', 'kind'], 'pays'], ['!=', ['get', 'nom'], nomPays]],
+              paint: { 'fill-color': token('--carte-hors'), 'fill-opacity': 0.96 },
+            },
+          ]
+        : []),
       {
         id: 'schema-eau',
         type: 'fill',
@@ -60,9 +74,24 @@ export async function styleSchema() {
         id: 'schema-terre',
         type: 'fill',
         source: 'schema',
-        filter: ['!=', ['get', 'kind'], 'lac'],
+        // le pays courant seulement : les voisins sont déjà peints en blanc juste au-dessus
+        filter: nomPays
+          ? ['all', ['!=', ['get', 'kind'], 'lac'], ['any', ['!=', ['get', 'kind'], 'pays'], ['==', ['get', 'nom'], nomPays]]]
+          : ['!=', ['get', 'kind'], 'lac'],
         paint: { 'fill-color': token('--carte-terre'), 'fill-outline-color': token('--carte-trait') },
       },
+      // le contour du pays : sans lui, la silhouette se devine à peine entre deux teintes claires
+      ...(nomPays
+        ? [
+            {
+              id: 'schema-frontiere-pays',
+              type: 'line',
+              source: 'schema',
+              filter: ['all', ['==', ['get', 'kind'], 'pays'], ['==', ['get', 'nom'], nomPays]],
+              paint: { 'line-color': token('--carte-trait'), 'line-width': 1.6 },
+            },
+          ]
+        : []),
       {
         id: 'schema-fleuves',
         type: 'line',

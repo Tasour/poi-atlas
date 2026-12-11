@@ -152,6 +152,16 @@ export async function construire({
   );
 
   // ---------- 4. meta et catalogue
+  // `nom_en` : la fiche projet le porte ; un master produit avant cette information n'en a
+  // pas, et le masque hors-pays en a besoin (les polygones Natural Earth sont en anglais)
+  if (!dest.nom_en) {
+    try {
+      const f = join(racine, 'projets', dest.slug, 'projet.json');
+      if (existsSync(f)) dest.nom_en = JSON.parse(readFileSync(f, 'utf8')).nom_en ?? null;
+    } catch {
+      /* pas de fiche : le masque restera inactif, ce qui est visible */
+    }
+  }
   const maj = master.genere_le;
   writeFileSync(
     join(dirData, 'meta.json'),

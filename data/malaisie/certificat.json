@@ -1,0 +1,101 @@
+{
+ "genere_le": "2026-12-11",
+ "slug": "malaisie",
+ "complet": false,
+ "lignes": [
+  {
+   "id": "unesco",
+   "bloquant": true,
+   "libelle": "Sites UNESCO sur la carte",
+   "valeur": "5/5",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "id": "notoriete",
+   "bloquant": true,
+   "libelle": "Entités notables du vivier publiées",
+   "valeur": "201/201",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "id": "saturation",
+   "bloquant": true,
+   "libelle": "Saturation du corpus (candidats notables)",
+   "valeur": "+3.7 % sur 500 pages (1000 pages collectées) — non convergent",
+   "ok": false,
+   "detail": []
+  },
+  {
+   "id": "coordonnees",
+   "bloquant": true,
+   "libelle": "Fiches A+B géolocalisées",
+   "valeur": "149/149 (100 %)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "id": "images",
+   "bloquant": false,
+   "libelle": "Fiches A+B avec image attribuée",
+   "valeur": "0/149 (0 %)",
+   "ok": false,
+   "detail": [
+    "sans image sur Commons : Batu Caves",
+    "sans image sur Commons : Chinatown",
+    "sans image sur Commons : Genting Highlands",
+    "sans image sur Commons : Batu Ferringhi",
+    "sans image sur Commons : Kuil Kek Lok Si",
+    "sans image sur Commons : Khoo Kongsi",
+    "sans image sur Commons : Cheng Hoon Teng",
+    "sans image sur Commons : Aquaria KLCC",
+    "sans image sur Commons : Menara Kuala Lumpur",
+    "sans image sur Commons : Legoland Malaysia"
+   ]
+  },
+  {
+   "id": "wikivoyage",
+   "bloquant": false,
+   "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
+   "valeur": "0/0 (100 %)",
+   "ok": true,
+   "detail": []
+  }
+ ],
+ "angles_morts": [
+  {
+   "id": "listings-hors-vivier",
+   "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
+   "valeur": 141
+  },
+  {
+   "id": "sans-coordonnee",
+   "libelle": "Entités du vivier sans coordonnée (non plaçables)",
+   "valeur": 0,
+   "exemple": []
+  },
+  {
+   "id": "source-unique",
+   "libelle": "Entités reconnues par une seule source",
+   "valeur": 1662
+  },
+  {
+   "id": "hors-carte",
+   "libelle": "Entités admises mais non publiées",
+   "valeur": 40,
+   "exemple": [
+    "A' Famosa Resort",
+    "Muzium Numismatik Maybank",
+    "Muzium Matawang Bank Negara",
+    "Muzium Petroleum",
+    "Muzium Memorial Hospital Lau King Howe"
+   ]
+  },
+  {
+   "id": "langues",
+   "libelle": "Corpus : français et anglais seulement — aucun article khmer collecté",
+   "valeur": null
+  }
+ ]
+}

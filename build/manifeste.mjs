@@ -38,6 +38,8 @@ export function metaDestination({ destination, pois, maj, packs }) {
     version: '1.0',
     slug: destination.slug,
     nom: destination.nom,
+    // nom des polygones Natural Earth : sert au masque « hors pays » de la carte
+    nom_en: destination.nom_en ?? null,
     bbox: destination.bbox,
     genere_le: maj,
     stats: st,

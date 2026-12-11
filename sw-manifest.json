@@ -1,5 +1,5 @@
 {
-  "empreinte": "b90269856a4b",
+  "empreinte": "f9a295d751ce",
   "fichiers": [
     {
       "chemin": "app/basemap/cambodge-natural-earth.geojson",
@@ -38,8 +38,8 @@
     },
     {
       "chemin": "app/css/carte.css",
-      "octets": 20094,
-      "sha256": "8768da3f51dce14e"
+      "octets": 20742,
+      "sha256": "f622457d8fbc3966"
     },
     {
       "chemin": "app/css/dash.css",
@@ -58,8 +58,8 @@
     },
     {
       "chemin": "app/css/theme.css",
-      "octets": 11707,
-      "sha256": "f8cce98cc2172d0f"
+      "octets": 11757,
+      "sha256": "a4244657c03f5b1f"
     },
     {
       "chemin": "app/hors-ligne.html",
@@ -113,8 +113,8 @@
     },
     {
       "chemin": "app/js/carte.js",
-      "octets": 47820,
-      "sha256": "4754c0290790a6a5"
+      "octets": 48656,
+      "sha256": "8da3df7bb8f3aeda"
     },
     {
       "chemin": "app/js/dash/index.mjs",
@@ -138,8 +138,8 @@
     },
     {
       "chemin": "app/js/fond.mjs",
-      "octets": 2776,
-      "sha256": "9252b90ad65db4f5"
+      "octets": 4086,
+      "sha256": "b97d770ecdfede43"
     },
     {
       "chemin": "app/js/hors-ligne-page.mjs",
@@ -1548,8 +1548,8 @@
     },
     {
       "chemin": "data/cambodge/meta.json",
-      "octets": 563,
-      "sha256": "1c5d7c49967a2e76"
+      "octets": 587,
+      "sha256": "9e3c09c036c2b496"
     },
     {
       "chemin": "data/cambodge/offline-tiles.json",
@@ -1633,13 +1633,13 @@
     },
     {
       "chemin": "data/certificat.json",
-      "octets": 2023,
-      "sha256": "883ca7de42df5c72"
+      "octets": 2450,
+      "sha256": "2b1438d777ec3afd"
     },
     {
       "chemin": "data/destinations.json",
-      "octets": 3357,
-      "sha256": "957d42c1adb04957"
+      "octets": 3691,
+      "sha256": "7f6beb551e921a89"
     },
     {
       "chemin": "data/laos-exclusions.json",
@@ -1830,6 +1830,81 @@
       "chemin": "data/laos/poi-lite.json",
       "octets": 10313,
       "sha256": "fcf8a364cdbbf89c"
+    },
+    {
+      "chemin": "data/malaisie/audit.json",
+      "octets": 192,
+      "sha256": "71397e8032685a67"
+    },
+    {
+      "chemin": "data/malaisie/certificat.json",
+      "octets": 2450,
+      "sha256": "2b1438d777ec3afd"
+    },
+    {
+      "chemin": "data/malaisie/img/q13018170-320.avif",
+      "octets": 7114,
+      "sha256": "b89ea6e99326597a"
+    },
+    {
+      "chemin": "data/malaisie/img/q13024492-320.avif",
+      "octets": 3305,
+      "sha256": "83f22e04feec2611"
+    },
+    {
+      "chemin": "data/malaisie/img/q136439312-320.avif",
+      "octets": 7249,
+      "sha256": "f04dc59b584f3acc"
+    },
+    {
+      "chemin": "data/malaisie/img/q137802807-320.avif",
+      "octets": 11207,
+      "sha256": "bcfa18fcc7631e50"
+    },
+    {
+      "chemin": "data/malaisie/img/q19646340-320.avif",
+      "octets": 11737,
+      "sha256": "11d089cd50fb895d"
+    },
+    {
+      "chemin": "data/malaisie/img/q4654181-320.avif",
+      "octets": 7425,
+      "sha256": "fde0b5d7fcbc1191"
+    },
+    {
+      "chemin": "data/malaisie/img/q54870606-320.avif",
+      "octets": 6849,
+      "sha256": "83fb73e141cb1123"
+    },
+    {
+      "chemin": "data/malaisie/img/q67187631-320.avif",
+      "octets": 9302,
+      "sha256": "0099e353a0f2d1d4"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393595-320.avif",
+      "octets": 7425,
+      "sha256": "fde0b5d7fcbc1191"
+    },
+    {
+      "chemin": "data/malaisie/meta.json",
+      "octets": 1080,
+      "sha256": "ea741bca3edf3e32"
+    },
+    {
+      "chemin": "data/malaisie/offline-tiles.json",
+      "octets": 240188,
+      "sha256": "8ae01ff937c9d14c"
+    },
+    {
+      "chemin": "data/malaisie/poi-full.json",
+      "octets": 665739,
+      "sha256": "e43a1dc4ade4765c"
+    },
+    {
+      "chemin": "data/malaisie/poi-lite.json",
+      "octets": 299833,
+      "sha256": "3bed2cecd5266173"
     },
     {
       "chemin": "data/thailande-exclusions.json",
@@ -6308,8 +6383,8 @@
     },
     {
       "chemin": "data/thailande/meta.json",
-      "octets": 1039,
-      "sha256": "8d1797cf79890c34"
+      "octets": 1063,
+      "sha256": "28f4d21dd73d16dc"
     },
     {
       "chemin": "data/thailande/offline-tiles.json",
@@ -6972,6 +7047,6 @@
       "sha256": "2c42dde228cd1a77"
     }
   ],
-  "total_octets": 41716964,
+  "total_octets": 43001712,
   "version": "2026-12-11"
 }

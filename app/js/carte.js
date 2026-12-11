@@ -638,7 +638,7 @@ async function construireCarte(fond, meta) {
     container: 'carte',
     // styleSchema est asynchrone depuis qu'il lit les tokens : une promesse passée à
     // MapLibre provoque « missing required property version » (mesuré)
-    style: fond.schema ? await styleSchema() : fond.style,
+    style: fond.schema ? await styleSchema(meta.nom_en ?? null) : fond.style,
     center: [(meta.bbox[0] + meta.bbox[2]) / 2, (meta.bbox[1] + meta.bbox[3]) / 2],
     zoom: 6,
     maxZoom: 16,
@@ -675,15 +675,19 @@ async function construireCarte(fond, meta) {
     // `setPadding` déplace le centre optique de MapLibre : fitBounds, easeTo et le zoom
     // molette raisonnent ensuite sur la zone visible, pas sur la fenêtre entière.
     appliquerPadding();
+    // A2 : le cadrage tient compte de la largeur **réelle** du panneau quand il est ouvert.
+    // 430 px en dur et un `setZoom(-0,4)` faisaient sortir la frontière ouest du cadre.
+    const panneauL = document.body.classList.contains('panneau-ouvert')
+      ? Math.round(panneau.getBoundingClientRect().width) + 24
+      : 0;
     carte.fitBounds(coins, {
       padding: large
-        ? { top: 120, bottom: 48, left: 430, right: 48 }
-        : { top: 150, bottom: 90, left: 24, right: 24 },
+        ? { top: 96, bottom: 40, left: Math.max(panneauL, 48), right: 48 }
+        : { top: 132, bottom: 96, left: 20, right: 20 },
       duration: 0,
     });
-    // un peu d'air autour de la destination : sans cela le pays remplit l'écran
-    // et on ne lit plus sa silhouette
-    carte.setZoom(carte.getZoom() - 0.4);
+    // un filet d'air lisible, sans perdre le pays : 0,15 niveau suffit
+    carte.setZoom(carte.getZoom() - 0.15);
     // ordre visuel explicite : grappes et points au-dessus, tracé en dessous
     for (const id of ['points-noms', 'grappes', 'grappes-nombre', 'points']) {
       if (carte.getLayer(id)) carte.moveLayer(id);
@@ -1162,6 +1166,12 @@ function monterOnglets() {
     if (focus) onglets[index].focus();
   };
 
+  // bascule programmatique (lien ?plan=…) : on ne vole pas le focus
+  window.__activerOnglet = (cle) => {
+    const i = onglets.findIndex((o) => o.id === `onglet-${cle}`);
+    if (i >= 0) activer(i, false);
+  };
+
   onglets.forEach((onglet, i) => {
     onglet.addEventListener('click', () => activer(i, false));
     onglet.addEventListener('keydown', (e) => {
@@ -1372,6 +1382,12 @@ async function chargerItineraire() {
   // le hash peut désigner un plan précis : on l'applique après le premier rendu
   const planDuHash = lireHash(location.hash).plan;
   if (planDuHash && plansDisponibles.some((p) => p.id === planDuHash)) {
+    // un lien qui désigne un plan doit l'afficher : panneau ouvert sur l'onglet itinéraire
+    panneau.classList.add('ouvert');
+    poignee.setAttribute('aria-expanded', 'true');
+    document.body.classList.add('panneau-ouvert');
+    window.__activerOnglet?.('itineraire');
+    appliquerPadding();
     await choisirPlan(planDuHash);
   }
 }

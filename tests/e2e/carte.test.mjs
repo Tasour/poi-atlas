@@ -136,6 +136,9 @@ test('le filtre de categorie se combine au tier', async () => {
 test('cliquer une ligne ouvre la fiche et recentre la carte', async () => {
   await ctx.page.goto(carte, { waitUntil: 'domcontentloaded' });
   await ctx.page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 20000 });
+  // panneau replié par défaut : la liste n'existe pas tant qu'on ne l'ouvre pas
+  await ctx.page.click('#poignee');
+  await ctx.page.waitForSelector('.ligne');
   const avant = await ctx.page.evaluate(() => window.__carte.carte.getCenter().lng);
   const nomVise = await ctx.page.textContent('.ligne-nom');
   await ctx.page.locator('.ligne').first().click();

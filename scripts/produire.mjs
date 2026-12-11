@@ -593,6 +593,7 @@ const master = {
   destination: {
     slug: projetSource?.slug ?? 'cambodge',
     nom: projetSource?.nom ?? 'Cambodge',
+    nom_en: projetSource?.nom_en ?? 'Cambodia',
     bbox: projetSource?.bbox ?? pool.bbox,
     langues: projetSource?.langues ?? ['fr', 'en', 'km'],
     pays_qid: projetSource?.pays_qid ?? 'Q424',

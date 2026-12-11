@@ -1,0 +1,70 @@
+{
+  "bbox": [
+    98.7365109,
+    0.8538205,
+    119.4699634,
+    8.3801468
+  ],
+  "genere_le": "2026-12-11",
+  "nom": "Malaisie",
+  "nom_en": "Cambodia",
+  "packs": [
+    {
+      "count": 1402,
+      "id": "base-1",
+      "z_max": 11,
+      "z_min": 6
+    },
+    {
+      "count": 1402,
+      "id": "base-2",
+      "z_max": 11,
+      "z_min": 6
+    },
+    {
+      "count": 1402,
+      "id": "base-3",
+      "z_max": 11,
+      "z_min": 6
+    },
+    {
+      "count": 1402,
+      "id": "base-4",
+      "z_max": 11,
+      "z_min": 6
+    },
+    {
+      "count": 1402,
+      "id": "base-5",
+      "z_max": 11,
+      "z_min": 6
+    },
+    {
+      "count": 1616,
+      "id": "zones-1",
+      "z_max": 14,
+      "z_min": 12
+    },
+    {
+      "count": 1616,
+      "id": "zones-2",
+      "z_max": 14,
+      "z_min": 12
+    }
+  ],
+  "slug": "malaisie",
+  "stats": {
+    "sans_coord": 0,
+    "sans_media": 1619,
+    "sans_resume": 1628,
+    "tiers": {
+      "A": 14,
+      "B": 135,
+      "C": 1479
+    },
+    "total": 1628,
+    "unesco": 1
+  },
+  "tuiles_total": 10242,
+  "version": "1.0"
+}

@@ -27,6 +27,11 @@ async function ouvrir(fond = 'schema') {
   await page.goto(`${serveur.url}/app/carte.html?d=cambodge&fond=${fond}`, { waitUntil: 'domcontentloaded' });
   await page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 40000 });
   await page.waitForSelector('.calque');
+  // le panneau est replié par défaut : on l'ouvre, comme un utilisateur qui veut la liste
+  if (!(await page.evaluate(() => document.querySelector('#panneau').classList.contains('ouvert')))) {
+    await page.click('#poignee');
+    await page.waitForFunction(() => document.querySelector('#panneau').classList.contains('ouvert'));
+  }
   return { contexte, page };
 }
 

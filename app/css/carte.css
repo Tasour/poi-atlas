@@ -318,6 +318,27 @@
     width: 396px;
   }
 
+  /* replié sur desktop : l'en-tête reste, le corps disparaît. Un panneau ouvert d'office
+     cache la moitié de la carte avant qu'on ait demandé quoi que ce soit. */
+  .panneau:not(.ouvert) {
+    max-height: none;
+    padding-bottom: 0;
+    /* replié : une barre, pas une colonne vide. Sans `bottom: auto`, le panneau gardait
+       la hauteur de la carte et affichait un grand blanc sous l'en-tête. */
+    bottom: auto;
+    height: auto;
+  }
+
+  .panneau:not(.ouvert) #relance {
+    display: none;
+  }
+
+  .panneau:not(.ouvert) .onglets,
+  .panneau:not(.ouvert) #vue-lieux,
+  .panneau:not(.ouvert) #vue-itineraire {
+    display: none;
+  }
+
   .panneau {
     left: var(--e4);
     right: auto;

@@ -46,6 +46,7 @@
 
   /* carte : fond schématique, tracés, marqueurs */
   --carte-fond: #f2efe9;
+  --carte-hors: #ffffff;
   --carte-terre: #eee9e0;
   --carte-eau: #bcd7ea;
   --carte-trait: #c9c2b4;
@@ -88,6 +89,7 @@
 }
 
 [data-theme='dark'] {
+  --carte-hors: #0e0f11;
   color-scheme: dark;
 
   --fond: #121213;

@@ -74,6 +74,12 @@
         "pays_qid": {
           "type": "string",
           "pattern": "^Q[1-9][0-9]*$"
+        },
+        "nom_en": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "Nom anglais : celui des polygones Natural Earth, pour le masque hors-pays"
         }
       }
     },

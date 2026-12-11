@@ -1,7 +1,7 @@
 {
  "genere_le": "2026-12-11",
- "slug": "laos",
- "complet": true,
+ "slug": "malaisie",
+ "complet": false,
  "lignes": [
   {
    "id": "unesco",
@@ -15,7 +15,7 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "17/17",
+   "valeur": "201/201",
    "ok": true,
    "detail": []
   },
@@ -23,15 +23,15 @@
    "id": "saturation",
    "bloquant": true,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "+0.3 % sur 500 pages (1000 pages collectées) — non convergent",
-   "ok": true,
+   "valeur": "+3.7 % sur 500 pages (1000 pages collectées) — non convergent",
+   "ok": false,
    "detail": []
   },
   {
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "10/10 (100 %)",
+   "valeur": "149/149 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -39,12 +39,19 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "7/10 (70 %)",
-   "ok": true,
+   "valeur": "0/149 (0 %)",
+   "ok": false,
    "detail": [
-    "sans image sur Commons : Hin Nam No National Protected Area",
-    "sans image sur Commons : Luang Prabang",
-    "sans image sur Commons : parc national de Phong Nha-Kẻ Bàng"
+    "sans image sur Commons : Batu Caves",
+    "sans image sur Commons : Chinatown",
+    "sans image sur Commons : Genting Highlands",
+    "sans image sur Commons : Batu Ferringhi",
+    "sans image sur Commons : Kuil Kek Lok Si",
+    "sans image sur Commons : Khoo Kongsi",
+    "sans image sur Commons : Cheng Hoon Teng",
+    "sans image sur Commons : Aquaria KLCC",
+    "sans image sur Commons : Menara Kuala Lumpur",
+    "sans image sur Commons : Legoland Malaysia"
    ]
   },
   {
@@ -71,14 +78,18 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 52
+   "valeur": 1662
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 1,
+   "valeur": 40,
    "exemple": [
-    "Savannakhet Dinosaur Museum"
+    "A' Famosa Resort",
+    "Muzium Numismatik Maybank",
+    "Muzium Matawang Bank Negara",
+    "Muzium Petroleum",
+    "Muzium Memorial Hospital Lau King Howe"
    ]
   },
   {
