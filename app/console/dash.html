@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfaf8" />
+    <title>POI-ATLAS — Tableau de bord de campagne</title>
+    <link rel="stylesheet" href="/app/css/theme.css" />
+    <link rel="stylesheet" href="/app/css/app.css" />
+    <link rel="stylesheet" href="/app/css/dash.css" />
+    <script>
+      // thème appliqué avant le premier pixel : sans cela, écran blanc puis sombre
+      (() => {
+        try {
+          const choix = localStorage.getItem('theme') ?? 'auto';
+          const sombre = choix === 'dark' || (choix === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = sombre ? 'dark' : 'light';
+        } catch {}
+      })();
+    </script>
+  </head>
+  <body class="dash">
+    <a class="saut-contenu" href="#dash-principal">Aller au tableau de bord</a>
+
+    <header class="dash-tete">
+      <p class="dash-etat" id="etat" role="status" aria-live="polite">
+        <span class="point" aria-hidden="true"></span>
+        <span id="etat-texte">connexion…</span>
+      </p>
+      <nav class="dash-actions" aria-label="Actions de campagne">
+        <a class="dash-lien" href="/app/index.html">Cartes</a>
+        <a class="dash-lien" href="/app/console/index.html" id="lien-details">Détails</a>
+        <button type="button" class="dash-bouton" id="btn-pause" aria-pressed="false" hidden>Figer</button>
+      </nav>
+    </header>
+
+    <main class="dash-grille" id="dash-principal">
+      <!-- G1 : saturation et pente -->
+      <section class="carte carte-grande" aria-labelledby="t-g1">
+        <header class="carte-tete">
+          <h2 id="t-g1">Saturation</h2>
+          <p class="carte-valeur" id="v-sat">—</p>
+        </header>
+        <svg id="g-sat" class="graphe" viewBox="0 0 720 260" role="img" aria-labelledby="t-g1 desc-sat"></svg>
+        <p class="carte-note" id="desc-sat">POI cumulés selon les pages collectées ; la pente mesure ce que chaque page apporte encore.</p>
+        <table class="sr-only" id="tab-sat"></table>
+      </section>
+
+      <!-- étages + compteurs -->
+      <section class="carte" aria-labelledby="t-etages">
+        <header class="carte-tete"><h2 id="t-etages">Étages</h2></header>
+        <ol class="etages" id="etages"></ol>
+        <dl class="compteurs" id="compteurs"></dl>
+      </section>
+
+      <!-- G2 : entonnoir -->
+      <section class="carte" aria-labelledby="t-g2">
+        <header class="carte-tete">
+          <h2 id="t-g2">Entonnoir</h2>
+          <p class="carte-valeur" id="v-funnel">—</p>
+        </header>
+        <svg id="g-funnel" class="graphe" viewBox="0 0 420 200" role="img" aria-labelledby="t-g2 desc-funnel"></svg>
+        <p class="carte-note" id="desc-funnel">Pages tentées, pages collectées, pages citant un lieu : la somme doit égaler le total.</p>
+      </section>
+
+      <!-- G10 : waterfall du budget -->
+      <section class="carte" aria-labelledby="t-g10">
+        <header class="carte-tete"><h2 id="t-g10">Budget de collecte</h2></header>
+        <svg id="g-budget" class="graphe" viewBox="0 0 420 200" role="img" aria-labelledby="t-g10 desc-budget"></svg>
+        <p class="carte-note" id="desc-budget">Ce que chaque cause a consommé : subi (robots, 404, 429) ou choisi (plafond, doublon).</p>
+      </section>
+
+      <!-- G4 : domaines -->
+      <section class="carte" aria-labelledby="t-g4">
+        <header class="carte-tete">
+          <h2 id="t-g4">Domaines</h2>
+          <p class="carte-valeur" id="v-domaines">—</p>
+        </header>
+        <svg id="g-domaines" class="graphe" viewBox="0 0 420 240" role="img" aria-labelledby="t-g4 desc-domaines"></svg>
+        <p class="carte-note" id="desc-domaines">Pages par domaine ; un domaine au plafond arrête de nourrir la collecte.</p>
+      </section>
+
+      <!-- diagnostics -->
+      <section class="carte" aria-labelledby="t-diag">
+        <header class="carte-tete"><h2 id="t-diag">Diagnostics</h2></header>
+        <ul class="diagnostics" id="diagnostics"></ul>
+      </section>
+
+      <!-- G11 : latences -->
+      <section class="carte" aria-labelledby="t-g11">
+        <header class="carte-tete">
+          <h2 id="t-g11">Latences</h2>
+          <p class="carte-valeur" id="v-lat">—</p>
+        </header>
+        <svg id="g-latence" class="graphe" viewBox="0 0 420 160" role="img" aria-labelledby="t-g11 desc-lat"></svg>
+        <p class="carte-note" id="desc-lat">Un point par page ; l'essaim est déterministe (même page, même place).</p>
+      </section>
+    </main>
+
+    <section class="flux" aria-labelledby="t-flux">
+      <header class="carte-tete">
+        <h2 id="t-flux">Derniers éléments</h2>
+        <p class="carte-note" id="flux-compte"></p>
+      </header>
+      <ol class="flux-liste" id="flux"></ol>
+    </section>
+
+    <script src="/app/vendor/d3/d3.min.js"></script>
+    <script type="module" src="/app/js/dash/index.mjs"></script>
+  </body>
+</html>

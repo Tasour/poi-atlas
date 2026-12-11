@@ -2179,3 +2179,47 @@ features:
       - tests/e2e/console-revue.test.mjs::les quatre nouvelles vues passent l audit d accessibilite
     preuve: null
     garde: "Les curseurs et les listes de controles sont rarement audites"
+  # ---- P42 · tableau de bord de campagne ------------------------------------
+  - id: FEAT-420
+    phase: P42
+    titre: "Les series sont agregees cote serveur, avec sept invariants verifies"
+    statut: done
+    tests:
+      - tests/unit/series.test.mjs::les series sont monotones et se terminent sur le total
+      - tests/unit/series.test.mjs::utiles ne depasse jamais pages, et les series ont la meme longueur
+      - tests/unit/series.test.mjs::les sept invariants passent sur un journal synthetique
+      - tests/unit/series.test.mjs::la somme des statuts et des domaines egale le total
+      - "tests/unit/series.test.mjs::le journal reel archive reste coherent"
+      - tests/unit/series.test.mjs::un journal de 5000 evenements tient en moins de 40 ms
+    preuve: docs/evidence/P42-dash.md
+    garde: "Un dashboard qui dessine une serie fausse est pire qu aucun dashboard"
+
+  - id: FEAT-421
+    phase: P42
+    titre: "La saturation se mesure sur une fenetre glissante, avec R2"
+    statut: done
+    tests:
+      - tests/unit/series.test.mjs::la saturation se mesure sur une fenetre, avec R2
+      - tests/unit/series.test.mjs::regression retrouve une pente connue et refuse la variance nulle
+    preuve: docs/evidence/P42-dash.md
+    garde: "Une regression globale conclut a la convergence alors que la courbe ralentit a peine"
+
+  - id: FEAT-422
+    phase: P42
+    titre: "Chaque diagnostic porte son chiffre et son action"
+    statut: done
+    tests:
+      - tests/unit/series.test.mjs::un run sans entites citees est signale comme non significatif
+      - tests/unit/series.test.mjs::les diagnostics portent un chiffre et une action
+    preuve: docs/evidence/P42-dash.md
+    garde: "Un taux rapporte aux pages reussies au lieu des tentatives affiche 635 %"
+
+  - id: FEAT-423
+    phase: P42
+    titre: "La sonde lexicale rend la courbe des pages utiles vivante pendant le crawl"
+    statut: done
+    tests:
+      - tests/unit/series.test.mjs::utiles ne depasse jamais pages, et les series ont la meme longueur
+    preuve: docs/evidence/P42-dash.md
+    garde: "Sans sonde, la courbe des pages utiles ne pourrait etre tracee qu apres l etage mentions"
+

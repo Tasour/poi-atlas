@@ -410,3 +410,12 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-380** Une source critique en echec arrete la campagne au lieu de publier un vivier anonyme | La Thailande a ete publiee avec 828 tier C sur 834 apres un HTTP 500 sur Wikidata | `un vivier vide produit des problemes, pas un silence` | ✓ |
 | ✓ | **FEAT-381** La notoriete vient de wbgetentities, pas d une requete SPARQL fragile | Sans sitelinks, aucune entite ne peut pretendre a A ou B | `un vivier plausible ne produit aucun probleme` | ✓ |
 
+## P42 — 4/4 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-420** Les series sont agregees cote serveur, avec sept invariants verifies | Un dashboard qui dessine une serie fausse est pire qu aucun dashboard | `les series sont monotones et se terminent sur le total`<br>`utiles ne depasse jamais pages, et les series ont la meme longueur`<br>`les sept invariants passent sur un journal synthetique`<br>`la somme des statuts et des domaines egale le total`<br>`le journal reel archive reste coherent`<br>`un journal de 5000 evenements tient en moins de 40 ms` | ✓ |
+| ✓ | **FEAT-421** La saturation se mesure sur une fenetre glissante, avec R2 | Une regression globale conclut a la convergence alors que la courbe ralentit a peine | `la saturation se mesure sur une fenetre, avec R2`<br>`regression retrouve une pente connue et refuse la variance nulle` | ✓ |
+| ✓ | **FEAT-422** Chaque diagnostic porte son chiffre et son action | Un taux rapporte aux pages reussies au lieu des tentatives affiche 635 % | `un run sans entites citees est signale comme non significatif`<br>`les diagnostics portent un chiffre et une action` | ✓ |
+| ✓ | **FEAT-423** La sonde lexicale rend la courbe des pages utiles vivante pendant le crawl | Sans sonde, la courbe des pages utiles ne pourrait etre tracee qu apres l etage mentions | `utiles ne depasse jamais pages, et les series ont la meme longueur` | ✓ |
+

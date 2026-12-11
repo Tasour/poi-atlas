@@ -80,6 +80,26 @@
   "distance_km": 3.5
  },
  {
+  "id": "Q192721",
+  "nom": "Địa Đạo Bến Đình Củ Chi",
+  "tier": "C",
+  "coord": [
+   106.5291244,
+   11.0630436
+  ],
+  "distance_km": 39.9
+ },
+ {
+  "id": "Q933384",
+  "nom": "Dinh Độc Lập",
+  "tier": "C",
+  "coord": [
+   106.6954031,
+   10.777017
+  ],
+  "distance_km": 58.1
+ },
+ {
   "id": "osm:node/4263674492",
   "nom": "Fishing Village",
   "tier": "C",
@@ -108,6 +128,136 @@
    14.5166976
   ],
   "distance_km": 10.6
+ },
+ {
+  "id": "Q703871",
+  "nom": "Bảo tàng Chứng tích Chiến tranh",
+  "tier": "C",
+  "coord": [
+   106.6921923,
+   10.7793793
+  ],
+  "distance_km": 57.8
+ },
+ {
+  "id": "Q428129",
+  "nom": "Nhà thờ Đức Bà Sài Gòn",
+  "tier": "C",
+  "coord": [
+   106.6990539,
+   10.7797354
+  ],
+  "distance_km": 58.5
+ },
+ {
+  "id": "Q16948780",
+  "nom": "parc zoologique de Kaoh Kong",
+  "tier": "C",
+  "coord": [
+   102.916251,
+   11.640818
+  ],
+  "distance_km": 7.6
+ },
+ {
+  "id": "Q3232879",
+  "nom": "Chợ Bến Thành",
+  "tier": "C",
+  "coord": [
+   106.6980174,
+   10.7725707
+  ],
+  "distance_km": 58.4
+ },
+ {
+  "id": "Q2227270",
+  "nom": "Bưu điện Trung tâm Sài Gòn",
+  "tier": "C",
+  "coord": [
+   106.7000211,
+   10.7799812
+  ],
+  "distance_km": 58.6
+ },
+ {
+  "id": "Q2227195",
+  "nom": "Trụ sở Ủy ban nhân dân Thành phố Hồ Chí Minh",
+  "tier": "C",
+  "coord": [
+   106.7009554,
+   10.7765959
+  ],
+  "distance_km": 58.7
+ },
+ {
+  "id": "Q2084809",
+  "nom": "ปราสาทหินเขาพนมรุ้ง",
+  "tier": "C",
+  "coord": [
+   102.9422484,
+   14.5319028
+  ],
+  "distance_km": 31.9
+ },
+ {
+  "id": "Q1949129",
+  "nom": "Nhà hát Thành phố",
+  "tier": "C",
+  "coord": [
+   106.7032186,
+   10.7767109
+  ],
+  "distance_km": 59
+ },
+ {
+  "id": "Q7068799",
+  "nom": "Nui dat",
+  "tier": "C",
+  "coord": [
+   107.22222,
+   10.556944
+  ],
+  "distance_km": 118.6
+ },
+ {
+  "id": "Q2756351",
+  "nom": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+  "tier": "C",
+  "coord": [
+   106.6992468,
+   10.769646
+  ],
+  "distance_km": 58.6
+ },
+ {
+  "id": "Q6941045",
+  "nom": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+  "tier": "C",
+  "coord": [
+   106.7049183,
+   10.7879621
+  ],
+  "distance_km": 59.1
+ },
+ {
+  "id": "Q6673286",
+  "nom": "Long Tan Cross",
+  "tier": "C",
+  "coord": [
+   107.2654502,
+   10.5530051
+  ],
+  "distance_km": 123.4
+ },
+ {
+  "id": "Q10743440",
+  "nom": "Bảo tàng Hồ Chí Minh",
+  "tier": "C",
+  "coord": [
+   106.7068085,
+   10.7682499
+  ],
+  "distance_km": 59.4
  },
  {
   "id": "osm:node/2101006213",
@@ -150,14 +300,54 @@
   "distance_km": 38
  },
  {
-  "id": "Q16948780",
-  "nom": "parc zoologique de Kaoh Kong",
+  "id": "Q16481264",
+  "nom": "Cầu Mống",
   "tier": "C",
   "coord": [
-   102.916251,
-   11.640818
+   106.7036691,
+   10.768069
   ],
-  "distance_km": 7.6
+  "distance_km": 59.1
+ },
+ {
+  "id": "Q18207723",
+  "nom": "Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ",
+  "tier": "C",
+  "coord": [
+   106.6659894,
+   10.7993714
+  ],
+  "distance_km": 54.9
+ },
+ {
+  "id": "Q7361011",
+  "nom": "Tàu Lộn Vòng Siêu Tốc",
+  "tier": "C",
+  "coord": [
+   106.6325423,
+   11.0433035
+  ],
+  "distance_km": 50.9
+ },
+ {
+  "id": "Q16004197",
+  "nom": "วัดบุปผาราม",
+  "tier": "C",
+  "coord": [
+   102.4943031,
+   12.2502334
+  ],
+  "distance_km": 23
+ },
+ {
+  "id": "Q3401374",
+  "nom": "ปราสาทยายเหงา",
+  "tier": "C",
+  "coord": [
+   103.8876937,
+   14.6193174
+  ],
+  "distance_km": 28.4
  },
  {
   "id": "Q64019793",
@@ -318,16 +508,6 @@
    10.5197225
   ],
   "distance_km": 133.7
- },
- {
-  "id": "Q192721",
-  "nom": "Địa Đạo Bến Đình Củ Chi",
-  "tier": "C",
-  "coord": [
-   106.5291244,
-   11.0630436
-  ],
-  "distance_km": 39.9
  },
  {
   "id": "osm:node/1650396870",
@@ -1070,16 +1250,6 @@
   "distance_km": 35.2
  },
  {
-  "id": "Q7068799",
-  "nom": "Nui dat",
-  "tier": "C",
-  "coord": [
-   107.22222,
-   10.556944
-  ],
-  "distance_km": 118.6
- },
- {
   "id": "osm:node/4712745589",
   "nom": "Nghĩa trang Liệt sỹ Dốc Bà Đắc",
   "tier": "C",
@@ -1490,16 +1660,6 @@
   "distance_km": 53.9
  },
  {
-  "id": "Q6673286",
-  "nom": "Long Tan Cross",
-  "tier": "C",
-  "coord": [
-   107.2654502,
-   10.5530051
-  ],
-  "distance_km": 123.4
- },
- {
   "id": "osm:node/5476982422",
   "nom": "Cautchu production forest",
   "tier": "C",
@@ -1598,16 +1758,6 @@
    10.497489
   ],
   "distance_km": 114.5
- },
- {
-  "id": "Q16004197",
-  "nom": "วัดบุปผาราม",
-  "tier": "C",
-  "coord": [
-   102.4943031,
-   12.2502334
-  ],
-  "distance_km": 23
  },
  {
   "id": "osm:node/5551958525",
@@ -3790,16 +3940,6 @@
   "distance_km": 38.6
  },
  {
-  "id": "Q2084809",
-  "nom": "ปราสาทหินเขาพนมรุ้ง",
-  "tier": "C",
-  "coord": [
-   102.9422484,
-   14.5319028
-  ],
-  "distance_km": 31.9
- },
- {
   "id": "osm:way/36778212",
   "nom": "Old French Bridge",
   "tier": "C",
@@ -3808,36 +3948,6 @@
    13.9635228
   ],
   "distance_km": 4.3
- },
- {
-  "id": "Q2227270",
-  "nom": "Bưu điện Trung tâm Sài Gòn",
-  "tier": "C",
-  "coord": [
-   106.7000211,
-   10.7799812
-  ],
-  "distance_km": 58.6
- },
- {
-  "id": "Q3232879",
-  "nom": "Chợ Bến Thành",
-  "tier": "C",
-  "coord": [
-   106.6980174,
-   10.7725707
-  ],
-  "distance_km": 58.4
- },
- {
-  "id": "Q933384",
-  "nom": "Dinh Độc Lập",
-  "tier": "C",
-  "coord": [
-   106.6954031,
-   10.777017
-  ],
-  "distance_km": 58.1
  },
  {
   "id": "osm:way/39619627",
@@ -3950,16 +4060,6 @@
   "distance_km": 51.4
  },
  {
-  "id": "Q703871",
-  "nom": "Bảo tàng Chứng tích Chiến tranh",
-  "tier": "C",
-  "coord": [
-   106.6921923,
-   10.7793793
-  ],
-  "distance_km": 57.8
- },
- {
   "id": "osm:way/187895174",
   "nom": "chung cư 42 Nguyễn Huệ",
   "tier": "C",
@@ -4040,16 +4140,6 @@
   "distance_km": 120.8
  },
  {
-  "id": "Q16481264",
-  "nom": "Cầu Mống",
-  "tier": "C",
-  "coord": [
-   106.7036691,
-   10.768069
-  ],
-  "distance_km": 59.1
- },
- {
   "id": "osm:way/290487269",
   "nom": "Đền tưởng niệm Bến Nọc",
   "tier": "C",
@@ -4110,16 +4200,6 @@
   "distance_km": 45.7
  },
  {
-  "id": "Q2227195",
-  "nom": "Trụ sở Ủy ban nhân dân Thành phố Hồ Chí Minh",
-  "tier": "C",
-  "coord": [
-   106.7009554,
-   10.7765959
-  ],
-  "distance_km": 58.7
- },
- {
   "id": "osm:way/364595285",
   "nom": "Peam Krasop Mangroves Trail",
   "tier": "C",
@@ -4138,16 +4218,6 @@
    10.7924657
   ],
   "distance_km": 56.5
- },
- {
-  "id": "Q18207723",
-  "nom": "Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ",
-  "tier": "C",
-  "coord": [
-   106.6659894,
-   10.7993714
-  ],
-  "distance_km": 54.9
  },
  {
   "id": "osm:way/378921412",
@@ -4540,16 +4610,6 @@
   "distance_km": 134.4
  },
  {
-  "id": "Q3401374",
-  "nom": "ปราสาทยายเหงา",
-  "tier": "C",
-  "coord": [
-   103.8876937,
-   14.6193174
-  ],
-  "distance_km": 28.4
- },
- {
   "id": "osm:way/763728667",
   "nom": "Secret Beach",
   "tier": "C",
@@ -4558,26 +4618,6 @@
    11.6865022
   ],
   "distance_km": 40.2
- },
- {
-  "id": "Q1949129",
-  "nom": "Nhà hát Thành phố",
-  "tier": "C",
-  "coord": [
-   106.7032186,
-   10.7767109
-  ],
-  "distance_km": 59
- },
- {
-  "id": "Q428129",
-  "nom": "Nhà thờ Đức Bà Sài Gòn",
-  "tier": "C",
-  "coord": [
-   106.6990539,
-   10.7797354
-  ],
-  "distance_km": 58.5
  },
  {
   "id": "osm:way/802105071",
@@ -4590,16 +4630,6 @@
   "distance_km": 58.6
  },
  {
-  "id": "Q2756351",
-  "nom": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
-  "tier": "C",
-  "coord": [
-   106.6992468,
-   10.769646
-  ],
-  "distance_km": 58.6
- },
- {
   "id": "osm:way/806860791",
   "nom": "Biệt thự Nguyễn Văn Hảo",
   "tier": "C",
@@ -4608,16 +4638,6 @@
    10.7687328
   ],
   "distance_km": 58.3
- },
- {
-  "id": "Q10743440",
-  "nom": "Bảo tàng Hồ Chí Minh",
-  "tier": "C",
-  "coord": [
-   106.7068085,
-   10.7682499
-  ],
-  "distance_km": 59.4
  },
  {
   "id": "osm:way/909194067",
@@ -4840,16 +4860,6 @@
   "distance_km": 73.1
  },
  {
-  "id": "Q7361011",
-  "nom": "Tàu Lộn Vòng Siêu Tốc",
-  "tier": "C",
-  "coord": [
-   106.6325423,
-   11.0433035
-  ],
-  "distance_km": 50.9
- },
- {
   "id": "osm:way/1257321872",
   "nom": "Di tích Chiến thắng chốt chặn Tàu Ô",
   "tier": "C",
@@ -5068,15 +5078,5 @@
    11.9548139
   ],
   "distance_km": 36.2
- },
- {
-  "id": "Q6941045",
-  "nom": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
-  "tier": "C",
-  "coord": [
-   106.7049183,
-   10.7879621
-  ],
-  "distance_km": 59.1
  }
 ]

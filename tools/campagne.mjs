@@ -268,6 +268,18 @@ export async function lancerCampagne({
     const notables = new Set(admisNotables(pool.entites));
     const jalons = [];
     let vues = 0;
+    // L'index du vivier est construit ici, avant la collecte, pour compter les citations
+    // page par page. Il servait déjà plus tard pour les mentions ; on ne le paie qu'une fois.
+    const { construireIndex, trouverMentions } = await import('./gazetteer.mjs');
+    const indexVivier = construireIndex(pool.entites.filter((e) => e.statut === 'admis'));
+    const indicesPage = (url, texte) => {
+      try {
+        return trouverMentions(texte, indexVivier).length;
+      } catch {
+        return 0;
+      }
+    };
+
     const suitSaturation = (url, texte) => {
       vues++;
       corpus.set(url, texte);
@@ -300,6 +312,7 @@ export async function lancerCampagne({
       fichierEtat: join(dossier, 'crawl-state.json'),
       racinesVues: racinesDejaVues,
       surPage: suitSaturation,
+      indicesPage,
       sauverToutes: 10,
       doitArreter,
     });
@@ -494,6 +507,28 @@ export async function lancerCampagne({
     // dire d'un pays à l'autre ; c'est la distribution qui décide.
     const cites = scores.filter((s) => s.mentions > 0).map((s) => s.score);
     const quantile = (p) => (cites.length ? cites[Math.min(cites.length - 1, Math.floor(cites.length * p))] : 0);
+
+    // Moins de 3 entités citées : la distribution ne dit rien. Sans ce garde-fou, les seuils
+    // tombent à 0 et **tout** le vivier passe en tier A — mesuré sur une campagne à 0 mention
+    // (1044 entités « A »). On le dit au lieu de publier un classement vide de sens.
+    if (cites.length < 3) {
+      journal.log(
+        'warn',
+        `score non significatif : ${cites.length} entité(s) citée(s) — aucun tier n'est attribué`,
+      );
+      for (const s of scores) {
+        journal.ecrire({ t: 'score.item', le: new Date().toISOString(), id: s.id, nom: s.nom, score: s.score, tier: 'C' });
+        resume.tiers.C++;
+      }
+      journal.ecrire({
+        t: 'stage.done',
+        le: new Date().toISOString(),
+        etage: 'score',
+        resume: { ...resume.tiers, seuils: null, significatif: false },
+      });
+      return { id: identifiant, dossier, resume: { ...resume, significatif: false } };
+    }
+
     const seuils = { A: Number(quantile(0.15).toFixed(1)), B: Number(quantile(0.6).toFixed(1)) };
 
     for (const s of scores) {

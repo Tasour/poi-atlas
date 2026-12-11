@@ -624,16 +624,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        104.6126,
-        11.9206
-      ],
-      "id": "osm:node/8588820006",
-      "nom": "Pagoda",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         104.2701,
         10.6428
       ],
@@ -785,16 +775,6 @@
       "tier": "B"
     },
     {
-      "cat": "nature",
-      "coord": [
-        103.1674,
-        11.5256
-      ],
-      "id": "osm:node/14454980527",
-      "nom": "Waterfall",
-      "tier": "B"
-    },
-    {
       "cat": "patrimoine",
       "coord": [
         103.1001,
@@ -822,6 +802,17 @@
       ],
       "id": "osm:node/1753882037",
       "nom": "musée du génocide Tuol Sleng",
+      "tier": "B"
+    },
+    {
+      "cat": "eau",
+      "coord": [
+        103.8001,
+        13.4346
+      ],
+      "id": "Q599465",
+      "nom": "Mebon occidental",
+      "thumb": "img/q599465-320.avif",
       "tier": "B"
     },
     {
@@ -920,11 +911,33 @@
     {
       "cat": "patrimoine",
       "coord": [
+        104.9281,
+        11.5564
+      ],
+      "id": "Q1108673",
+      "nom": "Monument de l'indépendance, Phnom Penh",
+      "thumb": "img/q1108673-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         103.8608,
         13.3851
       ],
       "id": "osm:node/3399232518",
       "nom": "APOPO",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8996,
+        13.4197
+      ],
+      "id": "Q1075833",
+      "nom": "Prasat Kravan",
+      "thumb": "img/q1075833-320.avif",
       "tier": "B"
     },
     {
@@ -938,13 +951,14 @@
       "tier": "B"
     },
     {
-      "cat": "patrimoine",
+      "cat": "site_archeo",
       "coord": [
-        104.2845,
-        10.5668
+        104.9888,
+        10.9643
       ],
-      "id": "osm:node/1063576358",
-      "nom": "Stupa",
+      "id": "Q986338",
+      "nom": "Angkor Borei and Phnom Da",
+      "thumb": "img/q986338-320.avif",
       "tier": "B"
     },
     {
@@ -973,6 +987,17 @@
     {
       "cat": "patrimoine",
       "coord": [
+        104.917,
+        11.5752
+      ],
+      "id": "Q2942753",
+      "nom": "cathédrale de Phnom Penh",
+      "thumb": "img/q2942753-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         103.8893,
         13.4349
       ],
@@ -991,6 +1016,28 @@
       "tier": "B"
     },
     {
+      "cat": "patrimoine",
+      "coord": [
+        103.856,
+        13.4457
+      ],
+      "id": "Q1377254",
+      "nom": "Preah Palilay",
+      "thumb": "img/q1377254-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.7485,
+        13.408
+      ],
+      "id": "Q845513",
+      "nom": "Preah Khan de Kompong Svay",
+      "thumb": "img/q845513-320.avif",
+      "tier": "B"
+    },
+    {
       "cat": "musee",
       "coord": [
         104.9778,
@@ -998,6 +1045,17 @@
       ],
       "id": "Q107584119",
       "nom": "Angkor Borei Museum",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.7767,
+        13.4246
+      ],
+      "id": "Q389395",
+      "nom": "Ak Yum",
+      "thumb": "img/q389395-320.avif",
       "tier": "B"
     },
     {
@@ -1033,6 +1091,17 @@
     {
       "cat": "patrimoine",
       "coord": [
+        103.895,
+        13.4681
+      ],
+      "id": "Q281329",
+      "nom": "Krol Kô",
+      "thumb": "img/q281329-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         103.0996,
         13.0267
       ],
@@ -1048,6 +1117,61 @@
       ],
       "id": "osm:node/3122721734",
       "nom": "Wat Botum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2079,
+        13.1047
+      ],
+      "id": "Q19694003",
+      "nom": "cathédrale de Battambang",
+      "thumb": "img/q19694003-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8678,
+        13.4436
+      ],
+      "id": "Q1646149",
+      "nom": "Mangalārtha",
+      "thumb": "img/q1646149-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9184,
+        11.5921
+      ],
+      "id": "Q22341656",
+      "nom": "église principale de Phnom Penh",
+      "thumb": "img/q22341656-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9076,
+        13.4248
+      ],
+      "id": "Q2887754",
+      "nom": "Bat Chum",
+      "thumb": "img/q2887754-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0226,
+        10.627
+      ],
+      "id": "Q107361117",
+      "nom": "église du Mont Bokor",
+      "thumb": "img/q107361117-320.avif",
       "tier": "C"
     },
     {
@@ -1091,6 +1215,17 @@
       "tier": "C"
     },
     {
+      "cat": "patrimoine",
+      "coord": [
+        103.6672,
+        11.4286
+      ],
+      "id": "Q85802366",
+      "nom": "Southern Cardamom National Park",
+      "thumb": "img/q85802366-320.avif",
+      "tier": "C"
+    },
+    {
       "cat": "plage",
       "coord": [
         103.5235,
@@ -1110,6 +1245,126 @@
       ],
       "id": "osm:way/516273681",
       "nom": "Pinnacles",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        103.8806,
+        13.3776
+      ],
+      "id": "Q111170133",
+      "nom": "Angkor Panorama Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.933,
+        11.5587
+      ],
+      "id": "Q5025211",
+      "nom": "Monument de l'amitié khméro-vietnamienne",
+      "thumb": "img/q5025211-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9167,
+        12.85
+      ],
+      "id": "Q25679727",
+      "nom": "Grotte de Laang Spean",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        103.609,
+        10.6748
+      ],
+      "id": "Q24745",
+      "nom": "Kbal Chhay Waterfall",
+      "thumb": "img/q24745-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        103.8313,
+        13.3875
+      ],
+      "id": "Q21575029",
+      "nom": "War Museum Cambodia",
+      "thumb": "img/q21575029-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.8011,
+        11.3006
+      ],
+      "id": "Q7186583",
+      "nom": "parc zoologique de Phnom Tamao",
+      "thumb": "img/q7186583-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.3272,
+        10.6342
+      ],
+      "id": "Q7186581",
+      "nom": "Phnom Sorsia",
+      "thumb": "img/q7186581-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8566,
+        13.4262
+      ],
+      "id": "Q11335399",
+      "nom": "Prasat Bei",
+      "thumb": "img/q11335399-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.8445,
+        13.4546
+      ],
+      "id": "Q2107828",
+      "nom": "Prasat Chrung",
+      "thumb": "img/q2107828-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        105.101,
+        12.2424
+      ],
+      "id": "Q7238482",
+      "nom": "Prasat Kuh Nokor",
+      "thumb": "img/q7238482-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "ville",
+      "coord": [
+        103.5165,
+        10.6361
+      ],
+      "id": "Q96605088",
+      "limite": 2,
+      "nom": "église Saint-Michel de Sihanoukville",
+      "thumb": "img/q96605088-320.avif",
       "tier": "C"
     },
     {
@@ -1215,25 +1470,77 @@
       "tier": "C"
     },
     {
-      "cat": "eau",
+      "cat": "patrimoine",
       "coord": [
-        103.8001,
-        13.4346
+        103.8998,
+        13.434
       ],
-      "id": "Q599465",
-      "nom": "Mebon occidental",
-      "thumb": "img/q599465-320.avif",
+      "id": "Q1794663",
+      "nom": "Kutisvara",
+      "thumb": "img/q1794663-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1387,
+        10.6654
+      ],
+      "id": "Q17063809",
+      "nom": "parc zoologique de Kampot",
       "tier": "C"
     },
     {
       "cat": "temple",
       "coord": [
-        103.8996,
-        13.4197
+        104.7646,
+        11.9229
       ],
-      "id": "Q1075833",
-      "nom": "Prasat Kravan",
-      "thumb": "img/q1075833-320.avif",
+      "id": "Q22159266",
+      "nom": "Wat Kampong Tralach Leu",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.921,
+        11.5732
+      ],
+      "id": "Q16891436",
+      "nom": "Freedom Park",
+      "thumb": "img/q16891436-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "site_archeo",
+      "coord": [
+        103.8558,
+        13.4456
+      ],
+      "id": "Q40889217",
+      "nom": "palais royal d'Angkor Thom",
+      "thumb": "img/q40889217-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        105.0566,
+        11.6685
+      ],
+      "id": "Q108032769",
+      "nom": "Wat Vihear Suor",
+      "thumb": "img/q108032769-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        103.8808,
+        13.3821
+      ],
+      "id": "Q107571076",
+      "nom": "Preah Norodom Sihanouk-Angkor Museum",
       "tier": "C"
     },
     {
@@ -1249,45 +1556,32 @@
     {
       "cat": "patrimoine",
       "coord": [
-        103.856,
-        13.4457
+        104.7833,
+        12.2167
       ],
-      "id": "Q1377254",
-      "nom": "Preah Palilay",
-      "thumb": "img/q1377254-320.avif",
+      "id": "Q7410304",
+      "nom": "Samrong Sen",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        103.895,
-        13.4681
+        105.4829,
+        11.6512
       ],
-      "id": "Q281329",
-      "nom": "Krol Kô",
-      "thumb": "img/q281329-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "site_archeo",
-      "coord": [
-        104.9888,
-        10.9643
-      ],
-      "id": "Q986338",
-      "nom": "Angkor Borei and Phnom Da",
-      "thumb": "img/q986338-320.avif",
+      "id": "Q16253871",
+      "nom": "Zoo de Bayap",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        104.9281,
-        11.5564
+        103.2667,
+        10.7
       ],
-      "id": "Q1108673",
-      "nom": "Monument de l'indépendance, Phnom Penh",
-      "thumb": "img/q1108673-320.avif",
+      "id": "Q126960054",
+      "limite": 0,
+      "nom": "Koh Rong Marine National Park",
       "tier": "C"
     },
     {
@@ -1304,23 +1598,44 @@
     {
       "cat": "patrimoine",
       "coord": [
-        103.7767,
-        13.4246
+        103.2667,
+        14.3492
       ],
-      "id": "Q389395",
-      "nom": "Ak Yum",
-      "thumb": "img/q389395-320.avif",
+      "id": "Q3401369",
+      "limite": 1,
+      "nom": "ปราสาทตาเมือนธม",
+      "thumb": "img/q3401369-320.avif",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        104.7485,
-        13.408
+        104.9536,
+        11.5665
       ],
-      "id": "Q845513",
-      "nom": "Preah Khan de Kompong Svay",
-      "thumb": "img/q845513-320.avif",
+      "id": "Q105490967",
+      "nom": "sanctuaire Marie-Reine-de-la-Paix",
+      "thumb": "img/q105490967-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        104.9254,
+        11.5744
+      ],
+      "id": "Q136746706",
+      "nom": "Preah Srey Içanavarman Museum of Economy and Money",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.9309,
+        11.5501
+      ],
+      "id": "Q25679553",
+      "nom": "Wat Svay Pope",
       "tier": "C"
     },
     {
@@ -1366,100 +1681,115 @@
     {
       "cat": "patrimoine",
       "coord": [
-        103.8678,
-        13.4436
+        107.4675,
+        13.4494
       ],
-      "id": "Q1646149",
-      "nom": "Mangalārtha",
-      "thumb": "img/q1646149-320.avif",
+      "id": "Q137756657",
+      "nom": "O'Yadav National Park",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        103.9076,
-        13.4248
+        105.5212,
+        11.5411
       ],
-      "id": "Q2887754",
-      "nom": "Bat Chum",
-      "thumb": "img/q2887754-320.avif",
+      "id": "Q111950806",
+      "nom": "Prohear, Cambodia",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        104.0084,
+        13.4788
+      ],
+      "id": "Q113317765",
+      "nom": "Angkor Ceramic Museum at Tani",
+      "tier": "C"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        104.8854,
+        11.6784
+      ],
+      "id": "Q104870409",
+      "nom": "Win-Win Memorial",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        104.917,
-        11.5752
+        103.207,
+        13.624
       ],
-      "id": "Q2942753",
-      "nom": "cathédrale de Phnom Penh",
-      "thumb": "img/q2942753-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.2079,
-        13.1047
-      ],
-      "id": "Q19694003",
-      "nom": "cathédrale de Battambang",
-      "thumb": "img/q19694003-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        103.609,
-        10.6748
-      ],
-      "id": "Q24745",
-      "nom": "Kbal Chhay Waterfall",
-      "thumb": "img/q24745-320.avif",
+      "id": "Q18388389",
+      "nom": "Phum Snay",
       "tier": "C"
     },
     {
       "cat": "temple",
       "coord": [
-        103.8566,
-        13.4262
+        103.9679,
+        13.3093
       ],
-      "id": "Q11335399",
-      "nom": "Prasat Bei",
-      "thumb": "img/q11335399-320.avif",
+      "id": "Q78717829",
+      "nom": "Trapeang Phong Temple",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        104.9184,
-        11.5921
+        104.3393,
+        13.1266
       ],
-      "id": "Q22341656",
-      "nom": "église principale de Phnom Penh",
-      "thumb": "img/q22341656-320.avif",
+      "id": "Q1992338",
+      "nom": "ស្ពានព្រះទិស",
+      "thumb": "img/q1992338-320.avif",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        103.6672,
-        11.4286
+        103.713,
+        13.484
       ],
-      "id": "Q85802366",
-      "nom": "Southern Cardamom National Park",
-      "thumb": "img/q85802366-320.avif",
+      "id": "Q111953700",
+      "nom": "Lovea",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        104.0226,
-        10.627
+        102.7373,
+        13.8435
       ],
-      "id": "Q107361117",
-      "nom": "église du Mont Bokor",
-      "thumb": "img/q107361117-320.avif",
+      "id": "Q638906",
+      "limite": 1,
+      "nom": "ปราสาทสด๊กก๊อกธม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.7333,
+        14.0167
+      ],
+      "id": "Q137654693",
+      "nom": "Veun Sai-Siem Pang National Park",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.2615,
+        14.3541
+      ],
+      "id": "Q3401370",
+      "limite": 1,
+      "nom": "Prasat Ta Muen Toch",
+      "thumb": "img/q3401370-320.avif",
       "tier": "C"
     },
     {
@@ -1706,16 +2036,6 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
-      "coord": [
-        103.8865,
-        13.4525
-      ],
-      "id": "osm:way/1458087372",
-      "nom": "Small Temple",
-      "tier": "C"
-    },
-    {
       "cat": "patrimoine",
       "coord": [
         103.199,
@@ -1828,320 +2148,23 @@
     {
       "cat": "patrimoine",
       "coord": [
-        103.8998,
-        13.434
+        103.1856,
+        13.1119
       ],
-      "id": "Q1794663",
-      "nom": "Kutisvara",
-      "thumb": "img/q1794663-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        103.8445,
-        13.4546
-      ],
-      "id": "Q2107828",
-      "nom": "Prasat Chrung",
-      "thumb": "img/q2107828-320.avif",
+      "id": "Q1897936",
+      "nom": "ហ្វារពន្លឺសិល្ប",
+      "thumb": "img/q1897936-320.avif",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        104.933,
-        11.5587
+        104.9168,
+        11.5843
       ],
-      "id": "Q5025211",
-      "nom": "Monument de l'amitié khméro-vietnamienne",
-      "thumb": "img/q5025211-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.3272,
-        10.6342
-      ],
-      "id": "Q7186581",
-      "nom": "Phnom Sorsia",
-      "thumb": "img/q7186581-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        105.101,
-        12.2424
-      ],
-      "id": "Q7238482",
-      "nom": "Prasat Kuh Nokor",
-      "thumb": "img/q7238482-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.1387,
-        10.6654
-      ],
-      "id": "Q17063809",
-      "nom": "parc zoologique de Kampot",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.9167,
-        12.85
-      ],
-      "id": "Q25679727",
-      "nom": "Grotte de Laang Spean",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        105.4829,
-        11.6512
-      ],
-      "id": "Q16253871",
-      "nom": "Zoo de Bayap",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        103.2615,
-        14.3541
-      ],
-      "id": "Q3401370",
-      "limite": 1,
-      "nom": "Prasat Ta Muen Toch",
-      "thumb": "img/q3401370-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.8011,
-        11.3006
-      ],
-      "id": "Q7186583",
-      "nom": "parc zoologique de Phnom Tamao",
-      "thumb": "img/q7186583-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        103.8313,
-        13.3875
-      ],
-      "id": "Q21575029",
-      "nom": "War Museum Cambodia",
-      "thumb": "img/q21575029-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        104.7646,
-        11.9229
-      ],
-      "id": "Q22159266",
-      "nom": "Wat Kampong Tralach Leu",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.921,
-        11.5732
-      ],
-      "id": "Q16891436",
-      "nom": "Freedom Park",
-      "thumb": "img/q16891436-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "ville",
-      "coord": [
-        103.5165,
-        10.6361
-      ],
-      "id": "Q96605088",
-      "limite": 2,
-      "nom": "église Saint-Michel de Sihanoukville",
-      "thumb": "img/q96605088-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.9536,
-        11.5665
-      ],
-      "id": "Q105490967",
-      "nom": "sanctuaire Marie-Reine-de-la-Paix",
-      "thumb": "img/q105490967-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        103.8808,
-        13.3821
-      ],
-      "id": "Q107571076",
-      "nom": "Preah Norodom Sihanouk-Angkor Museum",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        103.8806,
-        13.3776
-      ],
-      "id": "Q111170133",
-      "nom": "Angkor Panorama Museum",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.7833,
-        12.2167
-      ],
-      "id": "Q7410304",
-      "nom": "Samrong Sen",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        103.9221,
-        13.4362
-      ],
-      "id": "Q15531001",
-      "nom": "Prasat Leak Neang",
-      "thumb": "img/q15531001-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        104.9309,
-        11.5501
-      ],
-      "id": "Q25679553",
-      "nom": "Wat Svay Pope",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.2149,
-        13.051
-      ],
-      "id": "Q39836387",
-      "nom": "Maison d'adoration bahá'íe pour Battambang, Cambodge",
-      "thumb": "img/q39836387-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "site_archeo",
-      "coord": [
-        103.8558,
-        13.4456
-      ],
-      "id": "Q40889217",
-      "nom": "palais royal d'Angkor Thom",
-      "thumb": "img/q40889217-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.9281,
-        11.5502
-      ],
-      "id": "Q60851924",
-      "nom": "Q60851924",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        105.0566,
-        11.6685
-      ],
-      "id": "Q108032769",
-      "nom": "Wat Vihear Suor",
-      "thumb": "img/q108032769-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        105.5212,
-        11.5411
-      ],
-      "id": "Q111950806",
-      "nom": "Prohear, Cambodia",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        104.0084,
-        13.4788
-      ],
-      "id": "Q113317765",
-      "nom": "Angkor Ceramic Museum at Tani",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.2667,
-        10.7
-      ],
-      "id": "Q126960054",
-      "limite": 0,
-      "nom": "Koh Rong Marine National Park",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        107.4675,
-        13.4494
-      ],
-      "id": "Q137756657",
-      "nom": "O'Yadav National Park",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.8946,
-        13.4632
-      ],
-      "id": "Q1805560",
-      "nom": "Q1805560",
-      "thumb": "img/q1805560-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.207,
-        13.624
-      ],
-      "id": "Q18388389",
-      "nom": "Phum Snay",
+      "id": "Q125847115",
+      "nom": "Roup Pi",
+      "thumb": "img/q125847115-320.avif",
       "tier": "C"
     },
     {
@@ -2157,11 +2180,64 @@
     {
       "cat": "patrimoine",
       "coord": [
+        104.8887,
+        12.727
+      ],
+      "id": "Q107610480",
+      "nom": "សារមន្ទីរ ខេត្តកំពង់ធំ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         104.9085,
         11.5324
       ],
       "id": "Q24951182",
       "nom": "Paroisse de l'enfant Jésus de Phnom Penh",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.9221,
+        13.4362
+      ],
+      "id": "Q15531001",
+      "nom": "Prasat Leak Neang",
+      "thumb": "img/q15531001-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2149,
+        13.051
+      ],
+      "id": "Q39836387",
+      "nom": "Maison d'adoration bahá'íe pour Battambang, Cambodge",
+      "thumb": "img/q39836387-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.9281,
+        11.5502
+      ],
+      "id": "Q60851924",
+      "nom": "Q60851924",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8946,
+        13.4632
+      ],
+      "id": "Q1805560",
+      "nom": "Q1805560",
+      "thumb": "img/q1805560-320.avif",
       "tier": "C"
     },
     {
@@ -2254,16 +2330,6 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
-      "coord": [
-        103.9679,
-        13.3093
-      ],
-      "id": "Q78717829",
-      "nom": "Trapeang Phong Temple",
-      "tier": "C"
-    },
-    {
       "cat": "patrimoine",
       "coord": [
         103.1158,
@@ -2272,46 +2338,6 @@
       "id": "Q79443855",
       "nom": "Banteay Toap",
       "thumb": "img/q79443855-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "memoire",
-      "coord": [
-        104.8854,
-        11.6784
-      ],
-      "id": "Q104870409",
-      "nom": "Win-Win Memorial",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.713,
-        13.484
-      ],
-      "id": "Q111953700",
-      "nom": "Lovea",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        104.9254,
-        11.5744
-      ],
-      "id": "Q136746706",
-      "nom": "Preah Srey Içanavarman Museum of Economy and Money",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        106.7333,
-        14.0167
-      ],
-      "id": "Q137654693",
-      "nom": "Veun Sai-Siem Pang National Park",
       "tier": "C"
     },
     {
@@ -2751,17 +2777,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        103.1856,
-        13.1119
-      ],
-      "id": "Q1897936",
-      "nom": "ហ្វារពន្លឺសិល្ប",
-      "thumb": "img/q1897936-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         104.6684,
         12.251
       ],
@@ -3192,16 +3207,6 @@
       ],
       "id": "osm:node/3245708919",
       "nom": "Chitapich Mountain Big Buddha Sculpture",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        105.2822,
-        11.2774
-      ],
-      "id": "osm:node/3266348267",
-      "nom": "Bridge view",
       "tier": "C"
     },
     {
@@ -4738,16 +4743,6 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
-      "coord": [
-        105.0455,
-        12.8759
-      ],
-      "id": "osm:node/5398256089",
-      "nom": "Old Temple",
-      "tier": "C"
-    },
-    {
       "cat": "patrimoine",
       "coord": [
         103.119,
@@ -6138,17 +6133,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        104.298,
-        10.4795
-      ],
-      "id": "osm:node/8625087353",
-      "limite": 3,
-      "nom": "Buddha Statue",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         104.3515,
         10.4958
       ],
@@ -6685,17 +6669,6 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
-      "coord": [
-        104.9168,
-        11.5843
-      ],
-      "id": "Q125847115",
-      "nom": "Roup Pi",
-      "thumb": "img/q125847115-320.avif",
-      "tier": "C"
-    },
-    {
       "cat": "temple",
       "coord": [
         104.7417,
@@ -7195,17 +7168,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        104.3393,
-        13.1266
-      ],
-      "id": "Q1992338",
-      "nom": "ស្ពានព្រះទិស",
-      "thumb": "img/q1992338-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         103.2615,
         14.354
       ],
@@ -7232,16 +7194,6 @@
       ],
       "id": "osm:way/191526708",
       "nom": "Art Market Bridge",
-      "tier": "C"
-    },
-    {
-      "cat": "marche",
-      "coord": [
-        103.8551,
-        13.3529
-      ],
-      "id": "osm:way/191526735",
-      "nom": "Old Market Bridge",
       "tier": "C"
     },
     {
@@ -7485,17 +7437,6 @@
       "tier": "C"
     },
     {
-      "cat": "patrimoine",
-      "coord": [
-        102.7373,
-        13.8435
-      ],
-      "id": "Q638906",
-      "limite": 1,
-      "nom": "ปราสาทสด๊กก๊อกธม",
-      "tier": "C"
-    },
-    {
       "cat": "musee",
       "coord": [
         103.8807,
@@ -7614,16 +7555,6 @@
       ],
       "id": "osm:way/516965749",
       "nom": "Prasat Trapeang",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.1586,
-        10.6698
-      ],
-      "id": "osm:way/522600738",
-      "nom": "River Park",
       "tier": "C"
     },
     {
@@ -8001,16 +7932,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        104.8887,
-        12.727
-      ],
-      "id": "Q107610480",
-      "nom": "សារមន្ទីរ ខេត្តកំពង់ធំ",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         105.3255,
         11.4829
       ],
@@ -8107,18 +8028,6 @@
       "id": "osm:way/1286341442",
       "limite": 1,
       "nom": "Kep Museum",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.2667,
-        14.3492
-      ],
-      "id": "Q3401369",
-      "limite": 1,
-      "nom": "ปราสาทตาเมือนธม",
-      "thumb": "img/q3401369-320.avif",
       "tier": "C"
     },
     {

@@ -15,19 +15,19 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "12/269",
+   "valeur": "85/99",
    "ok": false,
    "detail": [
-    "absente : Wat San Chao Chet",
-    "absente : Prasat Hin Phanom Wan",
-    "absente : Assumption Cathedral",
-    "absente : Prasat Ban Prasat",
-    "absente : Prasat Khao Noi",
-    "absente : Prasat Kamphaeng Yai",
-    "absente : Nativity of Our Lady Cathedral",
-    "absente : Cathedral of Our Lady of Lourdes",
-    "absente : Sacred Heart Cathedral",
-    "absente : Cathedral of the Immaculate Conception"
+    "absente : parc national de Ream",
+    "absente : Địa Đạo Bến Đình Củ Chi",
+    "absente : Long Tan Cross",
+    "absente : ปราสาทหินเขาพนมรุ้ง",
+    "absente : Bưu điện Trung tâm Sài Gòn",
+    "absente : Chợ Bến Thành",
+    "absente : Dinh Độc Lập",
+    "absente : Bảo tàng Chứng tích Chiến tranh",
+    "absente : Trụ sở Ủy ban nhân dân Thành phố Hồ Chí Minh",
+    "absente : Nhà hát Thành phố"
    ]
   },
   {
@@ -71,16 +71,18 @@
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "12/12 (100 %)",
+   "valeur": "19/20 (95 %)",
    "ok": true,
-   "detail": []
+   "detail": [
+    "manquant : Galaxy Web"
+   ]
   }
  ],
  "angles_morts": [
   {
    "id": "listings-hors-vivier",
    "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
-   "valeur": 129
+   "valeur": 121
   },
   {
    "id": "sans-coordonnee",
@@ -91,18 +93,18 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 2403
+   "valeur": 974
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 2178,
+   "valeur": 380,
    "exemple": [
-    "Wat San Chao Chet",
-    "Prasat Hin Phanom Wan",
-    "Assumption Cathedral",
-    "Prasat Mueang Chan",
-    "Prasat Ban Prasat"
+    "parc zoologique de Kaoh Kong",
+    "parc national de Ream",
+    "Independence beach",
+    "Hawaii beach",
+    "ปราสาทเมืองต่ำ"
    ]
   },
   {

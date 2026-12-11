@@ -269,6 +269,33 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
       return json(res, 200, lu.projection);
     }
 
+    // Séries temporelles : calculées ici, une fois, avec leurs invariants. Le client ne
+    // parcourt jamais 5 000 événements pour dessiner quatre courbes.
+    if (url.pathname === '/api/series') {
+      const id = url.searchParams.get('run');
+      const fichier = join(RACINE_RUNS, id, 'events.jsonl');
+      if (!existsSync(fichier)) return json(res, 404, { erreur: `run inconnu : ${id}` });
+      try {
+        const { construireSeries, verifierSeries, diagnostiquer } = await import('./series.mjs');
+        const evenements = readFileSync(fichier, 'utf8')
+          .split('\n')
+          .filter(Boolean)
+          .map((l) => JSON.parse(l));
+        const budget = Number(url.searchParams.get('budget')) || null;
+        const plafond = Number(url.searchParams.get('plafond')) || null;
+        const doc = construireSeries(evenements, { budget, plafondDomaine: plafond });
+        const invalides = verifierSeries(doc);
+        const projection = projectionDe(RACINE_RUNS, id)?.projection ?? {};
+        return json(res, 200, {
+          ...doc,
+          serie_invalide: invalides,
+          diagnostics: diagnostiquer(doc, { tiers: projection.compteurs?.tiers ?? null }),
+        });
+      } catch (e) {
+        return json(res, 500, { erreur: String(e.message ?? e) });
+      }
+    }
+
     if (url.pathname === '/events') {
       const id = url.searchParams.get('run');
       const fichier = join(RACINE_RUNS, id, 'events.jsonl');

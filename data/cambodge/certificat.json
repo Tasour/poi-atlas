@@ -15,19 +15,30 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "82/83",
+   "valeur": "85/99",
    "ok": false,
    "detail": [
-    "absente : parc national de Ream"
+    "absente : parc national de Ream",
+    "absente : Địa Đạo Bến Đình Củ Chi",
+    "absente : Long Tan Cross",
+    "absente : ปราสาทหินเขาพนมรุ้ง",
+    "absente : Bưu điện Trung tâm Sài Gòn",
+    "absente : Chợ Bến Thành",
+    "absente : Dinh Độc Lập",
+    "absente : Bảo tàng Chứng tích Chiến tranh",
+    "absente : Trụ sở Ủy ban nhân dân Thành phố Hồ Chí Minh",
+    "absente : Nhà hát Thành phố"
    ]
   },
   {
    "id": "saturation",
    "bloquant": true,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "+0.0 % sur 500 pages",
-   "ok": true,
-   "detail": []
+   "valeur": "non mesurée",
+   "ok": false,
+   "detail": [
+    "le run ne porte pas de mesure de saturation (fenêtre plus longue que la collecte)"
+   ]
   },
   {
    "id": "coordonnees",
@@ -60,7 +71,7 @@
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "23/24 (96 %)",
+   "valeur": "19/20 (95 %)",
    "ok": true,
    "detail": [
     "manquant : Galaxy Web"
@@ -71,7 +82,7 @@
   {
    "id": "listings-hors-vivier",
    "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
-   "valeur": 117
+   "valeur": 121
   },
   {
    "id": "sans-coordonnee",
@@ -82,15 +93,15 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 1286
+   "valeur": 974
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 506,
+   "valeur": 380,
    "exemple": [
-    "parc national de Ream",
     "parc zoologique de Kaoh Kong",
+    "parc national de Ream",
     "Independence beach",
     "Hawaii beach",
     "ปราสาทเมืองต่ำ"
@@ -98,8 +109,8 @@
   },
   {
    "id": "langues",
-   "libelle": "Corpus : français, anglais et khmer (89 articles Wikipédia en khmer)",
-   "valeur": 89
+   "libelle": "Corpus : français et anglais seulement — aucun article khmer collecté",
+   "valeur": null
   }
  ]
 }

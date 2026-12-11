@@ -1937,26 +1937,6 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "osm:node/8588820006",
-   "nom": "Pagoda",
-   "cat": "patrimoine",
-   "tier": "B",
-   "score": 4.91,
-   "coord": [
-    104.6126,
-    11.9206
-   ],
-   "foule": "très fréquenté",
-   "trace": {
-    "mentions": 18,
-    "domaines": 14,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-11"
-  },
-  {
    "id": "Q7186565",
    "nom": "Phnom Chhnork",
    "cat": "patrimoine",
@@ -2417,26 +2397,6 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "osm:node/14454980527",
-   "nom": "Waterfall",
-   "cat": "nature",
-   "tier": "B",
-   "score": 3.82,
-   "coord": [
-    103.1674,
-    11.5256
-   ],
-   "foule": "fréquenté",
-   "trace": {
-    "mentions": 8,
-    "domaines": 8,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-11"
-  },
-  {
    "id": "osm:way/988190370",
    "nom": "Banteay Chhmar",
    "cat": "patrimoine",
@@ -2493,6 +2453,42 @@
     "forums": 0,
     "langues": 0,
     "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q599465",
+   "nom": "Mebon occidental",
+   "alias": [
+    "Prasat Mebon Khang Lech"
+   ],
+   "cat": "eau",
+   "tier": "B",
+   "score": 3.57,
+   "coord": [
+    103.8001,
+    13.4346
+   ],
+   "media_src": {
+    "commons_fichier": "Westmeboneastwall.jpg",
+    "auteur": "Writer128 at English Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Westmeboneastwall.jpg"
+   },
+   "resume": "Le Mebon occidental\n— \ncertains auteurs francophones accentuent l'une ou l'autre des deux voyelles du nom : \nBérénice Geoffroy-Schneiter écrit « Mébon »\n\n tandis que Maurice Glaize écrit « Mébôn »\n\n — \n(Khmer : ប្រាសាទមេបុណ្យខាងលិច)\nest un temple probablement construit au XIᵉ siècle. Il est situé au sein du complexe archéologique d’Angkor, au centre du baray occidental, le plus vaste réservoir du site. On y a mis au jour un bronze de Vishnou couché sur le serpent Ananta (Anatashayin), la plus grande statue ancienne de ce type découverte au Cambodge, mesurant plus de cinq mètres de longueur.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Mebon_occidental",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 17,
+    "pageviews_30j": 2343
    },
    "verifie": "2026-12-11"
   },
@@ -2704,6 +2700,36 @@
    "verifie": "2026-12-11"
   },
   {
+   "id": "Q1108673",
+   "nom": "Monument de l'indépendance, Phnom Penh",
+   "alias": [
+    "វិមានឯករាជ្យ"
+   ],
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 3.25,
+   "coord": [
+    104.9281,
+    11.5564
+   ],
+   "media_src": {
+    "commons_fichier": "100 riel 2001 obverse.jpg",
+    "auteur": "Szajci",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:100_riel_2001_obverse.jpg"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 13,
+    "pageviews_30j": 1159
+   },
+   "verifie": "2026-12-11"
+  },
+  {
    "id": "osm:node/3399232518",
    "nom": "APOPO",
    "cat": "patrimoine",
@@ -2720,6 +2746,39 @@
     "forums": 0,
     "langues": 0,
     "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1075833",
+   "nom": "Prasat Kravan",
+   "cat": "temple",
+   "tier": "B",
+   "score": 3.18,
+   "coord": [
+    103.8996,
+    13.4197
+   ],
+   "media_src": {
+    "commons_fichier": "Prasat Kravan, Angkor, Camboya, 2013-08-16, DD 05.JPG",
+    "auteur": "Diego Delso",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Prasat_Kravan,_Angkor,_Camboya,_2013-08-16,_DD_05.JPG"
+   },
+   "resume": "Le Prasat Kravan, est un sanctuaire hindou édifié en 921 sous le règne de Harshavarman Ier afin d'abriter une sculpture de Vishnou. Il se trouve juste au sud de la route qui relie Angkor Vat au Banteay Kdei.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Prasat_Kravan",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 17,
+    "pageviews_30j": 388
    },
    "verifie": "2026-12-11"
   },
@@ -2748,22 +2807,32 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "osm:node/1063576358",
-   "nom": "Stupa",
-   "cat": "patrimoine",
-   "tier": "B",
-   "score": 3.11,
-   "coord": [
-    104.2845,
-    10.5668
+   "id": "Q986338",
+   "nom": "Angkor Borei and Phnom Da",
+   "alias": [
+    "Wat Phnom Da"
    ],
+   "cat": "site_archeo",
+   "tier": "B",
+   "score": 3.12,
+   "coord": [
+    104.9888,
+    10.9643
+   ],
+   "media_src": {
+    "commons_fichier": "Cambogia, agni, da angkor borei, VII sec.JPG",
+    "auteur": "sailko",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cambogia,_agni,_da_angkor_borei,_VII_sec.JPG"
+   },
    "foule": "modéré",
    "trace": {
-    "mentions": 5,
-    "domaines": 5,
+    "mentions": 0,
+    "domaines": 0,
     "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
+    "langues": 1,
+    "sitelinks": 13,
+    "pageviews_30j": 625
    },
    "verifie": "2026-12-11"
   },
@@ -2825,6 +2894,42 @@
    "verifie": "2026-12-11"
   },
   {
+   "id": "Q2942753",
+   "nom": "cathédrale de Phnom Penh",
+   "alias": [
+    "Cathedral of Phnom Penh"
+   ],
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 3.03,
+   "coord": [
+    104.917,
+    11.5752
+   ],
+   "media_src": {
+    "commons_fichier": "Cathédrale St Joseph de Phnom Penh.jpg",
+    "auteur": "Valleguidonensis",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_St_Joseph_de_Phnom_Penh.jpg"
+   },
+   "resume": "La cathédrale de Phnom Penh est le siège du vicaire apostolique du Cambodge et l'église-mère de l'Église catholique romaine au Cambodge. Une nouvelle cathédrale est actuellement en projet. L'ancienne cathédrale du Christ-Roi de Phnom Penh était un édifice religieux catholique important de la capitale du Cambodge. Construite en 1952 pour être le siège du vicariat apostolique de Phnom Penh, elle est détruite par les Khmers rouges en 1975.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_Phnom_Penh",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 8,
+    "pageviews_30j": 1590
+   },
+   "verifie": "2026-12-11"
+  },
+  {
    "id": "osm:node/110498314",
    "nom": "Ta Phrom",
    "cat": "patrimoine",
@@ -2865,6 +2970,80 @@
    "verifie": "2026-12-11"
   },
   {
+   "id": "Q1377254",
+   "nom": "Preah Palilay",
+   "alias": [
+    "ប្រាសាទព្រះប៉ាលីឡៃ"
+   ],
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 2.94,
+   "coord": [
+    103.856,
+    13.4457
+   ],
+   "media_src": {
+    "commons_fichier": "Preahpalilaymonks okt 2007.jpg",
+    "auteur": "Tokyoahead at English Wikipedia",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Preahpalilaymonks_okt_2007.jpg"
+   },
+   "resume": "Le Preah Palilay est un petit sanctuaire bouddhiste situé dans le périmètre d'Angkor Thom au nord du Palais royal.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Preah_Palilay",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 14,
+    "pageviews_30j": 228
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q845513",
+   "nom": "Preah Khan de Kompong Svay",
+   "alias": [
+    "Prasat Bakan",
+    "Bakan Svay Rolay",
+    "ព្រះខ័ននៅកំពង់ស្វាយ"
+   ],
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 2.93,
+   "coord": [
+    104.7485,
+    13.408
+   ],
+   "media_src": {
+    "commons_fichier": "Überreste des zentralen Heiligtums.JPG",
+    "auteur": "Saxula",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%9Cberreste_des_zentralen_Heiligtums.JPG"
+   },
+   "resume": "Le Preah Khan de Kompong Svay, Prasat Bakan ou Bakan Svay Rolay est un site archéologique situé à 100 km à l'est d'Angkor, dans la province de Preah Vihear au Cambodge. Il se présente comme le plus grand complexe religieux jamais construit pendant l'ère angkorienne, car son enceinte extérieure est d'environ 5 km2, même si sa situation isolée en fait l'un des sites angkoriens les moins visités.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Preah_Khan_(Kompong_Svay)",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 11,
+    "pageviews_30j": 413
+   },
+   "verifie": "2026-12-11"
+  },
+  {
    "id": "Q107584119",
    "nom": "Angkor Borei Museum",
    "cat": "musee",
@@ -2882,6 +3061,42 @@
     "langues": 1,
     "sitelinks": 2,
     "pageviews_30j": 61
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q389395",
+   "nom": "Ak Yum",
+   "alias": [
+    "ប្រាសាទអកយំ"
+   ],
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 2.81,
+   "coord": [
+    103.7767,
+    13.4246
+   ],
+   "media_src": {
+    "commons_fichier": "Ak Yum 0009.jpg",
+    "auteur": "Stefan Fussan",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ak_Yum_0009.jpg"
+   },
+   "resume": "Le Prasat Ak Yum est un temple dans la région d'Angkor au Cambodge.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Ak_Yum",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 11,
+    "pageviews_30j": 238
    },
    "verifie": "2026-12-11"
   },
@@ -2946,6 +3161,42 @@
    "verifie": "2026-12-11"
   },
   {
+   "id": "Q281329",
+   "nom": "Krol Kô",
+   "alias": [
+    "ប្រាសាទក្រោលគោ"
+   ],
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.75,
+   "coord": [
+    103.895,
+    13.4681
+   ],
+   "media_src": {
+    "commons_fichier": "Krol Ko (5984979200).jpg",
+    "auteur": "Ken Marshall from Absecon",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Krol_Ko_(5984979200).jpg"
+   },
+   "resume": "Le Krol Kô est un temple bouddhique sur le site d'Angkor au Cambodge.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Krol_K%C3%B4",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 13,
+    "pageviews_30j": 114
+   },
+   "verifie": "2026-12-11"
+  },
+  {
    "id": "osm:node/2393687557",
    "nom": "Bat Cave",
    "cat": "patrimoine",
@@ -2982,6 +3233,179 @@
     "forums": 0,
     "langues": 0,
     "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q19694003",
+   "nom": "cathédrale de Battambang",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.59,
+   "coord": [
+    103.2079,
+    13.1047
+   ],
+   "media_src": {
+    "commons_fichier": "Old Battambang Church.jpg",
+    "auteur": "Tangnamoretch",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Battambang_Church.jpg"
+   },
+   "resume": "La cathédrale Notre-Dame-de-l'Assomption est la cathédrale aujourd'hui disparue de la préfecture apostolique de Battambang. Elle a été construite pendant le protectorat français en style néo-roman. Elle a été détruite en 1975 sous le régime des khmers rouges.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_Battambang",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7,
+    "pageviews_30j": 291
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1646149",
+   "nom": "Mangalārtha",
+   "alias": [
+    "Monument 487",
+    "East Prasat Top",
+    "មង្គលាថ៌"
+   ],
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.51,
+   "coord": [
+    103.8678,
+    13.4436
+   ],
+   "media_src": {
+    "commons_fichier": "Mangalartha1.JPG",
+    "auteur": "Arabsalam",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mangalartha1.JPG"
+   },
+   "resume": "Le Mangalartha, ou monument du sommet du Prasat de l'Est, est un petit temple hindouiste situé à Angkor, au Cambodge.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Mangal%C4%81rtha",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 8,
+    "pageviews_30j": 145
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q22341656",
+   "nom": "église principale de Phnom Penh",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.51,
+   "coord": [
+    104.9184,
+    11.5921
+   ],
+   "media_src": {
+    "commons_fichier": "Entrée église de Phnom Penh.JPG",
+    "auteur": "Io Herodotus",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_%C3%A9glise_de_Phnom_Penh.JPG"
+   },
+   "resume": "L'église Saint-Joseph de Phnom Penh est l'une des paroisses catholiques de la ville de Phnom Penh, la plus ancienne à avoir rouvert ses portes après la période des Khmers rouges et l'occupation vietnamienne. Elle occupe une partie des anciens bâtiments de l'ancien petit séminaire. Elle est aussi le lieu où des messes anglophones et francophones sont régulièrement célébrées. Elle comporte à ce jour deux lieux de culte : la chapelle Saint-Joseph, ancienne chapelle du petit séminaire, qui est utilisée en semaine ou pour célébrations avec une petite assemblée, et une grande salle qui est utilisée comme église pour les assemblées dominicales notamment.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Joseph_de_Phnom_Penh",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 305
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2887754",
+   "nom": "Bat Chum",
+   "alias": [
+    "ប្រាសាទបាទជុំ"
+   ],
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.5,
+   "coord": [
+    103.9076,
+    13.4248
+   ],
+   "media_src": {
+    "commons_fichier": "Bat Chum 2020 - 13.jpg",
+    "auteur": "Mx. Granger",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bat_Chum_2020_-_13.jpg"
+   },
+   "resume": "Le Prasat Bat Chum est un petit temple hindouiste dressé au Sud de la pièce d'eau du Srah Srang. Il est construit sur le site d'Angkor au Cambodge au début du Xe siècle sous le règne de Rajendravarman, par Kavindrarimathana, architecte entre autres du palais royal et du Mebon oriental.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Bat_Chum",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 8,
+    "pageviews_30j": 136
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q107361117",
+   "nom": "église du Mont Bokor",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.49,
+   "coord": [
+    104.0226,
+    10.627
+   ],
+   "media_src": {
+    "commons_fichier": "Bokor Church.jpg",
+    "auteur": "Petr Ruzicka from Prague, CZ",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bokor_Church.jpg"
+   },
+   "resume": "L'église du Mont Bokor est la plus haute église catholique romaine au Royaume du Cambodge au sommet de la station d'altitude de Bokor. Construite dans les années 1920, elle est l'une des rares églises du Cambodge à avoir survécu à la destruction systématique des églises et des pagodes sous la terreur des Khmers rouges. Actuellement en ruines, un projet de restauration est en cours d'élaboration.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89glise_du_Mont_Bokor",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 281
    },
    "verifie": "2026-12-11"
   },
@@ -3066,6 +3490,33 @@
    "verifie": "2026-12-11"
   },
   {
+   "id": "Q85802366",
+   "nom": "Southern Cardamom National Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.4,
+   "coord": [
+    103.6672,
+    11.4286
+   ],
+   "media_src": {
+    "commons_fichier": "Stung Proat Cardamom Mountains.jpg",
+    "auteur": "Andyb3947",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stung_Proat_Cardamom_Mountains.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 185
+   },
+   "verifie": "2026-12-11"
+  },
+  {
    "id": "Q64019746",
    "nom": "Ochheuteal Beach",
    "cat": "plage",
@@ -3112,6 +3563,322 @@
     "forums": 0,
     "langues": 0,
     "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q111170133",
+   "nom": "Angkor Panorama Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 2.27,
+   "coord": [
+    103.8806,
+    13.3776
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3,
+    "pageviews_30j": 537
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q5025211",
+   "nom": "Monument de l'amitié khméro-vietnamienne",
+   "alias": [
+    "វិមានមិត្តភាពកម្ពុជា-វៀតណាម"
+   ],
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.26,
+   "coord": [
+    104.933,
+    11.5587
+   ],
+   "media_src": {
+    "commons_fichier": "2016 Phnom Penh, Pomnik Przyjaźni Kambodży i Wietnamu (02).jpg",
+    "auteur": "Marcin Konsek",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Pomnik_Przyja%C5%BAni_Kambod%C5%BCy_i_Wietnamu_(02).jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 267
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q25679727",
+   "nom": "Grotte de Laang Spean",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.25,
+   "coord": [
+    102.9167,
+    12.85
+   ],
+   "resume": "Laang Spean est une grotte préhistorique située au sommet d'une colline calcaire, Phnom Teak Treang, dans la province de Battambang dans le nord-ouest du Cambodge. Le nom du lieu fait allusion aux nombreuses arches en calcaire qui ont subsisté après l'effondrement partiel de la voûte de la grotte. A ce jour, les fouilles ont d'ores et déjà révélé au moins trois niveaux distincts d’occupation humaine ancienne. Dans les couches les plus profondes du site, à environ cinq mètres sous terre, des outils primitifs en pierre écaillée ont été mis au jour, datant d'environ 71 000 ans avant le présent. Les couches supérieures contiennent des traces du Hoabinhien dont le contexte stratigraphique et chronologique reste à définir. De futures fouilles à pourraient fournir de nouvelles données sur la transition entre le Pléistocène et l'Holocène dans la région.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Grotte_de_Laang_Spean",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 250
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q24745",
+   "nom": "Kbal Chhay Waterfall",
+   "alias": [
+    "Kbal Chhay"
+   ],
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.17,
+   "coord": [
+    103.609,
+    10.6748
+   ],
+   "media_src": {
+    "commons_fichier": "Kbal Chhay Waterfall 02.jpg",
+    "auteur": "D.Makeev",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kbal_Chhay_Waterfall_02.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 63
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q21575029",
+   "nom": "War Museum Cambodia",
+   "cat": "musee",
+   "tier": "C",
+   "score": 2.15,
+   "coord": [
+    103.8313,
+    13.3875
+   ],
+   "media_src": {
+    "commons_fichier": "Cambodian Civil War-era T-54 or Type 59.jpg",
+    "auteur": "Kyle Simourd",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cambodian_Civil_War-era_T-54_or_Type_59.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3,
+    "pageviews_30j": 311
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7186583",
+   "nom": "parc zoologique de Phnom Tamao",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.13,
+   "coord": [
+    104.8011,
+    11.3006
+   ],
+   "media_src": {
+    "commons_fichier": "Sambar_Deer_Wading_into_Algae-Covered_Green_Pond_2_(27472710583).jpg",
+    "auteur": "Amaury Laporte",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sambar_Deer_Wading_into_Algae-Covered_Green_Pond_2_(27472710583).jpg"
+   },
+   "resume": "Le parc zoologique de Phnom Tamao et son centre de sauvetage de faune sont situés à environ 45 kilomètres au sud de Phnom Penh au Cambodge.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Parc_zoologique_de_Phnom_Tamao",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3,
+    "pageviews_30j": 277
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7186581",
+   "nom": "Phnom Sorsia",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.08,
+   "coord": [
+    104.3272,
+    10.6342
+   ],
+   "media_src": {
+    "commons_fichier": "04-White Elephant Cave, Phnom Sorsia-nX-2.jpg",
+    "auteur": "PsamatheM",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:04-White_Elephant_Cave,_Phnom_Sorsia-nX-2.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 113
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q11335399",
+   "nom": "Prasat Bei",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.07,
+   "coord": [
+    103.8566,
+    13.4262
+   ],
+   "media_src": {
+    "commons_fichier": "Prasat Bei.JPG",
+    "auteur": "Hiyotchi",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Prasat_Bei.JPG"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 40
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2107828",
+   "nom": "Prasat Chrung",
+   "alias": [
+    "Prasat Chrung Piek Ah Kne"
+   ],
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.06,
+   "coord": [
+    103.8445,
+    13.4546
+   ],
+   "media_src": {
+    "commons_fichier": "Prasat Chrung1.JPG",
+    "auteur": "Arabsalam",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Prasat_Chrung1.JPG"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 59
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7238482",
+   "nom": "Prasat Kuh Nokor",
+   "cat": "temple",
+   "tier": "C",
+   "score": 1.99,
+   "coord": [
+    105.101,
+    12.2424
+   ],
+   "media_src": {
+    "commons_fichier": "Cambodge-Kampong Cham-Vat Nokor.JPG",
+    "auteur": "BluesyPete",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cambodge-Kampong_Cham-Vat_Nokor.JPG"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 74
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q96605088",
+   "nom": "église Saint-Michel de Sihanoukville",
+   "cat": "ville",
+   "tier": "C",
+   "score": 1.94,
+   "coord": [
+    103.5165,
+    10.6361
+   ],
+   "media_src": {
+    "commons_fichier": "St Michael Catholic Church Sihanoukville October 2014.jpg",
+    "auteur": "Wikirictor",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:St_Michael_Catholic_Church_Sihanoukville_October_2014.jpg"
+   },
+   "resume": "L'église Saint-Michel est la seule église catholique romaine de la ville portuaire de Sihanoukville. Construite dans les années 1960, elle est l'une des rares églises du Cambodge à avoir survécu à la destruction systématique des églises et des pagodes sous la terreur des Khmers rouges.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Michel_de_Sihanoukville",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.1
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3,
+    "pageviews_30j": 118
    },
    "verifie": "2026-12-11"
   },
@@ -3334,29 +4101,20 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q599465",
-   "nom": "Mebon occidental",
-   "alias": [
-    "Prasat Mebon Khang Lech"
-   ],
-   "cat": "eau",
+   "id": "Q1794663",
+   "nom": "Kutisvara",
+   "cat": "patrimoine",
    "tier": "C",
-   "score": 1.88,
+   "score": 1.9,
    "coord": [
-    103.8001,
-    13.4346
+    103.8998,
+    13.434
    ],
    "media_src": {
-    "commons_fichier": "Westmeboneastwall.jpg",
-    "auteur": "Writer128 at English Wikipedia",
+    "commons_fichier": "Kutisvara1.JPG",
+    "auteur": "Arabsalam",
     "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Westmeboneastwall.jpg"
-   },
-   "resume": "Le Mebon occidental\n— \ncertains auteurs francophones accentuent l'une ou l'autre des deux voyelles du nom : \nBérénice Geoffroy-Schneiter écrit « Mébon »\n\n tandis que Maurice Glaize écrit « Mébôn »\n\n — \n(Khmer : ប្រាសាទមេបុណ្យខាងលិច)\nest un temple probablement construit au XIᵉ siècle. Il est situé au sein du complexe archéologique d’Angkor, au centre du baray occidental, le plus vaste réservoir du site. On y a mis au jour un bronze de Vishnou couché sur le serpent Ananta (Anatashayin), la plus grande statue ancienne de ce type découverte au Cambodge, mesurant plus de cinq mètres de longueur.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Mebon_occidental",
-    "licence": "CC BY-SA 4.0"
+    "source": "https://commons.wikimedia.org/wiki/File:Kutisvara1.JPG"
    },
    "foule": "confidentiel",
    "trace": {
@@ -3364,31 +4122,71 @@
     "domaines": 0,
     "forums": 0,
     "langues": 1,
-    "sitelinks": 17
+    "sitelinks": 5,
+    "pageviews_30j": 28
    },
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q1075833",
-   "nom": "Prasat Kravan",
+   "id": "Q17063809",
+   "nom": "parc zoologique de Kampot",
+   "alias": [
+    "Zoo de Kampot"
+   ],
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.88,
+   "coord": [
+    104.1387,
+    10.6654
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 45
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q22159266",
+   "nom": "Wat Kampong Tralach Leu",
    "cat": "temple",
    "tier": "C",
    "score": 1.88,
    "coord": [
-    103.8996,
-    13.4197
+    104.7646,
+    11.9229
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3,
+    "pageviews_30j": 87
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16891436",
+   "nom": "Freedom Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.86,
+   "coord": [
+    104.921,
+    11.5732
    ],
    "media_src": {
-    "commons_fichier": "Prasat Kravan, Angkor, Camboya, 2013-08-16, DD 05.JPG",
-    "auteur": "Diego Delso",
+    "commons_fichier": "CNRP gathering upon Sam Rainsy's return 19-07-2013.JPG",
+    "auteur": "crchim",
     "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Prasat_Kravan,_Angkor,_Camboya,_2013-08-16,_DD_05.JPG"
-   },
-   "resume": "Le Prasat Kravan, est un sanctuaire hindou édifié en 921 sous le règne de Harshavarman Ier afin d'abriter une sculpture de Vishnou. Il se trouve juste au sud de la route qui relie Angkor Vat au Banteay Kdei.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Prasat_Kravan",
-    "licence": "CC BY-SA 4.0"
+    "source": "https://commons.wikimedia.org/wiki/File:CNRP_gathering_upon_Sam_Rainsy%27s_return_19-07-2013.JPG"
    },
    "foule": "confidentiel",
    "trace": {
@@ -3396,7 +4194,83 @@
     "domaines": 0,
     "forums": 0,
     "langues": 1,
-    "sitelinks": 17
+    "sitelinks": 3,
+    "pageviews_30j": 80
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q40889217",
+   "nom": "palais royal d'Angkor Thom",
+   "cat": "site_archeo",
+   "tier": "C",
+   "score": 1.86,
+   "coord": [
+    103.8558,
+    13.4456
+   ],
+   "media_src": {
+    "commons_fichier": "Angkor Thom (9728894372).jpg",
+    "auteur": "Gary Todd from Xinzheng, China",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Angkor_Thom_(9728894372).jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2,
+    "pageviews_30j": 192
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q108032769",
+   "nom": "Wat Vihear Suor",
+   "cat": "temple",
+   "tier": "C",
+   "score": 1.86,
+   "coord": [
+    105.0566,
+    11.6685
+   ],
+   "media_src": {
+    "commons_fichier": "Exterior view of a pagoda and chadei.jpg",
+    "auteur": "Willuconquer",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_a_pagoda_and_chadei.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2,
+    "pageviews_30j": 192
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q107571076",
+   "nom": "Preah Norodom Sihanouk-Angkor Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 1.83,
+   "coord": [
+    103.8808,
+    13.3821
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3,
+    "pageviews_30j": 69
    },
    "verifie": "2026-12-11"
   },
@@ -3421,130 +4295,69 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q1377254",
-   "nom": "Preah Palilay",
-   "alias": [
-    "ប្រាសាទព្រះប៉ាលីឡៃ"
-   ],
+   "id": "Q7410304",
+   "nom": "Samrong Sen",
    "cat": "patrimoine",
    "tier": "C",
-   "score": 1.76,
+   "score": 1.8,
    "coord": [
-    103.856,
-    13.4457
+    104.7833,
+    12.2167
    ],
-   "media_src": {
-    "commons_fichier": "Preahpalilaymonks okt 2007.jpg",
-    "auteur": "Tokyoahead at English Wikipedia",
-    "licence": "CC BY 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Preahpalilaymonks_okt_2007.jpg"
-   },
-   "resume": "Le Preah Palilay est un petit sanctuaire bouddhiste situé dans le périmètre d'Angkor Thom au nord du Palais royal.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Preah_Palilay",
-    "licence": "CC BY-SA 4.0"
-   },
    "foule": "confidentiel",
    "trace": {
     "mentions": 0,
     "domaines": 0,
     "forums": 0,
     "langues": 1,
-    "sitelinks": 14
+    "sitelinks": 2,
+    "pageviews_30j": 146
    },
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q281329",
-   "nom": "Krol Kô",
-   "alias": [
-    "ប្រាសាទក្រោលគោ"
-   ],
+   "id": "Q16253871",
+   "nom": "Zoo de Bayap",
    "cat": "patrimoine",
    "tier": "C",
-   "score": 1.72,
+   "score": 1.79,
    "coord": [
-    103.895,
-    13.4681
+    105.4829,
+    11.6512
    ],
-   "media_src": {
-    "commons_fichier": "Krol Ko (5984979200).jpg",
-    "auteur": "Ken Marshall from Absecon",
-    "licence": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Krol_Ko_(5984979200).jpg"
-   },
-   "resume": "Le Krol Kô est un temple bouddhique sur le site d'Angkor au Cambodge.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Krol_K%C3%B4",
-    "licence": "CC BY-SA 4.0"
-   },
    "foule": "confidentiel",
    "trace": {
     "mentions": 0,
     "domaines": 0,
     "forums": 0,
     "langues": 1,
-    "sitelinks": 13
+    "sitelinks": 4,
+    "pageviews_30j": 30
    },
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q986338",
-   "nom": "Angkor Borei and Phnom Da",
-   "alias": [
-    "Wat Phnom Da"
-   ],
-   "cat": "site_archeo",
-   "tier": "C",
-   "score": 1.72,
-   "coord": [
-    104.9888,
-    10.9643
-   ],
-   "media_src": {
-    "commons_fichier": "Cambogia, agni, da angkor borei, VII sec.JPG",
-    "auteur": "sailko",
-    "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cambogia,_agni,_da_angkor_borei,_VII_sec.JPG"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 13
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q1108673",
-   "nom": "Monument de l'indépendance, Phnom Penh",
-   "alias": [
-    "វិមានឯករាជ្យ"
-   ],
+   "id": "Q126960054",
+   "nom": "Koh Rong Marine National Park",
    "cat": "patrimoine",
    "tier": "C",
-   "score": 1.72,
+   "score": 1.77,
    "coord": [
-    104.9281,
-    11.5564
+    103.2667,
+    10.7
    ],
-   "media_src": {
-    "commons_fichier": "100 riel 2001 obverse.jpg",
-    "auteur": "Szajci",
-    "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:100_riel_2001_obverse.jpg"
-   },
    "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0
+   },
    "trace": {
     "mentions": 0,
     "domaines": 0,
     "forums": 0,
     "langues": 1,
-    "sitelinks": 13
+    "sitelinks": 2,
+    "pageviews_30j": 128
    },
    "verifie": "2026-12-11"
   },
@@ -3575,65 +4388,62 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q389395",
-   "nom": "Ak Yum",
-   "alias": [
-    "ប្រាសាទអកយំ"
-   ],
+   "id": "Q3401369",
+   "nom": "ปราสาทตาเมือนธม",
    "cat": "patrimoine",
    "tier": "C",
-   "score": 1.62,
+   "score": 1.66,
    "coord": [
-    103.7767,
-    13.4246
+    103.2667,
+    14.3492
    ],
    "media_src": {
-    "commons_fichier": "Ak Yum 0009.jpg",
-    "auteur": "Stefan Fussan",
+    "commons_fichier": "Prasat_Ta_Muen_Thom-3-HDC.jpg",
+    "auteur": "Ddalbiez",
     "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Ak_Yum_0009.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Prasat_Ta_Muen_Thom-3-HDC.jpg"
    },
-   "resume": "Le Prasat Ak Yum est un temple dans la région d'Angkor au Cambodge.",
+   "resume": "Le Prasat Ta Muen Thom - en thaï : ปราสาทตาเมือนธม, et en khmer : ប្រាសាទតាមាន់ធំ - est un temple khmer situé à la frontière entre le Cambodge et la Thaïlande et revendiqué par les deux pays. Il est situé officiellement dans la province cambodgienne d’Oddar Meanchey, dans la zone frontalière entre le nord du Cambodge et le nord-est de la Thaïlande. Il se trouve non loin des Prasat Ta Muen et Prasat Ta Muen Toch, sur l'un des cols des monts Dângrêk, dans une forêt dense, dont l'accès est interdit, la zone n'ayant pas été totalement déminée. De nombreuses pièces d'architecture ont été volées par les khmers rouges, et plus particulièrement les sculptures de valeur, de façon parfois brutale en utilisant de la dynamite.",
    "resume_src": {
     "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Ak_Yum",
+    "url": "https://fr.wikipedia.org/wiki/Prasat_Ta_Muen_Thom",
     "licence": "CC BY-SA 4.0"
    },
    "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.6
+   },
    "trace": {
     "mentions": 0,
     "domaines": 0,
     "forums": 0,
-    "langues": 1,
-    "sitelinks": 11
+    "langues": 0,
+    "sitelinks": 0,
+    "pageviews_30j": 2129
    },
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q845513",
-   "nom": "Preah Khan de Kompong Svay",
-   "alias": [
-    "Prasat Bakan",
-    "Bakan Svay Rolay",
-    "ព្រះខ័ននៅកំពង់ស្វាយ"
-   ],
+   "id": "Q105490967",
+   "nom": "sanctuaire Marie-Reine-de-la-Paix",
    "cat": "patrimoine",
    "tier": "C",
-   "score": 1.62,
+   "score": 1.64,
    "coord": [
-    104.7485,
-    13.408
+    104.9536,
+    11.5665
    ],
    "media_src": {
-    "commons_fichier": "Überreste des zentralen Heiligtums.JPG",
-    "auteur": "Saxula",
-    "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:%C3%9Cberreste_des_zentralen_Heiligtums.JPG"
+    "commons_fichier": "Eglise Marie Reine de la Paix Areyksat.jpg",
+    "auteur": "Valleguidonensis",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eglise_Marie_Reine_de_la_Paix_Areyksat.jpg"
    },
-   "resume": "Le Preah Khan de Kompong Svay, Prasat Bakan ou Bakan Svay Rolay est un site archéologique situé à 100 km à l'est d'Angkor, dans la province de Preah Vihear au Cambodge. Il se présente comme le plus grand complexe religieux jamais construit pendant l'ère angkorienne, car son enceinte extérieure est d'environ 5 km2, même si sa situation isolée en fait l'un des sites angkoriens les moins visités.",
+   "resume": "Le sanctuaire Marie-Reine-de-la-Paix est l'église catholique d'Areyksat, dans la province de Kandal, dans le vicariat apostolique de Phnom-Penh au Cambodge. Ce sanctuaire est aussi connu sous le vocable de Notre-Dame du Mékong, notamment chez les catholiques vietnamiens, qui l'appellent « Đức Mẹ Mekong ».",
    "resume_src": {
     "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Preah_Khan_(Kompong_Svay)",
+    "url": "https://fr.wikipedia.org/wiki/Sanctuaire_Marie-Reine-de-la-Paix_d'Areyksat",
     "licence": "CC BY-SA 4.0"
    },
    "foule": "confidentiel",
@@ -3642,7 +4452,50 @@
     "domaines": 0,
     "forums": 0,
     "langues": 1,
-    "sitelinks": 11
+    "sitelinks": 3,
+    "pageviews_30j": 29
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q136746706",
+   "nom": "Preah Srey Içanavarman Museum of Economy and Money",
+   "cat": "musee",
+   "tier": "C",
+   "score": 1.64,
+   "coord": [
+    104.9254,
+    11.5744
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1,
+    "pageviews_30j": 239
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q25679553",
+   "nom": "Wat Svay Pope",
+   "cat": "temple",
+   "tier": "C",
+   "score": 1.59,
+   "coord": [
+    104.9309,
+    11.5501
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2,
+    "pageviews_30j": 54
    },
    "verifie": "2026-12-11"
   },
@@ -3727,30 +4580,151 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q1646149",
-   "nom": "Mangalārtha",
-   "alias": [
-    "Monument 487",
-    "East Prasat Top",
-    "មង្គលាថ៌"
-   ],
+   "id": "Q137756657",
+   "nom": "O'Yadav National Park",
    "cat": "patrimoine",
    "tier": "C",
-   "score": 1.43,
+   "score": 1.55,
    "coord": [
-    103.8678,
-    13.4436
+    107.4675,
+    13.4494
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2,
+    "pageviews_30j": 45
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q111950806",
+   "nom": "Prohear, Cambodia",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.5,
+   "coord": [
+    105.5212,
+    11.5411
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2,
+    "pageviews_30j": 36
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q113317765",
+   "nom": "Angkor Ceramic Museum at Tani",
+   "cat": "musee",
+   "tier": "C",
+   "score": 1.47,
+   "coord": [
+    104.0084,
+    13.4788
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2,
+    "pageviews_30j": 31
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q104870409",
+   "nom": "Win-Win Memorial",
+   "cat": "memoire",
+   "tier": "C",
+   "score": 1.47,
+   "coord": [
+    104.8854,
+    11.6784
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1,
+    "pageviews_30j": 110
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q18388389",
+   "nom": "Phum Snay",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.38,
+   "coord": [
+    103.207,
+    13.624
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1,
+    "pageviews_30j": 72
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q78717829",
+   "nom": "Trapeang Phong Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 1.38,
+   "coord": [
+    103.9679,
+    13.3093
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1,
+    "pageviews_30j": 70
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1992338",
+   "nom": "ស្ពានព្រះទិស",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.38,
+   "coord": [
+    104.3393,
+    13.1266
    ],
    "media_src": {
-    "commons_fichier": "Mangalartha1.JPG",
-    "auteur": "Arabsalam",
+    "commons_fichier": "Spean_Praptos_1.JPG",
+    "auteur": "Backslash",
     "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Mangalartha1.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Spean_Praptos_1.JPG"
    },
-   "resume": "Le Mangalartha, ou monument du sommet du Prasat de l'Est, est un petit temple hindouiste situé à Angkor, au Cambodge.",
+   "resume": "Le pont Spean Praptos, est l'un des ponts les mieux conservés du Cambodge. Aussi appelé Phra Phutthos, il fut construit sous le règne du roi Jayavarman VII à la fin du XIIe siècle, à la sortie du village de Kampong Kdei.",
    "resume_src": {
     "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Mangal%C4%81rtha",
+    "url": "https://fr.wikipedia.org/wiki/Spean_Praptos",
     "licence": "CC BY-SA 4.0"
    },
    "foule": "confidentiel",
@@ -3758,255 +4732,119 @@
     "mentions": 0,
     "domaines": 0,
     "forums": 0,
-    "langues": 1,
-    "sitelinks": 8
+    "langues": 0,
+    "sitelinks": 0,
+    "pageviews_30j": 573
    },
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q2887754",
-   "nom": "Bat Chum",
-   "alias": [
-    "ប្រាសាទបាទជុំ"
-   ],
+   "id": "Q111953700",
+   "nom": "Lovea",
    "cat": "patrimoine",
    "tier": "C",
-   "score": 1.43,
+   "score": 1.37,
    "coord": [
-    103.9076,
-    13.4248
+    103.713,
+    13.484
    ],
-   "media_src": {
-    "commons_fichier": "Bat Chum 2020 - 13.jpg",
-    "auteur": "Mx. Granger",
-    "licence": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bat_Chum_2020_-_13.jpg"
-   },
-   "resume": "Le Prasat Bat Chum est un petit temple hindouiste dressé au Sud de la pièce d'eau du Srah Srang. Il est construit sur le site d'Angkor au Cambodge au début du Xe siècle sous le règne de Rajendravarman, par Kavindrarimathana, architecte entre autres du palais royal et du Mebon oriental.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Bat_Chum",
-    "licence": "CC BY-SA 4.0"
-   },
    "foule": "confidentiel",
    "trace": {
     "mentions": 0,
     "domaines": 0,
     "forums": 0,
     "langues": 1,
-    "sitelinks": 8
+    "sitelinks": 1,
+    "pageviews_30j": 67
    },
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q2942753",
-   "nom": "cathédrale de Phnom Penh",
-   "alias": [
-    "Cathedral of Phnom Penh"
-   ],
+   "id": "Q638906",
+   "nom": "ปราสาทสด๊กก๊อกธม",
    "cat": "patrimoine",
    "tier": "C",
-   "score": 1.43,
+   "score": 1.37,
    "coord": [
-    104.917,
-    11.5752
+    102.7373,
+    13.8435
    ],
-   "media_src": {
-    "commons_fichier": "Cathédrale St Joseph de Phnom Penh.jpg",
-    "auteur": "Valleguidonensis",
-    "licence": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_St_Joseph_de_Phnom_Penh.jpg"
-   },
-   "resume": "La cathédrale de Phnom Penh est le siège du vicaire apostolique du Cambodge et l'église-mère de l'Église catholique romaine au Cambodge. Une nouvelle cathédrale est actuellement en projet. L'ancienne cathédrale du Christ-Roi de Phnom Penh était un édifice religieux catholique important de la capitale du Cambodge. Construite en 1952 pour être le siège du vicariat apostolique de Phnom Penh, elle est détruite par les Khmers rouges en 1975.",
+   "resume": "Le temple hindouiste khmer de Sdok Kok Thom - en thaî : สด๊กก๊อกธม, et en khmer : ស្តុកកក់ធំ - a été construit au XIe siècle. Ses ruines se trouvent dans la province de Sa Kaeo dans l'est de la Thaïlande, au milieu de la forêt, à l'écart de la grand-route entre les villes d'Aranyaprathet et Ta Phraya, un peu avant la frontière avec le Cambodge.",
    "resume_src": {
     "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_Phnom_Penh",
+    "url": "https://fr.wikipedia.org/wiki/Prasat_Sdok_Kok_Thom",
     "licence": "CC BY-SA 4.0"
    },
    "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.7
+   },
    "trace": {
     "mentions": 0,
     "domaines": 0,
     "forums": 0,
-    "langues": 1,
-    "sitelinks": 8
+    "langues": 0,
+    "sitelinks": 0,
+    "pageviews_30j": 552
    },
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q19694003",
-   "nom": "cathédrale de Battambang",
+   "id": "Q137654693",
+   "nom": "Veun Sai-Siem Pang National Park",
    "cat": "patrimoine",
    "tier": "C",
    "score": 1.35,
    "coord": [
-    103.2079,
-    13.1047
+    106.7333,
+    14.0167
    ],
-   "media_src": {
-    "commons_fichier": "Old Battambang Church.jpg",
-    "auteur": "Tangnamoretch",
-    "licence": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Old_Battambang_Church.jpg"
-   },
-   "resume": "La cathédrale Notre-Dame-de-l'Assomption est la cathédrale aujourd'hui disparue de la préfecture apostolique de Battambang. Elle a été construite pendant le protectorat français en style néo-roman. Elle a été détruite en 1975 sous le régime des khmers rouges.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_Battambang",
-    "licence": "CC BY-SA 4.0"
-   },
    "foule": "confidentiel",
    "trace": {
     "mentions": 0,
     "domaines": 0,
     "forums": 0,
     "langues": 1,
-    "sitelinks": 7
+    "sitelinks": 1,
+    "pageviews_30j": 63
    },
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q24745",
-   "nom": "Kbal Chhay Waterfall",
-   "alias": [
-    "Kbal Chhay"
-   ],
-   "cat": "nature",
-   "tier": "C",
-   "score": 1.27,
-   "coord": [
-    103.609,
-    10.6748
-   ],
-   "media_src": {
-    "commons_fichier": "Kbal Chhay Waterfall 02.jpg",
-    "auteur": "D.Makeev",
-    "licence": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Kbal_Chhay_Waterfall_02.jpg"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 6
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q11335399",
-   "nom": "Prasat Bei",
+   "id": "Q3401370",
+   "nom": "Prasat Ta Muen Toch",
    "cat": "temple",
    "tier": "C",
-   "score": 1.27,
+   "score": 1.33,
    "coord": [
-    103.8566,
-    13.4262
+    103.2615,
+    14.3541
    ],
    "media_src": {
-    "commons_fichier": "Prasat Bei.JPG",
-    "auteur": "Hiyotchi",
+    "commons_fichier": "Prasat Ta Muen Toch-1-HDR.jpg",
+    "auteur": "Ddalbiez",
     "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Prasat_Bei.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Prasat_Ta_Muen_Toch-1-HDR.jpg"
    },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 6
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q22341656",
-   "nom": "église principale de Phnom Penh",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 1.27,
-   "coord": [
-    104.9184,
-    11.5921
-   ],
-   "media_src": {
-    "commons_fichier": "Entrée église de Phnom Penh.JPG",
-    "auteur": "Io Herodotus",
-    "licence": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_%C3%A9glise_de_Phnom_Penh.JPG"
-   },
-   "resume": "L'église Saint-Joseph de Phnom Penh est l'une des paroisses catholiques de la ville de Phnom Penh, la plus ancienne à avoir rouvert ses portes après la période des Khmers rouges et l'occupation vietnamienne. Elle occupe une partie des anciens bâtiments de l'ancien petit séminaire. Elle est aussi le lieu où des messes anglophones et francophones sont régulièrement célébrées. Elle comporte à ce jour deux lieux de culte : la chapelle Saint-Joseph, ancienne chapelle du petit séminaire, qui est utilisée en semaine ou pour célébrations avec une petite assemblée, et une grande salle qui est utilisée comme église pour les assemblées dominicales notamment.",
+   "resume": "Le Prasat Ta Muen Toch est une chapelle d'hôpital construite par Jayavarman VII dans l'actuelle Thaïlande, dans la province de Surin, près de la frontière avec le Cambodge,",
    "resume_src": {
     "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Joseph_de_Phnom_Penh",
+    "url": "https://fr.wikipedia.org/wiki/Prasat_Ta_Muen_Toch",
     "licence": "CC BY-SA 4.0"
    },
    "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.2
+   },
    "trace": {
     "mentions": 0,
     "domaines": 0,
     "forums": 0,
     "langues": 1,
-    "sitelinks": 6
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q85802366",
-   "nom": "Southern Cardamom National Park",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 1.27,
-   "coord": [
-    103.6672,
-    11.4286
-   ],
-   "media_src": {
-    "commons_fichier": "Stung Proat Cardamom Mountains.jpg",
-    "auteur": "Andyb3947",
-    "licence": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Stung_Proat_Cardamom_Mountains.jpg"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 6
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q107361117",
-   "nom": "église du Mont Bokor",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 1.27,
-   "coord": [
-    104.0226,
-    10.627
-   ],
-   "media_src": {
-    "commons_fichier": "Bokor Church.jpg",
-    "auteur": "Petr Ruzicka from Prague, CZ",
-    "licence": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bokor_Church.jpg"
-   },
-   "resume": "L'église du Mont Bokor est la plus haute église catholique romaine au Royaume du Cambodge au sommet de la station d'altitude de Bokor. Construite dans les années 1920, elle est l'une des rares églises du Cambodge à avoir survécu à la destruction systématique des églises et des pagodes sous la terreur des Khmers rouges. Actuellement en ruines, un projet de restauration est en cours d'élaboration.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/%C3%89glise_du_Mont_Bokor",
-    "licence": "CC BY-SA 4.0"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 6
+    "sitelinks": 3,
+    "pageviews_30j": 6
    },
    "verifie": "2026-12-11"
   },
@@ -4503,26 +5341,6 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "osm:way/1458087372",
-   "nom": "Small Temple",
-   "cat": "temple",
-   "tier": "C",
-   "score": 1.2,
-   "coord": [
-    103.8865,
-    13.4525
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 1,
-    "domaines": 1,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-11"
-  },
-  {
    "id": "osm:node/1671706481",
    "nom": "Le Psar Nat",
    "cat": "patrimoine",
@@ -4743,178 +5561,58 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q1794663",
-   "nom": "Kutisvara",
+   "id": "Q1897936",
+   "nom": "ហ្វារពន្លឺសិល្ប",
    "cat": "patrimoine",
    "tier": "C",
-   "score": 1.17,
+   "score": 1.12,
    "coord": [
-    103.8998,
-    13.434
+    103.1856,
+    13.1119
    ],
    "media_src": {
-    "commons_fichier": "Kutisvara1.JPG",
-    "auteur": "Arabsalam",
-    "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Kutisvara1.JPG"
+    "commons_fichier": "Logo-phareps.jpg",
+    "auteur": "Det",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo-phareps.jpg"
+   },
+   "resume": "Phare Ponleu Selpak, est une association cambodgienne à but non lucratif fondée en 1994. Elle travaille avec des enfants, de jeunes adultes et leur famille, par le biais de formations artistiques, de programmes éducatifs et de soutien social.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Phare_Ponleu_Selpak",
+    "licence": "CC BY-SA 4.0"
    },
    "foule": "confidentiel",
    "trace": {
     "mentions": 0,
     "domaines": 0,
     "forums": 0,
-    "langues": 1,
-    "sitelinks": 5
+    "langues": 0,
+    "sitelinks": 0,
+    "pageviews_30j": 176
    },
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q2107828",
-   "nom": "Prasat Chrung",
-   "alias": [
-    "Prasat Chrung Piek Ah Kne"
-   ],
-   "cat": "temple",
-   "tier": "C",
-   "score": 1.17,
-   "coord": [
-    103.8445,
-    13.4546
-   ],
-   "media_src": {
-    "commons_fichier": "Prasat Chrung1.JPG",
-    "auteur": "Arabsalam",
-    "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Prasat_Chrung1.JPG"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 5
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q5025211",
-   "nom": "Monument de l'amitié khméro-vietnamienne",
-   "alias": [
-    "វិមានមិត្តភាពកម្ពុជា-វៀតណាម"
-   ],
+   "id": "Q125847115",
+   "nom": "Roup Pi",
    "cat": "patrimoine",
    "tier": "C",
-   "score": 1.05,
+   "score": 1.1,
    "coord": [
-    104.933,
-    11.5587
+    104.9168,
+    11.5843
    ],
    "media_src": {
-    "commons_fichier": "2016 Phnom Penh, Pomnik Przyjaźni Kambodży i Wietnamu (02).jpg",
-    "auteur": "Marcin Konsek",
+    "commons_fichier": "Monument_aux_Morts_de_Phnom_Penh.jpg",
+    "auteur": "Willuconquer",
     "licence": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Pomnik_Przyja%C5%BAni_Kambod%C5%BCy_i_Wietnamu_(02).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Monument_aux_Morts_de_Phnom_Penh.jpg"
    },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 4
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q7186581",
-   "nom": "Phnom Sorsia",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 1.05,
-   "coord": [
-    104.3272,
-    10.6342
-   ],
-   "media_src": {
-    "commons_fichier": "04-White Elephant Cave, Phnom Sorsia-nX-2.jpg",
-    "auteur": "PsamatheM",
-    "licence": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:04-White_Elephant_Cave,_Phnom_Sorsia-nX-2.jpg"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 4
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q7238482",
-   "nom": "Prasat Kuh Nokor",
-   "cat": "temple",
-   "tier": "C",
-   "score": 1.05,
-   "coord": [
-    105.101,
-    12.2424
-   ],
-   "media_src": {
-    "commons_fichier": "Cambodge-Kampong Cham-Vat Nokor.JPG",
-    "auteur": "BluesyPete",
-    "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cambodge-Kampong_Cham-Vat_Nokor.JPG"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 4
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q17063809",
-   "nom": "parc zoologique de Kampot",
-   "alias": [
-    "Zoo de Kampot"
-   ],
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 1.05,
-   "coord": [
-    104.1387,
-    10.6654
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 4
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q25679727",
-   "nom": "Grotte de Laang Spean",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 1.05,
-   "coord": [
-    102.9167,
-    12.85
-   ],
-   "resume": "Laang Spean est une grotte préhistorique située au sommet d'une colline calcaire, Phnom Teak Treang, dans la province de Battambang dans le nord-ouest du Cambodge. Le nom du lieu fait allusion aux nombreuses arches en calcaire qui ont subsisté après l'effondrement partiel de la voûte de la grotte. A ce jour, les fouilles ont d'ores et déjà révélé au moins trois niveaux distincts d’occupation humaine ancienne. Dans les couches les plus profondes du site, à environ cinq mètres sous terre, des outils primitifs en pierre écaillée ont été mis au jour, datant d'environ 71 000 ans avant le présent. Les couches supérieures contiennent des traces du Hoabinhien dont le contexte stratigraphique et chronologique reste à définir. De futures fouilles à pourraient fournir de nouvelles données sur la transition entre le Pléistocène et l'Holocène dans la région.",
+   "resume": "Le monument aux morts de Phnom Penh est un monument aux morts destiné à honorer les soldats cambodgiens tombés au service de la France pendant la Première Guerre mondiale. Construit en 1925 puis détruit par les Khmers rouges en 1975, il est reconstruit en 2023 sous l'égide de Hun Sen, Premier ministre du Cambodge.",
    "resume_src": {
     "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Grotte_de_Laang_Spean",
+    "url": "https://fr.wikipedia.org/wiki/Monument_aux_morts_de_Phnom_Penh",
     "licence": "CC BY-SA 4.0"
    },
    "foule": "confidentiel",
@@ -4922,227 +5620,26 @@
     "mentions": 0,
     "domaines": 0,
     "forums": 0,
-    "langues": 1,
-    "sitelinks": 4
+    "langues": 0,
+    "sitelinks": 0,
+    "pageviews_30j": 158
    },
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q16253871",
-   "nom": "Zoo de Bayap",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 1.05,
-   "coord": [
-    105.4829,
-    11.6512
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 4
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q3401370",
-   "nom": "Prasat Ta Muen Toch",
-   "cat": "temple",
-   "tier": "C",
-   "score": 0.9,
-   "coord": [
-    103.2615,
-    14.3541
-   ],
-   "media_src": {
-    "commons_fichier": "Prasat Ta Muen Toch-1-HDR.jpg",
-    "auteur": "Ddalbiez",
-    "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Prasat_Ta_Muen_Toch-1-HDR.jpg"
-   },
-   "resume": "Le Prasat Ta Muen Toch est une chapelle d'hôpital construite par Jayavarman VII dans l'actuelle Thaïlande, dans la province de Surin, près de la frontière avec le Cambodge,",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Prasat_Ta_Muen_Toch",
-    "licence": "CC BY-SA 4.0"
-   },
-   "foule": "confidentiel",
-   "geo": {
-    "statut": "limite",
-    "distance_km": 1.2
-   },
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 3
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q7186583",
-   "nom": "parc zoologique de Phnom Tamao",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0.9,
-   "coord": [
-    104.8011,
-    11.3006
-   ],
-   "media_src": {
-    "commons_fichier": "Sambar_Deer_Wading_into_Algae-Covered_Green_Pond_2_(27472710583).jpg",
-    "auteur": "Amaury Laporte",
-    "licence": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sambar_Deer_Wading_into_Algae-Covered_Green_Pond_2_(27472710583).jpg"
-   },
-   "resume": "Le parc zoologique de Phnom Tamao et son centre de sauvetage de faune sont situés à environ 45 kilomètres au sud de Phnom Penh au Cambodge.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Parc_zoologique_de_Phnom_Tamao",
-    "licence": "CC BY-SA 4.0"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 3
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q21575029",
-   "nom": "War Museum Cambodia",
+   "id": "Q19951182",
+   "nom": "musée provincial de Kampot",
    "cat": "musee",
    "tier": "C",
-   "score": 0.9,
+   "score": 0.97,
    "coord": [
-    103.8313,
-    13.3875
+    104.17,
+    10.6
    ],
-   "media_src": {
-    "commons_fichier": "Cambodian Civil War-era T-54 or Type 59.jpg",
-    "auteur": "Kyle Simourd",
-    "licence": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cambodian_Civil_War-era_T-54_or_Type_59.jpg"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 3
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q22159266",
-   "nom": "Wat Kampong Tralach Leu",
-   "cat": "temple",
-   "tier": "C",
-   "score": 0.9,
-   "coord": [
-    104.7646,
-    11.9229
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 3
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q16891436",
-   "nom": "Freedom Park",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0.9,
-   "coord": [
-    104.921,
-    11.5732
-   ],
-   "media_src": {
-    "commons_fichier": "CNRP gathering upon Sam Rainsy's return 19-07-2013.JPG",
-    "auteur": "crchim",
-    "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:CNRP_gathering_upon_Sam_Rainsy%27s_return_19-07-2013.JPG"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 3
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q96605088",
-   "nom": "église Saint-Michel de Sihanoukville",
-   "cat": "ville",
-   "tier": "C",
-   "score": 0.9,
-   "coord": [
-    103.5165,
-    10.6361
-   ],
-   "media_src": {
-    "commons_fichier": "St Michael Catholic Church Sihanoukville October 2014.jpg",
-    "auteur": "Wikirictor",
-    "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:St_Michael_Catholic_Church_Sihanoukville_October_2014.jpg"
-   },
-   "resume": "L'église Saint-Michel est la seule église catholique romaine de la ville portuaire de Sihanoukville. Construite dans les années 1960, elle est l'une des rares églises du Cambodge à avoir survécu à la destruction systématique des églises et des pagodes sous la terreur des Khmers rouges.",
+   "resume": "Le musée provincial de Kampot a ouvert en janvier 2015 dans l'ancien palais du gouverneur français de ce chef lieu de province cambodgien.",
    "resume_src": {
     "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Michel_de_Sihanoukville",
-    "licence": "CC BY-SA 4.0"
-   },
-   "foule": "confidentiel",
-   "geo": {
-    "statut": "limite",
-    "distance_km": 2.1
-   },
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 3
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q105490967",
-   "nom": "sanctuaire Marie-Reine-de-la-Paix",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0.9,
-   "coord": [
-    104.9536,
-    11.5665
-   ],
-   "media_src": {
-    "commons_fichier": "Eglise Marie Reine de la Paix Areyksat.jpg",
-    "auteur": "Valleguidonensis",
-    "licence": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Eglise_Marie_Reine_de_la_Paix_Areyksat.jpg"
-   },
-   "resume": "Le sanctuaire Marie-Reine-de-la-Paix est l'église catholique d'Areyksat, dans la province de Kandal, dans le vicariat apostolique de Phnom-Penh au Cambodge. Ce sanctuaire est aussi connu sous le vocable de Notre-Dame du Mékong, notamment chez les catholiques vietnamiens, qui l'appellent « Đức Mẹ Mekong ».",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Sanctuaire_Marie-Reine-de-la-Paix_d'Areyksat",
+    "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_provincial_de_Kampot",
     "licence": "CC BY-SA 4.0"
    },
    "foule": "confidentiel",
@@ -5151,67 +5648,56 @@
     "domaines": 0,
     "forums": 0,
     "langues": 1,
-    "sitelinks": 3
+    "sitelinks": 1,
+    "pageviews_30j": 10
    },
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q107571076",
-   "nom": "Preah Norodom Sihanouk-Angkor Museum",
-   "cat": "musee",
-   "tier": "C",
-   "score": 0.9,
-   "coord": [
-    103.8808,
-    13.3821
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 3
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q111170133",
-   "nom": "Angkor Panorama Museum",
-   "cat": "musee",
-   "tier": "C",
-   "score": 0.9,
-   "coord": [
-    103.8806,
-    13.3776
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 3
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q7410304",
-   "nom": "Samrong Sen",
+   "id": "Q107610480",
+   "nom": "សារមន្ទីរ ខេត្តកំពង់ធំ",
    "cat": "patrimoine",
    "tier": "C",
-   "score": 0.72,
+   "score": 0.78,
    "coord": [
-    104.7833,
-    12.2167
+    104.8887,
+    12.727
    ],
    "foule": "confidentiel",
    "trace": {
     "mentions": 0,
     "domaines": 0,
     "forums": 0,
+    "langues": 0,
+    "sitelinks": 0,
+    "pageviews_30j": 36
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q24951182",
+   "nom": "Paroisse de l'enfant Jésus de Phnom Penh",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.75,
+   "coord": [
+    104.9085,
+    11.5324
+   ],
+   "resume": "Le vicariat apostolique de Phnom Penh est une juridiction de l'Église catholique romaine couvrant actuellement le Sud-Ouest du Cambodge. Il fut établi le 30 août 1850 par le pape Pie IX. Olivier Schmitthaeusler en est l'ordinaire depuis le 1er octobre 2010.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Vicariat_apostolique_de_Phnom-Penh",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
     "langues": 1,
-    "sitelinks": 2
+    "sitelinks": 1,
+    "pageviews_30j": 3
    },
    "verifie": "2026-12-11"
   },
@@ -5231,26 +5717,6 @@
     "licence": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Prasat_Leak_Neang2.JPG"
    },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 2
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q25679553",
-   "nom": "Wat Svay Pope",
-   "cat": "temple",
-   "tier": "C",
-   "score": 0.72,
-   "coord": [
-    104.9309,
-    11.5501
-   ],
    "foule": "confidentiel",
    "trace": {
     "mentions": 0,
@@ -5288,32 +5754,6 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q40889217",
-   "nom": "palais royal d'Angkor Thom",
-   "cat": "site_archeo",
-   "tier": "C",
-   "score": 0.72,
-   "coord": [
-    103.8558,
-    13.4456
-   ],
-   "media_src": {
-    "commons_fichier": "Angkor Thom (9728894372).jpg",
-    "auteur": "Gary Todd from Xinzheng, China",
-    "licence": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Angkor_Thom_(9728894372).jpg"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 2
-   },
-   "verifie": "2026-12-11"
-  },
-  {
    "id": "Q60851924",
    "nom": "Q60851924",
    "cat": "patrimoine",
@@ -5322,116 +5762,6 @@
    "coord": [
     104.9281,
     11.5502
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 2
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q108032769",
-   "nom": "Wat Vihear Suor",
-   "cat": "temple",
-   "tier": "C",
-   "score": 0.72,
-   "coord": [
-    105.0566,
-    11.6685
-   ],
-   "media_src": {
-    "commons_fichier": "Exterior view of a pagoda and chadei.jpg",
-    "auteur": "Willuconquer",
-    "licence": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_a_pagoda_and_chadei.jpg"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 2
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q111950806",
-   "nom": "Prohear, Cambodia",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0.72,
-   "coord": [
-    105.5212,
-    11.5411
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 2
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q113317765",
-   "nom": "Angkor Ceramic Museum at Tani",
-   "cat": "musee",
-   "tier": "C",
-   "score": 0.72,
-   "coord": [
-    104.0084,
-    13.4788
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 2
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q126960054",
-   "nom": "Koh Rong Marine National Park",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0.72,
-   "coord": [
-    103.2667,
-    10.7
-   ],
-   "foule": "confidentiel",
-   "geo": {
-    "statut": "limite",
-    "distance_km": 0
-   },
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 2
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q137756657",
-   "nom": "O'Yadav National Park",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0.72,
-   "coord": [
-    107.4675,
-    13.4494
    ],
    "foule": "confidentiel",
    "trace": {
@@ -5458,78 +5788,6 @@
     "auteur": "JewayD",
     "licence": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:N%C3%B6rdlicher_Baray.jpg"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 1
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q18388389",
-   "nom": "Phum Snay",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0.45,
-   "coord": [
-    103.207,
-    13.624
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 1
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q19951182",
-   "nom": "musée provincial de Kampot",
-   "cat": "musee",
-   "tier": "C",
-   "score": 0.45,
-   "coord": [
-    104.17,
-    10.6
-   ],
-   "resume": "Le musée provincial de Kampot a ouvert en janvier 2015 dans l'ancien palais du gouverneur français de ce chef lieu de province cambodgien.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_provincial_de_Kampot",
-    "licence": "CC BY-SA 4.0"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 1
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q24951182",
-   "nom": "Paroisse de l'enfant Jésus de Phnom Penh",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0.45,
-   "coord": [
-    104.9085,
-    11.5324
-   ],
-   "resume": "Le vicariat apostolique de Phnom Penh est une juridiction de l'Église catholique romaine couvrant actuellement le Sud-Ouest du Cambodge. Il fut établi le 30 août 1850 par le pape Pie IX. Olivier Schmitthaeusler en est l'ordinaire depuis le 1er octobre 2010.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Vicariat_apostolique_de_Phnom-Penh",
-    "licence": "CC BY-SA 4.0"
    },
    "foule": "confidentiel",
    "trace": {
@@ -5753,26 +6011,6 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q78717829",
-   "nom": "Trapeang Phong Temple",
-   "cat": "temple",
-   "tier": "C",
-   "score": 0.45,
-   "coord": [
-    103.9679,
-    13.3093
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 1
-   },
-   "verifie": "2026-12-11"
-  },
-  {
    "id": "Q79443855",
    "nom": "Banteay Toap",
    "cat": "patrimoine",
@@ -5788,86 +6026,6 @@
     "licence": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Prasat_Banteay_Torp_IMG_0924.JPG"
    },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 1
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q104870409",
-   "nom": "Win-Win Memorial",
-   "cat": "memoire",
-   "tier": "C",
-   "score": 0.45,
-   "coord": [
-    104.8854,
-    11.6784
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 1
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q111953700",
-   "nom": "Lovea",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0.45,
-   "coord": [
-    103.713,
-    13.484
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 1
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q136746706",
-   "nom": "Preah Srey Içanavarman Museum of Economy and Money",
-   "cat": "musee",
-   "tier": "C",
-   "score": 0.45,
-   "coord": [
-    104.9254,
-    11.5744
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 1,
-    "sitelinks": 1
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q137654693",
-   "nom": "Veun Sai-Siem Pang National Park",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0.45,
-   "coord": [
-    106.7333,
-    14.0167
-   ],
    "foule": "confidentiel",
    "trace": {
     "mentions": 0,
@@ -6755,38 +6913,6 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q1897936",
-   "nom": "ហ្វារពន្លឺសិល្ប",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0,
-   "coord": [
-    103.1856,
-    13.1119
-   ],
-   "media_src": {
-    "commons_fichier": "Logo-phareps.jpg",
-    "auteur": "Det",
-    "licence": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Logo-phareps.jpg"
-   },
-   "resume": "Phare Ponleu Selpak, est une association cambodgienne à but non lucratif fondée en 1994. Elle travaille avec des enfants, de jeunes adultes et leur famille, par le biais de formations artistiques, de programmes éducatifs et de soutien social.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Phare_Ponleu_Selpak",
-    "licence": "CC BY-SA 4.0"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-11"
-  },
-  {
    "id": "osm:node/1524484407",
    "nom": "វិមានឯករាជ្យ",
    "cat": "patrimoine",
@@ -7655,26 +7781,6 @@
    "coord": [
     104.7237,
     10.6497
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "osm:node/3266348267",
-   "nom": "Bridge view",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0,
-   "coord": [
-    105.2822,
-    11.2774
    ],
    "foule": "confidentiel",
    "trace": {
@@ -10799,26 +10905,6 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "osm:node/5398256089",
-   "nom": "Old Temple",
-   "cat": "temple",
-   "tier": "C",
-   "score": 0,
-   "coord": [
-    105.0455,
-    12.8759
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-11"
-  },
-  {
    "id": "osm:node/5411774721",
    "nom": "Banan Bamboo Train",
    "cat": "patrimoine",
@@ -13611,30 +13697,6 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "osm:node/8625087353",
-   "nom": "Buddha Statue",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0,
-   "coord": [
-    104.298,
-    10.4795
-   ],
-   "foule": "confidentiel",
-   "geo": {
-    "statut": "limite",
-    "distance_km": 2.8
-   },
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-11"
-  },
-  {
    "id": "osm:node/8632189951",
    "nom": "New White Horse",
    "cat": "patrimoine",
@@ -14727,38 +14789,6 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q125847115",
-   "nom": "Roup Pi",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0,
-   "coord": [
-    104.9168,
-    11.5843
-   ],
-   "media_src": {
-    "commons_fichier": "Monument_aux_Morts_de_Phnom_Penh.jpg",
-    "auteur": "Willuconquer",
-    "licence": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Monument_aux_Morts_de_Phnom_Penh.jpg"
-   },
-   "resume": "Le monument aux morts de Phnom Penh est un monument aux morts destiné à honorer les soldats cambodgiens tombés au service de la France pendant la Première Guerre mondiale. Construit en 1925 puis détruit par les Khmers rouges en 1975, il est reconstruit en 2023 sous l'égide de Hun Sen, Premier ministre du Cambodge.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Monument_aux_morts_de_Phnom_Penh",
-    "licence": "CC BY-SA 4.0"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-11"
-  },
-  {
    "id": "osm:node/12396169501",
    "nom": "Prasat Daun Tuan",
    "cat": "temple",
@@ -15767,38 +15797,6 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q1992338",
-   "nom": "ស្ពានព្រះទិស",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0,
-   "coord": [
-    104.3393,
-    13.1266
-   ],
-   "media_src": {
-    "commons_fichier": "Spean_Praptos_1.JPG",
-    "auteur": "Backslash",
-    "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Spean_Praptos_1.JPG"
-   },
-   "resume": "Le pont Spean Praptos, est l'un des ponts les mieux conservés du Cambodge. Aussi appelé Phra Phutthos, il fut construit sous le règne du roi Jayavarman VII à la fin du XIIe siècle, à la sortie du village de Kampong Kdei.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Spean_Praptos",
-    "licence": "CC BY-SA 4.0"
-   },
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-11"
-  },
-  {
    "id": "osm:way/162891761",
    "nom": "ปราสาทตาเมือนโต๊ด",
    "cat": "patrimoine",
@@ -15851,26 +15849,6 @@
    "coord": [
     103.8544,
     13.3525
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "osm:way/191526735",
-   "nom": "Old Market Bridge",
-   "cat": "marche",
-   "tier": "C",
-   "score": 0,
-   "coord": [
-    103.8551,
-    13.3529
    ],
    "foule": "confidentiel",
    "trace": {
@@ -16366,36 +16344,6 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q638906",
-   "nom": "ปราสาทสด๊กก๊อกธม",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0,
-   "coord": [
-    102.7373,
-    13.8435
-   ],
-   "resume": "Le temple hindouiste khmer de Sdok Kok Thom - en thaî : สด๊กก๊อกธม, et en khmer : ស្តុកកក់ធំ - a été construit au XIe siècle. Ses ruines se trouvent dans la province de Sa Kaeo dans l'est de la Thaïlande, au milieu de la forêt, à l'écart de la grand-route entre les villes d'Aranyaprathet et Ta Phraya, un peu avant la frontière avec le Cambodge.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Prasat_Sdok_Kok_Thom",
-    "licence": "CC BY-SA 4.0"
-   },
-   "foule": "confidentiel",
-   "geo": {
-    "statut": "limite",
-    "distance_km": 0.7
-   },
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-11"
-  },
-  {
    "id": "osm:way/472292260",
    "nom": "Angkor Panorama Museum (closed)",
    "cat": "musee",
@@ -16628,26 +16576,6 @@
    "coord": [
     104.3485,
     14.2032
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "osm:way/522600738",
-   "nom": "River Park",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0,
-   "coord": [
-    104.1586,
-    10.6698
    ],
    "foule": "confidentiel",
    "trace": {
@@ -17408,26 +17336,6 @@
    "verifie": "2026-12-11"
   },
   {
-   "id": "Q107610480",
-   "nom": "សារមន្ទីរ ខេត្តកំពង់ធំ",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0,
-   "coord": [
-    104.8887,
-    12.727
-   ],
-   "foule": "confidentiel",
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-11"
-  },
-  {
    "id": "osm:way/1158882456",
    "nom": "សារមន្ទីរខេត្តព្រៃវែង",
    "cat": "patrimoine",
@@ -17621,42 +17529,6 @@
    "geo": {
     "statut": "limite",
     "distance_km": 1
-   },
-   "trace": {
-    "mentions": 0,
-    "domaines": 0,
-    "forums": 0,
-    "langues": 0,
-    "sitelinks": 0
-   },
-   "verifie": "2026-12-11"
-  },
-  {
-   "id": "Q3401369",
-   "nom": "ปราสาทตาเมือนธม",
-   "cat": "patrimoine",
-   "tier": "C",
-   "score": 0,
-   "coord": [
-    103.2667,
-    14.3492
-   ],
-   "media_src": {
-    "commons_fichier": "Prasat_Ta_Muen_Thom-3-HDC.jpg",
-    "auteur": "Ddalbiez",
-    "licence": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Prasat_Ta_Muen_Thom-3-HDC.jpg"
-   },
-   "resume": "Le Prasat Ta Muen Thom - en thaï : ปราสาทตาเมือนธม, et en khmer : ប្រាសាទតាមាន់ធំ - est un temple khmer situé à la frontière entre le Cambodge et la Thaïlande et revendiqué par les deux pays. Il est situé officiellement dans la province cambodgienne d’Oddar Meanchey, dans la zone frontalière entre le nord du Cambodge et le nord-est de la Thaïlande. Il se trouve non loin des Prasat Ta Muen et Prasat Ta Muen Toch, sur l'un des cols des monts Dângrêk, dans une forêt dense, dont l'accès est interdit, la zone n'ayant pas été totalement déminée. De nombreuses pièces d'architecture ont été volées par les khmers rouges, et plus particulièrement les sculptures de valeur, de façon parfois brutale en utilisant de la dynamite.",
-   "resume_src": {
-    "lang": "fr",
-    "url": "https://fr.wikipedia.org/wiki/Prasat_Ta_Muen_Thom",
-    "licence": "CC BY-SA 4.0"
-   },
-   "foule": "confidentiel",
-   "geo": {
-    "statut": "limite",
-    "distance_km": 0.6
    },
    "trace": {
     "mentions": 0,

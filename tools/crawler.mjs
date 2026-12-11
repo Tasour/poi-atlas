@@ -199,6 +199,7 @@ export async function explorer({
   etat = null,
   fichierEtat = null,
   surPage = null,
+  indicesPage = null,
   sauverToutes = 50,
   doitArreter = null,
   // racines déjà explorées lors de campagnes précédentes : on s'y arrête sans creuser
@@ -348,6 +349,10 @@ export async function explorer({
       profondeur,
       liens: liensDeHtml(reponse.corps, finale).length,
       ms: Date.now() - debut,
+      // sonde lexicale : combien d'entités du vivier sont citées sur cette page, tout de
+      // suite. Sans elle, la courbe « pages utiles » ne pourrait être tracée qu'après
+      // l'étage mentions, donc jamais pendant la collecte.
+      indices: Number(indicesPage?.(finale, texte)) || 0,
     });
     journal.item('corpus', finale, Date.now() - debut, { nouveaux_poi: 0 });
 

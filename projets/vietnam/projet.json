@@ -1,0 +1,25 @@
+{
+ "version": "1.0",
+ "slug": "vietnam",
+ "nom": "Viêt Nam",
+ "nom_en": "Vietnam",
+ "pays_qid": "Q881",
+ "bbox": [
+  102.1,
+  8.2,
+  109.5,
+  23.4
+ ],
+ "langues": [
+  "fr",
+  "en",
+  "vi"
+ ],
+ "devise": "VND",
+ "genere_le": "2026-12-11",
+ "unesco": [],
+ "transport": {
+  "corridors": [],
+  "mode": "route seule"
+ }
+}

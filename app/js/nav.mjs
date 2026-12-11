@@ -18,6 +18,8 @@ const RACINE = new URL('../', import.meta.url);
 // s'ouvre depuis une tuile. Paramètres est rendu en icône, à droite de la barre.
 const DESTINATIONS = [
   { cle: 'cartes', libelle: 'Cartes', fichier: 'index.html' },
+  // le tableau de bord reprend le run en cours depuis l'URL, sinon le dernier connu
+  { cle: 'dash', libelle: 'Tableau de bord', fichier: 'console/dash.html' },
   { cle: 'console', libelle: 'Campagnes', fichier: 'console/index.html' },
 ];
 
@@ -25,6 +27,7 @@ const PARAMETRES = { cle: 'parametres', libelle: 'Paramètres', fichier: 'parame
 
 const pageCourante = () => {
   const p = location.pathname.replace(/\/+$/, '');
+  if (p.endsWith('/console/dash.html')) return 'dash';
   if (p.endsWith('/console/index.html') || p.endsWith('/console')) return 'console';
   if (p.endsWith('carte.html') || p.endsWith('itineraire.html')) return 'cartes';
   if (p.endsWith('parametres.html') || p.endsWith('nouveau.html')) return 'parametres';
