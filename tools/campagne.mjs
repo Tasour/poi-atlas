@@ -184,7 +184,10 @@ export async function lancerCampagne({
 
     // ce qui a déjà été exploré : la campagne s'arrête à ces racines au lieu de refaire
     const registre = chargerRegistre(join(racine, 'projets', slug));
-    const racinesDejaVues = racinesVues(registre);
+    // En test, le registre du dépôt ferait démarrer la campagne sans aucune graine
+    // (« tout est déjà exploré »), donc sans aucun événement à observer.
+    const racinesDejaVues =
+      process.env.POI_ATLAS_IGNORER_REGISTRE === '1' ? new Set() : racinesVues(registre);
     journal.ecrire({
       t: 'log',
       le: new Date().toISOString(),

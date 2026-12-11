@@ -44,7 +44,7 @@ const sansAccent = (s) =>
 export const PAYS_CONNUS = {
   cambodge: { slug: 'cambodge', nom: 'Cambodge', nom_en: 'Cambodia', qid: 'Q424', bbox: [102.3, 10.4, 107.6, 14.7], langues: ['fr', 'en', 'km'], devise: 'USD' },
   thailande: { slug: 'thailande', nom: 'Thaïlande', nom_en: 'Thailand', qid: 'Q869', bbox: [97.3, 5.6, 105.7, 20.5], langues: ['fr', 'en', 'th'], devise: 'THB' },
-  malaisie: { slug: 'malaisie', nom: 'Malaisie', nom_en: 'Malaysia', qid: 'Q833', bbox: [98.7, 0.9, 119.5, 8.4], langues: ['fr', 'en', 'ms'], devise: 'MYR' },
+  malaisie: { slug: 'malaisie', nom: 'Malaisie', nom_en: 'Malaysia', qid: 'Q833', bbox: [98.73, 0.85, 119.47, 8.38], langues: ['fr', 'en', 'ms'], devise: 'MYR' },
   laos: { slug: 'laos', nom: 'Laos', nom_en: 'Laos', qid: 'Q819', bbox: [100.1, 13.9, 107.7, 22.5], langues: ['fr', 'en', 'lo'], devise: 'LAK' },
   vietnam: { slug: 'vietnam', nom: 'Viêt Nam', nom_en: 'Vietnam', qid: 'Q881', bbox: [102.1, 8.2, 109.5, 23.4], langues: ['fr', 'en', 'vi'], devise: 'VND' },
   birmanie: { slug: 'myanmar', nom: 'Birmanie', nom_en: 'Myanmar', qid: 'Q836', bbox: [92.2, 9.8, 101.2, 28.6], langues: ['fr', 'en', 'my'], devise: 'MMK' },

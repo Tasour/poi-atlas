@@ -25,6 +25,10 @@ try {
   // pas deux heures de collecte pour un routeur absent.
   try {
     const { disponible } = await import('../tools/routage.mjs');
+    if (process.env.POI_ATLAS_SANS_ITINERAIRE === '1') {
+      console.log('itinéraire non calculé : désactivé (POI_ATLAS_SANS_ITINERAIRE)');
+      throw { sauterItineraire: true };
+    }
     const etat = await disponible();
     if (etat) {
       const { execFileSync } = await import('node:child_process');
@@ -38,6 +42,9 @@ try {
       console.log('itinéraire non calculé : Valhalla injoignable');
     }
   } catch (e) {
+    if (e?.sauterItineraire) {
+      // rien à faire : le calcul d'itinéraire est désactivé pour ce run
+    } else
     console.error(`itinéraire non calculé : ${e.message}`);
   }
 

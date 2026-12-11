@@ -51,8 +51,8 @@
   },
   "prochain-arret.com": {
    "premiere": "2026-12-11T07:47:51.420Z",
-   "derniere": "2026-12-11T08:37:03.511Z",
-   "pages": 2,
+   "derniere": "2026-12-11T12:10:22.957Z",
+   "pages": 4,
    "lieux": 0
   },
   "routard.com": {
@@ -81,8 +81,8 @@
   },
   "filovent.com": {
    "premiere": "2026-12-11T07:48:04.380Z",
-   "derniere": "2026-12-11T11:57:29.437Z",
-   "pages": 34,
+   "derniere": "2026-12-11T12:08:58.828Z",
+   "pages": 40,
    "lieux": 0
   },
   "okvoyage.com": {
@@ -135,8 +135,8 @@
   },
   "lelephant-voyageur.com": {
    "premiere": "2026-12-11T07:58:24.425Z",
-   "derniere": "2026-12-11T07:58:24.425Z",
-   "pages": 1,
+   "derniere": "2026-12-11T12:10:22.957Z",
+   "pages": 3,
    "lieux": 0
   },
   "aventuresetcocotiers.fr": {
@@ -369,14 +369,14 @@
   },
   "youtube.com": {
    "premiere": "2026-12-11T08:57:20.235Z",
-   "derniere": "2026-12-11T08:57:20.235Z",
-   "pages": 3,
+   "derniere": "2026-12-11T12:10:22.957Z",
+   "pages": 9,
    "lieux": 0
   },
   "tiktok.com": {
    "premiere": "2026-12-11T08:57:20.235Z",
-   "derniere": "2026-12-11T08:57:20.235Z",
-   "pages": 1,
+   "derniere": "2026-12-11T12:10:22.957Z",
+   "pages": 3,
    "lieux": 0
   },
   "travelofemotions.com": {
@@ -763,10 +763,10 @@
   },
   "prochain-arret.com/blog": {
    "premiere": "2026-12-11T07:47:51.420Z",
-   "derniere": "2026-12-11T07:47:51.420Z",
-   "pages": 1,
+   "derniere": "2026-12-11T12:10:22.957Z",
+   "pages": 3,
    "lieux": 0,
-   "run": "20261211T074750-cambodge"
+   "run": "20261211T121022-cambodge"
   },
   "routard.com/fr": {
    "premiere": "2026-12-11T07:48:04.380Z",
@@ -798,10 +798,10 @@
   },
   "filovent.com": {
    "premiere": "2026-12-11T07:48:04.380Z",
-   "derniere": "2026-12-11T11:57:29.437Z",
-   "pages": 34,
+   "derniere": "2026-12-11T12:08:58.828Z",
+   "pages": 40,
    "lieux": 0,
-   "run": "20261211T115608-cambodge"
+   "run": "20261211T120740-cambodge"
   },
   "okvoyage.com/post": {
    "premiere": "2026-12-11T07:55:34.227Z",
@@ -861,10 +861,10 @@
   },
   "lelephant-voyageur.com": {
    "premiere": "2026-12-11T07:58:24.425Z",
-   "derniere": "2026-12-11T07:58:24.425Z",
-   "pages": 1,
+   "derniere": "2026-12-11T12:10:22.957Z",
+   "pages": 3,
    "lieux": 0,
-   "run": "20261211T075823-cambodge"
+   "run": "20261211T121022-cambodge"
   },
   "aventuresetcocotiers.fr/index.php": {
    "premiere": "2026-12-11T07:58:24.425Z",
@@ -1190,17 +1190,17 @@
   },
   "youtube.com": {
    "premiere": "2026-12-11T08:57:20.235Z",
-   "derniere": "2026-12-11T08:57:20.235Z",
-   "pages": 3,
+   "derniere": "2026-12-11T12:10:22.957Z",
+   "pages": 9,
    "lieux": 0,
-   "run": "20261211T085612-cambodge"
+   "run": "20261211T121022-cambodge"
   },
   "tiktok.com/@sokha.real.estate": {
    "premiere": "2026-12-11T08:57:20.235Z",
-   "derniere": "2026-12-11T08:57:20.235Z",
-   "pages": 1,
+   "derniere": "2026-12-11T12:10:22.957Z",
+   "pages": 3,
    "lieux": 0,
-   "run": "20261211T085612-cambodge"
+   "run": "20261211T121022-cambodge"
   },
   "routes-du-cambodge.com/tag": {
    "premiere": "2026-12-11T08:57:20.235Z",

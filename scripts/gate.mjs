@@ -84,6 +84,10 @@ if (lane === 'full' || lane === 'fast') {
   // POI_ATLAS_POOL_HORS_LIGNE : les campagnes lancées par les tests ne doivent pas passer
   // des minutes à interroger Wikidata — le test vérifie le flux, pas la couverture réseau.
   process.env.POI_ATLAS_POOL_HORS_LIGNE = process.env.POI_ATLAS_POOL_HORS_LIGNE ?? '1';
+  // l'itinéraire appelle Valhalla : un test qui lance une campagne n'a pas à attendre un
+  // routeur, ni à le voir absent selon que le conteneur tourne ou non
+  process.env.POI_ATLAS_SANS_ITINERAIRE = process.env.POI_ATLAS_SANS_ITINERAIRE ?? '1';
+  process.env.POI_ATLAS_IGNORER_REGISTRE = process.env.POI_ATLAS_IGNORER_REGISTRE ?? '1';
   lancer('navigateur', ['tests/e2e', 'tests/visual'], ['--test-concurrency=1', '--test-force-exit']);
 }
 
