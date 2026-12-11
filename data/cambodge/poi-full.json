@@ -86,7 +86,7 @@
         "Musée Tuol Sleng",
         "Musee Tuol Sleng"
       ],
-      "cat": "memoire",
+      "cat": "musee",
       "coord": [
         104.9178,
         11.5494
@@ -127,7 +127,7 @@
         "Madhyadri",
         "ប្រាសាទបាយ័ន"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8587,
         13.4413
@@ -167,7 +167,7 @@
         "Nokor Thom",
         "អង្គរធំ"
       ],
-      "cat": "site_archeo",
+      "cat": "temple",
       "coord": [
         103.8597,
         13.4433
@@ -206,7 +206,7 @@
       "alias": [
         "ប្រាសាទតាព្រហ្ម"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8892,
         13.435
@@ -248,7 +248,7 @@
         "ប្រាសាទព្រះវិហារ",
         "Prasat Preah Vihear"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.6803,
         14.3906
@@ -288,7 +288,7 @@
       "alias": [
         "ប្រាសាទបន្ទាយស្រី"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.9629,
         13.5989
@@ -327,7 +327,7 @@
       "alias": [
         "កោះកេរ្តិ៍"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.5473,
         13.7499
@@ -367,7 +367,7 @@
         "Boeng Mealea",
         "ប្រាសាទបឹងមាលា"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.2383,
         13.4764
@@ -407,7 +407,7 @@
         "Prah Khan",
         "ប្រាសាទព្រះខ័ន"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8716,
         13.462
@@ -446,7 +446,7 @@
       "alias": [
         "Koulen Mountain"
       ],
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.1125,
         13.6128
@@ -488,7 +488,7 @@
         "River of 1000 Lingas",
         "ក្បាលស្ពាន"
       ],
-      "cat": "patrimoine",
+      "cat": "site_archeo",
       "coord": [
         104.0151,
         13.6874
@@ -529,7 +529,7 @@
         "Ishanapura",
         "Isanapur Khmer"
       ],
-      "cat": "patrimoine",
+      "cat": "site_archeo",
       "coord": [
         105.04,
         12.8673
@@ -648,7 +648,7 @@
         "Baphuon",
         "ប្រាសាទ​បាពួន"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8562,
         13.4438
@@ -789,7 +789,7 @@
         "Pre Rup",
         "ប្រាសាទប្រែរូប"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.9205,
         13.4355
@@ -828,7 +828,7 @@
       "alias": [
         "ប្រាសាទបន្ទាយក្តី"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8983,
         13.4298
@@ -946,7 +946,7 @@
         "Yasodharapura",
         "ប្រាសាទភ្នំបាខែង"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.856,
         13.4238
@@ -981,7 +981,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.9741,
         13.336
@@ -1083,7 +1083,7 @@
       "alias": [
         "ប្រាសាទតាសោម"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.9128,
         13.4645
@@ -1153,7 +1153,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8944,
         13.4631
@@ -1211,7 +1211,7 @@
       "alias": [
         "Preah Ko"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.9727,
         13.3439
@@ -1358,7 +1358,7 @@
       "alias": [
         "ប្រាសាទតាកែវ"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.882,
         13.4447
@@ -1435,7 +1435,7 @@
       "alias": [
         "ប្រាសាទ​មេបុណ្យ​ខាង​កើត"
       ],
-      "cat": "eau",
+      "cat": "temple",
       "coord": [
         103.92,
         13.4465
@@ -1470,7 +1470,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "memoire",
       "coord": [
         104.902,
         11.484
@@ -1531,7 +1531,7 @@
       "alias": [
         "Banteay Samre"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.959,
         13.4421
@@ -1566,7 +1566,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         103.8548,
         13.3548
@@ -1610,7 +1610,7 @@
         "Vimeanakas",
         "ប្រាសាទភិមានអាកាស"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.856,
         13.4457
@@ -1645,7 +1645,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.2174,
         13.0689
@@ -1665,7 +1665,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8122,
         13.2857
@@ -1703,7 +1703,7 @@
       "alias": [
         "ប្រាសាទធម្មនន្ទ"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8774,
         13.4471
@@ -1761,7 +1761,7 @@
       "alias": [
         "ប្រាសាទចៅសាយទេវតា"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8778,
         13.4453
@@ -1796,7 +1796,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.5115,
         10.6267
@@ -1819,7 +1819,7 @@
       "alias": [
         "ប្រាសាទតានៃ"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.885,
         13.4522
@@ -1857,7 +1857,7 @@
       "alias": [
         "Prasat Baksei Chamkrong"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8581,
         13.4252
@@ -1912,7 +1912,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.8233,
         11.1844
@@ -1941,7 +1941,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.9667,
         13.3333
@@ -1981,7 +1981,7 @@
         "Eastern Baray",
         "Thnal Baray   (Ancient Reservoir)"
       ],
-      "cat": "eau",
+      "cat": "site_archeo",
       "coord": [
         103.9219,
         13.4476
@@ -2016,7 +2016,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         103.8667,
         13.4125
@@ -2051,7 +2051,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.6126,
         11.9206
@@ -2071,7 +2071,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.2701,
         10.6428
@@ -2130,7 +2130,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "eau",
+      "cat": "patrimoine",
       "coord": [
         103.8003,
         13.4342
@@ -2165,7 +2165,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         103.9819,
         13.4661
@@ -2235,7 +2235,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.9739,
         13.3527
@@ -2343,7 +2343,7 @@
       "alias": [
         "ប្រាសាទតាព្រហ្មកិល"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8586,
         13.4157
@@ -2410,7 +2410,7 @@
       "alias": [
         "ប្រាសាទសួព្រ័ត"
       ],
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8604,
         13.4468
@@ -2448,7 +2448,7 @@
       "alias": [
         "Prasat Wat Nokor Bachey"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.4391,
         11.9999
@@ -2487,7 +2487,7 @@
         "Prah Pithu",
         "ប្រាសាទព្រះពិធូរ"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8611,
         13.4489
@@ -2522,7 +2522,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.051,
         10.6304
@@ -2577,7 +2577,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.1001,
         14.0707
@@ -2697,7 +2697,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.8123,
         13.2855
@@ -2717,7 +2717,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8576,
         13.4485
@@ -2772,7 +2772,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         104.9326,
         11.5655
@@ -2792,7 +2792,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.963,
         13.5992
@@ -2844,7 +2844,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         103.8608,
         13.3851
@@ -2908,7 +2908,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         104.9147,
         11.5837
@@ -2985,7 +2985,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8893,
         13.4349
@@ -3005,7 +3005,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8085,
         13.5516
@@ -3046,7 +3046,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         104.9298,
         11.553
@@ -3146,7 +3146,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.1,
         13.024
@@ -3206,7 +3206,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "eau",
+      "cat": "temple",
       "coord": [
         103.9202,
         13.4466
@@ -3253,7 +3253,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.5222,
         14.3672
@@ -3353,7 +3353,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "site_archeo",
+      "cat": "patrimoine",
       "coord": [
         103.8518,
         13.3526
@@ -3373,7 +3373,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         103.1987,
         13.0941
@@ -3393,7 +3393,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         104.9554,
         11.5161
@@ -3413,7 +3413,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "site_archeo",
+      "cat": "nature",
       "coord": [
         103.8623,
         13.3848
@@ -3453,7 +3453,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         103.8594,
         13.354
@@ -3496,7 +3496,7 @@
       "alias": [
         "Prasat Mebon Khang Lech"
       ],
-      "cat": "eau",
+      "cat": "temple",
       "coord": [
         103.8001,
         13.4346
@@ -3562,7 +3562,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.9696,
         13.3278
@@ -3585,7 +3585,7 @@
       "alias": [
         "ប្រាសាទព្រះប៉ាលីឡៃ"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.856,
         13.4457
@@ -3621,7 +3621,7 @@
       "alias": [
         "ប្រាសាទក្រោលគោ"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.895,
         13.4681
@@ -3657,7 +3657,7 @@
       "alias": [
         "Wat Phnom Da"
       ],
-      "cat": "site_archeo",
+      "cat": "temple",
       "coord": [
         104.9888,
         10.9643
@@ -3714,7 +3714,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.4176,
         12.0306
@@ -3744,7 +3744,7 @@
       "alias": [
         "ប្រាសាទអកយំ"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.7767,
         13.4246
@@ -3782,7 +3782,7 @@
         "Bakan Svay Rolay",
         "ព្រះខ័ននៅកំពង់ស្វាយ"
       ],
-      "cat": "patrimoine",
+      "cat": "site_archeo",
       "coord": [
         104.7485,
         13.408
@@ -3815,7 +3815,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.8432,
         10.6412
@@ -3835,7 +3835,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8573,
         13.3612
@@ -3855,7 +3855,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.7969,
         13.4343
@@ -3900,7 +3900,7 @@
         "East Prasat Top",
         "មង្គលាថ៌"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8678,
         13.4436
@@ -3936,7 +3936,7 @@
       "alias": [
         "ប្រាសាទបាទជុំ"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.9076,
         13.4248
@@ -4128,7 +4128,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.6672,
         11.4286
@@ -4228,7 +4228,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.1023,
         14.0712
@@ -4288,7 +4288,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "site_archeo",
+      "cat": "temple",
       "coord": [
         103.8501,
         13.4136
@@ -4308,7 +4308,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8599,
         13.3617
@@ -4328,7 +4328,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.9288,
         11.7717
@@ -4388,7 +4388,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         103.7127,
         10.988
@@ -4408,7 +4408,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.5251,
         10.481
@@ -4468,7 +4468,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.0767,
         11.2999
@@ -4488,7 +4488,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.8629,
         13.3844
@@ -4508,7 +4508,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.9739,
         13.3526
@@ -4528,7 +4528,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.7432,
         11.7963
@@ -4568,7 +4568,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.859,
         13.3629
@@ -4588,7 +4588,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.8254,
         13.2251
@@ -4608,7 +4608,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.982,
         13.4667
@@ -4648,7 +4648,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.8249,
         11.1844
@@ -4688,7 +4688,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.199,
         13.102
@@ -4728,7 +4728,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         102.9514,
         13.045
@@ -4748,7 +4748,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         102.857,
         12.622
@@ -4808,7 +4808,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.2015,
         13.072
@@ -4828,7 +4828,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "site_archeo",
+      "cat": "point_de_vue",
       "coord": [
         103.833,
         13.3766
@@ -4868,7 +4868,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "site_archeo",
+      "cat": "musee",
       "coord": [
         103.8454,
         13.3253
@@ -4888,7 +4888,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "site_archeo",
+      "cat": "patrimoine",
       "coord": [
         103.8285,
         13.3818
@@ -4928,7 +4928,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8998,
         13.434
@@ -4958,7 +4958,7 @@
       "alias": [
         "Prasat Chrung Piek Ah Kne"
       ],
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.8445,
         13.4546
@@ -5072,7 +5072,7 @@
       "alias": [
         "Zoo de Kampot"
       ],
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.1387,
         10.6654
@@ -5092,7 +5092,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "site_archeo",
       "coord": [
         102.9167,
         12.85
@@ -5118,7 +5118,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.4829,
         11.6512
@@ -5138,7 +5138,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.2615,
         14.3541
@@ -5171,7 +5171,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.8011,
         11.3006
@@ -5251,7 +5251,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.921,
         11.5732
@@ -5278,7 +5278,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "ville",
+      "cat": "patrimoine",
       "coord": [
         103.5165,
         10.6361
@@ -5311,7 +5311,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.9536,
         11.5665
@@ -5384,7 +5384,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.7833,
         12.2167
@@ -5478,7 +5478,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "site_archeo",
+      "cat": "temple",
       "coord": [
         103.8558,
         13.4456
@@ -5552,7 +5552,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.5212,
         11.5411
@@ -5612,7 +5612,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         107.4675,
         13.4494
@@ -5659,7 +5659,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.207,
         13.624
@@ -5731,7 +5731,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.5383,
         11.3425
@@ -5771,7 +5771,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.4218,
         12.0301
@@ -5798,7 +5798,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.522,
         10.6351
@@ -5882,7 +5882,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "eau",
+      "cat": "temple",
       "coord": [
         104.8456,
         11.3359
@@ -5956,7 +5956,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.1158,
         14.0033
@@ -6003,7 +6003,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.713,
         13.484
@@ -6043,7 +6043,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         106.7333,
         14.0167
@@ -6123,7 +6123,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         106.0436,
         12.9669
@@ -6143,7 +6143,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "eau",
       "coord": [
         105.0399,
         12.8683
@@ -6243,7 +6243,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.0701,
         13.5598
@@ -6323,7 +6323,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.0368,
         13.5884
@@ -6363,7 +6363,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.0372,
         12.8643
@@ -6383,7 +6383,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.0422,
         12.8725
@@ -6423,7 +6423,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.5713,
         12.3004
@@ -6463,7 +6463,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.5236,
         10.6106
@@ -6563,7 +6563,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         104.6344,
         12.2526
@@ -6583,7 +6583,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.2845,
         10.5662
@@ -6603,7 +6603,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "plage",
+      "cat": "point_de_vue",
       "coord": [
         104.302,
         10.4978
@@ -6623,7 +6623,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.5263,
         10.692
@@ -6663,7 +6663,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.9325,
         11.5611
@@ -6683,7 +6683,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         105.9476,
         13.938
@@ -6783,7 +6783,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.1159,
         14.0033
@@ -6863,7 +6863,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "memoire",
       "coord": [
         102.9903,
         11.6212
@@ -6883,7 +6883,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.0972,
         11.587
@@ -6976,7 +6976,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.6684,
         12.251
@@ -7016,7 +7016,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         104.0285,
         10.6201
@@ -7056,7 +7056,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "memoire",
       "coord": [
         104.0578,
         14.3427
@@ -7076,7 +7076,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.7774,
         10.9895
@@ -7096,7 +7096,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "site_archeo",
+      "cat": "temple",
       "coord": [
         103.8646,
         13.3734
@@ -7116,7 +7116,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         106.9692,
         13.7358
@@ -7156,7 +7156,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "eau",
       "coord": [
         105.9949,
         13.9224
@@ -7176,7 +7176,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.9387,
         13.9332
@@ -7336,7 +7336,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.5477,
         13.7666
@@ -7376,7 +7376,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.5399,
         13.7788
@@ -7396,7 +7396,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         103.5091,
         10.6377
@@ -7416,7 +7416,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.517,
         10.6083
@@ -7456,7 +7456,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.4757,
         10.4118
@@ -7476,7 +7476,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         104.0809,
         14.2405
@@ -7556,7 +7556,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "eau",
       "coord": [
         106.0223,
         12.6061
@@ -7576,7 +7576,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         107.1746,
         12.48
@@ -7676,7 +7676,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         107.0121,
         13.732
@@ -7696,7 +7696,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         106.0217,
         12.6173
@@ -7716,7 +7716,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.9226,
         11.5747
@@ -7756,7 +7756,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         104.1829,
         10.6069
@@ -7776,7 +7776,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         102.9715,
         13.5891
@@ -7796,7 +7796,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.0163,
         13.6854
@@ -7856,7 +7856,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         105.2822,
         11.2774
@@ -7916,7 +7916,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         102.7115,
         12.1023
@@ -7936,7 +7936,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         102.5771,
         12.6187
@@ -7956,7 +7956,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         103.4789,
         11.4059
@@ -7976,7 +7976,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.5311,
         11.6304
@@ -7996,7 +7996,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.4022,
         11.6596
@@ -8096,7 +8096,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.9231,
         11.5757
@@ -8116,7 +8116,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.9449,
         11.4814
@@ -8136,7 +8136,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.262,
         10.6703
@@ -8176,7 +8176,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.9352,
         11.5566
@@ -8196,7 +8196,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.9176,
         11.5727
@@ -8296,7 +8296,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.6447,
         10.5855
@@ -8336,7 +8336,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         104.9143,
         11.5324
@@ -8436,7 +8436,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         104.9918,
         11.7453
@@ -8496,7 +8496,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         102.9293,
         13.3935
@@ -8516,7 +8516,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.0212,
         13.5328
@@ -8556,7 +8556,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.3288,
         11.3779
@@ -8576,7 +8576,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.3599,
         11.3727
@@ -8596,7 +8596,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.4484,
         11.3275
@@ -8636,7 +8636,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.644,
         11.1813
@@ -8656,7 +8656,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.5426,
         11.1526
@@ -8716,7 +8716,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "temple",
+      "cat": "musee",
       "coord": [
         103.8707,
         13.3239
@@ -8756,7 +8756,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.8798,
         11.0776
@@ -8796,7 +8796,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.0468,
         11.6063
@@ -8836,7 +8836,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.2078,
         13.1192
@@ -8856,7 +8856,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         106.0712,
         13.2606
@@ -8896,7 +8896,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "site_archeo",
+      "cat": "patrimoine",
       "coord": [
         103.8633,
         13.3638
@@ -8916,7 +8916,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.13,
         10.6711
@@ -8956,7 +8956,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.975,
         13.2011
@@ -9056,7 +9056,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "memoire",
+      "cat": "temple",
       "coord": [
         103.1258,
         14.068
@@ -9076,7 +9076,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         103.8315,
         13.2941
@@ -9096,7 +9096,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.1723,
         12.1746
@@ -9136,7 +9136,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         103.8835,
         13.4588
@@ -9176,7 +9176,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.2944,
         11.2604
@@ -9216,7 +9216,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         107.1858,
         12.4602
@@ -9256,7 +9256,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         102.9073,
         11.7199
@@ -9376,7 +9376,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         103.2718,
         10.6639
@@ -9396,7 +9396,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.3033,
         10.4956
@@ -9436,7 +9436,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.0596,
         11.6368
@@ -9456,7 +9456,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         104.2978,
         10.5006
@@ -9496,7 +9496,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         107.1276,
         12.3782
@@ -9516,7 +9516,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         107.1639,
         12.3851
@@ -9536,7 +9536,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         107.1346,
         12.3872
@@ -9556,7 +9556,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.5018,
         10.9137
@@ -9576,7 +9576,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.9868,
         10.9641
@@ -9636,7 +9636,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.7653,
         11.4639
@@ -9736,7 +9736,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.7622,
         10.634
@@ -9756,7 +9756,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.7988,
         11.3039
@@ -9776,7 +9776,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         104.2986,
         10.4855
@@ -9796,7 +9796,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "marche",
       "coord": [
         105.7969,
         11.0823
@@ -9836,7 +9836,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         103.8321,
         13.3618
@@ -9856,7 +9856,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.8609,
         13.2876
@@ -9876,7 +9876,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.856,
         11.5844
@@ -9896,7 +9896,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "memoire",
       "coord": [
         104.0606,
         14.3433
@@ -9956,7 +9956,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         104.0658,
         14.2722
@@ -10016,7 +10016,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         103.9735,
         14.3505
@@ -10076,7 +10076,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         104.0835,
         14.3458
@@ -10136,7 +10136,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "memoire",
       "coord": [
         104.0978,
         14.3512
@@ -10376,7 +10376,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "memoire",
       "coord": [
         104.1212,
         14.3538
@@ -10396,7 +10396,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         104.1212,
         14.3544
@@ -10436,7 +10436,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         104.1221,
         14.3548
@@ -10496,7 +10496,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.1392,
         12.9499
@@ -10536,7 +10536,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.7827,
         10.9885
@@ -10556,7 +10556,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         104.5829,
         12.2415
@@ -10576,7 +10576,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.2423,
         11.9655
@@ -10596,7 +10596,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.9561,
         10.6141
@@ -10636,7 +10636,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.0322,
         13.6103
@@ -10656,7 +10656,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         104.9197,
         11.5491
@@ -10676,7 +10676,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.1947,
         13.0419
@@ -10696,7 +10696,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.2006,
         13.1054
@@ -10716,7 +10716,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.4712,
         10.5799
@@ -10736,7 +10736,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         103.8563,
         13.3529
@@ -10756,7 +10756,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         103.8793,
         13.3761
@@ -10796,7 +10796,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.9487,
         13.6701
@@ -10816,7 +10816,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         107.3826,
         13.7194
@@ -10836,7 +10836,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.2875,
         10.5132
@@ -10916,7 +10916,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         103.1383,
         12.9543
@@ -10956,7 +10956,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.1144,
         11.3811
@@ -10976,7 +10976,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.0966,
         13.0264
@@ -11016,7 +11016,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.119,
         12.9587
@@ -11036,7 +11036,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8142,
         13.389
@@ -11056,7 +11056,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.454,
         10.4213
@@ -11116,7 +11116,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.7362,
         10.937
@@ -11136,7 +11136,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         104.5468,
         13.7848
@@ -11176,7 +11176,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.5545,
         12.7067
@@ -11236,7 +11236,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.6202,
         13.7091
@@ -11276,7 +11276,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.9563,
         10.6141
@@ -11316,7 +11316,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         107.5145,
         13.5876
@@ -11336,7 +11336,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         103.8423,
         13.7182
@@ -11356,7 +11356,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "memoire",
       "coord": [
         104.5978,
         12.2526
@@ -11376,7 +11376,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         107.1483,
         12.3967
@@ -11396,7 +11396,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.3985,
         11.1354
@@ -11416,7 +11416,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.1677,
         10.6408
@@ -11456,7 +11456,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.3461,
         11.4129
@@ -11496,7 +11496,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8232,
         11.235
@@ -11516,7 +11516,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.1766,
         13.0658
@@ -11536,7 +11536,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         103.6804,
         13.2231
@@ -11556,7 +11556,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.8749,
         13.6989
@@ -11596,7 +11596,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         103.8575,
         13.4438
@@ -11636,7 +11636,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.1492,
         12.586
@@ -11656,7 +11656,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.3718,
         13.8872
@@ -11676,7 +11676,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "site_archeo",
+      "cat": "patrimoine",
       "coord": [
         103.8651,
         13.371
@@ -11696,7 +11696,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.2996,
         10.4854
@@ -11816,7 +11816,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.1401,
         12.8621
@@ -11836,7 +11836,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         102.7875,
         12.2144
@@ -11856,7 +11856,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.6586,
         10.9977
@@ -11876,7 +11876,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.2409,
         13.5762
@@ -11896,7 +11896,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         104.1813,
         10.6095
@@ -11916,7 +11916,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8948,
         13.466
@@ -11936,7 +11936,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.5627,
         11.6837
@@ -11996,7 +11996,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.858,
         13.3567
@@ -12016,7 +12016,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.1297,
         11.7433
@@ -12076,7 +12076,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         102.5501,
         12.8335
@@ -12116,7 +12116,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         102.5746,
         12.8094
@@ -12156,7 +12156,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.472,
         12.1243
@@ -12176,7 +12176,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.5214,
         11.8042
@@ -12236,7 +12236,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.9254,
         11.5744
@@ -12256,7 +12256,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.2841,
         12.0502
@@ -12296,7 +12296,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         103.8565,
         13.4144
@@ -12316,7 +12316,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         104.1289,
         13.1463
@@ -12336,7 +12336,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         104.3005,
         10.4762
@@ -12396,7 +12396,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.685,
         14.3991
@@ -12416,7 +12416,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.8735,
         13.772
@@ -12436,7 +12436,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.0766,
         13.0228
@@ -12456,7 +12456,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.9629,
         12.528
@@ -12476,7 +12476,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.9109,
         11.5706
@@ -12496,7 +12496,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.2699,
         11.2841
@@ -12636,7 +12636,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         103.8591,
         13.4474
@@ -12676,7 +12676,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8576,
         13.4485
@@ -12716,7 +12716,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.1978,
         13.0951
@@ -12736,7 +12736,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         103.1992,
         13.0913
@@ -12756,7 +12756,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         103.1976,
         13.0911
@@ -12776,7 +12776,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.0529,
         13.6088
@@ -12796,7 +12796,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.9779,
         10.6857
@@ -12836,7 +12836,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.2415,
         10.5692
@@ -12856,7 +12856,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.5158,
         11.6248
@@ -12916,7 +12916,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.1815,
         10.6106
@@ -12956,7 +12956,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.1207,
         10.6142
@@ -12996,7 +12996,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.5294,
         12.1654
@@ -13016,7 +13016,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.4252,
         11.3008
@@ -13036,7 +13036,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.369,
         11.3937
@@ -13056,7 +13056,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.3848,
         11.379
@@ -13076,7 +13076,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         105.4676,
         11.2338
@@ -13096,7 +13096,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.138,
         13.5478
@@ -13116,7 +13116,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.6612,
         14.3782
@@ -13136,7 +13136,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.8058,
         11.7642
@@ -13156,7 +13156,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.6836,
         12.2663
@@ -13176,7 +13176,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.3674,
         11.2454
@@ -13216,7 +13216,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.4169,
         11.2173
@@ -13236,7 +13236,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.4005,
         11.2593
@@ -13256,7 +13256,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.4522,
         11.2032
@@ -13276,7 +13276,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.6095,
         11.596
@@ -13296,7 +13296,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.7536,
         11.6014
@@ -13316,7 +13316,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.7485,
         11.6137
@@ -13396,7 +13396,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.7434,
         11.6295
@@ -13416,7 +13416,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.7429,
         11.6399
@@ -13436,7 +13436,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.7341,
         11.6489
@@ -13456,7 +13456,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.7336,
         11.6745
@@ -13476,7 +13476,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.4606,
         11.6461
@@ -13496,7 +13496,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.4834,
         11.6524
@@ -13556,7 +13556,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.5915,
         11.5308
@@ -13576,7 +13576,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.5955,
         11.5153
@@ -13596,7 +13596,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.5922,
         11.5009
@@ -13636,7 +13636,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         105.5521,
         11.6172
@@ -13676,7 +13676,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.7333,
         11.3023
@@ -13696,7 +13696,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.5382,
         11.3417
@@ -13716,7 +13716,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.538,
         11.3727
@@ -13756,7 +13756,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8894,
         13.4318
@@ -13836,7 +13836,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.5857,
         10.5651
@@ -13856,7 +13856,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.6153,
         10.5327
@@ -13956,7 +13956,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         102.7603,
         12.1271
@@ -13976,7 +13976,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.9498,
         13.3614
@@ -13996,7 +13996,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.0812,
         13.2828
@@ -14056,7 +14056,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.9736,
         13.3381
@@ -14096,7 +14096,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8537,
         13.4238
@@ -14156,7 +14156,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
         103.9594,
         13.3361
@@ -14256,7 +14256,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.1189,
         13.5355
@@ -14276,7 +14276,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8948,
         13.4351
@@ -14316,7 +14316,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8977,
         13.3397
@@ -14336,7 +14336,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.7473,
         11.797
@@ -14376,7 +14376,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.0809,
         13.6076
@@ -14396,7 +14396,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.1365,
         12.9497
@@ -14416,7 +14416,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.1586,
         10.6697
@@ -14456,7 +14456,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         104.9165,
         11.5804
@@ -14476,7 +14476,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.3389,
         11.4663
@@ -14496,7 +14496,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.3481,
         11.47
@@ -14536,7 +14536,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "plage",
+      "cat": "point_de_vue",
       "coord": [
         104.2962,
         10.4792
@@ -14556,7 +14556,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.2963,
         10.4792
@@ -14596,7 +14596,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.1478,
         13.5254
@@ -14616,7 +14616,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.9163,
         11.5724
@@ -14636,7 +14636,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         104.7908,
         11.5634
@@ -14656,7 +14656,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         104.9037,
         11.5721
@@ -14676,7 +14676,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.9244,
         11.5766
@@ -14696,7 +14696,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.9466,
         13.9385
@@ -14716,7 +14716,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         106.6995,
         13.1587
@@ -14756,7 +14756,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         106.4976,
         13.1051
@@ -14776,7 +14776,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.1799,
         10.6049
@@ -14836,7 +14836,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         104.9265,
         11.5543
@@ -14856,7 +14856,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "memoire",
       "coord": [
         104.9168,
         11.5843
@@ -14902,7 +14902,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         102.3254,
         13.4137
@@ -14922,7 +14922,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         102.7042,
         12.2251
@@ -14942,7 +14942,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.5177,
         10.6043
@@ -14962,7 +14962,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.3138,
         12.0292
@@ -14982,7 +14982,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         103.198,
         13.101
@@ -15002,7 +15002,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         102.7205,
         13.7975
@@ -15022,7 +15022,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         106.0614,
         13.9179
@@ -15042,7 +15042,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.7319,
         14.2383
@@ -15062,7 +15062,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "memoire",
       "coord": [
         104.9153,
         11.5834
@@ -15102,7 +15102,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         104.8921,
         11.4747
@@ -15162,7 +15162,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         104.8921,
         11.4591
@@ -15262,7 +15262,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.7032,
         12.1665
@@ -15302,7 +15302,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "site_archeo",
+      "cat": "patrimoine",
       "coord": [
         103.6496,
         13.7376
@@ -15402,7 +15402,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         103.9841,
         13.4653
@@ -15462,7 +15462,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "site_archeo",
+      "cat": "temple",
       "coord": [
         103.8552,
         13.4415
@@ -15482,7 +15482,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8724,
         13.4529
@@ -15522,7 +15522,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.9221,
         11.577
@@ -15542,7 +15542,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.95,
         11.5507
@@ -15562,7 +15562,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.8971,
         13.9508
@@ -15582,7 +15582,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         104.052,
         11.3857
@@ -15602,7 +15602,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.8619,
         13.3848
@@ -15622,7 +15622,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.8623,
         13.3849
@@ -15682,7 +15682,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.8627,
         13.3861
@@ -15702,7 +15702,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.8629,
         13.3861
@@ -15722,7 +15722,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.8622,
         13.3847
@@ -15742,7 +15742,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.8623,
         13.3845
@@ -15762,7 +15762,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.8623,
         13.3846
@@ -15782,7 +15782,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.8623,
         13.3847
@@ -15802,7 +15802,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.8623,
         13.3845
@@ -15822,7 +15822,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         104.9161,
         11.5368
@@ -15882,7 +15882,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "marche",
       "coord": [
         104.9272,
         11.5741
@@ -15955,7 +15955,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "memoire",
+      "cat": "patrimoine",
       "coord": [
         104.902,
         11.4844
@@ -15975,7 +15975,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "marche",
+      "cat": "patrimoine",
       "coord": [
         103.8544,
         13.3525
@@ -15995,7 +15995,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "marche",
+      "cat": "patrimoine",
       "coord": [
         103.8551,
         13.3529
@@ -16018,7 +16018,7 @@
       "alias": [
         "Krol Romeas"
       ],
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8771,
         13.4679
@@ -16098,7 +16098,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.7692,
         13.419
@@ -16118,7 +16118,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.9331,
         11.185
@@ -16198,7 +16198,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.0999,
         14.0709
@@ -16218,7 +16218,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "eau",
+      "cat": "temple",
       "coord": [
         103.118,
         14.0721
@@ -16238,7 +16238,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.7486,
         13.4082
@@ -16258,7 +16258,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         104.9312,
         11.5625
@@ -16298,7 +16298,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.932,
         11.5622
@@ -16318,7 +16318,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.0221,
         13.4182
@@ -16338,7 +16338,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         105.1934,
         12.1895
@@ -16358,7 +16358,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         105.1471,
         12.4908
@@ -16378,7 +16378,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.0553,
         11.7239
@@ -16418,7 +16418,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.5391,
         13.7836
@@ -16498,7 +16498,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "site_archeo",
+      "cat": "patrimoine",
       "coord": [
         103.7452,
         13.4372
@@ -16538,7 +16538,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.9383,
         11.6401
@@ -16558,7 +16558,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         102.7373,
         13.8435
@@ -16604,7 +16604,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         106.003,
         13.5405
@@ -16644,7 +16644,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "site_archeo",
+      "cat": "patrimoine",
       "coord": [
         104.0259,
         13.6782
@@ -16704,7 +16704,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         103.9011,
         13.4327
@@ -16724,7 +16724,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.9789,
         10.7034
@@ -16764,7 +16764,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.959,
         10.7128
@@ -16784,7 +16784,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.9625,
         10.6949
@@ -16824,7 +16824,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.1586,
         10.6698
@@ -16864,7 +16864,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.7833,
         11.5458
@@ -16924,7 +16924,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.1605,
         12.0498
@@ -16944,7 +16944,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.8192,
         13.3505
@@ -17004,7 +17004,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.4616,
         11.9747
@@ -17064,7 +17064,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         103.8731,
         13.4461
@@ -17164,7 +17164,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.0764,
         10.6199
@@ -17184,7 +17184,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.7576,
         11.8651
@@ -17204,7 +17204,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         105.4394,
         11.9999
@@ -17224,7 +17224,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "point_de_vue",
       "coord": [
         104.9565,
         11.5169
@@ -17284,7 +17284,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "musee",
       "coord": [
         104.955,
         11.5165
@@ -17304,7 +17304,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "eau",
       "coord": [
         104.9541,
         11.5171
@@ -17344,7 +17344,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.0096,
         10.6613
@@ -17384,7 +17384,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "eau",
+      "cat": "temple",
       "coord": [
         103.9741,
         13.3515
@@ -17424,7 +17424,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.9712,
         13.3443
@@ -17444,7 +17444,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.8853,
         11.6786
@@ -17464,7 +17464,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.1889,
         13.4538
@@ -17484,7 +17484,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         104.5446,
         13.7768
@@ -17524,7 +17524,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "eau",
+      "cat": "nature",
       "coord": [
         105.4488,
         12.0011
@@ -17544,7 +17544,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         104.9433,
         11.5419
@@ -17564,7 +17564,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "site_archeo",
       "coord": [
         104.9086,
         11.4768
@@ -17684,7 +17684,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         107.5355,
         12.5377
@@ -17764,7 +17764,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         104.1436,
         11.4109
@@ -17804,7 +17804,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.2667,
         14.3492
@@ -17857,7 +17857,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         104.8758,
         11.4992
@@ -17957,7 +17957,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "temple",
       "coord": [
         103.8698,
         12.5401
@@ -18017,7 +18017,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         104.867,
         11.5495
@@ -18037,7 +18037,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         103.8551,
         13.3504
@@ -18057,7 +18057,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "nature",
       "coord": [
         103.198,
         13.1007
@@ -18077,7 +18077,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         103.1982,
         13.0935
@@ -18097,7 +18097,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         104.9122,
         11.5584
@@ -18177,7 +18177,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         104.9372,
         11.5556
@@ -18197,7 +18197,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         104.9201,
         11.582
@@ -18217,7 +18217,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         103.1853,
         13.1115
@@ -18257,7 +18257,7 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
         103.1991,
         13.101

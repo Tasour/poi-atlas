@@ -101,7 +101,7 @@
     "Musée Tuol Sleng",
     "Musee Tuol Sleng"
    ],
-   "cat": "memoire",
+   "cat": "musee",
    "tier": "A",
    "score": 11.86,
    "coord": [
@@ -139,7 +139,7 @@
     "Madhyadri",
     "ប្រាសាទបាយ័ន"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "A",
    "score": 11.65,
    "coord": [
@@ -176,7 +176,7 @@
     "Nokor Thom",
     "អង្គរធំ"
    ],
-   "cat": "site_archeo",
+   "cat": "temple",
    "tier": "A",
    "score": 11.31,
    "coord": [
@@ -212,7 +212,7 @@
    "alias": [
     "ប្រាសាទតាព្រហ្ម"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "A",
    "score": 11.22,
    "coord": [
@@ -251,7 +251,7 @@
     "ប្រាសាទព្រះវិហារ",
     "Prasat Preah Vihear"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "A",
    "score": 10.29,
    "coord": [
@@ -288,7 +288,7 @@
    "alias": [
     "ប្រាសាទបន្ទាយស្រី"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "A",
    "score": 10.19,
    "coord": [
@@ -324,7 +324,7 @@
    "alias": [
     "កោះកេរ្តិ៍"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "A",
    "score": 9.37,
    "coord": [
@@ -361,7 +361,7 @@
     "Boeng Mealea",
     "ប្រាសាទបឹងមាលា"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "A",
    "score": 9.27,
    "coord": [
@@ -398,7 +398,7 @@
     "Prah Khan",
     "ប្រាសាទព្រះខ័ន"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "A",
    "score": 9.18,
    "coord": [
@@ -434,7 +434,7 @@
    "alias": [
     "Koulen Mountain"
    ],
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "A",
    "score": 8.73,
    "coord": [
@@ -473,7 +473,7 @@
     "River of 1000 Lingas",
     "ក្បាលស្ពាន"
    ],
-   "cat": "patrimoine",
+   "cat": "site_archeo",
    "tier": "A",
    "score": 8.71,
    "coord": [
@@ -511,7 +511,7 @@
     "Ishanapura",
     "Isanapur Khmer"
    ],
-   "cat": "patrimoine",
+   "cat": "site_archeo",
    "tier": "A",
    "score": 8.6,
    "coord": [
@@ -621,7 +621,7 @@
     "Baphuon",
     "ប្រាសាទ​បាពួន"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "A",
    "score": 7.89,
    "coord": [
@@ -753,7 +753,7 @@
     "Pre Rup",
     "ប្រាសាទប្រែរូប"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "A",
    "score": 7.6,
    "coord": [
@@ -789,7 +789,7 @@
    "alias": [
     "ប្រាសាទបន្ទាយក្តី"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "A",
    "score": 7.59,
    "coord": [
@@ -898,7 +898,7 @@
     "Yasodharapura",
     "ប្រាសាទភ្នំបាខែង"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 7.27,
    "coord": [
@@ -931,7 +931,7 @@
   {
    "id": "Q788982",
    "nom": "Bakong",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 7.23,
    "coord": [
@@ -1027,7 +1027,7 @@
    "alias": [
     "ប្រាសាទតាសោម"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 6.88,
    "coord": [
@@ -1097,7 +1097,7 @@
   {
    "id": "Q1066013",
    "nom": "Neak Pean",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 6.85,
    "coord": [
@@ -1153,7 +1153,7 @@
    "alias": [
     "Preah Ko"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 6.49,
    "coord": [
@@ -1292,7 +1292,7 @@
    "alias": [
     "ប្រាសាទតាកែវ"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 6.15,
    "coord": [
@@ -1365,7 +1365,7 @@
    "alias": [
     "ប្រាសាទ​មេបុណ្យ​ខាង​កើត"
    ],
-   "cat": "eau",
+   "cat": "temple",
    "tier": "B",
    "score": 6.09,
    "coord": [
@@ -1398,7 +1398,7 @@
   {
    "id": "osm:node/2156711225",
    "nom": "killing fields",
-   "cat": "patrimoine",
+   "cat": "memoire",
    "tier": "B",
    "score": 6.02,
    "coord": [
@@ -1457,7 +1457,7 @@
    "alias": [
     "Banteay Samre"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 5.82,
    "coord": [
@@ -1490,7 +1490,7 @@
   {
    "id": "osm:node/4279278591",
    "nom": "Pub Street",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "B",
    "score": 5.76,
    "coord": [
@@ -1534,7 +1534,7 @@
     "Vimeanakas",
     "ប្រាសាទភិមានអាកាស"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 5.59,
    "coord": [
@@ -1567,7 +1567,7 @@
   {
    "id": "osm:node/1920096461",
    "nom": "Bamboo Train",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "B",
    "score": 5.48,
    "coord": [
@@ -1587,7 +1587,7 @@
   {
    "id": "Q960387",
    "nom": "Phnom Krom",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 5.47,
    "coord": [
@@ -1623,7 +1623,7 @@
    "alias": [
     "ប្រាសាទធម្មនន្ទ"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 5.47,
    "coord": [
@@ -1679,7 +1679,7 @@
    "alias": [
     "ប្រាសាទចៅសាយទេវតា"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 5.37,
    "coord": [
@@ -1712,7 +1712,7 @@
   {
    "id": "osm:node/4508809735",
    "nom": "Fish",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "B",
    "score": 5.29,
    "coord": [
@@ -1739,7 +1739,7 @@
    "alias": [
     "ប្រាសាទតានៃ"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 5.22,
    "coord": [
@@ -1775,7 +1775,7 @@
    "alias": [
     "Prasat Baksei Chamkrong"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 5.2,
    "coord": [
@@ -1828,7 +1828,7 @@
   {
    "id": "Q1628273",
    "nom": "Phnom Chisor",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 5.02,
    "coord": [
@@ -1855,7 +1855,7 @@
   {
    "id": "Q957050",
    "nom": "Hariharalaya",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 4.99,
    "coord": [
@@ -1893,7 +1893,7 @@
     "Eastern Baray",
     "Thnal Baray   (Ancient Reservoir)"
    ],
-   "cat": "eau",
+   "cat": "site_archeo",
    "tier": "B",
    "score": 4.97,
    "coord": [
@@ -1926,7 +1926,7 @@
   {
    "id": "Q2654910",
    "nom": "Yasodharapura",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "B",
    "score": 4.93,
    "coord": [
@@ -1959,7 +1959,7 @@
   {
    "id": "osm:node/8588820006",
    "nom": "Pagoda",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 4.91,
    "coord": [
@@ -1979,7 +1979,7 @@
   {
    "id": "Q7186565",
    "nom": "Phnom Chhnork",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 4.89,
    "coord": [
@@ -2036,7 +2036,7 @@
   {
    "id": "Q807293",
    "nom": "Baray",
-   "cat": "eau",
+   "cat": "patrimoine",
    "tier": "B",
    "score": 4.66,
    "coord": [
@@ -2069,7 +2069,7 @@
   {
    "id": "Q1927205",
    "nom": "Phnom Bok",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "B",
    "score": 4.64,
    "coord": [
@@ -2135,7 +2135,7 @@
   {
    "id": "Q1092265",
    "nom": "Lolei",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 4.54,
    "coord": [
@@ -2237,7 +2237,7 @@
    "alias": [
     "ប្រាសាទតាព្រហ្មកិល"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 4.2,
    "coord": [
@@ -2300,7 +2300,7 @@
    "alias": [
     "ប្រាសាទសួព្រ័ត"
    ],
-   "cat": "temple",
+   "cat": "patrimoine",
    "tier": "B",
    "score": 4.02,
    "coord": [
@@ -2336,7 +2336,7 @@
    "alias": [
     "Prasat Wat Nokor Bachey"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 3.98,
    "coord": [
@@ -2373,7 +2373,7 @@
     "Prah Pithu",
     "ប្រាសាទព្រះពិធូរ"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 3.92,
    "coord": [
@@ -2406,7 +2406,7 @@
   {
    "id": "Q7235909",
    "nom": "Popokvil",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "B",
    "score": 3.91,
    "coord": [
@@ -2459,7 +2459,7 @@
   {
    "id": "osm:way/988190370",
    "nom": "Banteay Chhmar",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 3.71,
    "coord": [
@@ -2583,7 +2583,7 @@
   {
    "id": "osm:way/227956213",
    "nom": "ភ្នំក្រោម",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "B",
    "score": 3.46,
    "coord": [
@@ -2603,7 +2603,7 @@
   {
    "id": "Q3518241",
    "nom": "Tep Pranam",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 3.44,
    "coord": [
@@ -2656,7 +2656,7 @@
   {
    "id": "osm:node/2225609834",
    "nom": "Sisowath Quay",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "B",
    "score": 3.38,
    "coord": [
@@ -2676,7 +2676,7 @@
   {
    "id": "osm:node/3911347264",
    "nom": "Banteay Srey",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 3.36,
    "coord": [
@@ -2726,7 +2726,7 @@
   {
    "id": "osm:node/3399232518",
    "nom": "APOPO",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "B",
    "score": 3.2,
    "coord": [
@@ -2790,7 +2790,7 @@
   {
    "id": "osm:node/10055228418",
    "nom": "Portail",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "B",
    "score": 3.09,
    "coord": [
@@ -2867,7 +2867,7 @@
   {
    "id": "osm:node/110498314",
    "nom": "Ta Phrom",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 2.95,
    "coord": [
@@ -2887,7 +2887,7 @@
   {
    "id": "osm:node/863086680",
    "nom": "Preah Ko",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "B",
    "score": 2.95,
    "coord": [
@@ -2928,7 +2928,7 @@
   {
    "id": "osm:node/13534619301",
    "nom": "Bassac Lane",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "B",
    "score": 2.8,
    "coord": [
@@ -3028,7 +3028,7 @@
   {
    "id": "osm:node/1868053519",
    "nom": "Phnom Sampeu",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 2.41,
    "coord": [
@@ -3088,7 +3088,7 @@
   {
    "id": "osm:node/196602192",
    "nom": "East Mebon",
-   "cat": "eau",
+   "cat": "temple",
    "tier": "C",
    "score": 2.41,
    "coord": [
@@ -3138,7 +3138,7 @@
   {
    "id": "osm:way/516273681",
    "nom": "Pinnacles",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 2.35,
    "coord": [
@@ -3236,7 +3236,7 @@
   {
    "id": "osm:node/645727695",
    "nom": "Artisans d'Angkor",
-   "cat": "site_archeo",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 1.91,
    "coord": [
@@ -3256,7 +3256,7 @@
   {
    "id": "osm:node/6351676158",
    "nom": "Independence Monument",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 1.91,
    "coord": [
@@ -3276,7 +3276,7 @@
   {
    "id": "osm:way/958714564",
    "nom": "Lighthouse",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 1.91,
    "coord": [
@@ -3296,7 +3296,7 @@
   {
    "id": "osm:way/1165569951",
    "nom": "Angkor Botanical Garden",
-   "cat": "site_archeo",
+   "cat": "nature",
    "tier": "C",
    "score": 1.91,
    "coord": [
@@ -3336,7 +3336,7 @@
   {
    "id": "osm:node/2817950600",
    "nom": "Apsara Theatre",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 1.91,
    "coord": [
@@ -3379,7 +3379,7 @@
    "alias": [
     "Prasat Mebon Khang Lech"
    ],
-   "cat": "eau",
+   "cat": "temple",
    "tier": "C",
    "score": 1.88,
    "coord": [
@@ -3443,7 +3443,7 @@
   {
    "id": "osm:way/993603114",
    "nom": "ប្រាសាទ​ព្រៃមន្ទីរ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.81,
    "coord": [
@@ -3466,7 +3466,7 @@
    "alias": [
     "ប្រាសាទព្រះប៉ាលីឡៃ"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.76,
    "coord": [
@@ -3501,7 +3501,7 @@
    "alias": [
     "ប្រាសាទក្រោលគោ"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.72,
    "coord": [
@@ -3536,7 +3536,7 @@
    "alias": [
     "Wat Phnom Da"
    ],
-   "cat": "site_archeo",
+   "cat": "temple",
    "tier": "C",
    "score": 1.72,
    "coord": [
@@ -3591,7 +3591,7 @@
   {
    "id": "Q62788749",
    "nom": "Phnom Pros",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.66,
    "coord": [
@@ -3620,7 +3620,7 @@
    "alias": [
     "ប្រាសាទអកយំ"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.62,
    "coord": [
@@ -3657,7 +3657,7 @@
     "Bakan Svay Rolay",
     "ព្រះខ័ននៅកំពង់ស្វាយ"
    ],
-   "cat": "patrimoine",
+   "cat": "site_archeo",
    "tier": "C",
    "score": 1.62,
    "coord": [
@@ -3689,7 +3689,7 @@
   {
    "id": "osm:node/4467210190",
    "nom": "ប្រាសាទភ្នំបាយ៉ង់",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.56,
    "coord": [
@@ -3709,7 +3709,7 @@
   {
    "id": "osm:node/6349216296",
    "nom": "Garuda",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.56,
    "coord": [
@@ -3729,7 +3729,7 @@
   {
    "id": "osm:relation/6983650",
    "nom": "បារាយណ៍ទឹកថ្លា",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 1.56,
    "coord": [
@@ -3774,7 +3774,7 @@
     "East Prasat Top",
     "មង្គលាថ៌"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.43,
    "coord": [
@@ -3809,7 +3809,7 @@
    "alias": [
     "ប្រាសាទបាទជុំ"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.43,
    "coord": [
@@ -3995,7 +3995,7 @@
   {
    "id": "Q85802366",
    "nom": "Southern Cardamom National Park",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 1.27,
    "coord": [
@@ -4093,7 +4093,7 @@
   {
    "id": "osm:node/2218644463",
    "nom": "Dharmasala",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4153,7 +4153,7 @@
   {
    "id": "osm:node/4474516289",
    "nom": "Angkor Ballon",
-   "cat": "site_archeo",
+   "cat": "temple",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4173,7 +4173,7 @@
   {
    "id": "osm:node/4493451289",
    "nom": "នាងនាគ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4193,7 +4193,7 @@
   {
    "id": "osm:node/5265770722",
    "nom": "រូបចំលាក់ស្តេចកន",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4253,7 +4253,7 @@
   {
    "id": "osm:node/12450629801",
    "nom": "The Plateau",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4273,7 +4273,7 @@
   {
    "id": "osm:node/12480444201",
    "nom": "Bird watching",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4345,7 +4345,7 @@
   {
    "id": "osm:node/13687538902",
    "nom": "Tree House",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4365,7 +4365,7 @@
   {
    "id": "osm:node/13711286970",
    "nom": "Turtles",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4385,7 +4385,7 @@
   {
    "id": "osm:way/227985276",
    "nom": "ប្រាសាទ​លលៃ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4405,7 +4405,7 @@
   {
    "id": "osm:way/250650216",
    "nom": "Banteay Prei Nokor",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4445,7 +4445,7 @@
   {
    "id": "osm:way/457433263",
    "nom": "Royal Gardens",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4465,7 +4465,7 @@
   {
    "id": "osm:way/614620846",
    "nom": "Chong Kneas floating village",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4485,7 +4485,7 @@
   {
    "id": "osm:way/806985511",
    "nom": "Lingam",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4525,7 +4525,7 @@
   {
    "id": "osm:way/999304465",
    "nom": "ប្រាសាទភ្នំជីសូរ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4565,7 +4565,7 @@
   {
    "id": "osm:node/1671706481",
    "nom": "Le Psar Nat",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4605,7 +4605,7 @@
   {
    "id": "osm:node/2269232084",
    "nom": "Kamping Puoy",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4625,7 +4625,7 @@
   {
    "id": "osm:node/3959831537",
    "nom": "La zone de Samlaut",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4685,7 +4685,7 @@
   {
    "id": "osm:node/481249462",
    "nom": "Watkor",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4705,7 +4705,7 @@
   {
    "id": "osm:node/3247002748",
    "nom": "Angkor Eye",
-   "cat": "site_archeo",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4745,7 +4745,7 @@
   {
    "id": "osm:node/3907289650",
    "nom": "Angkor Pottery Center",
-   "cat": "site_archeo",
+   "cat": "musee",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4765,7 +4765,7 @@
   {
    "id": "osm:node/1579925803",
    "nom": "Royal Angkor International Hospital",
-   "cat": "site_archeo",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 1.2,
    "coord": [
@@ -4805,7 +4805,7 @@
   {
    "id": "Q1794663",
    "nom": "Kutisvara",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 1.17,
    "coord": [
@@ -4834,7 +4834,7 @@
    "alias": [
     "Prasat Chrung Piek Ah Kne"
    ],
-   "cat": "temple",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 1.17,
    "coord": [
@@ -4944,7 +4944,7 @@
    "alias": [
     "Zoo de Kampot"
    ],
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 1.05,
    "coord": [
@@ -4964,7 +4964,7 @@
   {
    "id": "Q25679727",
    "nom": "Grotte de Laang Spean",
-   "cat": "patrimoine",
+   "cat": "site_archeo",
    "tier": "C",
    "score": 1.05,
    "coord": [
@@ -4990,7 +4990,7 @@
   {
    "id": "Q16253871",
    "nom": "Zoo de Bayap",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 1.05,
    "coord": [
@@ -5010,7 +5010,7 @@
   {
    "id": "Q3401370",
    "nom": "Prasat Ta Muen Toch",
-   "cat": "temple",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 0.9,
    "coord": [
@@ -5046,7 +5046,7 @@
   {
    "id": "Q7186583",
    "nom": "parc zoologique de Phnom Tamao",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0.9,
    "coord": [
@@ -5124,7 +5124,7 @@
   {
    "id": "Q16891436",
    "nom": "Freedom Park",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0.9,
    "coord": [
@@ -5150,7 +5150,7 @@
   {
    "id": "Q96605088",
    "nom": "église Saint-Michel de Sihanoukville",
-   "cat": "ville",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 0.9,
    "coord": [
@@ -5186,7 +5186,7 @@
   {
    "id": "Q105490967",
    "nom": "sanctuaire Marie-Reine-de-la-Paix",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0.9,
    "coord": [
@@ -5258,7 +5258,7 @@
   {
    "id": "Q7410304",
    "nom": "Samrong Sen",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0.72,
    "coord": [
@@ -5350,7 +5350,7 @@
   {
    "id": "Q40889217",
    "nom": "palais royal d'Angkor Thom",
-   "cat": "site_archeo",
+   "cat": "temple",
    "tier": "C",
    "score": 0.72,
    "coord": [
@@ -5422,7 +5422,7 @@
   {
    "id": "Q111950806",
    "nom": "Prohear, Cambodia",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0.72,
    "coord": [
@@ -5486,7 +5486,7 @@
   {
    "id": "Q137756657",
    "nom": "O'Yadav National Park",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0.72,
    "coord": [
@@ -5532,7 +5532,7 @@
   {
    "id": "Q18388389",
    "nom": "Phum Snay",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0.45,
    "coord": [
@@ -5604,7 +5604,7 @@
   {
    "id": "Q27221153",
    "nom": "Chhay Chrei Rapid",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0.45,
    "coord": [
@@ -5644,7 +5644,7 @@
   {
    "id": "Q62788923",
    "nom": "Phnom Srei",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0.45,
    "coord": [
@@ -5670,7 +5670,7 @@
   {
    "id": "Q64010092",
    "nom": "Pagoda Leu",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0.45,
    "coord": [
@@ -5763,7 +5763,7 @@
   {
    "id": "Q75840976",
    "nom": "Ta Prohm Tonle Bati",
-   "cat": "eau",
+   "cat": "temple",
    "tier": "C",
    "score": 0.45,
    "coord": [
@@ -5835,7 +5835,7 @@
   {
    "id": "Q79443855",
    "nom": "Banteay Toap",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0.45,
    "coord": [
@@ -5881,7 +5881,7 @@
   {
    "id": "Q111953700",
    "nom": "Lovea",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0.45,
    "coord": [
@@ -5921,7 +5921,7 @@
   {
    "id": "Q137654693",
    "nom": "Veun Sai-Siem Pang National Park",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0.45,
    "coord": [
@@ -6001,7 +6001,7 @@
   {
    "id": "osm:node/256843249",
    "nom": "Kampong Phnow Rapids",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6021,7 +6021,7 @@
   {
    "id": "osm:node/325589459",
    "nom": "Historic water basin",
-   "cat": "patrimoine",
+   "cat": "eau",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6121,7 +6121,7 @@
   {
    "id": "osm:node/569877406",
    "nom": "Prasat Prom Teous",
-   "cat": "temple",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6201,7 +6201,7 @@
   {
    "id": "osm:node/679024093",
    "nom": "Phneat Koh Pong Sat",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6241,7 +6241,7 @@
   {
    "id": "osm:node/679494498",
    "nom": "Trapeang Ropeak",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6261,7 +6261,7 @@
   {
    "id": "osm:node/679494545",
    "nom": "Boch Riam",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6301,7 +6301,7 @@
   {
    "id": "osm:node/681284746",
    "nom": "L'Bak nKamronh rapids",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6341,7 +6341,7 @@
   {
    "id": "osm:node/995506416",
    "nom": "Two Golden Lions",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6445,7 +6445,7 @@
   {
    "id": "osm:node/1060217951",
    "nom": "Pottery factory",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6465,7 +6465,7 @@
   {
    "id": "osm:node/1063576333",
    "nom": "White Elephant Cave",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6485,7 +6485,7 @@
   {
    "id": "osm:node/1063630451",
    "nom": "Angkor Beach Viewpoint",
-   "cat": "plage",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6509,7 +6509,7 @@
   {
    "id": "osm:node/1063701984",
    "nom": "Phnom Totoeng",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6549,7 +6549,7 @@
   {
    "id": "osm:node/1154261898",
    "nom": "ហង្សមាស",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6569,7 +6569,7 @@
   {
    "id": "osm:node/1215235319",
    "nom": "Old Steam Locomotive",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6673,7 +6673,7 @@
   {
    "id": "osm:node/1434560485",
    "nom": "Banteay Torp",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6753,7 +6753,7 @@
   {
    "id": "osm:node/1451387837",
    "nom": "Monument for the Dead",
-   "cat": "patrimoine",
+   "cat": "memoire",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6777,7 +6777,7 @@
   {
    "id": "osm:node/1452782023",
    "nom": "Tatai River Rapids",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6869,7 +6869,7 @@
   {
    "id": "osm:node/1524484407",
    "nom": "វិមានឯករាជ្យ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6909,7 +6909,7 @@
   {
    "id": "osm:node/1650510819",
    "nom": "Bokor Viewpoint",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6949,7 +6949,7 @@
   {
    "id": "osm:node/1717690726",
    "nom": "Pol Pot Cremation Site",
-   "cat": "patrimoine",
+   "cat": "memoire",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6969,7 +6969,7 @@
   {
    "id": "osm:node/1765739210",
    "nom": "ព្រះបាទជ័យវរន្ម័នទី​ ៧",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -6989,7 +6989,7 @@
   {
    "id": "osm:node/1765743313",
    "nom": "Angkor Conservancy",
-   "cat": "site_archeo",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7009,7 +7009,7 @@
   {
    "id": "osm:node/1831797969",
    "nom": "Buddha's place",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7049,7 +7049,7 @@
   {
    "id": "osm:node/2146096108",
    "nom": "Boat to Mekong Dolphines",
-   "cat": "patrimoine",
+   "cat": "eau",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7073,7 +7073,7 @@
   {
    "id": "osm:node/2146096112",
    "nom": "Mekong Dolphines",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7237,7 +7237,7 @@
   {
    "id": "osm:node/2174681662",
    "nom": "ប្រាសាទ បឹងខ្នារ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7277,7 +7277,7 @@
   {
    "id": "osm:node/2174681668",
    "nom": "Rohal",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7297,7 +7297,7 @@
   {
    "id": "osm:node/2199392327",
    "nom": "Islands View",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7321,7 +7321,7 @@
   {
    "id": "osm:node/2298534255",
    "nom": "Phnom Khyang",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7361,7 +7361,7 @@
   {
    "id": "osm:node/2327003316",
    "nom": "Thạch Động",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7385,7 +7385,7 @@
   {
    "id": "osm:node/2423697511",
    "nom": "Ta Mok´s House",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7465,7 +7465,7 @@
   {
    "id": "osm:node/2625735283",
    "nom": "River Dolphins Viewing Boats",
-   "cat": "patrimoine",
+   "cat": "eau",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7485,7 +7485,7 @@
   {
    "id": "osm:node/2627876367",
    "nom": "Hill Top Viewpoint",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7585,7 +7585,7 @@
   {
    "id": "osm:node/2629854692",
    "nom": "Cultural Center",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7605,7 +7605,7 @@
   {
    "id": "osm:node/2630126000",
    "nom": "Mekong Rapids",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7625,7 +7625,7 @@
   {
    "id": "osm:node/2807798611",
    "nom": "រូបសំណាកដូនពេញ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7669,7 +7669,7 @@
   {
    "id": "osm:node/3143485032",
    "nom": "Saltworker's Monument",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7689,7 +7689,7 @@
   {
    "id": "osm:node/3162763564",
    "nom": "Jayavarman The 7-th",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7709,7 +7709,7 @@
   {
    "id": "osm:node/3194982480",
    "nom": "ទឹកធ្លាក់ ក្បាលស្ពាន",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7769,7 +7769,7 @@
   {
    "id": "osm:node/3266348267",
    "nom": "Bridge view",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7829,7 +7829,7 @@
   {
    "id": "osm:node/3393821095",
    "nom": "น้ำตกสะพานหิน",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7853,7 +7853,7 @@
   {
    "id": "osm:node/3412331605",
    "nom": "น้ำตกคลองแก้ว",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7877,7 +7877,7 @@
   {
    "id": "osm:node/3424400077",
    "nom": "Observation Spot",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7897,7 +7897,7 @@
   {
    "id": "osm:node/3563874418",
    "nom": "ឆាយតាហ៊ីង",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -7917,7 +7917,7 @@
   {
    "id": "osm:node/3564924202",
    "nom": "Chhay Thmor Bang Rapid",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8017,7 +8017,7 @@
   {
    "id": "osm:node/3710962190",
    "nom": "Preah Norodom Suramarit",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8037,7 +8037,7 @@
   {
    "id": "osm:node/3725909998",
    "nom": "តាស្វុិត ក្រុងតាខ្មៅ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8057,7 +8057,7 @@
   {
    "id": "osm:node/3730618038",
    "nom": "Windy Stone",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8105,7 +8105,7 @@
   {
    "id": "osm:node/3788513064",
    "nom": "រូបសំណាក សម្ដេច ជួនណាត",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8125,7 +8125,7 @@
   {
    "id": "osm:node/3788551869",
    "nom": "ព្រះសក្យមុនីចេតិយ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8225,7 +8225,7 @@
   {
    "id": "osm:node/3875836525",
    "nom": "រង្វង់មូលរាម",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8269,7 +8269,7 @@
   {
    "id": "osm:node/3929879816",
    "nom": "រង្វង់មូលផ្សារដើមថ្កូវ",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8373,7 +8373,7 @@
   {
    "id": "osm:node/4100992790",
    "nom": "Phumi Svay At view",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8433,7 +8433,7 @@
   {
    "id": "osm:node/4102879290",
    "nom": "MongKul Borei 1 ADP of ACPC",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8453,7 +8453,7 @@
   {
    "id": "osm:node/4102910489",
    "nom": "MongKul Borei 2 ADP of ACPC",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8493,7 +8493,7 @@
   {
    "id": "osm:node/4104435190",
    "nom": "Babaong",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8513,7 +8513,7 @@
   {
    "id": "osm:node/4104439991",
    "nom": "Khsach Sar Lake",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8533,7 +8533,7 @@
   {
    "id": "osm:node/4104440297",
    "nom": "Boeng Preah",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8573,7 +8573,7 @@
   {
    "id": "osm:node/4104476793",
    "nom": "Svay Angk",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8593,7 +8593,7 @@
   {
    "id": "osm:node/4104489289",
    "nom": "Kor Andoek",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8653,7 +8653,7 @@
   {
    "id": "osm:node/4140551398",
    "nom": "Angkor Wat Putt Miniature Golf",
-   "cat": "temple",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8693,7 +8693,7 @@
   {
    "id": "osm:node/4227593089",
    "nom": "House Ta Chhet Yeay Leang Takeo",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8733,7 +8733,7 @@
   {
    "id": "osm:node/4249921295",
    "nom": "ទឹកជ្រោះតាប៉ន",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8773,7 +8773,7 @@
   {
    "id": "osm:node/4270950489",
    "nom": "Crocodile Farm",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8793,7 +8793,7 @@
   {
    "id": "osm:node/4280991096",
    "nom": "Prey Lang",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8833,7 +8833,7 @@
   {
    "id": "osm:node/4318464900",
    "nom": "Miniature Replicas of Angkor",
-   "cat": "site_archeo",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8853,7 +8853,7 @@
   {
    "id": "osm:node/4336532590",
    "nom": "River Rapids - Tubing",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8893,7 +8893,7 @@
   {
    "id": "osm:node/4349813595",
    "nom": "Flooded Forest",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -8993,7 +8993,7 @@
   {
    "id": "osm:node/4391279789",
    "nom": "Tuol Kàmnáp",
-   "cat": "memoire",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9013,7 +9013,7 @@
   {
    "id": "osm:node/4419134193",
    "nom": "Lotus Farm;SAMATOA LOTUS TEXTILES",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9033,7 +9033,7 @@
   {
    "id": "osm:node/4428740690",
    "nom": "ទឹកធ្លាក់ច្រកល្អៀង",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9073,7 +9073,7 @@
   {
    "id": "osm:node/4446406400",
    "nom": "Peah Khan View",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9113,7 +9113,7 @@
   {
    "id": "osm:node/4452375909",
    "nom": "សួនច្បារ អ្នកលឿង",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9153,7 +9153,7 @@
   {
    "id": "osm:node/4493451191",
    "nom": "រង្វង់មូលគោព្រៃ",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9197,7 +9197,7 @@
   {
    "id": "osm:node/4557947489",
    "nom": "ส่วนที่แคบที่สุดในไทย",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9321,7 +9321,7 @@
   {
    "id": "osm:node/4576659694",
    "nom": "High Point Zip Line",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9345,7 +9345,7 @@
   {
    "id": "osm:node/4597686502",
    "nom": "Kep butterfly garden",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9389,7 +9389,7 @@
   {
    "id": "osm:node/4615911189",
    "nom": "ទឹកធ្លាក់តាយ៉ុង",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9409,7 +9409,7 @@
   {
    "id": "osm:node/4646432089",
    "nom": "Kampot Viewpoint",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9453,7 +9453,7 @@
   {
    "id": "osm:node/4666927324",
    "nom": "លែងអោង",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9473,7 +9473,7 @@
   {
    "id": "osm:node/4666967660",
    "nom": "លែងរានាក់",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9493,7 +9493,7 @@
   {
    "id": "osm:node/4667152801",
    "nom": "លែងរីត",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9513,7 +9513,7 @@
   {
    "id": "osm:node/4682865651",
    "nom": "Romleach Lake",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9533,7 +9533,7 @@
   {
    "id": "osm:node/4683903892",
    "nom": "បា្រសាទអាស្រមមហាឫស្សី",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9593,7 +9593,7 @@
   {
    "id": "osm:node/4724359290",
    "nom": "រមណីយដ្ឋានស្ទឹងធម្មជាតិដូនកុក",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9693,7 +9693,7 @@
   {
    "id": "osm:node/4757875273",
    "nom": "ទឹកធ្លាក់ព្រៃនប់",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9713,7 +9713,7 @@
   {
    "id": "osm:node/4765588496",
    "nom": "ប្រាសាទ​ភ្នំថ្មដុះ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9733,7 +9733,7 @@
   {
    "id": "osm:node/4772640619",
    "nom": "Sunset Rock",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9757,7 +9757,7 @@
   {
    "id": "osm:node/4791760033",
    "nom": "រង្វង់​មូល​បេនឡាន​ ផ្សារ​វាលយន្ត",
-   "cat": "patrimoine",
+   "cat": "marche",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9797,7 +9797,7 @@
   {
    "id": "osm:node/4816591324",
    "nom": "ArtBox",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9817,7 +9817,7 @@
   {
    "id": "osm:node/4826173724",
    "nom": "Pearaing Biodiversity Conservation Center",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9837,7 +9837,7 @@
   {
    "id": "osm:node/4833854122",
    "nom": "សួន​ចំការ​ព្រីង",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9857,7 +9857,7 @@
   {
    "id": "osm:node/4882967406",
    "nom": "Pol Pot Sentencing Site",
-   "cat": "patrimoine",
+   "cat": "memoire",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9917,7 +9917,7 @@
   {
    "id": "osm:node/4882970029",
    "nom": "Pol Pot Secret House",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -9977,7 +9977,7 @@
   {
    "id": "osm:node/4887949333",
    "nom": "Ta Mok Pass 808 Guardhouse",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10041,7 +10041,7 @@
   {
    "id": "osm:node/4887949336",
    "nom": "Nuon Cheas House",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10101,7 +10101,7 @@
   {
    "id": "osm:node/4887949357",
    "nom": "Son Sen relatives killing site",
-   "cat": "patrimoine",
+   "cat": "memoire",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10373,7 +10373,7 @@
   {
    "id": "osm:node/4887993089",
    "nom": "Pol Pots Mountain Hideout",
-   "cat": "patrimoine",
+   "cat": "memoire",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10393,7 +10393,7 @@
   {
    "id": "osm:node/4887993090",
    "nom": "Khieu Samphan Office",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10433,7 +10433,7 @@
   {
    "id": "osm:node/4887993092",
    "nom": "Chan Youran's House",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10497,7 +10497,7 @@
   {
    "id": "osm:node/4911805522",
    "nom": "Preh Tuk Cave",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10541,7 +10541,7 @@
   {
    "id": "osm:node/4959706958",
    "nom": "វិមានឯករាជ្យខេត្តតាកែវ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10561,7 +10561,7 @@
   {
    "id": "osm:node/4982789530",
    "nom": "Water Tower",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10581,7 +10581,7 @@
   {
    "id": "osm:node/4983089121",
    "nom": "ទឹកជ្រោះជ្រីវ",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10601,7 +10601,7 @@
   {
    "id": "osm:node/4985808896",
    "nom": "Prek Thnout Rapids",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10641,7 +10641,7 @@
   {
    "id": "osm:node/5027888131",
    "nom": "Phnom Kulen entrance",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10661,7 +10661,7 @@
   {
    "id": "osm:node/5031436422",
    "nom": "Coloso KTV",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10681,7 +10681,7 @@
   {
    "id": "osm:node/5033511522",
    "nom": "សួនបន្លែបៃតង",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10701,7 +10701,7 @@
   {
    "id": "osm:node/5036806730",
    "nom": "ព្រះគណេស",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10721,7 +10721,7 @@
   {
    "id": "osm:node/5047121248",
    "nom": "Water Pond Cave",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10741,7 +10741,7 @@
   {
    "id": "osm:node/5103774917",
    "nom": "Vishnu Roundabout",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10761,7 +10761,7 @@
   {
    "id": "osm:node/5105402650",
    "nom": "Apsara Roundabout",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10801,7 +10801,7 @@
   {
    "id": "osm:node/5134409622",
    "nom": "ទឹកធ្លាក់តាម៉ា",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10821,7 +10821,7 @@
   {
    "id": "osm:node/5137444821",
    "nom": "ចម្ការម្រេចអូរយ៉ាដាវ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10841,7 +10841,7 @@
   {
    "id": "osm:node/5162834821",
    "nom": "Mangrove Forest",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10925,7 +10925,7 @@
   {
    "id": "osm:node/5318753022",
    "nom": "Banan Bamboo Train Station",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10965,7 +10965,7 @@
   {
    "id": "osm:node/5348532177",
    "nom": "Chambok eco tourism",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -10985,7 +10985,7 @@
   {
    "id": "osm:node/5367327121",
    "nom": "No Name",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11025,7 +11025,7 @@
   {
    "id": "osm:node/5411774721",
    "nom": "Banan Bamboo Train",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11045,7 +11045,7 @@
   {
    "id": "osm:node/5413926632",
    "nom": "រង្វង់មូល ជ័យវរ្ម័នទី ៧",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11065,7 +11065,7 @@
   {
    "id": "osm:node/5435536324",
    "nom": "Di tích chùa xà xía",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11133,7 +11133,7 @@
   {
    "id": "osm:node/5482780021",
    "nom": "UN PRING",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11153,7 +11153,7 @@
   {
    "id": "osm:node/5499052288",
    "nom": "Prasat Andong",
-   "cat": "temple",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11193,7 +11193,7 @@
   {
    "id": "osm:node/5505993221",
    "nom": "វត្តត្រពាំងផ្តៅ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11253,7 +11253,7 @@
   {
    "id": "osm:node/5560776476",
    "nom": "ប្រាសាទពងទឹក",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11293,7 +11293,7 @@
   {
    "id": "osm:node/5563961878",
    "nom": "ទឹកធ្លាក់អន្លង់ធំ",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11337,7 +11337,7 @@
   {
    "id": "osm:node/5583243467",
    "nom": "ប្រាសាទតាក់ណាំង",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11357,7 +11357,7 @@
   {
    "id": "osm:node/5590107307",
    "nom": "ភ្នំពើងតានាន់",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11377,7 +11377,7 @@
   {
    "id": "osm:node/5598946267",
    "nom": "Khmer Rouge Prison Cave",
-   "cat": "patrimoine",
+   "cat": "memoire",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11397,7 +11397,7 @@
   {
    "id": "osm:node/5610133582",
    "nom": "លែងត្រោក",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11417,7 +11417,7 @@
   {
    "id": "osm:node/5630098621",
    "nom": "វត្តគិរីកម្ពុជា",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11437,7 +11437,7 @@
   {
    "id": "osm:node/5640396821",
    "nom": "ផ្កាភ្លើង",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11477,7 +11477,7 @@
   {
    "id": "osm:node/5717946399",
    "nom": "កែងស្នេហ៍ (រង្វង់មួល)",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11517,7 +11517,7 @@
   {
    "id": "osm:node/5926341485",
    "nom": "ស្ទឹងពង្រូល",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11537,7 +11537,7 @@
   {
    "id": "osm:node/5970509490",
    "nom": "បឹង​ត្រជាក់​",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11557,7 +11557,7 @@
   {
    "id": "osm:node/6014500585",
    "nom": "ព្រែកទាល់ ឃុំកោះជីវាំង ស្រុកឯកភ្នំ ខេត្តបាត់ដំបង",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11577,7 +11577,7 @@
   {
    "id": "osm:node/6021172807",
    "nom": "Tangyou",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11617,7 +11617,7 @@
   {
    "id": "osm:node/6139804022",
    "nom": "បាពួន​បាន​ដំឡើង​ផ្លូវ​ចូល",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11657,7 +11657,7 @@
   {
    "id": "osm:node/6151138285",
    "nom": "ទំនប់៦មករា",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11677,7 +11677,7 @@
   {
    "id": "osm:node/6164919485",
    "nom": "ត្រពាំងព្រីង",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11697,7 +11697,7 @@
   {
    "id": "osm:node/6165208085",
    "nom": "Sacred Dancers of Angkor",
-   "cat": "site_archeo",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11717,7 +11717,7 @@
   {
    "id": "osm:node/6205494312",
    "nom": "Little Buddha",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11841,7 +11841,7 @@
   {
    "id": "osm:node/6259071385",
    "nom": "មន្តស្នេហ៍កោះ1000",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11861,7 +11861,7 @@
   {
    "id": "osm:node/6279980786",
    "nom": "រមណីយដ្ឋានទឹកធ្លាក់ថ្មដាតូច",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11881,7 +11881,7 @@
   {
    "id": "osm:node/6283836085",
    "nom": "ឆ្នេរនេសាទ",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11905,7 +11905,7 @@
   {
    "id": "osm:node/6304684774",
    "nom": "ពើងគំនូរ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11925,7 +11925,7 @@
   {
    "id": "osm:node/6308020224",
    "nom": "Epic Arts Dance, Old Cinema",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11945,7 +11945,7 @@
   {
    "id": "osm:node/6308020470",
    "nom": "ទិដ្ឋភាពថ្ងៃលិច",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -11965,7 +11965,7 @@
   {
    "id": "osm:node/6332671886",
    "nom": "ម្រិចកង្កែប",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12025,7 +12025,7 @@
   {
    "id": "osm:node/6349202235",
    "nom": "Breastfeeding Woman",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12045,7 +12045,7 @@
   {
    "id": "osm:node/6371804994",
    "nom": "ឱរ៉ាល់រីសត-កំពង់ស្ពឺ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12105,7 +12105,7 @@
   {
    "id": "osm:node/6406774785",
    "nom": "ទឹកធ្លាក់​ បរហ៊ុយ",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12145,7 +12145,7 @@
   {
    "id": "osm:node/6415511085",
    "nom": "ទឹកធ្លាក់​ក្បាលដំរី",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12185,7 +12185,7 @@
   {
    "id": "osm:node/6427475785",
    "nom": "អូរព្រែកសំបួរ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12205,7 +12205,7 @@
   {
    "id": "osm:node/6440119286",
    "nom": "ទំនប់ខ្ដុល",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12265,7 +12265,7 @@
   {
    "id": "osm:node/6709334354",
    "nom": "Sosoro",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12285,7 +12285,7 @@
   {
    "id": "osm:node/6881211094",
    "nom": "ទឹកធ្លាក់ថ្មក្រាល",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12325,7 +12325,7 @@
   {
    "id": "osm:node/6901036485",
    "nom": "Sunrise viewing spot",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12345,7 +12345,7 @@
   {
    "id": "osm:node/6971069896",
    "nom": "Floating Village Boat Tours",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12365,7 +12365,7 @@
   {
    "id": "osm:node/6982753985",
    "nom": "Good place for sunset",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12429,7 +12429,7 @@
   {
    "id": "osm:node/7113078277",
    "nom": "สถูปคู่",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12453,7 +12453,7 @@
   {
    "id": "osm:node/7145368585",
    "nom": "ទឹកធ្លាក់ ចង្រ្កានរយ",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12473,7 +12473,7 @@
   {
    "id": "osm:node/7178373488",
    "nom": "វត្តអណ្តើក",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12493,7 +12493,7 @@
   {
    "id": "osm:node/7194871647",
    "nom": "រង្វង់មូល ផ្តិល",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12513,7 +12513,7 @@
   {
    "id": "osm:node/7223802718",
    "nom": "Two Deers",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12533,7 +12533,7 @@
   {
    "id": "osm:node/7340307886",
    "nom": "កោះចម្រើន",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12673,7 +12673,7 @@
   {
    "id": "osm:node/7344689779",
    "nom": "Terrace of the Leper King East Entrance",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12713,7 +12713,7 @@
   {
    "id": "osm:node/7344723523",
    "nom": "Budda",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12753,7 +12753,7 @@
   {
    "id": "osm:node/7490069215",
    "nom": "Samdech Sangha Raja Jhotañano Chuon Nath",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12773,7 +12773,7 @@
   {
    "id": "osm:node/7490069245",
    "nom": "Battambang Provincial Hall",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12793,7 +12793,7 @@
   {
    "id": "osm:node/7491664555",
    "nom": "Battambang Provincial Court of frist instance",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12813,7 +12813,7 @@
   {
    "id": "osm:node/7562251585",
    "nom": "ពើងតាខុ (ពើងជ្រួញ)",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12833,7 +12833,7 @@
   {
    "id": "osm:node/7610538206",
    "nom": "500 'Rice' Fields (rock fields)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12873,7 +12873,7 @@
   {
    "id": "osm:node/7810234485",
    "nom": "សហគមន៏ ព្រៃកោងកាង ត្រពាំងសង្កែរ",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12893,7 +12893,7 @@
   {
    "id": "osm:node/7996427566",
    "nom": "Chhay Stueng Areng",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12953,7 +12953,7 @@
   {
    "id": "osm:node/8123348767",
    "nom": "ទុរេនធំ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -12993,7 +12993,7 @@
   {
    "id": "osm:node/8157370837",
    "nom": "ទឹកធ្លាក់វាលពួច",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13033,7 +13033,7 @@
   {
    "id": "osm:node/8169952222",
    "nom": "ប្រាសាទគុកព្រះធាតុ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13053,7 +13053,7 @@
   {
    "id": "osm:node/8195833117",
    "nom": "ដីថុយ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13073,7 +13073,7 @@
   {
    "id": "osm:node/8197805222",
    "nom": "សំអុល សោភា",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13093,7 +13093,7 @@
   {
    "id": "osm:node/8197806620",
    "nom": "កំពង់ស្នេហ៍ (ស្ពាន)",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13113,7 +13113,7 @@
   {
    "id": "osm:node/8200247251",
    "nom": "ធារី (ហាងកាហ្វេ)",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13133,7 +13133,7 @@
   {
    "id": "osm:node/8208712072",
    "nom": "មហេន្ទ្របវ៌ត",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13153,7 +13153,7 @@
   {
    "id": "osm:node/8210190317",
    "nom": "អង្ក្រង (ភូមិ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13173,7 +13173,7 @@
   {
    "id": "osm:node/8210240817",
    "nom": "ឫស្សីជួរ (ភូមិ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13193,7 +13193,7 @@
   {
    "id": "osm:node/8211275817",
    "nom": "កណ្ដាល (ភូមិ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13213,7 +13213,7 @@
   {
    "id": "osm:node/8211293217",
    "nom": "ជើងភ្នំ (ឃុំ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13253,7 +13253,7 @@
   {
    "id": "osm:node/8211323217",
    "nom": "បឹងប្រស្រែ (ភូមិ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13273,7 +13273,7 @@
   {
    "id": "osm:node/8211333721",
    "nom": "ឈើកាច់ (ផ្សា)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13293,7 +13293,7 @@
   {
    "id": "osm:node/8214415517",
    "nom": "ស្ដៅកោង (ឃុំ)",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13313,7 +13313,7 @@
   {
    "id": "osm:node/8214590318",
    "nom": "ព្រែកតាដុក",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13333,7 +13333,7 @@
   {
    "id": "osm:node/8221643318",
    "nom": "វាលស្មាច់ (ភូមិ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13353,7 +13353,7 @@
   {
    "id": "osm:node/8221649117",
    "nom": "ពោធិ៍ (ភូមិ)",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13433,7 +13433,7 @@
   {
    "id": "osm:node/8221702117",
    "nom": "ក្របៅជួរ (ភូមិ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13453,7 +13453,7 @@
   {
    "id": "osm:node/8221703717",
    "nom": "ព្រៃត្រេស (ភូមិ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13473,7 +13473,7 @@
   {
    "id": "osm:node/8221706217",
    "nom": "អញ្ចាញ (ភូមិ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13493,7 +13493,7 @@
   {
    "id": "osm:node/8221710117",
    "nom": "តាអី (ភូមិ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13513,7 +13513,7 @@
   {
    "id": "osm:node/8221714717",
    "nom": "ចុងបឹង (ភូមិ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13533,7 +13533,7 @@
   {
    "id": "osm:node/8221717317",
    "nom": "បាយ៉ាប (សួនសត្វ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13593,7 +13593,7 @@
   {
    "id": "osm:node/8221741519",
    "nom": "បើកទូក (ភូមិ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13613,7 +13613,7 @@
   {
    "id": "osm:node/8221754117",
    "nom": "គោកសុក្រំ (ភូមិ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13633,7 +13633,7 @@
   {
    "id": "osm:node/8221754118",
    "nom": "គោកព្រាល (ភូមិ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13673,7 +13673,7 @@
   {
    "id": "osm:node/8223363917",
    "nom": "ត្របែក (ឃុំ)",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13717,7 +13717,7 @@
   {
    "id": "osm:node/8234065417",
    "nom": "ក្រហមក (ភូមិ)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13737,7 +13737,7 @@
   {
    "id": "osm:node/8282916118",
    "nom": "ឆាយជ្រៃ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13757,7 +13757,7 @@
   {
    "id": "osm:node/8282925017",
    "nom": "ឆាយអុកគូទ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13797,7 +13797,7 @@
   {
    "id": "osm:node/8566939117",
    "nom": "Ta Prohm - South gate",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13881,7 +13881,7 @@
   {
    "id": "osm:node/8654631020",
    "nom": "រង្វង់មូលព្រះថោងនាងនាគ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -13905,7 +13905,7 @@
   {
    "id": "osm:node/8654631677",
    "nom": "រង្វង់មូលព្រះសីវ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14009,7 +14009,7 @@
   {
    "id": "osm:node/8916879963",
    "nom": "ទឹកធ្លាក់ថ្មដាធំ",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14029,7 +14029,7 @@
   {
    "id": "osm:node/9019370776",
    "nom": "O Spean Daek",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14049,7 +14049,7 @@
   {
    "id": "osm:node/9220513941",
    "nom": "បា្រសាទចំរៀង",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14113,7 +14113,7 @@
   {
    "id": "osm:node/9555221717",
    "nom": "Bakong_BK18",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14153,7 +14153,7 @@
   {
    "id": "osm:node/9664894443",
    "nom": "តោ (ច្រកទ្វារខាងលិច)",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14213,7 +14213,7 @@
   {
    "id": "osm:node/9669431912",
    "nom": "Prasat O Ka-ek",
-   "cat": "temple",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14313,7 +14313,7 @@
   {
    "id": "osm:node/9685660599",
    "nom": "rocks with prehistoric paintings",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14333,7 +14333,7 @@
   {
    "id": "osm:node/9818976823",
    "nom": "Ta Prohm - East gate",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14377,7 +14377,7 @@
   {
    "id": "osm:node/9883965817",
    "nom": "ត្រពាំងខ្នារ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14397,7 +14397,7 @@
   {
    "id": "osm:node/9979492210",
    "nom": "ប្រាសាទព្រះធាតុធំ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14437,7 +14437,7 @@
   {
    "id": "osm:node/9994099417",
    "nom": "ទឹកធ្លាក់ពាមសូហោះ",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14457,7 +14457,7 @@
   {
    "id": "osm:node/10316371810",
    "nom": "Rusai Kriem Cave",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14477,7 +14477,7 @@
   {
    "id": "osm:node/10752517905",
    "nom": "Parc aquatique - Entanou Slide",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14517,7 +14517,7 @@
   {
    "id": "osm:node/10978298843",
    "nom": "Louis Pasteur",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14537,7 +14537,7 @@
   {
    "id": "osm:node/10985413205",
    "nom": "បារាយណ៍លិច",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14557,7 +14557,7 @@
   {
    "id": "osm:node/10985413405",
    "nom": "បារាយណ៍កើត",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14597,7 +14597,7 @@
   {
    "id": "osm:node/11054452684",
    "nom": "Viewpoint over Kep Beach",
-   "cat": "plage",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14621,7 +14621,7 @@
   {
    "id": "osm:node/11054470329",
    "nom": "ខ្សែរ៉កលើដើមឈើ",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14665,7 +14665,7 @@
   {
    "id": "osm:node/11257841671",
    "nom": "Poeng Eisei",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14685,7 +14685,7 @@
   {
    "id": "osm:node/11448932637",
    "nom": "Touleap Scenic Train",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14705,7 +14705,7 @@
   {
    "id": "osm:node/11448950583",
    "nom": "Touleap Train Return Point",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14725,7 +14725,7 @@
   {
    "id": "osm:node/11448958475",
    "nom": "Railway Street",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14745,7 +14745,7 @@
   {
    "id": "osm:node/11475908622",
    "nom": "Flying dogs tree",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14765,7 +14765,7 @@
   {
    "id": "osm:node/11541154369",
    "nom": "Klein afdak",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14789,7 +14789,7 @@
   {
    "id": "osm:node/11552549271",
    "nom": "ព្រៃចាស់តូន",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14833,7 +14833,7 @@
   {
    "id": "osm:node/11591423369",
    "nom": "kokohchas",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14853,7 +14853,7 @@
   {
    "id": "osm:node/12006846296",
    "nom": "សេះសមុទ្របាញ់ទឹក",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14913,7 +14913,7 @@
   {
    "id": "osm:node/12149307901",
    "nom": "Langka Lane",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14933,7 +14933,7 @@
   {
    "id": "Q125847115",
    "nom": "Roup Pi",
-   "cat": "patrimoine",
+   "cat": "memoire",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -14989,7 +14989,7 @@
   {
    "id": "osm:node/12563316486",
    "nom": "ถ้ำเพชรโพธิ์ทอง",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15013,7 +15013,7 @@
   {
    "id": "osm:node/12570613315",
    "nom": "Ban Chamrak Battle Viewpoint",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15037,7 +15037,7 @@
   {
    "id": "osm:node/12592564828",
    "nom": "ថ្មសុភមង្គល",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15061,7 +15061,7 @@
   {
    "id": "osm:node/12648845263",
    "nom": "ទឹកធ្លាក់បង្គងរនាប",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15081,7 +15081,7 @@
   {
    "id": "osm:node/12679132201",
    "nom": "KC Heritage Gallery",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15101,7 +15101,7 @@
   {
    "id": "osm:node/12719098159",
    "nom": "หนองคุ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15121,7 +15121,7 @@
   {
    "id": "osm:node/12761614601",
    "nom": "Laos Cambodia sign",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15145,7 +15145,7 @@
   {
    "id": "osm:node/12922481474",
    "nom": "Preah Vihear Monument",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15165,7 +15165,7 @@
   {
    "id": "osm:node/13038175014",
    "nom": "Stèlee commémorative des soldats cambodgiens",
-   "cat": "patrimoine",
+   "cat": "memoire",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15205,7 +15205,7 @@
   {
    "id": "osm:node/13083954139",
    "nom": "Coffee Berry",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15265,7 +15265,7 @@
   {
    "id": "osm:node/13083954151",
    "nom": "Bodia Cambodian Apothecary",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15365,7 +15365,7 @@
   {
    "id": "osm:node/13321310974",
    "nom": "អូរដា",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15405,7 +15405,7 @@
   {
    "id": "osm:node/13326533938",
    "nom": "Spean Memay (Angkor Chum)  (Ancient Bridge)",
-   "cat": "site_archeo",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15505,7 +15505,7 @@
   {
    "id": "osm:node/13329930901",
    "nom": "រៀនភាសារុស្ស៊ី",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15565,7 +15565,7 @@
   {
    "id": "osm:node/13411248099",
    "nom": "Angkor Thom Depository",
-   "cat": "site_archeo",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15585,7 +15585,7 @@
   {
    "id": "osm:node/13411373913",
    "nom": "ប្រាសាទ​ជ្រុង​ភាគឥសាន្ត",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15625,7 +15625,7 @@
   {
    "id": "osm:node/13535835401",
    "nom": "Bird from weapons",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15645,7 +15645,7 @@
   {
    "id": "osm:node/13588543949",
    "nom": "កន្លែង​ទស្សនា​ទេសភាព​ស្ពាន​កោះ​នរា",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15665,7 +15665,7 @@
   {
    "id": "osm:node/13594439997",
    "nom": "Hidden Waterfalls Sanctuary",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15689,7 +15689,7 @@
   {
    "id": "osm:node/13687878601",
    "nom": "Kirirom cliff",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15709,7 +15709,7 @@
   {
    "id": "osm:node/13711280647",
    "nom": "Ostriches",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15729,7 +15729,7 @@
   {
    "id": "osm:node/13711286802",
    "nom": "Ducks",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15789,7 +15789,7 @@
   {
    "id": "osm:node/13711286825",
    "nom": "Red junglefowls",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15809,7 +15809,7 @@
   {
    "id": "osm:node/13711286826",
    "nom": "White chickens",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15829,7 +15829,7 @@
   {
    "id": "osm:node/13711286951",
    "nom": "Geese",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15849,7 +15849,7 @@
   {
    "id": "osm:node/13711286954",
    "nom": "Rabbits",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15869,7 +15869,7 @@
   {
    "id": "osm:node/13711286955",
    "nom": "Guinea pigs",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15889,7 +15889,7 @@
   {
    "id": "osm:node/13711286971",
    "nom": "Pigeons",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15909,7 +15909,7 @@
   {
    "id": "osm:node/13718113782",
    "nom": "Iguana",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15929,7 +15929,7 @@
   {
    "id": "osm:node/13826883856",
    "nom": "Dina Art Gallery - Paintings & Sculptures - Phnom Penh",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -15993,7 +15993,7 @@
   {
    "id": "osm:way/62219866",
    "nom": "ផ្សារ​រាត្រី",
-   "cat": "patrimoine",
+   "cat": "marche",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16069,7 +16069,7 @@
   {
    "id": "osm:way/170080205",
    "nom": "Choeung Ek Skull Stupa",
-   "cat": "memoire",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16089,7 +16089,7 @@
   {
    "id": "osm:way/191526708",
    "nom": "Art Market Bridge",
-   "cat": "marche",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16109,7 +16109,7 @@
   {
    "id": "osm:way/191526735",
    "nom": "Old Market Bridge",
-   "cat": "marche",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16132,7 +16132,7 @@
    "alias": [
     "Krol Romeas"
    ],
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16212,7 +16212,7 @@
   {
    "id": "osm:way/199655901",
    "nom": "ព្រះថ្កោល",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16232,7 +16232,7 @@
   {
    "id": "osm:way/199999690",
    "nom": "Thmor Roung National Resort",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16312,7 +16312,7 @@
   {
    "id": "osm:way/211940097",
    "nom": "ប្រាសាទបន្ទាយឆ្មារ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16332,7 +16332,7 @@
   {
    "id": "osm:way/211940128",
    "nom": "Prasat Mebon",
-   "cat": "eau",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16352,7 +16352,7 @@
   {
    "id": "osm:way/212172709",
    "nom": "ព្រះខ័ននៅកំពង់ស្វាយ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16372,7 +16372,7 @@
   {
    "id": "osm:way/222188497",
    "nom": "Belfry",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16412,7 +16412,7 @@
   {
    "id": "osm:way/222188499",
    "nom": "Phnom Mondop",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16432,7 +16432,7 @@
   {
    "id": "Q80169537",
    "nom": "Chau Srei Vibol",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16452,7 +16452,7 @@
   {
    "id": "osm:way/240746749",
    "nom": "Teuk Chha Resort",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16472,7 +16472,7 @@
   {
    "id": "osm:way/241202802",
    "nom": "6 Makara Stung Chinith Resort",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16492,7 +16492,7 @@
   {
    "id": "osm:way/252446499",
    "nom": "Tei Teuk Pous (Hot Spring)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16532,7 +16532,7 @@
   {
    "id": "osm:way/378423088",
    "nom": "បា្រសាទធំ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16612,7 +16612,7 @@
   {
    "id": "osm:way/397574961",
    "nom": "Artisans Angkor Silk Farm",
-   "cat": "site_archeo",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16652,7 +16652,7 @@
   {
    "id": "osm:way/454317471",
    "nom": "Silk Island Garden",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16672,7 +16672,7 @@
   {
    "id": "Q638906",
    "nom": "ปราสาทสด๊กก๊อกธม",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16722,7 +16722,7 @@
   {
    "id": "osm:way/477831191",
    "nom": "Sand Island",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16762,7 +16762,7 @@
   {
    "id": "osm:way/489255074",
    "nom": "Angkor Centre for Conservation of Biodiversity",
-   "cat": "site_archeo",
+   "cat": "patrimoine",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16826,7 +16826,7 @@
   {
    "id": "osm:way/503074884",
    "nom": "Khamer Habitat Interpretation Center",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16846,7 +16846,7 @@
   {
    "id": "osm:way/516414591",
    "nom": "Meditation Stone",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16886,7 +16886,7 @@
   {
    "id": "osm:way/516417465",
    "nom": "Sacred Meditation Area",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16906,7 +16906,7 @@
   {
    "id": "osm:way/516417466",
    "nom": "Nepenthes Flowers",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16946,7 +16946,7 @@
   {
    "id": "osm:way/522600738",
    "nom": "River Park",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -16986,7 +16986,7 @@
   {
    "id": "osm:way/538065958",
    "nom": "(ចេតិយ)",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17050,7 +17050,7 @@
   {
    "id": "osm:way/583940348",
    "nom": "ប្រាសាទគុកតាព្រហ្ម",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17070,7 +17070,7 @@
   {
    "id": "osm:way/625509562",
    "nom": "Butterfly Paradise",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17130,7 +17130,7 @@
   {
    "id": "Q109583758",
    "nom": "ស្ពានឫស្សីកោះប៉ែន",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17194,7 +17194,7 @@
   {
    "id": "osm:way/785463225",
    "nom": "Victory Gate",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17294,7 +17294,7 @@
   {
    "id": "osm:way/876466695",
    "nom": "ដំណាក់​ស្លា​ខ្មៅ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17314,7 +17314,7 @@
   {
    "id": "osm:way/904082303",
    "nom": "Longvek",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17334,7 +17334,7 @@
   {
    "id": "osm:way/954561122",
    "nom": "ប្រាសាទវត្តនគរបាជ័យ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17354,7 +17354,7 @@
   {
    "id": "osm:way/958713298",
    "nom": "Sydney Opera",
-   "cat": "patrimoine",
+   "cat": "point_de_vue",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17414,7 +17414,7 @@
   {
    "id": "osm:way/958716734",
    "nom": "Eiffel Tower",
-   "cat": "patrimoine",
+   "cat": "musee",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17434,7 +17434,7 @@
   {
    "id": "osm:way/958722908",
    "nom": "Waterwheel",
-   "cat": "patrimoine",
+   "cat": "eau",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17474,7 +17474,7 @@
   {
    "id": "osm:way/977799087",
    "nom": "100 'Rice' Fields (rock fields)",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17514,7 +17514,7 @@
   {
    "id": "osm:way/987938418",
    "nom": "Indratataka baray",
-   "cat": "eau",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17554,7 +17554,7 @@
   {
    "id": "osm:way/988277100",
    "nom": "Preah Koh",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17574,7 +17574,7 @@
   {
    "id": "osm:way/993552707",
    "nom": "វិមានឈ្នះឈ្នះ",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17594,7 +17594,7 @@
   {
    "id": "osm:way/995200568",
    "nom": "បា្រសាទសំយ៉ុត",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17614,7 +17614,7 @@
   {
    "id": "osm:way/995200572",
    "nom": "Rahal",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17654,7 +17654,7 @@
   {
    "id": "osm:way/1082896150",
    "nom": "Tonlé Ôm",
-   "cat": "eau",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17674,7 +17674,7 @@
   {
    "id": "osm:way/1124088487",
    "nom": "Norea Garden",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17694,7 +17694,7 @@
   {
    "id": "osm:way/1146736995",
    "nom": "Cheung Ek archeological earthwork (Ancient kiln site)",
-   "cat": "patrimoine",
+   "cat": "site_archeo",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17814,7 +17814,7 @@
   {
    "id": "osm:way/1189743735",
    "nom": "Phnom Namlyr",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17894,7 +17894,7 @@
   {
    "id": "osm:way/1270874773",
    "nom": "Dei Chros Kirirom",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17938,7 +17938,7 @@
   {
    "id": "Q3401369",
    "nom": "ปราสาทตาเมือนธม",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -17998,7 +17998,7 @@
   {
    "id": "osm:way/1423468964",
    "nom": "Borey Phnom Penh Sok San (The Sok San Town)",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -18098,7 +18098,7 @@
   {
    "id": "osm:relation/13924912",
    "nom": "លោកតាឃ្លាំងមឿង",
-   "cat": "patrimoine",
+   "cat": "temple",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -18158,7 +18158,7 @@
   {
    "id": "osm:node/3798313763",
    "nom": "Kids Playground",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -18178,7 +18178,7 @@
   {
    "id": "osm:node/132816774",
    "nom": "Adventures Cambodia",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -18198,7 +18198,7 @@
   {
    "id": "osm:node/764590140",
    "nom": "Lemongrass Garden",
-   "cat": "patrimoine",
+   "cat": "nature",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -18218,7 +18218,7 @@
   {
    "id": "osm:node/277770268",
    "nom": "Cambodia Post Office",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -18238,7 +18238,7 @@
   {
    "id": "osm:node/2831079240",
    "nom": "Olympic Stadium",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -18318,7 +18318,7 @@
   {
    "id": "osm:node/3473649162",
    "nom": "NagaWorld Casino",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -18338,7 +18338,7 @@
   {
    "id": "osm:node/1801630534",
    "nom": "Chenda Polyclinic",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -18358,7 +18358,7 @@
   {
    "id": "osm:node/1399082032",
    "nom": "Battambang Circus",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [
@@ -18398,7 +18398,7 @@
   {
    "id": "osm:node/2523368438",
    "nom": "Soksabike Tours",
-   "cat": "patrimoine",
+   "cat": "ville",
    "tier": "C",
    "score": 0,
    "coord": [

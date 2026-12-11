@@ -375,14 +375,21 @@ for (const e of RETENUS) {
   });
 }
 
+// La destination vient de la fiche projet, jamais d'une constante : produire la Thaïlande
+// avec `slug: 'cambodge'` aurait écrit les données thaïlandaises dans data/cambodge.
+const slugProjet = String(run).replace(/^[0-9]{8}T[0-9]{6}-/, '');
+const projetSource = existsSync(join(RACINE, 'projets', slugProjet, 'projet.json'))
+  ? JSON.parse(readFileSync(join(RACINE, 'projets', slugProjet, 'projet.json'), 'utf8'))
+  : null;
+
 const master = {
   version: '1.0',
   destination: {
-    slug: 'cambodge',
-    nom: 'Cambodge',
-    bbox: pool.bbox,
-    langues: ['fr', 'en', 'km'],
-    pays_qid: 'Q424',
+    slug: projetSource?.slug ?? 'cambodge',
+    nom: projetSource?.nom ?? 'Cambodge',
+    bbox: projetSource?.bbox ?? pool.bbox,
+    langues: projetSource?.langues ?? ['fr', 'en', 'km'],
+    pays_qid: projetSource?.pays_qid ?? 'Q424',
   },
   genere_le: new Date().toISOString().slice(0, 10),
   // le vivier d'origine, pour que les contrôles comparent au bon jeu
@@ -390,18 +397,23 @@ const master = {
   pois,
 };
 
-const fichierMaster = join(RACINE, 'src', 'master.json');
+// Un master par projet : produire la Thaïlande ne doit pas écraser le Cambodge.
+// `src/master.json` reste la sortie du projet par défaut, pour ne rien casser.
+const dossierProjet = join(RACINE, 'projets', slugProjet);
+const fichierMaster = existsSync(join(dossierProjet, 'projet.json'))
+  ? join(dossierProjet, 'master.json')
+  : join(RACINE, 'src', 'master.json');
 writeFileSync(fichierMaster, JSON.stringify(master, null, 1));
 
 const { errors } = validateWith('master.schema.json', master);
 if (errors.length) {
-  console.error(`✗ src/master.json — ${errors.length} erreur(s)`);
+  console.error(`✗ ${fichierMaster} — ${errors.length} erreur(s)`);
   for (const e of errors.slice(0, 10)) console.error(`   [${e.rule}] ${e.path} — ${e.message}`);
   process.exit(1);
 }
 
 const parTier = (t) => pois.filter((p) => p.tier === t).length;
-console.log(`✓ src/master.json — ${pois.length} POI`);
+console.log(`✓ ${fichierMaster} — ${pois.length} POI`);
 console.log(`master : ${pois.length} POI (${parTier('A')} A, ${parTier('B')} B, ${parTier('C')} C)`);
 if (ecartes) console.log(`écartés (nom générique, identifiant ou doublon) : ${ecartes}`);
 if (horsFrontieres) console.log(`écartés (hors frontières) : ${horsFrontieres}`);

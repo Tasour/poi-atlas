@@ -115,12 +115,66 @@ function rendreSante(etat) {
   }
 }
 
+/** Ce qui se passe maintenant : étage, avancement, dernier événement. */
+function rendreEtatFlux(etat) {
+  const zone = $('#flux-etat');
+  if (!zone) return;
+  zone.replaceChildren();
+
+  const etageActif = (etat.etages ?? []).find((e) => e.etat === 'en cours') ?? null;
+  const dernier = etat.derniers?.[0] ?? null;
+  const depuis = dernier ? Math.max(0, Math.round((Date.now() - new Date(dernier.le).getTime()) / 1000)) : null;
+
+  const morceau = (texte, fort = false) => {
+    const el = document.createElement(fort ? 'strong' : 'span');
+    el.textContent = texte;
+    zone.append(el, document.createTextNode(' · '));
+  };
+
+  if (etat.run?.etat === 'terminé') morceau('terminé', true);
+  else if (etageActif) morceau(`${etageActif.id} ${etageActif.faits}/${etageActif.total}`, true);
+  else morceau('en attente', true);
+
+  morceau(`${etat.compteurs?.pages ?? 0} pages`);
+  if (etat.compteurs?.poi != null) morceau(`${etat.compteurs.poi} POI`);
+  if (depuis !== null) morceau(depuis < 90 ? `dernier événement il y a ${depuis} s` : `dernier il y a ${Math.round(depuis / 60)} min`);
+
+  // dernier événement en clair : une URL, une erreur, une décision
+  if (dernier?.id) {
+    const el = document.createElement('strong');
+    el.textContent = dernier.id;
+    zone.append(el);
+  }
+}
+
+/** Le bouton de publication, là où on regarde la fin d'une campagne. */
+function rendreBandeauPublier(etat) {
+  const bandeau = $('#bandeau-publier');
+  if (!bandeau) return;
+  const termine = etat.run?.etat === 'terminé';
+  const local = Boolean(window.__POI_ATLAS_LOCAL__);
+  bandeau.hidden = !(termine && local);
+}
+
 function rendreFlux(etat) {
   const ul = $('#flux');
   ul.replaceChildren();
+  rendreEtatFlux(etat);
   for (const d of etat.derniers) {
     const li = document.createElement('li');
-    li.textContent = `${heure(d.le)} ${d.id}${d.poi ? ` · +${d.poi} POI` : ''}`;
+    const heureEl = document.createElement('span');
+    heureEl.className = 'flux-heure';
+    heureEl.textContent = heure(d.le);
+    const idEl = document.createElement('span');
+    idEl.className = 'flux-id';
+    idEl.textContent = d.id;
+    li.append(heureEl, idEl);
+    if (d.poi) {
+      const bonus = document.createElement('span');
+      bonus.className = 'flux-poi';
+      bonus.textContent = `+${d.poi} POI`;
+      li.append(bonus);
+    }
     ul.append(li);
   }
 }
@@ -939,6 +993,7 @@ function rendre(forcer = false) {
     rendreCompteurs(etat);
     rendreSante(etat);
     rendreFlux(etat);
+  rendreBandeauPublier(etat);
     rendreJournal(etat);
     grapheDebit(etat);
     grapheSaturation(etat);
@@ -1089,6 +1144,8 @@ for (const sel of ['#filtre-pool-statut', '#filtre-pool-source', '#filtre-mentio
   $(sel).addEventListener('change', () => rendre(true));
 }
 brancherOnglets();
+
+$('#publier-apercu')?.addEventListener('click', () => $('#publier')?.click());
 
 $('#publier').addEventListener('click', async () => {
   const bouton = $('#publier');

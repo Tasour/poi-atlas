@@ -35,6 +35,7 @@
     <a class="saut" href="#panneau">Aller à la liste des lieux</a>
 
     <div id="carte" class="carte"></div>
+    <div id="infobulle" class="infobulle" hidden></div>
     <div id="calques" class="calques" role="group" aria-label="Calques de la carte"></div>
 
     <header class="bandeau">
@@ -107,6 +108,16 @@
         </button>
       </div>
     </aside>
+
+    <dialog id="dialogue-grappe" class="dialogue dialogue-grappe" aria-labelledby="titre-grappe">
+      <h2 id="titre-grappe">Lieux de cette zone</h2>
+      <p class="note" id="resume-grappe"></p>
+      <ul id="mosaique" class="mosaique"></ul>
+      <div class="actions">
+        <button type="button" class="bouton-principal" id="grappe-zoom">Agrandir la zone</button>
+        <button type="button" class="lien-secondaire" id="grappe-fermer">Fermer</button>
+      </div>
+    </dialog>
 
     <dialog id="dialogue-relance" class="dialogue" aria-labelledby="titre-relance">
       <h2 id="titre-relance">Relancer une campagne</h2>

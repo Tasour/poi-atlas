@@ -1,0 +1,57 @@
+{
+  "bbox": [
+    97.3,
+    5.6,
+    105.7,
+    20.5
+  ],
+  "genere_le": "2026-12-11",
+  "nom": "Thaïlande",
+  "packs": [
+    {
+      "count": 1477,
+      "id": "base-1",
+      "z_max": 11,
+      "z_min": 6
+    },
+    {
+      "count": 1477,
+      "id": "base-2",
+      "z_max": 11,
+      "z_min": 6
+    },
+    {
+      "count": 1477,
+      "id": "base-3",
+      "z_max": 11,
+      "z_min": 6
+    },
+    {
+      "count": 1474,
+      "id": "base-4",
+      "z_max": 11,
+      "z_min": 6
+    },
+    {
+      "count": 291,
+      "id": "zones",
+      "z_max": 14,
+      "z_min": 12
+    }
+  ],
+  "slug": "thailande",
+  "stats": {
+    "sans_coord": 0,
+    "sans_media": 111,
+    "sans_resume": 110,
+    "tiers": {
+      "A": 0,
+      "B": 2,
+      "C": 114
+    },
+    "total": 116,
+    "unesco": 1
+  },
+  "tuiles_total": 6196,
+  "version": "1.0"
+}

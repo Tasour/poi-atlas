@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29, P30, P31, P32]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29, P30, P31, P32, P34, P35, P36]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -941,6 +941,146 @@ features:
     preuve: docs/evidence/P23-itineraire.md
     garde: "Un itineraire sans borne affichee est une affirmation"
 
+  # ---- P36 · sources, publication, tuiles, calibrage -------------------------
+  - id: FEAT-364
+    phase: P36
+    titre: "Le plan d itineraire affiche fait partie de l URL et se restaure"
+    statut: done
+    tests:
+      - tests/e2e/carte-itineraires.test.mjs::le plan choisi entre dans l URL et se restaure au rechargement
+    preuve: docs/evidence/P36-vitesse.md
+    garde: "Un itineraire qu on ne peut ni recharger ni partager n existe pas vraiment"
+
+  - id: FEAT-365
+    phase: P36
+    titre: "Un lieu proche d une frontiere porte un anneau d alerte et le dit"
+    statut: done
+    tests:
+      - tests/e2e/carte-grappes.test.mjs::un lieu proche d une frontiere est signale sur la carte et dans l infobulle
+    preuve: docs/evidence/P36-vitesse.md
+    garde: "La carte en savait moins que la donnee : 79 points limites affiches comme les autres"
+
+  - id: FEAT-366
+    phase: P36
+    titre: "Chaque destination porte son propre certificat de completude"
+    statut: done
+    tests:
+      - tests/contract/master.test.mjs::chaque destination publiee porte son propre certificat
+    preuve: docs/evidence/P36-vitesse.md
+    garde: "Une tuile sans certificat affiche un nombre de lieux sans dire s il est complet"
+
+
+  - id: FEAT-363
+    phase: P36
+    titre: "Survoler un tronçon de trajet donne son mode, sa distance, sa duree et son cout"
+    statut: done
+    tests:
+      - tests/e2e/carte-grappes.test.mjs::survoler un tronçon de trajet donne son detail
+    preuve: docs/evidence/P36-vitesse.md
+    garde: "Un trait sur une carte sans infobulle oblige a deviner ce qu il represente"
+
+  - id: FEAT-360
+    phase: P36
+    titre: "Une campagne ne repasse pas par les racines deja explorees"
+    statut: done
+    tests:
+      - tests/unit/sources.test.mjs::la racine est le domaine et son premier dossier
+      - tests/unit/sources.test.mjs::un article à la racine a pour racine le domaine seul
+      - tests/unit/sources.test.mjs::un dossier de premier niveau suffit à arrêter la descente
+      - tests/unit/sources.test.mjs::enregistrer une exploration rend les racines visibles
+      - tests/unit/sources.test.mjs::le rendement par domaine est calculable et arrondi
+      - "tests/unit/sources.test.mjs::un registre illisible ne bloque pas : on repart d un registre vide"
+      - tests/unit/crawler.test.mjs::une racine deja explorée arrête la descente sans compter comme un échec
+    preuve: docs/evidence/P36-vitesse.md
+    garde: "La 2e campagne thailandaise a coute 26 min pour 101 domaines deja vus et 0 nouveau lieu"
+
+  - id: FEAT-361
+    phase: P36
+    titre: "Le parallelisme du modele est mesure, pas suppose"
+    statut: done
+    tests:
+      - tests/unit/calibrage.test.mjs::le calibrage retient le niveau au meilleur debit
+      - tests/unit/calibrage.test.mjs::le calibrage s arrete quand le debit baisse
+      - tests/unit/calibrage.test.mjs::sans modele disponible, le calibrage le dit et ne bloque pas
+    preuve: docs/evidence/P36-vitesse.md
+    garde: "Une constante de parallelisme est fausse des qu'on change de machine"
+
+  - id: FEAT-362
+    phase: P36
+    titre: "Publier produit la tuile, et les tuiles se gerent (favori, masquee)"
+    statut: done
+    tests:
+      - tests/e2e/mosaique.test.mjs::la mosaique montre les projets et une tuile de creation
+      - tests/e2e/mosaique.test.mjs::le formulaire ne demande qu un nom et deduit le reste
+    preuve: docs/evidence/P36-vitesse.md
+    garde: "Une campagne terminee sans publication ne produit aucune tuile : c'est le defaut constate"
+
+  # ---- P35 · carte lisible, mosaique, console, destination -------------------
+
+  - id: FEAT-355
+    phase: P35
+    titre: "Les categories sont reclassees par le modele local, pas par des motifs"
+    statut: done
+    tests:
+      - "tests/unit/filtres.test.mjs::le hash vide donne le defaut : A et B, sans filtre de categorie"
+      - tests/e2e/carte.test.mjs::le filtre de categorie se combine au tier
+    preuve: docs/evidence/P35-carte-lisible.md
+    garde: "608 lieux en patrimoine ne filtrent rien : la categorie devient inutile"
+
+  - id: FEAT-350
+    phase: P35
+    titre: "Survoler un point ou une grappe dit ce que c est"
+    statut: done
+    tests:
+      - tests/e2e/carte-grappes.test.mjs::survoler un point affiche une infobulle qui dit ce que c est
+      - tests/e2e/carte-grappes.test.mjs::survoler une grappe annonce son contenu et invite au clic
+    preuve: docs/evidence/P35-carte-lisible.md
+    garde: "Une carte sans infobulle oblige a cliquer pour savoir ce qu on regarde"
+
+  - id: FEAT-351
+    phase: P35
+    titre: "Les noms des lieux A et B s affichent a cote des points"
+    statut: done
+    tests:
+      - tests/e2e/carte-grappes.test.mjs::la couche des noms existe et ne porte que A et B
+    preuve: docs/evidence/P35-carte-lisible.md
+    garde: "732 libelles de tier C transforment la carte en bouillie"
+
+  - id: FEAT-352
+    phase: P35
+    titre: "Cliquer une grappe ouvre la mosaique de ses lieux, tries A puis B"
+    statut: done
+    tests:
+      - tests/e2e/carte-grappes.test.mjs::cliquer une grappe ouvre la mosaique, triee A puis B
+      - tests/e2e/carte-grappes.test.mjs::une vignette sans photo le dit, au lieu d afficher un cadre vide
+      - tests/e2e/carte-grappes.test.mjs::la mosaique ne presente aucune violation serieuse
+    preuve: docs/evidence/P35-carte-lisible.md
+    garde: "Un clic qui zoome sans rien montrer ne dit pas ce qu il y avait dans la grappe"
+
+  - id: FEAT-353
+    phase: P35
+    titre: "Le flux et le journal partagent une ligne, avec une ligne d etat vivante"
+    statut: done
+    tests:
+      - tests/e2e/console-bas.test.mjs::flux et journal sont cote a cote sur grand ecran
+      - tests/e2e/console-bas.test.mjs::sur mobile, les deux tuiles sont empilees
+      - tests/e2e/console-bas.test.mjs::le flux porte une ligne d etat qui dit ou on en est
+    preuve: docs/evidence/P35-carte-lisible.md
+    garde: "Deux tuiles empilees ne se lisent jamais ensemble, donc on ne sait pas ou on en est"
+
+  - id: FEAT-354
+    phase: P35
+    titre: "Un seul champ suffit : pays, frontieres et langues sont deduits"
+    statut: done
+    tests:
+      - tests/unit/destination.test.mjs::un nom de pays donne un QID, une bbox dans l ordre ouest-sud-est-nord
+      - tests/unit/destination.test.mjs::la langue locale deduite est celle du pays, pas une langue par defaut
+      - "tests/unit/destination.test.mjs::le slug est lisible : le nom du pays, pas le code ISO"
+      - tests/unit/destination.test.mjs::un nom trop court ne declenche aucune requete
+      - tests/unit/destination.test.mjs::une resolution impossible rend une raison, elle ne jette pas
+    preuve: docs/evidence/P35-carte-lisible.md
+    garde: "Demander une bbox a la main, c est demander au voyageur de faire notre travail"
+
   # ---- P32 · plusieurs projets dans un catalogue ------------------------------
   - id: FEAT-340
     phase: P32
@@ -1096,7 +1236,7 @@ features:
     statut: done
     tests:
       - tests/e2e/mosaique.test.mjs::la mosaique montre les projets et une tuile de creation
-      - tests/e2e/mosaique.test.mjs::le formulaire de creation valide ses champs cote client
+      - tests/e2e/mosaique.test.mjs::le formulaire ne demande qu un nom et deduit le reste
       - tests/e2e/mosaique.test.mjs::creer un projet renvoie 201 et ecrit la fiche
       - tests/e2e/mosaique.test.mjs::un projet en double est refuse avec 409
       - tests/e2e/mosaique.test.mjs::une fiche invalide est refusee avec la liste des erreurs

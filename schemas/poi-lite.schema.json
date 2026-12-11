@@ -4,23 +4,65 @@
   "title": "poi-lite — ce qu'il faut pour peindre la carte",
   "type": "object",
   "additionalProperties": false,
-  "required": ["version", "slug", "pois"],
+  "required": [
+    "version",
+    "slug",
+    "pois"
+  ],
   "properties": {
-    "version": { "type": "string" },
-    "slug": { "type": "string" },
+    "version": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
     "pois": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "nom", "coord", "tier", "cat"],
+        "required": [
+          "id",
+          "nom",
+          "coord",
+          "tier",
+          "cat"
+        ],
         "properties": {
-          "id": { "type": "string" },
-          "nom": { "type": "string" },
-          "coord": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "number" } },
-          "tier": { "enum": ["A", "B", "C"] },
-          "cat": { "type": "string" },
-          "thumb": { "type": "string", "pattern": "^img/" }
+          "id": {
+            "type": "string"
+          },
+          "nom": {
+            "type": "string"
+          },
+          "coord": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "number"
+            }
+          },
+          "tier": {
+            "enum": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          "cat": {
+            "type": "string"
+          },
+          "thumb": {
+            "type": "string",
+            "pattern": "^img/"
+          },
+          "limite": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50,
+            "description": "distance en km à une frontière, si proche"
+          }
         }
       }
     }

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validateMaster } from '../../scripts/validate.mjs';
@@ -108,4 +108,21 @@ test('poi non objet rejete', () => {
 
 test('aucune regle ne se declenche sur la fixture', () => {
   assert.deepEqual(regles(FIXTURE), []);
+});
+
+test('chaque destination publiee porte son propre certificat', () => {
+  // une tuile sans certificat affiche un nombre de lieux sans dire s'il est complet
+  const destinations = JSON.parse(
+    readFileSync(join(RACINE, 'data/destinations.json'), 'utf8'),
+  ).destinations;
+  for (const d of destinations) {
+    const f = join(RACINE, 'data', d.slug, 'certificat.json');
+    assert.ok(existsSync(f), `certificat absent pour ${d.slug}`);
+    const c = JSON.parse(readFileSync(f, 'utf8'));
+    // le contrat réel du certificat : un verdict et les lignes qui le justifient
+    assert.equal(typeof c.complet, 'boolean', `complet absent pour ${d.slug}`);
+    assert.ok(Array.isArray(c.lignes) && c.lignes.length > 0, `lignes absentes pour ${d.slug}`);
+    assert.ok(c.lignes.every((l) => typeof l.bloquant === 'boolean'));
+    assert.equal(typeof c.slug, 'string');
+  }
 });

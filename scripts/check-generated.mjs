@@ -25,8 +25,26 @@ function fichiers(dir) {
   return out;
 }
 
+/**
+ * Tous les masters du dépôt : le projet par défaut (`src/master.json`) et un par projet.
+ * Construire un seul master ne produit qu'une destination, alors que le catalogue committé
+ * en contient plusieurs — comparer sur un seul master donnerait un faux échec.
+ */
+function masters(racine) {
+  const liste = ['src/master.json'];
+  const dossier = join(racine, 'projets');
+  if (existsSync(dossier)) {
+    for (const slug of readdirSync(dossier).sort()) {
+      const f = join('projets', slug, 'master.json');
+      if (existsSync(join(racine, f))) liste.push(f);
+    }
+  }
+  return liste;
+}
+
 export async function checkGenerated(racine = RACINE, masterPath = 'src/master.json') {
   const master = JSON.parse(readFileSync(join(racine, masterPath), 'utf8'));
+  const tous = masters(racine);
   const tmp = mkdtempSync(join(tmpdir(), 'poi-atlas-gen-'));
   const erreurs = [];
 
@@ -38,17 +56,30 @@ export async function checkGenerated(racine = RACINE, masterPath = 'src/master.j
       for (const f of readdirSync(imgSrc)) copyFileSync(join(imgSrc, f), join(tmp, 'data', master.destination.slug, 'img', f));
     }
 
-    await construire({
-      master,
-      racine,
-      sortie: join(tmp, 'data'),
-      // les images sont copiées juste avant : le build les réutilise sans réseau
-      media: true,
-      reutiliserMedia: true,
-      manifesteSw: null,
-      kmlDir: join(tmp, 'kml'),
-      log: () => {},
-    });
+    // on construit chaque master dans le même dossier temporaire : le catalogue se fusionne
+    // exactement comme en production
+    for (const chemin of tous) {
+      const m = JSON.parse(readFileSync(join(racine, chemin), 'utf8'));
+      const imgDossier = join(tmp, 'data', m.destination.slug, 'img');
+      mkdirSync(imgDossier, { recursive: true });
+      const src = join(racine, 'data', m.destination.slug, 'img');
+      if (existsSync(src)) {
+        for (const f of readdirSync(src)) {
+          copyFileSync(join(src, f), join(imgDossier, f));
+        }
+      }
+      await construire({
+        master: m,
+        racine,
+        sortie: join(tmp, 'data'),
+        // les images sont copiées juste avant : le build les réutilise sans réseau
+        media: true,
+        reutiliserMedia: true,
+        manifesteSw: null,
+        kmlDir: join(tmp, 'kml'),
+        log: () => {},
+      });
+    }
 
     const paires = [
       ['data/destinations.json', 'data/destinations.json'],

@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-10",
+ "genere_le": "2026-12-11",
  "slug": "cambodge",
- "complet": true,
+ "complet": false,
  "lignes": [
   {
    "id": "unesco",
@@ -15,23 +15,27 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "83/83",
-   "ok": true,
-   "detail": []
+   "valeur": "80/81",
+   "ok": false,
+   "detail": [
+    "absente : parc national de Ream"
+   ]
   },
   {
    "id": "saturation",
    "bloquant": true,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "+0.0 % sur 500 pages",
-   "ok": true,
-   "detail": []
+   "valeur": "non mesurée",
+   "ok": false,
+   "detail": [
+    "le run ne porte pas de mesure de saturation (fenêtre plus longue que la collecte)"
+   ]
   },
   {
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "94/94 (100 %)",
+   "valeur": "98/98 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -39,18 +43,18 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "67/94 (71 %)",
-   "ok": true,
+   "valeur": "66/98 (67 %)",
+   "ok": false,
    "detail": [
+    "sans image sur Commons : Angkor Wat",
     "sans image sur Commons : Palais Royal",
-    "sans image sur Commons : Choeung Ek Skull Stupa",
-    "sans image sur Commons : Snorkeling",
-    "sans image sur Commons : Museum",
+    "sans image sur Commons : killing fields",
+    "sans image sur Commons : Pub Street",
+    "sans image sur Commons : Musée National",
     "sans image sur Commons : Bamboo Train",
     "sans image sur Commons : Wat Phnom",
     "sans image sur Commons : Fish",
-    "sans image sur Commons : Ganesha Statue",
-    "sans image sur Commons : Phnom Chhnork",
+    "sans image sur Commons : Statues",
     "sans image sur Commons : Pagoda"
    ]
   },
@@ -58,16 +62,18 @@
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "20/20 (100 %)",
+   "valeur": "42/43 (98 %)",
    "ok": true,
-   "detail": []
+   "detail": [
+    "manquant : Galaxy Web"
+   ]
   }
  ],
  "angles_morts": [
   {
    "id": "listings-hors-vivier",
    "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
-   "valeur": 121
+   "valeur": 98
   },
   {
    "id": "sans-coordonnee",
@@ -78,24 +84,24 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 973
+   "valeur": 632
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 5,
+   "valeur": 116,
    "exemple": [
-    "វិមានឯករាជ្យ",
-    "หิน",
-    "หิน",
-    "Xe",
-    "អង្ក្រង (ភូមិ)"
+    "parc national de Ream",
+    "parc zoologique de Kaoh Kong",
+    "Independence beach",
+    "Hawaii beach",
+    "ปราสาทเมืองต่ำ"
    ]
   },
   {
    "id": "langues",
-   "libelle": "Corpus : français, anglais et khmer (89 articles Wikipédia en khmer)",
-   "valeur": 89
+   "libelle": "Corpus : français et anglais seulement — aucun article khmer collecté",
+   "valeur": null
   }
  ]
 }

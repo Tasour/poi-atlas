@@ -30,6 +30,29 @@ const ETIQUETTES = {
 /** Le pilotage (création de projet) n'existe que sur l'application locale. */
 const modeLocal = Boolean(window.__POI_ATLAS_LOCAL__);
 
+/**
+ * Préférences de la mosaïque : favoris et tuiles masquées. Elles vivent dans le navigateur
+ * (`localStorage`), pas dans le projet : c'est un point de vue de lecture, pas une donnée.
+ */
+const CLE_PREFS = 'poi-atlas:tuiles';
+const lirePrefs = () => {
+  try {
+    const d = JSON.parse(localStorage.getItem(CLE_PREFS) ?? '{}');
+    return { favoris: d.favoris ?? [], masquees: d.masquees ?? [] };
+  } catch {
+    return { favoris: [], masquees: [] };
+  }
+};
+const ecrirePrefs = (prefs) => {
+  try {
+    localStorage.setItem(CLE_PREFS, JSON.stringify(prefs));
+  } catch {
+    /* mode privé : les préférences ne survivront pas, la mosaïque reste utilisable */
+  }
+};
+let prefs = lirePrefs();
+let montrerMasquees = false;
+
 /** Affiche un état. `reprise` ajoute un bouton d'action à côté du message. */
 function dire(texte, { type = '', reprise = null } = {}) {
   etat.replaceChildren();
@@ -79,6 +102,14 @@ function afficherHorsLigne() {
 
 function rendre(liste) {
   videLaGrille();
+  const visibles = liste
+    .filter((d) => montrerMasquees || !prefs.masquees.includes(d.slug))
+    .sort((a, b) => {
+      const fa = prefs.favoris.includes(a.slug) ? 0 : 1;
+      const fb = prefs.favoris.includes(b.slug) ? 0 : 1;
+      return fa - fb;
+    });
+  liste = visibles;
   grille.dataset.nb = String(Math.min(liste.length, 3));
   for (const d of liste) {
     const frag = modele.content.cloneNode(true);
@@ -126,7 +157,64 @@ function rendre(liste) {
       frag.querySelector('.tuile-actions')?.append(badge);
     }
 
+    // actions par tuile : favori et masquer
+    const actions = frag.querySelector('.tuile-actions');
+    if (actions) {
+      const favori = document.createElement('button');
+      favori.type = 'button';
+      favori.className = 'tuile-action';
+      const estFavori = prefs.favoris.includes(d.slug);
+      favori.setAttribute('aria-pressed', String(estFavori));
+      favori.setAttribute('aria-label', `Épingler ${d.nom} en favori`);
+      favori.textContent = estFavori ? '★' : '☆';
+      favori.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        prefs.favoris = estFavori
+          ? prefs.favoris.filter((x) => x !== d.slug)
+          : [...prefs.favoris, d.slug];
+        ecrirePrefs(prefs);
+        rendre(destinations);
+      });
+
+      const masquer = document.createElement('button');
+      masquer.type = 'button';
+      masquer.className = 'tuile-action';
+      masquer.setAttribute('aria-label', estFavori ? 'Masquer cette tuile' : `Masquer ${d.nom}`);
+      masquer.textContent = montrerMasquees && prefs.masquees.includes(d.slug) ? '↺' : '⤫';
+      masquer.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        prefs.masquees = prefs.masquees.includes(d.slug)
+          ? prefs.masquees.filter((x) => x !== d.slug)
+          : [...prefs.masquees, d.slug];
+        ecrirePrefs(prefs);
+        rendre(destinations);
+      });
+
+      actions.append(favori, masquer);
+    }
+
     grille.append(frag);
+  }
+
+  // une tuile masquée n'est pas supprimée : on peut la retrouver
+  if (prefs.masquees.length) {
+    const pied = document.createElement('li');
+    pied.className = 'cellule cellule-prefs';
+    const bouton = document.createElement('button');
+    bouton.type = 'button';
+    bouton.className = 'lien-prefs';
+    bouton.setAttribute('aria-pressed', String(montrerMasquees));
+    bouton.textContent = montrerMasquees
+      ? `Masquer les ${prefs.masquees.length} tuile(s) masquée(s)`
+      : `${prefs.masquees.length} tuile(s) masquée(s) — afficher`;
+    bouton.addEventListener('click', () => {
+      montrerMasquees = !montrerMasquees;
+      rendre(destinations);
+    });
+    pied.append(bouton);
+    grille.append(pied);
   }
 
   if (modeLocal) {

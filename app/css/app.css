@@ -596,3 +596,53 @@ a {
   font-size: 0.72rem;
   color: var(--encre-doux);
 }
+
+/* actions d'une tuile : favori, masquer */
+.tuile-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--e1);
+  margin-top: var(--e2);
+}
+
+.tuile-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--encre-doux);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.tuile-action:hover,
+.tuile-action:focus-visible {
+  border-color: var(--encre);
+  color: var(--encre);
+}
+
+.tuile-action[aria-pressed='true'] {
+  color: var(--alerte-texte);
+  border-color: var(--alerte-texte);
+}
+
+.cellule-prefs {
+  display: flex;
+  align-items: center;
+}
+
+.lien-prefs {
+  min-height: var(--tap-min);
+  padding: 0 var(--e3);
+  border: 1px dashed var(--bord);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--encre-doux);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}

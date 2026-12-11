@@ -4,6 +4,7 @@ import {
   canonicaliser,
   domaineDe,
   empreinte,
+  explorer,
   liensDeHtml,
   texteDeHtml,
 } from '../../tools/crawler.mjs';
@@ -85,4 +86,33 @@ test('une empreinte identifie le meme contenu, pas deux contenus differents', ()
 test('un texte trop court n a pas d empreinte', () => {
   assert.equal(empreinte('court'), null);
   assert.equal(empreinte(''), null);
+});
+
+test('une racine deja explorée arrête la descente sans compter comme un échec', async () => {
+  const client = {
+    obtenir: async (url) => {
+      if (url.endsWith('/racine-vue/a')) {
+        throw new Error('ne doit pas être demandé');
+      }
+      return {
+        ok: true,
+        statut: 200,
+        urlFinale: url,
+        corps: '<html><body><p>Angkor Vat</p></main></body></html>',
+        ms: 1,
+      };
+    },
+  };
+  const journal = { ecrire() {}, erreur() {}, item() {} };
+  const r = await explorer({
+    graines: ['https://exemple.com/racine-vue/a'],
+    client,
+    journal,
+    bornes: { pages: 5 },
+    racinesVues: new Set(['exemple.com/racine-vue']),
+  });
+
+  assert.equal(r.pages, 0, 'aucune page ne doit être lue sous une racine déjà vue');
+  assert.equal(r.ecartees.deja_explore, 1);
+  assert.equal(r.ecartees.echec, 0, 'ce n’est pas un échec : c’est du travail déjà fait');
 });

@@ -1,0 +1,55 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { racineDe, registreVide, enregistrerExploration, racinesVues, rendement } from '../../tools/sources.mjs';
+
+test('la racine est le domaine et son premier dossier', () => {
+  assert.equal(
+    racineDe('https://www.tourdumondiste.com/thailande/nord/chiang-mai'),
+    'tourdumondiste.com/thailande',
+  );
+});
+
+test('un article à la racine a pour racine le domaine seul', () => {
+  // sinon chaque article d'un blog serait une « nouvelle » racine
+  assert.equal(racineDe('https://exemple.com/angkor-wat'), 'exemple.com');
+  assert.equal(racineDe('https://exemple.com/un-article.html'), 'exemple.com');
+});
+
+test('un dossier de premier niveau suffit à arrêter la descente', () => {
+  const a = racineDe('https://exemple.com/thailande/a');
+  const b = racineDe('https://exemple.com/thailande/b');
+  assert.equal(a, b, 'deux pages du même dossier partagent la même racine');
+});
+
+test('une URL invalide ne produit pas de racine', () => {
+  assert.equal(racineDe('pas une url'), null);
+  assert.equal(racineDe(''), null);
+});
+
+test('enregistrer une exploration rend les racines visibles', () => {
+  const r = registreVide();
+  enregistrerExploration(r, [
+    { url: 'https://a.com/thailande/x' },
+    { url: 'https://a.com/thailande/y' },
+    { url: 'https://b.com/cambodge/z' },
+  ]);
+  const vues = racinesVues(r);
+  assert.equal(vues.size, 2);
+  assert.ok(vues.has('a.com/thailande'));
+  assert.equal(r.racines['a.com/thailande'].pages, 2);
+});
+
+test('le rendement par domaine est calculable et arrondi', () => {
+  const r = registreVide();
+  enregistrerExploration(r, [
+    { url: 'https://a.com/x/1', lieux: 1 },
+    { url: 'https://a.com/x/2', lieux: 0 },
+  ]);
+  assert.equal(rendement(r.domaines['a.com']), 0.5);
+});
+
+test('un registre illisible ne bloque pas : on repart d un registre vide', () => {
+  const r = registreVide();
+  assert.deepEqual(Object.keys(r.racines), []);
+  assert.equal(rendement(undefined), 0);
+});

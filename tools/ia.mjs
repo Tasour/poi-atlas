@@ -12,18 +12,24 @@
  * Le pipeline tourne sans ce module : l'IA est un étage optionnel.
  */
 
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname } from 'node:path';
+
 export const MODELE = process.env.POI_ATLAS_MODELE ?? 'qwen3:4b';
 export const OLLAMA = process.env.OLLAMA_URL ?? 'http://127.0.0.1:11434';
 
 const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** Le modèle répond-il ? (sonde courte, sans coût d'inférence) */
-export async function disponible(url = OLLAMA) {
+export async function disponible(url = OLLAMA, modele = MODELE) {
   try {
     const r = await fetch(`${url}/api/tags`, { signal: AbortSignal.timeout(1500) });
     if (!r.ok) return false;
     const doc = await r.json();
-    return (doc.models ?? []).some((m) => m.name === MODELE);
+    // Ollama nomme les modèles « qwen3:4b » ; la comparaison tolère l'absence de tag
+    return (doc.models ?? []).some(
+      (m) => m.name === modele || m.model === modele || m.name?.startsWith(`${modele.split(':')[0]}:`),
+    );
   } catch {
     return false;
   }
@@ -161,4 +167,66 @@ export async function filtrerPages(pages, { options = {}, limite = 200, surPage 
     await attendre(0);
   }
   return { gardees, rejetees, indisponible };
+}
+
+/**
+ * Calibrage automatique du parallélisme, mesuré sur le prefill réel.
+ *
+ * Le modèle local est le goulot d'une campagne : 95 % du temps mesuré sur la campagne
+ * thaïlandaise (1 500 s pour 200 pages). Le bon réglage dépend de la machine, pas d'une
+ * constante : on mesure donc le débit à 1, 2, 4 et 6 requêtes simultanées, et on garde le
+ * meilleur. Le résultat est mis en cache une heure — un calibrage coûte ~10 s.
+ *
+ * @param {{niveaux?: number[], cache?: string, url?: string, modele?: string}} [options]
+ * @returns {Promise<{parallele: number, debits: object, mesure: boolean}>}
+ */
+export async function calibrer({
+  niveaux = [1, 2, 4, 6],
+  cache = null,
+  url = OLLAMA,
+  modele = MODELE,
+} = {}) {
+  const maintenant = Date.now();
+  if (cache) {
+    try {
+      const d = JSON.parse(readFileSync(cache, 'utf8'));
+      if (d.modele === modele && maintenant - d.le < 3600_000) {
+        return { parallele: d.parallele, debits: d.debits, mesure: false };
+      }
+    } catch {
+      /* pas de cache lisible : on mesure */
+    }
+  }
+
+  if (!(await disponible(url, modele))) {
+    return { parallele: 1, debits: {}, mesure: false, indisponible: true };
+  }
+
+  const prompt = 'Réponds par {"ok":true}.';
+  const debits = {};
+  for (const n of niveaux) {
+    const debut = Date.now();
+    await Promise.all(
+      Array.from({ length: n }, () =>
+        interroger(prompt, { url, modele, timeoutMs: 60000 }).catch(() => null),
+      ),
+    );
+    const secondes = Math.max(0.001, (Date.now() - debut) / 1000);
+    debits[n] = Number((n / secondes).toFixed(2));
+    if (debits[n] < (debits[n / 2] ?? 0)) break; // le débit baisse : inutile d'aller plus loin
+  }
+
+  const parallele = Number(
+    Object.entries(debits).sort((a, b) => b[1] - a[1])[0]?.[0] ?? 2,
+  );
+  const resultat = { parallele, debits, mesure: true, modele, le: maintenant };
+  if (cache) {
+    try {
+      mkdirSync(dirname(cache), { recursive: true });
+      writeFileSync(cache, JSON.stringify(resultat, null, 1));
+    } catch {
+      /* le calibrage reste valable pour cette campagne */
+    }
+  }
+  return resultat;
 }

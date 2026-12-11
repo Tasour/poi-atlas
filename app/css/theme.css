@@ -478,10 +478,12 @@ body.page-plein-ecran.avec-nav-barre .entete-carte {
   background: var(--encre);
 }
 
-/* le sélecteur de thème reste dans la barre sur grand écran ; sur mobile, il vit dans
-   la page Paramètres (trois contrôles y prendraient la place des destinations) */
+/* le sélecteur de thème reste dans la barre à toutes les largeurs : sur mobile, il passe
+   en icônes compactes plutôt que de disparaître */
 @media (max-width: 1023px) {
   .nav-app-selecteur {
-    display: none;
+    display: flex;
+    transform: scale(0.86);
+    transform-origin: right center;
   }
 }

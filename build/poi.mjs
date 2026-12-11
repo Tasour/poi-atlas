@@ -31,6 +31,8 @@ export function versLite(poi) {
     cat: poi.cat,
   };
   if (poi.media_src) out.thumb = `img/${nomFichier(poi.id)}-320.avif`;
+  // un lieu à moins de 2 km d'une frontière est publié mais signalé : la carte doit le savoir
+  if (poi.geo?.statut === 'limite') out.limite = Math.round(poi.geo.distance_km ?? 0);
   return out;
 }
 

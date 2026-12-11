@@ -63,7 +63,20 @@ test('le tracé est rendu en même temps que les lieux', async () => {
 test('éteindre un calque ne touche pas l autre', async () => {
   const { contexte, page } = await ouvrir();
   try {
+    // attendre que les couches existent : un clic trop tôt n'applique pas la visibilité
+    await page.waitForFunction(
+      () => Boolean(window.__carte.carte.getLayer('iti-trace')),
+      null,
+      { timeout: 20000 },
+    );
     await page.click('.calque[data-calque="itineraire"]');
+    // `setLayoutProperty` change la propriété avant que le rendu ne l'applique : mesurer
+    // juste après donnait 53 segments encore dessinés. On attend l'effet, pas la propriété.
+    await page.waitForFunction(
+      () => window.__carte.carte.queryRenderedFeatures({ layers: ['iti-trace'] }).length === 0,
+      null,
+      { timeout: 15000 },
+    );
     const r = await page.evaluate(() => {
       const c = window.__carte.carte;
       return {
@@ -119,6 +132,34 @@ test('aucune violation serieuse avec les deux calques', async () => {
     await page.click('#onglet-itineraire');
     const violations = await auditA11y(page);
     assert.deepEqual(violations, [], JSON.stringify(violations, null, 2));
+  } finally {
+    await contexte.close();
+  }
+});
+
+test('le plan choisi entre dans l URL et se restaure au rechargement', async () => {
+  const { contexte, page } = await ouvrir();
+  try {
+    await page.click('#onglet-itineraire');
+    await page.waitForSelector('.iti-plan');
+    await page.click('.iti-plan:nth-child(2)');
+    await page.waitForFunction(() => location.hash.includes('plan='), null, { timeout: 10000 });
+
+    const choisi = await page.evaluate(
+      () => document.querySelector('.iti-plan[aria-selected="true"]')?.dataset.plan,
+    );
+    assert.ok(choisi, 'aucun plan sélectionné');
+    assert.match(await page.evaluate(() => location.hash), new RegExp(`plan=${choisi}`));
+
+    // rechargement avec le hash : même plan
+    await page.goto(`${page.url()}`, { waitUntil: 'domcontentloaded' });
+    await page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 30000 });
+    await page.click('#onglet-itineraire');
+    await page.waitForTimeout(1200);
+    assert.equal(
+      await page.evaluate(() => document.querySelector('.iti-plan[aria-selected="true"]')?.dataset.plan),
+      choisi,
+    );
   } finally {
     await contexte.close();
   }

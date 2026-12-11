@@ -1,0 +1,2661 @@
+{
+ "version": "1.0",
+ "destination": {
+  "slug": "thailande",
+  "nom": "Thaïlande",
+  "bbox": [
+   97.3,
+   5.6,
+   105.7,
+   20.5
+  ],
+  "langues": [
+   "fr",
+   "en",
+   "th"
+  ],
+  "pays_qid": "Q869"
+ },
+ "genere_le": "2026-12-11",
+ "source_run": "20261211T055027-thailande",
+ "pois": [
+  {
+   "id": "Q45949",
+   "nom": "Preah Vihear",
+   "alias": [
+    "temple de Preah Vihear",
+    "Temple de Phra Viharn",
+    "ប្រាសាទព្រះវិហារ",
+    "Prasat Preah Vihear"
+   ],
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 5.69,
+   "coord": [
+    104.6803,
+    14.3906
+   ],
+   "media_src": {
+    "commons_fichier": "03 Prasat Preah Vihear-nX-06478.jpg",
+    "auteur": "PsamatheM",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:03_Prasat_Preah_Vihear-nX-06478.jpg"
+   },
+   "resume": "Le temple de Preah Vihear, est un temple du Cambodge érigé durant l'Empire khmer au sommet d'une colline des monts Dângrêk, à plus de 500 mètres d'altitude. Dédié au dieu hindou Shiva, et aujourd'hui temple bouddhiste, il se compose d'une série de sanctuaires reliés par un système de chaussées et d'escaliers s’étendant sur un axe nord-sud de 800 mètres. Le temple actuel date de la première moitié du XIe siècle, bien que le site ait été occupé par un ermitage dès le IXe siècle.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Temple_de_Preah_Vihear",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "fréquenté",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.1
+   },
+   "unesco": true,
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 53,
+    "pageviews_30j": 5907
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/1009008225",
+   "nom": "Museum",
+   "cat": "musee",
+   "tier": "B",
+   "score": 4.94,
+   "coord": [
+    102.9448,
+    14.5321
+   ],
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 20,
+    "domaines": 13,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/5498630975",
+   "nom": "Sunset viewpoint",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.2,
+   "coord": [
+    102.5449,
+    11.6292
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.9
+   },
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/763728667",
+   "nom": "Secret Beach",
+   "cat": "plage",
+   "tier": "C",
+   "score": 1.2,
+   "coord": [
+    102.529,
+    11.6865
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.8
+   },
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3401370",
+   "nom": "Prasat Ta Muen Toch",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    103.2615,
+    14.3541
+   ],
+   "media_src": {
+    "commons_fichier": "Prasat Ta Muen Toch-1-HDR.jpg",
+    "auteur": "Ddalbiez",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Prasat_Ta_Muen_Toch-1-HDR.jpg"
+   },
+   "resume": "Le Prasat Ta Muen Toch est une chapelle d'hôpital construite par Jayavarman VII dans l'actuelle Thaïlande, dans la province de Surin, près de la frontière avec le Cambodge,",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Prasat_Ta_Muen_Toch",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.2
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/257342079",
+   "nom": "ปราสาทเมืองต่ำ",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.9825,
+    14.4963
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/974334429",
+   "nom": "View Tower",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3168,
+    11.9674
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.3
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/1137074730",
+   "nom": "ปราสาทภูมิโปน",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.8766,
+    14.5481
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q34846575",
+   "nom": "น้ำตกคลองเจ้า",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.5562,
+    11.6466
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.6
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/1204032323",
+   "nom": "Wang Yai Waterfall",
+   "cat": "nature",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.4941,
+    14.4436
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/1717690726",
+   "nom": "Pol Pot Cremation Site",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.0578,
+    14.3427
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.3
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/2101006213",
+   "nom": "Mushroom",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3729,
+    12.3828
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q34846714",
+   "nom": "น้ำตกคลองยายกี๋",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.5432,
+    11.6795
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.1
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/2457530727",
+   "nom": "Dharmasala Nong Kong",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.9058,
+    14.6423
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/2457531307",
+   "nom": "ปราสาทบ้านบ",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.9793,
+    14.5338
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/2457531477",
+   "nom": "Dharmasala Ta Mod",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.1268,
+    14.4545
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/2629971396",
+   "nom": "ปราสาทเมืองไผ่",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.4337,
+    13.6824
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/2630714092",
+   "nom": "น้ำตกห้วยหลวง",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    105.2741,
+    14.4422
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/2742029824",
+   "nom": "Huang Num Keaw Waterfall",
+   "cat": "nature",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.5812,
+    11.6549
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/3393821095",
+   "nom": "น้ำตกสะพานหิน",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.7115,
+    12.1023
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.7
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/3393821135",
+   "nom": "Tha Sen Waterfall",
+   "cat": "nature",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.7022,
+    12.1183
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/3412331605",
+   "nom": "น้ำตกคลองแก้ว",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.5771,
+    12.6187
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.7
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q34676858",
+   "nom": "นำตกธารมะยม",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3673,
+    12.0763
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.7
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4111169089",
+   "nom": "1000 years old Sacred tree",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3426,
+    14.2601
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4145913695",
+   "nom": "Forest road",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.562,
+    11.6651
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.5
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4428565096",
+   "nom": "Rasta View Point",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3176,
+    11.9752
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.4
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4594811991",
+   "nom": "ปราสาทปลายบัด 2",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.9453,
+    14.4854
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4594811998",
+   "nom": "ปราสาทปลายบัด 1",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.9573,
+    14.4836
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4594812056",
+   "nom": "กุฏิฤาษีบ้านโคกเมือง",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.9765,
+    14.5011
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4633790191",
+   "nom": "Khao Rearub",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.5584,
+    11.6297
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4867680921",
+   "nom": "Makayuk",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.5716,
+    11.6598
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4882967406",
+   "nom": "Pol Pot Sentencing Site",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.0606,
+    14.3433
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.3
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949333",
+   "nom": "Ta Mok Pass 808 Guardhouse",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.9735,
+    14.3505
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.9
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949334",
+   "nom": "Ta Mok Choam Pass Common House",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.058,
+    14.3417
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.4
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949335",
+   "nom": "Ta Mok Middle House",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.0859,
+    14.3463
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.5
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949336",
+   "nom": "Nuon Cheas House",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.0835,
+    14.3458
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.5
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949337",
+   "nom": "Son Sen House",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.0835,
+    14.3445
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.6
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949356",
+   "nom": "Political School",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.0913,
+    14.3502
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.2
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949357",
+   "nom": "Son Sen relatives killing site",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.0978,
+    14.3512
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.2
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949358",
+   "nom": "Old Guardhouse",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1007,
+    14.3516
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.2
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949360",
+   "nom": "Kbal Tonsaong Guardhouse",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1194,
+    14.3709
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.5
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949361",
+   "nom": "Second Guardhouse",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1194,
+    14.3681
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.8
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949368",
+   "nom": "Ta Mok pigbarn",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1191,
+    14.3669
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.9
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949369",
+   "nom": "In Sopheap House",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1198,
+    14.3592
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.8
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949370",
+   "nom": "Kao Bunheng House",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1197,
+    14.3594
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.7
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949371",
+   "nom": "Mak Ben House",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1198,
+    14.3589
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.8
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949372",
+   "nom": "Thiounn Thioeun House",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1194,
+    14.3585
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.8
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887949373",
+   "nom": "Kieu Samphan House",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.12,
+    14.3558
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.1
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887993087",
+   "nom": "Kieu Samphan second Office",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1198,
+    14.3553
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.2
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887993089",
+   "nom": "Pol Pots Mountain Hideout",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1212,
+    14.3538
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.4
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887993090",
+   "nom": "Khieu Samphan Office",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1212,
+    14.3544
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.3
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887993091",
+   "nom": "Kbal Tonsaong Communications Center",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1217,
+    14.3546
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.3
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887993092",
+   "nom": "Chan Youran's House",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1221,
+    14.3548
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.3
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887993093",
+   "nom": "Kbal Tonsaong School",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1214,
+    14.3623
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.5
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/4887993094",
+   "nom": "Old house",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1186,
+    14.3539
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.3
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16004197",
+   "nom": "วัดบุปผาราม",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.4943,
+    12.2502
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/6041412285",
+   "nom": "Khiri Phet Waterfall",
+   "cat": "nature",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3506,
+    12.0085
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/6081544888",
+   "nom": "Prince chumpon veterans Shrine",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3188,
+    11.9633
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.7
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/7113078277",
+   "nom": "สถูปคู่",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.685,
+    14.3991
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.2
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q34846668",
+   "nom": "น้ำตกคลองพลู",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3141,
+    12.0658
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/7324106010",
+   "nom": "Prasat Thamo",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.1268,
+    14.4545
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/7324106011",
+   "nom": "Prasat Thong",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.1009,
+    14.4171
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/7353881385",
+   "nom": "Old spa",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3048,
+    12.1132
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/7710550398",
+   "nom": "Huang Tap Guang Waterfall",
+   "cat": "nature",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.58,
+    11.6532
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/9448187024",
+   "nom": "Pol Pot Holiday House",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1214,
+    14.3678
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.9
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/9592303598",
+   "nom": "Prasat Ban Prasat ?",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.6567,
+    14.6114
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/9592587934",
+   "nom": "Prasat Beng",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.5936,
+    14.5167
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/9836734061",
+   "nom": "เนิน500",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    105.185,
+    14.3527
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.6
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/9836746195",
+   "nom": "ฐานอนุพงษ์",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    105.21,
+    14.3704
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.5
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/9957450289",
+   "nom": "น้ำตกสายรุ้ง",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3627,
+    12.7104
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/10270702411",
+   "nom": "ต้นไผ่พานิช",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.5874,
+    14.4648
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/11212239867",
+   "nom": "อ่างเก็บน้ำพลาญเสือตอนล่าง",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    105.1956,
+    14.4257
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/11212240084",
+   "nom": "ปราสาทหนองหงส์",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.7606,
+    14.3023
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/11256391534",
+   "nom": "Khlong Nueng",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3578,
+    12.0165
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/11256464631",
+   "nom": "Prau Talay",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3322,
+    11.9843
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.8
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/11256496479",
+   "nom": "น้ำตกคลอง​นนทรี",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3461,
+    12.1025
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.6
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/11445493169",
+   "nom": "จุดชมวิวพญากูปรี",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.0586,
+    14.3917
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/11538360382",
+   "nom": "ปราสาทไบแบก",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.1631,
+    14.3462
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/11539325198",
+   "nom": "ปราสาทหนองตะโก",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.0568,
+    14.4461
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/11539356275",
+   "nom": "Prasat Noi / Prasat Khok Prasat",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.0338,
+    14.4923
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/11568574019",
+   "nom": "ปราสาทเขาน้อยสีีชมพูู",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.5273,
+    13.5839
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.1
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/11568883264",
+   "nom": "Prasat Khao Lon",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.6962,
+    14.0574
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/11584775500",
+   "nom": "ปราสาทบ้านโคกงิ้ว",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.7277,
+    14.4635
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/12396169501",
+   "nom": "Prasat Daun Tuan",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.7417,
+    14.4135
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.8
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/12465594130",
+   "nom": "Saphan Khom (retaining Wall)",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.9797,
+    14.4999
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/12563316486",
+   "nom": "ถ้ำเพชรโพธิ์ทอง",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3254,
+    13.4137
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/12570613315",
+   "nom": "Ban Chamrak Battle Viewpoint",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.7042,
+    12.2251
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.8
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/12719098159",
+   "nom": "หนองคุ",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.7205,
+    13.7975
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.5
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/13202567002",
+   "nom": "ปราสาทคนา",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.4646,
+    14.3674
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.4
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/14028833497",
+   "nom": "ซุ้มประตูหลวงหาญ",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.4235,
+    14.6185
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/14030298002",
+   "nom": "น้ำตกภูละออ",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.6539,
+    14.4536
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/14031028155",
+   "nom": "ปราสาทตำหนักไทร",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.4861,
+    14.5408
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/14031095229",
+   "nom": "น้ำตกห้วยจันทร์",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.3588,
+    14.5313
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/14031095258",
+   "nom": "น้ำตกซำไทร",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.3404,
+    14.5316
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:node/14039657083",
+   "nom": "ปราสาทโคกเพชร",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.4329,
+    14.5909
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2084809",
+   "nom": "ปราสาทหินเขาพนมรุ้ง",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.9422,
+    14.5319
+   ],
+   "media_src": {
+    "commons_fichier": "Phanom_Rung_Wikimedia_Commons.jpg",
+    "auteur": "Benh LIEU SONG",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Phanom_Rung_Wikimedia_Commons.jpg"
+   },
+   "resume": "Khao Phnom Rung ou Khao Phanom Rung est le nom d'un volcan éteint depuis 900 000 ans, sur lequel fut érigé à partir du Xe siècle le temple Prasat Phnom Rung ou Prasat Phanom Rung. Le Khao Phnom Rung se trouve au sud de la province de Buriram, dans l'amphoe Chaloem Phra Kiat, en Thaïlande, près de la frontière du Cambodge.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Prasat_Phnom_Rung",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/98600288",
+   "nom": "Prasat Preah Vihear",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.6803,
+    14.3936
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.7
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/162891761",
+   "nom": "ปราสาทตาเมือนโต๊ด",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.2615,
+    14.354
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.2
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/232900212",
+   "nom": "Trat Museum Trat Province",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.5155,
+    12.2423
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/232906378",
+   "nom": "พิพิธภัณฑสถานเมืองตราดจังหวัดตราด",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.5154,
+    12.2423
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/340536989",
+   "nom": "The Galaxy",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3332,
+    11.9763
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.1
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/461233032",
+   "nom": "อนุสาวรีย์เราสู้",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.7437,
+    14.299
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q638906",
+   "nom": "ปราสาทสด๊กก๊อกธม",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.7373,
+    13.8435
+   ],
+   "resume": "Le temple hindouiste khmer de Sdok Kok Thom - en thaî : สด๊กก๊อกธม, et en khmer : ស្តុកកក់ធំ - a été construit au XIe siècle. Ses ruines se trouvent dans la province de Sa Kaeo dans l'est de la Thaïlande, au milieu de la forêt, à l'écart de la grand-route entre les villes d'Aranyaprathet et Ta Phraya, un peu avant la frontière avec le Cambodge.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Prasat_Sdok_Kok_Thom",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.7
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/497200344",
+   "nom": "8 Pol Pot Guardhouses",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.1197,
+    14.3694
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.7
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/552231501",
+   "nom": "ปราสาทตาควาย",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.3737,
+    14.3526
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.4
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/553851585",
+   "nom": "ปราสาทบ้านพลวง",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.4241,
+    14.6102
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/729002296",
+   "nom": "Ancient Kilns",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.1588,
+    14.4452
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/758843254",
+   "nom": "Thai Red Cross Association’s Khao Lan Center",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.7768,
+    11.9779
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.6
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3401374",
+   "nom": "ปราสาทยายเหงา",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.8877,
+    14.6193
+   ],
+   "media_src": {
+    "commons_fichier": "Prasat_Yai_Ngao-001.jpg",
+    "auteur": "Ddalbiez",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Prasat_Yai_Ngao-001.jpg"
+   },
+   "resume": "Le Prasat Yai Ngao est un sanctuaire khmer situé en Thaïlande, district de Sangkha dans la province de Surin. Seules deux tours ont été construites pour ce petit temple dans le style d'Angkor Vat ; une troisième était sans doute prévue. Sur la tour sud, on peut remarquer des Nâgas directement gravés dans la brique, en bas-relief, et se terminant dans les frontons, eux aussi en brique, ce qui est peu fréquent. Les deux tours sont de plan carré, à redents, et font cinq mètres de côté.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Prasat_Yai_Ngao",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/909194067",
+   "nom": "อนุสาวรีย์กรมพระยาดำรงราชานุภาพ",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.649,
+    14.6393
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/934524775",
+   "nom": "ศาลหลักเมือง",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    104.6412,
+    14.6462
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/1244549277",
+   "nom": "path, walls",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.6975,
+    14.0574
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/1336553405",
+   "nom": "ปราสาทบ้านน้อยห้วยพะไย",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.3948,
+    13.7478
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3401369",
+   "nom": "ปราสาทตาเมือนธม",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    103.2667,
+    14.3492
+   ],
+   "media_src": {
+    "commons_fichier": "Prasat_Ta_Muen_Thom-3-HDC.jpg",
+    "auteur": "Ddalbiez",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Prasat_Ta_Muen_Thom-3-HDC.jpg"
+   },
+   "resume": "Le Prasat Ta Muen Thom - en thaï : ปราสาทตาเมือนธม, et en khmer : ប្រាសាទតាមាន់ធំ - est un temple khmer situé à la frontière entre le Cambodge et la Thaïlande et revendiqué par les deux pays. Il est situé officiellement dans la province cambodgienne d’Oddar Meanchey, dans la zone frontalière entre le nord du Cambodge et le nord-est de la Thaïlande. Il se trouve non loin des Prasat Ta Muen et Prasat Ta Muen Toch, sur l'un des cols des monts Dângrêk, dans une forêt dense, dont l'accès est interdit, la zone n'ayant pas été totalement déminée. De nombreuses pièces d'architecture ont été volées par les khmers rouges, et plus particulièrement les sculptures de valeur, de façon parfois brutale en utilisant de la dynamite.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Prasat_Ta_Muen_Thom",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.6
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:way/1419754095",
+   "nom": "ปราสาทตาเมียน",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.8118,
+    13.997
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.7
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "osm:relation/5837578",
+   "nom": "Mangrove Walk",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0,
+   "coord": [
+    102.4344,
+    11.9548
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.2
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  }
+ ]
+}

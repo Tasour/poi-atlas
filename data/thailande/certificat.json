@@ -1,0 +1,107 @@
+{
+ "genere_le": "2026-12-11",
+ "slug": "cambodge",
+ "complet": false,
+ "lignes": [
+  {
+   "id": "unesco",
+   "bloquant": true,
+   "libelle": "Sites UNESCO sur la carte",
+   "valeur": "3/3",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "id": "notoriete",
+   "bloquant": true,
+   "libelle": "Entités notables du vivier publiées",
+   "valeur": "80/81",
+   "ok": false,
+   "detail": [
+    "absente : parc national de Ream"
+   ]
+  },
+  {
+   "id": "saturation",
+   "bloquant": true,
+   "libelle": "Saturation du corpus (candidats notables)",
+   "valeur": "non mesurée",
+   "ok": false,
+   "detail": [
+    "le run ne porte pas de mesure de saturation (fenêtre plus longue que la collecte)"
+   ]
+  },
+  {
+   "id": "coordonnees",
+   "bloquant": true,
+   "libelle": "Fiches A+B géolocalisées",
+   "valeur": "98/98 (100 %)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "id": "images",
+   "bloquant": false,
+   "libelle": "Fiches A+B avec image attribuée",
+   "valeur": "66/98 (67 %)",
+   "ok": false,
+   "detail": [
+    "sans image sur Commons : Angkor Wat",
+    "sans image sur Commons : Palais Royal",
+    "sans image sur Commons : killing fields",
+    "sans image sur Commons : Pub Street",
+    "sans image sur Commons : Musée National",
+    "sans image sur Commons : Bamboo Train",
+    "sans image sur Commons : Wat Phnom",
+    "sans image sur Commons : Fish",
+    "sans image sur Commons : Statues",
+    "sans image sur Commons : Pagoda"
+   ]
+  },
+  {
+   "id": "wikivoyage",
+   "bloquant": false,
+   "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
+   "valeur": "42/43 (98 %)",
+   "ok": true,
+   "detail": [
+    "manquant : Galaxy Web"
+   ]
+  }
+ ],
+ "angles_morts": [
+  {
+   "id": "listings-hors-vivier",
+   "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
+   "valeur": 98
+  },
+  {
+   "id": "sans-coordonnee",
+   "libelle": "Entités du vivier sans coordonnée (non plaçables)",
+   "valeur": 0,
+   "exemple": []
+  },
+  {
+   "id": "source-unique",
+   "libelle": "Entités reconnues par une seule source",
+   "valeur": 632
+  },
+  {
+   "id": "hors-carte",
+   "libelle": "Entités admises mais non publiées",
+   "valeur": 116,
+   "exemple": [
+    "parc national de Ream",
+    "parc zoologique de Kaoh Kong",
+    "Independence beach",
+    "Hawaii beach",
+    "ปราสาทเมืองต่ำ"
+   ]
+  },
+  {
+   "id": "langues",
+   "libelle": "Corpus : français et anglais seulement — aucun article khmer collecté",
+   "valeur": null
+  }
+ ]
+}

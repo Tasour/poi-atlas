@@ -4,6 +4,59 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P36b — Carte : plan partageable, frontières visibles, certificat par projet (2026-12-11)
+
+- **`#plan=aventure-27`** : le plan affiché entre dans l'URL et se restaure au rechargement.
+  Vérifié par un test qui clique, relit le hash, recharge et compare.
+- **Les 79 points « limite »** (moins de 2 km d'une frontière) portent un anneau d'alerte et
+  l'infobulle dit « à X km d'une frontière — à vérifier ». Le champ `limite` voyage dans
+  `poi-lite` et a été ajouté au schéma.
+- **`data/<slug>/certificat.json`** : chaque destination a son état de complétude. La Thaïlande
+  n'en avait aucun.
+- **Survol d'un tronçon de trajet** : mode, distance, destination, durée, coût — et la mention
+  « vol : ligne droite » quand ce n'est pas un trajet routier.
+- **Formats courts corrigés** : `300 m` au lieu de `0 km`, `25 min` au lieu de `0 h`.
+- **Test de visibilité de couche** : il attend désormais l'**effet** (`queryRenderedFeatures`
+  vide) et non la propriété — MapLibre applique la visibilité de façon asynchrone, ce qui
+  donnait « rouge en lot, vert isolé ».
+
+### P36 — Registre des sources, publication, tuiles, calibrage (2026-12-11)
+
+- **Le vrai coût mesuré** : la 2ᵉ campagne thaïlandaise a visité **101 domaines, tous déjà
+  vus**, et n'a trouvé **aucun** nouveau lieu — 26 minutes pour rien.
+- **`projets/<slug>/sources.json`** : registre des racines explorées (domaine + premier
+  dossier). La campagne suivante s'arrête à ces racines sans creuser, et le compte dans
+  `ecartees.deja_explore` — du travail déjà fait, pas un échec.
+- **Calibrage du modèle mesuré** : `1 → 0,24 req/s · 2 → 2,27 · 4 → 3,53 · 6 → arrêt`, cache 1 h.
+  Le modèle pèse 95 % du temps d'une campagne ; le parallélisme ne peut pas être une constante.
+- **Bandeau « Publier »** à la fin d'une campagne (vue d'ensemble), en plus du bouton de l'onglet
+  Build : `produire --all` → `build` → `certificat`.
+- **Gestion des tuiles** : ★ favori (remonte en tête) et ⤫ masquer, avec restauration
+  « N tuile(s) masquée(s) — afficher ». Préférences en `localStorage` : un point de vue de
+  lecture, pas une donnée du projet.
+
+### P35 — Carte lisible, mosaïque, console et destination en un champ (2026-12-11)
+
+- **Infobulle au survol** : nom, catégorie, tier, et le jour/mode si le lieu est dans le plan
+  affiché. Un seul élément réutilisé, alimenté au plus toutes les 60 ms ; sur une grappe, elle
+  annonce « N lieux dans cette zone ».
+- **Noms des lieux** : couche `points-noms`, zoom ≥ 9, **A et B seulement**, halo de 2 px et
+  `text-allow-overlap: false` (MapLibre masque les noms qui se heurtent).
+- **Clic sur une grappe → mosaïque** : `getClusterLeaves`, tri A → B → C puis score, vignettes
+  320 px, dialogue natif (`Échap` ferme), bouton « Agrandir la zone » qui conserve l'ancien
+  comportement. Un lieu sans photo affiche « sans photo » au lieu d'un cadre vide.
+- **Console** : flux et journal sur **la même ligne** (mesuré : `x=16 w=698` / `x=726 w=698` à
+  1440 px), empilés sous 1100 px. Une **ligne d'état vivante** répond à « où ça en est » :
+  étage actif, avancement, pages, POI, et depuis combien de secondes le dernier événement.
+- **Destination en un champ** : « Malaisie » → `Q833`, bbox Nominatim réordonnée
+  `[98.7, 0.9, 119.5, 8.4]`, langues `fr, en, ms…`, slug `malaisie`. Formulaire complet
+  conservé derrière « Modifier ».
+- **Thème dans la barre à toutes les largeurs** (icônes compactes sur mobile).
+- **Catégories reclassées par qwen3:4b** : 822 POI, 427 changés, 53 min. `patrimoine` passe de
+  **608 à 215**, `temple` de 119 à 309, `nature` de 30 à 160, et `point_de_vue` — présent dans
+  le schéma mais jamais produit — apparaît **30 fois**. Échantillon de 20 relu : 17 justes,
+  3 objets qui ne sont pas des lieux (à filtrer, pas à reclasser).
+
 ### P34 — Barre, cadrage, panneau et étude des itinéraires (2026-12-11)
 
 - **Barre** : logo seul (nom accessible « Accueil — Cartes »), **Cartes · Campagnes**, engrenage

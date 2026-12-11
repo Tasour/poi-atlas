@@ -1,0 +1,673 @@
+{
+ "version": "1.0",
+ "domaines": {
+  "fr.wikivoyage.org": {
+   "premiere": "2026-12-11T07:46:28.043Z",
+   "derniere": "2026-12-11T07:46:28.043Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "en.wikivoyage.org": {
+   "premiere": "2026-12-11T07:46:28.043Z",
+   "derniere": "2026-12-11T07:46:28.043Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "km.wikipedia.org": {
+   "premiere": "2026-12-11T07:46:28.043Z",
+   "derniere": "2026-12-11T07:46:28.043Z",
+   "pages": 4,
+   "lieux": 0
+  },
+  "tourdumondiste.com": {
+   "premiere": "2026-12-11T07:47:51.420Z",
+   "derniere": "2026-12-11T07:47:51.420Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "noscoeursvoyageurs.fr": {
+   "premiere": "2026-12-11T07:47:51.420Z",
+   "derniere": "2026-12-11T07:47:51.420Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vietnamevasion.com": {
+   "premiere": "2026-12-11T07:47:51.420Z",
+   "derniere": "2026-12-11T07:47:51.420Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lespetitsbaroudeurs.com": {
+   "premiere": "2026-12-11T07:47:51.420Z",
+   "derniere": "2026-12-11T07:47:51.420Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyageursdumonde.fr": {
+   "premiere": "2026-12-11T07:47:51.420Z",
+   "derniere": "2026-12-11T07:47:51.420Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "prochain-arret.com": {
+   "premiere": "2026-12-11T07:47:51.420Z",
+   "derniere": "2026-12-11T07:47:51.420Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "routard.com": {
+   "premiere": "2026-12-11T07:48:04.380Z",
+   "derniere": "2026-12-11T08:16:11.446Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "australie-guidebackpackers.com": {
+   "premiere": "2026-12-11T07:48:04.380Z",
+   "derniere": "2026-12-11T07:48:04.380Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "generationvoyage.fr": {
+   "premiere": "2026-12-11T07:48:04.380Z",
+   "derniere": "2026-12-11T07:48:04.380Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "jeremybackpacker.com": {
+   "premiere": "2026-12-11T07:48:04.380Z",
+   "derniere": "2026-12-11T07:48:04.380Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "filovent.com": {
+   "premiere": "2026-12-11T07:48:04.380Z",
+   "derniere": "2026-12-11T08:20:55.210Z",
+   "pages": 9,
+   "lieux": 0
+  },
+  "okvoyage.com": {
+   "premiere": "2026-12-11T07:55:34.227Z",
+   "derniere": "2026-12-11T07:55:34.227Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ici-laos-cambodge.fr": {
+   "premiere": "2026-12-11T07:55:34.227Z",
+   "derniere": "2026-12-11T07:55:34.227Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "geo.fr": {
+   "premiere": "2026-12-11T07:55:34.227Z",
+   "derniere": "2026-12-11T07:55:34.227Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyageavecnous.fr": {
+   "premiere": "2026-12-11T07:55:34.227Z",
+   "derniere": "2026-12-11T07:55:34.227Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyageaucambodge.fr": {
+   "premiere": "2026-12-11T07:55:34.227Z",
+   "derniere": "2026-12-11T07:55:34.227Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "petitfute.com": {
+   "premiere": "2026-12-11T07:58:24.425Z",
+   "derniere": "2026-12-11T07:58:24.425Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ohmaroute.com": {
+   "premiere": "2026-12-11T07:58:24.425Z",
+   "derniere": "2026-12-11T07:58:24.425Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "leaetcapucine.com": {
+   "premiere": "2026-12-11T07:58:24.425Z",
+   "derniere": "2026-12-11T07:58:24.425Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lelephant-voyageur.com": {
+   "premiere": "2026-12-11T07:58:24.425Z",
+   "derniere": "2026-12-11T07:58:24.425Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "aventuresetcocotiers.fr": {
+   "premiere": "2026-12-11T07:58:24.425Z",
+   "derniere": "2026-12-11T07:58:24.425Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ilsvoyagent.fr": {
+   "premiere": "2026-12-11T08:02:47.220Z",
+   "derniere": "2026-12-11T08:02:47.220Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "claironyva.com": {
+   "premiere": "2026-12-11T08:02:47.220Z",
+   "derniere": "2026-12-11T08:02:47.220Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "visiter-cambodge.fr": {
+   "premiere": "2026-12-11T08:02:47.220Z",
+   "derniere": "2026-12-11T08:02:47.220Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "aventure-vietnam.com": {
+   "premiere": "2026-12-11T08:02:47.220Z",
+   "derniere": "2026-12-11T08:02:47.220Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "roadtrip.kap2cap.fr": {
+   "premiere": "2026-12-11T08:05:52.875Z",
+   "derniere": "2026-12-11T08:05:52.875Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "mon-escapade.fr": {
+   "premiere": "2026-12-11T08:05:52.875Z",
+   "derniere": "2026-12-11T08:05:52.875Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "gloobetrotteuse.com": {
+   "premiere": "2026-12-11T08:05:52.875Z",
+   "derniere": "2026-12-11T08:05:52.875Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lonelyplanet.fr": {
+   "premiere": "2026-12-11T08:05:52.875Z",
+   "derniere": "2026-12-11T08:16:11.446Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "worldwildbrice.net": {
+   "premiere": "2026-12-11T08:05:52.875Z",
+   "derniere": "2026-12-11T08:20:55.210Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "nomade-aventure.com": {
+   "premiere": "2026-12-11T08:09:02.738Z",
+   "derniere": "2026-12-11T08:09:02.738Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "globe-trotting.com": {
+   "premiere": "2026-12-11T08:09:02.738Z",
+   "derniere": "2026-12-11T08:09:02.738Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vietnamdecouverte.com": {
+   "premiere": "2026-12-11T08:09:02.738Z",
+   "derniere": "2026-12-11T08:09:02.738Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "routes-du-cambodge.com": {
+   "premiere": "2026-12-11T08:09:02.738Z",
+   "derniere": "2026-12-11T08:20:55.210Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "partir.com": {
+   "premiere": "2026-12-11T08:09:02.738Z",
+   "derniere": "2026-12-11T08:09:02.738Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "cercledesvoyages.com": {
+   "premiere": "2026-12-11T08:12:50.439Z",
+   "derniere": "2026-12-11T08:12:50.439Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ou-et-quand.net": {
+   "premiere": "2026-12-11T08:12:50.439Z",
+   "derniere": "2026-12-11T08:20:55.210Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "selectour.com": {
+   "premiere": "2026-12-11T08:12:50.439Z",
+   "derniere": "2026-12-11T08:12:50.439Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "viventura.fr": {
+   "premiere": "2026-12-11T08:12:50.439Z",
+   "derniere": "2026-12-11T08:12:50.439Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "partir.ouest-france.fr": {
+   "premiere": "2026-12-11T08:12:50.439Z",
+   "derniere": "2026-12-11T08:12:50.439Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "viree-malin.fr": {
+   "premiere": "2026-12-11T08:16:11.446Z",
+   "derniere": "2026-12-11T08:16:11.446Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyage-cambodge.info": {
+   "premiere": "2026-12-11T08:16:11.446Z",
+   "derniere": "2026-12-11T08:16:11.446Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyageforum.com": {
+   "premiere": "2026-12-11T08:16:11.446Z",
+   "derniere": "2026-12-11T08:16:11.446Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyagesetenfants.com": {
+   "premiere": "2026-12-11T08:20:55.210Z",
+   "derniere": "2026-12-11T08:20:55.210Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyagefamily.com": {
+   "premiere": "2026-12-11T08:20:55.210Z",
+   "derniere": "2026-12-11T08:20:55.210Z",
+   "pages": 1,
+   "lieux": 0
+  }
+ },
+ "racines": {
+  "fr.wikivoyage.org/wiki": {
+   "premiere": "2026-12-11T07:46:28.043Z",
+   "derniere": "2026-12-11T07:46:28.043Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T074626-cambodge"
+  },
+  "en.wikivoyage.org/wiki": {
+   "premiere": "2026-12-11T07:46:28.043Z",
+   "derniere": "2026-12-11T07:46:28.043Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T074626-cambodge"
+  },
+  "km.wikipedia.org/wiki": {
+   "premiere": "2026-12-11T07:46:28.043Z",
+   "derniere": "2026-12-11T07:46:28.043Z",
+   "pages": 4,
+   "lieux": 0,
+   "run": "20261211T074626-cambodge"
+  },
+  "tourdumondiste.com": {
+   "premiere": "2026-12-11T07:47:51.420Z",
+   "derniere": "2026-12-11T07:47:51.420Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T074750-cambodge"
+  },
+  "noscoeursvoyageurs.fr": {
+   "premiere": "2026-12-11T07:47:51.420Z",
+   "derniere": "2026-12-11T07:47:51.420Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T074750-cambodge"
+  },
+  "vietnamevasion.com": {
+   "premiere": "2026-12-11T07:47:51.420Z",
+   "derniere": "2026-12-11T07:47:51.420Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T074750-cambodge"
+  },
+  "lespetitsbaroudeurs.com/blog": {
+   "premiere": "2026-12-11T07:47:51.420Z",
+   "derniere": "2026-12-11T07:47:51.420Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T074750-cambodge"
+  },
+  "voyageursdumonde.fr/voyage-sur-mesure": {
+   "premiere": "2026-12-11T07:47:51.420Z",
+   "derniere": "2026-12-11T07:47:51.420Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T074750-cambodge"
+  },
+  "prochain-arret.com/blog": {
+   "premiere": "2026-12-11T07:47:51.420Z",
+   "derniere": "2026-12-11T07:47:51.420Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T074750-cambodge"
+  },
+  "routard.com/fr": {
+   "premiere": "2026-12-11T07:48:04.380Z",
+   "derniere": "2026-12-11T07:48:04.380Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T074802-cambodge"
+  },
+  "australie-guidebackpackers.com": {
+   "premiere": "2026-12-11T07:48:04.380Z",
+   "derniere": "2026-12-11T07:48:04.380Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T074802-cambodge"
+  },
+  "generationvoyage.fr": {
+   "premiere": "2026-12-11T07:48:04.380Z",
+   "derniere": "2026-12-11T07:48:04.380Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T074802-cambodge"
+  },
+  "jeremybackpacker.com": {
+   "premiere": "2026-12-11T07:48:04.380Z",
+   "derniere": "2026-12-11T07:48:04.380Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T074802-cambodge"
+  },
+  "filovent.com": {
+   "premiere": "2026-12-11T07:48:04.380Z",
+   "derniere": "2026-12-11T08:20:55.210Z",
+   "pages": 9,
+   "lieux": 0,
+   "run": "20261211T082009-cambodge"
+  },
+  "okvoyage.com/post": {
+   "premiere": "2026-12-11T07:55:34.227Z",
+   "derniere": "2026-12-11T07:55:34.227Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T075532-cambodge"
+  },
+  "ici-laos-cambodge.fr": {
+   "premiere": "2026-12-11T07:55:34.227Z",
+   "derniere": "2026-12-11T07:55:34.227Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T075532-cambodge"
+  },
+  "geo.fr/voyage": {
+   "premiere": "2026-12-11T07:55:34.227Z",
+   "derniere": "2026-12-11T07:55:34.227Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T075532-cambodge"
+  },
+  "voyageavecnous.fr": {
+   "premiere": "2026-12-11T07:55:34.227Z",
+   "derniere": "2026-12-11T07:55:34.227Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T075532-cambodge"
+  },
+  "voyageaucambodge.fr": {
+   "premiere": "2026-12-11T07:55:34.227Z",
+   "derniere": "2026-12-11T07:55:34.227Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T075532-cambodge"
+  },
+  "petitfute.com/p177-cambodge": {
+   "premiere": "2026-12-11T07:58:24.425Z",
+   "derniere": "2026-12-11T07:58:24.425Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T075823-cambodge"
+  },
+  "ohmaroute.com/2019": {
+   "premiere": "2026-12-11T07:58:24.425Z",
+   "derniere": "2026-12-11T07:58:24.425Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T075823-cambodge"
+  },
+  "leaetcapucine.com/post": {
+   "premiere": "2026-12-11T07:58:24.425Z",
+   "derniere": "2026-12-11T07:58:24.425Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T075823-cambodge"
+  },
+  "lelephant-voyageur.com": {
+   "premiere": "2026-12-11T07:58:24.425Z",
+   "derniere": "2026-12-11T07:58:24.425Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T075823-cambodge"
+  },
+  "aventuresetcocotiers.fr/index.php": {
+   "premiere": "2026-12-11T07:58:24.425Z",
+   "derniere": "2026-12-11T07:58:24.425Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T075823-cambodge"
+  },
+  "ilsvoyagent.fr": {
+   "premiere": "2026-12-11T08:02:47.220Z",
+   "derniere": "2026-12-11T08:02:47.220Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T080245-cambodge"
+  },
+  "claironyva.com": {
+   "premiere": "2026-12-11T08:02:47.220Z",
+   "derniere": "2026-12-11T08:02:47.220Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T080245-cambodge"
+  },
+  "visiter-cambodge.fr/itineraires": {
+   "premiere": "2026-12-11T08:02:47.220Z",
+   "derniere": "2026-12-11T08:02:47.220Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T080245-cambodge"
+  },
+  "visiter-cambodge.fr": {
+   "premiere": "2026-12-11T08:02:47.220Z",
+   "derniere": "2026-12-11T08:02:47.220Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T080245-cambodge"
+  },
+  "aventure-vietnam.com": {
+   "premiere": "2026-12-11T08:02:47.220Z",
+   "derniere": "2026-12-11T08:02:47.220Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T080245-cambodge"
+  },
+  "roadtrip.kap2cap.fr/voyage": {
+   "premiere": "2026-12-11T08:05:52.875Z",
+   "derniere": "2026-12-11T08:05:52.875Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T080549-cambodge"
+  },
+  "mon-escapade.fr": {
+   "premiere": "2026-12-11T08:05:52.875Z",
+   "derniere": "2026-12-11T08:05:52.875Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T080549-cambodge"
+  },
+  "gloobetrotteuse.com/asie": {
+   "premiere": "2026-12-11T08:05:52.875Z",
+   "derniere": "2026-12-11T08:05:52.875Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T080549-cambodge"
+  },
+  "lonelyplanet.fr/article": {
+   "premiere": "2026-12-11T08:05:52.875Z",
+   "derniere": "2026-12-11T08:05:52.875Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T080549-cambodge"
+  },
+  "worldwildbrice.net/2024": {
+   "premiere": "2026-12-11T08:05:52.875Z",
+   "derniere": "2026-12-11T08:05:52.875Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T080549-cambodge"
+  },
+  "nomade-aventure.com/voyage-aventure": {
+   "premiere": "2026-12-11T08:09:02.738Z",
+   "derniere": "2026-12-11T08:09:02.738Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T080900-cambodge"
+  },
+  "globe-trotting.com/post": {
+   "premiere": "2026-12-11T08:09:02.738Z",
+   "derniere": "2026-12-11T08:09:02.738Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T080900-cambodge"
+  },
+  "vietnamdecouverte.com": {
+   "premiere": "2026-12-11T08:09:02.738Z",
+   "derniere": "2026-12-11T08:09:02.738Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T080900-cambodge"
+  },
+  "routes-du-cambodge.com/conseils-voyage": {
+   "premiere": "2026-12-11T08:09:02.738Z",
+   "derniere": "2026-12-11T08:09:02.738Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T080900-cambodge"
+  },
+  "partir.com/Cambodge": {
+   "premiere": "2026-12-11T08:09:02.738Z",
+   "derniere": "2026-12-11T08:09:02.738Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T080900-cambodge"
+  },
+  "cercledesvoyages.com/voyage": {
+   "premiere": "2026-12-11T08:12:50.439Z",
+   "derniere": "2026-12-11T08:12:50.439Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T081205-cambodge"
+  },
+  "ou-et-quand.net/ou-aller": {
+   "premiere": "2026-12-11T08:12:50.439Z",
+   "derniere": "2026-12-11T08:12:50.439Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T081205-cambodge"
+  },
+  "selectour.com/magazine": {
+   "premiere": "2026-12-11T08:12:50.439Z",
+   "derniere": "2026-12-11T08:12:50.439Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T081205-cambodge"
+  },
+  "viventura.fr/blogs": {
+   "premiere": "2026-12-11T08:12:50.439Z",
+   "derniere": "2026-12-11T08:12:50.439Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T081205-cambodge"
+  },
+  "partir.ouest-france.fr": {
+   "premiere": "2026-12-11T08:12:50.439Z",
+   "derniere": "2026-12-11T08:12:50.439Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T081205-cambodge"
+  },
+  "viree-malin.fr": {
+   "premiere": "2026-12-11T08:16:11.446Z",
+   "derniere": "2026-12-11T08:16:11.446Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T081526-cambodge"
+  },
+  "lonelyplanet.fr/destinations": {
+   "premiere": "2026-12-11T08:16:11.446Z",
+   "derniere": "2026-12-11T08:16:11.446Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T081526-cambodge"
+  },
+  "voyage-cambodge.info/post": {
+   "premiere": "2026-12-11T08:16:11.446Z",
+   "derniere": "2026-12-11T08:16:11.446Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T081526-cambodge"
+  },
+  "routard.com/forums": {
+   "premiere": "2026-12-11T08:16:11.446Z",
+   "derniere": "2026-12-11T08:16:11.446Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T081526-cambodge"
+  },
+  "voyageforum.com/forum": {
+   "premiere": "2026-12-11T08:16:11.446Z",
+   "derniere": "2026-12-11T08:16:11.446Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T081526-cambodge"
+  },
+  "voyagesetenfants.com": {
+   "premiere": "2026-12-11T08:20:55.210Z",
+   "derniere": "2026-12-11T08:20:55.210Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T082009-cambodge"
+  },
+  "ou-et-quand.net/preparer-son-voyage": {
+   "premiere": "2026-12-11T08:20:55.210Z",
+   "derniere": "2026-12-11T08:20:55.210Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T082009-cambodge"
+  },
+  "worldwildbrice.net/category": {
+   "premiere": "2026-12-11T08:20:55.210Z",
+   "derniere": "2026-12-11T08:20:55.210Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T082009-cambodge"
+  },
+  "routes-du-cambodge.com/agence-locale": {
+   "premiere": "2026-12-11T08:20:55.210Z",
+   "derniere": "2026-12-11T08:20:55.210Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T082009-cambodge"
+  },
+  "voyagefamily.com": {
+   "premiere": "2026-12-11T08:20:55.210Z",
+   "derniere": "2026-12-11T08:20:55.210Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T082009-cambodge"
+  }
+ }
+}

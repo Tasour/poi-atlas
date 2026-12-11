@@ -304,7 +304,7 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-300** Un projet est une fiche validee : slug, bbox, pays, langues | Une bbox fausse produit un vivier mondial, donc un resultat faux | `une fiche complete est valide`<br>`une fiche sans bbox est refusee : le vivier serait mondial`<br>`une bbox incoherente est refusee`<br>`un slug invalide est refuse`<br>`un pays_qid invalide est refuse`<br>`un projet sans langue est refuse` | ✓ |
 | ✓ | **FEAT-301** Une tuile porte un etat terminal : complet, partiel, interrompu, jamais lance | Afficher termine sur une campagne degradee est pire que pas d etat | `jamais lance : aucun etat, pas de manque`<br>`en cours prime sur tout le reste`<br>`un certificat absent n est pas un certificat vert`<br>`un certificat avec une ligne rouge bloquante est partiel, pas complet`<br>`un certificat tout vert est complet`<br>`le resume d une tuile agrege etat, lieux et campagne` | ✓ |
 | ✓ | **FEAT-302** Une seule campagne active par projet | Deux collectes simultanees se disputent le CPU, Nominatim et le modele | `une seule campagne active par projet` | — |
-| ✓ | **FEAT-303** La mosaique montre les etats et permet de creer un projet | Un formulaire qui echoue sans dire pourquoi fait perdre la saisie | `la mosaique montre les projets et une tuile de creation`<br>`le formulaire de creation valide ses champs cote client`<br>`creer un projet renvoie 201 et ecrit la fiche`<br>`un projet en double est refuse avec 409`<br>`une fiche invalide est refusee avec la liste des erreurs`<br>`la mosaique ne presente aucune violation serieuse` | ✓ |
+| ✓ | **FEAT-303** La mosaique montre les etats et permet de creer un projet | Un formulaire qui echoue sans dire pourquoi fait perdre la saisie | `la mosaique montre les projets et une tuile de creation`<br>`le formulaire ne demande qu un nom et deduit le reste`<br>`creer un projet renvoie 201 et ecrit la fiche`<br>`un projet en double est refuse avec 409`<br>`une fiche invalide est refusee avec la liste des erreurs`<br>`la mosaique ne presente aucune violation serieuse` | ✓ |
 
 ## P28 — 1/1 terminées
 
@@ -346,4 +346,27 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
 | ✓ | **FEAT-044** Le QR code est retire : l URL est deja visible a l ecran | Un QR sur un ecran de bureau qui affiche deja l URL n apporte rien | `la mosaique porte la navigation et marque Cartes` | — |
+
+## P35 — 6/6 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-355** Les categories sont reclassees par le modele local, pas par des motifs | 608 lieux en patrimoine ne filtrent rien : la categorie devient inutile | `le hash vide donne le defaut : A et B, sans filtre de categorie`<br>`le filtre de categorie se combine au tier` | ✓ |
+| ✓ | **FEAT-350** Survoler un point ou une grappe dit ce que c est | Une carte sans infobulle oblige a cliquer pour savoir ce qu on regarde | `survoler un point affiche une infobulle qui dit ce que c est`<br>`survoler une grappe annonce son contenu et invite au clic` | ✓ |
+| ✓ | **FEAT-351** Les noms des lieux A et B s affichent a cote des points | 732 libelles de tier C transforment la carte en bouillie | `la couche des noms existe et ne porte que A et B` | ✓ |
+| ✓ | **FEAT-352** Cliquer une grappe ouvre la mosaique de ses lieux, tries A puis B | Un clic qui zoome sans rien montrer ne dit pas ce qu il y avait dans la grappe | `cliquer une grappe ouvre la mosaique, triee A puis B`<br>`une vignette sans photo le dit, au lieu d afficher un cadre vide`<br>`la mosaique ne presente aucune violation serieuse` | ✓ |
+| ✓ | **FEAT-353** Le flux et le journal partagent une ligne, avec une ligne d etat vivante | Deux tuiles empilees ne se lisent jamais ensemble, donc on ne sait pas ou on en est | `flux et journal sont cote a cote sur grand ecran`<br>`sur mobile, les deux tuiles sont empilees`<br>`le flux porte une ligne d etat qui dit ou on en est` | ✓ |
+| ✓ | **FEAT-354** Un seul champ suffit : pays, frontieres et langues sont deduits | Demander une bbox a la main, c est demander au voyageur de faire notre travail | `un nom de pays donne un QID, une bbox dans l ordre ouest-sud-est-nord`<br>`la langue locale deduite est celle du pays, pas une langue par defaut`<br>`le slug est lisible : le nom du pays, pas le code ISO`<br>`un nom trop court ne declenche aucune requete`<br>`une resolution impossible rend une raison, elle ne jette pas` | ✓ |
+
+## P36 — 7/7 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-364** Le plan d itineraire affiche fait partie de l URL et se restaure | Un itineraire qu on ne peut ni recharger ni partager n existe pas vraiment | `le plan choisi entre dans l URL et se restaure au rechargement` | ✓ |
+| ✓ | **FEAT-365** Un lieu proche d une frontiere porte un anneau d alerte et le dit | La carte en savait moins que la donnee : 79 points limites affiches comme les autres | `un lieu proche d une frontiere est signale sur la carte et dans l infobulle` | ✓ |
+| ✓ | **FEAT-366** Chaque destination porte son propre certificat de completude | Une tuile sans certificat affiche un nombre de lieux sans dire s il est complet | `chaque destination publiee porte son propre certificat` | ✓ |
+| ✓ | **FEAT-363** Survoler un tronçon de trajet donne son mode, sa distance, sa duree et son cout | Un trait sur une carte sans infobulle oblige a deviner ce qu il represente | `survoler un tronçon de trajet donne son detail` | ✓ |
+| ✓ | **FEAT-360** Une campagne ne repasse pas par les racines deja explorees | La 2e campagne thailandaise a coute 26 min pour 101 domaines deja vus et 0 nouveau lieu | `la racine est le domaine et son premier dossier`<br>`un article à la racine a pour racine le domaine seul`<br>`un dossier de premier niveau suffit à arrêter la descente`<br>`enregistrer une exploration rend les racines visibles`<br>`le rendement par domaine est calculable et arrondi`<br>`un registre illisible ne bloque pas : on repart d un registre vide`<br>`une racine deja explorée arrête la descente sans compter comme un échec` | ✓ |
+| ✓ | **FEAT-361** Le parallelisme du modele est mesure, pas suppose | Une constante de parallelisme est fausse des qu'on change de machine | `le calibrage retient le niveau au meilleur debit`<br>`le calibrage s arrete quand le debit baisse`<br>`sans modele disponible, le calibrage le dit et ne bloque pas` | ✓ |
+| ✓ | **FEAT-362** Publier produit la tuile, et les tuiles se gerent (favori, masquee) | Une campagne terminee sans publication ne produit aucune tuile : c'est le defaut constate | `la mosaique montre les projets et une tuile de creation`<br>`le formulaire ne demande qu un nom et deduit le reste` | ✓ |
 

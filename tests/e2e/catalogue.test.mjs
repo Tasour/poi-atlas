@@ -15,13 +15,15 @@ after(async () => {
 test('le catalogue affiche la destination en etat pret', async () => {
   const { page, catalogue, url } = ctx;
   await page.goto(catalogue, { waitUntil: 'networkidle' });
-  assert.equal(await page.locator('.cellule').count(), 1);
-  assert.equal(await page.textContent('.tuile-titre'), 'Cambodge');
+  // plusieurs destinations cohabitent : on vérifie la première, pas un total figé
+  const manifeste0 = await (await fetch(`${url}/data/destinations.json`)).json();
+  assert.equal(await page.locator('.cellule .tuile-titre').count(), manifeste0.destinations.length);
+  assert.equal(await page.locator('.tuile-titre').first().textContent(), 'Cambodge');
   // le nombre vient du manifeste : une donnée publiée ne doit pas figer un test
   const manifeste = await (await fetch(`${url}/data/destinations.json`)).json();
   const attendu = manifeste.destinations.find((d) => d.slug === 'cambodge').count;
-  assert.match(await page.textContent('.tuile-sous'), new RegExp(`${attendu} lieux`));
-  assert.match(await page.textContent('#etat'), /1 destination/);
+  assert.match(await page.locator('.tuile-sous').first().textContent(), new RegExp(`${attendu} lieux`));
+  assert.match(await page.textContent('#etat'), new RegExp(`${manifeste.destinations.length} destination`));
   assert.equal(await page.getAttribute('#grille', 'aria-busy'), 'false');
 });
 
@@ -121,7 +123,8 @@ test('le badge hors ligne apparait et disparait selon le reseau', async () => {
 test('la tuile porte les trois tiers en chiffres, pas seulement en couleur', async () => {
   const { page, catalogue, url } = ctx;
   await page.goto(catalogue, { waitUntil: 'networkidle' });
-  const points = page.locator('.point');
+  // on se limite à la tuile du Cambodge : la Thaïlande a ses propres pastilles
+  const points = page.locator('.cellule:first-child .point');
   assert.equal(await points.count(), 3);
   const textes = (await points.allTextContents()).map((t) => t.trim());
   const manifeste = await (await fetch(`${url}/data/destinations.json`)).json();

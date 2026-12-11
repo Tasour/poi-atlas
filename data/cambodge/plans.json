@@ -3,375 +3,16 @@
  "slug": "cambodge",
  "plans": [
   {
-   "id": "aventure-32",
-   "profil": "aventure",
-   "jours": 32,
-   "jours_calendrier": 48,
-   "couverture": 100,
-   "manquants": 0,
-   "complet": true,
-   "usd": 413,
-   "km": 5551,
-   "temps_h": 282,
-   "etapes": 98,
-   "A": 24,
-   "B": 74,
-   "modes": [
-    "estimation",
-    "bicycle",
-    "bus+accès",
-    "pedestrian"
-   ],
-   "jours_detail": [
-    {
-     "jour": 1,
-     "nuit": "Battambang",
-     "etapes": 5,
-     "km": 13,
-     "minutes": 449
-    },
-    {
-     "jour": 2,
-     "nuit": "Battambang",
-     "etapes": 1,
-     "km": 248,
-     "minutes": 471
-    },
-    {
-     "jour": 3,
-     "nuit": "Battambang",
-     "etapes": 1,
-     "km": 248,
-     "minutes": 453
-    },
-    {
-     "jour": 4,
-     "nuit": "Battambang",
-     "etapes": 1,
-     "km": 250,
-     "minutes": 430
-    },
-    {
-     "jour": 5,
-     "nuit": "Siem Reap",
-     "etapes": 2,
-     "km": 262,
-     "minutes": 539
-    },
-    {
-     "jour": 6,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 226,
-     "minutes": 511
-    },
-    {
-     "jour": 7,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 226,
-     "minutes": 503
-    },
-    {
-     "jour": 8,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 234,
-     "minutes": 490
-    },
-    {
-     "jour": 9,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 231,
-     "minutes": 485
-    },
-    {
-     "jour": 10,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 230,
-     "minutes": 484
-    },
-    {
-     "jour": 11,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 231,
-     "minutes": 472
-    },
-    {
-     "jour": 12,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 2,
-     "minutes": 106
-    },
-    {
-     "jour": 13,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 236,
-     "minutes": 497
-    },
-    {
-     "jour": 14,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 5,
-     "minutes": 540
-    },
-    {
-     "jour": 15,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 21,
-     "minutes": 538
-    },
-    {
-     "jour": 16,
-     "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 50,
-     "minutes": 499
-    },
-    {
-     "jour": 17,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 0,
-     "minutes": 468
-    },
-    {
-     "jour": 18,
-     "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 34,
-     "minutes": 428
-    },
-    {
-     "jour": 19,
-     "nuit": "Siem Reap",
-     "etapes": 4,
-     "km": 38,
-     "minutes": 488
-    },
-    {
-     "jour": 20,
-     "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 29,
-     "minutes": 507
-    },
-    {
-     "jour": 21,
-     "nuit": "Siem Reap",
-     "etapes": 4,
-     "km": 32,
-     "minutes": 492
-    },
-    {
-     "jour": 22,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 7,
-     "minutes": 492
-    },
-    {
-     "jour": 23,
-     "nuit": null,
-     "etapes": 4,
-     "km": 6,
-     "minutes": 388
-    },
-    {
-     "jour": 24,
-     "nuit": null,
-     "etapes": 1,
-     "km": 82,
-     "minutes": 440
-    },
-    {
-     "jour": 25,
-     "nuit": "Sen Monorom",
-     "etapes": 1,
-     "km": 4,
-     "minutes": 144
-    },
-    {
-     "jour": 26,
-     "nuit": null,
-     "etapes": 1,
-     "km": 340,
-     "minutes": 1607
-    },
-    {
-     "jour": 27,
-     "nuit": null,
-     "etapes": 1,
-     "km": 272,
-     "minutes": 1316
-    },
-    {
-     "jour": 28,
-     "nuit": null,
-     "etapes": 2,
-     "km": 73,
-     "minutes": 493
-    },
-    {
-     "jour": 29,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 174,
-     "minutes": 836
-    },
-    {
-     "jour": 30,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 137,
-     "minutes": 677
-    },
-    {
-     "jour": 31,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 18,
-     "minutes": 529
-    },
-    {
-     "jour": 32,
-     "nuit": null,
-     "etapes": 4,
-     "km": 3,
-     "minutes": 372
-    },
-    {
-     "jour": 33,
-     "nuit": null,
-     "etapes": 1,
-     "km": 143,
-     "minutes": 704
-    },
-    {
-     "jour": 34,
-     "nuit": null,
-     "etapes": 1,
-     "km": 115,
-     "minutes": 583
-    },
-    {
-     "jour": 35,
-     "nuit": "Kampot",
-     "etapes": 1,
-     "km": 91,
-     "minutes": 542
-    },
-    {
-     "jour": 36,
-     "nuit": "Kampot",
-     "etapes": 1,
-     "km": 248,
-     "minutes": 1215
-    },
-    {
-     "jour": 37,
-     "nuit": "Koh Kong",
-     "etapes": 1,
-     "km": 26,
-     "minutes": 228
-    },
-    {
-     "jour": 38,
-     "nuit": null,
-     "etapes": 1,
-     "km": 139,
-     "minutes": 412
-    },
-    {
-     "jour": 39,
-     "nuit": "Sihanoukville",
-     "etapes": 1,
-     "km": 46,
-     "minutes": 352
-    },
-    {
-     "jour": 40,
-     "nuit": "Sihanoukville",
-     "etapes": 1,
-     "km": 59,
-     "minutes": 223
-    },
-    {
-     "jour": 41,
-     "nuit": "Kampot",
-     "etapes": 1,
-     "km": 63,
-     "minutes": 413
-    },
-    {
-     "jour": 42,
-     "nuit": "Kampot",
-     "etapes": 2,
-     "km": 171,
-     "minutes": 516
-    },
-    {
-     "jour": 43,
-     "nuit": "Phnom Penh",
-     "etapes": 1,
-     "km": 82,
-     "minutes": 215
-    },
-    {
-     "jour": 44,
-     "nuit": "Phnom Penh",
-     "etapes": 2,
-     "km": 187,
-     "minutes": 458
-    },
-    {
-     "jour": 45,
-     "nuit": "Kampong Cham",
-     "etapes": 4,
-     "km": 2,
-     "minutes": 377
-    },
-    {
-     "jour": 46,
-     "nuit": null,
-     "etapes": 2,
-     "km": 83,
-     "minutes": 369
-    },
-    {
-     "jour": 47,
-     "nuit": null,
-     "etapes": 1,
-     "km": 55,
-     "minutes": 311
-    },
-    {
-     "jour": 48,
-     "nuit": null,
-     "etapes": 1,
-     "km": 34,
-     "minutes": 238
-    }
-   ]
-  },
-  {
-   "id": "economique-21",
+   "id": "economique-23",
    "profil": "economique",
-   "jours": 21,
-   "jours_calendrier": 30,
+   "jours": 23,
+   "jours_calendrier": 31,
    "couverture": 100,
    "manquants": 0,
    "complet": true,
-   "usd": 633,
-   "km": 3653,
-   "temps_h": 188.3,
+   "usd": 652,
+   "km": 4030,
+   "temps_h": 198.9,
    "etapes": 98,
    "A": 24,
    "B": 74,
@@ -387,161 +28,401 @@
      "nuit": null,
      "etapes": 5,
      "km": 15,
-     "minutes": 416
+     "minutes": 461
     },
     {
      "jour": 2,
      "nuit": "Siem Reap",
      "etapes": 3,
-     "km": 227,
-     "minutes": 524
+     "km": 224,
+     "minutes": 531
     },
     {
      "jour": 3,
      "nuit": "Siem Reap",
-     "etapes": 2,
-     "km": 189,
-     "minutes": 387
+     "etapes": 5,
+     "km": 23,
+     "minutes": 533
     },
     {
      "jour": 4,
      "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 179,
-     "minutes": 287
+     "etapes": 3,
+     "km": 206,
+     "minutes": 525
     },
     {
      "jour": 5,
      "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 187,
-     "minutes": 467
+     "etapes": 2,
+     "km": 183,
+     "minutes": 369
     },
     {
      "jour": 6,
      "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 5,
-     "minutes": 526
+     "etapes": 3,
+     "km": 185,
+     "minutes": 495
     },
     {
      "jour": 7,
-     "nuit": "Battambang",
-     "etapes": 4,
-     "km": 3,
-     "minutes": 368
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 8,
+     "minutes": 469
     },
     {
      "jour": 8,
      "nuit": "Battambang",
-     "etapes": 3,
-     "km": 132,
-     "minutes": 416
+     "etapes": 4,
+     "km": 100,
+     "minutes": 529
     },
     {
      "jour": 9,
+     "nuit": "Battambang",
+     "etapes": 2,
+     "km": 230,
+     "minutes": 433
+    },
+    {
+     "jour": 10,
      "nuit": null,
      "etapes": 2,
      "km": 197,
      "minutes": 395
     },
     {
-     "jour": 10,
+     "jour": 11,
      "nuit": "Siem Reap",
      "etapes": 4,
      "km": 175,
-     "minutes": 503
+     "minutes": 533
     },
     {
-     "jour": 11,
+     "jour": 12,
      "nuit": "Siem Reap",
      "etapes": 5,
      "km": 0,
      "minutes": 528
     },
     {
-     "jour": 12,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 16,
-     "minutes": 484
-    },
-    {
      "jour": 13,
      "nuit": "Siem Reap",
      "etapes": 5,
-     "km": 66,
-     "minutes": 510
+     "km": 43,
+     "minutes": 481
     },
     {
      "jour": 14,
      "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 33,
-     "minutes": 516
+     "etapes": 3,
+     "km": 29,
+     "minutes": 475
     },
     {
      "jour": 15,
      "nuit": "Siem Reap",
-     "etapes": 5,
+     "etapes": 4,
      "km": 32,
-     "minutes": 495
+     "minutes": 465
     },
     {
      "jour": 16,
      "nuit": "Siem Reap",
      "etapes": 5,
      "km": 7,
-     "minutes": 470
+     "minutes": 469
     },
     {
      "jour": 17,
      "nuit": "Siem Reap",
      "etapes": 5,
      "km": 2,
-     "minutes": 471
+     "minutes": 472
     },
     {
      "jour": 18,
-     "nuit": null,
-     "etapes": 4,
-     "km": 6,
-     "minutes": 365
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 10,
+     "minutes": 475
     },
     {
      "jour": 19,
      "nuit": null,
      "etapes": 3,
-     "km": 249,
-     "minutes": 487
+     "km": 117,
+     "minutes": 433
     },
     {
      "jour": 20,
-     "nuit": "Sen Monorom",
+     "nuit": null,
      "etapes": 2,
-     "km": 250,
-     "minutes": 513
+     "km": 132,
+     "minutes": 295
     },
     {
      "jour": 21,
+     "nuit": "Sen Monorom",
+     "etapes": 1,
+     "km": 250,
+     "minutes": 459
+    },
+    {
+     "jour": 22,
      "nuit": null,
      "etapes": 1,
      "km": 201,
      "minutes": 369
     },
     {
-     "jour": 22,
+     "jour": 23,
+     "nuit": "Kampong Cham",
+     "etapes": 1,
+     "km": 246,
+     "minutes": 357
+    },
+    {
+     "jour": 24,
+     "nuit": "Koh Kong",
+     "etapes": 2,
+     "km": 276,
+     "minutes": 540
+    },
+    {
+     "jour": 25,
+     "nuit": "Sihanoukville",
+     "etapes": 2,
+     "km": 189,
+     "minutes": 509
+    },
+    {
+     "jour": 26,
+     "nuit": "Kampot",
+     "etapes": 2,
+     "km": 193,
+     "minutes": 524
+    },
+    {
+     "jour": 27,
+     "nuit": "Kampot",
+     "etapes": 1,
+     "km": 334,
+     "minutes": 553
+    },
+    {
+     "jour": 28,
+     "nuit": "Kampot",
+     "etapes": 3,
+     "km": 71,
+     "minutes": 431
+    },
+    {
+     "jour": 29,
+     "nuit": "Phnom Penh",
+     "etapes": 3,
+     "km": 204,
+     "minutes": 539
+    },
+    {
+     "jour": 30,
+     "nuit": "Phnom Penh",
+     "etapes": 4,
+     "km": 135,
+     "minutes": 510
+    },
+    {
+     "jour": 31,
+     "nuit": "Phnom Penh",
+     "etapes": 3,
+     "km": 3,
+     "minutes": 303
+    }
+   ]
+  },
+  {
+   "id": "economique-22",
+   "profil": "economique",
+   "jours": 22,
+   "jours_calendrier": 30,
+   "couverture": 99.3,
+   "manquants": 1,
+   "complet": false,
+   "usd": 642,
+   "km": 3829,
+   "temps_h": 192.9,
+   "etapes": 97,
+   "A": 24,
+   "B": 73,
+   "modes": [
+    "estimation",
+    "bicycle",
+    "auto",
+    "pedestrian"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "nuit": null,
+     "etapes": 5,
+     "km": 15,
+     "minutes": 461
+    },
+    {
+     "jour": 2,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 224,
+     "minutes": 531
+    },
+    {
+     "jour": 3,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 23,
+     "minutes": 533
+    },
+    {
+     "jour": 4,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 206,
+     "minutes": 525
+    },
+    {
+     "jour": 5,
+     "nuit": "Siem Reap",
+     "etapes": 2,
+     "km": 183,
+     "minutes": 369
+    },
+    {
+     "jour": 6,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 185,
+     "minutes": 495
+    },
+    {
+     "jour": 7,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 8,
+     "minutes": 469
+    },
+    {
+     "jour": 8,
+     "nuit": "Battambang",
+     "etapes": 4,
+     "km": 100,
+     "minutes": 529
+    },
+    {
+     "jour": 9,
+     "nuit": "Battambang",
+     "etapes": 2,
+     "km": 230,
+     "minutes": 433
+    },
+    {
+     "jour": 10,
      "nuit": null,
      "etapes": 2,
-     "km": 352,
-     "minutes": 498
+     "km": 197,
+     "minutes": 395
+    },
+    {
+     "jour": 11,
+     "nuit": "Siem Reap",
+     "etapes": 4,
+     "km": 175,
+     "minutes": 533
+    },
+    {
+     "jour": 12,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 0,
+     "minutes": 528
+    },
+    {
+     "jour": 13,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 43,
+     "minutes": 481
+    },
+    {
+     "jour": 14,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 29,
+     "minutes": 475
+    },
+    {
+     "jour": 15,
+     "nuit": "Siem Reap",
+     "etapes": 4,
+     "km": 32,
+     "minutes": 465
+    },
+    {
+     "jour": 16,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 7,
+     "minutes": 469
+    },
+    {
+     "jour": 17,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 2,
+     "minutes": 472
+    },
+    {
+     "jour": 18,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 10,
+     "minutes": 475
+    },
+    {
+     "jour": 19,
+     "nuit": null,
+     "etapes": 3,
+     "km": 117,
+     "minutes": 433
+    },
+    {
+     "jour": 20,
+     "nuit": null,
+     "etapes": 2,
+     "km": 132,
+     "minutes": 295
+    },
+    {
+     "jour": 21,
+     "nuit": null,
+     "etapes": 1,
+     "km": 250,
+     "minutes": 422
+    },
+    {
+     "jour": 22,
+     "nuit": "Kampong Cham",
+     "etapes": 1,
+     "km": 246,
+     "minutes": 357
     },
     {
      "jour": 23,
      "nuit": "Koh Kong",
-     "etapes": 1,
-     "km": 170,
-     "minutes": 362
+     "etapes": 2,
+     "km": 276,
+     "minutes": 540
     },
     {
      "jour": 24,
@@ -554,8 +435,8 @@
      "jour": 25,
      "nuit": "Kampot",
      "etapes": 2,
-     "km": 98,
-     "minutes": 361
+     "km": 193,
+     "minutes": 524
     },
     {
      "jour": 26,
@@ -566,397 +447,45 @@
     },
     {
      "jour": 27,
-     "nuit": null,
-     "etapes": 4,
-     "km": 78,
-     "minutes": 505
+     "nuit": "Kampot",
+     "etapes": 3,
+     "km": 71,
+     "minutes": 431
     },
     {
      "jour": 28,
      "nuit": "Phnom Penh",
      "etapes": 3,
-     "km": 231,
-     "minutes": 510
-    },
-    {
-     "jour": 29,
-     "nuit": "Phnom Penh",
-     "etapes": 5,
-     "km": 17,
-     "minutes": 473
-    },
-    {
-     "jour": 30,
-     "nuit": "Phnom Penh",
-     "etapes": 1,
-     "km": 1,
-     "minutes": 91
-    }
-   ]
-  },
-  {
-   "id": "aventure-29",
-   "profil": "aventure",
-   "jours": 29,
-   "jours_calendrier": 47,
-   "couverture": 99.3,
-   "manquants": 1,
-   "complet": false,
-   "usd": 396,
-   "km": 5211,
-   "temps_h": 260.3,
-   "etapes": 97,
-   "A": 24,
-   "B": 73,
-   "modes": [
-    "estimation",
-    "bicycle",
-    "bus+accès",
-    "pedestrian"
-   ],
-   "jours_detail": [
-    {
-     "jour": 1,
-     "nuit": "Battambang",
-     "etapes": 5,
-     "km": 13,
-     "minutes": 449
-    },
-    {
-     "jour": 2,
-     "nuit": "Battambang",
-     "etapes": 1,
-     "km": 248,
-     "minutes": 471
-    },
-    {
-     "jour": 3,
-     "nuit": "Battambang",
-     "etapes": 1,
-     "km": 248,
-     "minutes": 453
-    },
-    {
-     "jour": 4,
-     "nuit": "Battambang",
-     "etapes": 1,
-     "km": 250,
-     "minutes": 430
-    },
-    {
-     "jour": 5,
-     "nuit": "Siem Reap",
-     "etapes": 2,
-     "km": 262,
+     "km": 204,
      "minutes": 539
     },
     {
-     "jour": 6,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 226,
-     "minutes": 511
-    },
-    {
-     "jour": 7,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 226,
-     "minutes": 503
-    },
-    {
-     "jour": 8,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 234,
-     "minutes": 490
-    },
-    {
-     "jour": 9,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 231,
-     "minutes": 485
-    },
-    {
-     "jour": 10,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 230,
-     "minutes": 484
-    },
-    {
-     "jour": 11,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 231,
-     "minutes": 472
-    },
-    {
-     "jour": 12,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 2,
-     "minutes": 106
-    },
-    {
-     "jour": 13,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 236,
-     "minutes": 497
-    },
-    {
-     "jour": 14,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 5,
-     "minutes": 540
-    },
-    {
-     "jour": 15,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 21,
-     "minutes": 538
-    },
-    {
-     "jour": 16,
-     "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 50,
-     "minutes": 499
-    },
-    {
-     "jour": 17,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 0,
-     "minutes": 468
-    },
-    {
-     "jour": 18,
-     "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 34,
-     "minutes": 428
-    },
-    {
-     "jour": 19,
-     "nuit": "Siem Reap",
-     "etapes": 4,
-     "km": 38,
-     "minutes": 488
-    },
-    {
-     "jour": 20,
-     "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 29,
-     "minutes": 507
-    },
-    {
-     "jour": 21,
-     "nuit": "Siem Reap",
-     "etapes": 4,
-     "km": 32,
-     "minutes": 492
-    },
-    {
-     "jour": 22,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 7,
-     "minutes": 492
-    },
-    {
-     "jour": 23,
-     "nuit": null,
-     "etapes": 4,
-     "km": 6,
-     "minutes": 388
-    },
-    {
-     "jour": 24,
-     "nuit": null,
-     "etapes": 1,
-     "km": 82,
-     "minutes": 440
-    },
-    {
-     "jour": 25,
-     "nuit": null,
-     "etapes": 1,
-     "km": 4,
-     "minutes": 107
-    },
-    {
-     "jour": 26,
-     "nuit": null,
-     "etapes": 1,
-     "km": 272,
-     "minutes": 1316
-    },
-    {
-     "jour": 27,
-     "nuit": null,
-     "etapes": 2,
-     "km": 73,
-     "minutes": 493
-    },
-    {
-     "jour": 28,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 174,
-     "minutes": 836
-    },
-    {
      "jour": 29,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 137,
-     "minutes": 677
+     "nuit": "Phnom Penh",
+     "etapes": 4,
+     "km": 135,
+     "minutes": 510
     },
     {
      "jour": 30,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 18,
-     "minutes": 529
-    },
-    {
-     "jour": 31,
-     "nuit": null,
-     "etapes": 4,
+     "nuit": "Phnom Penh",
+     "etapes": 3,
      "km": 3,
-     "minutes": 372
-    },
-    {
-     "jour": 32,
-     "nuit": null,
-     "etapes": 1,
-     "km": 143,
-     "minutes": 704
-    },
-    {
-     "jour": 33,
-     "nuit": null,
-     "etapes": 1,
-     "km": 115,
-     "minutes": 583
-    },
-    {
-     "jour": 34,
-     "nuit": "Kampot",
-     "etapes": 1,
-     "km": 91,
-     "minutes": 542
-    },
-    {
-     "jour": 35,
-     "nuit": "Kampot",
-     "etapes": 1,
-     "km": 248,
-     "minutes": 1215
-    },
-    {
-     "jour": 36,
-     "nuit": "Koh Kong",
-     "etapes": 1,
-     "km": 26,
-     "minutes": 228
-    },
-    {
-     "jour": 37,
-     "nuit": null,
-     "etapes": 1,
-     "km": 139,
-     "minutes": 412
-    },
-    {
-     "jour": 38,
-     "nuit": "Sihanoukville",
-     "etapes": 1,
-     "km": 46,
-     "minutes": 352
-    },
-    {
-     "jour": 39,
-     "nuit": "Sihanoukville",
-     "etapes": 1,
-     "km": 59,
-     "minutes": 223
-    },
-    {
-     "jour": 40,
-     "nuit": "Kampot",
-     "etapes": 1,
-     "km": 63,
-     "minutes": 413
-    },
-    {
-     "jour": 41,
-     "nuit": "Kampot",
-     "etapes": 2,
-     "km": 171,
-     "minutes": 516
-    },
-    {
-     "jour": 42,
-     "nuit": "Phnom Penh",
-     "etapes": 1,
-     "km": 82,
-     "minutes": 215
-    },
-    {
-     "jour": 43,
-     "nuit": "Phnom Penh",
-     "etapes": 2,
-     "km": 187,
-     "minutes": 458
-    },
-    {
-     "jour": 44,
-     "nuit": "Kampong Cham",
-     "etapes": 4,
-     "km": 2,
-     "minutes": 377
-    },
-    {
-     "jour": 45,
-     "nuit": null,
-     "etapes": 2,
-     "km": 83,
-     "minutes": 369
-    },
-    {
-     "jour": 46,
-     "nuit": null,
-     "etapes": 1,
-     "km": 55,
-     "minutes": 311
-    },
-    {
-     "jour": 47,
-     "nuit": null,
-     "etapes": 1,
-     "km": 34,
-     "minutes": 238
+     "minutes": 303
     }
    ]
   },
   {
-   "id": "aventure-26",
+   "id": "aventure-27",
    "profil": "aventure",
-   "jours": 26,
-   "jours_calendrier": 46,
+   "jours": 27,
+   "jours_calendrier": 43,
    "couverture": 98.5,
    "manquants": 2,
    "complet": false,
-   "usd": 382,
-   "km": 4939,
-   "temps_h": 225.5,
+   "usd": 297,
+   "km": 4110,
+   "temps_h": 236.8,
    "etapes": 96,
    "A": 24,
    "B": 72,
@@ -970,338 +499,317 @@
     {
      "jour": 1,
      "nuit": "Battambang",
-     "etapes": 5,
-     "km": 13,
-     "minutes": 449
+     "etapes": 4,
+     "km": 12,
+     "minutes": 355
     },
     {
      "jour": 2,
      "nuit": "Battambang",
      "etapes": 1,
-     "km": 248,
-     "minutes": 471
+     "km": 259,
+     "minutes": 436
     },
     {
      "jour": 3,
      "nuit": "Battambang",
      "etapes": 1,
-     "km": 248,
-     "minutes": 453
+     "km": 256,
+     "minutes": 430
     },
     {
      "jour": 4,
-     "nuit": "Battambang",
-     "etapes": 1,
-     "km": 250,
-     "minutes": 430
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 38,
+     "minutes": 502
     },
     {
      "jour": 5,
      "nuit": "Siem Reap",
-     "etapes": 2,
-     "km": 262,
-     "minutes": 539
+     "etapes": 1,
+     "km": 226,
+     "minutes": 557
     },
     {
      "jour": 6,
      "nuit": "Siem Reap",
      "etapes": 1,
      "km": 226,
-     "minutes": 511
+     "minutes": 499
     },
     {
      "jour": 7,
      "nuit": "Siem Reap",
      "etapes": 1,
-     "km": 226,
-     "minutes": 503
+     "km": 231,
+     "minutes": 515
     },
     {
      "jour": 8,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 234,
-     "minutes": 490
-    },
-    {
-     "jour": 9,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 231,
-     "minutes": 485
-    },
-    {
-     "jour": 10,
      "nuit": "Siem Reap",
      "etapes": 1,
      "km": 230,
      "minutes": 484
     },
     {
-     "jour": 11,
+     "jour": 9,
      "nuit": "Siem Reap",
      "etapes": 1,
      "km": 231,
-     "minutes": 472
+     "minutes": 474
+    },
+    {
+     "jour": 10,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 3,
+     "minutes": 108
+    },
+    {
+     "jour": 11,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 233,
+     "minutes": 477
     },
     {
      "jour": 12,
      "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 2,
-     "minutes": 106
+     "etapes": 5,
+     "km": 5,
+     "minutes": 511
     },
     {
      "jour": 13,
      "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 236,
-     "minutes": 497
+     "etapes": 5,
+     "km": 3,
+     "minutes": 492
     },
     {
      "jour": 14,
      "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 5,
-     "minutes": 540
+     "etapes": 3,
+     "km": 68,
+     "minutes": 532
     },
     {
      "jour": 15,
      "nuit": "Siem Reap",
      "etapes": 5,
-     "km": 21,
-     "minutes": 538
+     "km": 0,
+     "minutes": 523
     },
     {
      "jour": 16,
      "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 50,
-     "minutes": 499
+     "etapes": 4,
+     "km": 34,
+     "minutes": 473
     },
     {
      "jour": 17,
      "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 0,
-     "minutes": 468
+     "etapes": 4,
+     "km": 23,
+     "minutes": 518
     },
     {
      "jour": 18,
      "nuit": "Siem Reap",
      "etapes": 3,
-     "km": 34,
-     "minutes": 428
+     "km": 20,
+     "minutes": 535
     },
     {
      "jour": 19,
      "nuit": "Siem Reap",
      "etapes": 4,
-     "km": 38,
-     "minutes": 488
+     "km": 32,
+     "minutes": 491
     },
     {
      "jour": 20,
      "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 29,
-     "minutes": 507
+     "etapes": 5,
+     "km": 9,
+     "minutes": 500
     },
     {
      "jour": 21,
-     "nuit": "Siem Reap",
+     "nuit": null,
      "etapes": 4,
-     "km": 32,
-     "minutes": 492
+     "km": 9,
+     "minutes": 398
     },
     {
      "jour": 22,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 7,
-     "minutes": 492
-    },
-    {
-     "jour": 23,
-     "nuit": null,
-     "etapes": 4,
-     "km": 6,
-     "minutes": 388
-    },
-    {
-     "jour": 24,
      "nuit": null,
      "etapes": 1,
      "km": 82,
      "minutes": 440
     },
     {
-     "jour": 25,
+     "jour": 23,
      "nuit": null,
      "etapes": 2,
      "km": 77,
      "minutes": 508
     },
     {
-     "jour": 26,
+     "jour": 24,
      "nuit": null,
      "etapes": 1,
      "km": 0,
      "minutes": 91
     },
     {
-     "jour": 27,
+     "jour": 25,
      "nuit": "Siem Reap",
      "etapes": 1,
      "km": 174,
      "minutes": 836
     },
     {
-     "jour": 28,
+     "jour": 26,
      "nuit": "Siem Reap",
      "etapes": 1,
      "km": 137,
      "minutes": 677
     },
     {
-     "jour": 29,
+     "jour": 27,
      "nuit": "Siem Reap",
      "etapes": 5,
      "km": 18,
      "minutes": 529
     },
     {
-     "jour": 30,
+     "jour": 28,
      "nuit": null,
      "etapes": 4,
      "km": 3,
      "minutes": 372
     },
     {
-     "jour": 31,
+     "jour": 29,
      "nuit": null,
      "etapes": 1,
      "km": 143,
-     "minutes": 704
+     "minutes": 764
     },
     {
-     "jour": 32,
+     "jour": 30,
      "nuit": null,
      "etapes": 1,
      "km": 115,
      "minutes": 583
     },
     {
-     "jour": 33,
+     "jour": 31,
      "nuit": "Kampot",
      "etapes": 1,
      "km": 91,
      "minutes": 542
     },
     {
-     "jour": 34,
+     "jour": 32,
      "nuit": "Kampot",
      "etapes": 1,
      "km": 248,
      "minutes": 1215
     },
     {
-     "jour": 35,
+     "jour": 33,
+     "nuit": "Kampot",
+     "etapes": 2,
+     "km": 62,
+     "minutes": 520
+    },
+    {
+     "jour": 34,
      "nuit": "Koh Kong",
+     "etapes": 2,
+     "km": 16,
+     "minutes": 335
+    },
+    {
+     "jour": 35,
+     "nuit": null,
      "etapes": 1,
-     "km": 26,
-     "minutes": 228
+     "km": 168,
+     "minutes": 417
     },
     {
      "jour": 36,
-     "nuit": null,
-     "etapes": 1,
-     "km": 139,
-     "minutes": 412
-    },
-    {
-     "jour": 37,
      "nuit": "Sihanoukville",
      "etapes": 1,
      "km": 46,
      "minutes": 352
     },
     {
-     "jour": 38,
+     "jour": 37,
      "nuit": "Sihanoukville",
      "etapes": 1,
-     "km": 59,
-     "minutes": 223
+     "km": 85,
+     "minutes": 280
+    },
+    {
+     "jour": 38,
+     "nuit": "Phnom Penh",
+     "etapes": 1,
+     "km": 63,
+     "minutes": 400
     },
     {
      "jour": 39,
-     "nuit": "Kampot",
+     "nuit": "Kampong Cham",
      "etapes": 1,
-     "km": 63,
-     "minutes": 413
+     "km": 180,
+     "minutes": 350
     },
     {
      "jour": 40,
-     "nuit": "Kampot",
-     "etapes": 2,
-     "km": 171,
-     "minutes": 516
+     "nuit": "Phnom Penh",
+     "etapes": 3,
+     "km": 99,
+     "minutes": 529
     },
     {
      "jour": 41,
-     "nuit": "Phnom Penh",
-     "etapes": 1,
-     "km": 82,
-     "minutes": 215
+     "nuit": null,
+     "etapes": 5,
+     "km": 5,
+     "minutes": 530
     },
     {
      "jour": 42,
-     "nuit": "Phnom Penh",
-     "etapes": 2,
-     "km": 187,
-     "minutes": 458
+     "nuit": null,
+     "etapes": 1,
+     "km": 64,
+     "minutes": 348
     },
     {
      "jour": 43,
-     "nuit": "Kampong Cham",
-     "etapes": 4,
-     "km": 2,
-     "minutes": 377
-    },
-    {
-     "jour": 44,
-     "nuit": null,
-     "etapes": 2,
-     "km": 83,
-     "minutes": 369
-    },
-    {
-     "jour": 45,
      "nuit": null,
      "etapes": 1,
-     "km": 55,
-     "minutes": 311
-    },
-    {
-     "jour": 46,
-     "nuit": null,
-     "etapes": 1,
-     "km": 34,
-     "minutes": 238
+     "km": 44,
+     "minutes": 278
     }
    ]
   },
   {
-   "id": "economique-20",
+   "id": "economique-21",
    "profil": "economique",
-   "jours": 20,
-   "jours_calendrier": 28,
+   "jours": 21,
+   "jours_calendrier": 29,
    "couverture": 98.5,
    "manquants": 2,
    "complet": false,
-   "usd": 610,
-   "km": 3203,
-   "temps_h": 173.6,
+   "usd": 629,
+   "km": 3579,
+   "temps_h": 184.1,
    "etapes": 96,
    "A": 24,
    "B": 72,
@@ -1317,56 +825,1212 @@
      "nuit": null,
      "etapes": 5,
      "km": 15,
-     "minutes": 416
+     "minutes": 461
     },
     {
      "jour": 2,
      "nuit": "Siem Reap",
      "etapes": 3,
-     "km": 227,
-     "minutes": 524
+     "km": 224,
+     "minutes": 531
     },
     {
      "jour": 3,
      "nuit": "Siem Reap",
-     "etapes": 2,
-     "km": 189,
-     "minutes": 387
+     "etapes": 5,
+     "km": 23,
+     "minutes": 533
     },
     {
      "jour": 4,
      "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 179,
-     "minutes": 287
+     "etapes": 3,
+     "km": 206,
+     "minutes": 525
     },
     {
      "jour": 5,
      "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 187,
-     "minutes": 467
+     "etapes": 2,
+     "km": 183,
+     "minutes": 369
     },
     {
      "jour": 6,
      "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 5,
-     "minutes": 526
+     "etapes": 3,
+     "km": 185,
+     "minutes": 495
     },
     {
      "jour": 7,
-     "nuit": "Battambang",
-     "etapes": 4,
-     "km": 3,
-     "minutes": 368
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 8,
+     "minutes": 469
     },
     {
      "jour": 8,
      "nuit": "Battambang",
+     "etapes": 4,
+     "km": 100,
+     "minutes": 529
+    },
+    {
+     "jour": 9,
+     "nuit": "Battambang",
+     "etapes": 2,
+     "km": 230,
+     "minutes": 433
+    },
+    {
+     "jour": 10,
+     "nuit": null,
+     "etapes": 2,
+     "km": 197,
+     "minutes": 395
+    },
+    {
+     "jour": 11,
+     "nuit": "Siem Reap",
+     "etapes": 4,
+     "km": 175,
+     "minutes": 533
+    },
+    {
+     "jour": 12,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 0,
+     "minutes": 528
+    },
+    {
+     "jour": 13,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 43,
+     "minutes": 481
+    },
+    {
+     "jour": 14,
+     "nuit": "Siem Reap",
      "etapes": 3,
+     "km": 29,
+     "minutes": 475
+    },
+    {
+     "jour": 15,
+     "nuit": "Siem Reap",
+     "etapes": 4,
+     "km": 32,
+     "minutes": 465
+    },
+    {
+     "jour": 16,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 7,
+     "minutes": 469
+    },
+    {
+     "jour": 17,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 2,
+     "minutes": 472
+    },
+    {
+     "jour": 18,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 10,
+     "minutes": 475
+    },
+    {
+     "jour": 19,
+     "nuit": null,
+     "etapes": 3,
+     "km": 117,
+     "minutes": 433
+    },
+    {
+     "jour": 20,
+     "nuit": null,
+     "etapes": 2,
      "km": 132,
-     "minutes": 416
+     "minutes": 295
+    },
+    {
+     "jour": 21,
+     "nuit": "Kampong Cham",
+     "etapes": 1,
+     "km": 246,
+     "minutes": 357
+    },
+    {
+     "jour": 22,
+     "nuit": "Koh Kong",
+     "etapes": 2,
+     "km": 276,
+     "minutes": 540
+    },
+    {
+     "jour": 23,
+     "nuit": "Sihanoukville",
+     "etapes": 2,
+     "km": 189,
+     "minutes": 509
+    },
+    {
+     "jour": 24,
+     "nuit": "Kampot",
+     "etapes": 2,
+     "km": 193,
+     "minutes": 524
+    },
+    {
+     "jour": 25,
+     "nuit": "Kampot",
+     "etapes": 1,
+     "km": 334,
+     "minutes": 553
+    },
+    {
+     "jour": 26,
+     "nuit": "Kampot",
+     "etapes": 3,
+     "km": 71,
+     "minutes": 431
+    },
+    {
+     "jour": 27,
+     "nuit": "Phnom Penh",
+     "etapes": 3,
+     "km": 204,
+     "minutes": 539
+    },
+    {
+     "jour": 28,
+     "nuit": "Phnom Penh",
+     "etapes": 4,
+     "km": 135,
+     "minutes": 510
+    },
+    {
+     "jour": 29,
+     "nuit": "Phnom Penh",
+     "etapes": 3,
+     "km": 3,
+     "minutes": 303
+    }
+   ]
+  },
+  {
+   "id": "aventure-26",
+   "profil": "aventure",
+   "jours": 26,
+   "jours_calendrier": 42,
+   "couverture": 97.8,
+   "manquants": 3,
+   "complet": false,
+   "usd": 297,
+   "km": 4088,
+   "temps_h": 233.8,
+   "etapes": 95,
+   "A": 24,
+   "B": 71,
+   "modes": [
+    "estimation",
+    "bicycle",
+    "bus+accès",
+    "pedestrian"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "nuit": "Battambang",
+     "etapes": 4,
+     "km": 12,
+     "minutes": 355
+    },
+    {
+     "jour": 2,
+     "nuit": "Battambang",
+     "etapes": 1,
+     "km": 259,
+     "minutes": 436
+    },
+    {
+     "jour": 3,
+     "nuit": "Battambang",
+     "etapes": 1,
+     "km": 256,
+     "minutes": 430
+    },
+    {
+     "jour": 4,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 38,
+     "minutes": 502
+    },
+    {
+     "jour": 5,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 226,
+     "minutes": 557
+    },
+    {
+     "jour": 6,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 226,
+     "minutes": 499
+    },
+    {
+     "jour": 7,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 231,
+     "minutes": 515
+    },
+    {
+     "jour": 8,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 230,
+     "minutes": 484
+    },
+    {
+     "jour": 9,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 231,
+     "minutes": 474
+    },
+    {
+     "jour": 10,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 3,
+     "minutes": 108
+    },
+    {
+     "jour": 11,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 233,
+     "minutes": 477
+    },
+    {
+     "jour": 12,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 5,
+     "minutes": 511
+    },
+    {
+     "jour": 13,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 3,
+     "minutes": 492
+    },
+    {
+     "jour": 14,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 68,
+     "minutes": 532
+    },
+    {
+     "jour": 15,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 0,
+     "minutes": 523
+    },
+    {
+     "jour": 16,
+     "nuit": "Siem Reap",
+     "etapes": 4,
+     "km": 34,
+     "minutes": 473
+    },
+    {
+     "jour": 17,
+     "nuit": "Siem Reap",
+     "etapes": 4,
+     "km": 23,
+     "minutes": 518
+    },
+    {
+     "jour": 18,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 20,
+     "minutes": 535
+    },
+    {
+     "jour": 19,
+     "nuit": "Siem Reap",
+     "etapes": 4,
+     "km": 32,
+     "minutes": 491
+    },
+    {
+     "jour": 20,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 9,
+     "minutes": 500
+    },
+    {
+     "jour": 21,
+     "nuit": null,
+     "etapes": 4,
+     "km": 9,
+     "minutes": 398
+    },
+    {
+     "jour": 22,
+     "nuit": null,
+     "etapes": 1,
+     "km": 82,
+     "minutes": 440
+    },
+    {
+     "jour": 23,
+     "nuit": null,
+     "etapes": 2,
+     "km": 77,
+     "minutes": 508
+    },
+    {
+     "jour": 24,
+     "nuit": null,
+     "etapes": 1,
+     "km": 0,
+     "minutes": 91
+    },
+    {
+     "jour": 25,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 174,
+     "minutes": 836
+    },
+    {
+     "jour": 26,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 137,
+     "minutes": 677
+    },
+    {
+     "jour": 27,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 18,
+     "minutes": 529
+    },
+    {
+     "jour": 28,
+     "nuit": null,
+     "etapes": 4,
+     "km": 3,
+     "minutes": 372
+    },
+    {
+     "jour": 29,
+     "nuit": null,
+     "etapes": 1,
+     "km": 143,
+     "minutes": 764
+    },
+    {
+     "jour": 30,
+     "nuit": null,
+     "etapes": 1,
+     "km": 115,
+     "minutes": 583
+    },
+    {
+     "jour": 31,
+     "nuit": "Kampot",
+     "etapes": 1,
+     "km": 91,
+     "minutes": 542
+    },
+    {
+     "jour": 32,
+     "nuit": "Kampot",
+     "etapes": 1,
+     "km": 248,
+     "minutes": 1215
+    },
+    {
+     "jour": 33,
+     "nuit": "Kampot",
+     "etapes": 2,
+     "km": 62,
+     "minutes": 520
+    },
+    {
+     "jour": 34,
+     "nuit": "Koh Kong",
+     "etapes": 2,
+     "km": 16,
+     "minutes": 335
+    },
+    {
+     "jour": 35,
+     "nuit": null,
+     "etapes": 1,
+     "km": 168,
+     "minutes": 417
+    },
+    {
+     "jour": 36,
+     "nuit": "Sihanoukville",
+     "etapes": 1,
+     "km": 46,
+     "minutes": 352
+    },
+    {
+     "jour": 37,
+     "nuit": "Sihanoukville",
+     "etapes": 1,
+     "km": 85,
+     "minutes": 280
+    },
+    {
+     "jour": 38,
+     "nuit": "Phnom Penh",
+     "etapes": 1,
+     "km": 63,
+     "minutes": 400
+    },
+    {
+     "jour": 39,
+     "nuit": "Kampong Cham",
+     "etapes": 1,
+     "km": 180,
+     "minutes": 350
+    },
+    {
+     "jour": 40,
+     "nuit": "Phnom Penh",
+     "etapes": 3,
+     "km": 99,
+     "minutes": 529
+    },
+    {
+     "jour": 41,
+     "nuit": null,
+     "etapes": 5,
+     "km": 5,
+     "minutes": 530
+    },
+    {
+     "jour": 42,
+     "nuit": null,
+     "etapes": 1,
+     "km": 64,
+     "minutes": 348
+    }
+   ]
+  },
+  {
+   "id": "aventure-25",
+   "profil": "aventure",
+   "jours": 25,
+   "jours_calendrier": 41,
+   "couverture": 97,
+   "manquants": 4,
+   "complet": false,
+   "usd": 288,
+   "km": 3914,
+   "temps_h": 222,
+   "etapes": 94,
+   "A": 24,
+   "B": 70,
+   "modes": [
+    "estimation",
+    "bicycle",
+    "bus+accès",
+    "pedestrian"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "nuit": "Battambang",
+     "etapes": 4,
+     "km": 12,
+     "minutes": 355
+    },
+    {
+     "jour": 2,
+     "nuit": "Battambang",
+     "etapes": 1,
+     "km": 259,
+     "minutes": 436
+    },
+    {
+     "jour": 3,
+     "nuit": "Battambang",
+     "etapes": 1,
+     "km": 256,
+     "minutes": 430
+    },
+    {
+     "jour": 4,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 38,
+     "minutes": 502
+    },
+    {
+     "jour": 5,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 226,
+     "minutes": 557
+    },
+    {
+     "jour": 6,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 226,
+     "minutes": 499
+    },
+    {
+     "jour": 7,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 231,
+     "minutes": 515
+    },
+    {
+     "jour": 8,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 230,
+     "minutes": 484
+    },
+    {
+     "jour": 9,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 231,
+     "minutes": 474
+    },
+    {
+     "jour": 10,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 3,
+     "minutes": 108
+    },
+    {
+     "jour": 11,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 233,
+     "minutes": 477
+    },
+    {
+     "jour": 12,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 5,
+     "minutes": 511
+    },
+    {
+     "jour": 13,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 3,
+     "minutes": 492
+    },
+    {
+     "jour": 14,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 68,
+     "minutes": 532
+    },
+    {
+     "jour": 15,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 0,
+     "minutes": 523
+    },
+    {
+     "jour": 16,
+     "nuit": "Siem Reap",
+     "etapes": 4,
+     "km": 34,
+     "minutes": 473
+    },
+    {
+     "jour": 17,
+     "nuit": "Siem Reap",
+     "etapes": 4,
+     "km": 23,
+     "minutes": 518
+    },
+    {
+     "jour": 18,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 20,
+     "minutes": 535
+    },
+    {
+     "jour": 19,
+     "nuit": "Siem Reap",
+     "etapes": 4,
+     "km": 32,
+     "minutes": 491
+    },
+    {
+     "jour": 20,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 9,
+     "minutes": 500
+    },
+    {
+     "jour": 21,
+     "nuit": null,
+     "etapes": 4,
+     "km": 9,
+     "minutes": 398
+    },
+    {
+     "jour": 22,
+     "nuit": null,
+     "etapes": 1,
+     "km": 82,
+     "minutes": 440
+    },
+    {
+     "jour": 23,
+     "nuit": null,
+     "etapes": 2,
+     "km": 77,
+     "minutes": 508
+    },
+    {
+     "jour": 24,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 0,
+     "minutes": 104
+    },
+    {
+     "jour": 25,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 137,
+     "minutes": 677
+    },
+    {
+     "jour": 26,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 18,
+     "minutes": 529
+    },
+    {
+     "jour": 27,
+     "nuit": null,
+     "etapes": 4,
+     "km": 3,
+     "minutes": 372
+    },
+    {
+     "jour": 28,
+     "nuit": null,
+     "etapes": 1,
+     "km": 143,
+     "minutes": 764
+    },
+    {
+     "jour": 29,
+     "nuit": null,
+     "etapes": 1,
+     "km": 115,
+     "minutes": 583
+    },
+    {
+     "jour": 30,
+     "nuit": "Kampot",
+     "etapes": 1,
+     "km": 91,
+     "minutes": 542
+    },
+    {
+     "jour": 31,
+     "nuit": "Kampot",
+     "etapes": 1,
+     "km": 248,
+     "minutes": 1215
+    },
+    {
+     "jour": 32,
+     "nuit": "Kampot",
+     "etapes": 2,
+     "km": 62,
+     "minutes": 520
+    },
+    {
+     "jour": 33,
+     "nuit": "Koh Kong",
+     "etapes": 2,
+     "km": 16,
+     "minutes": 335
+    },
+    {
+     "jour": 34,
+     "nuit": null,
+     "etapes": 1,
+     "km": 168,
+     "minutes": 417
+    },
+    {
+     "jour": 35,
+     "nuit": "Sihanoukville",
+     "etapes": 1,
+     "km": 46,
+     "minutes": 352
+    },
+    {
+     "jour": 36,
+     "nuit": "Sihanoukville",
+     "etapes": 1,
+     "km": 85,
+     "minutes": 280
+    },
+    {
+     "jour": 37,
+     "nuit": "Phnom Penh",
+     "etapes": 1,
+     "km": 63,
+     "minutes": 400
+    },
+    {
+     "jour": 38,
+     "nuit": "Kampong Cham",
+     "etapes": 1,
+     "km": 180,
+     "minutes": 350
+    },
+    {
+     "jour": 39,
+     "nuit": "Phnom Penh",
+     "etapes": 3,
+     "km": 99,
+     "minutes": 529
+    },
+    {
+     "jour": 40,
+     "nuit": null,
+     "etapes": 5,
+     "km": 5,
+     "minutes": 530
+    },
+    {
+     "jour": 41,
+     "nuit": null,
+     "etapes": 1,
+     "km": 64,
+     "minutes": 348
+    }
+   ]
+  },
+  {
+   "id": "aventure-24",
+   "profil": "aventure",
+   "jours": 24,
+   "jours_calendrier": 40,
+   "couverture": 96.3,
+   "manquants": 5,
+   "complet": false,
+   "usd": 261,
+   "km": 3721,
+   "temps_h": 210.1,
+   "etapes": 93,
+   "A": 24,
+   "B": 69,
+   "modes": [
+    "estimation",
+    "bicycle",
+    "bus+accès",
+    "pedestrian"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "nuit": "Battambang",
+     "etapes": 4,
+     "km": 12,
+     "minutes": 355
+    },
+    {
+     "jour": 2,
+     "nuit": "Battambang",
+     "etapes": 1,
+     "km": 259,
+     "minutes": 436
+    },
+    {
+     "jour": 3,
+     "nuit": "Battambang",
+     "etapes": 1,
+     "km": 256,
+     "minutes": 430
+    },
+    {
+     "jour": 4,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 38,
+     "minutes": 502
+    },
+    {
+     "jour": 5,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 226,
+     "minutes": 557
+    },
+    {
+     "jour": 6,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 226,
+     "minutes": 499
+    },
+    {
+     "jour": 7,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 231,
+     "minutes": 515
+    },
+    {
+     "jour": 8,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 230,
+     "minutes": 484
+    },
+    {
+     "jour": 9,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 231,
+     "minutes": 474
+    },
+    {
+     "jour": 10,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 3,
+     "minutes": 108
+    },
+    {
+     "jour": 11,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 233,
+     "minutes": 477
+    },
+    {
+     "jour": 12,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 5,
+     "minutes": 511
+    },
+    {
+     "jour": 13,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 3,
+     "minutes": 492
+    },
+    {
+     "jour": 14,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 68,
+     "minutes": 532
+    },
+    {
+     "jour": 15,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 0,
+     "minutes": 523
+    },
+    {
+     "jour": 16,
+     "nuit": "Siem Reap",
+     "etapes": 4,
+     "km": 34,
+     "minutes": 473
+    },
+    {
+     "jour": 17,
+     "nuit": "Siem Reap",
+     "etapes": 4,
+     "km": 23,
+     "minutes": 518
+    },
+    {
+     "jour": 18,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 20,
+     "minutes": 535
+    },
+    {
+     "jour": 19,
+     "nuit": "Siem Reap",
+     "etapes": 4,
+     "km": 32,
+     "minutes": 491
+    },
+    {
+     "jour": 20,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 9,
+     "minutes": 500
+    },
+    {
+     "jour": 21,
+     "nuit": null,
+     "etapes": 4,
+     "km": 9,
+     "minutes": 398
+    },
+    {
+     "jour": 22,
+     "nuit": null,
+     "etapes": 1,
+     "km": 82,
+     "minutes": 440
+    },
+    {
+     "jour": 23,
+     "nuit": null,
+     "etapes": 2,
+     "km": 77,
+     "minutes": 508
+    },
+    {
+     "jour": 24,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 0,
+     "minutes": 104
+    },
+    {
+     "jour": 25,
+     "nuit": "Siem Reap",
+     "etapes": 1,
+     "km": 137,
+     "minutes": 677
+    },
+    {
+     "jour": 26,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 18,
+     "minutes": 529
+    },
+    {
+     "jour": 27,
+     "nuit": null,
+     "etapes": 4,
+     "km": 3,
+     "minutes": 372
+    },
+    {
+     "jour": 28,
+     "nuit": null,
+     "etapes": 1,
+     "km": 143,
+     "minutes": 764
+    },
+    {
+     "jour": 29,
+     "nuit": null,
+     "etapes": 1,
+     "km": 115,
+     "minutes": 583
+    },
+    {
+     "jour": 30,
+     "nuit": "Kampot",
+     "etapes": 1,
+     "km": 91,
+     "minutes": 542
+    },
+    {
+     "jour": 31,
+     "nuit": "Kampot",
+     "etapes": 1,
+     "km": 248,
+     "minutes": 1215
+    },
+    {
+     "jour": 32,
+     "nuit": "Kampot",
+     "etapes": 2,
+     "km": 62,
+     "minutes": 520
+    },
+    {
+     "jour": 33,
+     "nuit": "Sihanoukville",
+     "etapes": 2,
+     "km": 16,
+     "minutes": 311
+    },
+    {
+     "jour": 34,
+     "nuit": "Sihanoukville",
+     "etapes": 1,
+     "km": 85,
+     "minutes": 280
+    },
+    {
+     "jour": 35,
+     "nuit": "Phnom Penh",
+     "etapes": 1,
+     "km": 63,
+     "minutes": 400
+    },
+    {
+     "jour": 36,
+     "nuit": "Kampong Cham",
+     "etapes": 1,
+     "km": 180,
+     "minutes": 350
+    },
+    {
+     "jour": 37,
+     "nuit": "Phnom Penh",
+     "etapes": 3,
+     "km": 99,
+     "minutes": 529
+    },
+    {
+     "jour": 38,
+     "nuit": null,
+     "etapes": 5,
+     "km": 5,
+     "minutes": 530
+    },
+    {
+     "jour": 39,
+     "nuit": null,
+     "etapes": 1,
+     "km": 64,
+     "minutes": 348
+    },
+    {
+     "jour": 40,
+     "nuit": null,
+     "etapes": 1,
+     "km": 44,
+     "minutes": 278
+    }
+   ]
+  },
+  {
+   "id": "economique-20",
+   "profil": "economique",
+   "jours": 20,
+   "jours_calendrier": 28,
+   "couverture": 96.3,
+   "manquants": 5,
+   "complet": false,
+   "usd": 619,
+   "km": 3362,
+   "temps_h": 178.1,
+   "etapes": 93,
+   "A": 24,
+   "B": 69,
+   "modes": [
+    "estimation",
+    "bicycle",
+    "auto",
+    "pedestrian"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "nuit": null,
+     "etapes": 5,
+     "km": 15,
+     "minutes": 461
+    },
+    {
+     "jour": 2,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 224,
+     "minutes": 531
+    },
+    {
+     "jour": 3,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 23,
+     "minutes": 533
+    },
+    {
+     "jour": 4,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 206,
+     "minutes": 525
+    },
+    {
+     "jour": 5,
+     "nuit": "Siem Reap",
+     "etapes": 2,
+     "km": 183,
+     "minutes": 369
+    },
+    {
+     "jour": 6,
+     "nuit": "Siem Reap",
+     "etapes": 3,
+     "km": 185,
+     "minutes": 495
+    },
+    {
+     "jour": 7,
+     "nuit": "Siem Reap",
+     "etapes": 5,
+     "km": 8,
+     "minutes": 469
+    },
+    {
+     "jour": 8,
+     "nuit": "Battambang",
+     "etapes": 4,
+     "km": 115,
+     "minutes": 488
     },
     {
      "jour": 9,
@@ -1380,7 +2044,7 @@
      "nuit": "Siem Reap",
      "etapes": 4,
      "km": 175,
-     "minutes": 503
+     "minutes": 533
     },
     {
      "jour": 11,
@@ -1393,64 +2057,64 @@
      "jour": 12,
      "nuit": "Siem Reap",
      "etapes": 5,
-     "km": 16,
-     "minutes": 484
+     "km": 43,
+     "minutes": 481
     },
     {
      "jour": 13,
      "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 66,
-     "minutes": 510
+     "etapes": 3,
+     "km": 29,
+     "minutes": 475
     },
     {
      "jour": 14,
      "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 33,
-     "minutes": 516
+     "etapes": 4,
+     "km": 32,
+     "minutes": 465
     },
     {
      "jour": 15,
      "nuit": "Siem Reap",
      "etapes": 5,
-     "km": 32,
-     "minutes": 495
+     "km": 7,
+     "minutes": 469
     },
     {
      "jour": 16,
      "nuit": "Siem Reap",
      "etapes": 5,
-     "km": 7,
-     "minutes": 470
+     "km": 2,
+     "minutes": 472
     },
     {
      "jour": 17,
      "nuit": "Siem Reap",
      "etapes": 5,
-     "km": 2,
-     "minutes": 471
+     "km": 10,
+     "minutes": 475
     },
     {
      "jour": 18,
      "nuit": null,
-     "etapes": 4,
-     "km": 6,
-     "minutes": 365
+     "etapes": 3,
+     "km": 117,
+     "minutes": 433
     },
     {
      "jour": 19,
      "nuit": null,
-     "etapes": 3,
-     "km": 249,
-     "minutes": 487
+     "etapes": 2,
+     "km": 132,
+     "minutes": 295
     },
     {
      "jour": 20,
      "nuit": "Kampong Cham",
-     "etapes": 2,
+     "etapes": 1,
      "km": 246,
-     "minutes": 387
+     "minutes": 357
     },
     {
      "jour": 21,
@@ -1470,567 +2134,10 @@
      "jour": 23,
      "nuit": "Kampot",
      "etapes": 2,
-     "km": 98,
-     "minutes": 361
-    },
-    {
-     "jour": 24,
-     "nuit": "Kampot",
-     "etapes": 1,
-     "km": 334,
-     "minutes": 553
-    },
-    {
-     "jour": 25,
-     "nuit": null,
-     "etapes": 4,
-     "km": 78,
-     "minutes": 505
-    },
-    {
-     "jour": 26,
-     "nuit": "Phnom Penh",
-     "etapes": 3,
-     "km": 231,
-     "minutes": 510
-    },
-    {
-     "jour": 27,
-     "nuit": "Phnom Penh",
-     "etapes": 5,
-     "km": 17,
-     "minutes": 473
-    },
-    {
-     "jour": 28,
-     "nuit": "Phnom Penh",
-     "etapes": 1,
-     "km": 1,
-     "minutes": 91
-    }
-   ]
-  },
-  {
-   "id": "aventure-24",
-   "profil": "aventure",
-   "jours": 24,
-   "jours_calendrier": 45,
-   "couverture": 97.8,
-   "manquants": 3,
-   "complet": false,
-   "usd": 374,
-   "km": 4765,
-   "temps_h": 213.7,
-   "etapes": 95,
-   "A": 24,
-   "B": 71,
-   "modes": [
-    "estimation",
-    "bicycle",
-    "bus+accès",
-    "pedestrian"
-   ],
-   "jours_detail": [
-    {
-     "jour": 1,
-     "nuit": "Battambang",
-     "etapes": 5,
-     "km": 13,
-     "minutes": 449
-    },
-    {
-     "jour": 2,
-     "nuit": "Battambang",
-     "etapes": 1,
-     "km": 248,
-     "minutes": 471
-    },
-    {
-     "jour": 3,
-     "nuit": "Battambang",
-     "etapes": 1,
-     "km": 248,
-     "minutes": 453
-    },
-    {
-     "jour": 4,
-     "nuit": "Battambang",
-     "etapes": 1,
-     "km": 250,
-     "minutes": 430
-    },
-    {
-     "jour": 5,
-     "nuit": "Siem Reap",
-     "etapes": 2,
-     "km": 262,
-     "minutes": 539
-    },
-    {
-     "jour": 6,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 226,
-     "minutes": 511
-    },
-    {
-     "jour": 7,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 226,
-     "minutes": 503
-    },
-    {
-     "jour": 8,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 234,
-     "minutes": 490
-    },
-    {
-     "jour": 9,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 231,
-     "minutes": 485
-    },
-    {
-     "jour": 10,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 230,
-     "minutes": 484
-    },
-    {
-     "jour": 11,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 231,
-     "minutes": 472
-    },
-    {
-     "jour": 12,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 2,
-     "minutes": 106
-    },
-    {
-     "jour": 13,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 236,
-     "minutes": 497
-    },
-    {
-     "jour": 14,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 5,
-     "minutes": 540
-    },
-    {
-     "jour": 15,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 21,
-     "minutes": 538
-    },
-    {
-     "jour": 16,
-     "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 50,
-     "minutes": 499
-    },
-    {
-     "jour": 17,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 0,
-     "minutes": 468
-    },
-    {
-     "jour": 18,
-     "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 34,
-     "minutes": 428
-    },
-    {
-     "jour": 19,
-     "nuit": "Siem Reap",
-     "etapes": 4,
-     "km": 38,
-     "minutes": 488
-    },
-    {
-     "jour": 20,
-     "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 29,
-     "minutes": 507
-    },
-    {
-     "jour": 21,
-     "nuit": "Siem Reap",
-     "etapes": 4,
-     "km": 32,
-     "minutes": 492
-    },
-    {
-     "jour": 22,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 7,
-     "minutes": 492
-    },
-    {
-     "jour": 23,
-     "nuit": null,
-     "etapes": 4,
-     "km": 6,
-     "minutes": 388
-    },
-    {
-     "jour": 24,
-     "nuit": null,
-     "etapes": 1,
-     "km": 82,
-     "minutes": 440
-    },
-    {
-     "jour": 25,
-     "nuit": null,
-     "etapes": 2,
-     "km": 77,
-     "minutes": 508
-    },
-    {
-     "jour": 26,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 0,
-     "minutes": 104
-    },
-    {
-     "jour": 27,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 137,
-     "minutes": 677
-    },
-    {
-     "jour": 28,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 18,
-     "minutes": 529
-    },
-    {
-     "jour": 29,
-     "nuit": null,
-     "etapes": 4,
-     "km": 3,
-     "minutes": 372
-    },
-    {
-     "jour": 30,
-     "nuit": null,
-     "etapes": 1,
-     "km": 143,
-     "minutes": 704
-    },
-    {
-     "jour": 31,
-     "nuit": null,
-     "etapes": 1,
-     "km": 115,
-     "minutes": 583
-    },
-    {
-     "jour": 32,
-     "nuit": "Kampot",
-     "etapes": 1,
-     "km": 91,
-     "minutes": 542
-    },
-    {
-     "jour": 33,
-     "nuit": "Kampot",
-     "etapes": 1,
-     "km": 248,
-     "minutes": 1215
-    },
-    {
-     "jour": 34,
-     "nuit": "Koh Kong",
-     "etapes": 1,
-     "km": 26,
-     "minutes": 228
-    },
-    {
-     "jour": 35,
-     "nuit": null,
-     "etapes": 1,
-     "km": 139,
-     "minutes": 412
-    },
-    {
-     "jour": 36,
-     "nuit": "Sihanoukville",
-     "etapes": 1,
-     "km": 46,
-     "minutes": 352
-    },
-    {
-     "jour": 37,
-     "nuit": "Sihanoukville",
-     "etapes": 1,
-     "km": 59,
-     "minutes": 223
-    },
-    {
-     "jour": 38,
-     "nuit": "Kampot",
-     "etapes": 1,
-     "km": 63,
-     "minutes": 413
-    },
-    {
-     "jour": 39,
-     "nuit": "Kampot",
-     "etapes": 2,
-     "km": 171,
-     "minutes": 516
-    },
-    {
-     "jour": 40,
-     "nuit": "Phnom Penh",
-     "etapes": 1,
-     "km": 82,
-     "minutes": 215
-    },
-    {
-     "jour": 41,
-     "nuit": "Phnom Penh",
-     "etapes": 2,
-     "km": 187,
-     "minutes": 458
-    },
-    {
-     "jour": 42,
-     "nuit": "Kampong Cham",
-     "etapes": 4,
-     "km": 2,
-     "minutes": 377
-    },
-    {
-     "jour": 43,
-     "nuit": null,
-     "etapes": 2,
-     "km": 83,
-     "minutes": 369
-    },
-    {
-     "jour": 44,
-     "nuit": null,
-     "etapes": 1,
-     "km": 55,
-     "minutes": 311
-    },
-    {
-     "jour": 45,
-     "nuit": null,
-     "etapes": 1,
-     "km": 34,
-     "minutes": 238
-    }
-   ]
-  },
-  {
-   "id": "economique-19",
-   "profil": "economique",
-   "jours": 19,
-   "jours_calendrier": 28,
-   "couverture": 97,
-   "manquants": 4,
-   "complet": false,
-   "usd": 609,
-   "km": 3172,
-   "temps_h": 170.1,
-   "etapes": 94,
-   "A": 24,
-   "B": 70,
-   "modes": [
-    "estimation",
-    "bicycle",
-    "auto",
-    "pedestrian"
-   ],
-   "jours_detail": [
-    {
-     "jour": 1,
-     "nuit": null,
-     "etapes": 5,
-     "km": 15,
-     "minutes": 416
-    },
-    {
-     "jour": 2,
-     "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 227,
+     "km": 193,
      "minutes": 524
     },
     {
-     "jour": 3,
-     "nuit": "Siem Reap",
-     "etapes": 2,
-     "km": 189,
-     "minutes": 387
-    },
-    {
-     "jour": 4,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 179,
-     "minutes": 287
-    },
-    {
-     "jour": 5,
-     "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 187,
-     "minutes": 467
-    },
-    {
-     "jour": 6,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 5,
-     "minutes": 526
-    },
-    {
-     "jour": 7,
-     "nuit": "Battambang",
-     "etapes": 4,
-     "km": 3,
-     "minutes": 368
-    },
-    {
-     "jour": 8,
-     "nuit": "Battambang",
-     "etapes": 2,
-     "km": 200,
-     "minutes": 408
-    },
-    {
-     "jour": 9,
-     "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 222,
-     "minutes": 525
-    },
-    {
-     "jour": 10,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 50,
-     "minutes": 512
-    },
-    {
-     "jour": 11,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 15,
-     "minutes": 483
-    },
-    {
-     "jour": 12,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 5,
-     "minutes": 482
-    },
-    {
-     "jour": 13,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 66,
-     "minutes": 485
-    },
-    {
-     "jour": 14,
-     "nuit": "Siem Reap",
-     "etapes": 4,
-     "km": 29,
-     "minutes": 481
-    },
-    {
-     "jour": 15,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 34,
-     "minutes": 497
-    },
-    {
-     "jour": 16,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 7,
-     "minutes": 476
-    },
-    {
-     "jour": 17,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 1,
-     "minutes": 464
-    },
-    {
-     "jour": 18,
-     "nuit": null,
-     "etapes": 4,
-     "km": 122,
-     "minutes": 468
-    },
-    {
-     "jour": 19,
-     "nuit": null,
-     "etapes": 2,
-     "km": 132,
-     "minutes": 295
-    },
-    {
-     "jour": 20,
-     "nuit": null,
-     "etapes": 2,
-     "km": 352,
-     "minutes": 498
-    },
-    {
-     "jour": 21,
-     "nuit": "Koh Kong",
-     "etapes": 1,
-     "km": 170,
-     "minutes": 362
-    },
-    {
-     "jour": 22,
-     "nuit": "Sihanoukville",
-     "etapes": 2,
-     "km": 189,
-     "minutes": 509
-    },
-    {
-     "jour": 23,
-     "nuit": "Kampot",
-     "etapes": 2,
-     "km": 98,
-     "minutes": 361
-    },
-    {
      "jour": 24,
      "nuit": "Kampot",
      "etapes": 1,
@@ -2039,355 +2146,31 @@
     },
     {
      "jour": 25,
-     "nuit": null,
-     "etapes": 4,
-     "km": 78,
-     "minutes": 505
+     "nuit": "Kampot",
+     "etapes": 3,
+     "km": 71,
+     "minutes": 431
     },
     {
      "jour": 26,
      "nuit": "Phnom Penh",
      "etapes": 3,
-     "km": 231,
-     "minutes": 510
-    },
-    {
-     "jour": 27,
-     "nuit": "Phnom Penh",
-     "etapes": 5,
-     "km": 17,
-     "minutes": 473
-    },
-    {
-     "jour": 28,
-     "nuit": "Phnom Penh",
-     "etapes": 1,
-     "km": 1,
-     "minutes": 91
-    }
-   ]
-  },
-  {
-   "id": "aventure-23",
-   "profil": "aventure",
-   "jours": 23,
-   "jours_calendrier": 43,
-   "couverture": 96.3,
-   "manquants": 5,
-   "complet": false,
-   "usd": 371,
-   "km": 4707,
-   "temps_h": 205.7,
-   "etapes": 93,
-   "A": 24,
-   "B": 69,
-   "modes": [
-    "estimation",
-    "bicycle",
-    "bus+accès",
-    "pedestrian"
-   ],
-   "jours_detail": [
-    {
-     "jour": 1,
-     "nuit": "Battambang",
-     "etapes": 5,
-     "km": 13,
-     "minutes": 449
-    },
-    {
-     "jour": 2,
-     "nuit": "Battambang",
-     "etapes": 1,
-     "km": 248,
-     "minutes": 471
-    },
-    {
-     "jour": 3,
-     "nuit": "Battambang",
-     "etapes": 1,
-     "km": 248,
-     "minutes": 453
-    },
-    {
-     "jour": 4,
-     "nuit": "Battambang",
-     "etapes": 1,
-     "km": 250,
-     "minutes": 430
-    },
-    {
-     "jour": 5,
-     "nuit": "Siem Reap",
-     "etapes": 2,
-     "km": 262,
+     "km": 204,
      "minutes": 539
     },
     {
-     "jour": 6,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 226,
-     "minutes": 511
-    },
-    {
-     "jour": 7,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 226,
-     "minutes": 503
-    },
-    {
-     "jour": 8,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 234,
-     "minutes": 490
-    },
-    {
-     "jour": 9,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 231,
-     "minutes": 485
-    },
-    {
-     "jour": 10,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 230,
-     "minutes": 484
-    },
-    {
-     "jour": 11,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 231,
-     "minutes": 472
-    },
-    {
-     "jour": 12,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 2,
-     "minutes": 106
-    },
-    {
-     "jour": 13,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 236,
-     "minutes": 497
-    },
-    {
-     "jour": 14,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 5,
-     "minutes": 540
-    },
-    {
-     "jour": 15,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 21,
-     "minutes": 538
-    },
-    {
-     "jour": 16,
-     "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 50,
-     "minutes": 499
-    },
-    {
-     "jour": 17,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 0,
-     "minutes": 468
-    },
-    {
-     "jour": 18,
-     "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 34,
-     "minutes": 428
-    },
-    {
-     "jour": 19,
-     "nuit": "Siem Reap",
-     "etapes": 4,
-     "km": 38,
-     "minutes": 488
-    },
-    {
-     "jour": 20,
-     "nuit": "Siem Reap",
-     "etapes": 3,
-     "km": 29,
-     "minutes": 507
-    },
-    {
-     "jour": 21,
-     "nuit": "Siem Reap",
-     "etapes": 4,
-     "km": 32,
-     "minutes": 492
-    },
-    {
-     "jour": 22,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 7,
-     "minutes": 492
-    },
-    {
-     "jour": 23,
-     "nuit": null,
-     "etapes": 4,
-     "km": 6,
-     "minutes": 388
-    },
-    {
-     "jour": 24,
-     "nuit": null,
-     "etapes": 1,
-     "km": 82,
-     "minutes": 440
-    },
-    {
-     "jour": 25,
-     "nuit": null,
-     "etapes": 2,
-     "km": 77,
-     "minutes": 508
-    },
-    {
-     "jour": 26,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 0,
-     "minutes": 104
-    },
-    {
      "jour": 27,
-     "nuit": "Siem Reap",
-     "etapes": 1,
-     "km": 137,
-     "minutes": 677
+     "nuit": "Phnom Penh",
+     "etapes": 4,
+     "km": 135,
+     "minutes": 510
     },
     {
      "jour": 28,
-     "nuit": "Siem Reap",
-     "etapes": 5,
-     "km": 18,
-     "minutes": 529
-    },
-    {
-     "jour": 29,
-     "nuit": null,
-     "etapes": 4,
-     "km": 3,
-     "minutes": 372
-    },
-    {
-     "jour": 30,
-     "nuit": null,
-     "etapes": 1,
-     "km": 143,
-     "minutes": 704
-    },
-    {
-     "jour": 31,
-     "nuit": null,
-     "etapes": 1,
-     "km": 115,
-     "minutes": 583
-    },
-    {
-     "jour": 32,
-     "nuit": "Kampot",
-     "etapes": 1,
-     "km": 91,
-     "minutes": 542
-    },
-    {
-     "jour": 33,
-     "nuit": "Kampot",
-     "etapes": 1,
-     "km": 248,
-     "minutes": 1215
-    },
-    {
-     "jour": 34,
-     "nuit": "Koh Kong",
-     "etapes": 1,
-     "km": 26,
-     "minutes": 228
-    },
-    {
-     "jour": 35,
-     "nuit": "Sihanoukville",
-     "etapes": 1,
-     "km": 139,
-     "minutes": 415
-    },
-    {
-     "jour": 36,
-     "nuit": "Sihanoukville",
-     "etapes": 1,
-     "km": 59,
-     "minutes": 223
-    },
-    {
-     "jour": 37,
-     "nuit": "Kampot",
-     "etapes": 1,
-     "km": 63,
-     "minutes": 413
-    },
-    {
-     "jour": 38,
-     "nuit": "Kampot",
-     "etapes": 2,
-     "km": 171,
-     "minutes": 516
-    },
-    {
-     "jour": 39,
-     "nuit": "Phnom Penh",
-     "etapes": 1,
-     "km": 82,
-     "minutes": 215
-    },
-    {
-     "jour": 40,
      "nuit": "Phnom Penh",
      "etapes": 2,
-     "km": 187,
-     "minutes": 458
-    },
-    {
-     "jour": 41,
-     "nuit": "Kampong Cham",
-     "etapes": 4,
-     "km": 2,
-     "minutes": 377
-    },
-    {
-     "jour": 42,
-     "nuit": null,
-     "etapes": 2,
-     "km": 83,
-     "minutes": 369
-    },
-    {
-     "jour": 43,
-     "nuit": null,
-     "etapes": 1,
-     "km": 55,
-     "minutes": 311
+     "km": 1,
+     "minutes": 181
     }
    ]
   }

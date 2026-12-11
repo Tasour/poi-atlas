@@ -129,6 +129,11 @@
       </div>
 
       <!-- vue d'ensemble -->
+      <div class="bandeau-publier" id="bandeau-publier" hidden>
+        <p><strong>Campagne terminée.</strong> Publier produit le master, construit les données et la tuile.</p>
+        <button type="button" class="bouton" id="publier-apercu">Publier</button>
+      </div>
+
       <div class="panneaux" role="tabpanel" id="vue-apercu" aria-labelledby="tab-apercu" tabindex="0" hidden>
         <section class="carte etapes" aria-labelledby="t-etapes">
           <h2 id="t-etapes">Étapes</h2>
@@ -162,8 +167,10 @@
           <dl class="compteurs" id="sante"></dl>
         </section>
 
+        <div class="rangee-bas">
         <section class="carte flux" aria-labelledby="t-flux">
           <h2 id="t-flux">Derniers éléments</h2>
+          <p class="flux-etat" id="flux-etat" role="status" aria-live="polite">—</p>
           <ul id="flux" class="flux-liste" tabindex="0" aria-label="Derniers éléments collectés"></ul>
         </section>
 
@@ -183,6 +190,7 @@
           </div>
           <ol id="log" class="log" tabindex="0" aria-label="Journal du run"></ol>
         </section>
+        </div>
       </div>
 
       <!-- vivier -->

@@ -63,14 +63,20 @@ test('la mosaique montre les projets et une tuile de creation', async () => {
   }
 });
 
-test('le formulaire de creation valide ses champs cote client', async () => {
+test('le formulaire ne demande qu un nom et deduit le reste', async () => {
   const { contexte, page } = await ouvrir('/app/nouveau.html');
   try {
-    await page.fill('#nom', 'Thaïlande');
-    await page.fill('#slug', 'Thailande!');
-    await page.click('#valider');
-    const erreur = await page.textContent('#erreur');
-    assert.match(erreur, /slug|invalide|pattern/i);
+    // le contrat a changé : un seul champ, et le bouton reste inactif tant que rien
+    // n'est déduit. Les champs slug/bbox sont derrière « Modifier ».
+    assert.equal(await page.locator('.champ-unique input').count(), 1);
+    assert.equal(await page.locator('#valider').isDisabled(), true);
+
+    // une résolution réelle : « Malaisie » doit remplir la fiche
+    const r = await page.request.post(`${url}/api/resoudre`, { data: { nom: 'Malaisie' } });
+    assert.equal(r.status(), 200, await r.text());
+    const d = await r.json();
+    assert.match(d.pays_qid, /^Q\d+$/);
+    assert.equal(d.bbox.length, 4);
   } finally {
     await contexte.close();
   }

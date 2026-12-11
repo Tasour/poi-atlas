@@ -55,7 +55,7 @@ export function normaliser(texte) {
 }
 
 export function etatParDefaut() {
-  return { tiers: new Set(TIERS_PAR_DEFAUT), cat: '', q: '' };
+  return { tiers: new Set(TIERS_PAR_DEFAUT), cat: '', q: '', plan: '' };
 }
 
 /** `#t=ab&c=temple&q=angkor` → état. Accepte aussi `#` vide. */
@@ -74,6 +74,8 @@ export function lireHash(hash) {
     tiers: tiers.size ? tiers : new Set(TIERS),
     cat: CATEGORIES.includes(cat) ? cat : '',
     q: (params.get('q') ?? '').trim(),
+    // le plan d'itinéraire affiché fait partie de l'état : un lien doit pouvoir le rouvrir
+    plan: (params.get('plan') ?? '').trim(),
   };
 }
 
@@ -87,6 +89,7 @@ export function ecrireHash(etat) {
   if (tiers.join('') !== defaut.join('')) params.set('t', tiers.join('').toLowerCase());
   if (etat.cat) params.set('c', etat.cat);
   if (etat.q) params.set('q', etat.q);
+  if (etat.plan) params.set('plan', etat.plan);
   const s = params.toString();
   return s ? `#${s}` : '';
 }

@@ -133,6 +133,29 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
       return json(res, 200, { projets, mode: 'local' });
     }
 
+    // « Malaisie » → fiche complète : le formulaire ne demande plus qu'un nom
+    if (url.pathname === '/api/resoudre' && req.method === 'POST') {
+      const corps = await lireCorps(req);
+      const { resoudreDestination } = await import('./destination.mjs');
+      const r = await resoudreDestination(corps.nom, {
+        cache: join(racine, '.cache', 'nominatim'),
+      });
+      // l'API expose la bbox comme un tableau : le client ne doit pas connaître la forme
+      // interne de la résolution (mesuré : « object is not iterable » côté formulaire)
+      if (!r.ok) return json(res, 422, r);
+      return json(res, 200, {
+        ok: true,
+        slug: r.slug,
+        nom: r.nom,
+        nom_en: r.nom_en,
+        pays_qid: r.pays_qid,
+        langues: r.langues,
+        bbox: r.bbox.bbox,
+        bbox_source: r.bbox.source,
+        source: r.source,
+      });
+    }
+
     if (url.pathname === '/api/projets' && req.method === 'POST') {
       const corps = await lireCorps(req);
       const projet = {

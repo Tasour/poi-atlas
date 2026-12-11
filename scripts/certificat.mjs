@@ -8,7 +8,7 @@
  *
  *   node scripts/certificat.mjs --run <id>
  */
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { listingsLieu } from '../tools/wikivoyage.mjs';
@@ -211,7 +211,14 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     slug: master.destination.slug,
   });
 
+  // un certificat **par destination** : sans lui, la tuile Thaïlande affiche un nombre de
+  // lieux sans dire si elle est complète. `data/certificat.json` reste le dernier calcul,
+  // pour ne pas casser les lecteurs existants.
+  const slug = String(run).replace(/^[0-9]{8}T[0-9]{6}-/, '');
+  mkdirSync(join(RACINE, 'data', slug), { recursive: true });
+  writeFileSync(join(RACINE, 'data', slug, 'certificat.json'), JSON.stringify(cert, null, 1));
   writeFileSync(join(RACINE, 'data', 'certificat.json'), JSON.stringify(cert, null, 1));
+  console.log(`→ data/${slug}/certificat.json`);
   const bloquantes = cert.lignes.filter((l) => l.bloquant);
   console.log(
     `${cert.complet ? '✓' : '✗'} certificat — ${bloquantes.filter((l) => l.ok).length}/${bloquantes.length} conditions bloquantes vertes`,

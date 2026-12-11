@@ -1,85 +1,110 @@
 /**
- * app/nouveau.js — créer un projet, puis lancer sa première collecte.
+ * app/nouveau.js — un seul champ, le reste déduit.
  *
- * Deux appels, deux échecs possibles et distincts : la fiche (409 si le slug existe) et la
- * campagne (409 si une collecte tourne déjà). On ne redirige que si les deux ont réussi —
- * sinon on perdrait le formulaire saisi pour un message d'erreur.
+ * « Malaisie » → Q833, bbox réelle (Nominatim), langues (Wikidata), slug. Le formulaire
+ * complet reste accessible derrière « Modifier », parce qu'une déduction ratée ne doit
+ * jamais bloquer la création d'un projet.
  */
 import { monterNav } from './js/nav.mjs';
 
 monterNav();
 
 const $ = (s) => document.querySelector(s);
+const form = $('#form');
+const nom = $('#nom');
+const resume = $('#resume');
+const erreurEl = $('#erreur');
+const bouton = $('#valider');
+const avance = $('#avance');
+
+let deduit = null;
+let minuteur = null;
+
 const erreur = (texte) => {
-  const p = $('#erreur');
-  p.hidden = !texte;
-  p.textContent = texte ?? '';
+  erreurEl.hidden = !texte;
+  erreurEl.textContent = texte ?? '';
 };
 
-// le slug se déduit du nom, sans accents ni espaces
-const slugifier = (texte) =>
-  texte
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '')
-    .slice(0, 40);
+const remplirAvance = (d) => {
+  $('#slug').value = d.slug ?? '';
+  $('#qid').value = d.pays_qid ?? '';
+  $('#langues').value = (d.langues ?? []).join(', ');
+  const [ouest, sud, est, nord] = d.bbox ?? [];
+  $('#ouest').value = ouest ?? '';
+  $('#sud').value = sud ?? '';
+  $('#est').value = est ?? '';
+  $('#nord').value = nord ?? '';
+};
 
-let slugTouche = false;
-$('#slug').addEventListener('input', () => {
-  slugTouche = true;
-});
-$('#nom').addEventListener('input', (e) => {
-  if (!slugTouche) $('#slug').value = slugifier(e.target.value);
-});
+async function resoudre(texte) {
+  const r = await fetch('/api/resoudre', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ nom: texte }),
+  });
+  const d = await r.json();
+  if (!r.ok || !d.ok) {
+    bouton.disabled = true;
+    avance.hidden = true;
+    resume.textContent = '';
+    erreur(
+      d.raison
+        ? `Impossible de déduire : ${d.raison}. Utilise un autre nom, ou vérifie le pilotage local.`
+        : 'Résolution indisponible : le pilotage local doit être actif pour interroger Wikidata.',
+    );
+    return;
+  }
 
-$('#formulaire').addEventListener('submit', async (e) => {
-  e.preventDefault();
   erreur(null);
-  const bouton = $('#valider');
+  deduit = d;
+  remplirAvance(d);
+  avance.hidden = false;
+  bouton.disabled = false;
+
+  const [ouest, sud, est, nord] = d.bbox;
+  resume.textContent =
+    `✓ ${d.nom} · ${d.pays_qid} · ` +
+    `${ouest.toFixed(1)}–${est.toFixed(1)} E / ${sud.toFixed(1)}–${nord.toFixed(1)} N · ` +
+    `${d.langues.join(', ')}`;
+}
+
+nom.addEventListener('input', () => {
+  clearTimeout(minuteur);
+  bouton.disabled = true;
+  erreur(null);
+  const texte = nom.value.trim();
+  if (texte.length < 2) {
+    resume.textContent = '';
+    avance.hidden = true;
+    return;
+  }
+  resume.textContent = 'Recherche…';
+  // une résolution par pause de saisie : deux sources interrogées, on ne les martèle pas
+  minuteur = setTimeout(() => resoudre(texte).catch((e) => erreur(`Réseau : ${e.message}`)), 500);
+});
+
+form.addEventListener('submit', async (evenement) => {
+  evenement.preventDefault();
+  if (!deduit) return;
   bouton.disabled = true;
   bouton.textContent = 'Création…';
 
   const projet = {
-    nom: $('#nom').value.trim(),
-    slug: $('#slug').value.trim(),
-    pays_qid: $('#pays_qid').value.trim().toUpperCase(),
+    nom: deduit.nom,
+    slug: $('#slug').value || deduit.slug,
+    pays_qid: $('#qid').value || deduit.pays_qid,
+    nom_en: deduit.nom_en,
+    langues: $('#langues').value
+      .split(',')
+      .map((l) => l.trim())
+      .filter(Boolean),
     bbox: [
       Number($('#ouest').value),
       Number($('#sud').value),
       Number($('#est').value),
       Number($('#nord').value),
     ],
-    langues: $('#langues')
-      .value.split(',')
-      .map((l) => l.trim().toLowerCase())
-      .filter(Boolean),
-    presets: {
-      pages: Number($('#pages').value),
-      profondeur: Number($('#profondeur').value),
-      parDomaine: Number($('#parDomaine').value),
-      delaiParHote: Number($('#delaiParHote').value),
-      sources: [
-        'wikidata',
-        'overpass',
-        'wikivoyage',
-        ...($('#serp').checked ? ['serp'] : []),
-      ],
-      ia: $('#ia').checked,
-    },
   };
-
-  // le serveur nettoie le slug, mais le corriger en silence est surprenant : on refuse
-  // et on dit pourquoi, avant tout appel réseau
-  if (!/^[a-z0-9][a-z0-9-]{1,40}$/.test(projet.slug)) {
-    erreur(
-      'Identifiant invalide : minuscules, chiffres et tirets uniquement (2 à 41 caractères).',
-    );
-    bouton.disabled = false;
-    bouton.textContent = 'Valider et lancer la collecte';
-    return;
-  }
 
   try {
     const creation = await fetch('/api/projets', {
@@ -87,27 +112,23 @@ $('#formulaire').addEventListener('submit', async (e) => {
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify(projet),
     });
-    const docCreation = await creation.json();
+    const d = await creation.json();
     if (!creation.ok) {
-      erreur((docCreation.erreurs ?? [docCreation.erreur ?? `HTTP ${creation.status}`]).join(' · '));
+      erreur(`Création refusée : ${d.erreurs?.join(' · ') ?? d.erreur ?? creation.status}`);
       return;
     }
 
-    bouton.textContent = 'Lancement de la collecte…';
-    const lancement = await fetch('/campagne', {
+    const campagne = await fetch('/campagne', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ slug: projet.slug, ...projet.presets }),
+      body: JSON.stringify({ slug: projet.slug, pages: 6000, profondeur: 2 }),
     });
-    const docLancement = await lancement.json();
-    if (!lancement.ok) {
-      erreur(
-        `Le projet est créé, mais la collecte n'a pas démarré : ${docLancement.erreur ?? lancement.status}`,
-      );
+    const c = await campagne.json();
+    if (!campagne.ok) {
+      erreur(`Projet créé, mais collecte refusée : ${c.erreur ?? campagne.status}`);
       return;
     }
-
-    location.href = `console/index.html?vue=apercu&run=${encodeURIComponent(docLancement.id)}`;
+    location.href = `console/index.html?vue=apercu&run=${encodeURIComponent(c.id)}`;
   } catch (e) {
     erreur(`Réseau : ${e.message}`);
   } finally {

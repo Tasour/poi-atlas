@@ -947,3 +947,129 @@ body.avec-nav-flottante .filtres {
   color: var(--encre-doux);
   font-size: 0.84rem;
 }
+
+/* --- infobulle ------------------------------------------------------------- */
+
+.infobulle {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 20;
+  max-width: 280px;
+  padding: var(--e2) var(--e3);
+  border: 1px solid var(--bord);
+  border-radius: var(--r1);
+  background: var(--surface);
+  box-shadow: 0 6px 24px var(--ombre-forte);
+  pointer-events: none;
+}
+
+.infobulle-titre {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+
+.infobulle-sous,
+.infobulle-etape {
+  margin: 2px 0 0;
+  font-size: 0.76rem;
+  color: var(--encre-doux);
+}
+
+/* --- mosaïque d'une grappe ------------------------------------------------- */
+
+.dialogue-grappe {
+  max-width: 720px;
+  width: calc(100vw - 32px);
+  max-height: 82dvh;
+  overflow: auto;
+  padding: var(--e5);
+  border: 1px solid var(--bord);
+  border-radius: var(--r2);
+  background: var(--surface);
+  color: var(--encre);
+}
+
+.dialogue-grappe::backdrop {
+  background: var(--voile-forte);
+}
+
+.dialogue-grappe h2 {
+  margin: 0 0 var(--e1);
+  font-family: var(--f-titre);
+  font-size: 1.25rem;
+}
+
+.mosaique {
+  list-style: none;
+  margin: var(--e3) 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: var(--e3);
+}
+
+.vignette {
+  display: grid;
+  gap: 4px;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--bord);
+  border-radius: var(--r1);
+  background: var(--surface);
+  color: var(--encre);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  min-height: var(--tap-min);
+}
+
+.vignette:hover,
+.vignette:focus-visible {
+  border-color: var(--encre);
+}
+
+.vignette img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.vignette-sans {
+  min-height: 110px;
+  background: var(--surface-2);
+}
+
+.vignette-nom {
+  padding: 0 var(--e2);
+  font-size: 0.8rem;
+}
+
+.vignette-tier {
+  margin: 0 var(--e2) var(--e2);
+  font-family: var(--f-mono);
+  font-size: 0.68rem;
+  color: var(--encre-doux);
+}
+
+.vignette-tier.tier-a {
+  color: var(--tier-a);
+}
+
+.vignette-tier.tier-b {
+  color: var(--tier-b-texte, var(--tier-b));
+}
+
+.vignette-sans {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 110px;
+  background: var(--surface-2);
+  color: var(--encre-doux);
+  font-family: var(--f-mono);
+  font-size: 0.7rem;
+}

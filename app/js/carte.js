@@ -155,6 +155,34 @@ function ajouterCouches() {
     },
   });
 
+  // Les noms ne s'affichent qu'à partir du zoom 9 et pour A et B : 732 libellés de tier C
+  // transforment la carte en bouillie. `text-allow-overlap: false` laisse MapLibre masquer
+  // les noms qui se heurtent plutôt que de les empiler.
+  carte.addLayer({
+    id: 'points-noms',
+    type: 'symbol',
+    source: 'pois',
+    minzoom: 9,
+    filter: ['all', ['!', ['has', 'point_count']], ['in', ['get', 'tier'], ['literal', ['A', 'B']]]],
+    layout: {
+      'text-field': ['get', 'nom'],
+      'text-font': ['Noto Sans Regular'],
+      'text-size': 11,
+      'text-offset': [0, 1.1],
+      'text-anchor': 'top',
+      'text-allow-overlap': false,
+      'text-ignore-placement': false,
+      'text-optional': true,
+      'symbol-sort-key': ['match', ['get', 'tier'], 'A', 0, 'B', 1, 2],
+    },
+    paint: {
+      'text-color': token('--encre'),
+      'text-halo-color': token('--surface'),
+      'text-halo-width': 2,
+      'text-halo-blur': 0.4,
+    },
+  });
+
   carte.addLayer({
     id: 'grappes',
     type: 'circle',
@@ -189,9 +217,16 @@ function ajouterCouches() {
     filter: ['!', ['has', 'point_count']],
     paint: {
       'circle-color': tete(),
-      'circle-radius': 8,
-      'circle-stroke-width': 2,
-      'circle-stroke-color': COULEURS().halo,
+      // un point « limite » (à moins de 2 km d'une frontière) porte un anneau d'alerte :
+      // la donnée existait, la carte l'ignorait
+      'circle-radius': ['case', ['has', 'limite'], 9, 8],
+      'circle-stroke-width': ['case', ['has', 'limite'], 3, 2],
+      'circle-stroke-color': [
+        'case',
+        ['has', 'limite'],
+        token('--alerte'),
+        COULEURS().halo,
+      ],
     },
   });
 }
@@ -643,7 +678,7 @@ async function construireCarte(fond, meta) {
     // et on ne lit plus sa silhouette
     carte.setZoom(carte.getZoom() - 0.4);
     // ordre visuel explicite : grappes et points au-dessus, tracé en dessous
-    for (const id of ['grappes', 'grappes-nombre', 'points']) {
+    for (const id of ['points-noms', 'grappes', 'grappes-nombre', 'points']) {
       if (carte.getLayer(id)) carte.moveLayer(id);
     }
     carte.getCanvas().setAttribute('aria-label', 'Carte des lieux');
@@ -659,17 +694,6 @@ async function construireCarte(fond, meta) {
     };
     resolve();
   });
-  });
-
-  carte.on('click', 'grappes', async (e) => {
-    const f = carte.queryRenderedFeatures(e.point, { layers: ['grappes'] })[0];
-    if (!f) return;
-    const source = carte.getSource('pois');
-    const zoom = await source.getClusterExpansionZoom(f.properties.cluster_id);
-    carte.easeTo({
-      center: f.geometry.coordinates,
-      zoom: Number.isFinite(zoom) ? Math.min(zoom, 15) : Math.min(carte.getZoom() + 2, 15),
-    });
   });
 
   carte.on('click', 'points', (e) => {
@@ -716,6 +740,8 @@ async function demarrer() {
     const fond = await choisirFondPartage(fondImpose, document.documentElement.dataset.theme);
     await construireCarte(fond, meta);
     await chargerItineraire();
+    monterInfobulle();
+    monterMosaique();
     monterRelance();
     brancherFiltres();
     panneau.classList.remove('ouvert');
@@ -736,6 +762,249 @@ async function demarrer() {
 
 demarrer();
 enregistrer();
+
+/** 300 m s'écrit en mètres ; 12,4 km en kilomètres. */
+function formatDistance(km) {
+  const n = Number(km ?? 0);
+  if (!Number.isFinite(n)) return '—';
+  if (n < 1) return `${Math.round(n * 1000)} m`;
+  return `${n.toFixed(n < 10 ? 1 : 0).replace('.', ',')} km`;
+}
+
+/** Une durée courte s'écrit en minutes : « 0 h » pour 25 min était faux. */
+function formatDuree(h) {
+  const n = Number(h ?? 0);
+  if (!Number.isFinite(n) || n <= 0) return 'sur place';
+  if (n < 1) return `${Math.round(n * 60)} min`;
+  const heures = Math.floor(n);
+  const minutes = Math.round((n - heures) * 60);
+  return minutes ? `${heures} h ${String(minutes).padStart(2, '0')}` : `${heures} h`;
+}
+
+// ---------------------------------------------------------------- infobulle et grappes
+
+/**
+ * Infobulle au survol. Un seul élément réutilisé, alimenté au plus toutes les 60 ms :
+ * créer un DOM par mouvement de souris fait ramer la carte.
+ * Elle est `aria-hidden` — le même contenu est dans la liste, atteignable au clavier.
+ */
+function monterInfobulle() {
+  const bulle = $('#infobulle');
+  if (!bulle) return;
+  let dernier = 0;
+  let position = { x: 0, y: 0 };
+
+  const remplir = (p) => {
+    bulle.replaceChildren();
+    const titre = document.createElement('p');
+    titre.className = 'infobulle-titre';
+    titre.textContent = p.nom;
+    const sous = document.createElement('p');
+    sous.className = 'infobulle-sous';
+    sous.textContent = `${libelle(p.cat) ?? p.cat} · tier ${p.tier}`;
+    bulle.append(titre, sous);
+
+    if (p.limite) {
+      const alerte = document.createElement('p');
+      alerte.className = 'infobulle-etape';
+      alerte.textContent = `à ${p.limite} km d’une frontière — à vérifier`;
+      bulle.append(alerte);
+    }
+
+    // si le lieu est dans le plan affiché, on le dit : c'est ce qui relie carte et itinéraire
+    const plan = plansDisponibles.find((x) => x.id === planActif);
+    if (plan) {
+      const j = plan.jours_detail?.find((jour) => jour.jour && jour.nuit !== undefined);
+      const etape = (itineraire?.itineraire?.etapes ?? []).find((e) => e.id === p.id);
+      if (etape) {
+        const ligne = document.createElement('p');
+        ligne.className = 'infobulle-etape';
+        ligne.textContent = `J${etape.jour ?? '?'} · ${etape.mode} · ${Math.round(etape.usd ?? 0)} $`;
+        bulle.append(ligne);
+      } else if (j) {
+        /* le tracé du plan n'est pas indexé par id : on n'invente rien */
+      }
+    }
+  };
+
+  /** Détail d'un tronçon : mode, destination, distance, durée, coût, jour. */
+  const remplirTrace = (props) => {
+    bulle.replaceChildren();
+    const titre = document.createElement('p');
+    titre.className = 'infobulle-titre';
+    titre.textContent = `${props.mode ?? 'trajet'} · ${formatDistance(props.km)}`;
+    const ligne2 = document.createElement('p');
+    ligne2.className = 'infobulle-sous';
+    ligne2.textContent =
+      `vers ${props.vers ?? '—'}` +
+      (props.h ? ` · ${formatDuree(props.h)}` : '') +
+      (props.usd ? ` · ${Math.round(props.usd)} $` : '');
+    bulle.append(titre, ligne2);
+
+    if (props.jour) {
+      const jour = document.createElement('p');
+      jour.className = 'infobulle-etape';
+      jour.textContent = `J${props.jour}`;
+      bulle.append(jour);
+    }
+    if (props.geometrie === 'vol d’oiseau') {
+      const note = document.createElement('p');
+      note.className = 'infobulle-etape';
+      note.textContent = 'vol : ligne droite, pas un itinéraire routier';
+      bulle.append(note);
+    }
+  };
+
+  const placer = () => {
+    const marge = 14;
+    const largeur = bulle.offsetWidth;
+    const hauteur = bulle.offsetHeight;
+    const x = Math.min(position.x + marge, window.innerWidth - largeur - 8);
+    const y = Math.max(8, position.y - hauteur - marge);
+    bulle.style.transform = `translate(${Math.max(8, x)}px, ${y}px)`;
+  };
+
+  const surTrace = (e) => {
+    const maintenant = performance.now();
+    if (maintenant - dernier < 60) return;
+    dernier = maintenant;
+    const f = e.features?.[0];
+    if (!f) return;
+    remplirTrace(f.properties ?? {});
+    position = { x: e.point.x, y: e.point.y };
+    bulle.hidden = false;
+    placer();
+  };
+
+  const surPoint = (e) => {
+    const maintenant = performance.now();
+    if (maintenant - dernier < 60) return;
+    dernier = maintenant;
+    const f = e.features?.[0];
+    if (!f) return;
+
+    // une grappe n'a pas d'identifiant de lieu : elle annonce son contenu
+    if (f.properties.point_count) {
+      bulle.replaceChildren();
+      const t = document.createElement('p');
+      t.className = 'infobulle-titre';
+      t.textContent = `${f.properties.point_count} lieux dans cette zone`;
+      const s2 = document.createElement('p');
+      s2.className = 'infobulle-sous';
+      s2.textContent = 'cliquer pour voir la mosaïque';
+      bulle.append(t, s2);
+    } else {
+      const poi = pois.find((p) => p.id === f.properties.id);
+      if (!poi) return;
+      remplir(poi);
+    }
+    position = { x: e.point.x, y: e.point.y };
+    bulle.hidden = false;
+    placer();
+    carte.getCanvas().style.cursor = 'pointer';
+  };
+
+  const sortir = () => {
+    bulle.hidden = true;
+    carte.getCanvas().style.cursor = '';
+  };
+
+  for (const couche of ['points', 'grappes']) {
+    carte.on('mousemove', couche, surPoint);
+    carte.on('mouseleave', couche, sortir);
+  }
+  // les tronçons : un survol doit dire ce qu'est ce trait, sa longueur et son mode
+  carte.on('mousemove', 'iti-trace', surTrace);
+  carte.on('mouseleave', 'iti-trace', sortir);
+}
+
+/**
+ * Clic sur une grappe : la mosaïque des lieux qu'elle contient, triés A → B → C puis par
+ * score. Le zoom reste disponible via « Agrandir la zone ».
+ */
+function monterMosaique() {
+  const dialogue = $('#dialogue-grappe');
+  if (!dialogue) return;
+  const liste = $('#mosaique');
+  const resume = $('#resume-grappe');
+  const ordre = { A: 0, B: 1, C: 2 };
+  let grappeCourante = null;
+
+  carte.on('click', 'grappes', async (e) => {
+    const f = carte.queryRenderedFeatures(e.point, { layers: ['grappes'] })[0];
+    if (!f) return;
+    const source = carte.getSource('pois');
+    const membres = await source.getClusterLeaves(f.properties.cluster_id, 500, 0);
+    grappeCourante = f;
+    // les vignettes ont besoin des médias : on attend la fiche complète si elle n'est pas là
+    if (!fiches.size) await chargerFiches();
+
+    const poisGrappe = membres
+      .map((m) => pois.find((p) => p.id === m.properties.id) ?? m.properties)
+      .sort((a, b) => (ordre[a.tier] ?? 3) - (ordre[b.tier] ?? 3) || (b.score ?? 0) - (a.score ?? 0));
+
+    resume.textContent = `${poisGrappe.length} lieu(x) · triés immanquables d'abord`;
+    liste.replaceChildren();
+    for (const p of poisGrappe) {
+      const li = document.createElement('li');
+      const bouton = document.createElement('button');
+      bouton.type = 'button';
+      bouton.className = 'vignette';
+      bouton.dataset.poi = p.id;
+
+      const img = document.createElement('img');
+      img.alt = '';
+      img.loading = 'lazy';
+      img.width = 160;
+      img.height = 120;
+      // le media vient de la fiche complète, chargée en tâche de fond
+      const fiche = fiches.get(p.id);
+      // poi-full expose `media` (pas `media_src`, qui est le nom du master)
+      const media = fiche?.media ?? fiche?.media_src;
+      // l'image n'est construite que si elle existe : `img.remove()` sur un élément pas
+      // encore inséré ne faisait rien, et la vignette portait image ET mention « sans photo »
+      let visuel;
+      if (media?.thumb) {
+        img.src = `../data/${slug}/${media.thumb}`;
+        img.alt = media.alt ?? '';
+        visuel = img;
+      } else {
+        const sans = document.createElement('span');
+        sans.className = 'vignette-sans';
+        sans.textContent = 'sans photo';
+        visuel = sans;
+      }
+
+      const nom = document.createElement('span');
+      nom.className = 'vignette-nom';
+      nom.textContent = p.nom;
+      const tier = document.createElement('span');
+      tier.className = `vignette-tier tier-${p.tier.toLowerCase()}`;
+      tier.textContent = p.tier;
+
+      bouton.append(visuel, nom, tier);
+      bouton.addEventListener('click', () => {
+        dialogue.close();
+        ouvrirFiche(p);
+      });
+      li.append(bouton);
+      liste.append(li);
+    }
+    dialogue.showModal();
+  });
+
+  $('#grappe-fermer')?.addEventListener('click', () => dialogue.close());
+  $('#grappe-zoom')?.addEventListener('click', async () => {
+    if (!grappeCourante) return;
+    const source = carte.getSource('pois');
+    const zoom = await source.getClusterExpansionZoom(grappeCourante.properties.cluster_id);
+    dialogue.close();
+    carte.easeTo({
+      center: grappeCourante.geometry.coordinates,
+      zoom: Number.isFinite(zoom) ? Math.min(zoom, 15) : Math.min(carte.getZoom() + 2, 15),
+    });
+  });
+}
 
 // ---------------------------------------------------------------- cadrage
 
@@ -995,6 +1264,11 @@ async function choisirPlan(id) {
   // le bandeau du panneau suit le plan choisi, pas celui du chargement
   const compteEl = $('#compte');
   if (compteEl) compteEl.textContent = `Itinéraire · ${plan.jours} jours`;
+
+  // le plan affiché fait partie de l'état : un lien doit le rouvrir tel quel
+  etat.plan = id;
+  const hash = ecrireHash(etat);
+  if (location.hash !== hash) history.replaceState(null, '', hash || location.pathname);
 }
 
 /** Le graphe et le tableau, alimentés par les plans pré-calculés. */
@@ -1060,4 +1334,10 @@ async function chargerItineraire() {
   await poserItineraire(itineraire, geometrieIti);
   monterPlans(itineraire);
   monterOnglets();
+
+  // le hash peut désigner un plan précis : on l'applique après le premier rendu
+  const planDuHash = lireHash(location.hash).plan;
+  if (planDuHash && plansDisponibles.some((p) => p.id === planDuHash)) {
+    await choisirPlan(planDuHash);
+  }
 }

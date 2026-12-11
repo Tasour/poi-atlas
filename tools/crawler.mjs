@@ -11,6 +11,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname } from 'node:path';
+import { racineDe } from './sources.mjs';
 
 export const BORNES = {
   pages: 3000,
@@ -200,10 +201,20 @@ export async function explorer({
   surPage = null,
   sauverToutes = 50,
   doitArreter = null,
+  // racines déjà explorées lors de campagnes précédentes : on s'y arrête sans creuser
+  racinesVues = null,
 }) {
   const b = { ...BORNES, ...bornes };
   const courant = etat ?? { vus: {}, faits: [], profondeur: {}, file: [] };
-  const ecartees = { domaine: 0, profondeur: 0, doublon_contenu: 0, robots: 0, echec: 0 };
+  const ecartees = {
+    domaine: 0,
+    profondeur: 0,
+    doublon_contenu: 0,
+    robots: 0,
+    echec: 0,
+    deja_explore: 0,
+  };
+  const vues = racinesVues ?? new Set();
   const empreintes = new Set();
   const parDomaine = {};
   let pages = 0;
@@ -215,7 +226,13 @@ export async function explorer({
   if (!file.length) {
     for (const g of graines) {
       const c = canonicaliser(g);
-      if (c && !courant.vus[c]) file.push({ url: c, profondeur: 0 });
+      if (!c || courant.vus[c]) continue;
+      // une graine dont la racine est déjà explorée n'apporte rien : on la compte, on passe
+      if (vues.has(racineDe(c))) {
+        ecartees.deja_explore++;
+        continue;
+      }
+      file.push({ url: c, profondeur: 0 });
     }
   }
 
@@ -246,6 +263,22 @@ export async function explorer({
         id: url,
         domaine,
         statut: 'cap',
+        profondeur,
+      });
+      continue;
+    }
+
+    // « arrête-toi à la racine déjà explorée » : on ne descend pas plus loin dans ce
+    // dossier du site, et on ne le compte pas comme un échec
+    if (vues.has(racineDe(url))) {
+      courant.vus[url] = 'deja_explore';
+      ecartees.deja_explore++;
+      journal.ecrire({
+        t: 'crawl.item',
+        le: new Date().toISOString(),
+        id: url,
+        domaine,
+        statut: 'deja_explore',
         profondeur,
       });
       continue;
@@ -321,6 +354,10 @@ export async function explorer({
     if (profondeur < b.profondeur) {
       for (const lien of liensDeHtml(reponse.corps, finale)) {
         if (courant.vus[lien]) continue;
+        if (vues.has(racineDe(lien))) {
+          ecartees.deja_explore++;
+          continue;
+        }
         if (file.some((x) => x.url === lien)) continue;
         file.push({ url: lien, profondeur: profondeur + 1 });
       }
@@ -343,5 +380,5 @@ export async function explorer({
     resume: { pages, ecartees, arret },
   });
 
-  return { pages, ecartees, arret, etat: courant };
+  return { pages, ecartees, arret, etat: courant, lues: courant.faits };
 }

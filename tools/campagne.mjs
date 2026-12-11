@@ -15,6 +15,7 @@ import { Journal, idDeRun } from './events.mjs';
 import { lireProjet } from './projets.mjs';
 import { scorePopularite } from './pageviews.mjs';
 import { grainesDepuisSerp, requetesPour, disponible as serpDisponible, SEARXNG_URL } from './serp.mjs';
+import { chargerRegistre, racinesVues, enregistrerExploration, sauverRegistre } from './sources.mjs';
 
 export const PAYS = {
   cambodge: {
@@ -226,16 +227,36 @@ export async function lancerCampagne({
       return false;
     };
 
+    // ce qui a déjà été exploré : la campagne s'arrête à ces racines au lieu de refaire
+    const registre = chargerRegistre(join(racine, 'projets', slug));
+    const racinesDejaVues = racinesVues(registre);
+    journal.ecrire({
+      t: 'log',
+      le: new Date().toISOString(),
+      niveau: 'info',
+      msg: `sources : ${racinesDejaVues.size} racine(s) déjà explorée(s) — elles seront évitées`,
+      run: identifiant,
+    });
+
     const collecte = await explorer({
       graines,
       client,
       journal,
       bornes: { pages: budget, profondeur, parDomaine, delaiParHote },
       fichierEtat: join(dossier, 'crawl-state.json'),
+      racinesVues: racinesDejaVues,
       surPage: suitSaturation,
       sauverToutes: 10,
       doitArreter,
     });
+    // mémoire des sources : la prochaine campagne ne repassera pas par ces racines
+    enregistrerExploration(
+      registre,
+      (collecte.lues ?? []).map((url) => ({ url })),
+      { run: identifiant },
+    );
+    sauverRegistre(registre);
+
     resume.pages = collecte.pages;
     resume.ecartees = collecte.ecartees;
     resume.arret = collecte.arret;
@@ -256,7 +277,20 @@ export async function lancerCampagne({
         // Borne explicite : 400 pages en série prennent des heures (mesuré : 60 pages en
         // 40 min). En lots de 4 sur un modèle 4B, 8 requêtes tiennent en 23 s.
         const limite = Math.min(aFiltrer.length, Number(process.env.POI_ATLAS_IA_LIMITE ?? 200));
-        const parallele = Number(process.env.POI_ATLAS_IA_PARALLELE ?? 4);
+        // Le parallélisme est mesuré, pas supposé : le bon réglage dépend de la machine.
+        // `POI_ATLAS_IA_PARALLELE` reste une prise de contrôle manuelle.
+        let parallele = Number(process.env.POI_ATLAS_IA_PARALLELE ?? 0);
+        if (!parallele) {
+          const calibrage = await ta.calibrer({
+            cache: join(racine, '.cache', 'ia-calibrage.json'),
+          });
+          parallele = calibrage.parallele;
+          journal.log(
+            'info',
+            `modèle : parallélisme ${parallele} (${calibrage.mesure ? 'mesuré' : 'en cache'})` +
+              (calibrage.debits ? ` · ${JSON.stringify(calibrage.debits)}` : ''),
+          );
+        }
         let gardees = 0;
         let rejetees = 0;
         const lot = aFiltrer.slice(0, limite);

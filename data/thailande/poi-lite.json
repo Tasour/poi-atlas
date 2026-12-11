@@ -1,0 +1,1171 @@
+{
+  "pois": [
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.6803,
+        14.3906
+      ],
+      "id": "Q45949",
+      "nom": "Preah Vihear",
+      "thumb": "img/q45949-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        102.9448,
+        14.5321
+      ],
+      "id": "osm:way/1009008225",
+      "nom": "Museum",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5449,
+        11.6292
+      ],
+      "id": "osm:node/5498630975",
+      "nom": "Sunset viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        102.529,
+        11.6865
+      ],
+      "id": "osm:way/763728667",
+      "nom": "Secret Beach",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.2615,
+        14.3541
+      ],
+      "id": "Q3401370",
+      "nom": "Prasat Ta Muen Toch",
+      "thumb": "img/q3401370-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9825,
+        14.4963
+      ],
+      "id": "osm:node/257342079",
+      "nom": "ปราสาทเมืองต่ำ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3168,
+        11.9674
+      ],
+      "id": "osm:node/974334429",
+      "nom": "View Tower",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8766,
+        14.5481
+      ],
+      "id": "osm:node/1137074730",
+      "nom": "ปราสาทภูมิโปน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5562,
+        11.6466
+      ],
+      "id": "Q34846575",
+      "nom": "น้ำตกคลองเจ้า",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.4941,
+        14.4436
+      ],
+      "id": "osm:node/1204032323",
+      "nom": "Wang Yai Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0578,
+        14.3427
+      ],
+      "id": "osm:node/1717690726",
+      "nom": "Pol Pot Cremation Site",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3729,
+        12.3828
+      ],
+      "id": "osm:node/2101006213",
+      "nom": "Mushroom",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5432,
+        11.6795
+      ],
+      "id": "Q34846714",
+      "nom": "น้ำตกคลองยายกี๋",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9058,
+        14.6423
+      ],
+      "id": "osm:node/2457530727",
+      "nom": "Dharmasala Nong Kong",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9793,
+        14.5338
+      ],
+      "id": "osm:node/2457531307",
+      "nom": "ปราสาทบ้านบ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1268,
+        14.4545
+      ],
+      "id": "osm:node/2457531477",
+      "nom": "Dharmasala Ta Mod",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4337,
+        13.6824
+      ],
+      "id": "osm:node/2629971396",
+      "nom": "ปราสาทเมืองไผ่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.2741,
+        14.4422
+      ],
+      "id": "osm:node/2630714092",
+      "nom": "น้ำตกห้วยหลวง",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.5812,
+        11.6549
+      ],
+      "id": "osm:node/2742029824",
+      "nom": "Huang Num Keaw Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7115,
+        12.1023
+      ],
+      "id": "osm:node/3393821095",
+      "nom": "น้ำตกสะพานหิน",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.7022,
+        12.1183
+      ],
+      "id": "osm:node/3393821135",
+      "nom": "Tha Sen Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5771,
+        12.6187
+      ],
+      "id": "osm:node/3412331605",
+      "nom": "น้ำตกคลองแก้ว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3673,
+        12.0763
+      ],
+      "id": "Q34676858",
+      "nom": "นำตกธารมะยม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3426,
+        14.2601
+      ],
+      "id": "osm:node/4111169089",
+      "nom": "1000 years old Sacred tree",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.562,
+        11.6651
+      ],
+      "id": "osm:node/4145913695",
+      "nom": "Forest road",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3176,
+        11.9752
+      ],
+      "id": "osm:node/4428565096",
+      "nom": "Rasta View Point",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9453,
+        14.4854
+      ],
+      "id": "osm:node/4594811991",
+      "nom": "ปราสาทปลายบัด 2",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9573,
+        14.4836
+      ],
+      "id": "osm:node/4594811998",
+      "nom": "ปราสาทปลายบัด 1",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9765,
+        14.5011
+      ],
+      "id": "osm:node/4594812056",
+      "nom": "กุฏิฤาษีบ้านโคกเมือง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5584,
+        11.6297
+      ],
+      "id": "osm:node/4633790191",
+      "nom": "Khao Rearub",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5716,
+        11.6598
+      ],
+      "id": "osm:node/4867680921",
+      "nom": "Makayuk",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0606,
+        14.3433
+      ],
+      "id": "osm:node/4882967406",
+      "nom": "Pol Pot Sentencing Site",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.9735,
+        14.3505
+      ],
+      "id": "osm:node/4887949333",
+      "nom": "Ta Mok Pass 808 Guardhouse",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.058,
+        14.3417
+      ],
+      "id": "osm:node/4887949334",
+      "nom": "Ta Mok Choam Pass Common House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0859,
+        14.3463
+      ],
+      "id": "osm:node/4887949335",
+      "nom": "Ta Mok Middle House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0835,
+        14.3458
+      ],
+      "id": "osm:node/4887949336",
+      "nom": "Nuon Cheas House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0835,
+        14.3445
+      ],
+      "id": "osm:node/4887949337",
+      "nom": "Son Sen House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0913,
+        14.3502
+      ],
+      "id": "osm:node/4887949356",
+      "nom": "Political School",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0978,
+        14.3512
+      ],
+      "id": "osm:node/4887949357",
+      "nom": "Son Sen relatives killing site",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1007,
+        14.3516
+      ],
+      "id": "osm:node/4887949358",
+      "nom": "Old Guardhouse",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1194,
+        14.3709
+      ],
+      "id": "osm:node/4887949360",
+      "nom": "Kbal Tonsaong Guardhouse",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1194,
+        14.3681
+      ],
+      "id": "osm:node/4887949361",
+      "nom": "Second Guardhouse",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1191,
+        14.3669
+      ],
+      "id": "osm:node/4887949368",
+      "nom": "Ta Mok pigbarn",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1198,
+        14.3592
+      ],
+      "id": "osm:node/4887949369",
+      "nom": "In Sopheap House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1197,
+        14.3594
+      ],
+      "id": "osm:node/4887949370",
+      "nom": "Kao Bunheng House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1198,
+        14.3589
+      ],
+      "id": "osm:node/4887949371",
+      "nom": "Mak Ben House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1194,
+        14.3585
+      ],
+      "id": "osm:node/4887949372",
+      "nom": "Thiounn Thioeun House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.12,
+        14.3558
+      ],
+      "id": "osm:node/4887949373",
+      "nom": "Kieu Samphan House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1198,
+        14.3553
+      ],
+      "id": "osm:node/4887993087",
+      "nom": "Kieu Samphan second Office",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1212,
+        14.3538
+      ],
+      "id": "osm:node/4887993089",
+      "nom": "Pol Pots Mountain Hideout",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1212,
+        14.3544
+      ],
+      "id": "osm:node/4887993090",
+      "nom": "Khieu Samphan Office",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1217,
+        14.3546
+      ],
+      "id": "osm:node/4887993091",
+      "nom": "Kbal Tonsaong Communications Center",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1221,
+        14.3548
+      ],
+      "id": "osm:node/4887993092",
+      "nom": "Chan Youran's House",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1214,
+        14.3623
+      ],
+      "id": "osm:node/4887993093",
+      "nom": "Kbal Tonsaong School",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1186,
+        14.3539
+      ],
+      "id": "osm:node/4887993094",
+      "nom": "Old house",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4943,
+        12.2502
+      ],
+      "id": "Q16004197",
+      "nom": "วัดบุปผาราม",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.3506,
+        12.0085
+      ],
+      "id": "osm:node/6041412285",
+      "nom": "Khiri Phet Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3188,
+        11.9633
+      ],
+      "id": "osm:node/6081544888",
+      "nom": "Prince chumpon veterans Shrine",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.685,
+        14.3991
+      ],
+      "id": "osm:node/7113078277",
+      "nom": "สถูปคู่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3141,
+        12.0658
+      ],
+      "id": "Q34846668",
+      "nom": "น้ำตกคลองพลู",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.1268,
+        14.4545
+      ],
+      "id": "osm:node/7324106010",
+      "nom": "Prasat Thamo",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.1009,
+        14.4171
+      ],
+      "id": "osm:node/7324106011",
+      "nom": "Prasat Thong",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3048,
+        12.1132
+      ],
+      "id": "osm:node/7353881385",
+      "nom": "Old spa",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.58,
+        11.6532
+      ],
+      "id": "osm:node/7710550398",
+      "nom": "Huang Tap Guang Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1214,
+        14.3678
+      ],
+      "id": "osm:node/9448187024",
+      "nom": "Pol Pot Holiday House",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.6567,
+        14.6114
+      ],
+      "id": "osm:node/9592303598",
+      "nom": "Prasat Ban Prasat ?",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.5936,
+        14.5167
+      ],
+      "id": "osm:node/9592587934",
+      "nom": "Prasat Beng",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.185,
+        14.3527
+      ],
+      "id": "osm:node/9836734061",
+      "nom": "เนิน500",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.21,
+        14.3704
+      ],
+      "id": "osm:node/9836746195",
+      "nom": "ฐานอนุพงษ์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3627,
+        12.7104
+      ],
+      "id": "osm:node/9957450289",
+      "nom": "น้ำตกสายรุ้ง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5874,
+        14.4648
+      ],
+      "id": "osm:node/10270702411",
+      "nom": "ต้นไผ่พานิช",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.1956,
+        14.4257
+      ],
+      "id": "osm:node/11212239867",
+      "nom": "อ่างเก็บน้ำพลาญเสือตอนล่าง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7606,
+        14.3023
+      ],
+      "id": "osm:node/11212240084",
+      "nom": "ปราสาทหนองหงส์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3578,
+        12.0165
+      ],
+      "id": "osm:node/11256391534",
+      "nom": "Khlong Nueng",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3322,
+        11.9843
+      ],
+      "id": "osm:node/11256464631",
+      "nom": "Prau Talay",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3461,
+        12.1025
+      ],
+      "id": "osm:node/11256496479",
+      "nom": "น้ำตกคลอง​นนทรี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.0586,
+        14.3917
+      ],
+      "id": "osm:node/11445493169",
+      "nom": "จุดชมวิวพญากูปรี",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1631,
+        14.3462
+      ],
+      "id": "osm:node/11538360382",
+      "nom": "ปราสาทไบแบก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.0568,
+        14.4461
+      ],
+      "id": "osm:node/11539325198",
+      "nom": "ปราสาทหนองตะโก",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.0338,
+        14.4923
+      ],
+      "id": "osm:node/11539356275",
+      "nom": "Prasat Noi / Prasat Khok Prasat",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5273,
+        13.5839
+      ],
+      "id": "osm:node/11568574019",
+      "nom": "ปราสาทเขาน้อยสีีชมพูู",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        102.6962,
+        14.0574
+      ],
+      "id": "osm:node/11568883264",
+      "nom": "Prasat Khao Lon",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7277,
+        14.4635
+      ],
+      "id": "osm:node/11584775500",
+      "nom": "ปราสาทบ้านโคกงิ้ว",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.7417,
+        14.4135
+      ],
+      "id": "osm:node/12396169501",
+      "nom": "Prasat Daun Tuan",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9797,
+        14.4999
+      ],
+      "id": "osm:node/12465594130",
+      "nom": "Saphan Khom (retaining Wall)",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3254,
+        13.4137
+      ],
+      "id": "osm:node/12563316486",
+      "nom": "ถ้ำเพชรโพธิ์ทอง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7042,
+        12.2251
+      ],
+      "id": "osm:node/12570613315",
+      "nom": "Ban Chamrak Battle Viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7205,
+        13.7975
+      ],
+      "id": "osm:node/12719098159",
+      "nom": "หนองคุ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.4646,
+        14.3674
+      ],
+      "id": "osm:node/13202567002",
+      "nom": "ปราสาทคนา",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.4235,
+        14.6185
+      ],
+      "id": "osm:node/14028833497",
+      "nom": "ซุ้มประตูหลวงหาญ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.6539,
+        14.4536
+      ],
+      "id": "osm:node/14030298002",
+      "nom": "น้ำตกภูละออ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.4861,
+        14.5408
+      ],
+      "id": "osm:node/14031028155",
+      "nom": "ปราสาทตำหนักไทร",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.3588,
+        14.5313
+      ],
+      "id": "osm:node/14031095229",
+      "nom": "น้ำตกห้วยจันทร์",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.3404,
+        14.5316
+      ],
+      "id": "osm:node/14031095258",
+      "nom": "น้ำตกซำไทร",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.4329,
+        14.5909
+      ],
+      "id": "osm:node/14039657083",
+      "nom": "ปราสาทโคกเพชร",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.9422,
+        14.5319
+      ],
+      "id": "Q2084809",
+      "nom": "ปราสาทหินเขาพนมรุ้ง",
+      "thumb": "img/q2084809-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.6803,
+        14.3936
+      ],
+      "id": "osm:way/98600288",
+      "nom": "Prasat Preah Vihear",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2615,
+        14.354
+      ],
+      "id": "osm:way/162891761",
+      "nom": "ปราสาทตาเมือนโต๊ด",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        102.5155,
+        12.2423
+      ],
+      "id": "osm:way/232900212",
+      "nom": "Trat Museum Trat Province",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.5154,
+        12.2423
+      ],
+      "id": "osm:way/232906378",
+      "nom": "พิพิธภัณฑสถานเมืองตราดจังหวัดตราด",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3332,
+        11.9763
+      ],
+      "id": "osm:way/340536989",
+      "nom": "The Galaxy",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7437,
+        14.299
+      ],
+      "id": "osm:way/461233032",
+      "nom": "อนุสาวรีย์เราสู้",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7373,
+        13.8435
+      ],
+      "id": "Q638906",
+      "nom": "ปราสาทสด๊กก๊อกธม",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1197,
+        14.3694
+      ],
+      "id": "osm:way/497200344",
+      "nom": "8 Pol Pot Guardhouses",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.3737,
+        14.3526
+      ],
+      "id": "osm:way/552231501",
+      "nom": "ปราสาทตาควาย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.4241,
+        14.6102
+      ],
+      "id": "osm:way/553851585",
+      "nom": "ปราสาทบ้านพลวง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.1588,
+        14.4452
+      ],
+      "id": "osm:way/729002296",
+      "nom": "Ancient Kilns",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7768,
+        11.9779
+      ],
+      "id": "osm:way/758843254",
+      "nom": "Thai Red Cross Association’s Khao Lan Center",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8877,
+        14.6193
+      ],
+      "id": "Q3401374",
+      "nom": "ปราสาทยายเหงา",
+      "thumb": "img/q3401374-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.649,
+        14.6393
+      ],
+      "id": "osm:way/909194067",
+      "nom": "อนุสาวรีย์กรมพระยาดำรงราชานุภาพ",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.6412,
+        14.6462
+      ],
+      "id": "osm:way/934524775",
+      "nom": "ศาลหลักเมือง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.6975,
+        14.0574
+      ],
+      "id": "osm:way/1244549277",
+      "nom": "path, walls",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3948,
+        13.7478
+      ],
+      "id": "osm:way/1336553405",
+      "nom": "ปราสาทบ้านน้อยห้วยพะไย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.2667,
+        14.3492
+      ],
+      "id": "Q3401369",
+      "nom": "ปราสาทตาเมือนธม",
+      "thumb": "img/q3401369-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.8118,
+        13.997
+      ],
+      "id": "osm:way/1419754095",
+      "nom": "ปราสาทตาเมียน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4344,
+        11.9548
+      ],
+      "id": "osm:relation/5837578",
+      "nom": "Mangrove Walk",
+      "tier": "C"
+    }
+  ],
+  "slug": "thailande",
+  "version": "1.0"
+}

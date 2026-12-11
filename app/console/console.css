@@ -212,12 +212,46 @@ select,
   }
 }
 
-.journal {
+/* Les deux tuiles du bas vivent sur la même ligne : à gauche le flux (ce qui se passe
+   maintenant), à droite le journal (ce qui s'est dit). Empilées, on ne voyait jamais
+   les deux en même temps — donc jamais « où ça en est ». */
+.rangee-bas {
   grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--e3);
+  align-items: start;
 }
 
-.flux {
-  grid-column: 1 / -1;
+.rangee-bas .carte {
+  min-height: 300px;
+  min-width: 0;
+}
+
+@media (max-width: 1100px) {
+  .rangee-bas {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* la ligne d'état du flux : étage, workers, dernier événement */
+.flux-etat {
+  display: flex;
+  align-items: center;
+  gap: var(--e2);
+  flex-wrap: wrap;
+  margin: 0 0 var(--e2);
+  padding: var(--e2) var(--e3);
+  border-radius: var(--r1);
+  background: var(--surface-2);
+  font-family: var(--f-mono);
+  font-size: 0.74rem;
+  color: var(--encre-doux);
+}
+
+.flux-etat strong {
+  color: var(--encre);
+  font-weight: 600;
 }
 
 /* étapes */
@@ -1024,4 +1058,50 @@ kbd {
 
 .angles li:last-child {
   border-bottom: none;
+}
+
+/* flux : heure, identifiant, gain */
+.flux-liste li {
+  display: flex;
+  gap: var(--e2);
+  align-items: baseline;
+  font-family: var(--f-mono);
+  font-size: 0.74rem;
+}
+
+.flux-heure {
+  color: var(--encre-doux);
+  flex: 0 0 auto;
+}
+
+.flux-id {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.flux-poi {
+  margin-left: auto;
+  color: var(--succes);
+  flex: 0 0 auto;
+}
+
+/* bandeau de publication, visible quand la campagne est terminée */
+.bandeau-publier {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e3);
+  flex-wrap: wrap;
+  margin: var(--e3) var(--e4) 0;
+  padding: var(--e3) var(--e4);
+  border: 1px solid var(--succes);
+  border-radius: var(--r2);
+  background: color-mix(in srgb, var(--succes) 8%, var(--surface));
+}
+
+.bandeau-publier p {
+  margin: 0;
+  font-size: 0.86rem;
 }
