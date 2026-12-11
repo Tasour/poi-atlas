@@ -155,6 +155,11 @@ export function construireSeries(evenements, { pas = PAS_DEFAUT, budget = null, 
       poiParMinute[i] += nouveaux;
     }
 
+    // une page collectée porte son temps de réponse sur `crawl.item` ; les autres étages
+    // le portent sur `item.done`. Sans cela, la carte « latences » reste vide sur un run réel.
+    if (e.t === 'crawl.item' && Number.isFinite(Number(e.ms)) && Number(e.ms) >= 0) {
+      series.latence.corpus.push(Number(e.ms));
+    }
     if (e.t === 'item.done' && Number.isFinite(Number(e.ms)) && Number(e.ms) > 0) {
       const etage = e.etage === 'corpus' || e.etage === 'mentions' || e.etage === 'ia' ? e.etage : null;
       if (etage) series.latence[etage].push(Number(e.ms));

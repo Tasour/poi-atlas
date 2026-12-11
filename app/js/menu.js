@@ -142,8 +142,9 @@ function rendre(liste) {
     const img = frag.querySelector('img');
 
     const enCours = runsEnCours[d.slug];
+    // une campagne en cours s'observe sur le tableau de bord, pas dans la console détaillée
     lien.href = enCours
-      ? `${CONSOLE.pathname}?run=${encodeURIComponent(enCours.id)}`
+      ? `/app/console/dash.html?run=${encodeURIComponent(enCours.id)}`
       : `${CARTE.pathname}?d=${encodeURIComponent(d.slug)}`;
     if (enCours) {
       lien.setAttribute('aria-label', `${d.nom} — campagne en cours, ouvrir le suivi`);

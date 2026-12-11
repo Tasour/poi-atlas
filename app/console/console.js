@@ -148,6 +148,16 @@ function rendreEtatFlux(etat) {
 }
 
 /** Le bouton de publication, là où on regarde la fin d'une campagne. */
+/**
+ * Le tableau de bord est la vue de référence pendant une collecte ; la console reste la vue
+ * détaillée. Le lien doit porter le run courant, sinon il ouvre une page vide.
+ */
+function rendreLienDash() {
+  const a = $('#lien-dash');
+  if (!a || !etatUI.run) return;
+  a.href = `/app/console/dash.html?run=${encodeURIComponent(etatUI.run)}`;
+}
+
 function rendreBandeauPublier(etat) {
   const bandeau = $('#bandeau-publier');
   if (!bandeau) return;
@@ -1044,6 +1054,7 @@ function rendre(forcer = false) {
     rendreSante(etat);
     rendreFlux(etat);
   rendreBandeauPublier(etat);
+  rendreLienDash();
   if (!historiqueCharge) {
     historiqueCharge = true;
     rendreHistorique(etat);

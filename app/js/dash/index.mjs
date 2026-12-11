@@ -26,7 +26,11 @@ async function chargerSeries() {
   const run = new URLSearchParams(location.search).get('run');
   if (!run) return null;
   const r = await fetch(`/api/series?run=${encodeURIComponent(run)}`, { headers: { accept: 'application/json' } });
-  if (!r.ok || !(r.headers.get('content-type') ?? '').includes('json')) return null;
+  // sur le site publié, `/api/*` n'existe pas : ce n'est pas une panne, c'est le mode lecture
+  if (r.status === 404 || !(r.headers.get('content-type') ?? '').includes('json')) {
+    return { erreur: 'publié' };
+  }
+  if (!r.ok) return { erreur: 'api' };
   return r.json();
 }
 
@@ -408,11 +412,20 @@ function rendreTout() {
 async function rafraichir() {
   const run = new URLSearchParams(location.search).get('run');
   if (!run) {
-    rendreTout();
+    // Sans run, la page doit dire quoi faire : un écran muet ressemble à une panne.
+    $('#etat').dataset.etat = 'erreur';
+    $('#etat-texte').textContent =
+      'aucune campagne sélectionnée — ouvre-en une depuis Cartes → Campagnes';
     return;
   }
   try {
     const [doc, ev] = await Promise.all([chargerSeries(), chargerEvenements(run)]);
+    if (doc?.erreur === 'publié') {
+      $('#etat').dataset.etat = 'erreur';
+      $('#etat-texte').textContent =
+        'mode publié : le suivi en direct nécessite le poste de pilotage local (npm run app)';
+      return;
+    }
     if (doc) etat.doc = doc;
     etat.evenements = ev;
     const empreinte = JSON.stringify(doc?.series?.t?.length ?? 0) + (ev.at(-1)?.le ?? '');

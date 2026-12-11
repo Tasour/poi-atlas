@@ -1,5 +1,5 @@
 {
-  "empreinte": "a488c259e985",
+  "empreinte": "dda24d9f11a5",
   "fichiers": [
     {
       "chemin": "app/basemap/cambodge-natural-earth.geojson",
@@ -18,18 +18,18 @@
     },
     {
       "chemin": "app/console/console.js",
-      "octets": 48079,
-      "sha256": "de35e21eb7cf639f"
+      "octets": 48452,
+      "sha256": "ba7a9819bfba0c22"
     },
     {
       "chemin": "app/console/dash.html",
-      "octets": 5116,
-      "sha256": "517cb1a6231b7142"
+      "octets": 5223,
+      "sha256": "080431e07e195c2f"
     },
     {
       "chemin": "app/console/index.html",
-      "octets": 17264,
-      "sha256": "bd2711c4007ec503"
+      "octets": 17403,
+      "sha256": "2d8dcaeb73e1110b"
     },
     {
       "chemin": "app/css/app.css",
@@ -43,8 +43,8 @@
     },
     {
       "chemin": "app/css/dash.css",
-      "octets": 6633,
-      "sha256": "fd538923291e5284"
+      "octets": 6792,
+      "sha256": "004b516cae214096"
     },
     {
       "chemin": "app/css/nouveau.css",
@@ -118,8 +118,8 @@
     },
     {
       "chemin": "app/js/dash/index.mjs",
-      "octets": 17249,
-      "sha256": "d5ea8b8c99766b60"
+      "octets": 17884,
+      "sha256": "7fb249d4a128d88c"
     },
     {
       "chemin": "app/js/enregistrement.mjs",
@@ -153,8 +153,8 @@
     },
     {
       "chemin": "app/js/menu.js",
-      "octets": 13124,
-      "sha256": "c6ed7ce5b6bfdd54"
+      "octets": 13222,
+      "sha256": "251bf8f3908348b6"
     },
     {
       "chemin": "app/js/nav.mjs",
@@ -3222,6 +3222,6 @@
       "sha256": "22a428e907a47d22"
     }
   ],
-  "total_octets": 20889561,
+  "total_octets": 20891072,
   "version": "2026-12-11"
 }

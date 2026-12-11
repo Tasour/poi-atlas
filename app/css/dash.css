@@ -306,6 +306,17 @@ body.dash {
   background: var(--surface);
 }
 
+.flux-zone {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+}
+
+.flux-zone:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
 .flux-liste {
   margin: 0;
   padding: 0;

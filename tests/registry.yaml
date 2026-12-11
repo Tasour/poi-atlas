@@ -2191,6 +2191,9 @@ features:
       - tests/unit/series.test.mjs::la somme des statuts et des domaines egale le total
       - "tests/unit/series.test.mjs::le journal reel archive reste coherent"
       - tests/unit/series.test.mjs::un journal de 5000 evenements tient en moins de 40 ms
+      - tests/e2e/dash.test.mjs::l API des series repond avec les invariants
+      - tests/e2e/dash.test.mjs::un run inconnu renvoie 404, pas une page
+      - "tests/e2e/dash.test.mjs::les series sont deterministes : deux appels identiques"
     preuve: docs/evidence/P42-dash.md
     garde: "Un dashboard qui dessine une serie fausse est pire qu aucun dashboard"
 
@@ -2211,6 +2214,13 @@ features:
     tests:
       - tests/unit/series.test.mjs::un run sans entites citees est signale comme non significatif
       - tests/unit/series.test.mjs::les diagnostics portent un chiffre et une action
+      - tests/e2e/dash.test.mjs::le dashboard se charge sans erreur et sans onglet
+      - "tests/e2e/dash.test.mjs::les sept cartes sont presentes et titrees"
+      - "tests/e2e/dash.test.mjs::chaque graphe dessine au moins une marque"
+      - tests/e2e/dash.test.mjs::les etages et compteurs affichent des nombres, pas des tirets
+      - tests/e2e/dash.test.mjs::le flux liste des evenements recents
+      - "tests/e2e/dash.test.mjs::sans run, le dashboard le dit au lieu de rester muet"
+      - "tests/e2e/dash.test.mjs::le dashboard est atteignable depuis la navigation"
     preuve: docs/evidence/P42-dash.md
     garde: "Un taux rapporte aux pages reussies au lieu des tentatives affiche 635 %"
 
@@ -2220,6 +2230,12 @@ features:
     statut: done
     tests:
       - tests/unit/series.test.mjs::utiles ne depasse jamais pages, et les series ont la meme longueur
+      - tests/e2e/dash.test.mjs::la page tient dans 100dvh sans ascenseur global
+      - "tests/e2e/dash.test.mjs::le tableau miroir est present, masque, et rempli"
+      - tests/e2e/dash.test.mjs::le theme sombre ne casse pas les graphes
+      - "tests/e2e/dash.test.mjs::aucune couleur litterale dans les styles calcules du dashboard"
+      - "tests/e2e/dash.test.mjs::le dashboard ne presente aucune violation d accessibilite serieuse"
+      - tests/e2e/dash.test.mjs::le bouton figer bascule son etat accessible
     preuve: docs/evidence/P42-dash.md
     garde: "Sans sonde, la courbe des pages utiles ne pourrait etre tracee qu apres l etage mentions"
 
