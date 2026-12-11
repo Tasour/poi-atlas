@@ -16,6 +16,12 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 - Correctif : la console publiée levait « Unexpected non-whitespace character after JSON » —
   `/api/runs` n'existe pas sur un serveur statique. Les appels vérifient le type de contenu.
 - 10 tests e2e : 5 pages, liens 200, sortie de console, destination suivie, Échap + focus, axe.
+- **Mise en page mesurée, pas supposée** : le bouton flottant masquait le titre de la
+  destination, la rangée de filtres recouvrait le sous-titre (`--nav-hauteur` décale les deux),
+  et le panneau desktop recouvrait « 27 étapes · … » (marge portée à 300 px). Sur mobile,
+  bandeau compacté : **376 px de carte visible** au lieu de 65.
+- Le cadrage `fitBounds` tient compte des zones couvertes, avec des marges **plafonnées** :
+  sans plafond, le tracé zoomait sur un point.
 
 ### P23 — Itinéraire : le chemin et le benchmark (2026-12-11)
 

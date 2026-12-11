@@ -21,7 +21,9 @@
   left: var(--e4);
   bottom: calc(var(--e4) + env(safe-area-inset-bottom));
   width: min(420px, calc(100vw - 2 * var(--e4)));
-  max-height: calc(100dvh - 220px);
+  /* le panneau commence sous le bandeau : à 220 px il recouvrait le sous-titre
+     (« 27 étapes · … »), mesuré à 248 px de hauteur de bandeau */
+  max-height: calc(100dvh - 300px);
   overflow: auto;
   overscroll-behavior: contain;
   background: var(--surface);
@@ -129,12 +131,36 @@ table.benchmark tr[data-jalon='complet'] td {
 }
 
 @media (max-width: 720px) {
+  /* le bandeau et le panneau sont deux calques sur une carte plein écran : chaque pixel
+     qu'ils prennent est un pixel de carte en moins. On les compacte. */
+  .page-itineraire .entete-carte {
+    padding-bottom: var(--e2);
+  }
+
+  /* le sur-titre « Itinéraire » coûte 24 px de carte pour une information déjà donnée
+     par la navigation */
+  .page-itineraire .sur-titre {
+    display: none;
+  }
+
+  .page-itineraire .entete-carte h1 {
+    font-size: 1.35rem;
+    margin: 0;
+  }
+
+  .page-itineraire .entete-carte .sous-titre {
+    font-size: 0.76rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
   .page-itineraire #panneau {
     left: 0;
     right: 0;
     bottom: 0;
     width: 100%;
-    max-height: 52dvh;
+    max-height: 38dvh;
     border-radius: 12px 12px 0 0;
   }
 }

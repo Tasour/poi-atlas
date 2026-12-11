@@ -236,7 +236,23 @@ async function demarrer() {
     dessinerEtapes(doc.itineraire.etapes);
     const bornes = new maplibregl.LngLatBounds();
     for (const e of doc.itineraire.etapes) bornes.extend(e.coord);
-    carte.fitBounds(bornes, { padding: 60, duration: 0 });
+    // le cadrage doit tenir compte de ce qui est **couvert** : sans cela, la moitié du
+    // tracé passe sous le bandeau ou sous le panneau (constaté sur mobile, 390×844)
+    const entete = document.querySelector('.entete-carte')?.offsetHeight ?? 0;
+    const panneau = document.querySelector('#panneau')?.offsetHeight ?? 0;
+    // les marges sont **plafonnées** : sur mobile, bandeau + panneau dépassaient la hauteur
+    // de l'écran et le cadrage zoomait sur un point au lieu du tracé (mesuré : 283 px de
+    // carte visible pour 223 + 370 px de marges)
+    const vh = window.innerHeight;
+    carte.fitBounds(bornes, {
+      padding: {
+        top: Math.min(entete + 12, vh * 0.22),
+        bottom: Math.min(panneau + 12, vh * 0.42),
+        left: 24,
+        right: 24,
+      },
+      duration: 0,
+    });
   });
 
   window.__carteItineraire = carte;
