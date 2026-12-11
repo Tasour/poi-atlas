@@ -953,6 +953,8 @@ features:
       - tests/unit/jours.test.mjs::un hub lointain ne sert pas de nuit
       - tests/unit/jours.test.mjs::aucune etape perdue ni dupliquee
       - tests/unit/jours.test.mjs::les totaux par jour sont coherents avec les etapes
+      - tests/unit/itineraire-format.test.mjs::une distance courte s ecrit en metres
+      - tests/unit/itineraire-format.test.mjs::une duree courte s ecrit en minutes, jamais 0 h
     preuve: docs/evidence/P25-calendrier-export.md
     garde: "Un itineraire en heures n est pas un voyage : on dort quelque part"
 

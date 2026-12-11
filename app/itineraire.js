@@ -160,6 +160,16 @@ function rendreBenchmark(doc, cle) {
 
 const nomsProfil = (c) => ({ economique: 'Économique', rapide: 'Rapide', confort: 'Confort', aventure: 'Aventure' })[c] ?? c;
 
+/** Une distance de 300 m ne s'écrit pas « 0 km », ni 10 minutes « 0 h ». */
+function resumeEtape(e) {
+  const km = e.trajet_km ?? 0;
+  const h = e.trajet_h ?? 0;
+  const distance = km < 1 ? `${Math.round(km * 1000)} m` : `${Math.round(km)} km`;
+  const duree = h < 1 ? `${Math.max(1, Math.round(h * 60))} min` : `${h.toFixed(1)} h`;
+  const cout = Math.round(e.usd ?? 0);
+  return [e.mode, distance, duree, cout > 0 ? `${cout} $` : null].filter(Boolean).join(' · ');
+}
+
 function rendreEtapes(doc) {
   const liste = $('#etapes');
   liste.replaceChildren();
@@ -188,7 +198,7 @@ function rendreEtapes(doc) {
       nom.textContent = `${i + 1}. ${e.nom}`;
       const detail = document.createElement('p');
       detail.className = 'etape-detail';
-      detail.textContent = `${e.mode} · ${e.trajet_km} km · ${e.trajet_h} h · ${e.usd} $`;
+      detail.textContent = resumeEtape(e);
       li.append(nom, detail);
       liste.append(li);
     }

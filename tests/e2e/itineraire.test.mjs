@@ -60,9 +60,11 @@ test('changer de profil change le benchmark', async () => {
 
 test('chaque etape porte son mode, sa distance et son cout', async () => {
   const premiere = await page.locator('.etape').first().textContent();
-  // le jour est porté par l'en-tête de journée, pas répété sur chaque étape
-  assert.match(premiere, /km/);
-  assert.match(premiere, /\$/);
+  // le jour est porté par l'en-tête de journée, pas répété sur chaque étape.
+  // Le coût est omis quand il vaut zéro : on vérifie donc la forme, pas un dollar garanti.
+  assert.match(premiere, /(\d+ (m|km)) · (\d+ min|\d+\.\d h)/);
+  const tous = await page.locator('.etape').allTextContents();
+  assert.ok(tous.some((t) => t.includes('$')), 'aucune étape ne porte son coût');
   const entete = await page.locator('.etape-jour').first().textContent();
   assert.match(entete, /^J\d+/);
 });

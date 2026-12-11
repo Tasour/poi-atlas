@@ -35,7 +35,7 @@ const placemark = (e, rang) =>
     `      <name>${echapper(`${rang}. ${e.nom}`)}</name>`,
     `      <styleUrl>#pm-${e.tier ?? 'C'}</styleUrl>`,
     '      <description><![CDATA[',
-    `${echapper(e.cat ?? '')} · ${Math.round(e.trajet_km ?? 0)} km · ${(e.trajet_h ?? 0).toFixed(1)} h · ${Math.round(e.usd ?? 0)} $`,
+    `${echapper(e.cat ?? '')} · ${(e.trajet_km ?? 0) < 1 ? `${Math.round((e.trajet_km ?? 0) * 1000)} m` : `${Math.round(e.trajet_km ?? 0)} km`} · ${(e.trajet_h ?? 0) < 1 ? `${Math.max(1, Math.round((e.trajet_h ?? 0) * 60))} min` : `${(e.trajet_h ?? 0).toFixed(1)} h`} · ${Math.round(e.usd ?? 0)} $`,
     e.mode ? `<br>Mode : ${echapper(e.mode)}` : '',
     e.visite_min ? `<br>Visite prévue : ${Math.round(e.visite_min)} min` : '',
     ']]></description>',
