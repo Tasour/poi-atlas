@@ -18,8 +18,23 @@ import { scorePopularite, foule, vuesEntite } from '../tools/pageviews.mjs';
 import { categorie, nomExploitable } from '../tools/categories.mjs';
 import { editeurDe } from '../tools/crawler.mjs';
 import { validateWith } from './validate.mjs';
+import { polygonPays, filtrerParFrontieres } from '../tools/frontieres.mjs';
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
+
+/** Nom du pays tel qu'il figure dans le fond Natural Earth, déduit de la fiche projet. */
+function slugDuRun(run) {
+  // un run s'appelle <horodatage>-<slug> ; le slug peut contenir des tirets
+  return String(run).replace(/^[0-9]{8}T[0-9]{6}-/, '');
+}
+
+function masterPaysNom(run) {
+  const slug = slugDuRun(run);
+  const f = join(RACINE, 'projets', slug, 'projet.json');
+  if (!existsSync(f)) return null;
+  const projet = JSON.parse(readFileSync(f, 'utf8'));
+  return projet.nom_en ?? projet.nom;
+}
 const arg = (nom, defaut) => {
   const i = process.argv.indexOf(`--${nom}`);
   return i === -1 ? defaut : process.argv[i + 1];
@@ -265,11 +280,47 @@ console.log(`seuils A ≥ ${seuils.A} · B ≥ ${seuils.B}`);
 
 const RETENUS = Number.isFinite(top) ? avecVues.slice(0, top) : avecVues;
 
+// ---------------------------------------------------------------- frontières
+// Un rectangle ne distingue pas un temple à 2 km en Thaïlande d'un temple cambodgien.
+// Trois statuts, et les exclus sont listés avec leur distance — contestables.
+const basemap = JSON.parse(
+  readFileSync(join(RACINE, 'app', 'basemap', 'cambodge-natural-earth.geojson'), 'utf8'),
+);
+const nomPays = masterPaysNom(run);
+const polys = polygonPays(basemap, nomPays);
+const frontiere = filtrerParFrontieres(
+  RETENUS.map((e) => ({ ...e, tier: 'C' })),
+  polys,
+  { margeKm: 2 },
+);
+if (!polys) {
+  console.warn(`⚠ polygone de « ${nomPays} » absent du fond : filtre frontières inactif`);
+} else {
+  console.log(
+    `frontières : ${frontiere.compteurs.gardes} dans le pays · ` +
+      `${frontiere.compteurs.limite} en limite · ${frontiere.compteurs.exclus} exclus`,
+  );
+  if (frontiere.exclus.length) {
+    writeFileSync(
+      join(RACINE, 'data', `${slugDuRun(run)}-exclusions.json`),
+      JSON.stringify(frontiere.exclus, null, 1),
+    );
+  }
+}
+// on garde le statut par identifiant : itérer sur les originaux perdrait l'information
+const GEO = new Map(frontiere.gardes.filter((e) => e.geo).map((e) => [e.id, e.geo]));
+const RETENUS_FRONT = new Set(frontiere.gardes.map((e) => e.id));
+
 const pois = [];
 const vus = new Set();
 let ecartes = 0;
+let horsFrontieres = 0;
 
 for (const e of RETENUS) {
+  if (polys && !RETENUS_FRONT.has(e.id)) {
+    horsFrontieres++;
+    continue;
+  }
   const idValide = /^(Q[1-9][0-9]*|osm:(node|way|relation)\/[0-9]+)$/.test(e.id ?? '');
   const cle = e.nom.trim().toLowerCase();
   // un identifiant malformé, un nom générique ou un doublon exact n'est pas un lieu
@@ -307,6 +358,8 @@ for (const e of RETENUS) {
       ? { resume: resume.resume, resume_src: { lang: 'fr', url: resume.url, licence: 'CC BY-SA 4.0' } }
       : {}),
     foule: foule(e.score, e.mentions),
+    // un point proche de la frontière est publié **et signalé** : on ne tranche pas à sa place
+    ...(GEO.has(e.id) ? { geo: GEO.get(e.id) } : {}),
     ...(e.sources?.includes('unesco') ? { unesco: true } : {}),
     trace: {
       mentions: e.mentions,
@@ -351,6 +404,7 @@ const parTier = (t) => pois.filter((p) => p.tier === t).length;
 console.log(`✓ src/master.json — ${pois.length} POI`);
 console.log(`master : ${pois.length} POI (${parTier('A')} A, ${parTier('B')} B, ${parTier('C')} C)`);
 if (ecartes) console.log(`écartés (nom générique, identifiant ou doublon) : ${ecartes}`);
+if (horsFrontieres) console.log(`écartés (hors frontières) : ${horsFrontieres}`);
 console.log(
   `avec image : ${pois.filter((p) => p.media_src).length} · avec résumé : ${pois.filter((p) => p.resume).length}`,
 );

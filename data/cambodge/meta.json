@@ -15,14 +15,8 @@
       "z_min": 6
     },
     {
-      "count": 1181,
-      "id": "zones-1",
-      "z_max": 14,
-      "z_min": 12
-    },
-    {
-      "count": 1180,
-      "id": "zones-2",
+      "count": 1406,
+      "id": "zones",
       "z_max": 14,
       "z_min": 12
     }
@@ -30,16 +24,16 @@
   "slug": "cambodge",
   "stats": {
     "sans_coord": 0,
-    "sans_media": 1191,
-    "sans_resume": 1224,
+    "sans_media": 716,
+    "sans_resume": 747,
     "tiers": {
       "A": 24,
-      "B": 79,
-      "C": 1218
+      "B": 74,
+      "C": 732
     },
-    "total": 1321,
+    "total": 830,
     "unesco": 3
   },
-  "tuiles_total": 3536,
+  "tuiles_total": 2581,
   "version": "1.0"
 }

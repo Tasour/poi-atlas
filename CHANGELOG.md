@@ -4,6 +4,20 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P30 — Filtre frontières (2026-12-11)
+
+- **508 points étaient publiés hors du Cambodge** (38 % de la carte) : le filtre était un
+  rectangle, et ce cadre contient des morceaux de Thaïlande, du Vietnam et du Laos.
+- Désormais **point-dans-polygone** sur les frontières réelles, avec **trois statuts** :
+  `interieur` (≥ 2 km), `limite` (proche, publié **et signalé** avec sa distance), `hors`
+  (exclu, listé dans `data/<slug>-exclusions.json`).
+- La tolérance extérieure de 3 km n'est pas un confort : **47 des 82 points « hors de tout
+  pays » étaient à moins de 5 km de la côte** — Ochheuteal Beach, Mangrove Forest. Natural
+  Earth généralise le trait de côte ; un couperet net aurait supprimé de vraies plages.
+- Résultat sur la campagne réelle : **1 321 → 830 POI**, dont **79 « limite »** (Prasat Preah
+  Vihear est à 1,7 km). Exclusions vérifiées contre les quatre polygones : Vietnam 365,
+  Thaïlande 92, Laos 17, hors de tout pays 32.
+
 ### P29 — Quatre écrans, une navigation (2026-12-11)
 
 - **Quatre destinations, une barre** : `Projets · Carte · Campagne · Paramètres`. Sur une page

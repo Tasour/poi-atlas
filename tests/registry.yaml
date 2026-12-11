@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29, P30]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -940,6 +940,32 @@ features:
       - tests/e2e/itineraire.test.mjs::le kmz de l itineraire est telechargeable depuis la page
     preuve: docs/evidence/P23-itineraire.md
     garde: "Un itineraire sans borne affichee est une affirmation"
+
+  # ---- P30 · filtre frontieres -----------------------------------------------
+  - id: FEAT-320
+    phase: P30
+    titre: "Un point hors des frontieres reelles du pays n est plus publie"
+    statut: done
+    tests:
+      - tests/unit/frontieres.test.mjs::le polygone du Cambodge existe dans le fond embarque
+      - tests/unit/frontieres.test.mjs::Angkor Vat est a l interieur
+      - tests/unit/frontieres.test.mjs::Phnom Penh est a l interieur
+      - tests/unit/frontieres.test.mjs::Bangkok est hors du Cambodge
+      - tests/unit/frontieres.test.mjs::un point de l autre cote de la frontiere est exclu, pas laisse passer
+      - tests/unit/frontieres.test.mjs::un point sans polygone est declare hors, pas accepte par defaut
+    preuve: docs/evidence/P30-frontieres.md
+    garde: "Une bbox rectangulaire laisse passer les voisins"
+
+  - id: FEAT-321
+    phase: P30
+    titre: "Un point proche de la frontiere est publie mais signale, avec sa distance"
+    statut: done
+    tests:
+      - tests/unit/frontieres.test.mjs::un point proche de la frontiere est signale limite, pas exclu
+      - tests/unit/frontieres.test.mjs::la marge change le verdict d un meme point
+      - tests/unit/frontieres.test.mjs::le filtrage separe gardes et exclus, et nomme les exclus
+    preuve: docs/evidence/P30-frontieres.md
+    garde: "Natural Earth generalise la cote : un couperet net exclut de vraies plages"
 
   # ---- P29 · quatre ecrans et navigation uniforme ----------------------------
   - id: FEAT-310

@@ -1,0 +1,5082 @@
+[
+ {
+  "id": "osm:node/12363546601",
+  "nom": "Temple",
+  "tier": "C",
+  "coord": [
+   105.8508831,
+   14.4322184
+  ],
+  "distance_km": 17
+ },
+ {
+  "id": "osm:node/6521969509",
+  "nom": "Snorkeling",
+  "tier": "C",
+  "coord": [
+   103.292791,
+   10.5780143
+  ],
+  "distance_km": 11.4
+ },
+ {
+  "id": "osm:way/1009008225",
+  "nom": "Museum",
+  "tier": "C",
+  "coord": [
+   102.9447807,
+   14.5320665
+  ],
+  "distance_km": 31.8
+ },
+ {
+  "id": "Q4930573",
+  "nom": "parc national de Ream",
+  "tier": "C",
+  "coord": [
+   103.73436445,
+   10.50640943
+  ],
+  "distance_km": 3.2
+ },
+ {
+  "id": "osm:node/3693213502",
+  "nom": "Buddha",
+  "tier": "C",
+  "coord": [
+   105.7920178,
+   14.1564099
+  ],
+  "distance_km": 9.7
+ },
+ {
+  "id": "osm:node/6252541229",
+  "nom": "Ship",
+  "tier": "C",
+  "coord": [
+   102.9792644,
+   11.6160282
+  ],
+  "distance_km": 3.3
+ },
+ {
+  "id": "osm:node/13663839301",
+  "nom": "Ring",
+  "tier": "C",
+  "coord": [
+   106.7065765,
+   10.7717801
+  ],
+  "distance_km": 59.4
+ },
+ {
+  "id": "Q64019727",
+  "nom": "Independence beach",
+  "tier": "C",
+  "coord": [
+   103.500921,
+   10.611741
+  ],
+  "distance_km": 3.5
+ },
+ {
+  "id": "osm:node/4263674492",
+  "nom": "Fishing Village",
+  "tier": "C",
+  "coord": [
+   103.6046228,
+   10.495381
+  ],
+  "distance_km": 4.5
+ },
+ {
+  "id": "osm:node/7031307885",
+  "nom": "Exit",
+  "tier": "C",
+  "coord": [
+   106.4617601,
+   11.145472
+  ],
+  "distance_km": 35
+ },
+ {
+  "id": "osm:node/9592587934",
+  "nom": "Prasat Beng",
+  "tier": "C",
+  "coord": [
+   103.5936094,
+   14.5166976
+  ],
+  "distance_km": 10.6
+ },
+ {
+  "id": "osm:node/2101006213",
+  "nom": "Mushroom",
+  "tier": "C",
+  "coord": [
+   102.372898,
+   12.3828292
+  ],
+  "distance_km": 33.5
+ },
+ {
+  "id": "osm:node/2393663971",
+  "nom": "Ocean View",
+  "tier": "C",
+  "coord": [
+   104.290132,
+   10.4781141
+  ],
+  "distance_km": 3.5
+ },
+ {
+  "id": "osm:node/4139573698",
+  "nom": "Monkey Island",
+  "tier": "C",
+  "coord": [
+   106.8868156,
+   10.4114941
+  ],
+  "distance_km": 89.7
+ },
+ {
+  "id": "osm:node/4145913695",
+  "nom": "Forest road",
+  "tier": "C",
+  "coord": [
+   102.5619918,
+   11.6651327
+  ],
+  "distance_km": 38
+ },
+ {
+  "id": "Q16948780",
+  "nom": "parc zoologique de Kaoh Kong",
+  "tier": "C",
+  "coord": [
+   102.916251,
+   11.640818
+  ],
+  "distance_km": 7.6
+ },
+ {
+  "id": "Q64019793",
+  "nom": "Hawaii beach",
+  "tier": "C",
+  "coord": [
+   103.496587,
+   10.628974
+  ],
+  "distance_km": 4.2
+ },
+ {
+  "id": "osm:node/257342079",
+  "nom": "ปราสาทเมืองต่ำ",
+  "tier": "C",
+  "coord": [
+   102.9824639,
+   14.4962819
+  ],
+  "distance_km": 26.5
+ },
+ {
+  "id": "osm:node/411926448",
+  "nom": "Bia ghi công Mặt trận Cầu Kiệu",
+  "tier": "C",
+  "coord": [
+   106.6860437,
+   10.793201
+  ],
+  "distance_km": 57.1
+ },
+ {
+  "id": "osm:node/427599194",
+  "nom": "Li Phi Falls",
+  "tier": "C",
+  "coord": [
+   105.911616,
+   13.9539819
+  ],
+  "distance_km": 3.1
+ },
+ {
+  "id": "osm:node/427599195",
+  "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
+  "tier": "C",
+  "coord": [
+   105.986526,
+   13.9597676
+  ],
+  "distance_km": 4.1
+ },
+ {
+  "id": "osm:node/427604266",
+  "nom": "Tad Khone Pa Soi Waterfall",
+  "tier": "C",
+  "coord": [
+   105.9375443,
+   13.9549224
+  ],
+  "distance_km": 3.4
+ },
+ {
+  "id": "osm:node/974334429",
+  "nom": "View Tower",
+  "tier": "C",
+  "coord": [
+   102.3167784,
+   11.967444
+  ],
+  "distance_km": 47.7
+ },
+ {
+  "id": "osm:node/1001114513",
+  "nom": "Bảo Tàng Địa Chất",
+  "tier": "C",
+  "coord": [
+   106.7076753,
+   10.7849957
+  ],
+  "distance_km": 59.4
+ },
+ {
+  "id": "osm:node/1137074730",
+  "nom": "ปราสาทภูมิโปน",
+  "tier": "C",
+  "coord": [
+   103.8766222,
+   14.5481255
+  ],
+  "distance_km": 20.5
+ },
+ {
+  "id": "Q34846575",
+  "nom": "น้ำตกคลองเจ้า",
+  "tier": "C",
+  "coord": [
+   102.5562447,
+   11.6466198
+  ],
+  "distance_km": 39.5
+ },
+ {
+  "id": "osm:node/1204032323",
+  "nom": "Wang Yai Waterfall",
+  "tier": "C",
+  "coord": [
+   104.4941074,
+   14.4436291
+  ],
+  "distance_km": 7
+ },
+ {
+  "id": "osm:node/1215235349",
+  "nom": "Tad Somphamit Falls",
+  "tier": "C",
+  "coord": [
+   105.9140065,
+   13.9549436
+  ],
+  "distance_km": 3.3
+ },
+ {
+  "id": "osm:node/1274620669",
+  "nom": "Trung ương Cục miền Nam",
+  "tier": "C",
+  "coord": [
+   107.0625044,
+   11.3808648
+  ],
+  "distance_km": 77
+ },
+ {
+  "id": "osm:node/1276258120",
+  "nom": "Hồ Cốc",
+  "tier": "C",
+  "coord": [
+   107.4708041,
+   10.498524
+  ],
+  "distance_km": 146.6
+ },
+ {
+  "id": "osm:node/1276258348",
+  "nom": "Chỗ luộc trứng",
+  "tier": "C",
+  "coord": [
+   107.5564065,
+   10.605241
+  ],
+  "distance_km": 153.7
+ },
+ {
+  "id": "osm:node/1276315588",
+  "nom": "Di tích cây Cám",
+  "tier": "C",
+  "coord": [
+   107.3550625,
+   10.5197225
+  ],
+  "distance_km": 133.7
+ },
+ {
+  "id": "Q192721",
+  "nom": "Địa Đạo Bến Đình Củ Chi",
+  "tier": "C",
+  "coord": [
+   106.5291244,
+   11.0630436
+  ],
+  "distance_km": 39.9
+ },
+ {
+  "id": "osm:node/1650396870",
+  "nom": "View Tower",
+  "tier": "C",
+  "coord": [
+   102.9919007,
+   11.558287
+  ],
+  "distance_km": 3.8
+ },
+ {
+  "id": "osm:node/1770193841",
+  "nom": "Hồ Con Rùa",
+  "tier": "C",
+  "coord": [
+   106.6958888,
+   10.782588
+  ],
+  "distance_km": 58.2
+ },
+ {
+  "id": "osm:node/1771088897",
+  "nom": "Bia Tưởng Niệm Trận Đánh Tòa Đại Sứ Mỹ",
+  "tier": "C",
+  "coord": [
+   106.7008278,
+   10.7829668
+  ],
+  "distance_km": 58.7
+ },
+ {
+  "id": "osm:node/1780006146",
+  "nom": "tượng Trần Văn Thành",
+  "tier": "C",
+  "coord": [
+   105.2332142,
+   10.5801124
+  ],
+  "distance_km": 24.5
+ },
+ {
+  "id": "Q34846714",
+  "nom": "น้ำตกคลองยายกี๋",
+  "tier": "C",
+  "coord": [
+   102.5432158,
+   11.6794745
+  ],
+  "distance_km": 39.1
+ },
+ {
+  "id": "osm:node/2230447361",
+  "nom": "Nhà Thiếu Nhi Quận 1",
+  "tier": "C",
+  "coord": [
+   106.698682,
+   10.7849924
+  ],
+  "distance_km": 58.5
+ },
+ {
+  "id": "osm:node/2234859383",
+  "nom": "Sunset Viewpoint",
+  "tier": "C",
+  "coord": [
+   102.3981045,
+   11.904221
+  ],
+  "distance_km": 42.2
+ },
+ {
+  "id": "osm:node/2296759171",
+  "nom": "Khu Du Lịch Đại Nam",
+  "tier": "C",
+  "coord": [
+   106.6347994,
+   11.0432629
+  ],
+  "distance_km": 51.1
+ },
+ {
+  "id": "osm:node/2297794195",
+  "nom": "Bảo Tàng TMA",
+  "tier": "C",
+  "coord": [
+   106.6314853,
+   10.8558846
+  ],
+  "distance_km": 51.6
+ },
+ {
+  "id": "osm:node/2410639584",
+  "nom": "Tượng Đức Bà Hòa Bình",
+  "tier": "C",
+  "coord": [
+   106.6996269,
+   10.7792555
+  ],
+  "distance_km": 58.6
+ },
+ {
+  "id": "osm:node/2457530727",
+  "nom": "Dharmasala Nong Kong",
+  "tier": "C",
+  "coord": [
+   102.9057515,
+   14.6422725
+  ],
+  "distance_km": 44.6
+ },
+ {
+  "id": "osm:node/2457531307",
+  "nom": "ปราสาทบ้านบ",
+  "tier": "C",
+  "coord": [
+   102.9792799,
+   14.5337987
+  ],
+  "distance_km": 30.3
+ },
+ {
+  "id": "osm:node/2457531477",
+  "nom": "Dharmasala Ta Mod",
+  "tier": "C",
+  "coord": [
+   103.1268319,
+   14.4544957
+  ],
+  "distance_km": 15.5
+ },
+ {
+  "id": "osm:node/2510102809",
+  "nom": "อนุสรณ์สถานยุทธนาวีที่เกาะช้าง",
+  "tier": "C",
+  "coord": [
+   102.3889573,
+   12.1787299
+  ],
+  "distance_km": 35.5
+ },
+ {
+  "id": "osm:node/2629971396",
+  "nom": "ปราสาทเมืองไผ่",
+  "tier": "C",
+  "coord": [
+   102.4337483,
+   13.6824376
+  ],
+  "distance_km": 12.3
+ },
+ {
+  "id": "osm:node/2630714092",
+  "nom": "น้ำตกห้วยหลวง",
+  "tier": "C",
+  "coord": [
+   105.2741176,
+   14.4421652
+  ],
+  "distance_km": 14.5
+ },
+ {
+  "id": "osm:node/2653846762",
+  "nom": "Di tích Minh Đạm",
+  "tier": "C",
+  "coord": [
+   107.2610718,
+   10.4057242
+  ],
+  "distance_km": 127.4
+ },
+ {
+  "id": "osm:node/2725071624",
+  "nom": "Đài tưởng niệm Liệt sĩ TX Phú Mỹ",
+  "tier": "C",
+  "coord": [
+   107.0533549,
+   10.5859528
+  ],
+  "distance_km": 99.9
+ },
+ {
+  "id": "osm:node/2742029824",
+  "nom": "Huang Num Keaw Waterfall",
+  "tier": "C",
+  "coord": [
+   102.5811674,
+   11.6548788
+  ],
+  "distance_km": 36.6
+ },
+ {
+  "id": "osm:node/2790338384",
+  "nom": "Don Khong History Museum",
+  "tier": "C",
+  "coord": [
+   105.8539956,
+   14.1150923
+  ],
+  "distance_km": 12.1
+ },
+ {
+  "id": "osm:node/2891024263",
+  "nom": "Tượng Trận Đánh Cư Xá Brink",
+  "tier": "C",
+  "coord": [
+   106.7037257,
+   10.7776112
+  ],
+  "distance_km": 59
+ },
+ {
+  "id": "osm:node/2942308148",
+  "nom": "Nghĩa Dũng Đài",
+  "tier": "C",
+  "coord": [
+   106.8097193,
+   10.8894284
+  ],
+  "distance_km": 71.4
+ },
+ {
+  "id": "osm:node/3107525356",
+  "nom": "Thác Sông Ray",
+  "tier": "C",
+  "coord": [
+   107.3568934,
+   10.6318492
+  ],
+  "distance_km": 131.7
+ },
+ {
+  "id": "osm:node/3116339965",
+  "nom": "Lăng Lê Văn Duyệt",
+  "tier": "C",
+  "coord": [
+   106.706623,
+   10.8030815
+  ],
+  "distance_km": 59.3
+ },
+ {
+  "id": "osm:node/3303979417",
+  "nom": "Tượng đài Chiến thắng Tầm Bó",
+  "tier": "C",
+  "coord": [
+   107.2588492,
+   10.7229164
+  ],
+  "distance_km": 120
+ },
+ {
+  "id": "osm:node/3339965902",
+  "nom": "Võ Văn Tần",
+  "tier": "C",
+  "coord": [
+   106.4574649,
+   10.8255033
+  ],
+  "distance_km": 32.3
+ },
+ {
+  "id": "osm:node/3393821135",
+  "nom": "Tha Sen Waterfall",
+  "tier": "C",
+  "coord": [
+   102.7022373,
+   12.1182804
+  ],
+  "distance_km": 3.2
+ },
+ {
+  "id": "osm:node/3431148154",
+  "nom": "Thái tử Tất Đạt Đa cưỡi ngựa",
+  "tier": "C",
+  "coord": [
+   106.1304851,
+   11.3038902
+  ],
+  "distance_km": 21.4
+ },
+ {
+  "id": "osm:node/3628498769",
+  "nom": "One Golden Lion",
+  "tier": "C",
+  "coord": [
+   103.5039046,
+   10.6425107
+  ],
+  "distance_km": 3.6
+ },
+ {
+  "id": "osm:node/3690166359",
+  "nom": "Gate 07",
+  "tier": "C",
+  "coord": [
+   106.1340754,
+   11.2952165
+  ],
+  "distance_km": 20.9
+ },
+ {
+  "id": "osm:node/3742437950",
+  "nom": "Crab Statue",
+  "tier": "C",
+  "coord": [
+   104.2993501,
+   10.4764268
+  ],
+  "distance_km": 3
+ },
+ {
+  "id": "osm:node/3812282642",
+  "nom": "Đài Kỷ Niệm Thích Quảng Đức",
+  "tier": "C",
+  "coord": [
+   106.6866162,
+   10.774988
+  ],
+  "distance_km": 57.2
+ },
+ {
+  "id": "Q34676858",
+  "nom": "นำตกธารมะยม",
+  "tier": "C",
+  "coord": [
+   102.3673375,
+   12.0763008
+  ],
+  "distance_km": 39.8
+ },
+ {
+  "id": "osm:node/3852255510",
+  "nom": "Cambodia-Vietnam friendship monument",
+  "tier": "C",
+  "coord": [
+   103.4998773,
+   10.6317938
+  ],
+  "distance_km": 3.9
+ },
+ {
+  "id": "osm:node/4110078089",
+  "nom": "Bảo Tàng FITO",
+  "tier": "C",
+  "coord": [
+   106.6719677,
+   10.7762825
+  ],
+  "distance_km": 55.6
+ },
+ {
+  "id": "osm:node/4111169089",
+  "nom": "1000 years old Sacred tree",
+  "tier": "C",
+  "coord": [
+   102.3425595,
+   14.2601442
+  ],
+  "distance_km": 60
+ },
+ {
+  "id": "osm:node/4111509589",
+  "nom": "Công Viên Ven Sông An Phú Hưng",
+  "tier": "C",
+  "coord": [
+   106.7099951,
+   10.7362462
+  ],
+  "distance_km": 60
+ },
+ {
+  "id": "osm:node/4122275990",
+  "nom": "Tượng Bồ Tát Thích Quảng Đức",
+  "tier": "C",
+  "coord": [
+   106.6867547,
+   10.7754475
+  ],
+  "distance_km": 57.2
+ },
+ {
+  "id": "osm:node/4131348092",
+  "nom": "Bảo Tàng Áo Dài",
+  "tier": "C",
+  "coord": [
+   106.8497582,
+   10.8097524
+  ],
+  "distance_km": 75
+ },
+ {
+  "id": "osm:node/4131498489",
+  "nom": "Bảo Tàng Tư Nhân Đức Minh",
+  "tier": "C",
+  "coord": [
+   106.765554,
+   10.8408403
+  ],
+  "distance_km": 66
+ },
+ {
+  "id": "osm:node/4131725789",
+  "nom": "Địa Đạo Phú Thọ Hòa",
+  "tier": "C",
+  "coord": [
+   106.6312668,
+   10.7842199
+  ],
+  "distance_km": 51.1
+ },
+ {
+  "id": "osm:node/4171787601",
+  "nom": "Địa Đạo Bến Dược",
+  "tier": "C",
+  "coord": [
+   106.4632107,
+   11.1432528
+  ],
+  "distance_km": 35
+ },
+ {
+  "id": "osm:node/4171823889",
+  "nom": "Cu Chi Wildlife Rescue Station",
+  "tier": "C",
+  "coord": [
+   106.5137054,
+   11.0927233
+  ],
+  "distance_km": 38.8
+ },
+ {
+  "id": "osm:node/4187221190",
+  "nom": "Rừng Ngập Mặn Vàm Sát",
+  "tier": "C",
+  "coord": [
+   106.7958226,
+   10.489441
+  ],
+  "distance_km": 76.9
+ },
+ {
+  "id": "osm:node/4196982091",
+  "nom": "Hội quán 99",
+  "tier": "C",
+  "coord": [
+   106.70301,
+   10.904278
+  ],
+  "distance_km": 59.7
+ },
+ {
+  "id": "osm:node/4220779696",
+  "nom": "Tượng đài Công Nông Binh",
+  "tier": "C",
+  "coord": [
+   106.6743947,
+   10.7676873
+  ],
+  "distance_km": 55.9
+ },
+ {
+  "id": "osm:node/4223398172",
+  "nom": "Khu Du Lịch Bình Qưới",
+  "tier": "C",
+  "coord": [
+   106.7392535,
+   10.8294989
+  ],
+  "distance_km": 63
+ },
+ {
+  "id": "osm:node/4223828694",
+  "nom": "Dai Nam Zoo",
+  "tier": "C",
+  "coord": [
+   106.6249326,
+   11.0488817
+  ],
+  "distance_km": 50.1
+ },
+ {
+  "id": "osm:node/4263690990",
+  "nom": "Coral (snorkel)",
+  "tier": "C",
+  "coord": [
+   103.579377,
+   10.5077437
+  ],
+  "distance_km": 4.7
+ },
+ {
+  "id": "Q10802044",
+  "nom": "Núi Sam",
+  "tier": "C",
+  "coord": [
+   105.0766737,
+   10.6776041
+  ],
+  "distance_km": 4.3
+ },
+ {
+  "id": "osm:node/4314656617",
+  "nom": "Wildlife at Risk",
+  "tier": "C",
+  "coord": [
+   106.5134968,
+   11.0913435
+  ],
+  "distance_km": 38.8
+ },
+ {
+  "id": "osm:node/4339500392",
+  "nom": "Nhà Ngoại Riô",
+  "tier": "C",
+  "coord": [
+   106.6733364,
+   10.6327743
+  ],
+  "distance_km": 58.5
+ },
+ {
+  "id": "osm:node/4340579090",
+  "nom": "An Tam Factory",
+  "tier": "C",
+  "coord": [
+   106.7581365,
+   11.0345876
+  ],
+  "distance_km": 64.5
+ },
+ {
+  "id": "osm:node/4344121490",
+  "nom": "Năm Giếng",
+  "tier": "C",
+  "coord": [
+   104.9860519,
+   10.5993783
+  ],
+  "distance_km": 5.4
+ },
+ {
+  "id": "osm:node/4344147191",
+  "nom": "Lên 5 ông",
+  "tier": "C",
+  "coord": [
+   104.9889191,
+   10.6034507
+  ],
+  "distance_km": 5.2
+ },
+ {
+  "id": "osm:node/4355457194",
+  "nom": "마누라집",
+  "tier": "C",
+  "coord": [
+   106.7297303,
+   10.749074
+  ],
+  "distance_km": 62.1
+ },
+ {
+  "id": "osm:node/4398735890",
+  "nom": "Da Huoai",
+  "tier": "C",
+  "coord": [
+   107.5460298,
+   11.3894303
+  ],
+  "distance_km": 97.7
+ },
+ {
+  "id": "osm:node/4417074190",
+  "nom": "đồng sen Tháp mười",
+  "tier": "C",
+  "coord": [
+   105.8210685,
+   10.6044173
+  ],
+  "distance_km": 28.7
+ },
+ {
+  "id": "osm:node/4428565096",
+  "nom": "Rasta View Point",
+  "tier": "C",
+  "coord": [
+   102.3175802,
+   11.9751626
+  ],
+  "distance_km": 47.4
+ },
+ {
+  "id": "osm:node/4432134392",
+  "nom": "khu chế xuất Linh Trung 3",
+  "tier": "C",
+  "coord": [
+   106.3943446,
+   11.0139448
+  ],
+  "distance_km": 24.7
+ },
+ {
+  "id": "osm:node/4452998291",
+  "nom": "Cảng cát lái",
+  "tier": "C",
+  "coord": [
+   106.7934577,
+   10.7638189
+  ],
+  "distance_km": 68.9
+ },
+ {
+  "id": "osm:node/4472920894",
+  "nom": "Bia Liệt Sĩ",
+  "tier": "C",
+  "coord": [
+   106.5705214,
+   10.8323241
+  ],
+  "distance_km": 44.6
+ },
+ {
+  "id": "osm:node/4523445939",
+  "nom": "វិមានឯករាជ្យ ក្រុងព្រះសីហនុ",
+  "tier": "C",
+  "coord": [
+   103.5068723,
+   10.6309562
+  ],
+  "distance_km": 3.1
+ },
+ {
+  "id": "osm:node/4536056691",
+  "nom": "nghĩa trang thị xã hồng ngư",
+  "tier": "C",
+  "coord": [
+   105.3426294,
+   10.8167296
+  ],
+  "distance_km": 4.3
+ },
+ {
+  "id": "osm:node/4536085190",
+  "nom": "nghĩa trang tưởng niệm",
+  "tier": "C",
+  "coord": [
+   105.3522237,
+   10.8138549
+  ],
+  "distance_km": 5.3
+ },
+ {
+  "id": "osm:node/4594811991",
+  "nom": "ปราสาทปลายบัด 2",
+  "tier": "C",
+  "coord": [
+   102.94527,
+   14.4853578
+  ],
+  "distance_km": 27.1
+ },
+ {
+  "id": "osm:node/4594811998",
+  "nom": "ปราสาทปลายบัด 1",
+  "tier": "C",
+  "coord": [
+   102.9572611,
+   14.4835632
+  ],
+  "distance_km": 26.4
+ },
+ {
+  "id": "osm:node/4594812056",
+  "nom": "กุฏิฤาษีบ้านโคกเมือง",
+  "tier": "C",
+  "coord": [
+   102.9765459,
+   14.501101
+  ],
+  "distance_km": 27.2
+ },
+ {
+  "id": "osm:node/4598040190",
+  "nom": "Photocopy cảnh hào 2",
+  "tier": "C",
+  "coord": [
+   105.3431581,
+   10.8152042
+  ],
+  "distance_km": 4.5
+ },
+ {
+  "id": "osm:node/4601176590",
+  "nom": "BĐS Đại Phú Tín",
+  "tier": "C",
+  "coord": [
+   106.6784183,
+   10.9746023
+  ],
+  "distance_km": 55.9
+ },
+ {
+  "id": "osm:node/4633790191",
+  "nom": "Khao Rearub",
+  "tier": "C",
+  "coord": [
+   102.5584438,
+   11.6297435
+  ],
+  "distance_km": 40.1
+ },
+ {
+  "id": "osm:node/4657198090",
+  "nom": "Tượng đài Chiến thắng Giồng Thị Đam",
+  "tier": "C",
+  "coord": [
+   105.5051707,
+   10.8167746
+  ],
+  "distance_km": 15.5
+ },
+ {
+  "id": "osm:node/4686263800",
+  "nom": "POPER.DRAWING & DESIGN",
+  "tier": "C",
+  "coord": [
+   102.6670111,
+   14.438024
+  ],
+  "distance_km": 42.1
+ },
+ {
+  "id": "osm:node/4695553190",
+  "nom": "Video show place",
+  "tier": "C",
+  "coord": [
+   106.4642569,
+   11.1436058
+  ],
+  "distance_km": 35.2
+ },
+ {
+  "id": "Q7068799",
+  "nom": "Nui dat",
+  "tier": "C",
+  "coord": [
+   107.22222,
+   10.556944
+  ],
+  "distance_km": 118.6
+ },
+ {
+  "id": "osm:node/4712745589",
+  "nom": "Nghĩa trang Liệt sỹ Dốc Bà Đắc",
+  "tier": "C",
+  "coord": [
+   105.004229,
+   10.5951946
+  ],
+  "distance_km": 7
+ },
+ {
+  "id": "osm:node/4720321393",
+  "nom": "គុយទាវ Hong Phat",
+  "tier": "C",
+  "coord": [
+   106.6833353,
+   10.7714656
+  ],
+  "distance_km": 56.8
+ },
+ {
+  "id": "osm:node/4746301227",
+  "nom": "Cà Phê Điêu Thuyền",
+  "tier": "C",
+  "coord": [
+   106.6553312,
+   10.8439776
+  ],
+  "distance_km": 54
+ },
+ {
+  "id": "osm:node/4758804844",
+  "nom": "Khu A Hậu nghĩa",
+  "tier": "C",
+  "coord": [
+   106.3912139,
+   10.8977861
+  ],
+  "distance_km": 26.9
+ },
+ {
+  "id": "osm:node/4758804846",
+  "nom": "Hòa Khánh Đông",
+  "tier": "C",
+  "coord": [
+   106.4014433,
+   10.8759072
+  ],
+  "distance_km": 27.4
+ },
+ {
+  "id": "osm:node/4758804847",
+  "nom": "Hòa Khánh Tây",
+  "tier": "C",
+  "coord": [
+   106.3997851,
+   10.8758408
+  ],
+  "distance_km": 27.2
+ },
+ {
+  "id": "osm:node/4758804853",
+  "nom": "Ấp Tây Xã Nhị Bình Huyện Châu Thành",
+  "tier": "C",
+  "coord": [
+   106.2255023,
+   10.4057864
+  ],
+  "distance_km": 43.6
+ },
+ {
+  "id": "osm:node/4758805131",
+  "nom": "Hòa Khánh Nam",
+  "tier": "C",
+  "coord": [
+   106.4168393,
+   10.8487302
+  ],
+  "distance_km": 28.3
+ },
+ {
+  "id": "osm:node/4758805141",
+  "nom": "Phường Nhị Mỹ Cai Lậy",
+  "tier": "C",
+  "coord": [
+   106.1538035,
+   10.4045218
+  ],
+  "distance_km": 43.2
+ },
+ {
+  "id": "osm:node/4759000554",
+  "nom": "THÀNH PHỐ TÂN AN",
+  "tier": "C",
+  "coord": [
+   106.405184,
+   10.5457337
+  ],
+  "distance_km": 38.1
+ },
+ {
+  "id": "osm:node/4763674621",
+  "nom": "ĐƯỜNG CẤM",
+  "tier": "C",
+  "coord": [
+   106.0457871,
+   10.6085712
+  ],
+  "distance_km": 21.6
+ },
+ {
+  "id": "osm:node/4807539834",
+  "nom": "Waterbuffalo Statue",
+  "tier": "C",
+  "coord": [
+   103.4995255,
+   10.6339419
+  ],
+  "distance_km": 3.9
+ },
+ {
+  "id": "osm:node/4813087459",
+  "nom": "Đài Tưởng Niệm Liệt Sĩ Quận 8",
+  "tier": "C",
+  "coord": [
+   106.6270767,
+   10.7065514
+  ],
+  "distance_km": 51.6
+ },
+ {
+  "id": "osm:node/4828147520",
+  "nom": "Dốc Shakespeare",
+  "tier": "C",
+  "coord": [
+   106.7978144,
+   10.8797549
+  ],
+  "distance_km": 69.9
+ },
+ {
+  "id": "osm:node/4843739738",
+  "nom": "nha 38",
+  "tier": "C",
+  "coord": [
+   107.5072919,
+   11.3082637
+  ],
+  "distance_km": 105.6
+ },
+ {
+  "id": "osm:node/4865522503",
+  "nom": "Bia Liệt Sĩ Xã Vĩnh Lộc A",
+  "tier": "C",
+  "coord": [
+   106.5777689,
+   10.8135971
+  ],
+  "distance_km": 45.3
+ },
+ {
+  "id": "osm:node/4867680921",
+  "nom": "Makayuk",
+  "tier": "C",
+  "coord": [
+   102.571573,
+   11.6598129
+  ],
+  "distance_km": 37.3
+ },
+ {
+  "id": "osm:node/4928852421",
+  "nom": "Каучуковая плантация",
+  "tier": "C",
+  "coord": [
+   102.3657626,
+   12.2232221
+  ],
+  "distance_km": 37.2
+ },
+ {
+  "id": "osm:node/4960234435",
+  "nom": "Cầu Phú Cường",
+  "tier": "C",
+  "coord": [
+   106.6433233,
+   10.9809923
+  ],
+  "distance_km": 52
+ },
+ {
+  "id": "osm:node/4960234436",
+  "nom": "Cầu vượt Sóng Thần",
+  "tier": "C",
+  "coord": [
+   106.7511198,
+   10.8758821
+  ],
+  "distance_km": 64.8
+ },
+ {
+  "id": "osm:node/4978569221",
+  "nom": "tba trường tbt",
+  "tier": "C",
+  "coord": [
+   105.2374503,
+   10.5735204
+  ],
+  "distance_km": 25.3
+ },
+ {
+  "id": "osm:node/5043949621",
+  "nom": "Bàu Sấu Nam Cát Tiên",
+  "tier": "C",
+  "coord": [
+   107.3454316,
+   11.4588741
+  ],
+  "distance_km": 81.9
+ },
+ {
+  "id": "osm:node/5059962424",
+  "nom": "nha may tin hoa sen . ben cát binh duong",
+  "tier": "C",
+  "coord": [
+   106.6252455,
+   11.1005129
+  ],
+  "distance_km": 50.9
+ },
+ {
+  "id": "osm:node/5059984021",
+  "nom": "yamaha town thủy tuyen phát",
+  "tier": "C",
+  "coord": [
+   106.6260303,
+   11.0971429
+  ],
+  "distance_km": 50.9
+ },
+ {
+  "id": "osm:node/5072875722",
+  "nom": "Bàu Sấu",
+  "tier": "C",
+  "coord": [
+   107.3453414,
+   11.4591271
+  ],
+  "distance_km": 81.9
+ },
+ {
+  "id": "osm:node/5104295621",
+  "nom": "cổng đá cổ",
+  "tier": "C",
+  "coord": [
+   107.3859846,
+   10.6727867
+  ],
+  "distance_km": 134.3
+ },
+ {
+  "id": "osm:node/5137981655",
+  "nom": "Disco Travel - Du lịch Quốc Tế Khám Phá",
+  "tier": "C",
+  "coord": [
+   106.6734822,
+   10.8151663
+  ],
+  "distance_km": 55.7
+ },
+ {
+  "id": "osm:node/5140991321",
+  "nom": "Tháp Chót Mạt",
+  "tier": "C",
+  "coord": [
+   106.0102496,
+   11.4638169
+  ],
+  "distance_km": 16.9
+ },
+ {
+  "id": "osm:node/5211390921",
+  "nom": "Hiền tài là nguyên khí quốc gia",
+  "tier": "C",
+  "coord": [
+   106.7026508,
+   10.7858804
+  ],
+  "distance_km": 58.9
+ },
+ {
+  "id": "osm:node/5302995921",
+  "nom": "Cống Rạch Đào",
+  "tier": "C",
+  "coord": [
+   106.3932627,
+   10.5981429
+  ],
+  "distance_km": 33.2
+ },
+ {
+  "id": "osm:node/5309941724",
+  "nom": "Tượng đài Trần Văn Ơn",
+  "tier": "C",
+  "coord": [
+   106.6994163,
+   10.7767077
+  ],
+  "distance_km": 58.6
+ },
+ {
+  "id": "osm:node/5355918921",
+  "nom": "Công Ty CJ FRESHWAY VIỆT NAM",
+  "tier": "C",
+  "coord": [
+   106.6954497,
+   11.130074
+  ],
+  "distance_km": 59.1
+ },
+ {
+  "id": "osm:node/5378089323",
+  "nom": "Sculpture Garden",
+  "tier": "C",
+  "coord": [
+   106.6938172,
+   10.7747342
+  ],
+  "distance_km": 58
+ },
+ {
+  "id": "osm:node/5382283921",
+  "nom": "Tanaka Tei",
+  "tier": "C",
+  "coord": [
+   106.6434633,
+   10.8007878
+  ],
+  "distance_km": 52.4
+ },
+ {
+  "id": "osm:node/5388462723",
+  "nom": "Công viên bờ sông Sài Gòn",
+  "tier": "C",
+  "coord": [
+   106.7097359,
+   10.7716671
+  ],
+  "distance_km": 59.7
+ },
+ {
+  "id": "osm:node/5397202421",
+  "nom": "アオザイ博物館入口",
+  "tier": "C",
+  "coord": [
+   106.8515004,
+   10.8115266
+  ],
+  "distance_km": 75.2
+ },
+ {
+  "id": "osm:node/5419821922",
+  "nom": "quán tiến hải sản",
+  "tier": "C",
+  "coord": [
+   107.0636076,
+   10.5433797
+  ],
+  "distance_km": 102.2
+ },
+ {
+  "id": "osm:node/5420576423",
+  "nom": "Công viên thập cẩm effen",
+  "tier": "C",
+  "coord": [
+   106.4616575,
+   10.9008132
+  ],
+  "distance_km": 34.4
+ },
+ {
+  "id": "osm:node/5424213524",
+  "nom": "Hội lạp miếu",
+  "tier": "C",
+  "coord": [
+   105.3452933,
+   10.7146686
+  ],
+  "distance_km": 14.8
+ },
+ {
+  "id": "osm:node/5424237224",
+  "nom": "Kênh Xa-tuyt",
+  "tier": "C",
+  "coord": [
+   105.0487467,
+   10.5089932
+  ],
+  "distance_km": 17.4
+ },
+ {
+  "id": "osm:node/5433188023",
+  "nom": "Cầu Đi Bộ Số 7",
+  "tier": "C",
+  "coord": [
+   106.6543332,
+   10.7458291
+  ],
+  "distance_km": 53.9
+ },
+ {
+  "id": "Q6673286",
+  "nom": "Long Tan Cross",
+  "tier": "C",
+  "coord": [
+   107.2654502,
+   10.5530051
+  ],
+  "distance_km": 123.4
+ },
+ {
+  "id": "osm:node/5476982422",
+  "nom": "Cautchu production forest",
+  "tier": "C",
+  "coord": [
+   102.4979825,
+   12.246627
+  ],
+  "distance_km": 22.6
+ },
+ {
+  "id": "osm:node/5477035322",
+  "nom": "Trại giam An Phước",
+  "tier": "C",
+  "coord": [
+   106.7668541,
+   11.4292443
+  ],
+  "distance_km": 48.7
+ },
+ {
+  "id": "osm:node/5482783810",
+  "nom": "Tượng đài Chiến thắng Bình Giã",
+  "tier": "C",
+  "coord": [
+   107.2483876,
+   10.6548089
+  ],
+  "distance_km": 119.6
+ },
+ {
+  "id": "osm:node/5485733914",
+  "nom": "Khlong Chao Waterfall",
+  "tier": "C",
+  "coord": [
+   102.5561888,
+   11.646463
+  ],
+  "distance_km": 39.5
+ },
+ {
+  "id": "osm:node/5498630975",
+  "nom": "Sunset viewpoint",
+  "tier": "C",
+  "coord": [
+   102.5449499,
+   11.62918
+  ],
+  "distance_km": 41.4
+ },
+ {
+  "id": "osm:node/5516432963",
+  "nom": "Đài Tưởng niệm Liệt sĩ Trung đoàn 4",
+  "tier": "C",
+  "coord": [
+   107.2413133,
+   10.7169151
+  ],
+  "distance_km": 118.1
+ },
+ {
+  "id": "osm:node/5520573430",
+  "nom": "private island with entry fee. 200THB",
+  "tier": "C",
+  "coord": [
+   102.4600776,
+   11.8353846
+  ],
+  "distance_km": 39.6
+ },
+ {
+  "id": "osm:node/5535306326",
+  "nom": "หิน",
+  "tier": "C",
+  "coord": [
+   102.4432431,
+   11.9423163
+  ],
+  "distance_km": 35.9
+ },
+ {
+  "id": "osm:node/5537050421",
+  "nom": "หิน",
+  "tier": "C",
+  "coord": [
+   102.3791928,
+   11.9608498
+  ],
+  "distance_km": 41.5
+ },
+ {
+  "id": "osm:node/5537927817",
+  "nom": "Đài Chiến thắng 27/4/1975",
+  "tier": "C",
+  "coord": [
+   107.1671053,
+   10.497489
+  ],
+  "distance_km": 114.5
+ },
+ {
+  "id": "Q16004197",
+  "nom": "วัดบุปผาราม",
+  "tier": "C",
+  "coord": [
+   102.4943031,
+   12.2502334
+  ],
+  "distance_km": 23
+ },
+ {
+  "id": "osm:node/5551958525",
+  "nom": "วัดไทรทอง",
+  "tier": "C",
+  "coord": [
+   102.4784188,
+   12.2010058
+  ],
+  "distance_km": 25.5
+ },
+ {
+  "id": "osm:node/5553714123",
+  "nom": "ชุมชนบ้านท่าระแนะ",
+  "tier": "C",
+  "coord": [
+   102.5581064,
+   12.1816784
+  ],
+  "distance_km": 17.3
+ },
+ {
+  "id": "osm:node/5554204421",
+  "nom": "ศาลเจ้าพ่อน้ำเชี่ยว",
+  "tier": "C",
+  "coord": [
+   102.4623434,
+   12.1913159
+  ],
+  "distance_km": 27.4
+ },
+ {
+  "id": "osm:node/5575773758",
+  "nom": "Cửa Chánh Môn",
+  "tier": "C",
+  "coord": [
+   106.1294985,
+   11.3038911
+  ],
+  "distance_km": 21.4
+ },
+ {
+  "id": "osm:node/5587770831",
+  "nom": "Fishermen village",
+  "tier": "C",
+  "coord": [
+   102.3699178,
+   11.9961378
+  ],
+  "distance_km": 41.3
+ },
+ {
+  "id": "osm:node/5592417121",
+  "nom": "Emptiness",
+  "tier": "C",
+  "coord": [
+   102.511536,
+   11.8263151
+  ],
+  "distance_km": 35
+ },
+ {
+  "id": "osm:node/5595862925",
+  "nom": "Tượng đài Chiến Thắng",
+  "tier": "C",
+  "coord": [
+   107.0316298,
+   10.6707297
+  ],
+  "distance_km": 95.8
+ },
+ {
+  "id": "osm:node/5666383122",
+  "nom": "Hồ Đá Xanh",
+  "tier": "C",
+  "coord": [
+   107.1501977,
+   10.5130387
+  ],
+  "distance_km": 112.2
+ },
+ {
+  "id": "osm:node/5922616130",
+  "nom": "Liberation village",
+  "tier": "C",
+  "coord": [
+   106.4622617,
+   11.1399294
+  ],
+  "distance_km": 34.8
+ },
+ {
+  "id": "osm:node/5922616522",
+  "nom": "B52 crater",
+  "tier": "C",
+  "coord": [
+   106.463411,
+   11.1441834
+  ],
+  "distance_km": 35.1
+ },
+ {
+  "id": "osm:node/5922616523",
+  "nom": "Bamboo trap",
+  "tier": "C",
+  "coord": [
+   106.4633916,
+   11.1440617
+  ],
+  "distance_km": 35.1
+ },
+ {
+  "id": "osm:node/5922616526",
+  "nom": "Soldiers",
+  "tier": "C",
+  "coord": [
+   106.4642921,
+   11.1427597
+  ],
+  "distance_km": 35.1
+ },
+ {
+  "id": "osm:node/5922616527",
+  "nom": "Ammunition and soldiers",
+  "tier": "C",
+  "coord": [
+   106.4639622,
+   11.1431295
+  ],
+  "distance_km": 35.1
+ },
+ {
+  "id": "osm:node/5922616531",
+  "nom": "US vehicles graveyard",
+  "tier": "C",
+  "coord": [
+   106.4625406,
+   11.1424216
+  ],
+  "distance_km": 34.9
+ },
+ {
+  "id": "osm:node/5922616532",
+  "nom": "Guns gallery",
+  "tier": "C",
+  "coord": [
+   106.4628652,
+   11.1430005
+  ],
+  "distance_km": 35
+ },
+ {
+  "id": "osm:node/5922616533",
+  "nom": "Ammunition gallery",
+  "tier": "C",
+  "coord": [
+   106.462782,
+   11.1432663
+  ],
+  "distance_km": 35
+ },
+ {
+  "id": "osm:node/6041412285",
+  "nom": "Khiri Phet Waterfall",
+  "tier": "C",
+  "coord": [
+   102.3506467,
+   12.0085305
+  ],
+  "distance_km": 43
+ },
+ {
+  "id": "osm:node/6045632728",
+  "nom": "Động vật bò sát",
+  "tier": "C",
+  "coord": [
+   106.7058841,
+   10.7901336
+  ],
+  "distance_km": 59.2
+ },
+ {
+  "id": "osm:node/6045633938",
+  "nom": "Hươu cao cổ",
+  "tier": "C",
+  "coord": [
+   106.7078014,
+   10.7880953
+  ],
+  "distance_km": 59.5
+ },
+ {
+  "id": "osm:node/6045633961",
+  "nom": "Cá sấu",
+  "tier": "C",
+  "coord": [
+   106.7084761,
+   10.7862562
+  ],
+  "distance_km": 59.5
+ },
+ {
+  "id": "osm:node/6045634869",
+  "nom": "Voi",
+  "tier": "C",
+  "coord": [
+   106.7071674,
+   10.7886498
+  ],
+  "distance_km": 59.4
+ },
+ {
+  "id": "osm:node/6081544888",
+  "nom": "Prince chumpon veterans Shrine",
+  "tier": "C",
+  "coord": [
+   102.3187578,
+   11.963337
+  ],
+  "distance_km": 47.6
+ },
+ {
+  "id": "osm:node/6167984496",
+  "nom": "Chiến thắng Thuận Phú",
+  "tier": "C",
+  "coord": [
+   106.8894504,
+   11.5929612
+  ],
+  "distance_km": 47.4
+ },
+ {
+  "id": "osm:node/6170864944",
+  "nom": "Đài Tưởng niệm Đoàn 125",
+  "tier": "C",
+  "coord": [
+   107.2270201,
+   10.8318922
+  ],
+  "distance_km": 116.3
+ },
+ {
+  "id": "osm:node/6221020242",
+  "nom": "Đài Liệt sĩ",
+  "tier": "C",
+  "coord": [
+   106.1113831,
+   11.3368403
+  ],
+  "distance_km": 23
+ },
+ {
+  "id": "osm:node/6237731397",
+  "nom": "Cửu Trùng Thiên",
+  "tier": "C",
+  "coord": [
+   106.1313259,
+   11.3039065
+  ],
+  "distance_km": 21.5
+ },
+ {
+  "id": "osm:node/6239153123",
+  "nom": "Tượng đài Dũng sĩ Núi Bà Đen",
+  "tier": "C",
+  "coord": [
+   106.1774869,
+   11.363675
+  ],
+  "distance_km": 29.8
+ },
+ {
+  "id": "osm:node/6315671636",
+  "nom": "Tượng Đài Tượng Niệm - Công Viên Văn Lang",
+  "tier": "C",
+  "coord": [
+   106.6672711,
+   10.7563781
+  ],
+  "distance_km": 55.2
+ },
+ {
+  "id": "osm:node/6344633485",
+  "nom": "Affeninsel",
+  "tier": "C",
+  "coord": [
+   106.8897721,
+   10.4047787
+  ],
+  "distance_km": 90.3
+ },
+ {
+  "id": "osm:node/6344636608",
+  "nom": "Thác Đạ K'La",
+  "tier": "C",
+  "coord": [
+   107.546651,
+   11.5092966
+  ],
+  "distance_km": 84.7
+ },
+ {
+  "id": "osm:node/6361818785",
+  "nom": "Đài Tưởng Niệm Liệt Sỹ Ấp Doi",
+  "tier": "C",
+  "coord": [
+   106.6736408,
+   10.8557082
+  ],
+  "distance_km": 56.1
+ },
+ {
+  "id": "osm:node/6411577733",
+  "nom": "Khu Di Tích Lịch Sử Gò Chùa",
+  "tier": "C",
+  "coord": [
+   106.8011856,
+   10.5567458
+  ],
+  "distance_km": 74.5
+ },
+ {
+  "id": "osm:node/6430972695",
+  "nom": "Chiến thắng Junction City",
+  "tier": "C",
+  "coord": [
+   106.1612575,
+   11.5542214
+  ],
+  "distance_km": 18.8
+ },
+ {
+  "id": "osm:node/6479959886",
+  "nom": "Pier at Cinnamon Art Resort and Spa",
+  "tier": "C",
+  "coord": [
+   102.5025032,
+   11.8287477
+  ],
+  "distance_km": 35.7
+ },
+ {
+  "id": "osm:node/6788701449",
+  "nom": "vòng xoay",
+  "tier": "C",
+  "coord": [
+   106.8108201,
+   10.8394731
+  ],
+  "distance_km": 70.9
+ },
+ {
+  "id": "osm:node/6816764807",
+  "nom": "Tượng Ðài Chiến Thắng La Ngà",
+  "tier": "C",
+  "coord": [
+   107.2756952,
+   11.1598005
+  ],
+  "distance_km": 108.1
+ },
+ {
+  "id": "osm:node/6830750948",
+  "nom": "Tượng Đức Mẹ La Vang",
+  "tier": "C",
+  "coord": [
+   107.2144107,
+   10.5851495
+  ],
+  "distance_km": 117.2
+ },
+ {
+  "id": "osm:node/6830751275",
+  "nom": "Đức Mẹ Mân Côi",
+  "tier": "C",
+  "coord": [
+   107.1995667,
+   10.589074
+  ],
+  "distance_km": 115.5
+ },
+ {
+  "id": "osm:node/6833787171",
+  "nom": "Tượng Mẹ Maria",
+  "tier": "C",
+  "coord": [
+   107.2699982,
+   10.6440533
+  ],
+  "distance_km": 122.1
+ },
+ {
+  "id": "osm:node/6833787172",
+  "nom": "Tượng Chúa Kitô",
+  "tier": "C",
+  "coord": [
+   107.2697769,
+   10.6426806
+  ],
+  "distance_km": 122.1
+ },
+ {
+  "id": "osm:node/6847562485",
+  "nom": "Hồ Chứa nước Sông Ray",
+  "tier": "C",
+  "coord": [
+   107.3715916,
+   10.6487178
+  ],
+  "distance_km": 133
+ },
+ {
+  "id": "osm:node/6860391193",
+  "nom": "Liệt sĩ Võ Thị Sáu",
+  "tier": "C",
+  "coord": [
+   107.2703871,
+   10.4896795
+  ],
+  "distance_km": 125.6
+ },
+ {
+  "id": "osm:node/6895260942",
+  "nom": "Phú hồng thịnh",
+  "tier": "C",
+  "coord": [
+   106.7962785,
+   10.9042079
+  ],
+  "distance_km": 69.7
+ },
+ {
+  "id": "osm:node/6909743958",
+  "nom": "Tượng Quách Thị Trang",
+  "tier": "C",
+  "coord": [
+   106.6990208,
+   10.7762925
+  ],
+  "distance_km": 58.5
+ },
+ {
+  "id": "osm:node/6920066786",
+  "nom": "Di tích Bến Lộc An",
+  "tier": "C",
+  "coord": [
+   107.3696744,
+   10.4741129
+  ],
+  "distance_km": 136.5
+ },
+ {
+  "id": "osm:node/6947727785",
+  "nom": "Sunset View",
+  "tier": "C",
+  "coord": [
+   105.928366,
+   13.9696623
+  ],
+  "distance_km": 5
+ },
+ {
+  "id": "osm:node/6959954948",
+  "nom": "Đài Đức Mẹ",
+  "tier": "C",
+  "coord": [
+   107.1447268,
+   10.4117098
+  ],
+  "distance_km": 115.3
+ },
+ {
+  "id": "osm:node/6961186104",
+  "nom": "Di chỉ Giồng Lớn",
+  "tier": "C",
+  "coord": [
+   107.0701763,
+   10.4494222
+  ],
+  "distance_km": 106.2
+ },
+ {
+  "id": "osm:node/6968740810",
+  "nom": "Đài liệt sĩ",
+  "tier": "C",
+  "coord": [
+   107.1593852,
+   10.5731839
+  ],
+  "distance_km": 111.6
+ },
+ {
+  "id": "osm:node/6969093895",
+  "nom": "Đức Mẹ Giáo họ Vinh Sơn",
+  "tier": "C",
+  "coord": [
+   107.1098059,
+   10.5423366
+  ],
+  "distance_km": 107.1
+ },
+ {
+  "id": "osm:node/6984174632",
+  "nom": "Phật A di đà",
+  "tier": "C",
+  "coord": [
+   107.0579548,
+   10.6028272
+  ],
+  "distance_km": 100
+ },
+ {
+  "id": "osm:node/6984174670",
+  "nom": "Tượng Quán thế âm Bồ tát",
+  "tier": "C",
+  "coord": [
+   107.0555797,
+   10.6016329
+  ],
+  "distance_km": 99.8
+ },
+ {
+  "id": "osm:node/7003719189",
+  "nom": "đất c Phương",
+  "tier": "C",
+  "coord": [
+   106.6432797,
+   10.6265838
+  ],
+  "distance_km": 55.6
+ },
+ {
+  "id": "osm:node/7046704852",
+  "nom": "Tượng Đức Mẹ Maria",
+  "tier": "C",
+  "coord": [
+   106.9714978,
+   10.4144004
+  ],
+  "distance_km": 97.8
+ },
+ {
+  "id": "osm:node/7049373211",
+  "nom": "Đài Liệt Sĩ",
+  "tier": "C",
+  "coord": [
+   106.952945,
+   10.4018208
+  ],
+  "distance_km": 96.6
+ },
+ {
+  "id": "osm:node/7081523185",
+  "nom": "Địa điểm",
+  "tier": "C",
+  "coord": [
+   107.4842612,
+   10.9034456
+  ],
+  "distance_km": 143.1
+ },
+ {
+  "id": "osm:node/7081523186",
+  "nom": "Xe",
+  "tier": "C",
+  "coord": [
+   107.4718903,
+   10.9012903
+  ],
+  "distance_km": 142.7
+ },
+ {
+  "id": "osm:node/7097921854",
+  "nom": "Koh Laun - Scuba Diving",
+  "tier": "C",
+  "coord": [
+   102.3944143,
+   11.7843951
+  ],
+  "distance_km": 48.5
+ },
+ {
+  "id": "Q34846668",
+  "nom": "น้ำตกคลองพลู",
+  "tier": "C",
+  "coord": [
+   102.3140977,
+   12.0658352
+  ],
+  "distance_km": 45.7
+ },
+ {
+  "id": "osm:node/7132586486",
+  "nom": "Good snorkeling",
+  "tier": "C",
+  "coord": [
+   102.4128703,
+   11.9039533
+  ],
+  "distance_km": 40.8
+ },
+ {
+  "id": "osm:node/7152911385",
+  "nom": "Xe 2",
+  "tier": "C",
+  "coord": [
+   107.4794735,
+   10.904872
+  ],
+  "distance_km": 142.7
+ },
+ {
+  "id": "osm:node/7319268867",
+  "nom": "Thác Đá Hàn",
+  "tier": "C",
+  "coord": [
+   107.0149845,
+   10.9904175
+  ],
+  "distance_km": 92.6
+ },
+ {
+  "id": "osm:node/7324106010",
+  "nom": "Prasat Thamo",
+  "tier": "C",
+  "coord": [
+   103.1267604,
+   14.4544979
+  ],
+  "distance_km": 15.5
+ },
+ {
+  "id": "osm:node/7324106011",
+  "nom": "Prasat Thong",
+  "tier": "C",
+  "coord": [
+   103.1008564,
+   14.4170519
+  ],
+  "distance_km": 13
+ },
+ {
+  "id": "osm:node/7353881385",
+  "nom": "Old spa",
+  "tier": "C",
+  "coord": [
+   102.3047575,
+   12.1132049
+  ],
+  "distance_km": 45.8
+ },
+ {
+  "id": "osm:node/7375958122",
+  "nom": "Tượng đài ghi công Trận đánh Phước Thành",
+  "tier": "C",
+  "coord": [
+   107.1375789,
+   10.4120513
+  ],
+  "distance_km": 114.6
+ },
+ {
+  "id": "osm:node/7407702706",
+  "nom": "Koh Kham",
+  "tier": "C",
+  "coord": [
+   102.4600674,
+   11.8343784
+  ],
+  "distance_km": 39.6
+ },
+ {
+  "id": "osm:node/7418509234",
+  "nom": "Đài Đức Mẹ Ban Ơn",
+  "tier": "C",
+  "coord": [
+   107.1883293,
+   10.4055215
+  ],
+  "distance_km": 120
+ },
+ {
+  "id": "osm:node/7501051345",
+  "nom": "Bia Kỷ Niệm Lễ Độc Lập",
+  "tier": "C",
+  "coord": [
+   106.6979018,
+   10.7802756
+  ],
+  "distance_km": 58.4
+ },
+ {
+  "id": "osm:node/7501164417",
+  "nom": "Đức Mẹ Maria",
+  "tier": "C",
+  "coord": [
+   106.7033695,
+   10.7818463
+  ],
+  "distance_km": 59
+ },
+ {
+  "id": "osm:node/7513022915",
+  "nom": "Di Tích Chuồng Chim Bồ Câu Người Ấn Tamil",
+  "tier": "C",
+  "coord": [
+   106.7013967,
+   10.7740187
+  ],
+  "distance_km": 58.8
+ },
+ {
+  "id": "osm:node/7532265269",
+  "nom": "Bia Kỷ Niệm Sự Kiện Đấu Tranh Ngày 19/3/1950",
+  "tier": "C",
+  "coord": [
+   106.6957939,
+   10.768733
+  ],
+  "distance_km": 58.2
+ },
+ {
+  "id": "osm:node/7710550398",
+  "nom": "Huang Tap Guang Waterfall",
+  "tier": "C",
+  "coord": [
+   102.5799648,
+   11.6531607
+  ],
+  "distance_km": 36.8
+ },
+ {
+  "id": "osm:node/7755163386",
+  "nom": "កោះពស់",
+  "tier": "C",
+  "coord": [
+   103.4858125,
+   10.6290063
+  ],
+  "distance_km": 5.3
+ },
+ {
+  "id": "osm:node/7809578885",
+  "nom": "KDL-Bằng Lăng Tím Hùng Vương-Ấp Chính Nghĩa-Vĩnh Thanh-",
+  "tier": "C",
+  "coord": [
+   106.8584542,
+   10.6626679
+  ],
+  "distance_km": 77.3
+ },
+ {
+  "id": "osm:node/7809578985",
+  "nom": "KDL-Bò Cạp Vàng Hùng Vương-Ấp Chính Nghĩa-Vĩnh Thanh-",
+  "tier": "C",
+  "coord": [
+   106.8560403,
+   10.6591759
+  ],
+  "distance_km": 77.1
+ },
+ {
+  "id": "osm:node/7864026785",
+  "nom": "Cống đập Phước Hòa",
+  "tier": "C",
+  "coord": [
+   106.7202466,
+   11.4213222
+  ],
+  "distance_km": 45.4
+ },
+ {
+  "id": "osm:node/7915869486",
+  "nom": "Nhà mồ Ba Chúc",
+  "tier": "C",
+  "coord": [
+   104.9087469,
+   10.4990804
+  ],
+  "distance_km": 7.3
+ },
+ {
+  "id": "osm:node/8419895817",
+  "nom": "วัดป่าหนองหล่มวนาราม (หลวงปู่หมุน)",
+  "tier": "C",
+  "coord": [
+   102.3473519,
+   13.8148517
+  ],
+  "distance_km": 27.4
+ },
+ {
+  "id": "osm:node/8459780109",
+  "nom": "Khu di tích Gò Tháp",
+  "tier": "C",
+  "coord": [
+   105.8281274,
+   10.6039837
+  ],
+  "distance_km": 28.6
+ },
+ {
+  "id": "osm:node/8491110117",
+  "nom": "cắm trại",
+  "tier": "C",
+  "coord": [
+   107.3227324,
+   10.5977312
+  ],
+  "distance_km": 128.5
+ },
+ {
+  "id": "osm:node/9186621717",
+  "nom": "đất",
+  "tier": "C",
+  "coord": [
+   107.3150394,
+   10.464202
+  ],
+  "distance_km": 131
+ },
+ {
+  "id": "osm:node/9216777055",
+  "nom": "Thác Giang Điền",
+  "tier": "C",
+  "coord": [
+   106.9936506,
+   10.9141723
+  ],
+  "distance_km": 90.9
+ },
+ {
+  "id": "osm:node/9587268685",
+  "nom": "Khu du lịch Văn Thánh",
+  "tier": "C",
+  "coord": [
+   106.7156297,
+   10.7982863
+  ],
+  "distance_km": 60.3
+ },
+ {
+  "id": "osm:node/9592303598",
+  "nom": "Prasat Ban Prasat ?",
+  "tier": "C",
+  "coord": [
+   103.6567016,
+   14.6113665
+  ],
+  "distance_km": 21.9
+ },
+ {
+  "id": "osm:node/9593578331",
+  "nom": "Khu Tưởng Niệm Liệt sĩ - Ngã Ba Giồng",
+  "tier": "C",
+  "coord": [
+   106.5600805,
+   10.8675053
+  ],
+  "distance_km": 44
+ },
+ {
+  "id": "osm:node/9836746195",
+  "nom": "ฐานอนุพงษ์",
+  "tier": "C",
+  "coord": [
+   105.2099543,
+   14.3703601
+  ],
+  "distance_km": 4
+ },
+ {
+  "id": "osm:node/9836758452",
+  "nom": "น้ำตกจรวด",
+  "tier": "C",
+  "coord": [
+   105.2114868,
+   14.3840929
+  ],
+  "distance_km": 5.2
+ },
+ {
+  "id": "osm:node/9867339359",
+  "nom": "RSC เขาวงเวียน",
+  "tier": "C",
+  "coord": [
+   102.3000688,
+   12.1966723
+  ],
+  "distance_km": 44.6
+ },
+ {
+  "id": "osm:node/9957450289",
+  "nom": "น้ำตกสายรุ้ง",
+  "tier": "C",
+  "coord": [
+   102.3627481,
+   12.7103573
+  ],
+  "distance_km": 14.6
+ },
+ {
+  "id": "osm:node/9960625533",
+  "nom": "Xe tăng T-59 955",
+  "tier": "C",
+  "coord": [
+   106.829379,
+   10.9585198
+  ],
+  "distance_km": 72.5
+ },
+ {
+  "id": "osm:node/9960625535",
+  "nom": "Pháo 130 K-59-1",
+  "tier": "C",
+  "coord": [
+   106.8295289,
+   10.9586203
+  ],
+  "distance_km": 72.5
+ },
+ {
+  "id": "osm:node/9960625536",
+  "nom": "Xe tăng T-59 126",
+  "tier": "C",
+  "coord": [
+   106.8295044,
+   10.9588258
+  ],
+  "distance_km": 72.5
+ },
+ {
+  "id": "osm:node/9960625537",
+  "nom": "Trực thăng 831",
+  "tier": "C",
+  "coord": [
+   106.8295819,
+   10.9588728
+  ],
+  "distance_km": 72.5
+ },
+ {
+  "id": "osm:node/9960625538",
+  "nom": "Pháo 105 M1-A1",
+  "tier": "C",
+  "coord": [
+   106.8294292,
+   10.9587779
+  ],
+  "distance_km": 72.5
+ },
+ {
+  "id": "osm:node/9960625539",
+  "nom": "Máy bay 6144",
+  "tier": "C",
+  "coord": [
+   106.8297075,
+   10.9579754
+  ],
+  "distance_km": 72.5
+ },
+ {
+  "id": "osm:node/9974267816",
+  "nom": "Đá Ba Chồng",
+  "tier": "C",
+  "coord": [
+   107.3484014,
+   11.190788
+  ],
+  "distance_km": 108
+ },
+ {
+  "id": "osm:node/9991869767",
+  "nom": "Khu Trưng bày Tội ác Chiến tranh của Poltpot",
+  "tier": "C",
+  "coord": [
+   104.9083512,
+   10.4992052
+  ],
+  "distance_km": 7.3
+ },
+ {
+  "id": "osm:node/9991869768",
+  "nom": "Tượng đài Chiến thắng Vĩnh Thông",
+  "tier": "C",
+  "coord": [
+   104.8879034,
+   10.5074791
+  ],
+  "distance_km": 5
+ },
+ {
+  "id": "osm:node/9991869769",
+  "nom": "Tượng đài Võ Văn Kiệt",
+  "tier": "C",
+  "coord": [
+   104.8698457,
+   10.5077937
+  ],
+  "distance_km": 3.6
+ },
+ {
+  "id": "osm:node/9992439396",
+  "nom": "KDL Rừng Tràm Trà Sư",
+  "tier": "C",
+  "coord": [
+   105.0471435,
+   10.5729731
+  ],
+  "distance_km": 12
+ },
+ {
+  "id": "osm:node/9992439400",
+  "nom": "KDL Anh Vũ Sơn",
+  "tier": "C",
+  "coord": [
+   104.999298,
+   10.6090494
+  ],
+  "distance_km": 5.5
+ },
+ {
+  "id": "osm:node/10270702411",
+  "nom": "ต้นไผ่พานิช",
+  "tier": "C",
+  "coord": [
+   103.5873983,
+   14.46484
+  ],
+  "distance_km": 4.9
+ },
+ {
+  "id": "osm:node/10548902010",
+  "nom": "càphe Võng - gió mát",
+  "tier": "C",
+  "coord": [
+   105.3148569,
+   10.5208561
+  ],
+  "distance_km": 35.6
+ },
+ {
+  "id": "osm:node/10688651317",
+  "nom": "Hin Rap South - Scuba Diving",
+  "tier": "C",
+  "coord": [
+   102.3171774,
+   11.9057091
+  ],
+  "distance_km": 50
+ },
+ {
+  "id": "osm:node/10718504505",
+  "nom": "Stupa of Pope - Le Van Trung",
+  "tier": "C",
+  "coord": [
+   106.1340778,
+   11.3039754
+  ],
+  "distance_km": 21.7
+ },
+ {
+  "id": "osm:node/10729928005",
+  "nom": "Cây Tung Cô Thụ",
+  "tier": "C",
+  "coord": [
+   107.3644575,
+   11.4506693
+  ],
+  "distance_km": 83.8
+ },
+ {
+  "id": "osm:node/10735327950",
+  "nom": "Bia tưởng niệm Thành phố Châu Đốc",
+  "tier": "C",
+  "coord": [
+   105.1172045,
+   10.7099898
+  ],
+  "distance_km": 6.7
+ },
+ {
+  "id": "osm:node/10743134758",
+  "nom": "Great Divine Temple",
+  "tier": "C",
+  "coord": [
+   106.1330652,
+   11.3039347
+  ],
+  "distance_km": 21.6
+ },
+ {
+  "id": "osm:node/10750215115",
+  "nom": "Bửu tháp Đức Hộ Pháp",
+  "tier": "C",
+  "coord": [
+   106.1301125,
+   11.3038962
+  ],
+  "distance_km": 21.4
+ },
+ {
+  "id": "osm:node/10771244591",
+  "nom": "Bia tưởng niệm liệt sỹ huyện Tân Trụ",
+  "tier": "C",
+  "coord": [
+   106.5065372,
+   10.5140601
+  ],
+  "distance_km": 48.7
+ },
+ {
+  "id": "osm:node/10780064931",
+  "nom": "Bia tưởng niệm Mũi Tàu",
+  "tier": "C",
+  "coord": [
+   106.6573859,
+   10.5945434
+  ],
+  "distance_km": 58.3
+ },
+ {
+  "id": "osm:node/10784770501",
+  "nom": "Cột Dây Thép Long Điền B",
+  "tier": "C",
+  "coord": [
+   105.4861451,
+   10.5170848
+  ],
+  "distance_km": 40.8
+ },
+ {
+  "id": "osm:node/10796591857",
+  "nom": "Gratitude Retribution Temple - Temple of the Holy Buddha Mother",
+  "tier": "C",
+  "coord": [
+   106.1331912,
+   11.3000484
+  ],
+  "distance_km": 21.3
+ },
+ {
+  "id": "osm:node/10796648604",
+  "nom": "Đầu Sư Đường",
+  "tier": "C",
+  "coord": [
+   106.1340315,
+   11.2992677
+  ],
+  "distance_km": 21.3
+ },
+ {
+  "id": "osm:node/10820819105",
+  "nom": "The office of Defender of Dharma",
+  "tier": "C",
+  "coord": [
+   106.132951,
+   11.3005062
+  ],
+  "distance_km": 21.3
+ },
+ {
+  "id": "osm:node/10828803976",
+  "nom": "Grasslands observation tower (east)",
+  "tier": "C",
+  "coord": [
+   107.3915995,
+   11.4047414
+  ],
+  "distance_km": 89.7
+ },
+ {
+  "id": "osm:node/10830817805",
+  "nom": "Cây Bồ Đề Giác Ngộ",
+  "tier": "C",
+  "coord": [
+   106.1321062,
+   11.3039036
+  ],
+  "distance_km": 21.5
+ },
+ {
+  "id": "osm:node/10833873535",
+  "nom": "Long Hoa Thị",
+  "tier": "C",
+  "coord": [
+   106.1298125,
+   11.2830625
+  ],
+  "distance_km": 19.6
+ },
+ {
+  "id": "osm:node/10932916144",
+  "nom": "Hồ Tà Pạ",
+  "tier": "C",
+  "coord": [
+   104.9890713,
+   10.4135342
+  ],
+  "distance_km": 20.1
+ },
+ {
+  "id": "osm:node/10969478979",
+  "nom": "Căn cứ Tỉnh uỷ Long An",
+  "tier": "C",
+  "coord": [
+   106.2208265,
+   10.812976
+  ],
+  "distance_km": 6.5
+ },
+ {
+  "id": "osm:node/10992357078",
+  "nom": "Tượng đài Chiến sĩ Nam Kỳ khởi nghĩa",
+  "tier": "C",
+  "coord": [
+   106.4578924,
+   10.8238343
+  ],
+  "distance_km": 32.3
+ },
+ {
+  "id": "osm:node/11044136622",
+  "nom": "Nhà Bác sĩ Nu",
+  "tier": "C",
+  "coord": [
+   105.0755368,
+   10.6756308
+  ],
+  "distance_km": 4.4
+ },
+ {
+  "id": "osm:node/11046777432",
+  "nom": "KDL Lâm Viên Núi Cấm",
+  "tier": "C",
+  "coord": [
+   105.0183615,
+   10.4952968
+  ],
+  "distance_km": 16.3
+ },
+ {
+  "id": "osm:node/11056363251",
+  "nom": "Di tích lịch sử Gò Ô Môi",
+  "tier": "C",
+  "coord": [
+   106.7411066,
+   10.7338497
+  ],
+  "distance_km": 63.5
+ },
+ {
+  "id": "osm:node/11056491238",
+  "nom": "Bia tưởng niệm Liệt Sĩ xã Phước Khánh",
+  "tier": "C",
+  "coord": [
+   106.7887114,
+   10.6767591
+  ],
+  "distance_km": 69.5
+ },
+ {
+  "id": "osm:node/11096450829",
+  "nom": "Đền Thờ Nguyễn Hữu Thọ",
+  "tier": "C",
+  "coord": [
+   106.4864156,
+   10.6441263
+  ],
+  "distance_km": 39
+ },
+ {
+  "id": "osm:node/11097045304",
+  "nom": "Đài tưởng niệm chiến sĩ Rạch Kiến",
+  "tier": "C",
+  "coord": [
+   106.5886903,
+   10.5855069
+  ],
+  "distance_km": 51.9
+ },
+ {
+  "id": "osm:node/11111020884",
+  "nom": "Bia chiến thắng Xóm Chùa",
+  "tier": "C",
+  "coord": [
+   106.602389,
+   10.5321482
+  ],
+  "distance_km": 56.1
+ },
+ {
+  "id": "osm:node/11212239867",
+  "nom": "อ่างเก็บน้ำพลาญเสือตอนล่าง",
+  "tier": "C",
+  "coord": [
+   105.1955949,
+   14.425712
+  ],
+  "distance_km": 8.9
+ },
+ {
+  "id": "osm:node/11212240084",
+  "nom": "ปราสาทหนองหงส์",
+  "tier": "C",
+  "coord": [
+   102.7605866,
+   14.3022864
+  ],
+  "distance_km": 24.3
+ },
+ {
+  "id": "osm:node/11256391534",
+  "nom": "Khlong Nueng",
+  "tier": "C",
+  "coord": [
+   102.3578198,
+   12.0164836
+  ],
+  "distance_km": 42.1
+ },
+ {
+  "id": "osm:node/11256464631",
+  "nom": "Prau Talay",
+  "tier": "C",
+  "coord": [
+   102.3322135,
+   11.9842637
+  ],
+  "distance_km": 45.6
+ },
+ {
+  "id": "osm:node/11256496479",
+  "nom": "น้ำตกคลอง​นนทรี",
+  "tier": "C",
+  "coord": [
+   102.3461102,
+   12.1025177
+  ],
+  "distance_km": 41.6
+ },
+ {
+  "id": "osm:node/11261808725",
+  "nom": "Rock Of Monkey",
+  "tier": "C",
+  "coord": [
+   102.3263593,
+   12.0481943
+  ],
+  "distance_km": 44.8
+ },
+ {
+  "id": "osm:node/11265804078",
+  "nom": "Ko Thian - Scuba Diving",
+  "tier": "C",
+  "coord": [
+   102.378362,
+   11.8057483
+  ],
+  "distance_km": 49
+ },
+ {
+  "id": "osm:node/11274966991",
+  "nom": "Đài tưởng niệm Liệt sỹ Bình Thạnh",
+  "tier": "C",
+  "coord": [
+   106.6952378,
+   10.8032563
+  ],
+  "distance_km": 58.1
+ },
+ {
+  "id": "osm:node/11343699081",
+  "nom": "CBES Mini Museum",
+  "tier": "C",
+  "coord": [
+   106.7718011,
+   10.7925945
+  ],
+  "distance_km": 66.4
+ },
+ {
+  "id": "osm:node/11430381711",
+  "nom": "Cambodia Bus Companies (many)",
+  "tier": "C",
+  "coord": [
+   106.6915258,
+   10.7678095
+  ],
+  "distance_km": 57.8
+ },
+ {
+  "id": "osm:node/11445493169",
+  "nom": "จุดชมวิวพญากูปรี",
+  "tier": "C",
+  "coord": [
+   104.0585698,
+   14.391733
+  ],
+  "distance_km": 3
+ },
+ {
+  "id": "osm:node/11515859469",
+  "nom": "Enjoy Massage Therapy;Góc Nhật Bản",
+  "tier": "C",
+  "coord": [
+   106.7046615,
+   10.7803583
+  ],
+  "distance_km": 59.1
+ },
+ {
+  "id": "osm:node/11533140869",
+  "nom": "Ngọn Hải Đăng hồ Dầu Tiếng",
+  "tier": "C",
+  "coord": [
+   106.3474233,
+   11.3237179
+  ],
+  "distance_km": 37.7
+ },
+ {
+  "id": "osm:node/11538360382",
+  "nom": "ปราสาทไบแบก",
+  "tier": "C",
+  "coord": [
+   103.1631078,
+   14.3461579
+  ],
+  "distance_km": 3
+ },
+ {
+  "id": "osm:node/11539325198",
+  "nom": "ปราสาทหนองตะโก",
+  "tier": "C",
+  "coord": [
+   103.0567638,
+   14.4461487
+  ],
+  "distance_km": 18
+ },
+ {
+  "id": "osm:node/11539356275",
+  "nom": "Prasat Noi / Prasat Khok Prasat",
+  "tier": "C",
+  "coord": [
+   103.0338262,
+   14.4922624
+  ],
+  "distance_km": 23.6
+ },
+ {
+  "id": "osm:node/11568883264",
+  "nom": "Prasat Khao Lon",
+  "tier": "C",
+  "coord": [
+   102.6962016,
+   14.057396
+  ],
+  "distance_km": 15.8
+ },
+ {
+  "id": "osm:node/11584775500",
+  "nom": "ปราสาทบ้านโคกงิ้ว",
+  "tier": "C",
+  "coord": [
+   102.7277361,
+   14.4634507
+  ],
+  "distance_km": 39.5
+ },
+ {
+  "id": "osm:node/11670719092",
+  "nom": "Tổ quốc Ghi công",
+  "tier": "C",
+  "coord": [
+   107.5590115,
+   11.185838
+  ],
+  "distance_km": 119.9
+ },
+ {
+  "id": "osm:node/11700124145",
+  "nom": "Bia Truyền thống Vườn Lài",
+  "tier": "C",
+  "coord": [
+   106.6727071,
+   10.7649738
+  ],
+  "distance_km": 55.7
+ },
+ {
+  "id": "osm:node/11708010270",
+  "nom": "Đường Sách",
+  "tier": "C",
+  "coord": [
+   106.6996948,
+   10.7805735
+  ],
+  "distance_km": 58.6
+ },
+ {
+  "id": "osm:node/11767974370",
+  "nom": "BPC0906",
+  "tier": "C",
+  "coord": [
+   106.5182937,
+   11.9263328
+  ],
+  "distance_km": 4.4
+ },
+ {
+  "id": "osm:node/11767984169",
+  "nom": "BPC704R14",
+  "tier": "C",
+  "coord": [
+   106.5182903,
+   11.9263191
+  ],
+  "distance_km": 4.4
+ },
+ {
+  "id": "osm:node/11797210005",
+  "nom": "Thác Trị An",
+  "tier": "C",
+  "coord": [
+   107.0014715,
+   11.0890074
+  ],
+  "distance_km": 91.5
+ },
+ {
+  "id": "osm:node/11797210006",
+  "nom": "Thác An Viễn",
+  "tier": "C",
+  "coord": [
+   107.0470079,
+   10.8638776
+  ],
+  "distance_km": 96.8
+ },
+ {
+  "id": "osm:node/11827013649",
+  "nom": "Some Rockets And Military Vehicles",
+  "tier": "C",
+  "coord": [
+   106.6487042,
+   10.8022168
+  ],
+  "distance_km": 53
+ },
+ {
+  "id": "osm:node/11860856192",
+  "nom": "Thác Đắk Búk So",
+  "tier": "C",
+  "coord": [
+   107.5141624,
+   12.1970346
+  ],
+  "distance_km": 13.2
+ },
+ {
+  "id": "osm:node/11863475355",
+  "nom": "Thác Năm Tầng",
+  "tier": "C",
+  "coord": [
+   107.4797778,
+   11.8297245
+  ],
+  "distance_km": 48.5
+ },
+ {
+  "id": "osm:node/11885739670",
+  "nom": "Thác Đắk G'Lung",
+  "tier": "C",
+  "coord": [
+   107.4237746,
+   12.150464
+  ],
+  "distance_km": 12.6
+ },
+ {
+  "id": "osm:node/11898330382",
+  "nom": "Thác Đắk Mai",
+  "tier": "C",
+  "coord": [
+   107.1841837,
+   12.0623464
+  ],
+  "distance_km": 19.1
+ },
+ {
+  "id": "osm:node/11906834440",
+  "nom": "Tổ quốc Ghi công",
+  "tier": "C",
+  "coord": [
+   107.4671583,
+   12.2124461
+  ],
+  "distance_km": 8.9
+ },
+ {
+  "id": "osm:node/12098937304",
+  "nom": "Tượng đài chiến thắng Bắc Thủ Đức",
+  "tier": "C",
+  "coord": [
+   106.7393358,
+   10.8548215
+  ],
+  "distance_km": 63.2
+ },
+ {
+  "id": "osm:node/12105699645",
+  "nom": "That Ban Don",
+  "tier": "C",
+  "coord": [
+   105.4572358,
+   14.3845307
+  ],
+  "distance_km": 26.5
+ },
+ {
+  "id": "osm:node/12105706621",
+  "nom": "That Nang Ing",
+  "tier": "C",
+  "coord": [
+   105.4383188,
+   14.3320978
+  ],
+  "distance_km": 21.7
+ },
+ {
+  "id": "osm:node/12157256608",
+  "nom": "Tượng đài Nam Kỳ Khởi Nghĩa",
+  "tier": "C",
+  "coord": [
+   106.5952698,
+   10.8891744
+  ],
+  "distance_km": 48.3
+ },
+ {
+  "id": "osm:node/12188528266",
+  "nom": "Khu Di Tích Dân Công Hỏa Tuyến",
+  "tier": "C",
+  "coord": [
+   106.5506255,
+   10.8392898
+  ],
+  "distance_km": 42.6
+ },
+ {
+  "id": "osm:node/12288965901",
+  "nom": "Bãi chờ ra ca đi nhậu",
+  "tier": "C",
+  "coord": [
+   106.7965294,
+   10.8534256
+  ],
+  "distance_km": 69.5
+ },
+ {
+  "id": "osm:node/12326914066",
+  "nom": "leo rừng",
+  "tier": "C",
+  "coord": [
+   106.4615972,
+   11.1452749
+  ],
+  "distance_km": 35
+ },
+ {
+  "id": "osm:node/12351093402",
+  "nom": "Ben Nghe Street Food",
+  "tier": "C",
+  "coord": [
+   106.6978228,
+   10.7776249
+  ],
+  "distance_km": 58.4
+ },
+ {
+  "id": "osm:node/12360393301",
+  "nom": "ໂຮງຮຽນ ປະຖົມ ນາງລອຍຫາງ",
+  "tier": "C",
+  "coord": [
+   105.8508346,
+   14.4038982
+  ],
+  "distance_km": 15.4
+ },
+ {
+  "id": "osm:node/12364273101",
+  "nom": "Bench with a viewpoint",
+  "tier": "C",
+  "coord": [
+   105.8553971,
+   14.4020254
+  ],
+  "distance_km": 14.8
+ },
+ {
+  "id": "osm:node/12378262524",
+  "nom": "Tượng đài Dầu khí",
+  "tier": "C",
+  "coord": [
+   107.1579313,
+   10.4231695
+  ],
+  "distance_km": 116.2
+ },
+ {
+  "id": "osm:node/12465594130",
+  "nom": "Saphan Khom (retaining Wall)",
+  "tier": "C",
+  "coord": [
+   102.979708,
+   14.4999168
+  ],
+  "distance_km": 27
+ },
+ {
+  "id": "osm:node/12505622801",
+  "nom": "cầu lê văn việt",
+  "tier": "C",
+  "coord": [
+   106.8064678,
+   10.843635
+  ],
+  "distance_km": 70.4
+ },
+ {
+  "id": "osm:node/12505622803",
+  "nom": "Cầu",
+  "tier": "C",
+  "coord": [
+   106.8037086,
+   10.8295205
+  ],
+  "distance_km": 70
+ },
+ {
+  "id": "osm:node/12505622901",
+  "nom": "fpt",
+  "tier": "C",
+  "coord": [
+   106.8082511,
+   10.8355736
+  ],
+  "distance_km": 70.6
+ },
+ {
+  "id": "osm:node/12505622902",
+  "nom": "cty lập thành",
+  "tier": "C",
+  "coord": [
+   106.8061051,
+   10.8323592
+  ],
+  "distance_km": 70.3
+ },
+ {
+  "id": "osm:node/12505625301",
+  "nom": "Sámung",
+  "tier": "C",
+  "coord": [
+   106.802193,
+   10.8284276
+  ],
+  "distance_km": 69.9
+ },
+ {
+  "id": "osm:node/12568787480",
+  "nom": "Bia tưởng niệm Nam Bộ Kháng chiến",
+  "tier": "C",
+  "coord": [
+   106.6835207,
+   10.7490265
+  ],
+  "distance_km": 57
+ },
+ {
+  "id": "osm:node/12613087809",
+  "nom": "Ben Cu",
+  "tier": "C",
+  "coord": [
+   107.4295182,
+   11.4344393
+  ],
+  "distance_km": 89.4
+ },
+ {
+  "id": "osm:node/12647820301",
+  "nom": "Sandstone Khmer ruin",
+  "tier": "C",
+  "coord": [
+   105.9187367,
+   13.960151
+  ],
+  "distance_km": 3.9
+ },
+ {
+  "id": "osm:node/12670465925",
+  "nom": "Heaven's Rapids",
+  "tier": "C",
+  "coord": [
+   107.4425002,
+   11.4504765
+  ],
+  "distance_km": 88.9
+ },
+ {
+  "id": "osm:node/12805331433",
+  "nom": "Đài tưởng niệm huyện Thủ Thừa",
+  "tier": "C",
+  "coord": [
+   106.407093,
+   10.6049359
+  ],
+  "distance_km": 33.9
+ },
+ {
+  "id": "osm:node/12901443422",
+  "nom": "Vân Đường Phủ (Nhà cụ Vương Hồng Sển)",
+  "tier": "C",
+  "coord": [
+   106.6992364,
+   10.8052246
+  ],
+  "distance_km": 58.5
+ },
+ {
+  "id": "osm:node/12925494197",
+  "nom": "Tượng đài tưởng niệm Nông Trường Cao Su Ông Quế",
+  "tier": "C",
+  "coord": [
+   107.1678444,
+   10.844135
+  ],
+  "distance_km": 109.9
+ },
+ {
+  "id": "osm:node/12990302236",
+  "nom": "Minera Hot Springs Bình Châu",
+  "tier": "C",
+  "coord": [
+   107.5584397,
+   10.6030998
+  ],
+  "distance_km": 153.9
+ },
+ {
+  "id": "osm:node/13170603922",
+  "nom": "Giồng Cá Vồ",
+  "tier": "C",
+  "coord": [
+   106.9243721,
+   10.4124252
+  ],
+  "distance_km": 93.3
+ },
+ {
+  "id": "osm:node/13253059391",
+  "nom": "level 48 view is free and sufficient, level 75 bar forces to buy one item per person - roughly 300.000 Dong per item - watery cocktails",
+  "tier": "C",
+  "coord": [
+   106.7217426,
+   10.7950361
+  ],
+  "distance_km": 61
+ },
+ {
+  "id": "osm:node/13336584701",
+  "nom": "Quang San Art Museum",
+  "tier": "C",
+  "coord": [
+   106.7300732,
+   10.8180655
+  ],
+  "distance_km": 61.9
+ },
+ {
+  "id": "osm:node/13350747601",
+  "nom": "เสาหินบะซอลต์ ภูเขาไฟ บุรีรัมย์",
+  "tier": "C",
+  "coord": [
+   102.8065406,
+   14.5822531
+  ],
+  "distance_km": 43.7
+ },
+ {
+  "id": "osm:node/13355765824",
+  "nom": "Dinh tỉnh trưởng Phước Long",
+  "tier": "C",
+  "coord": [
+   106.9989722,
+   11.8576764
+  ],
+  "distance_km": 25.4
+ },
+ {
+  "id": "osm:node/13437582047",
+  "nom": "Phở Bình",
+  "tier": "C",
+  "coord": [
+   106.6870771,
+   10.790891
+  ],
+  "distance_km": 57.2
+ },
+ {
+  "id": "osm:node/13587216603",
+  "nom": "Botanical Garden Area (forest trails with tree species labeled)",
+  "tier": "C",
+  "coord": [
+   107.4305197,
+   11.4415798
+  ],
+  "distance_km": 88.8
+ },
+ {
+  "id": "osm:node/13624993822",
+  "nom": "Bia Chiến thắng Long Khánh",
+  "tier": "C",
+  "coord": [
+   107.2440558,
+   10.9320108
+  ],
+  "distance_km": 117.9
+ },
+ {
+  "id": "osm:node/13655067905",
+  "nom": "7 wonders",
+  "tier": "C",
+  "coord": [
+   106.4621868,
+   10.9003903
+  ],
+  "distance_km": 34.4
+ },
+ {
+  "id": "osm:node/13685861401",
+  "nom": "Đỉnh Hàm Rồng",
+  "tier": "C",
+  "coord": [
+   107.2558082,
+   10.4009339
+  ],
+  "distance_km": 127.1
+ },
+ {
+  "id": "osm:node/13711098202",
+  "nom": "Sunset viewpoint",
+  "tier": "C",
+  "coord": [
+   102.3091815,
+   11.9672392
+  ],
+  "distance_km": 48.5
+ },
+ {
+  "id": "osm:node/13809493954",
+  "nom": "Grasslands observation tower (west)",
+  "tier": "C",
+  "coord": [
+   107.374279,
+   11.4048667
+  ],
+  "distance_km": 88.6
+ },
+ {
+  "id": "osm:node/14014006893",
+  "nom": "The Commons Thu Thiem",
+  "tier": "C",
+  "coord": [
+   106.7133158,
+   10.7822851
+  ],
+  "distance_km": 60.1
+ },
+ {
+  "id": "osm:node/14028833497",
+  "nom": "ซุ้มประตูหลวงหาญ",
+  "tier": "C",
+  "coord": [
+   104.4234827,
+   14.6184892
+  ],
+  "distance_km": 27.1
+ },
+ {
+  "id": "osm:node/14030298002",
+  "nom": "น้ำตกภูละออ",
+  "tier": "C",
+  "coord": [
+   104.6539007,
+   14.4536183
+  ],
+  "distance_km": 5.3
+ },
+ {
+  "id": "osm:node/14031028153",
+  "nom": "คำชะโนดอิสานใต้ วัดลุมพุกอุดมพนาราม",
+  "tier": "C",
+  "coord": [
+   104.231966,
+   14.5633832
+  ],
+  "distance_km": 18.5
+ },
+ {
+  "id": "osm:node/14031028155",
+  "nom": "ปราสาทตำหนักไทร",
+  "tier": "C",
+  "coord": [
+   104.4860587,
+   14.5408028
+  ],
+  "distance_km": 17.7
+ },
+ {
+  "id": "osm:node/14031095228",
+  "nom": "น้ำตกสำโรงเกียรติ",
+  "tier": "C",
+  "coord": [
+   104.4854185,
+   14.5099275
+  ],
+  "distance_km": 14.4
+ },
+ {
+  "id": "osm:node/14031095229",
+  "nom": "น้ำตกห้วยจันทร์",
+  "tier": "C",
+  "coord": [
+   104.3587899,
+   14.5313322
+  ],
+  "distance_km": 16.8
+ },
+ {
+  "id": "osm:node/14031095258",
+  "nom": "น้ำตกซำไทร",
+  "tier": "C",
+  "coord": [
+   104.3404037,
+   14.5315972
+  ],
+  "distance_km": 16.6
+ },
+ {
+  "id": "osm:node/14031447494",
+  "nom": "Tượng đài Củ Chi đất thép thành đồng",
+  "tier": "C",
+  "coord": [
+   106.486359,
+   10.968883
+  ],
+  "distance_km": 35.1
+ },
+ {
+  "id": "osm:node/14039657083",
+  "nom": "ปราสาทโคกเพชร",
+  "tier": "C",
+  "coord": [
+   103.4328889,
+   14.5908763
+  ],
+  "distance_km": 22.1
+ },
+ {
+  "id": "osm:node/14056324459",
+  "nom": "แก่งศิลาทิพย์",
+  "tier": "C",
+  "coord": [
+   105.2547352,
+   14.4508244
+  ],
+  "distance_km": 13.9
+ },
+ {
+  "id": "osm:node/14104902568",
+  "nom": "Tượng đài Chiến thắng huyện Đức Linh",
+  "tier": "C",
+  "coord": [
+   107.503677,
+   11.1515965
+  ],
+  "distance_km": 119.8
+ },
+ {
+  "id": "Q11771424",
+  "nom": "Tượng Thánh Mátthêu Lê Văn Gẫm (1813-1847)",
+  "tier": "C",
+  "coord": [
+   106.6892257,
+   10.7686927
+  ],
+  "distance_km": 57.5
+ },
+ {
+  "id": "osm:node/14317426444",
+  "nom": "ละลุ",
+  "tier": "C",
+  "coord": [
+   102.5750953,
+   14.0529414
+  ],
+  "distance_km": 26.5
+ },
+ {
+  "id": "osm:node/14320697404",
+  "nom": "ละลุ 2",
+  "tier": "C",
+  "coord": [
+   102.600261,
+   14.0505961
+  ],
+  "distance_km": 24.1
+ },
+ {
+  "id": "osm:node/14323282421",
+  "nom": "จวนเรซิดังกัมปอร์ต",
+  "tier": "C",
+  "coord": [
+   102.5133669,
+   12.2417581
+  ],
+  "distance_km": 21
+ },
+ {
+  "id": "osm:node/14323363233",
+  "nom": "สุดแผ่นดินตะวันออก (แหลมงอบ)",
+  "tier": "C",
+  "coord": [
+   102.3924655,
+   12.1698944
+  ],
+  "distance_km": 35.3
+ },
+ {
+  "id": "osm:node/14323363234",
+  "nom": "หาดทรายดำ",
+  "tier": "C",
+  "coord": [
+   102.406365,
+   12.1727701
+  ],
+  "distance_km": 33.7
+ },
+ {
+  "id": "osm:node/14336211702",
+  "nom": "Nga & Dave's Castle",
+  "tier": "C",
+  "coord": [
+   106.8609072,
+   11.5384571
+  ],
+  "distance_km": 51.8
+ },
+ {
+  "id": "osm:node/14419530901",
+  "nom": "Alternative Entry to Grand Lagoon",
+  "tier": "C",
+  "coord": [
+   102.3293153,
+   11.9749021
+  ],
+  "distance_km": 46.2
+ },
+ {
+  "id": "osm:way/27954724",
+  "nom": "Mangrove discovery way",
+  "tier": "C",
+  "coord": [
+   102.3892723,
+   12.0223837
+  ],
+  "distance_km": 38.6
+ },
+ {
+  "id": "Q2084809",
+  "nom": "ปราสาทหินเขาพนมรุ้ง",
+  "tier": "C",
+  "coord": [
+   102.9422484,
+   14.5319028
+  ],
+  "distance_km": 31.9
+ },
+ {
+  "id": "osm:way/36778212",
+  "nom": "Old French Bridge",
+  "tier": "C",
+  "coord": [
+   105.9208291,
+   13.9635228
+  ],
+  "distance_km": 4.3
+ },
+ {
+  "id": "Q2227270",
+  "nom": "Bưu điện Trung tâm Sài Gòn",
+  "tier": "C",
+  "coord": [
+   106.7000211,
+   10.7799812
+  ],
+  "distance_km": 58.6
+ },
+ {
+  "id": "Q3232879",
+  "nom": "Chợ Bến Thành",
+  "tier": "C",
+  "coord": [
+   106.6980174,
+   10.7725707
+  ],
+  "distance_km": 58.4
+ },
+ {
+  "id": "Q933384",
+  "nom": "Dinh Độc Lập",
+  "tier": "C",
+  "coord": [
+   106.6954031,
+   10.777017
+  ],
+  "distance_km": 58.1
+ },
+ {
+  "id": "osm:way/39619627",
+  "nom": "Nhà thờ Thánh Jeanne d'Arc",
+  "tier": "C",
+  "coord": [
+   106.667369,
+   10.7570415
+  ],
+  "distance_km": 55.2
+ },
+ {
+  "id": "osm:way/55880135",
+  "nom": "Dìn Ký",
+  "tier": "C",
+  "coord": [
+   106.6852946,
+   10.9223014
+  ],
+  "distance_km": 57.4
+ },
+ {
+  "id": "osm:way/59986402",
+  "nom": "Khu du lịch Thác Giang Điền",
+  "tier": "C",
+  "coord": [
+   106.989119,
+   10.9168296
+  ],
+  "distance_km": 90.3
+ },
+ {
+  "id": "osm:way/77183584",
+  "nom": "Chuồng khỉ",
+  "tier": "C",
+  "coord": [
+   106.7068405,
+   10.7879414
+  ],
+  "distance_km": 59.4
+ },
+ {
+  "id": "osm:way/112232819",
+  "nom": "Hot spring water and mud b",
+  "tier": "C",
+  "coord": [
+   107.5580566,
+   10.6035288
+  ],
+  "distance_km": 153.9
+ },
+ {
+  "id": "osm:way/129952058",
+  "nom": "Đền thờ Liệt sĩ Long Phước",
+  "tier": "C",
+  "coord": [
+   107.2347068,
+   10.5351236
+  ],
+  "distance_km": 120.5
+ },
+ {
+  "id": "osm:way/142033719",
+  "nom": "Khu lưu niệm Chủ tịch Tôn Đức Thắng",
+  "tier": "C",
+  "coord": [
+   105.4460983,
+   10.4053943
+  ],
+  "distance_km": 50.7
+ },
+ {
+  "id": "osm:way/165518961",
+  "nom": "Trưng bày Từ Dinh Norodom đến Dinh Độc Lập",
+  "tier": "C",
+  "coord": [
+   106.6972837,
+   10.7765844
+  ],
+  "distance_km": 58.3
+ },
+ {
+  "id": "osm:way/165887838",
+  "nom": "Bảo tàng Chiến dịch Hồ Chí Minh",
+  "tier": "C",
+  "coord": [
+   106.7042406,
+   10.7869832
+  ],
+  "distance_km": 59.1
+ },
+ {
+  "id": "osm:way/166192243",
+  "nom": "đình thần VTT",
+  "tier": "C",
+  "coord": [
+   105.2162547,
+   10.5765899
+  ],
+  "distance_km": 23.2
+ },
+ {
+  "id": "osm:way/169406235",
+  "nom": "Bảo tàng Đồng Tháp",
+  "tier": "C",
+  "coord": [
+   105.632563,
+   10.4530003
+  ],
+  "distance_km": 51.4
+ },
+ {
+  "id": "Q703871",
+  "nom": "Bảo tàng Chứng tích Chiến tranh",
+  "tier": "C",
+  "coord": [
+   106.6921923,
+   10.7793793
+  ],
+  "distance_km": 57.8
+ },
+ {
+  "id": "osm:way/187895174",
+  "nom": "chung cư 42 Nguyễn Huệ",
+  "tier": "C",
+  "coord": [
+   106.7042197,
+   10.7741102
+  ],
+  "distance_km": 59.1
+ },
+ {
+  "id": "osm:way/197995330",
+  "nom": "Bảo tàng Không quân phía Nam",
+  "tier": "C",
+  "coord": [
+   106.6606383,
+   10.805192
+  ],
+  "distance_km": 54.3
+ },
+ {
+  "id": "osm:way/198047406",
+  "nom": "Đài tưởng niệm liệt sĩ quận Tân Bình",
+  "tier": "C",
+  "coord": [
+   106.6361317,
+   10.8036382
+  ],
+  "distance_km": 51.6
+ },
+ {
+  "id": "osm:way/229246815",
+  "nom": "Free Living Monkeys",
+  "tier": "C",
+  "coord": [
+   103.4973013,
+   10.6203654
+  ],
+  "distance_km": 4
+ },
+ {
+  "id": "osm:way/232900212",
+  "nom": "Trat Museum Trat Province",
+  "tier": "C",
+  "coord": [
+   102.5154545,
+   12.2423054
+  ],
+  "distance_km": 20.8
+ },
+ {
+  "id": "osm:way/253631849",
+  "nom": "Nhà anh Lê Thành Duy",
+  "tier": "C",
+  "coord": [
+   107.1715243,
+   10.4949036
+  ],
+  "distance_km": 115
+ },
+ {
+  "id": "osm:way/254752637",
+  "nom": "Cổng chào Bà Rịa",
+  "tier": "C",
+  "coord": [
+   107.1583036,
+   10.4996383
+  ],
+  "distance_km": 113.5
+ },
+ {
+  "id": "osm:way/271697181",
+  "nom": "Đền thờ Liệt sĩ huyện Long Điền",
+  "tier": "C",
+  "coord": [
+   107.2248927,
+   10.4896012
+  ],
+  "distance_km": 120.8
+ },
+ {
+  "id": "Q16481264",
+  "nom": "Cầu Mống",
+  "tier": "C",
+  "coord": [
+   106.7036691,
+   10.768069
+  ],
+  "distance_km": 59.1
+ },
+ {
+  "id": "osm:way/290487269",
+  "nom": "Đền tưởng niệm Bến Nọc",
+  "tier": "C",
+  "coord": [
+   106.8039813,
+   10.849058
+  ],
+  "distance_km": 70.2
+ },
+ {
+  "id": "osm:way/308426622",
+  "nom": "Tượng đài Chiến thắng",
+  "tier": "C",
+  "coord": [
+   106.896076,
+   11.5373174
+  ],
+  "distance_km": 53.3
+ },
+ {
+  "id": "osm:way/327266215",
+  "nom": "Ngã tư Đức Hòa",
+  "tier": "C",
+  "coord": [
+   106.4571306,
+   10.823892
+  ],
+  "distance_km": 32.2
+ },
+ {
+  "id": "osm:way/328191705",
+  "nom": "Sống Vĩ Đại Chết Vinh Quang",
+  "tier": "C",
+  "coord": [
+   106.5605072,
+   10.8681319
+  ],
+  "distance_km": 44.1
+ },
+ {
+  "id": "osm:way/337703872",
+  "nom": "Tháp Bình Thạnh",
+  "tier": "C",
+  "coord": [
+   106.2191932,
+   11.0186438
+  ],
+  "distance_km": 5.6
+ },
+ {
+  "id": "osm:way/340536989",
+  "nom": "The Galaxy",
+  "tier": "C",
+  "coord": [
+   102.3332068,
+   11.976308
+  ],
+  "distance_km": 45.7
+ },
+ {
+  "id": "Q2227195",
+  "nom": "Trụ sở Ủy ban nhân dân Thành phố Hồ Chí Minh",
+  "tier": "C",
+  "coord": [
+   106.7009554,
+   10.7765959
+  ],
+  "distance_km": 58.7
+ },
+ {
+  "id": "osm:way/364595285",
+  "nom": "Peam Krasop Mangroves Trail",
+  "tier": "C",
+  "coord": [
+   102.9932254,
+   11.5608146
+  ],
+  "distance_km": 3.5
+ },
+ {
+  "id": "osm:way/372306543",
+  "nom": "Đài tưởng niệm liệt sỹ quận Phú Nhuận",
+  "tier": "C",
+  "coord": [
+   106.6804174,
+   10.7924657
+  ],
+  "distance_km": 56.5
+ },
+ {
+  "id": "Q18207723",
+  "nom": "Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ",
+  "tier": "C",
+  "coord": [
+   106.6659894,
+   10.7993714
+  ],
+  "distance_km": 54.9
+ },
+ {
+  "id": "osm:way/378921412",
+  "nom": "Việt Nam - Campuchia- Lào",
+  "tier": "C",
+  "coord": [
+   107.5566329,
+   14.686096
+  ],
+  "distance_km": 3.3
+ },
+ {
+  "id": "osm:way/381143561",
+  "nom": "Bửu tháp Bảo Pháp Chơn Quân",
+  "tier": "C",
+  "coord": [
+   106.1150818,
+   11.2930611
+  ],
+  "distance_km": 19.4
+ },
+ {
+  "id": "osm:way/381143562",
+  "nom": "Bửu tháp Bảo Đạo Chơn Quân",
+  "tier": "C",
+  "coord": [
+   106.1141779,
+   11.2939934
+  ],
+  "distance_km": 19.5
+ },
+ {
+  "id": "osm:way/381143563",
+  "nom": "Bửu tháp Khai Pháp Chơn Quân",
+  "tier": "C",
+  "coord": [
+   106.1134997,
+   11.2947149
+  ],
+  "distance_km": 19.5
+ },
+ {
+  "id": "osm:way/381143715",
+  "nom": "Bửu tháp Khai Đạo Chơn Quân",
+  "tier": "C",
+  "coord": [
+   106.1127568,
+   11.2951045
+  ],
+  "distance_km": 19.5
+ },
+ {
+  "id": "osm:way/381143716",
+  "nom": "Lê Phủ Từ - Bửu tháp Bảo Thế Chơn Quân",
+  "tier": "C",
+  "coord": [
+   106.1108687,
+   11.2947596
+  ],
+  "distance_km": 19.3
+ },
+ {
+  "id": "osm:way/381143980",
+  "nom": "Bửu tháp Tiếp Pháp Chơn Quân",
+  "tier": "C",
+  "coord": [
+   106.1102481,
+   11.2949703
+  ],
+  "distance_km": 19.3
+ },
+ {
+  "id": "osm:way/389197258",
+  "nom": "Old Gantry Crane",
+  "tier": "C",
+  "coord": [
+   105.9241677,
+   13.9818291
+  ],
+  "distance_km": 6.3
+ },
+ {
+  "id": "osm:way/407601487",
+  "nom": "Khu du lịch Ma Đa Guôi",
+  "tier": "C",
+  "coord": [
+   107.578007,
+   11.4233075
+  ],
+  "distance_km": 94.7
+ },
+ {
+  "id": "osm:way/410573820",
+  "nom": "Đền thờ Võ Thị Sáu",
+  "tier": "C",
+  "coord": [
+   107.2703882,
+   10.489471
+  ],
+  "distance_km": 125.6
+ },
+ {
+  "id": "osm:way/425862222",
+  "nom": "Bảo tàng tỉnh Bình Dương",
+  "tier": "C",
+  "coord": [
+   106.6629,
+   10.9895718
+  ],
+  "distance_km": 54.1
+ },
+ {
+  "id": "osm:way/454917755",
+  "nom": "view tower",
+  "tier": "C",
+  "coord": [
+   102.3902917,
+   12.0227568
+  ],
+  "distance_km": 38.5
+ },
+ {
+  "id": "osm:way/461233032",
+  "nom": "อนุสาวรีย์เราสู้",
+  "tier": "C",
+  "coord": [
+   102.7437157,
+   14.2990297
+  ],
+  "distance_km": 25.3
+ },
+ {
+  "id": "osm:way/516639140",
+  "nom": "Nhà tưởng niệm Nguyễn An Ninh",
+  "tier": "C",
+  "coord": [
+   106.6127741,
+   10.8567083
+  ],
+  "distance_km": 49.5
+ },
+ {
+  "id": "osm:way/550384196",
+  "nom": "Đền Liệt sĩ",
+  "tier": "C",
+  "coord": [
+   107.2901423,
+   10.4276548
+  ],
+  "distance_km": 129.6
+ },
+ {
+  "id": "osm:way/553851585",
+  "nom": "ปราสาทบ้านพลวง",
+  "tier": "C",
+  "coord": [
+   103.424124,
+   14.6102195
+  ],
+  "distance_km": 24.5
+ },
+ {
+  "id": "osm:way/564325039",
+  "nom": "Đền thờ Liệt sĩ xã Phước Hội",
+  "tier": "C",
+  "coord": [
+   107.2852667,
+   10.4544994
+  ],
+  "distance_km": 128.2
+ },
+ {
+  "id": "osm:way/569352552",
+  "nom": "Nhà lưu niệm Võ Thị Sáu",
+  "tier": "C",
+  "coord": [
+   107.2690334,
+   10.4891668
+  ],
+  "distance_km": 125.5
+ },
+ {
+  "id": "osm:way/577760667",
+  "nom": "Phòng trưng bày Di tích Núi Dinh",
+  "tier": "C",
+  "coord": [
+   107.1200094,
+   10.529928
+  ],
+  "distance_km": 108.5
+ },
+ {
+  "id": "osm:way/577760733",
+  "nom": "Nhà Tròn",
+  "tier": "C",
+  "coord": [
+   107.1674846,
+   10.4973766
+  ],
+  "distance_km": 114.5
+ },
+ {
+  "id": "osm:way/604579700",
+  "nom": "Đền thờ liệt sĩ Phường Phước Trung",
+  "tier": "C",
+  "coord": [
+   107.1754675,
+   10.4904521
+  ],
+  "distance_km": 115.6
+ },
+ {
+  "id": "osm:way/614449966",
+  "nom": "Nhà Lớn Long Sơn",
+  "tier": "C",
+  "coord": [
+   107.0962362,
+   10.454398
+  ],
+  "distance_km": 108.7
+ },
+ {
+  "id": "osm:way/649503002",
+  "nom": "Barefoot Island",
+  "tier": "C",
+  "coord": [
+   105.9221553,
+   13.9839315
+  ],
+  "distance_km": 6.4
+ },
+ {
+  "id": "osm:way/657897369",
+  "nom": "Nhà Tưởng niệm",
+  "tier": "C",
+  "coord": [
+   106.8721388,
+   11.4484941
+  ],
+  "distance_km": 57.1
+ },
+ {
+  "id": "osm:way/664557312",
+  "nom": "Di tích Khám đường Tây Ninh",
+  "tier": "C",
+  "coord": [
+   106.0957954,
+   11.313208
+  ],
+  "distance_km": 19.9
+ },
+ {
+  "id": "osm:way/664573950",
+  "nom": "Nhà Đốc phủ sứ Nguyễn Văn Kiên",
+  "tier": "C",
+  "coord": [
+   106.092143,
+   11.3174559
+  ],
+  "distance_km": 20
+ },
+ {
+  "id": "osm:way/666404226",
+  "nom": "Phòng Xem phim Tư liệu",
+  "tier": "C",
+  "coord": [
+   106.1782944,
+   11.3667776
+  ],
+  "distance_km": 30.1
+ },
+ {
+  "id": "osm:way/666455934",
+  "nom": "Di tích lịch sử căn cứ dương minh châu",
+  "tier": "C",
+  "coord": [
+   106.2720056,
+   11.3627927
+  ],
+  "distance_km": 36.1
+ },
+ {
+  "id": "osm:way/675945696",
+  "nom": "Đài tưởng niệm Căn cứ Hố Bần",
+  "tier": "C",
+  "coord": [
+   106.6260058,
+   10.7350408
+  ],
+  "distance_km": 50.9
+ },
+ {
+  "id": "osm:way/683113614",
+  "nom": "Đình Lý Nhơn",
+  "tier": "C",
+  "coord": [
+   106.6981599,
+   10.761629
+  ],
+  "distance_km": 58.5
+ },
+ {
+  "id": "osm:way/695895031",
+  "nom": "Chủ tịch Hồ Chí Minh",
+  "tier": "C",
+  "coord": [
+   106.701538,
+   10.7760329
+  ],
+  "distance_km": 58.8
+ },
+ {
+  "id": "osm:way/727388351",
+  "nom": "Di tích Nhà lao Tân Hiệp",
+  "tier": "C",
+  "coord": [
+   106.8423247,
+   10.9635507
+  ],
+  "distance_km": 73.9
+ },
+ {
+  "id": "osm:way/729002296",
+  "nom": "Ancient Kilns",
+  "tier": "C",
+  "coord": [
+   103.1587904,
+   14.4451946
+  ],
+  "distance_km": 13.1
+ },
+ {
+  "id": "osm:way/736945163",
+  "nom": "Đền Liệt sỹ căn cứ Minh Đạm",
+  "tier": "C",
+  "coord": [
+   107.2608987,
+   10.405898
+  ],
+  "distance_km": 127.4
+ },
+ {
+  "id": "osm:way/739799915",
+  "nom": "Đền thờ Liệt sĩ huyện Xuyên Mộc",
+  "tier": "C",
+  "coord": [
+   107.4027233,
+   10.5136929
+  ],
+  "distance_km": 139
+ },
+ {
+  "id": "osm:way/739799960",
+  "nom": "Di chỉ Thành cổ Phước Thuận",
+  "tier": "C",
+  "coord": [
+   107.380811,
+   10.5140648
+  ],
+  "distance_km": 136.6
+ },
+ {
+  "id": "osm:way/740715594",
+  "nom": "Đền thờ Liệt sĩ xã An Nhứt",
+  "tier": "C",
+  "coord": [
+   107.2496754,
+   10.4832138
+  ],
+  "distance_km": 123.6
+ },
+ {
+  "id": "osm:way/741239559",
+  "nom": "Bảo tàng địa đạo Long Phước",
+  "tier": "C",
+  "coord": [
+   107.233975,
+   10.5352633
+  ],
+  "distance_km": 120.5
+ },
+ {
+  "id": "osm:way/747789979",
+  "nom": "Đền thờ Liệt sĩ xã Bàu Lâm",
+  "tier": "C",
+  "coord": [
+   107.3883043,
+   10.6855585
+  ],
+  "distance_km": 134.4
+ },
+ {
+  "id": "Q3401374",
+  "nom": "ปราสาทยายเหงา",
+  "tier": "C",
+  "coord": [
+   103.8876937,
+   14.6193174
+  ],
+  "distance_km": 28.4
+ },
+ {
+  "id": "osm:way/763728667",
+  "nom": "Secret Beach",
+  "tier": "C",
+  "coord": [
+   102.5289593,
+   11.6865022
+  ],
+  "distance_km": 40.2
+ },
+ {
+  "id": "Q1949129",
+  "nom": "Nhà hát Thành phố",
+  "tier": "C",
+  "coord": [
+   106.7032186,
+   10.7767109
+  ],
+  "distance_km": 59
+ },
+ {
+  "id": "Q428129",
+  "nom": "Nhà thờ Đức Bà Sài Gòn",
+  "tier": "C",
+  "coord": [
+   106.6990539,
+   10.7797354
+  ],
+  "distance_km": 58.5
+ },
+ {
+  "id": "osm:way/802105071",
+  "nom": "Bảo tàng Thành phố Hồ Chí Minh",
+  "tier": "C",
+  "coord": [
+   106.6996734,
+   10.775916
+  ],
+  "distance_km": 58.6
+ },
+ {
+  "id": "Q2756351",
+  "nom": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+  "tier": "C",
+  "coord": [
+   106.6992468,
+   10.769646
+  ],
+  "distance_km": 58.6
+ },
+ {
+  "id": "osm:way/806860791",
+  "nom": "Biệt thự Nguyễn Văn Hảo",
+  "tier": "C",
+  "coord": [
+   106.6968409,
+   10.7687328
+  ],
+  "distance_km": 58.3
+ },
+ {
+  "id": "Q10743440",
+  "nom": "Bảo tàng Hồ Chí Minh",
+  "tier": "C",
+  "coord": [
+   106.7068085,
+   10.7682499
+  ],
+  "distance_km": 59.4
+ },
+ {
+  "id": "osm:way/909194067",
+  "nom": "อนุสาวรีย์กรมพระยาดำรงราชานุภาพ",
+  "tier": "C",
+  "coord": [
+   104.6490116,
+   14.6393378
+  ],
+  "distance_km": 25.6
+ },
+ {
+  "id": "osm:way/934524775",
+  "nom": "ศาลหลักเมือง",
+  "tier": "C",
+  "coord": [
+   104.6412134,
+   14.646222
+  ],
+  "distance_km": 26.5
+ },
+ {
+  "id": "osm:way/981161888",
+  "nom": "Bảo tàng Thành phố Đồng Nai",
+  "tier": "C",
+  "coord": [
+   106.8298077,
+   10.9584601
+  ],
+  "distance_km": 72.6
+ },
+ {
+  "id": "osm:way/1019040791",
+  "nom": "Bảo tàng Phụ nữ Nam Bộ",
+  "tier": "C",
+  "coord": [
+   106.687398,
+   10.7841686
+  ],
+  "distance_km": 57.2
+ },
+ {
+  "id": "osm:way/1023704926",
+  "nom": "Nhà Truyền Thống Thủ Đức",
+  "tier": "C",
+  "coord": [
+   106.7602131,
+   10.8509752
+  ],
+  "distance_km": 65.5
+ },
+ {
+  "id": "osm:way/1035921618",
+  "nom": "Tượng đài Bến Lức",
+  "tier": "C",
+  "coord": [
+   106.4828446,
+   10.6429339
+  ],
+  "distance_km": 38.7
+ },
+ {
+  "id": "osm:way/1116582922",
+  "nom": "Bảo tàng Tôn Đức Thắng",
+  "tier": "C",
+  "coord": [
+   106.7063661,
+   10.7774203
+  ],
+  "distance_km": 59.3
+ },
+ {
+  "id": "osm:way/1124070614",
+  "nom": "Jesus Island",
+  "tier": "C",
+  "coord": [
+   105.9140153,
+   13.9826922
+  ],
+  "distance_km": 5.8
+ },
+ {
+  "id": "osm:way/1127558971",
+  "nom": "Khu truyền thống cách mạng Xuân Mậu Thân 1968",
+  "tier": "C",
+  "coord": [
+   106.5385413,
+   10.7221282
+  ],
+  "distance_km": 41.7
+ },
+ {
+  "id": "osm:way/1139091053",
+  "nom": "Bảo tàng Quân đoàn 4",
+  "tier": "C",
+  "coord": [
+   106.7428221,
+   10.8837665
+  ],
+  "distance_km": 64
+ },
+ {
+  "id": "osm:way/1159104316",
+  "nom": "Nhà trưng bày cổ vật",
+  "tier": "C",
+  "coord": [
+   105.0793173,
+   10.6816577
+  ],
+  "distance_km": 4.3
+ },
+ {
+  "id": "osm:way/1159194084",
+  "nom": "Nhà bia tưởng niệm liệt sĩ Thị trấn Nhà Bàng",
+  "tier": "C",
+  "coord": [
+   105.0193886,
+   10.6193403
+  ],
+  "distance_km": 6.1
+ },
+ {
+  "id": "osm:way/1159206296",
+  "nom": "Nhà trăm cột",
+  "tier": "C",
+  "coord": [
+   106.6914169,
+   10.4826627
+  ],
+  "distance_km": 67.2
+ },
+ {
+  "id": "osm:way/1160002195",
+  "nom": "Căn cứ Xứ ủy Nam Bộ",
+  "tier": "C",
+  "coord": [
+   105.9059661,
+   10.6365071
+  ],
+  "distance_km": 24.7
+ },
+ {
+  "id": "osm:way/1164606537",
+  "nom": "Gratitude Retribution Temple - Temple of the Holy Buddha Mother Area",
+  "tier": "C",
+  "coord": [
+   106.1325648,
+   11.2998098
+  ],
+  "distance_km": 21.2
+ },
+ {
+  "id": "osm:way/1165380353",
+  "nom": "The office of Defender of Dharma Area",
+  "tier": "C",
+  "coord": [
+   106.132548,
+   11.3003504
+  ],
+  "distance_km": 21.3
+ },
+ {
+  "id": "osm:way/1169561166",
+  "nom": "The Holy See of Great Faith Third Universal Redemption Area",
+  "tier": "C",
+  "coord": [
+   106.1335638,
+   11.3039949
+  ],
+  "distance_km": 21.7
+ },
+ {
+  "id": "osm:way/1183721989",
+  "nom": "Dinh Quận Đức Hoà",
+  "tier": "C",
+  "coord": [
+   106.4570692,
+   10.8243055
+  ],
+  "distance_km": 32.2
+ },
+ {
+  "id": "osm:way/1202801991",
+  "nom": "Đài tưởng niệm Cát Tiên",
+  "tier": "C",
+  "coord": [
+   107.3688584,
+   11.5682751
+  ],
+  "distance_km": 73.7
+ },
+ {
+  "id": "osm:way/1216969595",
+  "nom": "Bia tưởng niệm liệt sĩ phường An Lạc",
+  "tier": "C",
+  "coord": [
+   106.6122587,
+   10.726559
+  ],
+  "distance_km": 49.6
+ },
+ {
+  "id": "osm:way/1244549277",
+  "nom": "path, walls",
+  "tier": "C",
+  "coord": [
+   102.6974816,
+   14.0574014
+  ],
+  "distance_km": 15.6
+ },
+ {
+  "id": "osm:way/1244777179",
+  "nom": "Khu cổ mộ Đức ông Trần Thượng Xuyên",
+  "tier": "C",
+  "coord": [
+   106.8351256,
+   11.0552414
+  ],
+  "distance_km": 73.1
+ },
+ {
+  "id": "Q7361011",
+  "nom": "Tàu Lộn Vòng Siêu Tốc",
+  "tier": "C",
+  "coord": [
+   106.6325423,
+   11.0433035
+  ],
+  "distance_km": 50.9
+ },
+ {
+  "id": "osm:way/1257321872",
+  "nom": "Di tích Chiến thắng chốt chặn Tàu Ô",
+  "tier": "C",
+  "coord": [
+   106.6156824,
+   11.5191762
+  ],
+  "distance_km": 29.6
+ },
+ {
+  "id": "osm:way/1265945865",
+  "nom": "Vườn bướm",
+  "tier": "C",
+  "coord": [
+   106.7064562,
+   10.7876304
+  ],
+  "distance_km": 59.3
+ },
+ {
+  "id": "osm:way/1275969816",
+  "nom": "Vườn hồng hạc",
+  "tier": "C",
+  "coord": [
+   106.7062411,
+   10.7880476
+  ],
+  "distance_km": 59.3
+ },
+ {
+  "id": "osm:way/1313270534",
+  "nom": "Nhà bia liệt sĩ phường Tân Tạo A",
+  "tier": "C",
+  "coord": [
+   106.5877847,
+   10.7461226
+  ],
+  "distance_km": 46.6
+ },
+ {
+  "id": "osm:way/1313270569",
+  "nom": "Nhà bia ghi danh liệt sĩ phường Bình Trị Đông B",
+  "tier": "C",
+  "coord": [
+   106.6082208,
+   10.7528846
+  ],
+  "distance_km": 48.8
+ },
+ {
+  "id": "osm:way/1313432455",
+  "nom": "Dinh quận Hóc Môn",
+  "tier": "C",
+  "coord": [
+   106.5951243,
+   10.8891485
+  ],
+  "distance_km": 48.3
+ },
+ {
+  "id": "osm:way/1314190858",
+  "nom": "Nhà bia ghi danh Anh hùng Liệt sĩ phường Hiệp Bình Phước",
+  "tier": "C",
+  "coord": [
+   106.7234836,
+   10.861158
+  ],
+  "distance_km": 61.6
+ },
+ {
+  "id": "osm:way/1336553405",
+  "nom": "ปราสาทบ้านน้อยห้วยพะไย",
+  "tier": "C",
+  "coord": [
+   102.3947635,
+   13.7477857
+  ],
+  "distance_km": 18.9
+ },
+ {
+  "id": "osm:way/1385735633",
+  "nom": "Đài Tưởng niệm Liệt sĩ Huyện Đạ Huoai",
+  "tier": "C",
+  "coord": [
+   107.4895446,
+   11.4973998
+  ],
+  "distance_km": 85
+ },
+ {
+  "id": "osm:way/1416621269",
+  "nom": "Vườn sưu tập cây gỗ rừng",
+  "tier": "C",
+  "coord": [
+   107.4850279,
+   10.5473677
+  ],
+  "distance_km": 147
+ },
+ {
+  "id": "osm:way/1422211959",
+  "nom": "Nhà truyền thống Thủ Dầu Một",
+  "tier": "C",
+  "coord": [
+   106.6533881,
+   10.9791985
+  ],
+  "distance_km": 53.2
+ },
+ {
+  "id": "osm:way/1429659971",
+  "nom": "Bia tưởng niệm các anh hùng, liệt sĩ Phường Thạnh Lộc (Cũ)",
+  "tier": "C",
+  "coord": [
+   106.6782406,
+   10.8780397
+  ],
+  "distance_km": 57
+ },
+ {
+  "id": "osm:way/1431226292",
+  "nom": "Nhà truyền thống chiến khu An Phú Đông",
+  "tier": "C",
+  "coord": [
+   106.6924499,
+   10.8618109
+  ],
+  "distance_km": 58.2
+ },
+ {
+  "id": "osm:way/1457808651",
+  "nom": "Nhà đèn Chợ Quán",
+  "tier": "C",
+  "coord": [
+   106.6859086,
+   10.7532811
+  ],
+  "distance_km": 57.2
+ },
+ {
+  "id": "osm:way/1481026700",
+  "nom": "Hang Đá Đức Mẹ",
+  "tier": "C",
+  "coord": [
+   106.951182,
+   10.9600423
+  ],
+  "distance_km": 85.8
+ },
+ {
+  "id": "osm:way/1498161013",
+  "nom": "BECAMEX TOKYU GALLERY",
+  "tier": "C",
+  "coord": [
+   106.6849599,
+   11.0573808
+  ],
+  "distance_km": 56.7
+ },
+ {
+  "id": "osm:way/1498751831",
+  "nom": "Nhà bia Tưởng niệm các Anh hùng Liệt sĩ xã Tân Thành",
+  "tier": "C",
+  "coord": [
+   106.7050277,
+   11.9146412
+  ],
+  "distance_km": 7.1
+ },
+ {
+  "id": "osm:way/1518107504",
+  "nom": "Bót Dây Thép",
+  "tier": "C",
+  "coord": [
+   106.7934593,
+   10.8443318
+  ],
+  "distance_km": 69
+ },
+ {
+  "id": "osm:way/1531317236",
+  "nom": "Lăng Tứ Kiệt",
+  "tier": "C",
+  "coord": [
+   106.1187486,
+   10.4084811
+  ],
+  "distance_km": 42.9
+ },
+ {
+  "id": "osm:way/1544591082",
+  "nom": "Đền thờ liệt sĩ xã Long Hậu",
+  "tier": "C",
+  "coord": [
+   106.6893115,
+   10.641255
+  ],
+  "distance_km": 59.9
+ },
+ {
+  "id": "osm:relation/2552505",
+  "nom": "Chợ Bình Tây",
+  "tier": "C",
+  "coord": [
+   106.6510683,
+   10.7493311
+  ],
+  "distance_km": 53.5
+ },
+ {
+  "id": "osm:relation/5837578",
+  "nom": "Mangrove Walk",
+  "tier": "C",
+  "coord": [
+   102.4343918,
+   11.9548139
+  ],
+  "distance_km": 36.2
+ },
+ {
+  "id": "Q6941045",
+  "nom": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+  "tier": "C",
+  "coord": [
+   106.7049183,
+   10.7879621
+  ],
+  "distance_km": 59.1
+ }
+]

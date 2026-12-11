@@ -401,6 +401,27 @@
         "verifie": {
           "type": "string",
           "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "geo": {
+          "type": "object",
+          "description": "Statut géographique : un point proche de la frontière est publié mais signalé",
+          "required": [
+            "statut",
+            "distance_km"
+          ],
+          "properties": {
+            "statut": {
+              "enum": [
+                "limite"
+              ]
+            },
+            "distance_km": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 50
+            }
+          },
+          "additionalProperties": false
         }
       }
     }

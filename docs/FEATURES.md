@@ -321,3 +321,10 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-311** Sur PC la barre est identique partout ; le menu flottant est reserve au mobile | Une barre en haut d une carte plein ecran vole 56 px de carte sur mobile | `sur mobile, le panneau flottant se ferme avec Echap et rend le focus`<br>`aucune violation d accessibilite sur la carte avec sa navigation`<br>`la destination choisie survit au changement d ecran` | ✓ |
 | ✓ | **FEAT-312** L ecran de parametres sonde les services et n invente aucune valeur | Un ecran de reglages qui affiche des valeurs par defaut fictives est pire que vide | `les cinq sections sont presentes et nommees`<br>`le selecteur de theme est monte et fonctionne`<br>`les services sont sondes, pas affirmes`<br>`aucune valeur inventee : les inconnues sont dites`<br>`l ecran ne presente aucune violation serieuse, en clair comme en sombre` | ✓ |
 
+## P30 — 2/2 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-320** Un point hors des frontieres reelles du pays n est plus publie | Une bbox rectangulaire laisse passer les voisins | `le polygone du Cambodge existe dans le fond embarque`<br>`Angkor Vat est a l interieur`<br>`Phnom Penh est a l interieur`<br>`Bangkok est hors du Cambodge`<br>`un point de l autre cote de la frontiere est exclu, pas laisse passer`<br>`un point sans polygone est declare hors, pas accepte par defaut` | ✓ |
+| ✓ | **FEAT-321** Un point proche de la frontiere est publie mais signale, avec sa distance | Natural Earth generalise la cote : un couperet net exclut de vraies plages | `un point proche de la frontiere est signale limite, pas exclu`<br>`la marge change le verdict d un meme point`<br>`le filtrage separe gardes et exclus, et nomme les exclus` | ✓ |
+
