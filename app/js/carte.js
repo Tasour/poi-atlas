@@ -276,6 +276,16 @@ function rendreCompteTexte() {
     : `${n} sur ${pois.length} lieux`;
 }
 
+/** C4 — l'effectif de chaque tier, affiché dans son segment. */
+function rendreComptesTiers() {
+  const parTier = { A: 0, B: 0, C: 0 };
+  for (const p of pois) if (parTier[p.tier] !== undefined) parTier[p.tier] += 1;
+  for (const [t, n] of Object.entries(parTier)) {
+    const el = document.getElementById(`n-tier-${t}`);
+    if (el) el.textContent = n > 999 ? `${Math.round(n / 100) / 10}k` : String(n);
+  }
+}
+
 function rendreCompte() {
   compteEl.textContent = rendreCompteTexte();
 }
@@ -758,6 +768,7 @@ async function demarrer() {
 
     pois = lite.pois;
     filtreActuel = pois;
+    rendreComptesTiers();
     $('#titre-destination').textContent = meta.nom;
     $('#sous-titre').textContent = `mis à jour le ${dateFr(meta.genere_le)}`;
 

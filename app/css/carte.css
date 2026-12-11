@@ -1103,3 +1103,72 @@ body.avec-nav-flottante .filtres {
   border-radius: calc(var(--r1) - 2px);
   margin-bottom: var(--e2);
 }
+
+/* C3/C4 — les trois tiers forment un seul segment, avec leur effectif.
+   Trois cases séparées obligeaient à viser 32 px ; ici la cible fait 44 px. */
+.filtres-tiers {
+  display: inline-flex;
+  gap: 0;
+  padding: 0;
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.filtres-tiers .puce {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: var(--tap-min);
+  padding: 0 12px;
+  border: 0;
+  border-right: 1px solid var(--bord);
+  background: transparent;
+  cursor: pointer;
+}
+
+.filtres-tiers .puce:last-of-type {
+  border-right: 0;
+}
+
+/* la case reste dans le DOM pour l'accessibilité, mais c'est le label qui se voit */
+.filtres-tiers .puce input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.filtres-tiers .puce-lettre {
+  font-family: var(--f-mono);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.filtres-tiers .puce-nombre {
+  font-family: var(--f-mono);
+  font-size: 0.7rem;
+  color: var(--encre-doux);
+  font-variant-numeric: tabular-nums;
+}
+
+.filtres-tiers .puce:has(input:checked) {
+  background: var(--fond);
+  color: var(--encre);
+}
+
+.filtres-tiers .puce:has(input:not(:checked)) {
+  color: var(--encre-doux);
+  opacity: 1;
+}
+
+.filtres-tiers .puce:has(input:not(:checked)) .puce-lettre {
+  text-decoration: line-through;
+}
+
+.filtres-tiers .puce:has(input:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
