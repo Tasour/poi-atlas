@@ -4,6 +4,23 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P31 — Frontière de Pareto, itinéraire automatique, relance depuis la carte (2026-12-11)
+
+- **La frontière de Pareto** (`frontierePareto`) : un plan est dominé si un autre couvre au
+  moins autant, coûte au plus et dure au plus. 8 plans non dominés sur le Cambodge, dont
+  **deux à 100 %** (32 j / 413 $ et 21 j / 633 $) qui ne se dominent pas — plus de jours contre
+  moins d'argent.
+- **Graphe D3 cliquable** : jours × coût, rayon = couverture, vert si complet, `aria-label`
+  complet et focusable. Le meilleur plan est décrit d'emblée.
+- **Aucun nom inventé** : les courbes ne portent que des comptes agrégés, donc un plan annonce
+  un **nombre** de lieux manquants, jamais une liste fabriquée. Le tracé retenu, lui, porte sa
+  vraie liste `non_visites`.
+- **Itinéraire calculé dans la foulée** de la collecte (`campagne-cli.mjs`), si Valhalla répond.
+  Sinon la campagne reste terminée et le dit.
+- **Relance depuis la carte** : dialogue modal (pages, profondeur, modèle), mode local seulement.
+- Piège axe attrapé : `<svg role="img">` contenant des boutons focusables →
+  `nested-interactive`, passé en `role="group"`.
+
 ### P30 — Filtre frontières (2026-12-11)
 
 - **508 points étaient publiés hors du Cambodge** (38 % de la carte) : le filtre était un

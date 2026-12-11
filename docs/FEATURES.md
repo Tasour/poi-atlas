@@ -328,3 +328,11 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-320** Un point hors des frontieres reelles du pays n est plus publie | Une bbox rectangulaire laisse passer les voisins | `le polygone du Cambodge existe dans le fond embarque`<br>`Angkor Vat est a l interieur`<br>`Phnom Penh est a l interieur`<br>`Bangkok est hors du Cambodge`<br>`un point de l autre cote de la frontiere est exclu, pas laisse passer`<br>`un point sans polygone est declare hors, pas accepte par defaut` | ✓ |
 | ✓ | **FEAT-321** Un point proche de la frontiere est publie mais signale, avec sa distance | Natural Earth generalise la cote : un couperet net exclut de vraies plages | `un point proche de la frontiere est signale limite, pas exclu`<br>`la marge change le verdict d un meme point`<br>`le filtrage separe gardes et exclus, et nomme les exclus` | ✓ |
 
+## P31 — 3/3 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-330** La frontiere de Pareto ne garde que les plans non domines | Une liste de plans sans dominance mutuelle n est qu une liste de courses | `la frontiere de Pareto ne garde que les plans non domines`<br>`un plan complet est marque complet, un plan partiel annonce ses manquants` | ✓ |
+| ✓ | **FEAT-331** Les plans sont cliquables et annoncent ce qu ils ne couvrent pas | Un plan presente comme complet alors qu il manque un lieu est un mensonge | `la frontiere de Pareto est dessinee et cliquable`<br>`chaque plan annonce ce qu il couvre, et jamais un faux complet` | ✓ |
+| ✓ | **FEAT-332** Une campagne relancee depuis la carte, avec d autres presets | Relancer depuis la carte evite de repasser par un formulaire complet | `le bouton de relance n apparait qu en mode local`<br>`la relance refuse une seconde campagne en cours`<br>`le dialogue de relance est un vrai dialogue modal accessible` | ✓ |
+

@@ -19,6 +19,28 @@ const { racine = RACINE, ...reste } = options;
 
 try {
   const r = await lancerCampagne({ racine, ...reste });
+
+  // L'itinéraire se calcule dans la foulée : c'est une conséquence de la collecte, pas une
+  // action séparée. S'il échoue (Valhalla éteint), la campagne reste terminée — on ne perd
+  // pas deux heures de collecte pour un routeur absent.
+  try {
+    const { disponible } = await import('../tools/routage.mjs');
+    const etat = await disponible();
+    if (etat) {
+      const { execFileSync } = await import('node:child_process');
+      execFileSync(process.execPath, ['scripts/itineraire.mjs', '--max', '45'], {
+        cwd: racine,
+        stdio: 'inherit',
+        timeout: 20 * 60 * 1000,
+      });
+      console.log('itinéraire calculé');
+    } else {
+      console.log('itinéraire non calculé : Valhalla injoignable');
+    }
+  } catch (e) {
+    console.error(`itinéraire non calculé : ${e.message}`);
+  }
+
   console.log(`campagne ${r.id} terminée : ${r.resume.pages} pages, ${r.resume.entites} entités`);
   process.exit(0);
 } catch (e) {

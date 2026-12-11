@@ -458,6 +458,63 @@ function synchroniserUi() {
   $('#recherche').value = etat.q;
 }
 
+// ---------------------------------------------------------------- relance
+
+/**
+ * Relancer une campagne depuis la carte, avec d'autres presets.
+ * N'existe qu'en local : sur le site publié il n'y a pas de serveur pour lancer quoi que ce soit.
+ */
+function monterRelance() {
+  if (!window.__POI_ATLAS_LOCAL__) return;
+  const zone = $('#relance');
+  const dialogue = $('#dialogue-relance');
+  if (!zone || !dialogue) return;
+  zone.hidden = false;
+
+  const erreur = (texte) => {
+    const p = $('#rel-erreur');
+    p.hidden = !texte;
+    p.textContent = texte ?? '';
+  };
+
+  $('#relance-ouvrir').addEventListener('click', () => {
+    erreur(null);
+    dialogue.showModal();
+  });
+  $('#rel-annuler')?.addEventListener('click', () => dialogue.close());
+
+  $('#form-relance').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const bouton = $('#rel-valider');
+    bouton.disabled = true;
+    bouton.textContent = 'Lancement…';
+    try {
+      const r = await fetch('/campagne', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({
+          slug,
+          pages: Number($('#rel-pages').value),
+          profondeur: Number($('#rel-profondeur').value),
+          ia: $('#rel-ia').checked,
+        }),
+      });
+      const d = await r.json();
+      if (!r.ok) {
+        erreur(d.erreur ?? `HTTP ${r.status}`);
+        return;
+      }
+      dialogue.close();
+      location.href = `console/index.html?vue=apercu&run=${encodeURIComponent(d.id)}`;
+    } catch (err) {
+      erreur(`Réseau : ${err.message}`);
+    } finally {
+      bouton.disabled = false;
+      bouton.textContent = 'Lancer';
+    }
+  });
+}
+
 // ---------------------------------------------------------------- démarrage
 
 async function construireCarte(fond, meta) {
@@ -557,6 +614,7 @@ async function demarrer() {
 
     const fond = await choisirFondPartage(fondImpose, document.documentElement.dataset.theme);
     await construireCarte(fond, meta);
+    monterRelance();
     brancherFiltres();
     etat = lireHash(location.hash);
     synchroniserUi();

@@ -9,277 +9,247 @@
     {
      "jours": 1,
      "A": 5,
-     "B": 16,
-     "valeur": 114,
-     "couverture": 20.5,
-     "km": 582,
-     "usd": 49,
-     "temps_h": 8.3
+     "B": 43,
+     "valeur": 222,
+     "couverture": 41.4,
+     "km": 703,
+     "usd": 35,
+     "temps_h": 7.7
     },
     {
      "jours": 2,
-     "A": 11,
-     "B": 13,
-     "valeur": 162,
-     "couverture": 29.1,
-     "km": 665,
-     "usd": 49,
-     "temps_h": 16.7
+     "A": 10,
+     "B": 44,
+     "valeur": 276,
+     "couverture": 51.5,
+     "km": 749,
+     "usd": 37,
+     "temps_h": 17.6
     },
     {
      "jours": 3,
      "A": 16,
-     "B": 16,
-     "valeur": 224,
-     "couverture": 40.3,
-     "km": 686,
-     "usd": 50,
-     "temps_h": 25.5
+     "B": 44,
+     "valeur": 336,
+     "couverture": 62.7,
+     "km": 806,
+     "usd": 39,
+     "temps_h": 27
     },
     {
      "jours": 4,
      "A": 21,
-     "B": 13,
-     "valeur": 262,
-     "couverture": 47.1,
-     "km": 850,
-     "usd": 127,
-     "temps_h": 34.5
+     "B": 41,
+     "valeur": 374,
+     "couverture": 69.8,
+     "km": 943,
+     "usd": 117,
+     "temps_h": 35.1
     },
     {
      "jours": 5,
-     "A": 21,
-     "B": 3,
-     "valeur": 222,
-     "couverture": 39.9,
-     "km": 470,
-     "usd": 99,
-     "temps_h": 41.1
+     "A": 23,
+     "B": 39,
+     "valeur": 386,
+     "couverture": 72,
+     "km": 1431,
+     "usd": 352,
+     "temps_h": 44.2
     },
     {
      "jours": 6,
      "A": 23,
      "B": 2,
      "valeur": 238,
-     "couverture": 42.8,
-     "km": 749,
-     "usd": 323,
-     "temps_h": 46.6
+     "couverture": 44.4,
+     "km": 746,
+     "usd": 317,
+     "temps_h": 46.7
     },
     {
      "jours": 7,
-     "A": 23,
-     "B": 10,
-     "valeur": 270,
-     "couverture": 48.6,
-     "km": 1001,
-     "usd": 336,
-     "temps_h": 56.2
+     "A": 24,
+     "B": 9,
+     "valeur": 276,
+     "couverture": 51.5,
+     "km": 1301,
+     "usd": 515,
+     "temps_h": 61.3
     },
     {
      "jours": 8,
-     "A": 23,
+     "A": 24,
      "B": 16,
-     "valeur": 294,
-     "couverture": 52.9,
-     "km": 1022,
-     "usd": 337,
-     "temps_h": 65.2
+     "valeur": 304,
+     "couverture": 56.7,
+     "km": 1332,
+     "usd": 517,
+     "temps_h": 70.8
     },
     {
      "jours": 9,
-     "A": 23,
+     "A": 24,
      "B": 22,
-     "valeur": 318,
-     "couverture": 57.2,
-     "km": 1230,
-     "usd": 347,
-     "temps_h": 74.2
+     "valeur": 328,
+     "couverture": 61.2,
+     "km": 1367,
+     "usd": 519,
+     "temps_h": 79.8
     },
     {
      "jours": 10,
-     "A": 23,
+     "A": 24,
      "B": 28,
-     "valeur": 342,
-     "couverture": 61.5,
-     "km": 1243,
-     "usd": 348,
-     "temps_h": 83.2
+     "valeur": 352,
+     "couverture": 65.7,
+     "km": 1562,
+     "usd": 528,
+     "temps_h": 88.8
     },
     {
      "jours": 11,
-     "A": 23,
+     "A": 24,
      "B": 34,
-     "valeur": 366,
-     "couverture": 65.8,
-     "km": 1280,
-     "usd": 349,
-     "temps_h": 92.3
+     "valeur": 376,
+     "couverture": 70.1,
+     "km": 1568,
+     "usd": 529,
+     "temps_h": 97.8
     },
     {
      "jours": 12,
-     "A": 23,
+     "A": 24,
      "B": 40,
-     "valeur": 390,
-     "couverture": 70.1,
-     "km": 1292,
-     "usd": 350,
-     "temps_h": 101.3
+     "valeur": 400,
+     "couverture": 74.6,
+     "km": 1602,
+     "usd": 530,
+     "temps_h": 106.8
     },
     {
      "jours": 13,
      "A": 24,
-     "B": 45,
-     "valeur": 420,
-     "couverture": 75.5,
-     "km": 1986,
-     "usd": 555,
-     "temps_h": 115.6
+     "B": 46,
+     "valeur": 424,
+     "couverture": 79.1,
+     "km": 1962,
+     "usd": 548,
+     "temps_h": 116
     },
     {
      "jours": 14,
      "A": 24,
-     "B": 51,
-     "valeur": 444,
-     "couverture": 79.9,
-     "km": 2280,
-     "usd": 570,
-     "temps_h": 125.3
+     "B": 52,
+     "valeur": 448,
+     "couverture": 83.6,
+     "km": 2001,
+     "usd": 550,
+     "temps_h": 125.4
     },
     {
      "jours": 15,
      "A": 24,
-     "B": 56,
-     "valeur": 464,
-     "couverture": 83.5,
-     "km": 2424,
-     "usd": 577,
-     "temps_h": 133.6
+     "B": 57,
+     "valeur": 468,
+     "couverture": 87.3,
+     "km": 2152,
+     "usd": 558,
+     "temps_h": 133.9
     },
     {
      "jours": 16,
      "A": 24,
-     "B": 60,
-     "valeur": 480,
-     "couverture": 86.3,
-     "km": 2584,
-     "usd": 585,
-     "temps_h": 142.1
+     "B": 61,
+     "valeur": 484,
+     "couverture": 90.3,
+     "km": 2311,
+     "usd": 566,
+     "temps_h": 143.3
     },
     {
      "jours": 17,
      "A": 24,
-     "B": 63,
-     "valeur": 492,
-     "couverture": 88.5,
-     "km": 2773,
-     "usd": 594,
-     "temps_h": 150.1
+     "B": 64,
+     "valeur": 496,
+     "couverture": 92.5,
+     "km": 2579,
+     "usd": 579,
+     "temps_h": 151.7
     },
     {
      "jours": 18,
      "A": 24,
-     "B": 67,
-     "valeur": 508,
-     "couverture": 91.4,
-     "km": 3091,
-     "usd": 610,
-     "temps_h": 161.3
+     "B": 66,
+     "valeur": 504,
+     "couverture": 94,
+     "km": 2768,
+     "usd": 589,
+     "temps_h": 158.8
     },
     {
      "jours": 19,
      "A": 24,
-     "B": 69,
-     "valeur": 516,
-     "couverture": 92.8,
-     "km": 3312,
-     "usd": 621,
-     "temps_h": 167.1
+     "B": 70,
+     "valeur": 520,
+     "couverture": 97,
+     "km": 3172,
+     "usd": 609,
+     "temps_h": 170.1
     },
     {
      "jours": 20,
      "A": 24,
-     "B": 73,
-     "valeur": 532,
-     "couverture": 95.7,
-     "km": 3767,
-     "usd": 644,
-     "temps_h": 180
+     "B": 72,
+     "valeur": 528,
+     "couverture": 98.5,
+     "km": 3203,
+     "usd": 610,
+     "temps_h": 173.6
     },
     {
      "jours": 21,
      "A": 24,
-     "B": 76,
-     "valeur": 544,
-     "couverture": 97.8,
-     "km": 3898,
-     "usd": 651,
-     "temps_h": 185.1
+     "B": 74,
+     "valeur": 536,
+     "couverture": 100,
+     "km": 3653,
+     "usd": 633,
+     "temps_h": 188.3
     },
     {
      "jours": 22,
      "A": 24,
-     "B": 77,
-     "valeur": 548,
-     "couverture": 98.6,
-     "km": 4092,
-     "usd": 660,
-     "temps_h": 192.4
+     "B": 74,
+     "valeur": 536,
+     "couverture": 100,
+     "km": 3653,
+     "usd": 633,
+     "temps_h": 188.3
     },
     {
      "jours": 23,
      "A": 24,
-     "B": 78,
-     "valeur": 552,
-     "couverture": 99.3,
-     "km": 4539,
-     "usd": 683,
-     "temps_h": 204
+     "B": 74,
+     "valeur": 536,
+     "couverture": 100,
+     "km": 3653,
+     "usd": 633,
+     "temps_h": 188.3
     },
     {
      "jours": 24,
      "A": 24,
-     "B": 79,
-     "valeur": 556,
+     "B": 74,
+     "valeur": 536,
      "couverture": 100,
-     "km": 4625,
-     "usd": 687,
-     "temps_h": 207
-    },
-    {
-     "jours": 25,
-     "A": 24,
-     "B": 79,
-     "valeur": 556,
-     "couverture": 100,
-     "km": 4625,
-     "usd": 687,
-     "temps_h": 207
-    },
-    {
-     "jours": 26,
-     "A": 24,
-     "B": 79,
-     "valeur": 556,
-     "couverture": 100,
-     "km": 4625,
-     "usd": 687,
-     "temps_h": 207
-    },
-    {
-     "jours": 27,
-     "A": 24,
-     "B": 79,
-     "valeur": 556,
-     "couverture": 100,
-     "km": 4625,
-     "usd": 687,
-     "temps_h": 207
+     "km": 3653,
+     "usd": 633,
+     "temps_h": 188.3
     }
    ],
-   "jours_plateau": 27,
-   "jours_A_complet": 13,
-   "jours_complet": 24
+   "jours_plateau": 24,
+   "jours_A_complet": 7,
+   "jours_complet": 21
   },
   "rapide": {
    "courbe": [
@@ -288,285 +258,265 @@
      "A": 3,
      "B": 0,
      "valeur": 30,
-     "couverture": 5.4,
-     "km": 488,
-     "usd": 156,
-     "temps_h": 7.4
+     "couverture": 5.6,
+     "km": 490,
+     "usd": 165,
+     "temps_h": 7.6
     },
     {
      "jours": 2,
      "A": 8,
-     "B": 1,
-     "valeur": 84,
-     "couverture": 15.1,
-     "km": 740,
-     "usd": 256,
-     "temps_h": 17.6
+     "B": 0,
+     "valeur": 80,
+     "couverture": 14.9,
+     "km": 495,
+     "usd": 187,
+     "temps_h": 16.5
     },
     {
      "jours": 3,
      "A": 14,
      "B": 0,
      "valeur": 140,
-     "couverture": 25.2,
-     "km": 511,
-     "usd": 213,
-     "temps_h": 25.8
+     "couverture": 26.1,
+     "km": 514,
+     "usd": 223,
+     "temps_h": 25.9
     },
     {
      "jours": 4,
      "A": 19,
      "B": 1,
      "valeur": 194,
-     "couverture": 34.9,
-     "km": 618,
-     "usd": 291,
-     "temps_h": 34.9
+     "couverture": 36.2,
+     "km": 621,
+     "usd": 300,
+     "temps_h": 35
     },
     {
      "jours": 5,
      "A": 21,
      "B": 3,
      "valeur": 222,
-     "couverture": 39.9,
-     "km": 1237,
-     "usd": 526,
-     "temps_h": 43.7
+     "couverture": 41.4,
+     "km": 1240,
+     "usd": 535,
+     "temps_h": 43.9
     },
     {
      "jours": 6,
      "A": 21,
      "B": 3,
      "valeur": 222,
-     "couverture": 39.9,
-     "km": 937,
-     "usd": 384,
-     "temps_h": 49.9
+     "couverture": 41.4,
+     "km": 940,
+     "usd": 393,
+     "temps_h": 50.1
     },
     {
      "jours": 7,
      "A": 23,
-     "B": 3,
-     "valeur": 242,
-     "couverture": 43.5,
-     "km": 1216,
-     "usd": 608,
-     "temps_h": 56.4
+     "B": 2,
+     "valeur": 238,
+     "couverture": 44.4,
+     "km": 978,
+     "usd": 543,
+     "temps_h": 55.4
     },
     {
      "jours": 8,
      "A": 23,
-     "B": 10,
-     "valeur": 270,
-     "couverture": 48.6,
-     "km": 1701,
-     "usd": 753,
-     "temps_h": 65.3
+     "B": 9,
+     "valeur": 266,
+     "couverture": 49.6,
+     "km": 1705,
+     "usd": 762,
+     "temps_h": 64
     },
     {
      "jours": 9,
      "A": 23,
-     "B": 16,
-     "valeur": 294,
-     "couverture": 52.9,
-     "km": 1712,
-     "usd": 754,
-     "temps_h": 74.4
+     "B": 15,
+     "valeur": 290,
+     "couverture": 54.1,
+     "km": 1714,
+     "usd": 763,
+     "temps_h": 73
     },
     {
      "jours": 10,
      "A": 23,
-     "B": 22,
-     "valeur": 318,
-     "couverture": 57.2,
+     "B": 21,
+     "valeur": 314,
+     "couverture": 58.6,
      "km": 1736,
-     "usd": 755,
-     "temps_h": 81.6
+     "usd": 764,
+     "temps_h": 80.2
     },
     {
      "jours": 11,
      "A": 23,
-     "B": 28,
-     "valeur": 342,
-     "couverture": 61.5,
-     "km": 1742,
-     "usd": 755,
-     "temps_h": 90.6
+     "B": 27,
+     "valeur": 338,
+     "couverture": 63.1,
+     "km": 1745,
+     "usd": 764,
+     "temps_h": 89.2
     },
     {
      "jours": 12,
      "A": 23,
      "B": 33,
      "valeur": 362,
-     "couverture": 65.1,
-     "km": 1980,
-     "usd": 826,
-     "temps_h": 98.2
+     "couverture": 67.5,
+     "km": 1984,
+     "usd": 835,
+     "temps_h": 98.3
     },
     {
      "jours": 13,
      "A": 23,
      "B": 39,
      "valeur": 386,
-     "couverture": 69.4,
-     "km": 1992,
-     "usd": 826,
-     "temps_h": 107.3
+     "couverture": 72,
+     "km": 1993,
+     "usd": 836,
+     "temps_h": 107.5
     },
     {
      "jours": 14,
      "A": 24,
      "B": 45,
      "valeur": 420,
-     "couverture": 75.5,
-     "km": 2542,
-     "usd": 1104,
-     "temps_h": 125.6
+     "couverture": 78.4,
+     "km": 2543,
+     "usd": 1113,
+     "temps_h": 125.7
     },
     {
      "jours": 15,
      "A": 24,
-     "B": 51,
-     "valeur": 444,
-     "couverture": 79.9,
-     "km": 2578,
-     "usd": 1106,
-     "temps_h": 135
+     "B": 50,
+     "valeur": 440,
+     "couverture": 82.1,
+     "km": 2570,
+     "usd": 1114,
+     "temps_h": 133.5
     },
     {
      "jours": 16,
      "A": 24,
      "B": 55,
      "valeur": 460,
-     "couverture": 82.7,
-     "km": 2672,
-     "usd": 1111,
-     "temps_h": 142.3
+     "couverture": 85.8,
+     "km": 2675,
+     "usd": 1120,
+     "temps_h": 142.4
     },
     {
      "jours": 17,
      "A": 24,
      "B": 60,
      "valeur": 480,
-     "couverture": 86.3,
-     "km": 2984,
-     "usd": 1126,
-     "temps_h": 151.8
+     "couverture": 89.6,
+     "km": 2987,
+     "usd": 1135,
+     "temps_h": 151.9
     },
     {
      "jours": 18,
      "A": 24,
      "B": 63,
      "valeur": 492,
-     "couverture": 88.5,
-     "km": 3154,
-     "usd": 1135,
-     "temps_h": 160.4
+     "couverture": 91.8,
+     "km": 3196,
+     "usd": 1146,
+     "temps_h": 160.1
     },
     {
      "jours": 19,
      "A": 24,
-     "B": 66,
-     "valeur": 504,
-     "couverture": 90.6,
-     "km": 3362,
-     "usd": 1145,
-     "temps_h": 169.2
+     "B": 65,
+     "valeur": 500,
+     "couverture": 93.3,
+     "km": 3336,
+     "usd": 1153,
+     "temps_h": 167.7
     },
     {
      "jours": 20,
      "A": 24,
-     "B": 69,
-     "valeur": 516,
-     "couverture": 92.8,
-     "km": 3565,
-     "usd": 1155,
-     "temps_h": 179.9
+     "B": 67,
+     "valeur": 508,
+     "couverture": 94.8,
+     "km": 3543,
+     "usd": 1163,
+     "temps_h": 176.1
     },
     {
      "jours": 21,
      "A": 24,
-     "B": 71,
-     "valeur": 524,
-     "couverture": 94.2,
-     "km": 3804,
-     "usd": 1167,
+     "B": 72,
+     "valeur": 528,
+     "couverture": 98.5,
+     "km": 3871,
+     "usd": 1180,
      "temps_h": 187.9
     },
     {
      "jours": 22,
      "A": 24,
-     "B": 74,
-     "valeur": 536,
-     "couverture": 96.4,
-     "km": 4101,
-     "usd": 1182,
-     "temps_h": 196.2
+     "B": 73,
+     "valeur": 532,
+     "couverture": 99.3,
+     "km": 4120,
+     "usd": 1192,
+     "temps_h": 196.6
     },
     {
      "jours": 23,
      "A": 24,
-     "B": 76,
-     "valeur": 544,
-     "couverture": 97.8,
-     "km": 4132,
-     "usd": 1183,
-     "temps_h": 199.7
+     "B": 74,
+     "valeur": 536,
+     "couverture": 100,
+     "km": 4321,
+     "usd": 1202,
+     "temps_h": 202.7
     },
     {
      "jours": 24,
      "A": 24,
-     "B": 77,
-     "valeur": 548,
-     "couverture": 98.6,
-     "km": 4322,
-     "usd": 1193,
-     "temps_h": 207.8
+     "B": 74,
+     "valeur": 536,
+     "couverture": 100,
+     "km": 4321,
+     "usd": 1202,
+     "temps_h": 202.7
     },
     {
      "jours": 25,
      "A": 24,
-     "B": 79,
-     "valeur": 556,
+     "B": 74,
+     "valeur": 536,
      "couverture": 100,
-     "km": 5071,
-     "usd": 1230,
-     "temps_h": 224.7
+     "km": 4321,
+     "usd": 1202,
+     "temps_h": 202.7
     },
     {
      "jours": 26,
      "A": 24,
-     "B": 79,
-     "valeur": 556,
+     "B": 74,
+     "valeur": 536,
      "couverture": 100,
-     "km": 5071,
-     "usd": 1230,
-     "temps_h": 224.7
-    },
-    {
-     "jours": 27,
-     "A": 24,
-     "B": 79,
-     "valeur": 556,
-     "couverture": 100,
-     "km": 5071,
-     "usd": 1230,
-     "temps_h": 224.7
-    },
-    {
-     "jours": 28,
-     "A": 24,
-     "B": 79,
-     "valeur": 556,
-     "couverture": 100,
-     "km": 5071,
-     "usd": 1230,
-     "temps_h": 224.7
+     "km": 4321,
+     "usd": 1202,
+     "temps_h": 202.7
     }
    ],
-   "jours_plateau": 28,
+   "jours_plateau": 26,
    "jours_A_complet": 14,
-   "jours_complet": 25
+   "jours_complet": 23
   },
   "confort": {
    "courbe": [
@@ -575,692 +525,622 @@
      "A": 3,
      "B": 0,
      "valeur": 30,
-     "couverture": 5.4,
-     "km": 488,
-     "usd": 156,
-     "temps_h": 7.4
+     "couverture": 5.6,
+     "km": 490,
+     "usd": 165,
+     "temps_h": 7.6
     },
     {
      "jours": 2,
      "A": 8,
-     "B": 1,
-     "valeur": 84,
-     "couverture": 15.1,
-     "km": 740,
-     "usd": 256,
-     "temps_h": 17.6
+     "B": 0,
+     "valeur": 80,
+     "couverture": 14.9,
+     "km": 495,
+     "usd": 187,
+     "temps_h": 16.5
     },
     {
      "jours": 3,
      "A": 14,
      "B": 0,
      "valeur": 140,
-     "couverture": 25.2,
-     "km": 511,
-     "usd": 213,
-     "temps_h": 25.8
+     "couverture": 26.1,
+     "km": 514,
+     "usd": 223,
+     "temps_h": 25.9
     },
     {
      "jours": 4,
      "A": 19,
      "B": 1,
      "valeur": 194,
-     "couverture": 34.9,
-     "km": 618,
-     "usd": 291,
-     "temps_h": 34.9
+     "couverture": 36.2,
+     "km": 621,
+     "usd": 300,
+     "temps_h": 35
     },
     {
      "jours": 5,
      "A": 21,
      "B": 3,
      "valeur": 222,
-     "couverture": 39.9,
-     "km": 1237,
-     "usd": 526,
-     "temps_h": 43.7
+     "couverture": 41.4,
+     "km": 1240,
+     "usd": 535,
+     "temps_h": 43.9
     },
     {
      "jours": 6,
      "A": 21,
      "B": 3,
      "valeur": 222,
-     "couverture": 39.9,
-     "km": 937,
-     "usd": 384,
-     "temps_h": 49.9
+     "couverture": 41.4,
+     "km": 940,
+     "usd": 393,
+     "temps_h": 50.1
     },
     {
      "jours": 7,
      "A": 23,
-     "B": 3,
-     "valeur": 242,
-     "couverture": 43.5,
-     "km": 1216,
-     "usd": 608,
-     "temps_h": 56.4
+     "B": 2,
+     "valeur": 238,
+     "couverture": 44.4,
+     "km": 978,
+     "usd": 543,
+     "temps_h": 55.4
     },
     {
      "jours": 8,
      "A": 23,
-     "B": 10,
-     "valeur": 270,
-     "couverture": 48.6,
-     "km": 1701,
-     "usd": 753,
-     "temps_h": 65.3
+     "B": 9,
+     "valeur": 266,
+     "couverture": 49.6,
+     "km": 1705,
+     "usd": 762,
+     "temps_h": 64
     },
     {
      "jours": 9,
      "A": 23,
-     "B": 16,
-     "valeur": 294,
-     "couverture": 52.9,
-     "km": 1712,
-     "usd": 754,
-     "temps_h": 74.4
+     "B": 15,
+     "valeur": 290,
+     "couverture": 54.1,
+     "km": 1714,
+     "usd": 763,
+     "temps_h": 73
     },
     {
      "jours": 10,
      "A": 23,
-     "B": 22,
-     "valeur": 318,
-     "couverture": 57.2,
+     "B": 21,
+     "valeur": 314,
+     "couverture": 58.6,
      "km": 1736,
-     "usd": 755,
-     "temps_h": 81.6
+     "usd": 764,
+     "temps_h": 80.2
     },
     {
      "jours": 11,
      "A": 23,
-     "B": 28,
-     "valeur": 342,
-     "couverture": 61.5,
-     "km": 1742,
-     "usd": 755,
-     "temps_h": 90.6
+     "B": 27,
+     "valeur": 338,
+     "couverture": 63.1,
+     "km": 1745,
+     "usd": 764,
+     "temps_h": 89.2
     },
     {
      "jours": 12,
      "A": 23,
      "B": 33,
      "valeur": 362,
-     "couverture": 65.1,
-     "km": 1980,
-     "usd": 826,
-     "temps_h": 98.2
+     "couverture": 67.5,
+     "km": 1984,
+     "usd": 835,
+     "temps_h": 98.3
     },
     {
      "jours": 13,
      "A": 23,
      "B": 39,
      "valeur": 386,
-     "couverture": 69.4,
-     "km": 1992,
-     "usd": 826,
-     "temps_h": 107.3
+     "couverture": 72,
+     "km": 1993,
+     "usd": 836,
+     "temps_h": 107.5
     },
     {
      "jours": 14,
      "A": 24,
      "B": 45,
      "valeur": 420,
-     "couverture": 75.5,
-     "km": 2542,
-     "usd": 1104,
-     "temps_h": 125.6
+     "couverture": 78.4,
+     "km": 2543,
+     "usd": 1113,
+     "temps_h": 125.7
     },
     {
      "jours": 15,
      "A": 24,
-     "B": 51,
-     "valeur": 444,
-     "couverture": 79.9,
-     "km": 2578,
-     "usd": 1106,
-     "temps_h": 135
+     "B": 50,
+     "valeur": 440,
+     "couverture": 82.1,
+     "km": 2570,
+     "usd": 1114,
+     "temps_h": 133.5
     },
     {
      "jours": 16,
      "A": 24,
      "B": 55,
      "valeur": 460,
-     "couverture": 82.7,
-     "km": 2683,
-     "usd": 1111,
-     "temps_h": 142.5
+     "couverture": 85.8,
+     "km": 2638,
+     "usd": 1118,
+     "temps_h": 142.3
     },
     {
      "jours": 17,
      "A": 24,
      "B": 60,
      "valeur": 480,
-     "couverture": 86.3,
-     "km": 2850,
-     "usd": 1119,
-     "temps_h": 152.2
+     "couverture": 89.6,
+     "km": 2852,
+     "usd": 1129,
+     "temps_h": 152.4
     },
     {
      "jours": 18,
      "A": 24,
      "B": 63,
      "valeur": 492,
-     "couverture": 88.5,
-     "km": 2925,
-     "usd": 1123,
-     "temps_h": 159.7
+     "couverture": 91.8,
+     "km": 2978,
+     "usd": 1135,
+     "temps_h": 160.6
     },
     {
      "jours": 19,
      "A": 24,
      "B": 66,
      "valeur": 504,
-     "couverture": 90.6,
-     "km": 3145,
-     "usd": 1134,
-     "temps_h": 168.8
+     "couverture": 94,
+     "km": 3224,
+     "usd": 1147,
+     "temps_h": 169.6
     },
     {
      "jours": 20,
      "A": 24,
-     "B": 71,
-     "valeur": 524,
-     "couverture": 94.2,
-     "km": 3384,
-     "usd": 1146,
-     "temps_h": 179.5
+     "B": 70,
+     "valeur": 520,
+     "couverture": 97,
+     "km": 3426,
+     "usd": 1157,
+     "temps_h": 178.8
     },
     {
      "jours": 21,
      "A": 24,
-     "B": 73,
-     "valeur": 532,
-     "couverture": 95.7,
-     "km": 3539,
-     "usd": 1154,
-     "temps_h": 186.7
+     "B": 72,
+     "valeur": 528,
+     "couverture": 98.5,
+     "km": 3667,
+     "usd": 1169,
+     "temps_h": 187.2
     },
     {
      "jours": 22,
      "A": 24,
-     "B": 76,
-     "valeur": 544,
-     "couverture": 97.8,
-     "km": 3743,
-     "usd": 1164,
-     "temps_h": 197.3
+     "B": 73,
+     "valeur": 532,
+     "couverture": 99.3,
+     "km": 3917,
+     "usd": 1182,
+     "temps_h": 195.9
     },
     {
      "jours": 23,
      "A": 24,
-     "B": 77,
-     "valeur": 548,
-     "couverture": 98.6,
-     "km": 3937,
-     "usd": 1174,
-     "temps_h": 205.5
+     "B": 74,
+     "valeur": 536,
+     "couverture": 100,
+     "km": 4118,
+     "usd": 1192,
+     "temps_h": 202
     },
     {
      "jours": 24,
      "A": 24,
-     "B": 78,
-     "valeur": 552,
-     "couverture": 99.3,
-     "km": 4161,
-     "usd": 1185,
-     "temps_h": 212.4
+     "B": 74,
+     "valeur": 536,
+     "couverture": 100,
+     "km": 4118,
+     "usd": 1192,
+     "temps_h": 202
     },
     {
      "jours": 25,
      "A": 24,
-     "B": 79,
-     "valeur": 556,
+     "B": 74,
+     "valeur": 536,
      "couverture": 100,
-     "km": 4470,
-     "usd": 1200,
-     "temps_h": 220.1
+     "km": 4118,
+     "usd": 1192,
+     "temps_h": 202
     },
     {
      "jours": 26,
      "A": 24,
-     "B": 79,
-     "valeur": 556,
+     "B": 74,
+     "valeur": 536,
      "couverture": 100,
-     "km": 4470,
-     "usd": 1200,
-     "temps_h": 220.1
-    },
-    {
-     "jours": 27,
-     "A": 24,
-     "B": 79,
-     "valeur": 556,
-     "couverture": 100,
-     "km": 4470,
-     "usd": 1200,
-     "temps_h": 220.1
-    },
-    {
-     "jours": 28,
-     "A": 24,
-     "B": 79,
-     "valeur": 556,
-     "couverture": 100,
-     "km": 4470,
-     "usd": 1200,
-     "temps_h": 220.1
+     "km": 4118,
+     "usd": 1192,
+     "temps_h": 202
     }
    ],
-   "jours_plateau": 28,
+   "jours_plateau": 26,
    "jours_A_complet": 14,
-   "jours_complet": 25
+   "jours_complet": 23
   },
   "aventure": {
    "courbe": [
     {
      "jours": 1,
      "A": 5,
-     "B": 13,
-     "valeur": 102,
-     "couverture": 18.3,
-     "km": 539,
-     "usd": 46,
-     "temps_h": 6.9
+     "B": 54,
+     "valeur": 266,
+     "couverture": 49.6,
+     "km": 1554,
+     "usd": 103,
+     "temps_h": 5.3
     },
     {
      "jours": 2,
-     "A": 11,
-     "B": 13,
-     "valeur": 162,
-     "couverture": 29.1,
-     "km": 598,
-     "usd": 49,
-     "temps_h": 16
+     "A": 10,
+     "B": 54,
+     "valeur": 316,
+     "couverture": 59,
+     "km": 1142,
+     "usd": 78,
+     "temps_h": 17.2
     },
     {
      "jours": 3,
      "A": 16,
-     "B": 14,
-     "valeur": 216,
-     "couverture": 38.8,
-     "km": 610,
-     "usd": 49,
-     "temps_h": 26.2
+     "B": 54,
+     "valeur": 376,
+     "couverture": 70.1,
+     "km": 1447,
+     "usd": 96,
+     "temps_h": 21.8
     },
     {
      "jours": 4,
      "A": 20,
-     "B": 16,
-     "valeur": 264,
-     "couverture": 47.5,
-     "km": 623,
-     "usd": 49,
-     "temps_h": 35.6
+     "B": 55,
+     "valeur": 420,
+     "couverture": 78.4,
+     "km": 1250,
+     "usd": 95,
+     "temps_h": 32.3
     },
     {
      "jours": 5,
      "A": 21,
-     "B": 18,
-     "valeur": 282,
-     "couverture": 50.7,
-     "km": 912,
-     "usd": 62,
-     "temps_h": 42.9
+     "B": 60,
+     "valeur": 450,
+     "couverture": 84,
+     "km": 1690,
+     "usd": 156,
+     "temps_h": 39.2
     },
     {
      "jours": 6,
      "A": 22,
-     "B": 20,
-     "valeur": 300,
-     "couverture": 54,
-     "km": 940,
-     "usd": 63,
-     "temps_h": 53.8
+     "B": 56,
+     "valeur": 444,
+     "couverture": 82.8,
+     "km": 1625,
+     "usd": 128,
+     "temps_h": 48.4
     },
     {
      "jours": 7,
      "A": 23,
-     "B": 12,
-     "valeur": 278,
-     "couverture": 50,
-     "km": 1001,
-     "usd": 66,
-     "temps_h": 61.3
+     "B": 53,
+     "valeur": 442,
+     "couverture": 82.5,
+     "km": 1472,
+     "usd": 89,
+     "temps_h": 62.2
     },
     {
      "jours": 8,
      "A": 23,
-     "B": 18,
-     "valeur": 302,
-     "couverture": 54.3,
-     "km": 1085,
-     "usd": 70,
-     "temps_h": 70.3
+     "B": 55,
+     "valeur": 450,
+     "couverture": 84,
+     "km": 1633,
+     "usd": 114,
+     "temps_h": 67.3
     },
     {
      "jours": 9,
-     "A": 23,
-     "B": 1,
-     "valeur": 234,
-     "couverture": 42.1,
-     "km": 493,
-     "usd": 25,
-     "temps_h": 67.1
+     "A": 24,
+     "B": 3,
+     "valeur": 252,
+     "couverture": 47,
+     "km": 760,
+     "usd": 49,
+     "temps_h": 77.6
     },
     {
      "jours": 10,
      "A": 24,
-     "B": 9,
-     "valeur": 276,
-     "couverture": 49.6,
-     "km": 797,
-     "usd": 47,
-     "temps_h": 89.2
+     "B": 12,
+     "valeur": 288,
+     "couverture": 53.7,
+     "km": 908,
+     "usd": 50,
+     "temps_h": 89.3
     },
     {
      "jours": 11,
      "A": 24,
-     "B": 15,
-     "valeur": 300,
-     "couverture": 54,
-     "km": 1114,
-     "usd": 71,
-     "temps_h": 98.2
+     "B": 18,
+     "valeur": 312,
+     "couverture": 58.2,
+     "km": 1575,
+     "usd": 98,
+     "temps_h": 97.6
     },
     {
      "jours": 12,
      "A": 24,
-     "B": 21,
-     "valeur": 324,
-     "couverture": 58.3,
-     "km": 1379,
-     "usd": 91,
-     "temps_h": 107.2
+     "B": 24,
+     "valeur": 336,
+     "couverture": 62.7,
+     "km": 1595,
+     "usd": 99,
+     "temps_h": 106.6
     },
     {
      "jours": 13,
      "A": 24,
-     "B": 27,
-     "valeur": 348,
-     "couverture": 62.6,
-     "km": 1416,
-     "usd": 93,
-     "temps_h": 116.2
+     "B": 30,
+     "valeur": 360,
+     "couverture": 67.2,
+     "km": 1604,
+     "usd": 99,
+     "temps_h": 115.7
     },
     {
      "jours": 14,
      "A": 24,
-     "B": 33,
-     "valeur": 372,
-     "couverture": 66.9,
-     "km": 1532,
-     "usd": 99,
-     "temps_h": 125.3
+     "B": 36,
+     "valeur": 384,
+     "couverture": 71.6,
+     "km": 1752,
+     "usd": 107,
+     "temps_h": 124.8
     },
     {
      "jours": 15,
      "A": 24,
-     "B": 39,
-     "valeur": 396,
-     "couverture": 71.2,
-     "km": 2198,
-     "usd": 146,
-     "temps_h": 134.6
+     "B": 42,
+     "valeur": 408,
+     "couverture": 76.1,
+     "km": 1775,
+     "usd": 108,
+     "temps_h": 134
     },
     {
      "jours": 16,
      "A": 24,
-     "B": 44,
-     "valeur": 416,
-     "couverture": 74.8,
-     "km": 2210,
-     "usd": 147,
-     "temps_h": 142.2
+     "B": 48,
+     "valeur": 432,
+     "couverture": 80.6,
+     "km": 2009,
+     "usd": 126,
+     "temps_h": 143.2
     },
     {
      "jours": 17,
      "A": 24,
-     "B": 49,
-     "valeur": 436,
-     "couverture": 78.4,
-     "km": 2453,
-     "usd": 167,
-     "temps_h": 151
+     "B": 53,
+     "valeur": 452,
+     "couverture": 84.3,
+     "km": 2551,
+     "usd": 176,
+     "temps_h": 151.1
     },
     {
      "jours": 18,
      "A": 24,
-     "B": 54,
-     "valeur": 456,
-     "couverture": 82,
-     "km": 2912,
-     "usd": 212,
-     "temps_h": 160.2
+     "B": 57,
+     "valeur": 468,
+     "couverture": 87.3,
+     "km": 3106,
+     "usd": 230,
+     "temps_h": 160
     },
     {
      "jours": 19,
      "A": 24,
-     "B": 58,
-     "valeur": 472,
-     "couverture": 84.9,
-     "km": 3056,
-     "usd": 219,
-     "temps_h": 171
+     "B": 61,
+     "valeur": 484,
+     "couverture": 90.3,
+     "km": 3378,
+     "usd": 260,
+     "temps_h": 170.7
     },
     {
      "jours": 20,
      "A": 24,
-     "B": 61,
-     "valeur": 484,
-     "couverture": 87.1,
-     "km": 3564,
-     "usd": 252,
-     "temps_h": 180
+     "B": 63,
+     "valeur": 492,
+     "couverture": 91.8,
+     "km": 3885,
+     "usd": 291,
+     "temps_h": 175.8
     },
     {
      "jours": 21,
      "A": 24,
-     "B": 64,
-     "valeur": 496,
-     "couverture": 89.2,
-     "km": 4061,
-     "usd": 295,
-     "temps_h": 186.5
+     "B": 67,
+     "valeur": 508,
+     "couverture": 94.8,
+     "km": 4451,
+     "usd": 335,
+     "temps_h": 188.5
     },
     {
      "jours": 22,
      "A": 24,
-     "B": 67,
-     "valeur": 508,
-     "couverture": 91.4,
-     "km": 4215,
-     "usd": 321,
-     "temps_h": 197.5
+     "B": 68,
+     "valeur": 512,
+     "couverture": 95.5,
+     "km": 4569,
+     "usd": 346,
+     "temps_h": 196.5
     },
     {
      "jours": 23,
      "A": 24,
-     "B": 68,
-     "valeur": 512,
-     "couverture": 92.1,
-     "km": 4240,
-     "usd": 322,
-     "temps_h": 202.4
+     "B": 69,
+     "valeur": 516,
+     "couverture": 96.3,
+     "km": 4707,
+     "usd": 371,
+     "temps_h": 205.7
     },
     {
      "jours": 24,
      "A": 24,
-     "B": 69,
-     "valeur": 516,
-     "couverture": 92.8,
-     "km": 4315,
-     "usd": 330,
-     "temps_h": 210.3
+     "B": 71,
+     "valeur": 524,
+     "couverture": 97.8,
+     "km": 4765,
+     "usd": 374,
+     "temps_h": 213.7
     },
     {
      "jours": 25,
      "A": 24,
      "B": 71,
      "valeur": 524,
-     "couverture": 94.2,
-     "km": 4435,
-     "usd": 336,
-     "temps_h": 221.2
+     "couverture": 97.8,
+     "km": 4928,
+     "usd": 382,
+     "temps_h": 223.2
     },
     {
      "jours": 26,
      "A": 24,
-     "B": 73,
-     "valeur": 532,
-     "couverture": 95.7,
-     "km": 4666,
-     "usd": 385,
-     "temps_h": 233.1
+     "B": 72,
+     "valeur": 528,
+     "couverture": 98.5,
+     "km": 4939,
+     "usd": 382,
+     "temps_h": 225.5
     },
     {
      "jours": 27,
      "A": 24,
-     "B": 74,
-     "valeur": 536,
-     "couverture": 96.4,
-     "km": 4727,
-     "usd": 388,
-     "temps_h": 238.8
+     "B": 72,
+     "valeur": 528,
+     "couverture": 98.5,
+     "km": 4939,
+     "usd": 382,
+     "temps_h": 225.5
     },
     {
      "jours": 28,
      "A": 24,
-     "B": 75,
-     "valeur": 540,
-     "couverture": 97.1,
-     "km": 4840,
-     "usd": 394,
-     "temps_h": 251.2
+     "B": 72,
+     "valeur": 528,
+     "couverture": 98.5,
+     "km": 4939,
+     "usd": 382,
+     "temps_h": 225.5
     },
     {
      "jours": 29,
      "A": 24,
-     "B": 76,
-     "valeur": 544,
-     "couverture": 97.8,
-     "km": 4894,
-     "usd": 397,
-     "temps_h": 257.3
+     "B": 73,
+     "valeur": 532,
+     "couverture": 99.3,
+     "km": 5211,
+     "usd": 396,
+     "temps_h": 260.3
     },
     {
      "jours": 30,
      "A": 24,
-     "B": 76,
-     "valeur": 544,
-     "couverture": 97.8,
-     "km": 4894,
-     "usd": 397,
-     "temps_h": 257.3
+     "B": 73,
+     "valeur": 532,
+     "couverture": 99.3,
+     "km": 5211,
+     "usd": 396,
+     "temps_h": 260.3
     },
     {
      "jours": 31,
      "A": 24,
-     "B": 76,
-     "valeur": 544,
-     "couverture": 97.8,
-     "km": 4894,
-     "usd": 397,
-     "temps_h": 257.3
+     "B": 73,
+     "valeur": 532,
+     "couverture": 99.3,
+     "km": 5211,
+     "usd": 396,
+     "temps_h": 260.3
     },
     {
      "jours": 32,
      "A": 24,
-     "B": 77,
-     "valeur": 548,
-     "couverture": 98.6,
-     "km": 5106,
-     "usd": 407,
-     "temps_h": 283.6
+     "B": 74,
+     "valeur": 536,
+     "couverture": 100,
+     "km": 5551,
+     "usd": 413,
+     "temps_h": 282
     },
     {
      "jours": 33,
      "A": 24,
-     "B": 77,
-     "valeur": 548,
-     "couverture": 98.6,
-     "km": 5106,
-     "usd": 407,
-     "temps_h": 283.6
+     "B": 74,
+     "valeur": 536,
+     "couverture": 100,
+     "km": 5551,
+     "usd": 413,
+     "temps_h": 282
     },
     {
      "jours": 34,
      "A": 24,
-     "B": 77,
-     "valeur": 548,
-     "couverture": 98.6,
-     "km": 5394,
-     "usd": 422,
-     "temps_h": 305.3
+     "B": 74,
+     "valeur": 536,
+     "couverture": 100,
+     "km": 5551,
+     "usd": 413,
+     "temps_h": 282
     },
     {
      "jours": 35,
      "A": 24,
-     "B": 78,
-     "valeur": 552,
-     "couverture": 99.3,
-     "km": 5405,
-     "usd": 422,
-     "temps_h": 307.6
-    },
-    {
-     "jours": 36,
-     "A": 24,
-     "B": 78,
-     "valeur": 552,
-     "couverture": 99.3,
-     "km": 5405,
-     "usd": 422,
-     "temps_h": 307.6
-    },
-    {
-     "jours": 37,
-     "A": 24,
-     "B": 79,
-     "valeur": 556,
+     "B": 74,
+     "valeur": 536,
      "couverture": 100,
-     "km": 5794,
-     "usd": 442,
-     "temps_h": 330.9
-    },
-    {
-     "jours": 38,
-     "A": 24,
-     "B": 79,
-     "valeur": 556,
-     "couverture": 100,
-     "km": 5794,
-     "usd": 442,
-     "temps_h": 330.9
-    },
-    {
-     "jours": 39,
-     "A": 24,
-     "B": 79,
-     "valeur": 556,
-     "couverture": 100,
-     "km": 5794,
-     "usd": 442,
-     "temps_h": 330.9
-    },
-    {
-     "jours": 40,
-     "A": 24,
-     "B": 79,
-     "valeur": 556,
-     "couverture": 100,
-     "km": 5794,
-     "usd": 442,
-     "temps_h": 330.9
+     "km": 5551,
+     "usd": 413,
+     "temps_h": 282
     }
    ],
-   "jours_plateau": 40,
-   "jours_A_complet": 10,
-   "jours_complet": 37
+   "jours_plateau": 35,
+   "jours_A_complet": 9,
+   "jours_complet": 32
   }
  },
  "itineraire": {
@@ -1269,9 +1149,9 @@
    {
     "jour": 1,
     "etapes": 6,
-    "minutes": 492,
-    "km": 20,
-    "usd": 6,
+    "minutes": 499,
+    "km": 22,
+    "usd": 15,
     "nuit": "Phnom Penh",
     "de": "Tuol Sleng",
     "vers": "musée national du Cambodge"
@@ -1309,48 +1189,48 @@
    {
     "jour": 5,
     "etapes": 4,
-    "minutes": 524,
+    "minutes": 523,
     "km": 246,
-    "usd": 79,
+    "usd": 83,
     "nuit": "Siem Reap",
     "de": "Angkor",
-    "vers": "Prasat Suor Prat"
+    "vers": "Bayon"
    },
    {
     "jour": 6,
     "etapes": 5,
-    "minutes": 470,
-    "km": 6,
-    "usd": 0,
+    "minutes": 530,
+    "km": 4,
+    "usd": 18,
     "nuit": "Siem Reap",
-    "de": "Preah Pithu",
-    "vers": "Thommanon"
+    "de": "Angkor Thom",
+    "vers": "Preah Khan"
    },
    {
     "jour": 7,
     "etapes": 5,
-    "minutes": 476,
-    "km": 12,
-    "usd": 12,
+    "minutes": 469,
+    "km": 7,
+    "usd": 0,
     "nuit": "Siem Reap",
-    "de": "Ta Nei",
-    "vers": "terrasse du Roi lépreux"
+    "de": "Neak Pean",
+    "vers": "Chau Say Tevoda"
    },
    {
     "jour": 8,
     "etapes": 5,
-    "minutes": 521,
-    "km": 2,
-    "usd": 16,
+    "minutes": 467,
+    "km": 8,
+    "usd": 6,
     "nuit": "Siem Reap",
-    "de": "terrasse des éléphants",
+    "de": "Spean Thma",
     "vers": "Baksei Chamkrong"
    },
    {
     "jour": 9,
     "etapes": 5,
-    "minutes": 471,
-    "km": 7,
+    "minutes": 472,
+    "km": 8,
     "usd": 12,
     "nuit": "Siem Reap",
     "de": "Phnom Bakheng",
@@ -1454,13 +1334,13 @@
      104.9178,
      11.5494
     ],
-    "mode": "estimation",
-    "trajet_h": 0.15,
-    "trajet_km": 8,
-    "usd": 0,
+    "mode": "taxi",
+    "trajet_h": 0.27,
+    "trajet_km": 10,
+    "usd": 9,
     "visite_min": 60,
-    "source": "à vol d’oiseau",
-    "cumul_h": 1.1,
+    "source": "Valhalla (mesuré)",
+    "cumul_h": 1.3,
     "jour": 1
    },
    {
@@ -1478,7 +1358,7 @@
     "usd": 0,
     "visite_min": 75,
     "source": "à vol d’oiseau",
-    "cumul_h": 68.9,
+    "cumul_h": 69,
     "jour": 1
    },
    {
@@ -1496,7 +1376,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 115.6,
+    "cumul_h": 115.8,
     "jour": 1
    },
    {
@@ -1514,7 +1394,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 114.1,
+    "cumul_h": 114.3,
     "jour": 1
    },
    {
@@ -1532,7 +1412,7 @@
     "usd": 0,
     "visite_min": 75,
     "source": "à vol d’oiseau",
-    "cumul_h": 66.4,
+    "cumul_h": 66.5,
     "jour": 1
    },
    {
@@ -1550,7 +1430,7 @@
     "usd": 6,
     "visite_min": 75,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 2.5,
+    "cumul_h": 2.6,
     "jour": 1
    },
    {
@@ -1568,7 +1448,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 92.9,
+    "cumul_h": 93,
     "jour": 2
    },
    {
@@ -1586,7 +1466,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 94.4,
+    "cumul_h": 94.6,
     "jour": 2
    },
    {
@@ -1604,7 +1484,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 91.4,
+    "cumul_h": 91.5,
     "jour": 2
    },
    {
@@ -1622,7 +1502,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 79.4,
+    "cumul_h": 79.5,
     "jour": 2
    },
    {
@@ -1640,7 +1520,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 97.4,
+    "cumul_h": 97.6,
     "jour": 2
    },
    {
@@ -1658,7 +1538,7 @@
     "usd": 70,
     "visite_min": 90,
     "source": "vols domestiques 2026, aéroport SAI (moyenne)",
-    "cumul_h": 103.5,
+    "cumul_h": 103.6,
     "jour": 3
    },
    {
@@ -1676,7 +1556,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 105,
+    "cumul_h": 105.1,
     "jour": 3
    },
    {
@@ -1694,7 +1574,7 @@
     "usd": 71,
     "visite_min": 75,
     "source": "vols domestiques 2026, aéroport SAI (moyenne)",
-    "cumul_h": 65.1,
+    "cumul_h": 65.3,
     "jour": 3
    },
    {
@@ -1712,7 +1592,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 100.4,
+    "cumul_h": 100.6,
     "jour": 3
    },
    {
@@ -1730,7 +1610,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 118.7,
+    "cumul_h": 118.9,
     "jour": 4
    },
    {
@@ -1748,7 +1628,7 @@
     "usd": 74,
     "visite_min": 60,
     "source": "vols domestiques 2026, aéroport SAI (moyenne)",
-    "cumul_h": 63.9,
+    "cumul_h": 64.1,
     "jour": 4
    },
    {
@@ -1766,7 +1646,7 @@
     "usd": 74,
     "visite_min": 60,
     "source": "vols domestiques 2026, aéroport SAI (moyenne)",
-    "cumul_h": 62.9,
+    "cumul_h": 63.1,
     "jour": 4
    },
    {
@@ -1784,7 +1664,7 @@
     "usd": 73,
     "visite_min": 150,
     "source": "vols domestiques 2026, aéroport SAI (moyenne)",
-    "cumul_h": 6.1,
+    "cumul_h": 6.2,
     "jour": 5
    },
    {
@@ -1802,260 +1682,8 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 76.4,
+    "cumul_h": 90,
     "jour": 5
-   },
-   {
-    "id": "Q834830",
-    "nom": "Khleang",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     103.86,
-     13.4469
-    ],
-    "mode": "taxi",
-    "trajet_h": 0.35,
-    "trajet_km": 4,
-    "usd": 6,
-    "visite_min": 90,
-    "source": "Valhalla (mesuré)",
-    "cumul_h": 8,
-    "jour": 5
-   },
-   {
-    "id": "Q50635",
-    "nom": "Prasat Suor Prat",
-    "tier": "B",
-    "cat": "temple",
-    "coord": [
-     103.8604,
-     13.4468
-    ],
-    "mode": "estimation",
-    "trajet_h": 0,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 80.9,
-    "jour": 5
-   },
-   {
-    "id": "Q2399488",
-    "nom": "Preah Pithu",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.8611,
-     13.4489
-    ],
-    "mode": "estimation",
-    "trajet_h": 0,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 74.9,
-    "jour": 6
-   },
-   {
-    "id": "Q1092616",
-    "nom": "Spean Thma",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.8775,
-     13.4447
-    ],
-    "mode": "estimation",
-    "trajet_h": 0.03,
-    "trajet_km": 2,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 109.5,
-    "jour": 6
-   },
-   {
-    "id": "Q874573",
-    "nom": "Chau Say Tevoda",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.8778,
-     13.4453
-    ],
-    "mode": "estimation",
-    "trajet_h": 0.03,
-    "trajet_km": 2,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 108,
-    "jour": 6
-   },
-   {
-    "id": "Q430246",
-    "nom": "Ta Keo",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.882,
-     13.4447
-    ],
-    "mode": "estimation",
-    "trajet_h": 0.01,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 111.1,
-    "jour": 6
-   },
-   {
-    "id": "Q597206",
-    "nom": "Thommanon",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.8774,
-     13.4471
-    ],
-    "mode": "estimation",
-    "trajet_h": 0.03,
-    "trajet_km": 2,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 106.5,
-    "jour": 6
-   },
-   {
-    "id": "Q2480644",
-    "nom": "Ta Nei",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.885,
-     13.4522
-    ],
-    "mode": "estimation",
-    "trajet_h": 0.02,
-    "trajet_km": 1,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 112.6,
-    "jour": 7
-   },
-   {
-    "id": "Q1066013",
-    "nom": "Neak Pean",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.8944,
-     13.4631
-    ],
-    "mode": "estimation",
-    "trajet_h": 0.03,
-    "trajet_km": 2,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 117.2,
-    "jour": 7
-   },
-   {
-    "id": "Q944217",
-    "nom": "Preah Khan",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     103.8716,
-     13.462
-    ],
-    "mode": "taxi",
-    "trajet_h": 0.07,
-    "trajet_km": 4,
-    "usd": 6,
-    "visite_min": 90,
-    "source": "Valhalla (mesuré)",
-    "cumul_h": 9.5,
-    "jour": 7
-   },
-   {
-    "id": "Q3518241",
-    "nom": "Tep Pranam",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.8576,
-     13.4485
-    ],
-    "mode": "estimation",
-    "trajet_h": 0.04,
-    "trajet_km": 2,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 85.4,
-    "jour": 7
-   },
-   {
-    "id": "Q616520",
-    "nom": "terrasse du Roi lépreux",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     103.8589,
-     13.4476
-    ],
-    "mode": "taxi",
-    "trajet_h": 0.07,
-    "trajet_km": 3,
-    "usd": 6,
-    "visite_min": 90,
-    "source": "Valhalla (mesuré)",
-    "cumul_h": 11.1,
-    "jour": 7
-   },
-   {
-    "id": "Q767080",
-    "nom": "terrasse des éléphants",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     103.8586,
-     13.4458
-    ],
-    "mode": "taxi",
-    "trajet_h": 0,
-    "trajet_km": 0,
-    "usd": 4,
-    "visite_min": 90,
-    "source": "Valhalla (mesuré)",
-    "cumul_h": 12.6,
-    "jour": 8
-   },
-   {
-    "id": "Q223665",
-    "nom": "Angkor Thom",
-    "tier": "A",
-    "cat": "site_archeo",
-    "coord": [
-     103.8597,
-     13.4433
-    ],
-    "mode": "taxi",
-    "trajet_h": 0,
-    "trajet_km": 0,
-    "usd": 4,
-    "visite_min": 150,
-    "source": "Valhalla (mesuré)",
-    "cumul_h": 15.1,
-    "jour": 8
    },
    {
     "id": "Q790118",
@@ -2067,13 +1695,13 @@
      13.4438
     ],
     "mode": "taxi",
-    "trajet_h": 0.01,
-    "trajet_km": 0,
-    "usd": 4,
+    "trajet_h": 0.35,
+    "trajet_km": 4,
+    "usd": 6,
     "visite_min": 90,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 16.6,
-    "jour": 8
+    "cumul_h": 8.1,
+    "jour": 5
    },
    {
     "id": "Q654024",
@@ -2090,7 +1718,259 @@
     "usd": 4,
     "visite_min": 90,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 18.1,
+    "cumul_h": 9.6,
+    "jour": 5
+   },
+   {
+    "id": "Q223665",
+    "nom": "Angkor Thom",
+    "tier": "A",
+    "cat": "site_archeo",
+    "coord": [
+     103.8597,
+     13.4433
+    ],
+    "mode": "taxi",
+    "trajet_h": 0.01,
+    "trajet_km": 1,
+    "usd": 4,
+    "visite_min": 150,
+    "source": "Valhalla (mesuré)",
+    "cumul_h": 12.1,
+    "jour": 6
+   },
+   {
+    "id": "Q767080",
+    "nom": "terrasse des éléphants",
+    "tier": "A",
+    "cat": "patrimoine",
+    "coord": [
+     103.8586,
+     13.4458
+    ],
+    "mode": "taxi",
+    "trajet_h": 0,
+    "trajet_km": 0,
+    "usd": 4,
+    "visite_min": 90,
+    "source": "Valhalla (mesuré)",
+    "cumul_h": 13.6,
+    "jour": 6
+   },
+   {
+    "id": "Q616520",
+    "nom": "terrasse du Roi lépreux",
+    "tier": "A",
+    "cat": "patrimoine",
+    "coord": [
+     103.8589,
+     13.4476
+    ],
+    "mode": "taxi",
+    "trajet_h": 0,
+    "trajet_km": 0,
+    "usd": 4,
+    "visite_min": 90,
+    "source": "Valhalla (mesuré)",
+    "cumul_h": 15.1,
+    "jour": 6
+   },
+   {
+    "id": "Q3518241",
+    "nom": "Tep Pranam",
+    "tier": "B",
+    "cat": "patrimoine",
+    "coord": [
+     103.8576,
+     13.4485
+    ],
+    "mode": "estimation",
+    "trajet_h": 0,
+    "trajet_km": 0,
+    "usd": 0,
+    "visite_min": 90,
+    "source": "à vol d’oiseau",
+    "cumul_h": 82.5,
+    "jour": 6
+   },
+   {
+    "id": "Q944217",
+    "nom": "Preah Khan",
+    "tier": "A",
+    "cat": "patrimoine",
+    "coord": [
+     103.8716,
+     13.462
+    ],
+    "mode": "taxi",
+    "trajet_h": 0.07,
+    "trajet_km": 3,
+    "usd": 6,
+    "visite_min": 90,
+    "source": "Valhalla (mesuré)",
+    "cumul_h": 16.7,
+    "jour": 6
+   },
+   {
+    "id": "Q1066013",
+    "nom": "Neak Pean",
+    "tier": "B",
+    "cat": "patrimoine",
+    "coord": [
+     103.8944,
+     13.4631
+    ],
+    "mode": "estimation",
+    "trajet_h": 0.04,
+    "trajet_km": 2,
+    "usd": 0,
+    "visite_min": 90,
+    "source": "à vol d’oiseau",
+    "cumul_h": 117.3,
+    "jour": 7
+   },
+   {
+    "id": "Q2480644",
+    "nom": "Ta Nei",
+    "tier": "B",
+    "cat": "patrimoine",
+    "coord": [
+     103.885,
+     13.4522
+    ],
+    "mode": "estimation",
+    "trajet_h": 0.03,
+    "trajet_km": 2,
+    "usd": 0,
+    "visite_min": 90,
+    "source": "à vol d’oiseau",
+    "cumul_h": 112.7,
+    "jour": 7
+   },
+   {
+    "id": "Q597206",
+    "nom": "Thommanon",
+    "tier": "B",
+    "cat": "patrimoine",
+    "coord": [
+     103.8774,
+     13.4471
+    ],
+    "mode": "estimation",
+    "trajet_h": 0.03,
+    "trajet_km": 2,
+    "usd": 0,
+    "visite_min": 90,
+    "source": "à vol d’oiseau",
+    "cumul_h": 106.7,
+    "jour": 7
+   },
+   {
+    "id": "Q430246",
+    "nom": "Ta Keo",
+    "tier": "B",
+    "cat": "patrimoine",
+    "coord": [
+     103.882,
+     13.4447
+    ],
+    "mode": "estimation",
+    "trajet_h": 0.01,
+    "trajet_km": 1,
+    "usd": 0,
+    "visite_min": 90,
+    "source": "à vol d’oiseau",
+    "cumul_h": 111.2,
+    "jour": 7
+   },
+   {
+    "id": "Q874573",
+    "nom": "Chau Say Tevoda",
+    "tier": "B",
+    "cat": "patrimoine",
+    "coord": [
+     103.8778,
+     13.4453
+    ],
+    "mode": "estimation",
+    "trajet_h": 0,
+    "trajet_km": 0,
+    "usd": 0,
+    "visite_min": 90,
+    "source": "à vol d’oiseau",
+    "cumul_h": 108.2,
+    "jour": 7
+   },
+   {
+    "id": "Q1092616",
+    "nom": "Spean Thma",
+    "tier": "B",
+    "cat": "patrimoine",
+    "coord": [
+     103.8775,
+     13.4447
+    ],
+    "mode": "estimation",
+    "trajet_h": 0,
+    "trajet_km": 0,
+    "usd": 0,
+    "visite_min": 90,
+    "source": "à vol d’oiseau",
+    "cumul_h": 109.7,
+    "jour": 8
+   },
+   {
+    "id": "Q2399488",
+    "nom": "Preah Pithu",
+    "tier": "B",
+    "cat": "patrimoine",
+    "coord": [
+     103.8611,
+     13.4489
+    ],
+    "mode": "estimation",
+    "trajet_h": 0.03,
+    "trajet_km": 2,
+    "usd": 0,
+    "visite_min": 90,
+    "source": "à vol d’oiseau",
+    "cumul_h": 75,
+    "jour": 8
+   },
+   {
+    "id": "Q834830",
+    "nom": "Khleang",
+    "tier": "A",
+    "cat": "patrimoine",
+    "coord": [
+     103.86,
+     13.4469
+    ],
+    "mode": "taxi",
+    "trajet_h": 0.07,
+    "trajet_km": 4,
+    "usd": 6,
+    "visite_min": 90,
+    "source": "Valhalla (mesuré)",
+    "cumul_h": 18.3,
+    "jour": 8
+   },
+   {
+    "id": "Q50635",
+    "nom": "Prasat Suor Prat",
+    "tier": "B",
+    "cat": "temple",
+    "coord": [
+     103.8604,
+     13.4468
+    ],
+    "mode": "estimation",
+    "trajet_h": 0,
+    "trajet_km": 0,
+    "usd": 0,
+    "visite_min": 90,
+    "source": "à vol d’oiseau",
+    "cumul_h": 76.5,
     "jour": 8
    },
    {
@@ -2103,12 +1983,12 @@
      13.4252
     ],
     "mode": "estimation",
-    "trajet_h": 0.03,
+    "trajet_h": 0.04,
     "trajet_km": 2,
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 83.9,
+    "cumul_h": 85.5,
     "jour": 8
    },
    {
@@ -2126,7 +2006,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 88.4,
+    "cumul_h": 87,
     "jour": 9
    },
    {
@@ -2144,7 +2024,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 89.9,
+    "cumul_h": 88.5,
     "jour": 9
    },
    {
@@ -2157,12 +2037,12 @@
      13.4124
     ],
     "mode": "taxi",
-    "trajet_h": 0.09,
-    "trajet_km": 5,
+    "trajet_h": 0.11,
+    "trajet_km": 6,
     "usd": 7,
     "visite_min": 90,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 19.7,
+    "cumul_h": 19.9,
     "jour": 9
    },
    {
@@ -2180,7 +2060,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 70.4,
+    "cumul_h": 70.5,
     "jour": 9
    },
    {
@@ -2198,7 +2078,7 @@
     "usd": 5,
     "visite_min": 90,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 21.3,
+    "cumul_h": 21.4,
     "jour": 9
    },
    {
@@ -2216,7 +2096,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 82.4,
+    "cumul_h": 81,
     "jour": 10
    },
    {
@@ -2234,7 +2114,7 @@
     "usd": 8,
     "visite_min": 90,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 22.9,
+    "cumul_h": 23.1,
     "jour": 10
    },
    {
@@ -2252,7 +2132,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 71.9,
+    "cumul_h": 72,
     "jour": 10
    },
    {
@@ -2270,7 +2150,7 @@
     "usd": 4,
     "visite_min": 90,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 24.4,
+    "cumul_h": 24.6,
     "jour": 10
    },
    {
@@ -2288,7 +2168,7 @@
     "usd": 4,
     "visite_min": 90,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 26,
+    "cumul_h": 26.1,
     "jour": 10
    },
    {
@@ -2306,7 +2186,7 @@
     "usd": 5,
     "visite_min": 90,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 27.5,
+    "cumul_h": 27.6,
     "jour": 11
    },
    {
@@ -2324,7 +2204,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 120.4,
+    "cumul_h": 120.5,
     "jour": 11
    },
    {
@@ -2342,7 +2222,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 122,
+    "cumul_h": 122.1,
     "jour": 11
    },
    {
@@ -2360,7 +2240,7 @@
     "usd": 0,
     "visite_min": 60,
     "source": "à vol d’oiseau",
-    "cumul_h": 61.8,
+    "cumul_h": 62,
     "jour": 11
    },
    {
@@ -2378,7 +2258,7 @@
     "usd": 0,
     "visite_min": 60,
     "source": "à vol d’oiseau",
-    "cumul_h": 60.8,
+    "cumul_h": 61,
     "jour": 11
    },
    {
@@ -2396,7 +2276,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 102,
+    "cumul_h": 102.1,
     "jour": 11
    },
    {
@@ -2414,7 +2294,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 77.9,
+    "cumul_h": 78,
     "jour": 12
    },
    {
@@ -2432,7 +2312,7 @@
     "usd": 1,
     "visite_min": 75,
     "source": "à vol d’oiseau",
-    "cumul_h": 67.6,
+    "cumul_h": 67.8,
     "jour": 12
    },
    {
@@ -2450,7 +2330,7 @@
     "usd": 16,
     "visite_min": 90,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 29.5,
+    "cumul_h": 29.6,
     "jour": 12
    },
    {
@@ -2468,7 +2348,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 73.4,
+    "cumul_h": 73.5,
     "jour": 12
    },
    {
@@ -2486,7 +2366,7 @@
     "usd": 11,
     "visite_min": 90,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 31.2,
+    "cumul_h": 31.3,
     "jour": 12
    },
    {
@@ -2504,7 +2384,7 @@
     "usd": 40,
     "visite_min": 90,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 35.6,
+    "cumul_h": 35.7,
     "jour": 13
    },
    {
@@ -2522,7 +2402,7 @@
     "usd": 37,
     "visite_min": 90,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 39.8,
+    "cumul_h": 39.9,
     "jour": 13
    },
    {
@@ -2540,7 +2420,7 @@
     "usd": 48,
     "visite_min": 90,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 42.3,
+    "cumul_h": 42.5,
     "jour": 14
    },
    {
@@ -2558,7 +2438,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 95.9,
+    "cumul_h": 96.1,
     "jour": 14
    },
    {
@@ -2576,7 +2456,7 @@
     "usd": 86,
     "visite_min": 90,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 45.7,
+    "cumul_h": 45.9,
     "jour": 14
    },
    {
@@ -2594,7 +2474,7 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 98.9,
+    "cumul_h": 99.1,
     "jour": 15
    },
    {
@@ -2612,7 +2492,7 @@
     "usd": 143,
     "visite_min": 90,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 50.6,
+    "cumul_h": 50.7,
     "jour": 15
    },
    {
@@ -2630,7 +2510,7 @@
     "usd": 6,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 86.9,
+    "cumul_h": 84,
     "jour": 16
    },
    {
@@ -2648,7 +2528,7 @@
     "usd": 187,
     "visite_min": 150,
     "source": "Valhalla (mesuré)",
-    "cumul_h": 59.8,
+    "cumul_h": 60,
     "jour": 17
    },
    {
@@ -2666,7 +2546,7 @@
     "usd": 3,
     "visite_min": 90,
     "source": "à vol d’oiseau",
-    "cumul_h": 123.7,
+    "cumul_h": 123.8,
     "jour": 18
    },
    {
@@ -2684,7 +2564,7 @@
     "usd": 89,
     "visite_min": 90,
     "source": "vols domestiques 2026, aéroport KOS (faible)",
-    "cumul_h": 125.4,
+    "cumul_h": 125.5,
     "jour": 18
    }
   ],
@@ -2730,16 +2610,6 @@
     "tier": "B"
    },
    {
-    "id": "osm:node/6521969509",
-    "nom": "Snorkeling",
-    "tier": "B"
-   },
-   {
-    "id": "osm:way/1009008225",
-    "nom": "Museum",
-    "tier": "B"
-   },
-   {
     "id": "osm:node/1920096461",
     "nom": "Bamboo Train",
     "tier": "B"
@@ -2772,11 +2642,6 @@
    {
     "id": "Q1929766",
     "nom": "parc national de Kirirom",
-    "tier": "B"
-   },
-   {
-    "id": "Q4930573",
-    "nom": "parc national de Ream",
     "tier": "B"
    },
    {
@@ -2825,11 +2690,6 @@
     "tier": "B"
    },
    {
-    "id": "osm:node/6252541229",
-    "nom": "Ship",
-    "tier": "B"
-   },
-   {
     "id": "Q78150582",
     "nom": "Prasat Prei Monti",
     "tier": "B"
@@ -2837,11 +2697,6 @@
    {
     "id": "osm:node/1063576358",
     "nom": "Stupa",
-    "tier": "B"
-   },
-   {
-    "id": "osm:node/13663839301",
-    "nom": "Ring",
     "tier": "B"
    },
    {
@@ -2864,16 +2719,123 @@
    "etapes": 69,
    "A": 24,
    "B": 45,
-   "temps_h": 125.6,
-   "km": 2542,
-   "usd": 1104,
+   "temps_h": 125.7,
+   "km": 2543,
+   "usd": 1113,
    "retour_h": 0.17,
    "retour_mode": "estimation"
   },
+  "candidats": [
+   {
+    "id": "aventure-32",
+    "profil": "aventure",
+    "jours": 32,
+    "couverture": 100,
+    "A": 24,
+    "B": 74,
+    "usd": 413,
+    "km": 5551,
+    "temps_h": 282,
+    "manquants": 0,
+    "complet": true
+   },
+   {
+    "id": "economique-21",
+    "profil": "economique",
+    "jours": 21,
+    "couverture": 100,
+    "A": 24,
+    "B": 74,
+    "usd": 633,
+    "km": 3653,
+    "temps_h": 188.3,
+    "manquants": 0,
+    "complet": true
+   },
+   {
+    "id": "aventure-29",
+    "profil": "aventure",
+    "jours": 29,
+    "couverture": 99.3,
+    "A": 24,
+    "B": 73,
+    "usd": 396,
+    "km": 5211,
+    "temps_h": 260.3,
+    "manquants": 1,
+    "complet": false
+   },
+   {
+    "id": "aventure-26",
+    "profil": "aventure",
+    "jours": 26,
+    "couverture": 98.5,
+    "A": 24,
+    "B": 72,
+    "usd": 382,
+    "km": 4939,
+    "temps_h": 225.5,
+    "manquants": 2,
+    "complet": false
+   },
+   {
+    "id": "economique-20",
+    "profil": "economique",
+    "jours": 20,
+    "couverture": 98.5,
+    "A": 24,
+    "B": 72,
+    "usd": 610,
+    "km": 3203,
+    "temps_h": 173.6,
+    "manquants": 2,
+    "complet": false
+   },
+   {
+    "id": "aventure-24",
+    "profil": "aventure",
+    "jours": 24,
+    "couverture": 97.8,
+    "A": 24,
+    "B": 71,
+    "usd": 374,
+    "km": 4765,
+    "temps_h": 213.7,
+    "manquants": 3,
+    "complet": false
+   },
+   {
+    "id": "economique-19",
+    "profil": "economique",
+    "jours": 19,
+    "couverture": 97,
+    "A": 24,
+    "B": 70,
+    "usd": 609,
+    "km": 3172,
+    "temps_h": 170.1,
+    "manquants": 4,
+    "complet": false
+   },
+   {
+    "id": "aventure-23",
+    "profil": "aventure",
+    "jours": 23,
+    "couverture": 96.3,
+    "A": 24,
+    "B": 69,
+    "usd": 371,
+    "km": 4707,
+    "temps_h": 205.7,
+    "manquants": 5,
+    "complet": false
+   }
+  ],
+  "candidat_retenu": "aventure-32",
   "jours_retenus": 18,
   "jours_du_benchmark": 14,
   "borne_valeur": 480,
-  "valeur_totale": 556,
+  "valeur_totale": 536,
   "corridors": true,
   "aeroports": [
    {

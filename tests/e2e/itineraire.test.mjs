@@ -102,3 +102,31 @@ test('la page ne presente aucune violation serieuse', async () => {
   const violations = await auditA11y(page);
   assert.deepEqual(violations, [], JSON.stringify(violations, null, 2));
 });
+
+test('la frontiere de Pareto est dessinee et cliquable', async () => {
+  await page.waitForSelector('#graphe-pareto circle');
+  const points = await page.locator('#graphe-pareto circle').count();
+  assert.ok(points >= 2, `${points} point(s)`);
+  const note = await page.textContent('#note-pareto');
+  assert.match(note, /plans non dominés/);
+
+  // le meilleur plan est décrit d'emblée : un écran muet oblige à cliquer pour comprendre
+  const avant = await page.textContent('#detail-plan');
+  assert.match(avant, /jours/);
+
+  await page.locator('#graphe-pareto circle').last().click();
+  const apres = await page.textContent('#detail-plan');
+  assert.notEqual(apres, avant);
+  assert.match(apres, /%/);
+});
+
+test('chaque plan annonce ce qu il couvre, et jamais un faux complet', async () => {
+  const libelles = await page
+    .locator('#graphe-pareto circle')
+    .evaluateAll((els) => els.map((e) => e.getAttribute('aria-label')));
+  assert.ok(libelles.length > 0);
+  for (const l of libelles) {
+    assert.match(l, /\d+ jours, \d+ dollars, [\d.]+ % couverts/);
+    if (/manquants/.test(l)) assert.ok(!/, complet/.test(l), l);
+  }
+});

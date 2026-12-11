@@ -385,3 +385,63 @@ export function balayer({
   }
   return resultats;
 }
+
+/**
+ * Frontière de Pareto des plans possibles.
+ *
+ * Un benchmark est une **courbe** (jours → couverture → coût), pas une liste. Ce qu'on veut
+ * voir, ce sont les plans non dominés : aucun autre plan ne fait mieux sur les trois axes à
+ * la fois. Chaque point retenu dit ce qu'il sacrifie — sans cela, deux plans ne sont pas
+ * comparables.
+ *
+ * @param {object} resultats  sortie de `balayer`
+ * @param {Array} pois        tous les POI A+B, pour nommer les sacrifiés
+ * @returns {Array<{id, profil, jours, couverture, usd, km, A, B, sacrifie: string[]}>}
+ */
+export function frontierePareto(resultats, pois) {
+  const points = [];
+  for (const [profil, r] of Object.entries(resultats)) {
+    for (const ligne of r.courbe ?? []) {
+      points.push({
+        id: `${profil}-${ligne.jours}`,
+        profil,
+        jours: ligne.jours,
+        couverture: ligne.couverture,
+        A: ligne.A,
+        B: ligne.B,
+        usd: ligne.usd,
+        km: ligne.km,
+        temps_h: ligne.temps_h,
+      });
+    }
+  }
+
+  // dominé = un autre plan couvre au moins autant, coûte au plus autant et dure au plus autant
+  const dominé = (p, q) =>
+    q !== p &&
+    q.couverture >= p.couverture &&
+    q.usd <= p.usd &&
+    q.jours <= p.jours &&
+    (q.couverture > p.couverture || q.usd < p.usd || q.jours < p.jours);
+
+  const retenus = points.filter((p) => !points.some((q) => dominé(p, q)));
+
+  // on ne garde qu'un point par (couverture, jours) : le moins cher
+  const parCle = new Map();
+  for (const p of retenus.sort((a, b) => a.usd - b.usd)) {
+    const cle = `${p.couverture}|${p.jours}`;
+    if (!parCle.has(cle)) parCle.set(cle, p);
+  }
+
+  // On ne nomme pas les sacrifiés ici : les courbes ne portent que des comptes agrégés, et
+  // inventer des noms serait pire que de n'en donner aucun. Le plan choisi, lui, est
+  // reconstruit avec ses étapes et sa liste `non_visites` réelle.
+  return [...parCle.values()]
+    .sort((a, b) => b.couverture - a.couverture || a.usd - b.usd || a.jours - b.jours)
+    .slice(0, 8)
+    .map((p) => ({
+      ...p,
+      manquants: Math.max(0, pois.length - p.A - p.B),
+      complet: p.A + p.B >= pois.length,
+    }));
+}

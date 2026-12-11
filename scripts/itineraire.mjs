@@ -14,7 +14,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { matrice, disponible, trace } from '../tools/routage.mjs';
 import { AEROPORTS, HUBS, hubLePlusProche, corridor } from '../tools/transport.mjs';
-import { balayer, construireItineraire, borneSuperieure, valeurTotale, PROFILS } from '../tools/itineraire.mjs';
+import { balayer, construireItineraire, borneSuperieure, valeurTotale, frontierePareto, PROFILS } from '../tools/itineraire.mjs';
 import { repartirEnJours } from '../build/jours.mjs';
 import { entreesKmzItineraire } from '../build/kmz-itineraire.mjs';
 import { zip } from '../build/zip.mjs';
@@ -118,6 +118,18 @@ const calendrier = repartirEnJours(itineraire.etapes, {
 });
 itineraire.etapes = calendrier.etapes;
 itineraire.jours = calendrier.jours;
+// la frontière de Pareto : les plans non dominés, triés par couverture puis coût
+const candidats = frontierePareto(resultats, pois);
+itineraire.candidats = candidats;
+if (candidats.length) {
+  const meilleur = candidats[0];
+  itineraire.candidat_retenu = meilleur.id;
+  console.log(
+    `frontière : ${candidats.length} plans non dominés · meilleur ${meilleur.couverture} % en ` +
+      `${meilleur.jours} j pour ${meilleur.usd} $`,
+  );
+}
+
 itineraire.jours_retenus = calendrier.jours.length;
 itineraire.jours_du_benchmark = joursRetenus;
 itineraire.borne_valeur = borneSuperieure({ pois, jours: joursRetenus, heuresJour });

@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29, P30]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29, P30, P31]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -940,6 +940,38 @@ features:
       - tests/e2e/itineraire.test.mjs::le kmz de l itineraire est telechargeable depuis la page
     preuve: docs/evidence/P23-itineraire.md
     garde: "Un itineraire sans borne affichee est une affirmation"
+
+  # ---- P31 · frontiere de Pareto et relance ----------------------------------
+  - id: FEAT-330
+    phase: P31
+    titre: "La frontiere de Pareto ne garde que les plans non domines"
+    statut: done
+    tests:
+      - tests/unit/itineraire.test.mjs::la frontiere de Pareto ne garde que les plans non domines
+      - tests/unit/itineraire.test.mjs::un plan complet est marque complet, un plan partiel annonce ses manquants
+    preuve: docs/evidence/P31-pareto.md
+    garde: "Une liste de plans sans dominance mutuelle n est qu une liste de courses"
+
+  - id: FEAT-331
+    phase: P31
+    titre: "Les plans sont cliquables et annoncent ce qu ils ne couvrent pas"
+    statut: done
+    tests:
+      - tests/e2e/itineraire.test.mjs::la frontiere de Pareto est dessinee et cliquable
+      - tests/e2e/itineraire.test.mjs::chaque plan annonce ce qu il couvre, et jamais un faux complet
+    preuve: docs/evidence/P31-pareto.md
+    garde: "Un plan presente comme complet alors qu il manque un lieu est un mensonge"
+
+  - id: FEAT-332
+    phase: P31
+    titre: "Une campagne relancee depuis la carte, avec d autres presets"
+    statut: done
+    tests:
+      - tests/e2e/relance.test.mjs::le bouton de relance n apparait qu en mode local
+      - tests/e2e/relance.test.mjs::la relance refuse une seconde campagne en cours
+      - tests/e2e/relance.test.mjs::le dialogue de relance est un vrai dialogue modal accessible
+    preuve: docs/evidence/P31-pareto.md
+    garde: "Relancer depuis la carte evite de repasser par un formulaire complet"
 
   # ---- P30 · filtre frontieres -----------------------------------------------
   - id: FEAT-320

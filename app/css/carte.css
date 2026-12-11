@@ -648,3 +648,67 @@ body.avec-nav-flottante .filtres {
      dépassait sous les pastilles A/B/C (mesuré : bas du sous-titre 148 px, filtres 142 px) */
   top: calc(env(safe-area-inset-top, 0px) + var(--nav-hauteur) + 106px);
 }
+
+/* --- relance d'une campagne, depuis la carte */
+
+.relance {
+  padding: var(--e3) var(--e4) var(--e4);
+  border-top: 1px solid var(--bord);
+}
+
+.relance-bouton {
+  width: 100%;
+  min-height: var(--tap-min);
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--encre);
+  font: 600 0.86rem var(--f-texte);
+  cursor: pointer;
+}
+
+.relance-bouton:hover {
+  border-color: var(--encre);
+}
+
+#dialogue-relance {
+  max-width: 420px;
+  width: calc(100vw - 32px);
+  padding: var(--e5);
+  border: 1px solid var(--bord);
+  border-radius: var(--r2);
+  background: var(--surface);
+  color: var(--encre);
+}
+
+#dialogue-relance::backdrop {
+  background: var(--voile-forte);
+}
+
+#dialogue-relance h2 {
+  margin: 0 0 var(--e2);
+  font-family: var(--f-titre);
+  font-size: 1.2rem;
+}
+
+#dialogue-relance form {
+  display: grid;
+  gap: var(--e3);
+  margin-top: var(--e3);
+}
+
+#dialogue-relance label {
+  display: grid;
+  gap: var(--e1);
+  font-size: 0.86rem;
+}
+
+#dialogue-relance input[type='number'] {
+  min-height: var(--tap-min);
+  padding: 0 var(--e3);
+  border: 1px solid var(--bord);
+  border-radius: var(--r1);
+  background: var(--fond);
+  color: var(--encre);
+  font: inherit;
+}

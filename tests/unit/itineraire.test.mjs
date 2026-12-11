@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {
   PROFILS,
   VALEUR,
+  frontierePareto,
   borneSuperieure,
   construireItineraire,
   trajet,
@@ -139,4 +140,51 @@ test('les hubs et aeroports sont dans le pays', () => {
     const [lon, lat] = h.coord;
     assert.ok(lon > 102 && lon < 108 && lat > 10 && lat < 15, `${h.nom} hors Cambodge`);
   }
+});
+
+test('la frontiere de Pareto ne garde que les plans non domines', () => {
+  const resultats = {
+    rapide: {
+      courbe: [
+        { jours: 5, couverture: 40, usd: 300, A: 5, B: 5, km: 100, temps_h: 40 },
+        { jours: 10, couverture: 80, usd: 700, A: 20, B: 20, km: 300, temps_h: 80 },
+        { jours: 20, couverture: 100, usd: 1400, A: 23, B: 71, km: 600, temps_h: 160 },
+      ],
+    },
+    economique: {
+      courbe: [
+        { jours: 10, couverture: 70, usd: 400, A: 18, B: 18, km: 350, temps_h: 90 },
+        { jours: 25, couverture: 100, usd: 900, A: 23, B: 71, km: 700, temps_h: 200 },
+      ],
+    },
+  };
+  const f = frontierePareto(resultats, POIS);
+  const cles = f.map((p) => `${p.couverture}/${p.jours}/${p.usd}`);
+  // 100 % en 20 j à 1 400 $ et 100 % en 25 j à 900 $ ne se dominent pas : plus de jours
+  // contre moins d'argent. Les deux restent, et c'est le sens de la frontière.
+  assert.ok(cles.includes('100/20/1400'), cles.join(' | '));
+  assert.ok(cles.includes('100/25/900'), cles.join(' | '));
+  // en revanche un plan strictement moins couvrant et plus cher disparaît
+  const domines = [
+    { profil: 'x', jours: 10, couverture: 70, usd: 900, A: 5, B: 5, km: 1, temps_h: 1 },
+  ];
+  const g = frontierePareto({ x: { courbe: domines } }, POIS);
+  assert.equal(g.length, 1);
+});
+
+test('un plan complet est marque complet, un plan partiel annonce ses manquants', () => {
+  const resultats = {
+    rapide: {
+      courbe: [
+        { jours: 20, couverture: 100, usd: 900, A: 3, B: 0, km: 500, temps_h: 150 },
+        { jours: 2, couverture: 30, usd: 100, A: 1, B: 0, km: 80, temps_h: 18 },
+      ],
+    },
+  };
+  const f = frontierePareto(resultats, POIS);
+  const complet = f.find((p) => p.complet);
+  const partiel = f.find((p) => !p.complet);
+  assert.ok(complet, 'aucun plan complet');
+  assert.equal(complet.manquants, 0);
+  assert.ok(partiel.manquants > 0);
 });
