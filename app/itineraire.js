@@ -164,6 +164,8 @@ const nomsProfil = (c) => ({ economique: 'Économique', rapide: 'Rapide', confor
 function resumeEtape(e) {
   const km = e.trajet_km ?? 0;
   const h = e.trajet_h ?? 0;
+  // deux lieux au même endroit (un détail dans un ensemble) : « 0 m · 1 min » n'informe pas
+  if (km < 0.05) return `${e.mode} · sur place`;
   const distance = km < 1 ? `${Math.round(km * 1000)} m` : `${Math.round(km)} km`;
   const duree = h < 1 ? `${Math.max(1, Math.round(h * 60))} min` : `${h.toFixed(1)} h`;
   const cout = Math.round(e.usd ?? 0);
