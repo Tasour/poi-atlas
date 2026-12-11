@@ -120,6 +120,8 @@ export async function lancerCampagne({
       pays_qid: pays.pays_qid,
       langues: (pays.langues ?? ['fr', 'en']).join(','),
       sources: sources.filter((s) => s !== 'serp'),
+      // la fiche porte la liste UNESCO du pays : elle est injectée d'autorité dans le vivier
+      fiche: pays,
     });
     ecrirePool(dossier, pool);
 

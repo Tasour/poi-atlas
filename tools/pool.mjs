@@ -637,6 +637,7 @@ export async function construirePool({
   pays_qid = 'Q424',
   langues = 'fr,en',
   sources = ['wikidata', 'overpass'],
+  fiche = null,
 } = {}) {
   process.env.POI_ATLAS_LANGUES = langues;
 
@@ -666,8 +667,18 @@ export async function construirePool({
     }
   }
 
-  for (const u of UNESCO) {
-    bruts.push({ id: u.id, nom: u.nom, source: 'unesco', coord: u.coord, qid: u.id });
+  // Les sites UNESCO du pays sont injectés d'autorité : ce sont les seuls lieux dont
+  // l'absence est un échec mesurable. Mesuré : les six sites thaïlandais étaient absents
+  // du vivier (classes P31 non couvertes), donc le certificat affichait « 0/6 ».
+  const unescoPays = (fiche?.unesco?.length ? fiche.unesco : UNESCO).map((u) => ({
+    id: u.id ?? u.qid,
+    nom: u.nom,
+    source: 'unesco',
+    coord: u.coord ?? null,
+    qid: u.id ?? u.qid,
+  }));
+  for (const u of unescoPays) {
+    if (!bruts.some((b) => b.id === u.id)) bruts.push(u);
   }
 
   const premiere = fusionner(bruts);

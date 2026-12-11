@@ -1,13 +1,13 @@
 {
  "genere_le": "2026-12-11",
- "slug": "cambodge",
+ "slug": "vietnam",
  "complet": false,
  "lignes": [
   {
    "id": "unesco",
    "bloquant": true,
    "libelle": "Sites UNESCO sur la carte",
-   "valeur": "3/3",
+   "valeur": "0/0",
    "ok": true,
    "detail": []
   },
@@ -15,19 +15,14 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "3/149",
+   "valeur": "144/149",
    "ok": false,
    "detail": [
-    "absente : cathédrale Notre-Dame de Saïgon",
-    "absente : pont Japonais",
-    "absente : cathédrale Saint-Joseph de Hanoï",
-    "absente : cathédrale du Christ-Roi de Nha Trang",
-    "absente : temple Hoi Khanh",
-    "absente : pagode de l'Empereur de Jade",
-    "absente : Pagode des Parfums",
-    "absente : Pagode des Ambassadeurs",
-    "absente : Tam Toa Church",
-    "absente : Pagode Thiên Phúc"
+    "absente : chutes de Ban Gioc",
+    "absente : parc national de Mũi Cà Mau",
+    "absente : parc national de Xuân Thủy",
+    "absente : Angkor",
+    "absente : Temple de Preah Vihear"
    ]
   },
   {
@@ -44,7 +39,7 @@
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "98/98 (100 %)",
+   "valeur": "39/39 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -52,28 +47,37 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "66/98 (67 %)",
+   "valeur": "2/39 (5 %)",
    "ok": false,
    "detail": [
-    "sans image sur Commons : Angkor Wat",
-    "sans image sur Commons : Palais Royal",
-    "sans image sur Commons : killing fields",
-    "sans image sur Commons : Pub Street",
-    "sans image sur Commons : Musée National",
-    "sans image sur Commons : Bamboo Train",
-    "sans image sur Commons : Wat Phnom",
-    "sans image sur Commons : Fish",
-    "sans image sur Commons : Statues",
-    "sans image sur Commons : Pagoda"
+    "sans image sur Commons : parc national de Phong Nha-Kẻ Bàng",
+    "sans image sur Commons : sanctuaire de Mỹ Sơn",
+    "sans image sur Commons : mausolée de Hô Chi Minh",
+    "sans image sur Commons : pont Japonais",
+    "sans image sur Commons : Pagode au pilier unique",
+    "sans image sur Commons : prison de Hỏa Lò",
+    "sans image sur Commons : pagode de la Dame céleste",
+    "sans image sur Commons : parc national de Ba Bể",
+    "sans image sur Commons : Pagode des Parfums",
+    "sans image sur Commons : parc national de Cuc Phuong"
    ]
   },
   {
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "9/9 (100 %)",
-   "ok": true,
-   "detail": []
+   "valeur": "1/9 (11 %)",
+   "ok": false,
+   "detail": [
+    "manquant : Angkor",
+    "manquant : Angkor Wat",
+    "manquant : Angkor Wat au lever du soleil.",
+    "manquant : Angkor National Museum",
+    "manquant : Angkor Botanical Garden",
+    "manquant : Angkor Eye",
+    "manquant : Angkor Pottery Center",
+    "manquant : Angkor Photography Festival: Photography for Change"
+   ]
   }
  ],
  "angles_morts": [
@@ -96,13 +100,13 @@
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 417,
+   "valeur": 97,
    "exemple": [
-    "cathédrale Notre-Dame de Saïgon",
-    "pont Japonais",
-    "cathédrale Saint-Joseph de Hanoï",
-    "cathédrale du Christ-Roi de Nha Trang",
-    "Hoằng Pháp Temple"
+    "Hang Pagoda",
+    "Cua Ong Temple",
+    "Thánh Duyên Pagoda",
+    "Hội An wreck",
+    "chutes de Ban Gioc"
    ]
   },
   {

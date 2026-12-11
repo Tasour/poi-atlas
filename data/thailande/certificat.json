@@ -1,13 +1,13 @@
 {
  "genere_le": "2026-12-11",
- "slug": "cambodge",
+ "slug": "thailande",
  "complet": false,
  "lignes": [
   {
    "id": "unesco",
    "bloquant": true,
    "libelle": "Sites UNESCO sur la carte",
-   "valeur": "3/3",
+   "valeur": "12/12",
    "ok": true,
    "detail": []
   },
@@ -15,19 +15,19 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "12/269",
+   "valeur": "252/269",
    "ok": false,
    "detail": [
-    "absente : Wat San Chao Chet",
-    "absente : Prasat Hin Phanom Wan",
-    "absente : Assumption Cathedral",
-    "absente : Prasat Ban Prasat",
-    "absente : Prasat Khao Noi",
-    "absente : Prasat Kamphaeng Yai",
-    "absente : Nativity of Our Lady Cathedral",
-    "absente : Cathedral of Our Lady of Lourdes",
-    "absente : Sacred Heart Cathedral",
-    "absente : Cathedral of the Immaculate Conception"
+    "absente : Bank of Thailand Museum",
+    "absente : Chulalongkorn University Museum of Natural History",
+    "absente : Siriraj Medical Museum",
+    "absente : parc national de Mu Ko Ang Thong",
+    "absente : parc national de Mu Ko Phetra",
+    "absente : parc national de Hat Nopparatthara-Mu Ko Phi Phi",
+    "absente : Mu Ko Surin National Park",
+    "absente : Pak Ou Caves",
+    "absente : Kuang Si",
+    "absente : Wat Banan"
    ]
   },
   {
@@ -44,7 +44,7 @@
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "98/98 (100 %)",
+   "valeur": "388/388 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -52,28 +52,38 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "66/98 (67 %)",
-   "ok": false,
+   "valeur": "297/388 (77 %)",
+   "ok": true,
    "detail": [
-    "sans image sur Commons : Angkor Wat",
-    "sans image sur Commons : Palais Royal",
-    "sans image sur Commons : killing fields",
-    "sans image sur Commons : Pub Street",
-    "sans image sur Commons : Musée National",
-    "sans image sur Commons : Bamboo Train",
-    "sans image sur Commons : Wat Phnom",
-    "sans image sur Commons : Fish",
-    "sans image sur Commons : Statues",
-    "sans image sur Commons : Pagoda"
+    "sans image sur Commons : Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat",
+    "sans image sur Commons : Historic Town of Sukhothai and Associated Historic Towns",
+    "sans image sur Commons : complexe forestier de Dong Phayayen-Khao Yai",
+    "sans image sur Commons : complexe des forêts de Kaeng Krachan",
+    "sans image sur Commons : sanctuaires de faune de Thung Yai-Huai Kha Khaeng",
+    "sans image sur Commons : Happyland",
+    "sans image sur Commons : Spirit Cave, Thailand",
+    "sans image sur Commons : Prasat Ta krabey",
+    "sans image sur Commons : parc national de Doi Luang",
+    "sans image sur Commons : Khao Kho National Park"
    ]
   },
   {
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "12/12 (100 %)",
-   "ok": true,
-   "detail": []
+   "valeur": "3/12 (25 %)",
+   "ok": false,
+   "detail": [
+    "manquant : Angkor",
+    "manquant : Angkor Wat",
+    "manquant : Angkor Wat au lever du soleil.",
+    "manquant : Wat Phnom",
+    "manquant : Angkor National Museum",
+    "manquant : Angkor Botanical Garden",
+    "manquant : Angkor Eye",
+    "manquant : Angkor Pottery Center",
+    "manquant : Angkor Photography Festival: Photography for Change"
+   ]
   }
  ],
  "angles_morts": [
@@ -96,13 +106,13 @@
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 2178,
+   "valeur": 786,
    "exemple": [
-    "Wat San Chao Chet",
-    "Prasat Hin Phanom Wan",
-    "Assumption Cathedral",
-    "Prasat Mueang Chan",
-    "Prasat Ban Prasat"
+    "Sala Dan Bureau of Monks",
+    "USS LSM-333",
+    "Chao Pho Khao Yai Shrine, Sichang",
+    "Bank of Thailand Museum",
+    "Thai Bank Museum"
    ]
   },
   {

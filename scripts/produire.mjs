@@ -95,7 +95,67 @@ const preliminaire = admis
 
 // Les vues coûtent une requête par entité et par projet : on ne les demande que pour les
 // entités réellement citées. Au-delà, le score reste porté par les sitelinks.
-const candidats = preliminaire.slice(0, Math.max(Number.isFinite(top) ? top : 2000, 60));
+// la fiche du projet porte sa liste UNESCO ; elle est lue ici pour la garder dans le vivier
+const slugFiche = String(run).replace(/^[0-9]{8}T[0-9]{6}-/, '');
+const fiche = existsSync(join(RACINE, 'projets', slugFiche, 'projet.json'))
+  ? JSON.parse(readFileSync(join(RACINE, 'projets', slugFiche, 'projet.json'), 'utf8'))
+  : null;
+
+/**
+ * Coordonnée d'une entité Wikidata (P625). Sert aux sites UNESCO de la fiche projet :
+ * ils sont la seule catégorie dont l'absence est un échec mesuré, et le vivier ne les
+ * contient pas toujours (classes P31 non couvertes — mesuré : 0/6 en Thaïlande).
+ */
+async function coordonneeWikidata(qid) {
+  const url =
+    'https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels' +
+    `&languages=fr|en&ids=${encodeURIComponent(qid)}`;
+  try {
+    const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(15000) });
+    const d = await r.json();
+    const ent = d.entities?.[qid];
+    const valeur = ent?.claims?.P625?.[0]?.mainsnak?.datavalue?.value;
+    if (!valeur) return null;
+    return { coord: [valeur.longitude, valeur.latitude], nom: ent?.labels?.fr?.value ?? null };
+  } catch {
+    return null;
+  }
+}
+
+// Les sites UNESCO du pays restent candidats même hors du top : leur absence est un échec
+// mesuré au certificat, pas un choix de classement.
+const unescoPays = (fiche?.unesco ?? []).map((u) => u.id ?? u.qid).filter(Boolean);
+const horsTop = preliminaire.filter((e) => unescoPays.includes(e.id) && !preliminaire.slice(0, Math.max(Number.isFinite(top) ? top : 2000, 60)).some((x) => x.id === e.id));
+const dansVivier = new Set(preliminaire.map((e) => e.id));
+const manquants = unescoPays.filter((q) => !dansVivier.has(q));
+
+const candidats = [
+  ...preliminaire.slice(0, Math.max(Number.isFinite(top) ? top : 2000, 60)),
+  ...horsTop,
+];
+
+// un site UNESCO absent du vivier n'est pas oublié : on résout sa coordonnée et on l'ajoute
+if (process.env.POI_ATLAS_DEBUG) console.log('UNESCO manquants:', manquants.length, manquants.join(','));
+for (const qid of manquants) {
+  const ficheUnesco = (fiche?.unesco ?? []).find((u) => (u.id ?? u.qid) === qid);
+  const info = ficheUnesco?.coord ? { coord: ficheUnesco.coord } : await coordonneeWikidata(qid);
+  if (!info?.coord) {
+    if (process.env.POI_ATLAS_DEBUG) console.log('  coordonnée introuvable:', qid);
+    continue;
+  }
+  if (process.env.POI_ATLAS_DEBUG) console.log('  + UNESCO ajouté:', qid, info.coord);
+  candidats.push({
+    id: qid,
+    nom: ficheUnesco?.nom ?? info.nom ?? qid,
+    coord: info.coord,
+    sources: ['unesco'],
+    alias: [],
+    sitelinks: 40,
+    mentions: 0,
+    domaines: 0,
+    score: scorePopularite({ mentions: 0, domaines: 0, sitelinks: 40 }),
+  });
+}
 
 // ---------------------------------------------------------------- API Wikimedia
 
@@ -416,6 +476,54 @@ for (const e of RETENUS) {
     },
     verifie: new Date().toISOString().slice(0, 10),
   });
+}
+
+// ---------------------------------------------------------------- UNESCO garanti
+// Mesuré : sur douze sites thaïlandais, deux seulement étaient publiés — les entités
+// « parc historique » n'existent pas dans le vivier, et celles qu'on ajoutait étaient
+// écartées par le filtre frontières. Un site du patrimoine mondial est pourtant, par
+// définition, dans le pays : on l'ajoute après le filtre, sans dépendre du vivier.
+{
+  const distance = (a, b) => {
+    const [lon1, lat1] = a;
+    const [lon2, lat2] = b;
+    const dLat = ((lat2 - lat1) * Math.PI) / 180;
+    const dLon = ((lon2 - lon1) * Math.PI) / 180;
+    const h =
+      Math.sin(dLat / 2) ** 2 +
+      Math.cos((lat1 * Math.PI) / 180) * Math.cos((lat2 * Math.PI) / 180) * Math.sin(dLon / 2) ** 2;
+    return 2 * 6371 * Math.asin(Math.min(1, Math.sqrt(h)));
+  };
+  const couvert = (u) =>
+    pois.some(
+      (p) =>
+        p.id === (u.qid ?? u.id) ||
+        (Array.isArray(p.coord) && Array.isArray(u.coord) && distance(p.coord, u.coord) <= 2),
+    );
+  let ajoutes = 0;
+  for (const u of fiche?.unesco ?? []) {
+    if (!Array.isArray(u.coord) || couvert(u)) continue;
+    const nom = u.nom.length > 80 ? `${u.nom.slice(0, 77).trimEnd()}…` : u.nom;
+    const enrichi = enrichissements.get(u.qid ?? u.id) ?? {};
+    pois.push({
+      id: u.qid ?? u.id,
+      nom,
+      cat: categorie(u.nom),
+      tier: 'A',
+      score: seuils.A,
+      coord: [Number(u.coord[0].toFixed(4)), Number(u.coord[1].toFixed(4))],
+      ...(enrichi.media ? { media_src: enrichi.media } : {}),
+      ...(enrichi.resume
+        ? { resume: enrichi.resume.resume, resume_src: { lang: 'fr', url: enrichi.resume.url, licence: 'CC BY-SA 4.0' } }
+        : {}),
+      foule: foule(seuils.A, 0),
+      unesco: true,
+      trace: { mentions: 0, domaines: 0, forums: 0, langues: 1, sitelinks: 0 },
+      verifie: new Date().toISOString().slice(0, 10),
+    });
+    ajoutes++;
+  }
+  if (ajoutes) console.log(`UNESCO ajoutés après filtre : ${ajoutes}`);
 }
 
 // La destination vient de la fiche projet, jamais d'une constante : produire la Thaïlande

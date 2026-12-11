@@ -203,6 +203,40 @@
    "verifie": "2026-12-11"
   },
   {
+   "id": "Q1025100",
+   "nom": "Parc historique d'Ayutthaya",
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 4.28,
+   "coord": [
+    100.5575,
+    14.3516
+   ],
+   "media_src": {
+    "commons_fichier": "Historic_City_of_Ayutthaya-111219.jpg",
+    "auteur": "Francesco Bandarin",
+    "licence": "CC BY-SA 3.0 igo",
+    "source": "https://commons.wikimedia.org/wiki/File:Historic_City_of_Ayutthaya-111219.jpg"
+   },
+   "resume": "Le parc historique d'Ayutthaya est un site du patrimoine mondial (Unesco) depuis 1991, situé en Thaïlande.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Parc_historique_d'Ayutthaya",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "unesco": true,
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 40,
+    "pageviews_30j": 5387
+   },
+   "verifie": "2026-12-11"
+  },
+  {
    "id": "Q1140075",
    "nom": "ดอยอินทนนท์, Doi Inthanon",
    "cat": "patrimoine",
@@ -342,6 +376,40 @@
    "verifie": "2026-12-11"
   },
   {
+   "id": "Q1517758",
+   "nom": "parc historique de Sri Thep",
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 4.05,
+   "coord": [
+    101.1501,
+    15.4666
+   ],
+   "media_src": {
+    "commons_fichier": "Dpp-IMG_7707_(53273967459).jpg",
+    "auteur": "Wutthichai Charoenburi from Bangkok",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dpp-IMG_7707_(53273967459).jpg"
+   },
+   "resume": "Le Parc historique de Sri Thep est un parc et site touristique qui inclut la ville historique de Sri Thep située dans la province de Phetchabun, dans le bassin de la Pa Sak, à 240 kilomètres au nord de Bangkok en Thaïlande.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Parc_historique_de_Sri_Thep",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "unesco": true,
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 40,
+    "pageviews_30j": 1862
+   },
+   "verifie": "2026-12-11"
+  },
+  {
    "id": "Q2083114",
    "nom": "Great Buddha of Thailand",
    "alias": [
@@ -443,6 +511,28 @@
     "langues": 1,
     "sitelinks": 27,
     "pageviews_30j": 4009
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2552354",
+   "nom": "Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat",
+   "cat": "temple",
+   "tier": "A",
+   "score": 3.97,
+   "coord": [
+    99.9667,
+    8.4114
+   ],
+   "foule": "modéré",
+   "unesco": true,
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 40,
+    "pageviews_30j": 1267
    },
    "verifie": "2026-12-11"
   },
@@ -620,6 +710,28 @@
    "verifie": "2026-12-11"
   },
   {
+   "id": "Q865097",
+   "nom": "Historic Town of Sukhothai and Associated Historic Towns",
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 3.73,
+   "coord": [
+    99.7036,
+    17.0211
+   ],
+   "foule": "modéré",
+   "unesco": true,
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 40,
+    "pageviews_30j": 409
+   },
+   "verifie": "2026-12-11"
+  },
+  {
    "id": "Q1548655",
    "nom": "Phuket Giant Buddha",
    "alias": [
@@ -686,6 +798,62 @@
     "langues": 1,
     "sitelinks": 21,
     "pageviews_30j": 2054
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16963852",
+   "nom": "complexe forestier de Dong Phayayen-Khao Yai",
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 3.65,
+   "coord": [
+    102.05,
+    14.33
+   ],
+   "foule": "modéré",
+   "unesco": true,
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 40,
+    "pageviews_30j": 289
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q422995",
+   "nom": "Thung Yai",
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 3.65,
+   "coord": [
+    98.9167,
+    15.3333
+   ],
+   "media_src": {
+    "commons_fichier": "Thung_Yai_Ramit-River.JPG",
+    "auteur": "Altaileopard",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thung_Yai_Ramit-River.JPG"
+   },
+   "resume": "Le sanctuaire de faune de Thung Yai est une région protégée de la Thaïlande. Située au nord de la province de Kanchanaburi et au sud de la province de Tak.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Thung_Yai",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "unesco": true,
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 40,
+    "pageviews_30j": 293
    },
    "verifie": "2026-12-11"
   },
@@ -851,6 +1019,28 @@
    "verifie": "2026-12-11"
   },
   {
+   "id": "Q37636297",
+   "nom": "complexe des forêts de Kaeng Krachan",
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 3.57,
+   "coord": [
+    99.4002,
+    12.8657
+   ],
+   "foule": "modéré",
+   "unesco": true,
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 40,
+    "pageviews_30j": 199
+   },
+   "verifie": "2026-12-11"
+  },
+  {
    "id": "Q1760508",
    "nom": "parc national de Khao Sam Roi Yot",
    "cat": "nature",
@@ -959,6 +1149,28 @@
     "langues": 1,
     "sitelinks": 12,
     "pageviews_30j": 4837
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q15725130",
+   "nom": "sanctuaires de faune de Thung Yai-Huai Kha Khaeng",
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 3.51,
+   "coord": [
+    98.9167,
+    15.3333
+   ],
+   "foule": "modéré",
+   "unesco": true,
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 40,
+    "pageviews_30j": 150
    },
    "verifie": "2026-12-11"
   },
@@ -5277,6 +5489,48 @@
     "langues": 1,
     "sitelinks": 6,
     "pageviews_30j": 197
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q111905239",
+   "nom": "Historic City of Ayutthaya",
+   "cat": "ville",
+   "tier": "B",
+   "score": 2.42,
+   "coord": [
+    100.5606,
+    14.3478
+   ],
+   "foule": "confidentiel",
+   "unesco": true,
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 40
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q127935365",
+   "nom": "Phu Phrabat, un témoignage de la tradition des pierres Sema de la période de…",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 2.42,
+   "coord": [
+    102.3563,
+    17.7311
+   ],
+   "foule": "confidentiel",
+   "unesco": true,
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 40
    },
    "verifie": "2026-12-11"
   },

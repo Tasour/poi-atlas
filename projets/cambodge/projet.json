@@ -18,15 +18,43 @@
  "unesco": [
   {
    "nom": "Angkor",
-   "qid": "Q163607"
+   "qid": "Q2397751",
+   "coord": [
+    13.440881,
+    103.859081
+   ]
   },
   {
-   "nom": "Temple de Preah Vihear",
-   "qid": "Q45949"
+   "nom": "Cambodian Memorial Sites: From centres of repression to places of peace and reflection",
+   "qid": "Q134721311",
+   "coord": [
+    11.484388888,
+    104.901969444
+   ]
+  },
+  {
+   "nom": "Koh Ker",
+   "qid": "Q1778458",
+   "coord": [
+    13.74992,
+    104.54727
+   ]
+  },
+  {
+   "nom": "Preah Vihear",
+   "qid": "Q45949",
+   "coord": [
+    14.390555555,
+    104.680277777
+   ]
   },
   {
    "nom": "Sambor Prei Kuk",
-   "qid": "Q1924302"
+   "qid": "Q1818746",
+   "coord": [
+    12.867283,
+    105.040025
+   ]
   }
  ],
  "transport": {

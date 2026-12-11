@@ -4,33 +4,106 @@
   "title": "destinations.json — le manifeste du catalogue",
   "type": "object",
   "additionalProperties": false,
-  "required": ["version", "destinations"],
+  "required": [
+    "version",
+    "destinations"
+  ],
   "properties": {
-    "version": { "type": "string" },
+    "version": {
+      "type": "string"
+    },
     "destinations": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["slug", "nom", "bbox", "count", "tiers", "maj"],
+        "required": [
+          "slug",
+          "nom",
+          "bbox",
+          "count",
+          "tiers",
+          "maj"
+        ],
         "properties": {
-          "slug": { "type": "string", "pattern": "^[a-z][a-z0-9-]{1,39}$" },
-          "nom": { "type": "string" },
-          "bbox": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": "number" } },
-          "count": { "type": "integer", "minimum": 0 },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{1,39}$"
+          },
+          "nom": {
+            "type": "string"
+          },
+          "bbox": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": {
+              "type": "number"
+            }
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0
+          },
           "tiers": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["A", "B", "C"],
+            "required": [
+              "A",
+              "B",
+              "C"
+            ],
             "properties": {
-              "A": { "type": "integer", "minimum": 0 },
-              "B": { "type": "integer", "minimum": 0 },
-              "C": { "type": "integer", "minimum": 0 }
+              "A": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "B": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "C": {
+                "type": "integer",
+                "minimum": 0
+              }
             }
           },
-          "maj": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
-          "cover": { "type": "string", "pattern": "^img/" },
-          "hors_ligne": { "type": "boolean" }
+          "maj": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "cover": {
+            "type": "string",
+            "pattern": "^img/"
+          },
+          "hors_ligne": {
+            "type": "boolean"
+          },
+          "invalide": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "hors_pays",
+              "entites"
+            ],
+            "properties": {
+              "hors_pays": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "entites": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "exemples": {
+                "type": "array",
+                "maxItems": 5,
+                "items": {
+                  "type": "object"
+                }
+              }
+            }
+          }
         }
       }
     }

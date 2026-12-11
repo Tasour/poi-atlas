@@ -3,6 +3,28 @@
     {
       "cat": "patrimoine",
       "coord": [
+        98.2954,
+        7.8966
+      ],
+      "id": "Q630024",
+      "nom": "Patong",
+      "thumb": "img/q630024-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5417,
+        13.7311
+      ],
+      "id": "Q977437",
+      "nom": "parc Lumphini",
+      "thumb": "img/q977437-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         100.0813,
         20.3536
       ],
@@ -15,12 +37,331 @@
     {
       "cat": "patrimoine",
       "coord": [
-        98.2954,
-        7.8966
+        100.492,
+        13.7501
       ],
-      "id": "Q630024",
-      "nom": "Patong",
-      "thumb": "img/q630024-320.avif",
+      "id": "Q873769",
+      "nom": "palais royal",
+      "thumb": "img/q873769-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.6803,
+        14.3917
+      ],
+      "id": "Q45949",
+      "limite": 2,
+      "nom": "ប្រាសាទព្រះវិហារ",
+      "thumb": "img/q45949-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5575,
+        14.3516
+      ],
+      "id": "Q1025100",
+      "nom": "Parc historique d'Ayutthaya",
+      "thumb": "img/q1025100-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4875,
+        18.5885
+      ],
+      "id": "Q1140075",
+      "nom": "ดอยอินทนนท์, Doi Inthanon",
+      "thumb": "img/q1140075-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.44,
+        14.35
+      ],
+      "id": "Q386420",
+      "nom": "parc national de Khao Yai",
+      "thumb": "img/q386420-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9135,
+        12.6242
+      ],
+      "id": "Q774057",
+      "limite": 2,
+      "nom": "จักรีนฤเบศร",
+      "thumb": "img/q774057-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.3583,
+        17.5486
+      ],
+      "id": "Q584125",
+      "nom": "Ban Chiang",
+      "thumb": "img/q584125-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1501,
+        15.4666
+      ],
+      "id": "Q1517758",
+      "nom": "parc historique de Sri Thep",
+      "thumb": "img/q1517758-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.3778,
+        14.5932
+      ],
+      "id": "Q2083114",
+      "nom": "Great Buddha of Thailand",
+      "thumb": "img/q2083114-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.4533,
+        12.7989
+      ],
+      "id": "Q1819232",
+      "nom": "parc national de Kaeng Krachan",
+      "thumb": "img/q1819232-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.5303,
+        8.9367
+      ],
+      "id": "Q1760520",
+      "nom": "parc national de Khao Sok",
+      "thumb": "img/q1760520-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        99.9667,
+        8.4114
+      ],
+      "id": "Q2552354",
+      "nom": "Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.8889,
+        12.9728
+      ],
+      "id": "Q262459",
+      "limite": 1,
+      "nom": "Sanctuaire de la Vérité",
+      "thumb": "img/q262459-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5404,
+        13.7444
+      ],
+      "id": "Q1235886",
+      "nom": "Erawan Shrine",
+      "thumb": "img/q1235886-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4971,
+        13.7539
+      ],
+      "id": "Q6631976",
+      "nom": "San Chaopho Suea (Sao Chingcha)",
+      "thumb": "img/q6631976-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.4923,
+        13.7578
+      ],
+      "id": "Q1255815",
+      "nom": "Bangkok National Museum",
+      "thumb": "img/q1255815-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        100.5419,
+        14.3431
+      ],
+      "id": "Q2063779",
+      "nom": "Wat Chai Watthanaram",
+      "thumb": "img/q2063779-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7036,
+        17.0211
+      ],
+      "id": "Q865097",
+      "nom": "Historic Town of Sukhothai and Associated Historic Towns",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3129,
+        7.8277
+      ],
+      "id": "Q1548655",
+      "nom": "Phuket Giant Buddha",
+      "thumb": "img/q1548655-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        102.9403,
+        14.5319
+      ],
+      "id": "Q2084809",
+      "nom": "Prasat Phnom Rung",
+      "thumb": "img/q2084809-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.05,
+        14.33
+      ],
+      "id": "Q16963852",
+      "nom": "complexe forestier de Dong Phayayen-Khao Yai",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9167,
+        15.3333
+      ],
+      "id": "Q422995",
+      "nom": "Thung Yai",
+      "thumb": "img/q422995-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        98.9812,
+        18.7888
+      ],
+      "id": "Q1657130",
+      "nom": "Wat Phra Sing",
+      "thumb": "img/q1657130-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5017,
+        13.7567
+      ],
+      "id": "Q1186076",
+      "nom": "Democracy Monument",
+      "thumb": "img/q1186076-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.4985,
+        8.2619
+      ],
+      "id": "Q1817242",
+      "limite": 2,
+      "nom": "parc national d'Ao Phang Nga",
+      "thumb": "img/q1817242-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.1167,
+        14.3833
+      ],
+      "id": "Q990128",
+      "nom": "parc national d'Erawan",
+      "thumb": "img/q990128-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5383,
+        13.7649
+      ],
+      "id": "Q2063737",
+      "nom": "Victory Monument",
+      "thumb": "img/q2063737-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.4002,
+        12.8657
+      ],
+      "id": "Q37636297",
+      "nom": "complexe des forêts de Kaeng Krachan",
+      "tier": "A"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.9483,
+        12.1825
+      ],
+      "id": "Q1760508",
+      "nom": "parc national de Khao Sam Roi Yot",
+      "thumb": "img/q1760508-320.avif",
+      "tier": "A"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.548,
+        14.3386
+      ],
+      "id": "Q22101485",
+      "nom": "Saint Joseph Church",
+      "thumb": "img/q22101485-320.avif",
       "tier": "A"
     },
     {
@@ -38,67 +379,46 @@
     {
       "cat": "patrimoine",
       "coord": [
-        100.492,
-        13.7501
+        98.9167,
+        15.3333
       ],
-      "id": "Q873769",
-      "nom": "palais royal",
-      "thumb": "img/q873769-320.avif",
+      "id": "Q15725130",
+      "nom": "sanctuaires de faune de Thung Yai-Huai Kha Khaeng",
       "tier": "A"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        99.0007,
-        18.7867
+        98.3865,
+        15.3015
       ],
-      "id": "Q5095199",
-      "nom": "Night Bazaar",
-      "thumb": "img/q5095199-320.avif",
+      "id": "Q1256860",
+      "limite": 1,
+      "nom": "ด่านเจดีย์สามองค์",
+      "thumb": "img/q1256860-320.avif",
       "tier": "A"
     },
     {
-      "cat": "nature",
+      "cat": "temple",
       "coord": [
-        98.5303,
-        8.9367
+        102.4939,
+        15.2207
       ],
-      "id": "Q1760520",
-      "nom": "parc national de Khao Sok",
-      "thumb": "img/q1760520-320.avif",
-      "tier": "A"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.3778,
-        14.5932
-      ],
-      "id": "Q2083114",
-      "nom": "Great Buddha of Thailand",
-      "thumb": "img/q2083114-320.avif",
+      "id": "Q1413851",
+      "nom": "Prasat Hin Phimai",
+      "thumb": "img/q1413851-320.avif",
       "tier": "A"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        98.3129,
-        7.8277
+        100.8937,
+        12.8823
       ],
-      "id": "Q1548655",
-      "nom": "Phuket Giant Buddha",
-      "thumb": "img/q1548655-320.avif",
-      "tier": "A"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.8584,
-        19.2141
-      ],
-      "id": "Q5359345",
-      "nom": "Elephant Nature Park",
-      "thumb": "img/q5359345-320.avif",
+      "id": "Q2423544",
+      "limite": 1,
+      "nom": "Jomtien",
+      "thumb": "img/q2423544-320.avif",
       "tier": "A"
     },
     {
@@ -113,282 +433,37 @@
       "tier": "A"
     },
     {
-      "cat": "patrimoine",
+      "cat": "ville",
       "coord": [
-        103.3583,
-        17.5486
+        100.6972,
+        13.8052
       ],
-      "id": "Q584125",
-      "nom": "Ban Chiang",
-      "thumb": "img/q584125-320.avif",
+      "id": "Q1016030",
+      "nom": "Siam Park City",
+      "thumb": "img/q1016030-320.avif",
       "tier": "A"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
-        100.5419,
-        14.3431
+        100.6475,
+        14.0658
       ],
-      "id": "Q2063779",
-      "nom": "Wat Chai Watthanaram",
-      "thumb": "img/q2063779-320.avif",
-      "tier": "B"
+      "id": "Q6630373",
+      "nom": "มูลนิธิธรรมกาย",
+      "thumb": "img/q6630373-320.avif",
+      "tier": "A"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        100.0694,
-        6.5339
+        100.5013,
+        13.7518
       ],
-      "id": "osm:node/5301483421",
-      "nom": "Fish",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.9525,
-        14.3553
-      ],
-      "id": "Q4919774",
-      "nom": "Hellfire Pass",
-      "thumb": "img/q4919774-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        98.9812,
-        18.7888
-      ],
-      "id": "Q1657130",
-      "nom": "Wat Phra Sing",
-      "thumb": "img/q1657130-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        102.9823,
-        14.4962
-      ],
-      "id": "Q475392",
-      "nom": "Prasat Muang Tam",
-      "thumb": "img/q475392-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.1167,
-        14.3833
-      ],
-      "id": "Q990128",
-      "nom": "parc national d'Erawan",
-      "thumb": "img/q990128-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.9483,
-        12.1825
-      ],
-      "id": "Q1760508",
-      "nom": "parc national de Khao Sam Roi Yot",
-      "thumb": "img/q1760508-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        100.2948,
-        16.4123
-      ],
-      "id": "Q113638780",
-      "nom": "Wat Mahathat",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.0598,
-        9.5234
-      ],
-      "id": "Q2094487",
-      "limite": 1,
-      "nom": "Chaweng",
-      "thumb": "img/q2094487-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "plage",
-      "coord": [
-        98.2938,
-        7.8426
-      ],
-      "id": "Q13424404",
-      "limite": 1,
-      "nom": "Karon Beach",
-      "thumb": "img/q13424404-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.9651,
-        9.5817
-      ],
-      "id": "Q49322313",
-      "limite": 0,
-      "nom": "Ko Samui",
-      "tier": "B"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.4533,
-        12.7989
-      ],
-      "id": "Q1819232",
-      "nom": "parc national de Kaeng Krachan",
-      "thumb": "img/q1819232-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.1186,
-        12.6093
-      ],
-      "id": "Q19896648",
-      "nom": "Cathedral of the Immaculate Conception",
-      "thumb": "img/q19896648-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5417,
-        13.7311
-      ],
-      "id": "Q977437",
-      "nom": "parc Lumphini",
-      "thumb": "img/q977437-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.0255,
-        9.5621
-      ],
-      "id": "Q90023166",
-      "limite": 2,
-      "nom": "Bo Phut",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.2783,
-        7.9759
-      ],
-      "id": "Q14925036",
-      "limite": 1,
-      "nom": "Surin",
-      "thumb": "img/q14925036-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        100.4923,
-        13.7578
-      ],
-      "id": "Q1255815",
-      "nom": "Bangkok National Museum",
-      "thumb": "img/q1255815-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.6,
-        18.5
-      ],
-      "id": "Q656576",
-      "nom": "parc national de Doi Inthanon",
-      "thumb": "img/q656576-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.7533,
-        15.9272
-      ],
-      "id": "Q38225",
-      "nom": "Thi Lo Su waterfall",
-      "thumb": "img/q38225-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.0683,
-        9.6744
-      ],
-      "id": "osm:node/4755445535",
-      "limite": 1,
-      "nom": "Full Moon Party",
-      "tier": "B"
-    },
-    {
-      "cat": "plage",
-      "coord": [
-        99.0316,
-        7.6113
-      ],
-      "id": "Q54459596",
-      "limite": 1,
-      "nom": "Phra Ae Beach",
-      "thumb": "img/q54459596-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        102.4939,
-        15.2207
-      ],
-      "id": "Q1413851",
-      "nom": "Prasat Hin Phimai",
-      "thumb": "img/q1413851-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.2979,
-        7.8204
-      ],
-      "id": "Q14220372",
-      "limite": 1,
-      "nom": "Hat Kata",
-      "thumb": "img/q14220372-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.5256,
-        14.0317
-      ],
-      "id": "Q2020595",
-      "nom": "Kanchanaburi War Cemetery",
-      "thumb": "img/q2020595-320.avif",
-      "tier": "B"
+      "id": "Q1279344",
+      "nom": "Sao Chingcha",
+      "thumb": "img/q1279344-320.avif",
+      "tier": "A"
     },
     {
       "cat": "patrimoine",
@@ -402,417 +477,14 @@
       "tier": "B"
     },
     {
-      "cat": "patrimoine",
-      "coord": [
-        100.0358,
-        9.7923
-      ],
-      "id": "Q5636460",
-      "limite": 0,
-      "nom": "Hat Khuat",
-      "thumb": "img/q5636460-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.6803,
-        14.3917
-      ],
-      "id": "Q45949",
-      "limite": 2,
-      "nom": "ប្រាសាទព្រះវិហារ",
-      "thumb": "img/q45949-320.avif",
-      "tier": "B"
-    },
-    {
       "cat": "nature",
       "coord": [
-        99.5572,
-        12.0517
+        98.6,
+        18.5
       ],
-      "id": "Q4925853",
-      "nom": "parc national de Kui Buri",
-      "thumb": "img/q4925853-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.4875,
-        18.5885
-      ],
-      "id": "Q1140075",
-      "nom": "ดอยอินทนนท์, Doi Inthanon",
-      "thumb": "img/q1140075-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        101.44,
-        14.35
-      ],
-      "id": "Q386420",
-      "nom": "parc national de Khao Yai",
-      "thumb": "img/q386420-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.9135,
-        12.6242
-      ],
-      "id": "Q774057",
-      "limite": 2,
-      "nom": "จักรีนฤเบศร",
-      "thumb": "img/q774057-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.916,
-        18.8094
-      ],
-      "id": "Q843034",
-      "nom": "parc national de Doi Suthep-Pui",
-      "thumb": "img/q843034-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        105.5167,
-        15.4
-      ],
-      "id": "Q1968973",
-      "nom": "parc national de Pha Taem",
-      "thumb": "img/q1968973-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        100.9814,
-        19.2131
-      ],
-      "id": "Q1322836",
-      "nom": "parc national de Doi Phu Kha",
-      "thumb": "img/q1322836-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.8889,
-        12.9728
-      ],
-      "id": "Q262459",
-      "limite": 1,
-      "nom": "Sanctuaire de la Vérité",
-      "thumb": "img/q262459-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        101.0381,
-        16.6197
-      ],
-      "id": "Q6400444",
-      "nom": "Khao Kho National Park",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5404,
-        13.7444
-      ],
-      "id": "Q1235886",
-      "nom": "Erawan Shrine",
-      "thumb": "img/q1235886-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        99.5053,
-        14.0414
-      ],
-      "id": "Q677379",
-      "nom": "JEATH War Museum",
-      "thumb": "img/q677379-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        100.87,
-        16.8278
-      ],
-      "id": "Q1519989",
-      "nom": "parc national de Thung Salaeng Luang",
-      "thumb": "img/q1519989-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        102.9403,
-        14.5319
-      ],
-      "id": "Q2084809",
-      "nom": "Prasat Phnom Rung",
-      "thumb": "img/q2084809-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        100.4844,
-        13.7617
-      ],
-      "id": "Q4924562",
-      "nom": "National Museum of Royal Barges",
-      "thumb": "img/q4924562-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5017,
-        13.7567
-      ],
-      "id": "Q1186076",
-      "nom": "Democracy Monument",
-      "thumb": "img/q1186076-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        101.7978,
-        14.9224
-      ],
-      "id": "Q3327331",
-      "nom": "Muang Sema",
-      "thumb": "img/q3327331-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        102.1768,
-        15.1953
-      ],
-      "id": "Q3401340",
-      "nom": "Prasat Ban Prasat",
-      "thumb": "img/q3401340-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.0064,
-        19.5022
-      ],
-      "id": "Q12674971",
-      "nom": "Tham Pla - Namtok Pha Suea National Park",
-      "thumb": "img/q12674971-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.4985,
-        8.2619
-      ],
-      "id": "Q1817242",
-      "limite": 2,
-      "nom": "parc national d'Ao Phang Nga",
-      "thumb": "img/q1817242-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5383,
-        13.7649
-      ],
-      "id": "Q2063737",
-      "nom": "Victory Monument",
-      "thumb": "img/q2063737-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "plage",
-      "coord": [
-        98.8213,
-        8.0316
-      ],
-      "id": "Q49320921",
-      "limite": 2,
-      "nom": "Ao Nang Beach",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.757,
-        16.4392
-      ],
-      "id": "Q14215789",
-      "nom": "Phu Pha Thoep National Park",
-      "thumb": "img/q14215789-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.7189,
-        18.5269
-      ],
-      "id": "Q25340864",
-      "nom": "Mae Wang National Park",
-      "thumb": "img/q25340864-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.9647,
-        12.5022
-      ],
-      "id": "Q23759382",
-      "nom": "Rajabhakti Park",
-      "thumb": "img/q23759382-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.4502,
-        15.1444
-      ],
-      "id": "Q16141276",
-      "nom": "Mon bridge",
-      "thumb": "img/q16141276-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.3865,
-        15.3015
-      ],
-      "id": "Q1256860",
-      "limite": 1,
-      "nom": "ด่านเจดีย์สามองค์",
-      "thumb": "img/q1256860-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.8937,
-        12.8823
-      ],
-      "id": "Q2423544",
-      "limite": 1,
-      "nom": "Jomtien",
-      "thumb": "img/q2423544-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "ville",
-      "coord": [
-        100.6972,
-        13.8052
-      ],
-      "id": "Q1016030",
-      "nom": "Siam Park City",
-      "thumb": "img/q1016030-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.1137,
-        12.6127
-      ],
-      "id": "Q65052636",
-      "nom": "Chanthaboon Waterfront Community",
-      "thumb": "img/q65052636-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.6475,
-        14.0658
-      ],
-      "id": "Q6630373",
-      "nom": "มูลนิธิธรรมกาย",
-      "thumb": "img/q6630373-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5013,
-        13.7518
-      ],
-      "id": "Q1279344",
-      "nom": "Sao Chingcha",
-      "thumb": "img/q1279344-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "plage",
-      "coord": [
-        98.2989,
-        7.8064
-      ],
-      "id": "Q13424403",
-      "limite": 1,
-      "nom": "Kata Noi beach",
-      "thumb": "img/q13424403-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        100.8353,
-        16.8711
-      ],
-      "id": "Q37818",
-      "nom": "Kaeng Sopha waterfall",
-      "thumb": "img/q37818-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.51,
-        17.58
-      ],
-      "id": "Q4925882",
-      "nom": "parc national de Si Satchanalai",
-      "thumb": "img/q4925882-320.avif",
-      "tier": "B"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.7108,
-        19.9544
-      ],
-      "id": "Q15708618",
-      "nom": "Lam Nam Kok National Park",
-      "thumb": "img/q15708618-320.avif",
+      "id": "Q656576",
+      "nom": "parc national de Doi Inthanon",
+      "thumb": "img/q656576-320.avif",
       "tier": "B"
     },
     {
@@ -851,13 +523,2344 @@
     {
       "cat": "patrimoine",
       "coord": [
-        100.0823,
-        9.5724
+        100.573,
+        13.5406
       ],
-      "id": "Q14211506",
+      "id": "Q16304373",
+      "limite": 0,
+      "nom": "ป้อมพระจุล",
+      "thumb": "img/q16304373-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.2666,
+        14.3492
+      ],
+      "id": "Q3401369",
       "limite": 1,
-      "nom": "Choeng Mon",
-      "thumb": "img/q14211506-320.avif",
+      "nom": "Prasat Ta Muen Thom",
+      "thumb": "img/q3401369-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        100.5229,
+        13.7242
+      ],
+      "id": "Q6761807",
+      "nom": "Sri Maha Mariamman Temple, Bangkok",
+      "thumb": "img/q6761807-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.6281,
+        13.5458
+      ],
+      "id": "Q257554",
+      "limite": 0,
+      "nom": "Ancient Siam",
+      "thumb": "img/q257554-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.7028,
+        13.865
+      ],
+      "id": "Q2033070",
+      "nom": "Safari World",
+      "thumb": "img/q2033070-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.5889,
+        13.6283
+      ],
+      "id": "Q660598",
+      "nom": "Erawan Museum",
+      "thumb": "img/q660598-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9333,
+        12.7667
+      ],
+      "id": "Q2444945",
+      "nom": "jardin botanique tropical de Nong Nooch",
+      "thumb": "img/q2444945-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6447,
+        6.5953
+      ],
+      "id": "Q541725",
+      "nom": "parc marin national de Tarutao",
+      "thumb": "img/q541725-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5302,
+        13.7467
+      ],
+      "id": "Q1130188",
+      "nom": "Bangkok Art and Culture Centre",
+      "thumb": "img/q1130188-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9525,
+        14.3553
+      ],
+      "id": "Q4919774",
+      "nom": "Hellfire Pass",
+      "thumb": "img/q4919774-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5164,
+        13.7725
+      ],
+      "id": "Q1267646",
+      "nom": "Dusit Zoo",
+      "thumb": "img/q1267646-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9333,
+        13.2667
+      ],
+      "id": "Q806451",
+      "limite": 0,
+      "nom": "Bang Saen",
+      "thumb": "img/q806451-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.5572,
+        12.0517
+      ],
+      "id": "Q4925853",
+      "nom": "parc national de Kui Buri",
+      "thumb": "img/q4925853-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5586,
+        13.7294
+      ],
+      "id": "Q13022388",
+      "nom": "Parc Benjakitti",
+      "thumb": "img/q13022388-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.6405,
+        13.7796
+      ],
+      "id": "Q3127208",
+      "nom": "Happyland",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.0564,
+        13.2165
+      ],
+      "id": "Q3576017",
+      "nom": "Khao Kheow Open Zoo",
+      "thumb": "img/q3576017-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.947,
+        18.809
+      ],
+      "id": "Q3034913",
+      "nom": "Chiang Mai Zoo",
+      "thumb": "img/q3034913-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.7242,
+        16.9428
+      ],
+      "id": "Q1725518",
+      "nom": "Wat Phra That Phanom",
+      "thumb": "img/q1725518-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.099,
+        7.484
+      ],
+      "id": "Q4922606",
+      "limite": 0,
+      "nom": "parc national de Mu Ko Lanta",
+      "thumb": "img/q4922606-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2868,
+        7.9558
+      ],
+      "id": "Q2089159",
+      "nom": "Phuket FantaSea",
+      "thumb": "img/q2089159-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7375,
+        13.8437
+      ],
+      "id": "Q638906",
+      "limite": 1,
+      "nom": "Sdok Kok Thom",
+      "thumb": "img/q638906-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.7533,
+        15.9272
+      ],
+      "id": "Q38225",
+      "nom": "Thi Lo Su waterfall",
+      "thumb": "img/q38225-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.675,
+        13.9875
+      ],
+      "id": "Q3039270",
+      "nom": "Dream World",
+      "thumb": "img/q3039270-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8584,
+        19.2141
+      ],
+      "id": "Q5359345",
+      "nom": "Elephant Nature Park",
+      "thumb": "img/q5359345-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5556,
+        13.8081
+      ],
+      "id": "Q1936390",
+      "nom": "Chatuchak Park",
+      "thumb": "img/q1936390-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.8496,
+        13.8327
+      ],
+      "id": "Q4855206",
+      "nom": "บางกอกฟุตซอลอารีนา",
+      "thumb": "img/q4855206-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5006,
+        13.7523
+      ],
+      "id": "Q1206639",
+      "nom": "Devasathan",
+      "thumb": "img/q1206639-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        102.9823,
+        14.4962
+      ],
+      "id": "Q475392",
+      "nom": "Prasat Muang Tam",
+      "thumb": "img/q475392-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.8364,
+        16.8692
+      ],
+      "id": "Q1435698",
+      "nom": "parc national de Phu Kradung",
+      "thumb": "img/q1435698-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.7329,
+        14.4451
+      ],
+      "id": "Q1536858",
+      "nom": "parc national Khao Phra Wihan",
+      "thumb": "img/q1536858-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.916,
+        18.8094
+      ],
+      "id": "Q843034",
+      "nom": "parc national de Doi Suthep-Pui",
+      "thumb": "img/q843034-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        98.2938,
+        7.8426
+      ],
+      "id": "Q13424404",
+      "limite": 1,
+      "nom": "Karon Beach",
+      "thumb": "img/q13424404-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0114,
+        12.1976
+      ],
+      "id": "Q19730761",
+      "limite": 2,
+      "nom": "ถ้ำพระยานคร",
+      "thumb": "img/q19730761-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.547,
+        13.7482
+      ],
+      "id": "Q2956442",
+      "nom": "Chao Mae Tuptim shrine",
+      "thumb": "img/q2956442-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.7987,
+        14.9449
+      ],
+      "id": "Q1284947",
+      "nom": "Prasat Sikhoraphum",
+      "thumb": "img/q1284947-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.66,
+        14.12
+      ],
+      "id": "Q1322853",
+      "nom": "parc national de Ta Phraya",
+      "thumb": "img/q1322853-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.917,
+        14.2
+      ],
+      "id": "Q4919631",
+      "nom": "parc national de Thap Lan",
+      "thumb": "img/q4919631-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2811,
+        19.5678
+      ],
+      "id": "Q372696",
+      "nom": "Spirit Cave, Thailand",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.26,
+        14.08
+      ],
+      "id": "Q4925892",
+      "nom": "parc national de Pang Sida",
+      "thumb": "img/q4925892-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.7823,
+        17.8869
+      ],
+      "id": "Q353944",
+      "nom": "Sala Keoku",
+      "thumb": "img/q353944-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.7472,
+        14.4178
+      ],
+      "id": "Q1969004",
+      "nom": "parc national de Sai Yok",
+      "thumb": "img/q1969004-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.6586,
+        16.0622
+      ],
+      "id": "Q59527378",
+      "nom": "Luangpho Yai",
+      "thumb": "img/q59527378-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4938,
+        13.7589
+      ],
+      "id": "Q1968373",
+      "nom": "National Art Gallery",
+      "thumb": "img/q1968373-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.2344,
+        16.0397
+      ],
+      "id": "Q739851",
+      "nom": "parc national de Mae Wong",
+      "thumb": "img/q739851-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.4811,
+        18.2231
+      ],
+      "id": "Q1691460",
+      "nom": "parc national de Op Luang",
+      "thumb": "img/q1691460-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5371,
+        13.7568
+      ],
+      "id": "Q493505",
+      "nom": "Suan Pakkad Palace",
+      "thumb": "img/q493505-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        105.5167,
+        15.4
+      ],
+      "id": "Q1968973",
+      "nom": "parc national de Pha Taem",
+      "thumb": "img/q1968973-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.6223,
+        13.9198
+      ],
+      "id": "Q4922129",
+      "nom": "Royal Thai Air Force Museum",
+      "thumb": "img/q4922129-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.2788,
+        18.4905
+      ],
+      "id": "Q1322807",
+      "nom": "parc national de Doi Khun Tan",
+      "thumb": "img/q1322807-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.1597,
+        12.8456
+      ],
+      "id": "Q1968824",
+      "nom": "parc national de Khao Khitchakut",
+      "thumb": "img/q1968824-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.4941,
+        13.7441
+      ],
+      "id": "Q6584164",
+      "nom": "The Museum of Siam",
+      "thumb": "img/q6584164-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.3775,
+        14.3561
+      ],
+      "id": "Q1511068",
+      "limite": 1,
+      "nom": "Prasat Ta krabey",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.04,
+        16.9767
+      ],
+      "id": "Q840904",
+      "nom": "parc national de Phu Hin Rong Kla",
+      "thumb": "img/q840904-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.9312,
+        8.2353
+      ],
+      "id": "Q5193022",
+      "nom": "parc national de Khao Phanom Bencha",
+      "thumb": "img/q5193022-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.368,
+        11.979
+      ],
+      "id": "Q238906",
+      "limite": 0,
+      "nom": "parc national de Mu Ko Chang",
+      "thumb": "img/q238906-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5135,
+        13.7312
+      ],
+      "id": "Q18658070",
+      "nom": "Holy Rosary Church",
+      "thumb": "img/q18658070-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.1392,
+        14.3578
+      ],
+      "id": "Q10825651",
+      "nom": "Cascade d'Erawan",
+      "thumb": "img/q10825651-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.1186,
+        12.6093
+      ],
+      "id": "Q19896648",
+      "nom": "Cathedral of the Immaculate Conception",
+      "thumb": "img/q19896648-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.33,
+        7.397
+      ],
+      "id": "Q1968804",
+      "limite": 2,
+      "nom": "parc national de Hat Chao Mai",
+      "thumb": "img/q1968804-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.46,
+        14.909
+      ],
+      "id": "Q4921846",
+      "nom": "parc national de Phu Toei",
+      "thumb": "img/q4921846-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.3,
+        14.6667
+      ],
+      "id": "Q1968775",
+      "nom": "parc national de Chaloem Rattanakosin",
+      "thumb": "img/q1968775-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.19,
+        16.159
+      ],
+      "id": "Q1968833",
+      "nom": "parc national de Khlong Lan",
+      "thumb": "img/q1968833-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.2961,
+        8.0881
+      ],
+      "id": "Q13024202",
+      "limite": 0,
+      "nom": "parc national de Sirinat",
+      "thumb": "img/q13024202-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2979,
+        7.8204
+      ],
+      "id": "Q14220372",
+      "limite": 1,
+      "nom": "Hat Kata",
+      "thumb": "img/q14220372-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9603,
+        12.7503
+      ],
+      "id": "Q25894317",
+      "nom": "Ramayana Water Park",
+      "thumb": "img/q25894317-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        98.2831,
+        7.9569
+      ],
+      "id": "Q10542974",
+      "limite": 2,
+      "nom": "Kamala beach",
+      "thumb": "img/q10542974-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.7571,
+        19.4522
+      ],
+      "id": "Q1322875",
+      "nom": "parc national de Doi Luang",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.6018,
+        19.3008
+      ],
+      "id": "Q1476495",
+      "nom": "parc national de Huai Nam Dang",
+      "thumb": "img/q1476495-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9956,
+        18.7541
+      ],
+      "id": "Q1537210",
+      "nom": "Wiang Kum Kam",
+      "thumb": "img/q1537210-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.4195,
+        19.5851
+      ],
+      "id": "Q4925863",
+      "nom": "parc national de Phu Sang",
+      "thumb": "img/q4925863-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.9814,
+        19.2131
+      ],
+      "id": "Q1322836",
+      "nom": "parc national de Doi Phu Kha",
+      "thumb": "img/q1322836-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5256,
+        14.0317
+      ],
+      "id": "Q2020595",
+      "nom": "Kanchanaburi War Cemetery",
+      "thumb": "img/q2020595-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9933,
+        18.7878
+      ],
+      "id": "Q13016585",
+      "nom": "ประตูท่าแพ",
+      "thumb": "img/q13016585-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.4036,
+        14.6928
+      ],
+      "id": "Q6652728",
+      "nom": "parc national de Thong Pha Phum",
+      "thumb": "img/q6652728-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.5631,
+        16.7336
+      ],
+      "id": "Q1647822",
+      "nom": "parc national de Nam Nao",
+      "thumb": "img/q1647822-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.484,
+        13.7713
+      ],
+      "id": "Q13022377",
+      "nom": "Pata Zoo",
+      "thumb": "img/q13022377-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.8,
+        17.5667
+      ],
+      "id": "Q1525964",
+      "nom": "parc national de Mae Ping",
+      "thumb": "img/q1525964-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.5972,
+        15.0222
+      ],
+      "id": "Q1968825",
+      "nom": "parc national de Khao Laem",
+      "thumb": "img/q1968825-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5353,
+        13.7458
+      ],
+      "id": "Q6636970",
+      "nom": "Sea Life Bangkok Ocean World",
+      "thumb": "img/q6636970-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.4692,
+        18.8347
+      ],
+      "id": "Q1968761",
+      "nom": "parc national de Chae Son",
+      "thumb": "img/q1968761-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.0381,
+        16.6197
+      ],
+      "id": "Q6400444",
+      "nom": "Khao Kho National Park",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5486,
+        13.735
+      ],
+      "id": "Q22666742",
+      "nom": "Holy Redeemer Church",
+      "thumb": "img/q22666742-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.3208,
+        13.7761
+      ],
+      "id": "Q288594",
+      "nom": "Phutthamonthon",
+      "thumb": "img/q288594-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.0328,
+        19.1406
+      ],
+      "id": "Q6652784",
+      "nom": "parc national de Namtok Mae Surin",
+      "thumb": "img/q6652784-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.5167,
+        9.2833
+      ],
+      "id": "Q5768500",
+      "nom": "parc national de Laemson",
+      "thumb": "img/q5768500-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.0011,
+        16.7439
+      ],
+      "id": "Q13024192",
+      "nom": "parc national de Phu Pha Man",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.55,
+        13.8067
+      ],
+      "id": "Q2915575",
+      "nom": "Queen Sirikit Park",
+      "thumb": "img/q2915575-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.7897,
+        18.6949
+      ],
+      "id": "Q3162422",
+      "nom": "jardin botanique de la reine Sirikit",
+      "thumb": "img/q3162422-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9172,
+        18.7422
+      ],
+      "id": "Q4036104",
+      "nom": "Chiang Mai Night Safari",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5181,
+        13.7585
+      ],
+      "id": "Q13016474",
+      "nom": "Phitsanulok Mansion",
+      "thumb": "img/q13016474-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.6624,
+        13.6869
+      ],
+      "id": "Q1795947",
+      "nom": "Suan Luang Rama IX",
+      "thumb": "img/q1795947-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.1769,
+        12.5253
+      ],
+      "id": "Q1968944",
+      "nom": "parc national de Namtok Phlio",
+      "thumb": "img/q1968944-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.16,
+        19
+      ],
+      "id": "Q4925823",
+      "nom": "parc national de Doi Phu Nang",
+      "thumb": "img/q4925823-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.3536,
+        16.6783
+      ],
+      "id": "Q1968975",
+      "nom": "parc national de Phu Wiang",
+      "thumb": "img/q1968975-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9286,
+        16.7808
+      ],
+      "id": "Q1969045",
+      "nom": "Taksin Maharat National Park",
+      "thumb": "img/q1969045-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101,
+        17.7333
+      ],
+      "id": "Q4925911",
+      "limite": 3,
+      "nom": "parc national de Phu Soi Dao",
+      "thumb": "img/q4925911-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0911,
+        19.2822
+      ],
+      "id": "Q12672859",
+      "nom": "Si Lanna National Park",
+      "thumb": "img/q12672859-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5673,
+        13.7303
+      ],
+      "id": "Q4889510",
+      "nom": "Benjasiri Park",
+      "thumb": "img/q4889510-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.4672,
+        19.1531
+      ],
+      "id": "Q6898895",
+      "nom": "parc national de Khun Chae",
+      "thumb": "img/q6898895-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.7922,
+        16.7528
+      ],
+      "id": "Q1620999",
+      "nom": "parc national de Nam Phong",
+      "thumb": "img/q1620999-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.9667,
+        19.3667
+      ],
+      "id": "Q5764161",
+      "nom": "parc national de Pha Daeng",
+      "thumb": "img/q5764161-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.2414,
+        8.4228
+      ],
+      "id": "Q13024211",
+      "limite": 0,
+      "nom": "parc national de Khao Lampi-Hat Thai Mueang",
+      "thumb": "img/q13024211-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        99.5053,
+        14.0414
+      ],
+      "id": "Q677379",
+      "nom": "JEATH War Museum",
+      "thumb": "img/q677379-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.65,
+        16.9083
+      ],
+      "id": "Q4388806",
+      "nom": "parc national de Ramkhamhaeng",
+      "thumb": "img/q4388806-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        102.2675,
+        16.6779
+      ],
+      "id": "Q1226701",
+      "nom": "Phu Wiang Dinosaur Museum",
+      "thumb": "img/q1226701-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.39,
+        15.6594
+      ],
+      "id": "Q6898918",
+      "nom": "Pa Hin Ngam National Park",
+      "thumb": "img/q6898918-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.2317,
+        10.3564
+      ],
+      "id": "Q12665987",
+      "limite": 2,
+      "nom": "parc national de Mu Ko Chumphon",
+      "thumb": "img/q12665987-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.5625,
+        13.8519
+      ],
+      "id": "Q65100079",
+      "nom": "Museum of Contemporary Art",
+      "thumb": "img/q65100079-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.9874,
+        18.7902
+      ],
+      "id": "Q13017454",
+      "nom": "Three Kings Monument, Chiang Mai",
+      "thumb": "img/q13017454-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        105.3858,
+        14.5333
+      ],
+      "id": "Q1474515",
+      "nom": "parc national Phu Chong-Na Yoi",
+      "thumb": "img/q1474515-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        103.9728,
+        17.0625
+      ],
+      "id": "Q1968970",
+      "nom": "parc national de Phu Phan",
+      "thumb": "img/q1968970-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        97.75,
+        18.09
+      ],
+      "id": "Q5247288",
+      "nom": "parc national de Salawin",
+      "thumb": "img/q5247288-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6146,
+        11.6255
+      ],
+      "id": "Q12666284",
+      "nom": "Nam Tok Huai Yang National Park",
+      "thumb": "img/q12666284-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.7172,
+        14.0486
+      ],
+      "id": "Q1130183",
+      "nom": "National Science Museum",
+      "thumb": "img/q1130183-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.87,
+        16.8278
+      ],
+      "id": "Q1519989",
+      "nom": "parc national de Thung Salaeng Luang",
+      "thumb": "img/q1519989-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.2589,
+        17.3719
+      ],
+      "id": "Q1968872",
+      "nom": "Mae Wa National Park",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.2449,
+        16.6324
+      ],
+      "id": "Q1968847",
+      "nom": "parc national de Khlong Wang Chao",
+      "thumb": "img/q1968847-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.0361,
+        14.7442
+      ],
+      "id": "Q6652873",
+      "nom": "parc national de Khuean Srinagarindra",
+      "thumb": "img/q6652873-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        102.194,
+        15.0251
+      ],
+      "id": "Q2084796",
+      "nom": "Prasat Hin Phanom Wan",
+      "thumb": "img/q2084796-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.0125,
+        13.1492
+      ],
+      "id": "Q4923810",
+      "nom": "Sriracha Tiger Zoo",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.2803,
+        8.6983
+      ],
+      "id": "Q6063004",
+      "nom": "parc national de Khao Lak-Lam Ru",
+      "thumb": "img/q6063004-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.4844,
+        13.7617
+      ],
+      "id": "Q4924562",
+      "nom": "National Museum of Royal Barges",
+      "thumb": "img/q4924562-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.8472,
+        17.15
+      ],
+      "id": "Q1968923",
+      "nom": "parc national de Namtok Chat Trakan",
+      "thumb": "img/q1968923-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5756,
+        13.8426
+      ],
+      "id": "Q546844",
+      "nom": "Bangkok Aquarium",
+      "thumb": "img/q546844-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.63,
+        6.467
+      ],
+      "id": "Q4985156",
+      "nom": "parc national de Budo-Sungai Padi",
+      "thumb": "img/q4985156-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4938,
+        13.739
+      ],
+      "id": "Q19884805",
+      "nom": "Santa Cruz Church",
+      "thumb": "img/q19884805-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9348,
+        9.535
+      ],
+      "id": "Q14216076",
+      "limite": 0,
+      "nom": "Nathon",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5037,
+        13.777
+      ],
+      "id": "Q6004353",
+      "nom": "Immaculate Conception Church",
+      "thumb": "img/q6004353-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.5618,
+        14.351
+      ],
+      "id": "Q1062477",
+      "nom": "Chao Sam Phraya National Museum",
+      "thumb": "img/q1062477-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "ville",
+      "coord": [
+        100.5606,
+        14.3478
+      ],
+      "id": "Q111905239",
+      "nom": "Historic City of Ayutthaya",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3563,
+        17.7311
+      ],
+      "id": "Q127935365",
+      "nom": "Phu Phrabat, un témoignage de la tradition des pierres Sema de la période de…",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.7224,
+        12.913
+      ],
+      "id": "Q1968829",
+      "nom": "parc national de Khao Chamo-Khao Wong",
+      "thumb": "img/q1968829-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0031,
+        18.7751
+      ],
+      "id": "Q19896645",
+      "nom": "Sacred Heart Cathedral",
+      "thumb": "img/q19896645-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9631,
+        14.4372
+      ],
+      "id": "Q6652727",
+      "nom": "Namtok Sam Lan National Park",
+      "thumb": "img/q6652727-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.074,
+        9.75
+      ],
+      "id": "Q1308491",
+      "limite": 0,
+      "nom": "parc national de Than Sadet – Ko Pha-ngan",
+      "thumb": "img/q1308491-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.1958,
+        18.7458
+      ],
+      "id": "Q123198",
+      "nom": "parc national de Mae Yom",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.3447,
+        17.5147
+      ],
+      "id": "Q13024212",
+      "nom": "parc national de Phu Ruea",
+      "thumb": "img/q13024212-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8358,
+        13.4864
+      ],
+      "id": "Q1740688",
+      "nom": "Khu Bua",
+      "thumb": "img/q1740688-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.0064,
+        19.5022
+      ],
+      "id": "Q12674971",
+      "nom": "Tham Pla - Namtok Pha Suea National Park",
+      "thumb": "img/q12674971-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        102.5574,
+        16.7677
+      ],
+      "id": "Q1307723",
+      "nom": "parc national de Phu Kao - Phu Phan Kham",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.7,
+        8.8667
+      ],
+      "id": "Q6401839",
+      "nom": "parc national de Khlong Phanom",
+      "thumb": "img/q6401839-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.549,
+        18.0633
+      ],
+      "id": "Q6652795",
+      "nom": "parc national de Lam Nam Nan",
+      "thumb": "img/q6652795-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.6219,
+        18.8539
+      ],
+      "id": "Q6652763",
+      "nom": "Khun Khan National Park",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.7189,
+        18.5269
+      ],
+      "id": "Q25340864",
+      "nom": "Mae Wang National Park",
+      "thumb": "img/q25340864-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.5181,
+        13.7283
+      ],
+      "id": "Q4855203",
+      "nom": "Bangkok Folk Museum",
+      "thumb": "img/q4855203-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.0167,
+        16.7833
+      ],
+      "id": "Q674005",
+      "nom": "parc national de Lan Sang",
+      "thumb": "img/q674005-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.757,
+        16.4392
+      ],
+      "id": "Q14215789",
+      "nom": "Phu Pha Thoep National Park",
+      "thumb": "img/q14215789-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.1892,
+        14.7261
+      ],
+      "id": "Q6652787",
+      "nom": "Namtok Chet Sao Noi National Park",
+      "thumb": "img/q6652787-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9647,
+        12.5022
+      ],
+      "id": "Q23759382",
+      "nom": "Rajabhakti Park",
+      "thumb": "img/q23759382-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.7049,
+        11.6525
+      ],
+      "id": "Q6652850",
+      "limite": 2,
+      "nom": "parc national de Hat Vanakorn",
+      "thumb": "img/q6652850-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        105.4736,
+        15.2972
+      ],
+      "id": "Q6652894",
+      "nom": "parc national de Kaeng Tana",
+      "thumb": "img/q6652894-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8417,
+        18.7308
+      ],
+      "id": "Q15708582",
+      "nom": "Op Khan National Park",
+      "thumb": "img/q15708582-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.8375,
+        18.3678
+      ],
+      "id": "Q6652790",
+      "nom": "Si Nan National Park",
+      "thumb": "img/q6652790-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.45,
+        8.8667
+      ],
+      "id": "Q6652926",
+      "nom": "parc national de Tai Romyen",
+      "thumb": "img/q6652926-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.041,
+        15.9878
+      ],
+      "id": "Q13024191",
+      "nom": "Tat Ton National Park",
+      "thumb": "img/q13024191-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        98.9767,
+        18.8113
+      ],
+      "id": "Q1642767",
+      "nom": "Chiang Mai National Museum",
+      "thumb": "img/q1642767-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        100.4917,
+        13.7597
+      ],
+      "id": "Q16004311",
+      "nom": "Wat Bowon Sathan Suthawat",
+      "thumb": "img/q16004311-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.134,
+        6.4728
+      ],
+      "id": "Q1969063",
+      "limite": 0,
+      "nom": "parc national de Thale Ban",
+      "thumb": "img/q1969063-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4984,
+        13.7388
+      ],
+      "id": "Q109974415",
+      "nom": "Chao Phraya Sky Park",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.39,
+        16.4681
+      ],
+      "id": "Q15708580",
+      "nom": "parc national de Tat Mok",
+      "thumb": "img/q15708580-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.515,
+        15.8714
+      ],
+      "id": "Q13024204",
+      "nom": "parc national de Sai Thong",
+      "thumb": "img/q13024204-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5092,
+        13.7419
+      ],
+      "id": "Q2357415",
+      "nom": "Leng Buai Ia Shrine",
+      "thumb": "img/q2357415-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.5992,
+        18.5418
+      ],
+      "id": "Q16902804",
+      "nom": "Wachirathan Falls",
+      "thumb": "img/q16902804-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5248,
+        14.0323
+      ],
+      "id": "Q7709272",
+      "nom": "Thailand-Burma Railway Centre",
+      "thumb": "img/q7709272-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.4502,
+        15.1444
+      ],
+      "id": "Q16141276",
+      "nom": "Mon bridge",
+      "thumb": "img/q16141276-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.7031,
+        16.508
+      ],
+      "id": "Q6652712",
+      "nom": "Nam Tok Pha Charoen National Park",
+      "thumb": "img/q6652712-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.7792,
+        7.7531
+      ],
+      "id": "Q1968822",
+      "nom": "parc national de Khao Pu-Khao Ya",
+      "thumb": "img/q1968822-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3892,
+        7.8848
+      ],
+      "id": "Q17063772",
+      "limite": 2,
+      "nom": "เมืองเก่าภูเก็ต",
+      "thumb": "img/q17063772-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.5208,
+        16.3188
+      ],
+      "id": "Q985155",
+      "nom": "Mueang Fa Daet",
+      "thumb": "img/q985155-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.4907,
+        13.752
+      ],
+      "id": "Q110517188",
+      "nom": "Queen Sirikit Museum of Textiles",
+      "thumb": "img/q110517188-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9411,
+        13.4461
+      ],
+      "id": "Q13020714",
+      "nom": "วัดบางกุ้ง",
+      "thumb": "img/q13020714-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.1775,
+        19.1831
+      ],
+      "id": "Q4925901",
+      "nom": "parc national de Khun Nan",
+      "thumb": "img/q4925901-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.6493,
+        16.5353
+      ],
+      "id": "Q3249165",
+      "nom": "เขื่อนจุฬาภรณ์",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        102.5283,
+        13.5824
+      ],
+      "id": "Q3401351",
+      "limite": 0,
+      "nom": "Prasat Khao Noi",
+      "thumb": "img/q3401351-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9236,
+        13.4953
+      ],
+      "id": "Q13024018",
+      "nom": "Nativity of Our Lady Cathedral",
+      "thumb": "img/q13024018-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.7347,
+        8.3885
+      ],
+      "id": "Q13024195",
+      "nom": "parc national de Than Bok Khorani",
+      "thumb": "img/q13024195-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5356,
+        13.7239
+      ],
+      "id": "Q5108765",
+      "nom": "Christ Church Bangkok",
+      "thumb": "img/q5108765-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3579,
+        7.8428
+      ],
+      "id": "Q39060593",
+      "limite": 2,
+      "nom": "Phuket Zoo",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.55,
+        17.93
+      ],
+      "id": "Q4919649",
+      "nom": "parc national de Wiang Kosai",
+      "thumb": "img/q4919649-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.1137,
+        12.6127
+      ],
+      "id": "Q65052636",
+      "nom": "Chanthaboon Waterfront Community",
+      "thumb": "img/q65052636-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        100.5607,
+        13.7502
+      ],
+      "id": "Q19865593",
+      "nom": "Bangkok Thailand Temple",
+      "thumb": "img/q19865593-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5149,
+        13.7403
+      ],
+      "id": "Q134376264",
+      "nom": "Bangkok Kunsthalle",
+      "thumb": "img/q134376264-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.0007,
+        18.7867
+      ],
+      "id": "Q5095199",
+      "nom": "Night Bazaar",
+      "thumb": "img/q5095199-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.85,
+        9.2167
+      ],
+      "id": "Q5680801",
+      "limite": 2,
+      "nom": "parc national de Hat Khanom-Mu Ko Thale Tai",
+      "thumb": "img/q5680801-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5144,
+        14.0052
+      ],
+      "id": "Q2301176",
+      "nom": "Chungkai War Cemetery",
+      "thumb": "img/q2301176-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        104.0694,
+        16.9828
+      ],
+      "id": "Q1968965",
+      "nom": "parc national de Phu Pha Yon",
+      "thumb": "img/q1968965-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.8667,
+        9.3
+      ],
+      "id": "Q4924434",
+      "nom": "parc national de Kaeng Krung",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.6277,
+        17.0385
+      ],
+      "id": "Q6652713",
+      "nom": "Khun Phawo National Park",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.944,
+        14.3237
+      ],
+      "id": "Q38284",
+      "nom": "Sai Yok Noi waterfall",
+      "thumb": "img/q38284-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.472,
+        9.148
+      ],
+      "id": "Q4922832",
+      "nom": "parc national de Si Phang-nga",
+      "thumb": "img/q4922832-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.4925,
+        13.74
+      ],
+      "id": "Q25543751",
+      "nom": "Kuan An Keng Shrine",
+      "thumb": "img/q25543751-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5471,
+        13.7462
+      ],
+      "id": "Q129811661",
+      "nom": "Nai Lert Park Heritage Home",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.615,
+        14.8022
+      ],
+      "id": "Q2219940",
+      "nom": "San Phra Kan",
+      "thumb": "img/q2219940-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        104.1279,
+        15.1016
+      ],
+      "id": "Q3401363",
+      "nom": "Prasat Kamphaeng Yai",
+      "thumb": "img/q3401363-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.5514,
+        13.8032
+      ],
+      "id": "Q5098070",
+      "nom": "Children's Discovery Museum",
+      "tier": "B"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        100.5175,
+        13.7629
+      ],
+      "id": "Q114676763",
+      "nom": "King Rama IX Memorial Park",
+      "thumb": "img/q114676763-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.8353,
+        16.8711
+      ],
+      "id": "Q37818",
+      "nom": "Kaeng Sopha waterfall",
+      "thumb": "img/q37818-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.6228,
+        17.0931
+      ],
+      "id": "Q6345980",
+      "nom": "parc national de Khwae Noi",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5667,
+        17.65
+      ],
+      "id": "Q1325578",
+      "nom": "Ton Sak Yai National Park",
+      "tier": "B"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        98.2989,
+        7.8064
+      ],
+      "id": "Q13424403",
+      "limite": 1,
+      "nom": "Kata Noi beach",
+      "thumb": "img/q13424403-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.51,
+        17.58
+      ],
+      "id": "Q4925882",
+      "nom": "parc national de Si Satchanalai",
+      "thumb": "img/q4925882-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9386,
+        16.6289
+      ],
+      "id": "Q38205",
+      "nom": "Namtok Si Dit",
+      "thumb": "img/q38205-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.3343,
+        9.1495
+      ],
+      "id": "Q19899661",
+      "nom": "St. Raphael Cathedral",
+      "thumb": "img/q19899661-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.4183,
+        14.7484
+      ],
+      "id": "Q3401343",
+      "nom": "ปราสาทหินถนนหัก",
+      "thumb": "img/q3401343-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.5036,
+        13.7487
+      ],
+      "id": "Q4855198",
+      "nom": "Bangkok Corrections Museum",
+      "thumb": "img/q4855198-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.554,
+        13.812
+      ],
+      "id": "Q13022361",
+      "nom": "Wachirabenchathat Park",
+      "thumb": "img/q13022361-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.7108,
+        19.9544
+      ],
+      "id": "Q15708618",
+      "nom": "Lam Nam Kok National Park",
+      "thumb": "img/q15708618-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        100.4996,
+        13.7366
+      ],
+      "id": "Q740984",
+      "nom": "Princess Mother Memorial Park",
+      "thumb": "img/q740984-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.8722,
+        14.8717
+      ],
+      "id": "Q15708619",
+      "nom": "Lam Khlong Ngu National Park",
+      "thumb": "img/q15708619-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        98.9748,
+        18.8214
+      ],
+      "id": "Q7840310",
+      "nom": "Tribal Museum",
+      "thumb": "img/q7840310-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.14,
+        17.99
+      ],
+      "id": "Q13024197",
+      "nom": "Phu Langka National Park",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5133,
+        13.7556
+      ],
+      "id": "Q2510561",
+      "nom": "Varadis Palace",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.8981,
+        19.3072
+      ],
+      "id": "Q8593775",
+      "nom": "Mae Puem National Park",
+      "thumb": "img/q8593775-320.avif",
       "tier": "B"
     },
     {
@@ -871,2237 +2874,6 @@
       "tier": "B"
     },
     {
-      "cat": "temple",
-      "coord": [
-        103.2666,
-        14.3492
-      ],
-      "id": "Q3401369",
-      "limite": 1,
-      "nom": "Prasat Ta Muen Thom",
-      "thumb": "img/q3401369-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        100.5229,
-        13.7242
-      ],
-      "id": "Q6761807",
-      "nom": "Sri Maha Mariamman Temple, Bangkok",
-      "thumb": "img/q6761807-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.6281,
-        13.5458
-      ],
-      "id": "Q257554",
-      "limite": 0,
-      "nom": "Ancient Siam",
-      "thumb": "img/q257554-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.7028,
-        13.865
-      ],
-      "id": "Q2033070",
-      "nom": "Safari World",
-      "thumb": "img/q2033070-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.9446,
-        18.812
-      ],
-      "id": "Q141445952",
-      "nom": "Huay Kaew Waterfall",
-      "thumb": "img/q141445952-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.0522,
-        18.9192
-      ],
-      "id": "Q6729026",
-      "nom": "chutes de Mae Surin",
-      "thumb": "img/q6729026-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5797,
-        13.7122
-      ],
-      "id": "Q134376253",
-      "nom": "Dib Bangkok",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        100.5889,
-        13.6283
-      ],
-      "id": "Q660598",
-      "nom": "Erawan Museum",
-      "thumb": "img/q660598-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.9333,
-        12.7667
-      ],
-      "id": "Q2444945",
-      "nom": "jardin botanique tropical de Nong Nooch",
-      "thumb": "img/q2444945-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.6447,
-        6.5953
-      ],
-      "id": "Q541725",
-      "nom": "parc marin national de Tarutao",
-      "thumb": "img/q541725-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5302,
-        13.7467
-      ],
-      "id": "Q1130188",
-      "nom": "Bangkok Art and Culture Centre",
-      "thumb": "img/q1130188-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5164,
-        13.7725
-      ],
-      "id": "Q1267646",
-      "nom": "Dusit Zoo",
-      "thumb": "img/q1267646-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.9333,
-        13.2667
-      ],
-      "id": "Q806451",
-      "limite": 0,
-      "nom": "Bang Saen",
-      "thumb": "img/q806451-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.2972,
-        8.1467
-      ],
-      "id": "Q14223640",
-      "limite": 1,
-      "nom": "Mai Khao",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        100.6322,
-        16.8664
-      ],
-      "id": "Q37358",
-      "nom": "Kaeng Song waterfall",
-      "thumb": "img/q37358-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5586,
-        13.7294
-      ],
-      "id": "Q13022388",
-      "nom": "Parc Benjakitti",
-      "thumb": "img/q13022388-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.6405,
-        13.7796
-      ],
-      "id": "Q3127208",
-      "nom": "Happyland",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.008,
-        9.4615
-      ],
-      "id": "osm:node/5295260625",
-      "nom": "na muang",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        101.0564,
-        13.2165
-      ],
-      "id": "Q3576017",
-      "nom": "Khao Kheow Open Zoo",
-      "thumb": "img/q3576017-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.947,
-        18.809
-      ],
-      "id": "Q3034913",
-      "nom": "Chiang Mai Zoo",
-      "thumb": "img/q3034913-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        104.7242,
-        16.9428
-      ],
-      "id": "Q1725518",
-      "nom": "Wat Phra That Phanom",
-      "thumb": "img/q1725518-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.099,
-        7.484
-      ],
-      "id": "Q4922606",
-      "limite": 0,
-      "nom": "parc national de Mu Ko Lanta",
-      "thumb": "img/q4922606-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.2868,
-        7.9558
-      ],
-      "id": "Q2089159",
-      "nom": "Phuket FantaSea",
-      "thumb": "img/q2089159-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.7375,
-        13.8437
-      ],
-      "id": "Q638906",
-      "limite": 1,
-      "nom": "Sdok Kok Thom",
-      "thumb": "img/q638906-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.675,
-        13.9875
-      ],
-      "id": "Q3039270",
-      "nom": "Dream World",
-      "thumb": "img/q3039270-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5556,
-        13.8081
-      ],
-      "id": "Q1936390",
-      "nom": "Chatuchak Park",
-      "thumb": "img/q1936390-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.8496,
-        13.8327
-      ],
-      "id": "Q4855206",
-      "nom": "บางกอกฟุตซอลอารีนา",
-      "thumb": "img/q4855206-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5006,
-        13.7523
-      ],
-      "id": "Q1206639",
-      "nom": "Devasathan",
-      "thumb": "img/q1206639-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        101.8364,
-        16.8692
-      ],
-      "id": "Q1435698",
-      "nom": "parc national de Phu Kradung",
-      "thumb": "img/q1435698-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        104.7329,
-        14.4451
-      ],
-      "id": "Q1536858",
-      "nom": "parc national Khao Phra Wihan",
-      "thumb": "img/q1536858-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.0114,
-        12.1976
-      ],
-      "id": "Q19730761",
-      "limite": 2,
-      "nom": "ถ้ำพระยานคร",
-      "thumb": "img/q19730761-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.547,
-        13.7482
-      ],
-      "id": "Q2956442",
-      "nom": "Chao Mae Tuptim shrine",
-      "thumb": "img/q2956442-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        103.7987,
-        14.9449
-      ],
-      "id": "Q1284947",
-      "nom": "Prasat Sikhoraphum",
-      "thumb": "img/q1284947-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        102.66,
-        14.12
-      ],
-      "id": "Q1322853",
-      "nom": "parc national de Ta Phraya",
-      "thumb": "img/q1322853-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        101.917,
-        14.2
-      ],
-      "id": "Q4919631",
-      "nom": "parc national de Thap Lan",
-      "thumb": "img/q4919631-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.2811,
-        19.5678
-      ],
-      "id": "Q372696",
-      "nom": "Spirit Cave, Thailand",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        102.26,
-        14.08
-      ],
-      "id": "Q4925892",
-      "nom": "parc national de Pang Sida",
-      "thumb": "img/q4925892-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.7823,
-        17.8869
-      ],
-      "id": "Q353944",
-      "nom": "Sala Keoku",
-      "thumb": "img/q353944-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.833,
-        8.019
-      ],
-      "id": "Q14236992",
-      "limite": 2,
-      "nom": "Ton Sai",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.7472,
-        14.4178
-      ],
-      "id": "Q1969004",
-      "nom": "parc national de Sai Yok",
-      "thumb": "img/q1969004-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.6586,
-        16.0622
-      ],
-      "id": "Q59527378",
-      "nom": "Luangpho Yai",
-      "thumb": "img/q59527378-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.4938,
-        13.7589
-      ],
-      "id": "Q1968373",
-      "nom": "National Art Gallery",
-      "thumb": "img/q1968373-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.2344,
-        16.0397
-      ],
-      "id": "Q739851",
-      "nom": "parc national de Mae Wong",
-      "thumb": "img/q739851-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.4811,
-        18.2231
-      ],
-      "id": "Q1691460",
-      "nom": "parc national de Op Luang",
-      "thumb": "img/q1691460-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5371,
-        13.7568
-      ],
-      "id": "Q493505",
-      "nom": "Suan Pakkad Palace",
-      "thumb": "img/q493505-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.6954,
-        8.4208
-      ],
-      "id": "Q19772214",
-      "nom": "Khao Luang National Park",
-      "thumb": "img/q19772214-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        100.6223,
-        13.9198
-      ],
-      "id": "Q4922129",
-      "nom": "Royal Thai Air Force Museum",
-      "thumb": "img/q4922129-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.2788,
-        18.4905
-      ],
-      "id": "Q1322807",
-      "nom": "parc national de Doi Khun Tan",
-      "thumb": "img/q1322807-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        102.1597,
-        12.8456
-      ],
-      "id": "Q1968824",
-      "nom": "parc national de Khao Khitchakut",
-      "thumb": "img/q1968824-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        100.4941,
-        13.7441
-      ],
-      "id": "Q6584164",
-      "nom": "The Museum of Siam",
-      "thumb": "img/q6584164-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        103.3775,
-        14.3561
-      ],
-      "id": "Q1511068",
-      "limite": 1,
-      "nom": "Prasat Ta krabey",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        101.04,
-        16.9767
-      ],
-      "id": "Q840904",
-      "nom": "parc national de Phu Hin Rong Kla",
-      "thumb": "img/q840904-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.9312,
-        8.2353
-      ],
-      "id": "Q5193022",
-      "nom": "parc national de Khao Phanom Bencha",
-      "thumb": "img/q5193022-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "marche",
-      "coord": [
-        100.5761,
-        13.6803
-      ],
-      "id": "Q18398194",
-      "nom": "Bang Nam Phueng Floating Market",
-      "thumb": "img/q18398194-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        102.368,
-        11.979
-      ],
-      "id": "Q238906",
-      "limite": 0,
-      "nom": "parc national de Mu Ko Chang",
-      "thumb": "img/q238906-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5135,
-        13.7312
-      ],
-      "id": "Q18658070",
-      "nom": "Holy Rosary Church",
-      "thumb": "img/q18658070-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.1392,
-        14.3578
-      ],
-      "id": "Q10825651",
-      "nom": "Cascade d'Erawan",
-      "thumb": "img/q10825651-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.33,
-        7.397
-      ],
-      "id": "Q1968804",
-      "limite": 2,
-      "nom": "parc national de Hat Chao Mai",
-      "thumb": "img/q1968804-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        102.4946,
-        15.225
-      ],
-      "id": "Q3330693",
-      "nom": "Phimai national museum",
-      "thumb": "img/q3330693-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.46,
-        14.909
-      ],
-      "id": "Q4921846",
-      "nom": "parc national de Phu Toei",
-      "thumb": "img/q4921846-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.3,
-        14.6667
-      ],
-      "id": "Q1968775",
-      "nom": "parc national de Chaloem Rattanakosin",
-      "thumb": "img/q1968775-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.19,
-        16.159
-      ],
-      "id": "Q1968833",
-      "nom": "parc national de Khlong Lan",
-      "thumb": "img/q1968833-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.2961,
-        8.0881
-      ],
-      "id": "Q13024202",
-      "limite": 0,
-      "nom": "parc national de Sirinat",
-      "thumb": "img/q13024202-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.9603,
-        12.7503
-      ],
-      "id": "Q25894317",
-      "nom": "Ramayana Water Park",
-      "thumb": "img/q25894317-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "plage",
-      "coord": [
-        98.2831,
-        7.9569
-      ],
-      "id": "Q10542974",
-      "limite": 2,
-      "nom": "Kamala beach",
-      "thumb": "img/q10542974-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.7571,
-        19.4522
-      ],
-      "id": "Q1322875",
-      "nom": "parc national de Doi Luang",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.6018,
-        19.3008
-      ],
-      "id": "Q1476495",
-      "nom": "parc national de Huai Nam Dang",
-      "thumb": "img/q1476495-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.9956,
-        18.7541
-      ],
-      "id": "Q1537210",
-      "nom": "Wiang Kum Kam",
-      "thumb": "img/q1537210-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        100.4195,
-        19.5851
-      ],
-      "id": "Q4925863",
-      "nom": "parc national de Phu Sang",
-      "thumb": "img/q4925863-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.9933,
-        18.7878
-      ],
-      "id": "Q13016585",
-      "nom": "ประตูท่าแพ",
-      "thumb": "img/q13016585-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.4036,
-        14.6928
-      ],
-      "id": "Q6652728",
-      "nom": "parc national de Thong Pha Phum",
-      "thumb": "img/q6652728-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        101.5631,
-        16.7336
-      ],
-      "id": "Q1647822",
-      "nom": "parc national de Nam Nao",
-      "thumb": "img/q1647822-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.484,
-        13.7713
-      ],
-      "id": "Q13022377",
-      "nom": "Pata Zoo",
-      "thumb": "img/q13022377-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "plage",
-      "coord": [
-        99.9633,
-        12.5428
-      ],
-      "id": "Q16306333",
-      "nom": "Hua Hin beach",
-      "thumb": "img/q16306333-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.8,
-        17.5667
-      ],
-      "id": "Q1525964",
-      "nom": "parc national de Mae Ping",
-      "thumb": "img/q1525964-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.5972,
-        15.0222
-      ],
-      "id": "Q1968825",
-      "nom": "parc national de Khao Laem",
-      "thumb": "img/q1968825-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5353,
-        13.7458
-      ],
-      "id": "Q6636970",
-      "nom": "Sea Life Bangkok Ocean World",
-      "thumb": "img/q6636970-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.4692,
-        18.8347
-      ],
-      "id": "Q1968761",
-      "nom": "parc national de Chae Son",
-      "thumb": "img/q1968761-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5486,
-        13.735
-      ],
-      "id": "Q22666742",
-      "nom": "Holy Redeemer Church",
-      "thumb": "img/q22666742-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.3208,
-        13.7761
-      ],
-      "id": "Q288594",
-      "nom": "Phutthamonthon",
-      "thumb": "img/q288594-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.0328,
-        19.1406
-      ],
-      "id": "Q6652784",
-      "nom": "parc national de Namtok Mae Surin",
-      "thumb": "img/q6652784-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.5167,
-        9.2833
-      ],
-      "id": "Q5768500",
-      "nom": "parc national de Laemson",
-      "thumb": "img/q5768500-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        102.0011,
-        16.7439
-      ],
-      "id": "Q13024192",
-      "nom": "parc national de Phu Pha Man",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.55,
-        13.8067
-      ],
-      "id": "Q2915575",
-      "nom": "Queen Sirikit Park",
-      "thumb": "img/q2915575-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.7897,
-        18.6949
-      ],
-      "id": "Q3162422",
-      "nom": "jardin botanique de la reine Sirikit",
-      "thumb": "img/q3162422-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.9172,
-        18.7422
-      ],
-      "id": "Q4036104",
-      "nom": "Chiang Mai Night Safari",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5181,
-        13.7585
-      ],
-      "id": "Q13016474",
-      "nom": "Phitsanulok Mansion",
-      "thumb": "img/q13016474-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.6624,
-        13.6869
-      ],
-      "id": "Q1795947",
-      "nom": "Suan Luang Rama IX",
-      "thumb": "img/q1795947-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        102.1769,
-        12.5253
-      ],
-      "id": "Q1968944",
-      "nom": "parc national de Namtok Phlio",
-      "thumb": "img/q1968944-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        100.16,
-        19
-      ],
-      "id": "Q4925823",
-      "nom": "parc national de Doi Phu Nang",
-      "thumb": "img/q4925823-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        102.3536,
-        16.6783
-      ],
-      "id": "Q1968975",
-      "nom": "parc national de Phu Wiang",
-      "thumb": "img/q1968975-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.9286,
-        16.7808
-      ],
-      "id": "Q1969045",
-      "nom": "Taksin Maharat National Park",
-      "thumb": "img/q1969045-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        101,
-        17.7333
-      ],
-      "id": "Q4925911",
-      "limite": 3,
-      "nom": "parc national de Phu Soi Dao",
-      "thumb": "img/q4925911-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.0911,
-        19.2822
-      ],
-      "id": "Q12672859",
-      "nom": "Si Lanna National Park",
-      "thumb": "img/q12672859-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5673,
-        13.7303
-      ],
-      "id": "Q4889510",
-      "nom": "Benjasiri Park",
-      "thumb": "img/q4889510-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.4672,
-        19.1531
-      ],
-      "id": "Q6898895",
-      "nom": "parc national de Khun Chae",
-      "thumb": "img/q6898895-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        102.7922,
-        16.7528
-      ],
-      "id": "Q1620999",
-      "nom": "parc national de Nam Phong",
-      "thumb": "img/q1620999-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.9667,
-        19.3667
-      ],
-      "id": "Q5764161",
-      "nom": "parc national de Pha Daeng",
-      "thumb": "img/q5764161-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.2414,
-        8.4228
-      ],
-      "id": "Q13024211",
-      "limite": 0,
-      "nom": "parc national de Khao Lampi-Hat Thai Mueang",
-      "thumb": "img/q13024211-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.65,
-        16.9083
-      ],
-      "id": "Q4388806",
-      "nom": "parc national de Ramkhamhaeng",
-      "thumb": "img/q4388806-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        102.2675,
-        16.6779
-      ],
-      "id": "Q1226701",
-      "nom": "Phu Wiang Dinosaur Museum",
-      "thumb": "img/q1226701-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        101.39,
-        15.6594
-      ],
-      "id": "Q6898918",
-      "nom": "Pa Hin Ngam National Park",
-      "thumb": "img/q6898918-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.2317,
-        10.3564
-      ],
-      "id": "Q12665987",
-      "limite": 2,
-      "nom": "parc national de Mu Ko Chumphon",
-      "thumb": "img/q12665987-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        100.5625,
-        13.8519
-      ],
-      "id": "Q65100079",
-      "nom": "Museum of Contemporary Art",
-      "thumb": "img/q65100079-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.9874,
-        18.7902
-      ],
-      "id": "Q13017454",
-      "nom": "Three Kings Monument, Chiang Mai",
-      "thumb": "img/q13017454-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        105.3858,
-        14.5333
-      ],
-      "id": "Q1474515",
-      "nom": "parc national Phu Chong-Na Yoi",
-      "thumb": "img/q1474515-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        103.9728,
-        17.0625
-      ],
-      "id": "Q1968970",
-      "nom": "parc national de Phu Phan",
-      "thumb": "img/q1968970-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        97.75,
-        18.09
-      ],
-      "id": "Q5247288",
-      "nom": "parc national de Salawin",
-      "thumb": "img/q5247288-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.6146,
-        11.6255
-      ],
-      "id": "Q12666284",
-      "nom": "Nam Tok Huai Yang National Park",
-      "thumb": "img/q12666284-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        100.7172,
-        14.0486
-      ],
-      "id": "Q1130183",
-      "nom": "National Science Museum",
-      "thumb": "img/q1130183-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.2589,
-        17.3719
-      ],
-      "id": "Q1968872",
-      "nom": "Mae Wa National Park",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.2449,
-        16.6324
-      ],
-      "id": "Q1968847",
-      "nom": "parc national de Khlong Wang Chao",
-      "thumb": "img/q1968847-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.0361,
-        14.7442
-      ],
-      "id": "Q6652873",
-      "nom": "parc national de Khuean Srinagarindra",
-      "thumb": "img/q6652873-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        102.194,
-        15.0251
-      ],
-      "id": "Q2084796",
-      "nom": "Prasat Hin Phanom Wan",
-      "thumb": "img/q2084796-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        101.0125,
-        13.1492
-      ],
-      "id": "Q4923810",
-      "nom": "Sriracha Tiger Zoo",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.2803,
-        8.6983
-      ],
-      "id": "Q6063004",
-      "nom": "parc national de Khao Lak-Lam Ru",
-      "thumb": "img/q6063004-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        100.8472,
-        17.15
-      ],
-      "id": "Q1968923",
-      "nom": "parc national de Namtok Chat Trakan",
-      "thumb": "img/q1968923-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5756,
-        13.8426
-      ],
-      "id": "Q546844",
-      "nom": "Bangkok Aquarium",
-      "thumb": "img/q546844-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        101.63,
-        6.467
-      ],
-      "id": "Q4985156",
-      "nom": "parc national de Budo-Sungai Padi",
-      "thumb": "img/q4985156-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.4938,
-        13.739
-      ],
-      "id": "Q19884805",
-      "nom": "Santa Cruz Church",
-      "thumb": "img/q19884805-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.9348,
-        9.535
-      ],
-      "id": "Q14216076",
-      "limite": 0,
-      "nom": "Nathon",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5037,
-        13.777
-      ],
-      "id": "Q6004353",
-      "nom": "Immaculate Conception Church",
-      "thumb": "img/q6004353-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        100.5618,
-        14.351
-      ],
-      "id": "Q1062477",
-      "nom": "Chao Sam Phraya National Museum",
-      "thumb": "img/q1062477-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.9283,
-        13.1028
-      ],
-      "id": "osm:node/2510353917",
-      "nom": "Golden Buddha",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        101.7224,
-        12.913
-      ],
-      "id": "Q1968829",
-      "nom": "parc national de Khao Chamo-Khao Wong",
-      "thumb": "img/q1968829-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.0031,
-        18.7751
-      ],
-      "id": "Q19896645",
-      "nom": "Sacred Heart Cathedral",
-      "thumb": "img/q19896645-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.9631,
-        14.4372
-      ],
-      "id": "Q6652727",
-      "nom": "Namtok Sam Lan National Park",
-      "thumb": "img/q6652727-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        100.074,
-        9.75
-      ],
-      "id": "Q1308491",
-      "limite": 0,
-      "nom": "parc national de Than Sadet – Ko Pha-ngan",
-      "thumb": "img/q1308491-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        100.1958,
-        18.7458
-      ],
-      "id": "Q123198",
-      "nom": "parc national de Mae Yom",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        101.3447,
-        17.5147
-      ],
-      "id": "Q13024212",
-      "nom": "parc national de Phu Ruea",
-      "thumb": "img/q13024212-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.8358,
-        13.4864
-      ],
-      "id": "Q1740688",
-      "nom": "Khu Bua",
-      "thumb": "img/q1740688-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        102.5574,
-        16.7677
-      ],
-      "id": "Q1307723",
-      "nom": "parc national de Phu Kao - Phu Phan Kham",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.7,
-        8.8667
-      ],
-      "id": "Q6401839",
-      "nom": "parc national de Khlong Phanom",
-      "thumb": "img/q6401839-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.9887,
-        18.8858
-      ],
-      "id": "Q34843468",
-      "nom": "Mae Sa Waterfall",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.9729,
-        9.786
-      ],
-      "id": "Q14217427",
-      "limite": 1,
-      "nom": "Haad Salad",
-      "thumb": "img/q14217427-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.9344,
-        9.5009
-      ],
-      "id": "Q15838779",
-      "limite": 0,
-      "nom": "Lipa Noi",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        100.549,
-        18.0633
-      ],
-      "id": "Q6652795",
-      "nom": "parc national de Lam Nam Nan",
-      "thumb": "img/q6652795-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.6219,
-        18.8539
-      ],
-      "id": "Q6652763",
-      "nom": "Khun Khan National Park",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        100.5181,
-        13.7283
-      ],
-      "id": "Q4855203",
-      "nom": "Bangkok Folk Museum",
-      "thumb": "img/q4855203-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.0167,
-        16.7833
-      ],
-      "id": "Q674005",
-      "nom": "parc national de Lan Sang",
-      "thumb": "img/q674005-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        101.1892,
-        14.7261
-      ],
-      "id": "Q6652787",
-      "nom": "Namtok Chet Sao Noi National Park",
-      "thumb": "img/q6652787-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.7049,
-        11.6525
-      ],
-      "id": "Q6652850",
-      "limite": 2,
-      "nom": "parc national de Hat Vanakorn",
-      "thumb": "img/q6652850-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.548,
-        14.3386
-      ],
-      "id": "Q22101485",
-      "nom": "Saint Joseph Church",
-      "thumb": "img/q22101485-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        105.4736,
-        15.2972
-      ],
-      "id": "Q6652894",
-      "nom": "parc national de Kaeng Tana",
-      "thumb": "img/q6652894-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.8417,
-        18.7308
-      ],
-      "id": "Q15708582",
-      "nom": "Op Khan National Park",
-      "thumb": "img/q15708582-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.8375,
-        18.3678
-      ],
-      "id": "Q6652790",
-      "nom": "Si Nan National Park",
-      "thumb": "img/q6652790-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.45,
-        8.8667
-      ],
-      "id": "Q6652926",
-      "nom": "parc national de Tai Romyen",
-      "thumb": "img/q6652926-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.041,
-        15.9878
-      ],
-      "id": "Q13024191",
-      "nom": "Tat Ton National Park",
-      "thumb": "img/q13024191-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        98.9767,
-        18.8113
-      ],
-      "id": "Q1642767",
-      "nom": "Chiang Mai National Museum",
-      "thumb": "img/q1642767-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        100.4917,
-        13.7597
-      ],
-      "id": "Q16004311",
-      "nom": "Wat Bowon Sathan Suthawat",
-      "thumb": "img/q16004311-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        100.134,
-        6.4728
-      ],
-      "id": "Q1969063",
-      "limite": 0,
-      "nom": "parc national de Thale Ban",
-      "thumb": "img/q1969063-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.4984,
-        13.7388
-      ],
-      "id": "Q109974415",
-      "nom": "Chao Phraya Sky Park",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        101.39,
-        16.4681
-      ],
-      "id": "Q15708580",
-      "nom": "parc national de Tat Mok",
-      "thumb": "img/q15708580-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        101.515,
-        15.8714
-      ],
-      "id": "Q13024204",
-      "nom": "parc national de Sai Thong",
-      "thumb": "img/q13024204-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5092,
-        13.7419
-      ],
-      "id": "Q2357415",
-      "nom": "Leng Buai Ia Shrine",
-      "thumb": "img/q2357415-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.5992,
-        18.5418
-      ],
-      "id": "Q16902804",
-      "nom": "Wachirathan Falls",
-      "thumb": "img/q16902804-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.5248,
-        14.0323
-      ],
-      "id": "Q7709272",
-      "nom": "Thailand-Burma Railway Centre",
-      "thumb": "img/q7709272-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.7031,
-        16.508
-      ],
-      "id": "Q6652712",
-      "nom": "Nam Tok Pha Charoen National Park",
-      "thumb": "img/q6652712-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.7792,
-        7.7531
-      ],
-      "id": "Q1968822",
-      "nom": "parc national de Khao Pu-Khao Ya",
-      "thumb": "img/q1968822-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.3892,
-        7.8848
-      ],
-      "id": "Q17063772",
-      "limite": 2,
-      "nom": "เมืองเก่าภูเก็ต",
-      "thumb": "img/q17063772-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        103.5208,
-        16.3188
-      ],
-      "id": "Q985155",
-      "nom": "Mueang Fa Daet",
-      "thumb": "img/q985155-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        100.4907,
-        13.752
-      ],
-      "id": "Q110517188",
-      "nom": "Queen Sirikit Museum of Textiles",
-      "thumb": "img/q110517188-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.9411,
-        13.4461
-      ],
-      "id": "Q13020714",
-      "nom": "วัดบางกุ้ง",
-      "thumb": "img/q13020714-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        101.1775,
-        19.1831
-      ],
-      "id": "Q4925901",
-      "nom": "parc national de Khun Nan",
-      "thumb": "img/q4925901-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        101.6493,
-        16.5353
-      ],
-      "id": "Q3249165",
-      "nom": "เขื่อนจุฬาภรณ์",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        102.5283,
-        13.5824
-      ],
-      "id": "Q3401351",
-      "limite": 0,
-      "nom": "Prasat Khao Noi",
-      "thumb": "img/q3401351-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.9236,
-        13.4953
-      ],
-      "id": "Q13024018",
-      "nom": "Nativity of Our Lady Cathedral",
-      "thumb": "img/q13024018-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.7347,
-        8.3885
-      ],
-      "id": "Q13024195",
-      "nom": "parc national de Than Bok Khorani",
-      "thumb": "img/q13024195-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5356,
-        13.7239
-      ],
-      "id": "Q5108765",
-      "nom": "Christ Church Bangkok",
-      "thumb": "img/q5108765-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.3579,
-        7.8428
-      ],
-      "id": "Q39060593",
-      "limite": 2,
-      "nom": "Phuket Zoo",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.55,
-        17.93
-      ],
-      "id": "Q4919649",
-      "nom": "parc national de Wiang Kosai",
-      "thumb": "img/q4919649-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        100.5607,
-        13.7502
-      ],
-      "id": "Q19865593",
-      "nom": "Bangkok Thailand Temple",
-      "thumb": "img/q19865593-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5149,
-        13.7403
-      ],
-      "id": "Q134376264",
-      "nom": "Bangkok Kunsthalle",
-      "thumb": "img/q134376264-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        99.85,
-        9.2167
-      ],
-      "id": "Q5680801",
-      "limite": 2,
-      "nom": "parc national de Hat Khanom-Mu Ko Thale Tai",
-      "thumb": "img/q5680801-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.4971,
-        13.7539
-      ],
-      "id": "Q6631976",
-      "nom": "San Chaopho Suea (Sao Chingcha)",
-      "thumb": "img/q6631976-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.5144,
-        14.0052
-      ],
-      "id": "Q2301176",
-      "nom": "Chungkai War Cemetery",
-      "thumb": "img/q2301176-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        104.0694,
-        16.9828
-      ],
-      "id": "Q1968965",
-      "nom": "parc national de Phu Pha Yon",
-      "thumb": "img/q1968965-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.8667,
-        9.3
-      ],
-      "id": "Q4924434",
-      "nom": "parc national de Kaeng Krung",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.6277,
-        17.0385
-      ],
-      "id": "Q6652713",
-      "nom": "Khun Phawo National Park",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.944,
-        14.3237
-      ],
-      "id": "Q38284",
-      "nom": "Sai Yok Noi waterfall",
-      "thumb": "img/q38284-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.472,
-        9.148
-      ],
-      "id": "Q4922832",
-      "nom": "parc national de Si Phang-nga",
-      "thumb": "img/q4922832-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.4925,
-        13.74
-      ],
-      "id": "Q25543751",
-      "nom": "Kuan An Keng Shrine",
-      "thumb": "img/q25543751-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5471,
-        13.7462
-      ],
-      "id": "Q129811661",
-      "nom": "Nai Lert Park Heritage Home",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.615,
-        14.8022
-      ],
-      "id": "Q2219940",
-      "nom": "San Phra Kan",
-      "thumb": "img/q2219940-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        104.1279,
-        15.1016
-      ],
-      "id": "Q3401363",
-      "nom": "Prasat Kamphaeng Yai",
-      "thumb": "img/q3401363-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        100.5514,
-        13.8032
-      ],
-      "id": "Q5098070",
-      "nom": "Children's Discovery Museum",
-      "tier": "C"
-    },
-    {
-      "cat": "memoire",
-      "coord": [
-        100.5175,
-        13.7629
-      ],
-      "id": "Q114676763",
-      "nom": "King Rama IX Memorial Park",
-      "thumb": "img/q114676763-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        100.6228,
-        17.0931
-      ],
-      "id": "Q6345980",
-      "nom": "parc national de Khwae Noi",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5667,
-        17.65
-      ],
-      "id": "Q1325578",
-      "nom": "Ton Sak Yai National Park",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.9386,
-        16.6289
-      ],
-      "id": "Q38205",
-      "nom": "Namtok Si Dit",
-      "thumb": "img/q38205-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.3343,
-        9.1495
-      ],
-      "id": "Q19899661",
-      "nom": "St. Raphael Cathedral",
-      "thumb": "img/q19899661-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        102.4183,
-        14.7484
-      ],
-      "id": "Q3401343",
-      "nom": "ปราสาทหินถนนหัก",
-      "thumb": "img/q3401343-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        100.5036,
-        13.7487
-      ],
-      "id": "Q4855198",
-      "nom": "Bangkok Corrections Museum",
-      "thumb": "img/q4855198-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.554,
-        13.812
-      ],
-      "id": "Q13022361",
-      "nom": "Wachirabenchathat Park",
-      "thumb": "img/q13022361-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "memoire",
-      "coord": [
-        100.4996,
-        13.7366
-      ],
-      "id": "Q740984",
-      "nom": "Princess Mother Memorial Park",
-      "thumb": "img/q740984-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.8722,
-        14.8717
-      ],
-      "id": "Q15708619",
-      "nom": "Lam Khlong Ngu National Park",
-      "thumb": "img/q15708619-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "musee",
-      "coord": [
-        98.9748,
-        18.8214
-      ],
-      "id": "Q7840310",
-      "nom": "Tribal Museum",
-      "thumb": "img/q7840310-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.14,
-        17.99
-      ],
-      "id": "Q13024197",
-      "nom": "Phu Langka National Park",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5133,
-        13.7556
-      ],
-      "id": "Q2510561",
-      "nom": "Varadis Palace",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.8981,
-        19.3072
-      ],
-      "id": "Q8593775",
-      "nom": "Mae Puem National Park",
-      "thumb": "img/q8593775-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        99.7056,
-        17.0169
-      ],
-      "id": "Q15743939",
-      "nom": "Noen Prasat",
-      "thumb": "img/q15743939-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        98.3228,
-        7.7726
-      ],
-      "id": "Q14217890",
-      "limite": 1,
-      "nom": "Rawai",
-      "thumb": "img/q14217890-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "plage",
-      "coord": [
-        98.8114,
-        8.0419
-      ],
-      "id": "Q49322259",
-      "limite": 1,
-      "nom": "Noppharat Thara Beach",
-      "thumb": "img/q49322259-320.avif",
-      "tier": "C"
-    },
-    {
       "cat": "nature",
       "coord": [
         100.9667,
@@ -3109,7 +2881,7 @@
       ],
       "id": "Q4925835",
       "nom": "parc national de Mae Charim",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "nature",
@@ -3120,7 +2892,7 @@
       "id": "Q1968881",
       "nom": "parc national de Mae Moei",
       "thumb": "img/q1968881-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3130,7 +2902,7 @@
       ],
       "id": "Q13020523",
       "nom": "Na Yung–Nam Som National Park",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3141,19 +2913,7 @@
       "id": "Q13021500",
       "nom": "Sirindhorn Museum",
       "thumb": "img/q13021500-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.573,
-        13.5406
-      ],
-      "id": "Q16304373",
-      "limite": 0,
-      "nom": "ป้อมพระจุล",
-      "thumb": "img/q16304373-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "ville",
@@ -3164,7 +2924,7 @@
       "id": "Q13025702",
       "nom": "Dong Lakhon historical city",
       "thumb": "img/q13025702-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3175,7 +2935,7 @@
       "id": "Q16138299",
       "nom": "Phra Ratchawang Bowon Sathan Mongkhon",
       "thumb": "img/q16138299-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "temple",
@@ -3186,7 +2946,7 @@
       "id": "Q6630400",
       "nom": "Wat Phra That Narai Cheng Weng",
       "thumb": "img/q6630400-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3197,7 +2957,7 @@
       "id": "Q1968675",
       "nom": "Nakhon Si Thammarat National Museum",
       "thumb": "img/q1968675-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3208,7 +2968,7 @@
       "id": "Q16307102",
       "nom": "Phu Laen Kha National  Park",
       "thumb": "img/q16307102-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3219,7 +2979,7 @@
       "id": "Q107057762",
       "nom": "Viharn Sien",
       "thumb": "img/q107057762-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "temple",
@@ -3230,7 +2990,7 @@
       "id": "Q55642646",
       "nom": "Wat Dibayavari Vihara",
       "thumb": "img/q55642646-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3241,7 +3001,7 @@
       "id": "Q110270442",
       "nom": "Khlong Chong Nonsi Public Park",
       "thumb": "img/q110270442-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3251,7 +3011,7 @@
       ],
       "id": "Q28762986",
       "nom": "Khao Sam Kaeo",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3261,7 +3021,7 @@
       ],
       "id": "Q6669568",
       "nom": "Dan Neramit",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "nature",
@@ -3271,7 +3031,7 @@
       ],
       "id": "Q13024201",
       "nom": "parc national de Khao Nam Khang",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3282,7 +3042,7 @@
       "id": "Q1800823",
       "nom": "Constitution Defense Monument",
       "thumb": "img/q1800823-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3292,7 +3052,7 @@
       ],
       "id": "Q806441",
       "nom": "Bang Khun Thian Museum",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "temple",
@@ -3303,7 +3063,7 @@
       "id": "Q3566583",
       "nom": "Wat Kamphaeng Laeng",
       "thumb": "img/q3566583-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "plage",
@@ -3315,7 +3075,28 @@
       "limite": 0,
       "nom": "Pak Meng beach",
       "thumb": "img/q31352112-320.avif",
-      "tier": "C"
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5797,
+        13.7122
+      ],
+      "id": "Q134376253",
+      "nom": "Dib Bangkok",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.7978,
+        14.9224
+      ],
+      "id": "Q3327331",
+      "nom": "Muang Sema",
+      "thumb": "img/q3327331-320.avif",
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3325,7 +3106,7 @@
       ],
       "id": "Q19884630",
       "nom": "Cathedral of Our Lady of Lourdes",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "nature",
@@ -3335,7 +3116,18 @@
       ],
       "id": "Q13024198",
       "nom": "parc national de Phu Suan Sai",
-      "tier": "C"
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.0522,
+        18.9192
+      ],
+      "id": "Q6729026",
+      "nom": "chutes de Mae Surin",
+      "thumb": "img/q6729026-320.avif",
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3346,7 +3138,7 @@
       "id": "Q2211964",
       "nom": "Saha Chat monument",
       "thumb": "img/q2211964-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3356,7 +3148,7 @@
       ],
       "id": "Q4921882",
       "nom": "Queen Sirikit Gallery",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3367,7 +3159,7 @@
       "id": "Q29468121",
       "nom": "Thai Parliament Museum",
       "thumb": "img/q29468121-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3378,7 +3170,7 @@
       "id": "Q73545513",
       "nom": "Baan Kudichin Museum",
       "thumb": "img/q73545513-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3388,7 +3180,7 @@
       ],
       "id": "Q1740652",
       "nom": "Khok Phanom Di",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3399,7 +3191,18 @@
       "id": "Q141474237",
       "nom": "Q141474237",
       "thumb": "img/q141474237-320.avif",
-      "tier": "C"
+      "tier": "B"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        102.1768,
+        15.1953
+      ],
+      "id": "Q3401340",
+      "nom": "Prasat Ban Prasat",
+      "thumb": "img/q3401340-320.avif",
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3410,7 +3213,7 @@
       "id": "Q6411961",
       "nom": "King Prajadhipok Museum",
       "thumb": "img/q6411961-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3421,7 +3224,7 @@
       "id": "Q11308728",
       "nom": "Silpa Bhirasri National Museum",
       "thumb": "img/q11308728-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3431,7 +3234,7 @@
       ],
       "id": "Q6583260",
       "nom": "Farm Chokchai",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "memoire",
@@ -3442,7 +3245,7 @@
       "id": "Q16139859",
       "nom": "National Memorial",
       "thumb": "img/q16139859-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3453,7 +3256,7 @@
       "id": "Q13022359",
       "nom": "Rommaninat Park",
       "thumb": "img/q13022359-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "temple",
@@ -3464,7 +3267,7 @@
       "id": "Q1041405",
       "nom": "Wat San Chao Chet",
       "thumb": "img/q1041405-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3475,7 +3278,7 @@
       "id": "Q6583114",
       "nom": "Princess Maha Chakri Sirindhorn Natural History Museum",
       "thumb": "img/q6583114-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3487,7 +3290,7 @@
       "limite": 2,
       "nom": "Hat Puek Tian",
       "thumb": "img/q13023448-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3497,7 +3300,7 @@
       ],
       "id": "Q12653137",
       "nom": "Doi Wiang Pha National Park",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3508,7 +3311,7 @@
       "id": "Q15980294",
       "nom": "Secret Buddha Garden",
       "thumb": "img/q15980294-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "nature",
@@ -3518,7 +3321,7 @@
       ],
       "id": "Q1968943",
       "nom": "parc national de Namtok Yong",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3528,7 +3331,7 @@
       ],
       "id": "Q12653134",
       "nom": "Doi Pha Klong National Park",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3539,7 +3342,7 @@
       "id": "Q59208407",
       "nom": "St. Louis Church (Bangkok)",
       "thumb": "img/q59208407-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3550,7 +3353,7 @@
       "id": "Q85792407",
       "nom": "Patpong Museum",
       "thumb": "img/q85792407-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3561,7 +3364,7 @@
       "id": "Q13022379",
       "nom": "Santichaiprakarn Park",
       "thumb": "img/q13022379-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3572,7 +3375,7 @@
       "id": "Q16304388",
       "nom": "Saranrom Park",
       "thumb": "img/q16304388-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "temple",
@@ -3583,7 +3386,7 @@
       "id": "Q13016743",
       "nom": "Prasat Ban Bu",
       "thumb": "img/q13016743-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3593,7 +3396,7 @@
       ],
       "id": "Q1968962",
       "nom": "Phu Pha Lek National Park",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3603,7 +3406,7 @@
       ],
       "id": "Q6363380",
       "nom": "Golden Jubilee Museum of Agriculture",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "memoire",
@@ -3614,7 +3417,7 @@
       "id": "Q13023627",
       "nom": "14 October 1973 Memorial",
       "thumb": "img/q13023627-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "nature",
@@ -3625,7 +3428,7 @@
       "id": "Q18324979",
       "nom": "Nang Rong waterfall",
       "thumb": "img/q18324979-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3636,7 +3439,7 @@
       "id": "Q1132057",
       "limite": 1,
       "nom": "Rayong Aquarium",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3646,7 +3449,7 @@
       ],
       "id": "Q4855200",
       "nom": "Bangkok Doll Museum",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3657,7 +3460,7 @@
       "id": "Q6579813",
       "nom": "M.R. Kukrit's House",
       "thumb": "img/q6579813-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3667,7 +3470,7 @@
       ],
       "id": "Q15959888",
       "nom": "Khon Kaen National Museum",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3677,31 +3480,41 @@
       ],
       "id": "Q19057544",
       "nom": "Bang Lang National Park",
-      "tier": "C"
+      "tier": "B"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.1115,
+        14.4784
+      ],
+      "id": "Q13018193",
+      "nom": "Dragon Museum",
+      "thumb": "img/q13018193-320.avif",
+      "tier": "B"
     },
     {
       "cat": "plage",
       "coord": [
-        98.3019,
-        8.1106
+        100.8794,
+        12.9319
       ],
-      "id": "Q13023452",
-      "limite": 1,
-      "nom": "Nai Yang beach",
-      "thumb": "img/q13023452-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "plage",
-      "coord": [
-        98.2922,
-        8.0081
-      ],
-      "id": "Q16306319",
+      "id": "Q49321024",
       "limite": 2,
-      "nom": "Bang Thao beach",
-      "thumb": "img/q16306319-320.avif",
-      "tier": "C"
+      "nom": "Pattaya Beach",
+      "thumb": "img/q49321024-320.avif",
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5613,
+        14.3477
+      ],
+      "id": "Q51710970",
+      "nom": "วัดบรมพุทธาราม",
+      "thumb": "img/q51710970-320.avif",
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3712,7 +3525,7 @@
       "id": "Q16305399",
       "nom": "Chan Royal Palace",
       "thumb": "img/q16305399-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3723,7 +3536,7 @@
       "id": "Q6359759",
       "nom": "Kamthieng House Museum",
       "thumb": "img/q6359759-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3733,17 +3546,28 @@
       ],
       "id": "Q34676125",
       "nom": "Nam Tok Mae Ya",
-      "tier": "C"
+      "tier": "B"
     },
     {
-      "cat": "memoire",
+      "cat": "patrimoine",
       "coord": [
-        98.4648,
-        19.2979
+        100.0694,
+        6.5339
       ],
-      "id": "osm:node/262424626",
-      "nom": "Memorial Bridge",
-      "tier": "C"
+      "id": "osm:node/5301483421",
+      "nom": "Fish",
+      "tier": "B"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.6322,
+        16.8664
+      ],
+      "id": "Q37358",
+      "nom": "Kaeng Song waterfall",
+      "thumb": "img/q37358-320.avif",
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3753,7 +3577,7 @@
       ],
       "id": "Q7374139",
       "nom": "Royal Elephant National Museum",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "nature",
@@ -3764,7 +3588,7 @@
       "id": "Q7188261",
       "nom": "parc national de Phu Sa Dok Bua",
       "thumb": "img/q7188261-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3775,7 +3599,7 @@
       "id": "Q13022383",
       "nom": "Rama VIII Park",
       "thumb": "img/q13022383-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3785,7 +3609,7 @@
       ],
       "id": "Q7200579",
       "nom": "Plai Nern Palace",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3795,7 +3619,7 @@
       ],
       "id": "Q55607011",
       "nom": "Chao Mae Thapthim Shrine, Wang Burapha",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3806,7 +3630,7 @@
       "id": "Q131669659",
       "nom": "Si Nakhon Khuean Khan Park and Botanical Garden",
       "thumb": "img/q131669659-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3816,7 +3640,7 @@
       ],
       "id": "Q48797664",
       "nom": "Samphran Elephant Ground & Zoo",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3827,7 +3651,7 @@
       "id": "Q7594781",
       "nom": "St Michael's Church, Songyae",
       "thumb": "img/q7594781-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3837,7 +3661,7 @@
       ],
       "id": "Q5642710",
       "nom": "Hall of Railway Heritage",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "plage",
@@ -3848,7 +3672,7 @@
       "id": "Q106818525",
       "limite": 2,
       "nom": "Wong Amat Beach",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3858,7 +3682,7 @@
       ],
       "id": "Q1314425",
       "nom": "U-Thong national museum",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3869,7 +3693,7 @@
       "id": "Q7709123",
       "nom": "Thai Human Imagery Museum",
       "thumb": "img/q7709123-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3880,7 +3704,7 @@
       "id": "Q16140933",
       "nom": "The First Presbyterian Church of Bangkok",
       "thumb": "img/q16140933-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3891,7 +3715,7 @@
       "id": "Q22306728",
       "nom": "Namtok Ngao National Park",
       "thumb": "img/q22306728-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3902,7 +3726,7 @@
       "id": "Q5118408",
       "nom": "Chuvit Garden",
       "thumb": "img/q5118408-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -3913,7 +3737,7 @@
       "id": "Q4855219",
       "nom": "Bangkok Noi Museum",
       "thumb": "img/q4855219-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3924,7 +3748,17 @@
       "id": "Q104655360",
       "limite": 2,
       "nom": "Suan Son Pradiphat",
-      "tier": "C"
+      "tier": "B"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.0128,
+        13.1512
+      ],
+      "id": "osm:node/5282377300",
+      "nom": "Elephant riding",
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3934,7 +3768,7 @@
       ],
       "id": "Q13580248",
       "nom": "Khao Sip Ha Chan National Park",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3946,7 +3780,7 @@
       "limite": 0,
       "nom": "Lam Nam Kra Buri National Park",
       "thumb": "img/q25197316-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3956,7 +3790,7 @@
       ],
       "id": "Q13024199",
       "nom": "Khao Nan National Park",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3966,7 +3800,7 @@
       ],
       "id": "Q13022355",
       "nom": "Nagaraphirom Park",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3977,7 +3811,7 @@
       "id": "Q13022104",
       "nom": "Gurdwara Sri Guru Singh Sabha",
       "thumb": "img/q13022104-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3988,7 +3822,7 @@
       "id": "Q116632430",
       "nom": "Pathumwananurak Park",
       "thumb": "img/q116632430-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -3998,7 +3832,7 @@
       ],
       "id": "Q2530020",
       "nom": "Chai Nat Bird Park",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -4009,7 +3843,7 @@
       "id": "Q26258361",
       "nom": "Beata Mundi Regina",
       "thumb": "img/q26258361-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -4020,7 +3854,7 @@
       "id": "Q7238480",
       "nom": "Prasart Museum",
       "thumb": "img/q7238480-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -4030,7 +3864,7 @@
       ],
       "id": "Q6583116",
       "nom": "Southeast Asian Ceramics Museum",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "nature",
@@ -4040,7 +3874,7 @@
       ],
       "id": "Q16307097",
       "nom": "parc national de Namtok Si Khit",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -4050,7 +3884,7 @@
       ],
       "id": "Q13022387",
       "nom": "Seri Thai Park",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -4060,7 +3894,7 @@
       ],
       "id": "Q7155885",
       "nom": "Pavilion of Regalia, Royal Decorations and Coins",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -4070,7 +3904,7 @@
       ],
       "id": "Q131324879",
       "nom": "Museum of Islamic Cultural Heritage and Al-Quran Learning Center",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "memoire",
@@ -4081,7 +3915,7 @@
       "id": "Q13024181",
       "nom": "King Rama II Memorial Park",
       "thumb": "img/q13024181-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -4091,7 +3925,7 @@
       ],
       "id": "Q13022456",
       "nom": "สะพานรัษฎาภิเศก",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -4101,7 +3935,7 @@
       ],
       "id": "Q11310084",
       "nom": "Jamjuree Art Gallery",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -4111,7 +3945,7 @@
       ],
       "id": "Q13018186",
       "nom": "Thai Flag Museum",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -4121,7 +3955,7 @@
       ],
       "id": "Q130542459",
       "nom": "Berlin Pharmaceutical Museum",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -4131,7 +3965,7 @@
       ],
       "id": "Q5530566",
       "nom": "Gem and Jewelry Museum",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -4141,7 +3975,7 @@
       ],
       "id": "Q21056570",
       "nom": "HMS Minstrel",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "plage",
@@ -4152,7 +3986,7 @@
       "id": "Q109849982",
       "limite": 2,
       "nom": "Saeng Chan Beach",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -4163,7 +3997,7 @@
       "id": "Q6896314",
       "nom": "Santiphap Park",
       "thumb": "img/q6896314-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "temple",
@@ -4174,7 +4008,7 @@
       "id": "Q3401339",
       "nom": "Prasat Beng",
       "thumb": "img/q3401339-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -4185,7 +4019,7 @@
       "id": "Q14469669",
       "nom": "Nakhon Ratchasima Zoo",
       "thumb": "img/q14469669-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -4195,94 +4029,29 @@
       ],
       "id": "Q109237442",
       "nom": "Lanna Folklife Museum",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        100.5734,
-        13.7785
+        101.8697,
+        12.61
       ],
-      "id": "Q137947701",
-      "nom": "Ganesha Shrine, Huai Khwang",
-      "thumb": "img/q137947701-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        102.1839,
-        12.5294
-      ],
-      "id": "Q34676373",
-      "nom": "Phlio waterfall",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        100.945,
-        19.0414
-      ],
-      "id": "Q13016169",
-      "nom": "Tat Luang waterfall",
-      "tier": "C"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        98.9187,
-        8.2376
-      ],
-      "id": "Q137802807",
-      "nom": "Huai To Waterfall",
-      "thumb": "img/q137802807-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        99.9672,
-        9.7748
-      ],
-      "id": "Q14217428",
-      "limite": 2,
-      "nom": "Haad Yao",
-      "thumb": "img/q14217428-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "plage",
-      "coord": [
-        98.2765,
-        7.9823
-      ],
-      "id": "Q49322446",
+      "id": "Q49320970",
       "limite": 0,
-      "nom": "Pansea Beach",
-      "tier": "C"
-    },
-    {
-      "cat": "plage",
-      "coord": [
-        100.067,
-        9.4777
-      ],
-      "id": "Q49324768",
-      "limite": 1,
-      "nom": "Silver Beach",
-      "thumb": "img/q49324768-320.avif",
-      "tier": "C"
+      "nom": "หาดคุ้งวิมาน",
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        98.9253,
-        18.7478
+        100.9048,
+        12.8679
       ],
-      "id": "Q16434564",
-      "nom": "Royal Park Rajapruek",
-      "tier": "C"
+      "id": "Q16306287",
+      "limite": 1,
+      "nom": "ตลาดน้ำ 4 ภาค พัทยา",
+      "tier": "B"
     },
     {
       "cat": "temple",
@@ -4293,7 +4062,7 @@
       "id": "Q578483",
       "nom": "Prasat Phum Pon",
       "thumb": "img/q578483-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -4303,7 +4072,7 @@
       ],
       "id": "Q807015",
       "nom": "Banyan Valley Cave",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "temple",
@@ -4314,7 +4083,7 @@
       "id": "Q3401338",
       "nom": "Prasat Ban Phluang",
       "thumb": "img/q3401338-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -4324,7 +4093,7 @@
       ],
       "id": "Q6411976",
       "nom": "King Rama VI Museum",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -4335,7 +4104,7 @@
       "id": "Q6632283",
       "nom": "Science Center for Education",
       "thumb": "img/q6632283-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -4345,7 +4114,7 @@
       ],
       "id": "Q7767502",
       "nom": "The Supreme Artist Hall",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "plage",
@@ -4357,7 +4126,7 @@
       "limite": 1,
       "nom": "Narathat Beach",
       "thumb": "img/q6965451-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -4367,7 +4136,7 @@
       ],
       "id": "Q135654958",
       "nom": "Chak Phupha Su Maha Nathee Park",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "temple",
@@ -4378,7 +4147,7 @@
       "id": "Q3401335",
       "nom": "Prasat Ban Phlai",
       "thumb": "img/q3401335-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "temple",
@@ -4390,7 +4159,7 @@
       "limite": 2,
       "nom": "Prasat Ta Muen",
       "thumb": "img/q549717-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -4400,7 +4169,7 @@
       ],
       "id": "Q7410108",
       "nom": "Samphanthawong Museum",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -4411,7 +4180,7 @@
       "id": "Q6940824",
       "nom": "Museum of Counterfeit Goods",
       "thumb": "img/q6940824-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "temple",
@@ -4422,7 +4191,7 @@
       "id": "Q3401360",
       "nom": "Prasat Prang Ku",
       "thumb": "img/q3401360-320.avif",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "musee",
@@ -4432,7 +4201,7 @@
       ],
       "id": "Q30715920",
       "nom": "Queen Savang Vadhana Museum",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -4442,7 +4211,7 @@
       ],
       "id": "Q5636296",
       "nom": "H Gallery",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "patrimoine",
@@ -4452,7 +4221,7 @@
       ],
       "id": "Q7682588",
       "nom": "Tang's Gallery",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "cat": "temple",
@@ -4530,6 +4299,17 @@
       "tier": "C"
     },
     {
+      "cat": "marche",
+      "coord": [
+        100.5761,
+        13.6803
+      ],
+      "id": "Q18398194",
+      "nom": "Bang Nam Phueng Floating Market",
+      "thumb": "img/q18398194-320.avif",
+      "tier": "C"
+    },
+    {
       "cat": "patrimoine",
       "coord": [
         99.0039,
@@ -4537,6 +4317,47 @@
       ],
       "id": "Q131598232",
       "nom": "First Church of Chiang Mai",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.6538,
+        13.5127
+      ],
+      "id": "osm:node/1812250163",
+      "limite": 1,
+      "nom": "บางปู",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.3729,
+        12.3828
+      ],
+      "id": "osm:node/2101006213",
+      "nom": "Mushroom",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.75,
+        20.1111
+      ],
+      "id": "osm:node/2148604082",
+      "nom": "จุดชมวิว",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0697,
+        6.5332
+      ],
+      "id": "osm:node/5301483284",
+      "nom": "Crab",
       "tier": "C"
     },
     {
@@ -4569,6 +4390,17 @@
       ],
       "id": "Q131443158",
       "nom": "Chiang Mai Philatelic Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        102.4946,
+        15.225
+      ],
+      "id": "Q3330693",
+      "nom": "Phimai national museum",
+      "thumb": "img/q3330693-320.avif",
       "tier": "C"
     },
     {
@@ -4720,6 +4552,18 @@
     {
       "cat": "patrimoine",
       "coord": [
+        100.0358,
+        9.7923
+      ],
+      "id": "Q5636460",
+      "limite": 0,
+      "nom": "Hat Khuat",
+      "thumb": "img/q5636460-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         98.9821,
         18.8136
       ],
@@ -4846,6 +4690,17 @@
       "tier": "C"
     },
     {
+      "cat": "nature",
+      "coord": [
+        98.9446,
+        18.812
+      ],
+      "id": "Q141445952",
+      "nom": "Huay Kaew Waterfall",
+      "thumb": "img/q141445952-320.avif",
+      "tier": "C"
+    },
+    {
       "cat": "musee",
       "coord": [
         103.2362,
@@ -4879,41 +4734,42 @@
     {
       "cat": "patrimoine",
       "coord": [
-        98.0725,
-        17.535
+        100.0574,
+        9.7473
       ],
-      "id": "osm:node/798823439",
-      "nom": "Lookout",
+      "id": "osm:node/1855200380",
+      "limite": 2,
+      "nom": "พระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยู่หัว",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        102.3729,
-        12.3828
+        101.0954,
+        14.6445
       ],
-      "id": "osm:node/2101006213",
-      "nom": "Mushroom",
+      "id": "osm:node/2412639952",
+      "nom": "ผาเสด็จ",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        100.8397,
-        18.3683
+        101.2055,
+        14.6431
       ],
-      "id": "osm:node/2685355771",
-      "nom": "Pha Chu",
+      "id": "osm:node/2841982991",
+      "nom": "น้ำตกมวกเหล็ก",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        97.8855,
-        18.1647
+        100.9638,
+        12.7604
       ],
-      "id": "osm:node/3114363329",
-      "nom": "Salawin National Park",
+      "id": "osm:node/3250488936",
+      "nom": "Vineyard",
       "tier": "C"
     },
     {
@@ -4927,34 +4783,43 @@
       "tier": "C"
     },
     {
-      "cat": "temple",
+      "cat": "patrimoine",
       "coord": [
-        98.3361,
-        7.8464
+        100.0328,
+        9.5555
       ],
-      "id": "osm:node/4205169392",
-      "nom": "Wat Chalong Temple",
+      "id": "osm:node/4457703301",
+      "nom": "หลวงปู่ทวด",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        98.9317,
-        18.9256
+        102.7694,
+        16.6553
       ],
-      "id": "osm:node/4264568393",
-      "nom": "Elephant Poopoopaper Park",
+      "id": "osm:node/4732243421",
+      "nom": "ปราสาท",
       "tier": "C"
     },
     {
       "cat": "patrimoine",
       "coord": [
-        99.0456,
-        7.6452
+        101.1822,
+        5.9773
       ],
-      "id": "osm:node/4826561127",
-      "limite": 1,
-      "nom": "Lighthouse",
+      "id": "osm:node/4750058924",
+      "nom": "ทะเลหมอกอัยเยอร์เวง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.1122,
+        12.6065
+      ],
+      "id": "osm:node/5329092419",
+      "nom": "อัญมณี",
       "tier": "C"
     },
     {
@@ -4996,6 +4861,29 @@
       ],
       "id": "Q15707819",
       "nom": "parc national Chaloem Phra Kiat Thai Prachan",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0598,
+        9.5234
+      ],
+      "id": "Q2094487",
+      "limite": 1,
+      "nom": "Chaweng",
+      "thumb": "img/q2094487-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0255,
+        9.5621
+      ],
+      "id": "Q90023166",
+      "limite": 2,
+      "nom": "Bo Phut",
       "tier": "C"
     },
     {
@@ -5207,6 +5095,17 @@
       "tier": "C"
     },
     {
+      "cat": "temple",
+      "coord": [
+        99.7056,
+        17.0169
+      ],
+      "id": "Q15743939",
+      "nom": "Noen Prasat",
+      "thumb": "img/q15743939-320.avif",
+      "tier": "C"
+    },
+    {
       "cat": "patrimoine",
       "coord": [
         99.4232,
@@ -5363,6 +5262,53 @@
       ],
       "id": "Q12664115",
       "nom": "Mae Tho National Park",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.6954,
+        8.4208
+      ],
+      "id": "Q19772214",
+      "nom": "Khao Luang National Park",
+      "thumb": "img/q19772214-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.0823,
+        9.5724
+      ],
+      "id": "Q14211506",
+      "limite": 1,
+      "nom": "Choeng Mon",
+      "thumb": "img/q14211506-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3228,
+        7.7726
+      ],
+      "id": "Q14217890",
+      "limite": 1,
+      "nom": "Rawai",
+      "thumb": "img/q14217890-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        98.8114,
+        8.0419
+      ],
+      "id": "Q49322259",
+      "limite": 1,
+      "nom": "Noppharat Thara Beach",
+      "thumb": "img/q49322259-320.avif",
       "tier": "C"
     },
     {
@@ -5998,17 +5944,6 @@
       "tier": "C"
     },
     {
-      "cat": "musee",
-      "coord": [
-        100.1115,
-        14.4784
-      ],
-      "id": "Q13018193",
-      "nom": "Dragon Museum",
-      "thumb": "img/q13018193-320.avif",
-      "tier": "C"
-    },
-    {
       "cat": "nature",
       "coord": [
         98.6706,
@@ -6197,6 +6132,18 @@
       "tier": "C"
     },
     {
+      "cat": "plage",
+      "coord": [
+        98.3019,
+        8.1106
+      ],
+      "id": "Q13023452",
+      "limite": 1,
+      "nom": "Nai Yang beach",
+      "thumb": "img/q13023452-320.avif",
+      "tier": "C"
+    },
+    {
       "cat": "patrimoine",
       "coord": [
         100.0047,
@@ -6220,6 +6167,17 @@
       "tier": "C"
     },
     {
+      "cat": "patrimoine",
+      "coord": [
+        98.2972,
+        8.1467
+      ],
+      "id": "Q14223640",
+      "limite": 1,
+      "nom": "Mai Khao",
+      "tier": "C"
+    },
+    {
       "cat": "plage",
       "coord": [
         98.3057,
@@ -6229,6 +6187,18 @@
       "limite": 0,
       "nom": "Nai Harn beach",
       "thumb": "img/q14226240-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2783,
+        7.9759
+      ],
+      "id": "Q14925036",
+      "limite": 1,
+      "nom": "Surin",
+      "thumb": "img/q14925036-320.avif",
       "tier": "C"
     },
     {
@@ -6246,13 +6216,24 @@
     {
       "cat": "plage",
       "coord": [
-        100.8794,
-        12.9319
+        98.2922,
+        8.0081
       ],
-      "id": "Q49321024",
+      "id": "Q16306319",
       "limite": 2,
-      "nom": "Pattaya Beach",
-      "thumb": "img/q49321024-320.avif",
+      "nom": "Bang Thao beach",
+      "thumb": "img/q16306319-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        99.9633,
+        12.5428
+      ],
+      "id": "Q16306333",
+      "nom": "Hua Hin beach",
+      "thumb": "img/q16306333-320.avif",
       "tier": "C"
     },
     {
@@ -6452,17 +6433,6 @@
       "id": "Q108821678",
       "nom": "ปฐมบรมราชานุสรณ์",
       "thumb": "img/q108821678-320.avif",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.5613,
-        14.3477
-      ],
-      "id": "Q51710970",
-      "nom": "วัดบรมพุทธาราม",
-      "thumb": "img/q51710970-320.avif",
       "tier": "C"
     },
     {
@@ -7115,6 +7085,16 @@
       "tier": "C"
     },
     {
+      "cat": "temple",
+      "coord": [
+        100.2948,
+        16.4123
+      ],
+      "id": "Q113638780",
+      "nom": "Wat Mahathat",
+      "tier": "C"
+    },
+    {
       "cat": "patrimoine",
       "coord": [
         99.99,
@@ -7197,6 +7177,17 @@
       "id": "Q137947495",
       "nom": "Thewalai Khanet",
       "thumb": "img/q137947495-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.5734,
+        13.7785
+      ],
+      "id": "Q137947701",
+      "nom": "Ganesha Shrine, Huai Khwang",
+      "thumb": "img/q137947701-320.avif",
       "tier": "C"
     },
     {
@@ -8687,6 +8678,16 @@
       "tier": "C"
     },
     {
+      "cat": "nature",
+      "coord": [
+        102.1839,
+        12.5294
+      ],
+      "id": "Q34676373",
+      "nom": "Phlio waterfall",
+      "tier": "C"
+    },
+    {
       "cat": "patrimoine",
       "coord": [
         101.0758,
@@ -9094,6 +9095,16 @@
       ],
       "id": "Q34676807",
       "nom": "Nam Tok Tha Chana",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        100.945,
+        19.0414
+      ],
+      "id": "Q13016169",
+      "nom": "Tat Luang waterfall",
       "tier": "C"
     },
     {
@@ -9549,6 +9560,16 @@
       ],
       "id": "Q34760710",
       "nom": "Q34760710",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.9887,
+        18.8858
+      ],
+      "id": "Q34843468",
+      "nom": "Mae Sa Waterfall",
       "tier": "C"
     },
     {
@@ -10382,6 +10403,17 @@
     {
       "cat": "nature",
       "coord": [
+        98.9187,
+        8.2376
+      ],
+      "id": "Q137802807",
+      "nom": "Huai To Waterfall",
+      "thumb": "img/q137802807-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
         101.16,
         6.0083
       ],
@@ -10425,6 +10457,30 @@
     {
       "cat": "patrimoine",
       "coord": [
+        99.9729,
+        9.786
+      ],
+      "id": "Q14217427",
+      "limite": 1,
+      "nom": "Haad Salad",
+      "thumb": "img/q14217427-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9672,
+        9.7748
+      ],
+      "id": "Q14217428",
+      "limite": 2,
+      "nom": "Haad Yao",
+      "thumb": "img/q14217428-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         99.915,
         9.5706
       ],
@@ -10442,6 +10498,28 @@
       "id": "Q14226243",
       "limite": 1,
       "nom": "Nai Thon and Nai Yang",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.833,
+        8.019
+      ],
+      "id": "Q14236992",
+      "limite": 2,
+      "nom": "Ton Sai",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9344,
+        9.5009
+      ],
+      "id": "Q15838779",
+      "limite": 0,
+      "nom": "Lipa Noi",
       "tier": "C"
     },
     {
@@ -10498,6 +10576,7 @@
       "id": "Q49322138",
       "limite": 1,
       "nom": "Q49322138",
+      "thumb": "img/q49322138-320.avif",
       "tier": "C"
     },
     {
@@ -10531,6 +10610,28 @@
       "id": "Q49322181",
       "limite": 1,
       "nom": "Q49322181",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9651,
+        9.5817
+      ],
+      "id": "Q49322313",
+      "limite": 0,
+      "nom": "Ko Samui",
+      "tier": "C"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        98.2765,
+        7.9823
+      ],
+      "id": "Q49322446",
+      "limite": 0,
+      "nom": "Pansea Beach",
       "tier": "C"
     },
     {
@@ -10596,6 +10697,17 @@
       "id": "Q49320920",
       "limite": 0,
       "nom": "หาดอ่าวเคย",
+      "tier": "C"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        98.8213,
+        8.0316
+      ],
+      "id": "Q49320921",
+      "limite": 2,
+      "nom": "Ao Nang Beach",
       "tier": "C"
     },
     {
@@ -10716,6 +10828,7 @@
       ],
       "id": "Q49320940",
       "nom": "Q49320940",
+      "thumb": "img/q49320940-320.avif",
       "tier": "C"
     },
     {
@@ -10793,17 +10906,6 @@
       "id": "Q49320965",
       "limite": 0,
       "nom": "หาดคลองเจ้า",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        101.8697,
-        12.61
-      ],
-      "id": "Q49320970",
-      "limite": 0,
-      "nom": "หาดคุ้งวิมาน",
       "tier": "C"
     },
     {
@@ -11358,6 +11460,7 @@
       "id": "Q49321479",
       "limite": 1,
       "nom": "Karon Noi Beach",
+      "thumb": "img/q49321479-320.avif",
       "tier": "C"
     },
     {
@@ -11429,6 +11532,18 @@
     {
       "cat": "plage",
       "coord": [
+        100.067,
+        9.4777
+      ],
+      "id": "Q49324768",
+      "limite": 1,
+      "nom": "Silver Beach",
+      "thumb": "img/q49324768-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "plage",
+      "coord": [
         98.4257,
         7.8744
       ],
@@ -11479,6 +11594,7 @@
       "id": "Q53709835",
       "limite": 1,
       "nom": "Khlong Khong Beach",
+      "thumb": "img/q53709835-320.avif",
       "tier": "C"
     },
     {
@@ -11490,6 +11606,7 @@
       "id": "Q53844658",
       "limite": 0,
       "nom": "Ba Kantiang Beach",
+      "thumb": "img/q53844658-320.avif",
       "tier": "C"
     },
     {
@@ -11501,6 +11618,7 @@
       "id": "Q54152532",
       "limite": 1,
       "nom": "Klong Dao Beach",
+      "thumb": "img/q54152532-320.avif",
       "tier": "C"
     },
     {
@@ -11512,6 +11630,19 @@
       "id": "Q54352387",
       "limite": 1,
       "nom": "Khlong Nin Beach",
+      "thumb": "img/q54352387-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "plage",
+      "coord": [
+        99.0316,
+        7.6113
+      ],
+      "id": "Q54459596",
+      "limite": 1,
+      "nom": "Phra Ae Beach",
+      "thumb": "img/q54459596-320.avif",
       "tier": "C"
     },
     {
@@ -11523,6 +11654,7 @@
       "id": "Q54914088",
       "limite": 1,
       "nom": "Relax Bay Beach",
+      "thumb": "img/q54914088-320.avif",
       "tier": "C"
     },
     {
@@ -11533,6 +11665,7 @@
       ],
       "id": "Q98907771",
       "nom": "Nai Phlao Beach",
+      "thumb": "img/q98907771-320.avif",
       "tier": "C"
     },
     {
@@ -11544,6 +11677,7 @@
       "id": "Q110518315",
       "limite": 1,
       "nom": "Banana beach",
+      "thumb": "img/q110518315-320.avif",
       "tier": "C"
     },
     {
@@ -11555,6 +11689,7 @@
       "id": "Q136030374",
       "limite": 1,
       "nom": "Bang Hoi Beach",
+      "thumb": "img/q136030374-320.avif",
       "tier": "C"
     },
     {
@@ -11565,6 +11700,7 @@
       ],
       "id": "Q17341660",
       "nom": "Krommaluang Prachaksinlapakhom Monument",
+      "thumb": "img/q17341660-320.avif",
       "tier": "C"
     },
     {
@@ -11585,6 +11721,7 @@
       ],
       "id": "Q106498718",
       "nom": "Phruetsapha Prachatham Memorial",
+      "thumb": "img/q106498718-320.avif",
       "tier": "C"
     },
     {
@@ -11606,6 +11743,7 @@
       ],
       "id": "Q134082922",
       "nom": "Hem Anusson",
+      "thumb": "img/q134082922-320.avif",
       "tier": "C"
     },
     {
@@ -11616,6 +11754,7 @@
       ],
       "id": "Q134082978",
       "nom": "Rangsi Vadhana",
+      "thumb": "img/q134082978-320.avif",
       "tier": "C"
     },
     {
@@ -11626,6 +11765,7 @@
       ],
       "id": "Q134083010",
       "nom": "Chao Chom Manda Yoi Memorial, Wat Ratchabophit Royal Cemetery",
+      "thumb": "img/q134083010-320.avif",
       "tier": "C"
     },
     {
@@ -11636,6 +11776,7 @@
       ],
       "id": "Q134083056",
       "nom": "Dara Rasmi Mausoleum, Wat Ratchabophit Royal Cemetery",
+      "thumb": "img/q134083056-320.avif",
       "tier": "C"
     },
     {
@@ -11646,6 +11787,7 @@
       ],
       "id": "Q134083468",
       "nom": "Sunandanusavari",
+      "thumb": "img/q134083468-320.avif",
       "tier": "C"
     },
     {
@@ -11656,6 +11798,7 @@
       ],
       "id": "Q134084086",
       "nom": "Queen Sunanda Kumariratana Memorial, Saranrom Park",
+      "thumb": "img/q134084086-320.avif",
       "tier": "C"
     },
     {
@@ -11666,6 +11809,7 @@
       ],
       "id": "Q134084591",
       "nom": "Saovabha Praditsathan",
+      "thumb": "img/q134084591-320.avif",
       "tier": "C"
     },
     {
@@ -11676,6 +11820,7 @@
       ],
       "id": "Q134085092",
       "nom": "Sukhumala Naruemit",
+      "thumb": "img/q134085092-320.avif",
       "tier": "C"
     },
     {
@@ -11686,6 +11831,7 @@
       ],
       "id": "Q134085539",
       "nom": "Chao Chom Manda Talap Memorial, Wat Ratchabophit Royal Cemetery",
+      "thumb": "img/q134085539-320.avif",
       "tier": "C"
     },
     {
@@ -11696,6 +11842,7 @@
       ],
       "id": "Q134085907",
       "nom": "On Anusson 2476",
+      "thumb": "img/q134085907-320.avif",
       "tier": "C"
     },
     {
@@ -11706,6 +11853,7 @@
       ],
       "id": "Q134086143",
       "nom": "Chao Chom Manda Chum Memorial, Wat Ratchabophit Royal Cemetery",
+      "thumb": "img/q134086143-320.avif",
       "tier": "C"
     },
     {
@@ -11716,6 +11864,7 @@
       ],
       "id": "Q134086903",
       "nom": "Chao Chom Manda Uam Memorial, Wat Ratchabophit Royal Cemetery",
+      "thumb": "img/q134086903-320.avif",
       "tier": "C"
     },
     {
@@ -11726,6 +11875,7 @@
       ],
       "id": "Q134086997",
       "nom": "Chhatr-jayanusson 2480",
+      "thumb": "img/q134086997-320.avif",
       "tier": "C"
     },
     {
@@ -11736,6 +11886,7 @@
       ],
       "id": "Q134087066",
       "nom": "Chao Chom Manda Nueang Memorial, Wat Ratchabophit Royal Cemetery",
+      "thumb": "img/q134087066-320.avif",
       "tier": "C"
     },
     {
@@ -11746,6 +11897,7 @@
       ],
       "id": "Q134087108",
       "nom": "Sarira Nithan",
+      "thumb": "img/q134087108-320.avif",
       "tier": "C"
     },
     {
@@ -11756,6 +11908,7 @@
       ],
       "id": "Q134087138",
       "nom": "Isariyabhorn Mausoleum, Wat Ratchabophit Royal Cemetery",
+      "thumb": "img/q134087138-320.avif",
       "tier": "C"
     },
     {
@@ -11766,6 +11919,7 @@
       ],
       "id": "Q134087230",
       "nom": "Lopburi style triple-spire Prang, Wat Ratchabophit Royal Cemetery",
+      "thumb": "img/q134087230-320.avif",
       "tier": "C"
     },
     {
@@ -11776,6 +11930,7 @@
       ],
       "id": "Q134087242",
       "nom": "Wihan Noi, Wat Ratchabopit Royal Cemetery",
+      "thumb": "img/q134087242-320.avif",
       "tier": "C"
     },
     {
@@ -11786,6 +11941,7 @@
       ],
       "id": "Q134087260",
       "nom": "Chao Chom Manda Sae Mausoleum, Wat Ratchabophit Royal Cemetery",
+      "thumb": "img/q134087260-320.avif",
       "tier": "C"
     },
     {
@@ -11796,6 +11952,7 @@
       ],
       "id": "Q134087277",
       "nom": "Oraongka Ankayuba Memorial, Wat Ratchabophit Royal Cemetery",
+      "thumb": "img/q134087277-320.avif",
       "tier": "C"
     },
     {
@@ -11883,6 +12040,16 @@
     {
       "cat": "patrimoine",
       "coord": [
+        98.9253,
+        18.7478
+      ],
+      "id": "Q16434564",
+      "nom": "Royal Park Rajapruek",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         101.3075,
         12.665
       ],
@@ -11898,6 +12065,7 @@
       ],
       "id": "Q66372354",
       "nom": "Chaloem Phra Kiat 80th year Park",
+      "thumb": "img/q66372354-320.avif",
       "tier": "C"
     },
     {
@@ -11908,6 +12076,7 @@
       ],
       "id": "Q98907713",
       "nom": "Rama IX Park",
+      "thumb": "img/q98907713-320.avif",
       "tier": "C"
     },
     {
@@ -11918,6 +12087,7 @@
       ],
       "id": "Q109650329",
       "nom": "Hat Yai Municipal Park",
+      "thumb": "img/q109650329-320.avif",
       "tier": "C"
     },
     {
@@ -11938,17 +12108,7 @@
       ],
       "id": "Q142203319",
       "nom": "Dusit Arun at Dusit Central Park",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.9048,
-        12.8679
-      ],
-      "id": "Q16306287",
-      "limite": 1,
-      "nom": "ตลาดน้ำ 4 ภาค พัทยา",
+      "thumb": "img/q142203319-320.avif",
       "tier": "C"
     },
     {
@@ -11989,6 +12149,7 @@
       ],
       "id": "Q43852236",
       "nom": "วัดหมื่นพริก",
+      "thumb": "img/q43852236-320.avif",
       "tier": "C"
     },
     {
@@ -12091,6 +12252,16 @@
       ],
       "id": "osm:node/261548236",
       "nom": "น้ำตกแม่กำปอง",
+      "tier": "C"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        98.4648,
+        19.2979
+      ],
+      "id": "osm:node/262424626",
+      "nom": "Memorial Bridge",
       "tier": "C"
     },
     {
@@ -12519,6 +12690,16 @@
       ],
       "id": "osm:node/795805537",
       "nom": "Doi Hua Mot lookout",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.0725,
+        17.535
+      ],
+      "id": "osm:node/798823439",
+      "nom": "Lookout",
       "tier": "C"
     },
     {
@@ -13781,17 +13962,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        100.6538,
-        13.5127
-      ],
-      "id": "osm:node/1812250163",
-      "limite": 1,
-      "nom": "บางปู",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         99.8046,
         9.3118
       ],
@@ -13871,17 +14041,6 @@
       ],
       "id": "osm:node/1854059804",
       "nom": "น้ำตกธารารักษ์",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.0574,
-        9.7473
-      ],
-      "id": "osm:node/1855200380",
-      "limite": 2,
-      "nom": "พระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยู่หัว",
       "tier": "C"
     },
     {
@@ -14310,16 +14469,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        99.75,
-        20.1111
-      ],
-      "id": "osm:node/2148604082",
-      "nom": "จุดชมวิว",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         99.8685,
         20.1199
       ],
@@ -14703,16 +14852,6 @@
     {
       "cat": "patrimoine",
       "coord": [
-        101.0954,
-        14.6445
-      ],
-      "id": "osm:node/2412639952",
-      "nom": "ผาเสด็จ",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
         101.8236,
         6.4282
       ],
@@ -14930,6 +15069,16 @@
       ],
       "id": "osm:node/2488959422",
       "nom": "Maekampong Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.9283,
+        13.1028
+      ],
+      "id": "osm:node/2510353917",
+      "nom": "Golden Buddha",
       "tier": "C"
     },
     {
@@ -15545,6 +15694,16 @@
     {
       "cat": "patrimoine",
       "coord": [
+        100.8397,
+        18.3683
+      ],
+      "id": "osm:node/2685355771",
+      "nom": "Pha Chu",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         98.464,
         8.6915
       ],
@@ -15661,16 +15820,6 @@
       ],
       "id": "osm:node/2825911022",
       "nom": "จุดชมวิวลมแชลิวแว",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        101.2055,
-        14.6431
-      ],
-      "id": "osm:node/2841982991",
-      "nom": "น้ำตกมวกเหล็ก",
       "tier": "C"
     },
     {
@@ -15849,6 +15998,16 @@
     {
       "cat": "patrimoine",
       "coord": [
+        97.8855,
+        18.1647
+      ],
+      "id": "osm:node/3114363329",
+      "nom": "Salawin National Park",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         103.9921,
         18.1421
       ],
@@ -16015,16 +16174,6 @@
       ],
       "id": "osm:node/3250488935",
       "nom": "Gold Mountain Buddha",
-      "tier": "C"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        100.9638,
-        12.7604
-      ],
-      "id": "osm:node/3250488936",
-      "nom": "Vineyard",
       "tier": "C"
     },
     {
@@ -17063,6 +17212,87 @@
       ],
       "id": "osm:node/4123095092",
       "nom": "ถ้ำเขาวังทอง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.3131,
+        16.4947
+      ],
+      "id": "osm:node/4131533857",
+      "nom": "น้ำตกตาดโตน",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5184,
+        16.5081
+      ],
+      "id": "osm:node/4133342790",
+      "nom": "วัดอาวาสใหญ่",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5109,
+        16.4968
+      ],
+      "id": "osm:node/4133342793",
+      "nom": "วัดตะแบก",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5135,
+        16.5082
+      ],
+      "id": "osm:node/4133352490",
+      "nom": "วัดริมทาง",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.5164,
+        16.494
+      ],
+      "id": "osm:node/4133352493",
+      "nom": "วัดดงอ้อย",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.3814,
+        7.8251
+      ],
+      "id": "osm:node/4135940348",
+      "limite": 0,
+      "nom": "Khao Khad sea view",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        99.997,
+        9.4707
+      ],
+      "id": "osm:node/4143980692",
+      "nom": "Free viewpoint",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        100.9468,
+        12.9528
+      ],
+      "id": "osm:node/4144201380",
+      "nom": "Air Plane",
       "tier": "C"
     }
   ],

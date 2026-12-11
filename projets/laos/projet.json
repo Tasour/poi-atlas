@@ -1,0 +1,66 @@
+{
+ "version": "1.0",
+ "slug": "laos",
+ "nom": "Laos",
+ "nom_en": "Laos",
+ "pays_qid": "Q819",
+ "bbox": [
+  100.1,
+  13.9,
+  107.7,
+  22.5
+ ],
+ "langues": [
+  "fr",
+  "en",
+  "lo"
+ ],
+ "devise": "LAK",
+ "genere_le": "2026-12-11",
+ "unesco": [
+  {
+   "nom": "Champasak cultural landscape",
+   "qid": "Q3888860",
+   "coord": [
+    14.83333333,
+    105.8
+   ]
+  },
+  {
+   "nom": "Hin Nam No National Protected Area",
+   "qid": "Q5765542",
+   "coord": [
+    17.4583,
+    105.9333
+   ]
+  },
+  {
+   "nom": "Luang Prabang",
+   "qid": "Q190165",
+   "coord": [
+    19.89,
+    102.134722222
+   ]
+  },
+  {
+   "nom": "parc national de Phong Nha-Kẻ Bàng",
+   "qid": "Q23513",
+   "coord": [
+    17.533333333,
+    106.15
+   ]
+  },
+  {
+   "nom": "Plaine des Jarres",
+   "qid": "Q870258",
+   "coord": [
+    19.431111111,
+    103.1525
+   ]
+  }
+ ],
+ "transport": {
+  "corridors": [],
+  "mode": "route seule"
+ }
+}

@@ -17,28 +17,100 @@
  "genere_le": "2026-12-11",
  "unesco": [
   {
-   "nom": "Ville historique d'Ayutthaya",
-   "qid": "Q194949"
+   "nom": "Ban Chiang",
+   "qid": "Q584125",
+   "coord": [
+    103.358333333,
+    17.548611111
+   ]
   },
   {
-   "nom": "Ville historique de Sukhothaï",
-   "qid": "Q199923"
+   "nom": "complexe des forêts de Kaeng Krachan",
+   "qid": "Q37636297",
+   "coord": [
+    99.400166666,
+    12.865666666
+   ]
   },
   {
-   "nom": "Sanctuaire de faune de Thung Yai–Huai Kha Khaeng",
-   "qid": "Q594754"
+   "nom": "complexe forestier de Dong Phayayen-Khao Yai",
+   "qid": "Q16963852",
+   "coord": [
+    102.05,
+    14.33
+   ]
   },
   {
-   "nom": "Site archéologique de Ban Chiang",
-   "qid": "Q176311"
+   "nom": "Historic City of Ayutthaya",
+   "qid": "Q111905239",
+   "coord": [
+    100.560555555,
+    14.347777777
+   ]
   },
   {
-   "nom": "Parc historique de Phimai",
-   "qid": "Q1203059"
+   "nom": "Historic Town of Sukhothai and Associated Historic Towns",
+   "qid": "Q865097",
+   "coord": [
+    99.70361111,
+    17.02111111
+   ]
   },
   {
-   "nom": "Forêts de Dong Phayayen–Khao Yai",
-   "qid": "Q594718"
+   "nom": "Parc historique d'Ayutthaya",
+   "qid": "Q1025100",
+   "coord": [
+    100.5575086,
+    14.351626
+   ]
+  },
+  {
+   "nom": "parc historique de Sri Thep",
+   "qid": "Q1517758",
+   "coord": [
+    101.15009308,
+    15.46658533
+   ]
+  },
+  {
+   "nom": "Phra Ratchawang Boran",
+   "qid": "Q542923",
+   "coord": [
+    100.55833333,
+    14.35861111
+   ]
+  },
+  {
+   "nom": "Phu Phrabat, un témoignage de la tradition des pierres Sema de la période de Dvaravati",
+   "qid": "Q127935365",
+   "coord": [
+    102.356277777,
+    17.731055555
+   ]
+  },
+  {
+   "nom": "sanctuaires de faune de Thung Yai-Huai Kha Khaeng",
+   "qid": "Q15725130",
+   "coord": [
+    98.91667,
+    15.33333
+   ]
+  },
+  {
+   "nom": "Thung Yai",
+   "qid": "Q422995",
+   "coord": [
+    98.916666666,
+    15.333333333
+   ]
+  },
+  {
+   "nom": "Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat",
+   "qid": "Q2552354",
+   "coord": [
+    99.966666666,
+    8.411388888
+   ]
   }
  ],
  "transport": {

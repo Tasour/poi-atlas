@@ -51,15 +51,36 @@ export const UNESCO = {
 /**
  * Calcule le certificat. Fonction **pure** vis-à-vis des fichiers qu'on lui passe.
  */
-export function calculerCertificat({ master, pool, listings = [], saturation = null, khmer = null, slug = 'cambodge' }) {
+export function calculerCertificat({ master, pool, listings = [], saturation = null, khmer = null, slug = 'cambodge', fiche = null }) {
   const pois = master.pois ?? [];
   const lignes = [];
   const admis = (pool?.entites ?? []).filter((e) => e.statut === 'admis');
   const publie = (id, nom) => pois.some((p) => p.id === id || memeLieu(p.nom, nom));
 
   // --- ce qui dépend de notre travail : bloquant
-  const unesco = UNESCO[slug] ?? [];
-  const unescoTrouves = unesco.filter((u) => publie(null, u.nom));
+  // La liste UNESCO vient de la **fiche du projet** (résolue depuis Wikidata), pas d'une
+  // table codée en dur qui ne connaissait que le Cambodge : la Thaïlande affichait « 0/0 ».
+  const unesco = (fiche?.unesco?.length ? fiche.unesco : UNESCO[slug]) ?? [];
+  // Un site UNESCO peut être publié sous un autre identifiant (souvent `osm:…`) : le
+  // certifier par QID seul affichait « 0/6 » alors qu'Ayutthaya et Ban Chiang étaient sur
+  // la carte. On accepte donc l'identifiant **ou** un nom qui se correspond.
+  // Un site UNESCO est « couvert » si un POI publié porte son identifiant, porte son nom,
+  // ou se trouve à moins de 2 km de sa coordonnée. Le troisième critère est celui qui
+  // compte : le vivier contient souvent le temple voisin, pas l'entité « parc historique »,
+  // et exiger l'identifiant affichait « 0/12 » alors qu'Ayutthaya était sur la carte.
+  const distanceKm = (a, b) => {
+    const [lon1, lat1] = a;
+    const [lon2, lat2] = b;
+    const dLat = ((lat2 - lat1) * Math.PI) / 180;
+    const dLon = ((lon2 - lon1) * Math.PI) / 180;
+    const h = Math.sin(dLat / 2) ** 2 + Math.cos((lat1 * Math.PI) / 180) * Math.cos((lat2 * Math.PI) / 180) * Math.sin(dLon / 2) ** 2;
+    return 2 * 6371 * Math.asin(Math.min(1, Math.sqrt(h)));
+  };
+  const unescoTrouves = unesco.filter(
+    (u) =>
+      publie(u.id ?? u.qid ?? null, u.nom) ||
+      (Array.isArray(u.coord) && pois.some((p) => Array.isArray(p.coord) && distanceKm(p.coord, u.coord) <= 2)),
+  );
   lignes.push({
     id: 'unesco',
     bloquant: true,
@@ -187,7 +208,13 @@ export function calculerCertificat({ master, pool, listings = [], saturation = n
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const run = arg('run', null);
-  const master = JSON.parse(readFileSync(join(RACINE, 'src', 'master.json'), 'utf8'));
+  // Le master du **pays du run**, pas `src/master.json` : mesuré, les certificats de la
+  // Thaïlande et du Vietnam affichaient les chiffres du Cambodge (98/98 coordonnées,
+  // 66/98 images) — un certificat faux ne prouve rien.
+  const slugRun = String(run ?? '').replace(/^[0-9]{8}T[0-9]{6}-/, '');
+  const masterProjet = join(RACINE, 'projets', slugRun, 'master.json');
+  const cheminMaster = existsSync(masterProjet) ? masterProjet : join(RACINE, 'src', 'master.json');
+  const master = JSON.parse(readFileSync(cheminMaster, 'utf8'));
   const dossier = run ? join(RACINE, 'runs', run) : null;
   const pool = dossier && existsSync(join(dossier, 'pool.json'))
     ? JSON.parse(readFileSync(join(dossier, 'pool.json'), 'utf8'))
@@ -202,9 +229,18 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   }
 
   const { listings } = await listingsLieu({ cache: join(RACINE, '.cache', 'wikivoyage') });
+  let fiche = null;
+  try {
+    const f = join(RACINE, 'projets', slugRun, 'projet.json');
+    if (existsSync(f)) fiche = JSON.parse(readFileSync(f, 'utf8'));
+  } catch {
+    /* fiche absente : on retombe sur la table locale */
+  }
+
   const cert = calculerCertificat({
     master,
     pool,
+    fiche,
     listings: listings ?? [],
     saturation,
     khmer,

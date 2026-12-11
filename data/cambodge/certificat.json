@@ -7,44 +7,35 @@
    "id": "unesco",
    "bloquant": true,
    "libelle": "Sites UNESCO sur la carte",
-   "valeur": "3/3",
-   "ok": true,
-   "detail": []
+   "valeur": "4/5",
+   "ok": false,
+   "detail": [
+    "absent : Cambodian Memorial Sites: From centres of repression to places of peace and reflection"
+   ]
   },
   {
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "85/99",
+   "valeur": "82/83",
    "ok": false,
    "detail": [
-    "absente : parc national de Ream",
-    "absente : Địa Đạo Bến Đình Củ Chi",
-    "absente : Long Tan Cross",
-    "absente : ปราสาทหินเขาพนมรุ้ง",
-    "absente : Bưu điện Trung tâm Sài Gòn",
-    "absente : Chợ Bến Thành",
-    "absente : Dinh Độc Lập",
-    "absente : Bảo tàng Chứng tích Chiến tranh",
-    "absente : Trụ sở Ủy ban nhân dân Thành phố Hồ Chí Minh",
-    "absente : Nhà hát Thành phố"
+    "absente : parc national de Ream"
    ]
   },
   {
    "id": "saturation",
    "bloquant": true,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "non mesurée",
-   "ok": false,
-   "detail": [
-    "le run ne porte pas de mesure de saturation (fenêtre plus longue que la collecte)"
-   ]
+   "valeur": "+0.0 % sur 500 pages",
+   "ok": true,
+   "detail": []
   },
   {
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "98/98 (100 %)",
+   "valeur": "101/101 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -52,8 +43,8 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "66/98 (67 %)",
-   "ok": false,
+   "valeur": "74/101 (73 %)",
+   "ok": true,
    "detail": [
     "sans image sur Commons : Angkor Wat",
     "sans image sur Commons : Palais Royal",
@@ -63,15 +54,15 @@
     "sans image sur Commons : Bamboo Train",
     "sans image sur Commons : Wat Phnom",
     "sans image sur Commons : Fish",
-    "sans image sur Commons : Statues",
-    "sans image sur Commons : Pagoda"
+    "sans image sur Commons : Phnom Chhnork",
+    "sans image sur Commons : Banteay Chhmar"
    ]
   },
   {
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "19/20 (95 %)",
+   "valeur": "23/24 (96 %)",
    "ok": true,
    "detail": [
     "manquant : Galaxy Web"
@@ -82,7 +73,7 @@
   {
    "id": "listings-hors-vivier",
    "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
-   "valeur": 121
+   "valeur": 117
   },
   {
    "id": "sans-coordonnee",
@@ -93,15 +84,15 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 974
+   "valeur": 1286
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 380,
+   "valeur": 533,
    "exemple": [
-    "parc zoologique de Kaoh Kong",
     "parc national de Ream",
+    "parc zoologique de Kaoh Kong",
     "Independence beach",
     "Hawaii beach",
     "ปราสาทเมืองต่ำ"
@@ -109,8 +100,8 @@
   },
   {
    "id": "langues",
-   "libelle": "Corpus : français et anglais seulement — aucun article khmer collecté",
-   "valeur": null
+   "libelle": "Corpus : français, anglais et khmer (89 articles Wikipédia en khmer)",
+   "valeur": 89
   }
  ]
 }

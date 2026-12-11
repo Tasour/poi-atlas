@@ -20,7 +20,48 @@
  ],
  "devise": null,
  "genere_le": "2026-12-11",
- "unesco": [],
+ "unesco": [
+  {
+   "nom": "Forest Research Institute Malaysia Forest Park Selangor",
+   "qid": "Q135315506",
+   "coord": [
+    3.233333333,
+    101.633333333
+   ]
+  },
+  {
+   "nom": "grottes de Niah",
+   "qid": "Q1984562",
+   "coord": [
+    3.813889,
+    113.781389
+   ]
+  },
+  {
+   "nom": "parc national du Gunung Mulu",
+   "qid": "Q61535",
+   "coord": [
+    4.0425,
+    114.8125
+   ]
+  },
+  {
+   "nom": "parc national du Kinabalu",
+   "qid": "Q834893",
+   "coord": [
+    6.15,
+    116.65
+   ]
+  },
+  {
+   "nom": "patrimoine archéologique de la vallée de Lenggong",
+   "qid": "Q3370009",
+   "coord": [
+    5.06791,
+    100.972
+   ]
+  }
+ ],
  "transport": {
   "aeroports": [],
   "hubs": [],
