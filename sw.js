@@ -18,7 +18,7 @@ const HOTES_TUILES = ['tiles.openfreemap.org', 'assets.openfreemap.com'];
 
 // injectée par tools/build.mjs : tout déploiement produit un fichier différent, donc le
 // navigateur installe la nouvelle version au lieu de garder l'ancienne indéfiniment
-const VERSION = 'bb08ef0d6bc9';
+const VERSION = '921a0c439f2e';
 
 let cacheApp = null;
 

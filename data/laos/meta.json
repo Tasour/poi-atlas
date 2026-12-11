@@ -22,7 +22,7 @@
       "z_min": 6
     },
     {
-      "count": 756,
+      "count": 191,
       "id": "zones",
       "z_max": 14,
       "z_min": 12
@@ -31,16 +31,16 @@
   "slug": "laos",
   "stats": {
     "sans_coord": 0,
-    "sans_media": 141,
-    "sans_resume": 229,
+    "sans_media": 24,
+    "sans_resume": 34,
     "tiers": {
-      "A": 1,
-      "B": 8,
-      "C": 238
+      "A": 4,
+      "B": 6,
+      "C": 41
     },
-    "total": 247,
+    "total": 51,
     "unesco": 3
   },
-  "tuiles_total": 3954,
+  "tuiles_total": 3389,
   "version": "1.0"
 }

@@ -15,42 +15,26 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "16/32",
+   "valeur": "15/17",
    "ok": false,
    "detail": [
     "absente : Cocathédrale Sainte-Thérèse de Savannakhet (Q25041111, 7 éditions)",
-    "absente : ប្រាសាទព្រះវិហារ (Q45949, 53 éditions)",
-    "absente : ผาแต้ม (Q1968973, 10 éditions)",
-    "absente : แหล่งโบราณคดีบ้านเชียง (Q584125, 43 éditions)",
-    "absente : อุทยานประวัติศาตร์ภูพระบาท (Q12065790, 19 éditions)",
-    "absente : น้ำตกศรีดิษฐ์ (Q38205, 8 éditions)",
-    "absente : น้ำตกแก่งโสภา (Q37818, 8 éditions)",
-    "absente : Vịnh Hạ Long (Q190128, 87 éditions)",
-    "absente : ปราสาทพนมวัน (Q2084796, 6 éditions)",
-    "absente : น้ำตกแก่งซอง (Q37358, 5 éditions)",
-    "absente : เขื่อนจุฬาภรณ์ (Q3249165, 7 éditions)",
-    "absente : ปราสาทหินถนนหัก (Q3401343, 6 éditions)",
-    "absente : พระธาตุนารายณ์เจงเวง (Q6630400, 6 éditions)",
-    "absente : Hoàng Thành Huế (Q10769129, 20 éditions)",
-    "absente : มูลนิธิธรรมกาย (Q6630373, 14 éditions)",
-    "absente : Khai Dinh (Q7818621, 10 éditions)"
+    "absente : Temple de Preah Vihear (Q45949, 53 éditions)"
    ]
   },
   {
    "id": "saturation",
    "bloquant": false,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "non mesurée",
-   "ok": false,
-   "detail": [
-    "le run ne porte pas de mesure de saturation (fenêtre plus longue que la collecte)"
-   ]
+   "valeur": "+0.3 lieux / 100 pages sur 500 pages (1000 pages collectées) — non convergent",
+   "ok": true,
+   "detail": []
   },
   {
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "9/9 (100 %)",
+   "valeur": "10/10 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -58,7 +42,7 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "7/9 (78 %)",
+   "valeur": "8/10 (80 %)",
    "ok": true,
    "detail": [
     "sans image sur Commons : Hin Nam No National Protected Area",
@@ -69,18 +53,16 @@
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "0/1 (0 %)",
-   "ok": false,
-   "detail": [
-    "manquant : Prasat Kravan"
-   ]
+   "valeur": "0/0 (100 %)",
+   "ok": true,
+   "detail": []
   }
  ],
  "angles_morts": [
   {
    "id": "listings-hors-vivier",
    "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
-   "valeur": 140
+   "valeur": 141
   },
   {
    "id": "sans-coordonnee",
@@ -91,18 +73,16 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 1207
+   "valeur": 52
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 949,
+   "valeur": 3,
    "exemple": [
     "Cocathédrale Sainte-Thérèse de Savannakhet",
     "Savannakhet Dinosaur Museum",
-    "ប្រាសាទព្រះវិហារ",
-    "ปราสาทเมืองต่ำ",
-    "Khu Prapha Chai"
+    "Temple de Preah Vihear"
    ]
   },
   {

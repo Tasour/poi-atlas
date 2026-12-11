@@ -400,6 +400,22 @@ function calibrer(liste) {
 // au lieu de 20 après ajout des vues).
 const seuils = calibrer(avecVues);
 
+// Le calibrage par quantiles peut produire un seuil A au-dessus de tous les scores quand le
+// corpus est petit ou peu contrasté : le Laos s'est retrouvé avec **1 A** pour 247 lieux,
+// ce qui ne hiérarchise plus rien. On garantit au moins 3 immanquables, sans jamais
+// descendre sous le seuil B.
+{
+  const scores = avecVues.map((e) => e.score).sort((a, b) => b - a);
+  const nbA = scores.filter((x) => x >= seuils.A).length;
+  if (scores.length >= 3 && nbA < 3) {
+    const cible = Math.max(seuils.B ?? 0, scores[2]);
+    if (cible < seuils.A) {
+      console.log(`seuils A ajusté : ${seuils.A} → ${cible} (moins de 3 immanquables)`);
+      seuils.A = cible;
+    }
+  }
+}
+
 const table = avecVues.slice(0, 25).map((e, i) => {
   // le schéma borne le nom à 80 caractères : un titre Wikidata interminable est tronqué,
   // pas rejeté — perdre un lieu pour un nom trop long serait absurde
