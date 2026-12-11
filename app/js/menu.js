@@ -21,6 +21,18 @@ const CARTE = new URL('../carte.html', import.meta.url);
 
 let destinations = [];
 
+/** États d'une tuile — trois états terminaux, jamais un seul. */
+const ETIQUETTES = {
+  complet: 'complet',
+  partiel: 'partiel',
+  interrompu: 'interrompu',
+  'en cours': 'en cours',
+  jamais: 'à préparer',
+};
+
+/** Le pilotage (création de projet) n'existe que sur l'application locale. */
+const modeLocal = Boolean(window.__POI_ATLAS_LOCAL__);
+
 /** Affiche un état. `reprise` ajoute un bouton d'action à côté du message. */
 function dire(texte, { type = '', reprise = null } = {}) {
   etat.replaceChildren();
@@ -83,12 +95,15 @@ function rendre(liste) {
       img.src = new URL(`${d.slug}/${d.cover}`, CATALOGUE).pathname;
       img.alt = '';
     } else {
+      // sans photo, la tuile ne garde pas un cadre vide de 300 px : elle se compacte
       img.remove();
+      frag.querySelector('.cellule').classList.add('sans-image');
     }
 
     frag.querySelector('.tuile-titre').textContent = d.nom;
-    frag.querySelector('.tuile-sous').textContent =
-      `${d.count} ${d.count > 1 ? 'lieux' : 'lieu'} · mis à jour le ${dateFr(d.maj)}`;
+    frag.querySelector('.tuile-sous').textContent = d.count
+      ? `${d.count} ${d.count > 1 ? 'lieux' : 'lieu'} · mis à jour le ${dateFr(d.maj)}`
+      : 'aucune donnée publiée — lance une collecte';
 
     const tiers = frag.querySelector('.tuile-tiers');
     const noms = { A: 'immanquables', B: 'à voir', C: 'si sur place' };
@@ -104,8 +119,30 @@ function rendre(liste) {
       tiers.append(p);
     }
 
+    // état de la tuile : un projet « complet » ne veut pas dire la même chose qu'un
+    // projet « partiel », et une tuile sans campagne n'est pas une tuile en échec
+    if (d.etat && d.etat !== 'complet') {
+      const badge = document.createElement('span');
+      badge.className = `badge-etat badge-${d.etat.replace(' ', '-')}`;
+      badge.textContent = ETIQUETTES[d.etat] ?? d.etat;
+      if (d.manques?.length) badge.title = d.manques.join(' · ');
+      frag.querySelector('.tuile-actions')?.append(badge);
+    }
+
     grille.append(frag);
   }
+
+  if (modeLocal) {
+    const cellule = document.createElement('li');
+    cellule.className = 'cellule cellule-nouveau';
+    const lien = document.createElement('a');
+    lien.href = 'nouveau.html';
+    lien.className = 'tuile-nouveau';
+    lien.innerHTML = '<span class="plus" aria-hidden="true">+</span><span>Nouveau projet</span>';
+    cellule.append(lien);
+    grille.append(cellule);
+  }
+
   afficherHorsLigne();
 }
 
@@ -113,6 +150,29 @@ async function charger() {
   grille.setAttribute('aria-busy', 'true');
   dire('Chargement du catalogue…');
   try {
+    if (modeLocal) {
+      const rl = await fetch('/api/projets', { cache: 'no-store' });
+      if (rl.ok) {
+        const doc = await rl.json();
+        destinations = (doc.projets ?? []).map((p) => ({
+          slug: p.slug,
+          nom: p.nom,
+          count: p.nbPoi ?? 0,
+          tiers: p.tiers ?? {},
+          maj: p.maj ?? new Date().toISOString().slice(0, 10),
+          etat: p.etat,
+          manques: p.manques,
+          cover: p.cover,
+        }));
+        if (destinations.length) {
+          rendre(destinations);
+          grille.setAttribute('aria-busy', 'false');
+          dire(`${destinations.length} projet${destinations.length > 1 ? 's' : ''}`, { type: 'pret' });
+          return;
+        }
+      }
+    }
+
     const r = await fetch(CATALOGUE, { cache: 'no-cache' });
     if (!r.ok) throw new Error(`réponse ${r.status}`);
     const doc = await r.json();

@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -941,6 +941,67 @@ features:
     preuve: docs/evidence/P23-itineraire.md
     garde: "Un itineraire sans borne affichee est une affirmation"
 
+  # ---- P27 · modele projet et mosaique --------------------------------------
+  - id: FEAT-300
+    phase: P27
+    titre: "Un projet est une fiche validee : slug, bbox, pays, langues"
+    statut: done
+    tests:
+      - tests/unit/projets.test.mjs::une fiche complete est valide
+      - "tests/unit/projets.test.mjs::une fiche sans bbox est refusee : le vivier serait mondial"
+      - tests/unit/projets.test.mjs::une bbox incoherente est refusee
+      - tests/unit/projets.test.mjs::un slug invalide est refuse
+      - tests/unit/projets.test.mjs::un pays_qid invalide est refuse
+      - tests/unit/projets.test.mjs::un projet sans langue est refuse
+    preuve: docs/evidence/P27-projets.md
+    garde: "Une bbox fausse produit un vivier mondial, donc un resultat faux"
+
+  - id: FEAT-301
+    phase: P27
+    titre: "Une tuile porte un etat terminal : complet, partiel, interrompu, jamais lance"
+    statut: done
+    tests:
+      - "tests/unit/projets.test.mjs::jamais lance : aucun etat, pas de manque"
+      - tests/unit/projets.test.mjs::en cours prime sur tout le reste
+      - tests/unit/projets.test.mjs::un certificat absent n est pas un certificat vert
+      - tests/unit/projets.test.mjs::un certificat avec une ligne rouge bloquante est partiel, pas complet
+      - tests/unit/projets.test.mjs::un certificat tout vert est complet
+      - tests/unit/projets.test.mjs::le resume d une tuile agrege etat, lieux et campagne
+    preuve: docs/evidence/P27-projets.md
+    garde: "Afficher termine sur une campagne degradee est pire que pas d etat"
+
+  - id: FEAT-302
+    phase: P27
+    titre: "Une seule campagne active par projet"
+    statut: done
+    tests:
+      - tests/unit/projets.test.mjs::une seule campagne active par projet
+    preuve: null
+    garde: "Deux collectes simultanees se disputent le CPU, Nominatim et le modele"
+
+  - id: FEAT-303
+    phase: P27
+    titre: "La mosaique montre les etats et permet de creer un projet"
+    statut: done
+    tests:
+      - tests/e2e/mosaique.test.mjs::la mosaique montre les projets et une tuile de creation
+      - tests/e2e/mosaique.test.mjs::le formulaire de creation valide ses champs cote client
+      - tests/e2e/mosaique.test.mjs::creer un projet renvoie 201 et ecrit la fiche
+      - tests/e2e/mosaique.test.mjs::un projet en double est refuse avec 409
+      - tests/e2e/mosaique.test.mjs::une fiche invalide est refusee avec la liste des erreurs
+      - tests/e2e/mosaique.test.mjs::la mosaique ne presente aucune violation serieuse
+    preuve: docs/evidence/P27-projets.md
+    garde: "Un formulaire qui echoue sans dire pourquoi fait perdre la saisie"
+
+  - id: FEAT-304
+    phase: P28
+    titre: "La campagne est pilotee par la fiche projet, pas par une constante"
+    statut: done
+    tests:
+      - tests/unit/pool.test.mjs::les titres en langue locale sont resolus par lots et mis en cache
+    preuve: docs/evidence/P27-projets.md
+    garde: "Un pays code en dur interdit tout second projet"
+
   # ---- P26 · theme ---------------------------------------------------------
   - id: FEAT-290
     phase: P26
@@ -1139,7 +1200,7 @@ features:
     titre: "Un corpus khmer est collecte a partir des sitelinks"
     statut: done
     tests:
-      - tests/unit/pool.test.mjs::les titres khmers sont resolus par lots et mis en cache
+      - tests/unit/pool.test.mjs::les titres en langue locale sont resolus par lots et mis en cache
       - tests/contract/certificat-angles.test.mjs::le certificat nomme la langue du corpus
     preuve: docs/evidence/P20-corpus-khmer.md
     garde: "Un corpus monolingue laisse des lieux entiers invisibles"

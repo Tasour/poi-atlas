@@ -654,3 +654,79 @@ a {
     font-size: 0.8rem;
   }
 }
+
+/* --- tuile : état du projet et création */
+
+.badge-etat {
+  font-family: var(--f-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--bord);
+  color: var(--encre-doux);
+}
+
+.badge-complet {
+  border-color: var(--succes);
+  color: var(--succes);
+}
+
+.badge-partiel,
+.badge-interrompu {
+  border-color: var(--alerte);
+  color: var(--alerte-texte);
+}
+
+.badge-en-cours {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.cellule-nouveau {
+  display: flex;
+}
+
+.tuile-nouveau {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--e2);
+  width: 100%;
+  min-height: 240px;
+  border: 2px dashed var(--bord);
+  border-radius: var(--r3);
+  color: var(--encre-doux);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.tuile-nouveau:hover,
+.tuile-nouveau:focus-visible {
+  border-color: var(--encre);
+  color: var(--encre);
+}
+
+.tuile-nouveau .plus {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+/* une tuile sans photo se compacte : un cadre vide de 300 px n'informe pas */
+.cellule.sans-image .tuile-image {
+  /* l'aspect-ratio 4/3 du modèle faisait 432 px de haut sans image : on le neutralise */
+  aspect-ratio: auto;
+  min-height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-2);
+}
+
+.cellule.sans-image .tuile-image::after {
+  content: attr(data-fallback);
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  color: var(--encre-doux);
+}

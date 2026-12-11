@@ -4,6 +4,26 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P27/P28 — Modèle « projet », mosaïque d'états, second pays (2026-12-11)
+
+- **Un projet est une donnée, plus du code** : `projets/<slug>/projet.json` (pays, bbox,
+  langues, UNESCO, transport, presets). `campagne.mjs` ne connaît plus aucun pays en dur ;
+  la langue locale du corpus n'est plus `km` mais celle que la fiche déclare.
+- **Trois états terminaux** : `complet` (certificat vert), `partiel` (ligne rouge **ou**
+  certificat absent), `interrompu`, `jamais`. Un certificat absent n'est pas un certificat vert.
+- **Mosaïque** : tuile par projet avec badge d'état, compteurs de tiers, et tuile `+` qui
+  ouvre un formulaire (validation client, puis création, puis lancement de la collecte).
+- **`GET/POST /api/projets`** : 201, 409 si le slug existe, 400 avec la liste des erreurs.
+- **Une seule campagne active par projet** : la relance concurrente est refusée avec la raison.
+- **Campagne tuée = interrompue** : plus de 15 min sans événement, au lieu de rester
+  « en cours » à jamais et de bloquer toute relance (zombie mesuré : 24 h).
+- **Thaïlande** : fiche complète (Q869, 6 UNESCO, 6 aéroports, 13 hubs), campagne réelle de
+  30 pages → **1 003 entités** dans le vivier. Transport en **mode dégradé assumé** (aucun
+  corridor curé), écrit dans la fiche et non découvert à l'usage.
+- Trois bugs de harnais corrigés, tous invisibles sans exécution : `lireCorps` inexistante
+  (requête pendante 200 s), URL lue avant que `listen` rende la main, et slug invalide nettoyé
+  en silence au lieu d'être refusé.
+
 ### P26 — Thème clair, sombre, automatique (2026-12-11)
 
 - **Un seul fichier de couleurs** : `app/css/theme.css`, deux blocs, les mêmes noms.

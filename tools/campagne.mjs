@@ -7,11 +7,12 @@
  */
 import { join } from 'node:path';
 import { mkdirSync, writeFileSync } from 'node:fs';
-import { construirePool, ecrirePool, titresKhmers, BBOX_CAMBOGE } from './pool.mjs';
+import { construirePool, ecrirePool, titresLocaux, BBOX_CAMBOGE } from './pool.mjs';
 import { creerClient } from './http.mjs';
 import { explorer, editeurDe } from './crawler.mjs';
 import { construireIndex, trouverMentions, contexte } from './gazetteer.mjs';
 import { Journal, idDeRun } from './events.mjs';
+import { lireProjet } from './projets.mjs';
 import { scorePopularite } from './pageviews.mjs';
 import { grainesDepuisSerp, requetesPour, disponible as serpDisponible, SEARXNG_URL } from './serp.mjs';
 
@@ -71,8 +72,26 @@ export async function lancerCampagne({
   journal: journalExistant = null,
   cachePool = null,
 }) {
-  const pays = PAYS[slug];
-  if (!pays) throw new Error(`destination inconnue : ${slug}`);
+  // Un projet vit dans projets/<slug>/projet.json ; la constante PAYS ne sert plus que
+  // de secours pour les runs historiques.
+  const projet = lireProjet(racine, slug);
+  const pays = projet
+    ? {
+        nom: projet.nom,
+        bbox: projet.bbox,
+        pays_qid: projet.pays_qid,
+        langues: projet.langues,
+        devise: projet.devise ?? null,
+        // graines : la page pays de Wikivoyage, plus celles que la fiche déclare
+        graines:
+          projet.graines ??
+          [
+            `https://fr.wikivoyage.org/wiki/${encodeURIComponent(projet.nom.replace(/ /g, '_'))}`,
+            `https://en.wikivoyage.org/wiki/${encodeURIComponent(projet.nom_en ?? projet.nom.replace(/ /g, '_'))}`,
+          ],
+      }
+    : PAYS[slug];
+  if (!pays) throw new Error(`projet inconnu : ${slug} — crée projets/${slug}/projet.json`);
 
   const identifiant = id ?? idDeRun(slug);
   const dossier = join(runsDir ?? join(racine, 'runs'), identifiant);
@@ -148,7 +167,7 @@ export async function lancerCampagne({
     }
 
     // ---- 2ter. corpus khmer : Wikipédia en khmer, à partir des sitelinks
-    if (pays.langues.includes('km')) {
+    if (pays.langues.some((l) => !['fr', 'en'].includes(l))) {
       const notables = pool.entites
         .filter((e) => e.statut === 'admis')
         .sort((a, b) => (b.sitelinks ?? 0) - (a.sitelinks ?? 0))
@@ -156,14 +175,17 @@ export async function lancerCampagne({
         .map((e) => e.id)
         .filter((id) => id.startsWith('Q'));
 
-      const kms = await titresKhmers({ ids: notables, cache: join(racine, '.cache', 'pool') });
+      // la langue locale du projet (km, th…) : les sitelinks correspondants deviennent des
+      // graines, faute de Wikivoyage dans cette langue
+      const locale = pays.langues.find((l) => !['fr', 'en'].includes(l));
+      const kms = await titresLocaux({ ids: notables, langue: locale, cache: join(racine, '.cache', 'pool') });
       if (kms.length) {
         const urls = kms.map((k) => `https://km.wikipedia.org/wiki/${encodeURIComponent(k.titre.replace(/ /g, '_'))}`);
         graines = [...graines, ...urls];
-        resume.khmer = { articles: urls.length };
-        journal.log('info', `corpus khmer : ${urls.length} articles Wikipédia en khmer ajoutés`);
+        resume.langue_locale = { langue: locale, articles: urls.length };
+        journal.log('info', `corpus ${locale} : ${urls.length} articles Wikipédia ajoutés`);
       } else {
-        journal.log('warn', 'aucun article khmer trouvé pour les entités notables');
+        journal.log('warn', `aucun article en « ${locale} » trouvé pour les entités notables`);
       }
     }
 

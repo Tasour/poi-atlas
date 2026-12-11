@@ -1,0 +1,132 @@
+/* Formulaire de création de projet — une colonne, lisible, sans fioriture. */
+
+.nouveau {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: var(--e5) var(--e4) var(--e7);
+  display: grid;
+  gap: var(--e5);
+}
+
+.nouveau h1 {
+  margin: var(--e1) 0 var(--e2);
+  font-family: var(--f-titre);
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+}
+
+.nouveau header .note {
+  margin: 0;
+  color: var(--encre-doux);
+  max-width: 60ch;
+}
+
+.nouveau fieldset {
+  margin: 0;
+  padding: var(--e4);
+  border: 1px solid var(--bord);
+  border-radius: var(--r2);
+  display: grid;
+  gap: var(--e3);
+}
+
+.nouveau legend {
+  padding: 0 var(--e2);
+  font-family: var(--f-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--encre-doux);
+}
+
+.nouveau label {
+  display: grid;
+  gap: var(--e1);
+  font-size: 0.88rem;
+}
+
+.nouveau input[type='text'],
+.nouveau input[type='number'],
+.nouveau input:not([type]) {
+  min-height: var(--tap-min);
+  padding: 0 var(--e3);
+  border: 1px solid var(--bord);
+  border-radius: var(--r1);
+  background: var(--surface);
+  color: var(--encre);
+  font: inherit;
+}
+
+.nouveau input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.nouveau .aide,
+.nouveau em.aide {
+  color: var(--encre-doux);
+  font-size: 0.78rem;
+  font-style: normal;
+}
+
+.grille-bbox,
+.grille-campagne {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--e3);
+}
+
+@media (min-width: 640px) {
+  .grille-bbox {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .grille-campagne {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.nouveau .case {
+  display: flex;
+  align-items: center;
+  gap: var(--e2);
+  min-height: var(--tap-min);
+}
+
+.nouveau .actions {
+  display: flex;
+  align-items: center;
+  gap: var(--e4);
+  flex-wrap: wrap;
+}
+
+.bouton-principal {
+  min-height: var(--tap-min);
+  padding: 0 var(--e5);
+  border: 0;
+  border-radius: 999px;
+  background: var(--encre);
+  color: var(--fond);
+  font: 600 0.92rem var(--f-texte);
+  cursor: pointer;
+}
+
+.bouton-principal:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.lien-secondaire {
+  color: var(--encre-doux);
+}
+
+.message {
+  margin: 0;
+  padding: var(--e3);
+  border-radius: var(--r1);
+  background: var(--surface-2);
+}
+
+.message-erreur {
+  background: color-mix(in srgb, var(--erreur) 12%, var(--surface));
+  color: var(--erreur);
+  font-weight: 600;
+}

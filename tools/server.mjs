@@ -12,7 +12,7 @@
  */
 import { createServer } from 'node:http';
 import { mkdirSync, writeFileSync } from 'node:fs';
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { Journal, idDeRun } from './events.mjs';
 import { ajouterDecision, etatArbitrage, lireDecisions } from './decisions.mjs';
@@ -21,6 +21,7 @@ import { spawn } from 'node:child_process';
 import { lancerRun } from './runner.mjs';
 import { projeter } from '../app/js/projection.mjs';
 import { MIME, resoudre } from '../scripts/serve.mjs';
+import { listerSlugs, lireProjet, resumeTuile, validerProjet, ecrireProjet } from './projets.mjs';
 
 /** Journaux vivants, par identifiant de run. */
 const journaux = new Map();
@@ -44,10 +45,19 @@ function listerRuns(dossierRuns) {
     .map((id) => {
       const evenements = lireJournal(dossierRuns, id);
       const etat = projeter(evenements ?? []);
+      // Une campagne tuée (crash, redémarrage, SIGKILL) reste « en cours » pour toujours,
+      // et bloque la relance du projet. On la déclare interrompue après 15 min de silence.
+      let etatRun = etat.run.etat;
+      if (etatRun === 'en cours') {
+        const f = join(dir, id, 'events.jsonl');
+        const age = (Date.now() - statSync(f).mtimeMs) / 60000;
+        const termine = (evenements ?? []).some((e) => e.t === 'run.done');
+        if (!termine && age > 15) etatRun = 'interrompu';
+      }
       return {
         id,
         slug: etat.run.slug,
-        etat: etat.run.etat,
+        etat: etatRun,
         debut: etat.run.debut,
         fin: etat.run.fin,
         pages: etat.compteurs.pages,
@@ -55,6 +65,33 @@ function listerRuns(dossierRuns) {
         erreurs: etat.compteurs.erreurs,
       };
     });
+}
+
+/** Corps JSON d'une requête, borné : une requête locale ne doit pas pouvoir tout avaler. */
+function lireCorps(req, limite = 64 * 1024) {
+  return new Promise((resolve, reject) => {
+    let taille = 0;
+    const morceaux = [];
+    req.on('data', (m) => {
+      taille += m.length;
+      if (taille > limite) {
+        reject(new Error('corps trop volumineux'));
+        req.destroy();
+        return;
+      }
+      morceaux.push(m);
+    });
+    req.on('end', () => {
+      const texte = Buffer.concat(morceaux).toString('utf8');
+      if (!texte.trim()) return resolve({});
+      try {
+        resolve(JSON.parse(texte));
+      } catch {
+        reject(new Error('corps JSON invalide'));
+      }
+    });
+    req.on('error', reject);
+  });
 }
 
 const json = (res, code, corps) => {
@@ -72,13 +109,60 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
   const serveur = createServer(async (req, res) => {
     const url = new URL(req.url ?? '/', `http://${host}`);
 
-    // sonde de mode : la console s'en sert pour savoir si elle peut piloter
+    if (url.pathname === '/api/projets' && req.method === 'GET') {
+      const projets = listerSlugs(racine).map((slug) => {
+        const projet = lireProjet(racine, slug);
+        const dossierMeta = join(racine, 'data', slug, 'meta.json');
+        const meta = existsSync(dossierMeta) ? JSON.parse(readFileSync(dossierMeta, 'utf8')) : null;
+        const certFichier = join(racine, 'data', 'certificat.json');
+        const cert = slug === 'cambodge' && existsSync(certFichier)
+          ? JSON.parse(readFileSync(certFichier, 'utf8'))
+          : null;
+        const runs = listerRuns(RACINE_RUNS).filter((r) => r.id.endsWith(`-${slug}`));
+        // la photo de couverture vient du manifeste de la destination, pas de la fiche
+        const manifeste = join(racine, 'data', 'destinations.json');
+        const cover = existsSync(manifeste)
+          ? (JSON.parse(readFileSync(manifeste, 'utf8')).destinations ?? []).find((d) => d.slug === slug)?.cover ?? null
+          : null;
+        return {
+          ...resumeTuile(projet, { campagnes: runs, certificat: cert, meta }),
+          cover,
+          presets: projet.presets,
+        };
+      });
+      return json(res, 200, { projets, mode: 'local' });
+    }
+
+    if (url.pathname === '/api/projets' && req.method === 'POST') {
+      const corps = await lireCorps(req);
+      const projet = {
+        slug: String(corps.slug ?? '').toLowerCase().replace(/[^a-z0-9-]/g, '-').slice(0, 40),
+        nom: corps.nom,
+        pays_qid: corps.pays_qid,
+        bbox: corps.bbox,
+        langues: corps.langues,
+        devise: corps.devise ?? null,
+        genere_le: new Date().toISOString().slice(0, 10),
+        unesco: [],
+        transport: { aeroports: [], hubs: [], couverture: 'absente' },
+        presets: corps.presets ?? {},
+      };
+      const v = validerProjet(projet);
+      if (!v.ok) return json(res, 400, { erreurs: v.erreurs });
+      if (lireProjet(racine, projet.slug)) return json(res, 409, { erreur: 'ce projet existe déjà' });
+      ecrireProjet(racine, projet);
+      return json(res, 201, { projet });
+    }
+
     if (url.pathname === '/api/health') {
       return json(res, 200, {
         ok: true,
         mode: 'local',
         version: process.env.npm_package_version ?? '0',
-        destinations: Object.entries(PAYS).map(([slug, p]) => ({ slug, nom: p.nom, bbox: p.bbox })),
+        destinations: listerSlugs(racine).map((slug) => {
+          const p = lireProjet(racine, slug);
+          return { slug, nom: p?.nom ?? slug, bbox: p?.bbox ?? null };
+        }),
         modele: await (async () => {
           try {
             const { disponible, MODELE } = await import('./ia.mjs');
@@ -203,7 +287,22 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
         return json(res, 400, { erreur: 'corps JSON invalide' });
       }
       const slug = o.slug ?? 'cambodge';
-      if (!PAYS[slug]) return json(res, 400, { erreur: `destination inconnue : ${slug}` });
+      // la source de vérité est la fiche projet, plus la constante PAYS
+      if (!lireProjet(racine, slug)) {
+        return json(res, 400, { erreur: `projet inconnu : ${slug} — crée projets/${slug}/projet.json` });
+      }
+
+      // une seule campagne active par projet : deux collectes simultanées se disputent le
+      // même CPU, le même Nominatim et le même Ollama
+      const dejaEnCours = listerRuns(RACINE_RUNS).find(
+        (r) => r.etat === 'en cours' && r.id.endsWith(`-${slug}`),
+      );
+      if (dejaEnCours) {
+        return json(res, 409, {
+          erreur: `campagne en cours pour ${slug} (${dejaEnCours.pages} pages) — attends la fin ou arrête-la`,
+          run: dejaEnCours.id,
+        });
+      }
 
       const id = idDeRun(slug);
       const dossier = join(RACINE_RUNS, id);

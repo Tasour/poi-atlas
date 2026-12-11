@@ -441,15 +441,16 @@ export async function depuisWikivoyageLieux({ cache, nomPays = 'Cambodge', geoco
  * possède les articles des temples. Sans corpus khmer, des lieux entiers peuvent manquer —
  * c'est le dernier angle mort du certificat.
  */
-export async function titresKhmers({ ids, cache, limite = 200 }) {
-  const fichier = cache ? join(cache, 'titres-km.json') : null;
+export async function titresLocaux({ ids, langue = 'km', cache, limite = 200 }) {
+  const fichier = cache ? join(cache, `titres-${langue}.json`) : null;
   const table = fichier && existsSync(fichier) ? JSON.parse(readFileSync(fichier, 'utf8')) : {};
   const manquants = ids.filter((id) => !(id in table));
 
   for (let i = 0; i < manquants.length; i += 50) {
     const lot = manquants.slice(i, i + 50);
     const url =
-      'https://www.wikidata.org/w/api.php?action=wbgetentities&props=sitelinks&sitefilter=kmwiki' +
+      'https://www.wikidata.org/w/api.php?action=wbgetentities&props=sitelinks' +
+      `&sitefilter=${langue}wiki` +
       `&ids=${lot.join('|')}&format=json&origin=*`;
     try {
       const r = await fetch(url, {
@@ -458,7 +459,7 @@ export async function titresKhmers({ ids, cache, limite = 200 }) {
       });
       const doc = await r.json();
       for (const [qid, ent] of Object.entries(doc.entities ?? {})) {
-        table[qid] = ent.sitelinks?.kmwiki?.title ?? null;
+        table[qid] = ent.sitelinks?.[`${langue}wiki`]?.title ?? null;
       }
       for (const id of lot) if (!(id in table)) table[id] = null;
     } catch {

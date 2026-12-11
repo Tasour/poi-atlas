@@ -1,0 +1,173 @@
+{
+ "slug": "cambodge",
+ "nom": "Cambodge",
+ "pays_qid": "Q424",
+ "bbox": [
+  102.3,
+  10.4,
+  107.6,
+  14.7
+ ],
+ "langues": [
+  "fr",
+  "en",
+  "km"
+ ],
+ "devise": "USD",
+ "genere_le": "2026-12-11",
+ "unesco": [
+  {
+   "nom": "Angkor",
+   "qid": "Q163607"
+  },
+  {
+   "nom": "Temple de Preah Vihear",
+   "qid": "Q45949"
+  },
+  {
+   "nom": "Sambor Prei Kuk",
+   "qid": "Q1924302"
+  }
+ ],
+ "transport": {
+  "aeroports": [
+   {
+    "code": "PNH",
+    "nom": "Phnom Penh",
+    "coord": [
+     104.8439,
+     11.5464
+    ]
+   },
+   {
+    "code": "SAI",
+    "nom": "Siem Reap–Angkor",
+    "coord": [
+     104.2231,
+     13.3692
+    ]
+   },
+   {
+    "code": "KOS",
+    "nom": "Sihanoukville",
+    "coord": [
+     103.6369,
+     10.58
+    ]
+   },
+   {
+    "code": "KTI",
+    "nom": "Techo (Phnom Penh)",
+    "coord": [
+     104.9166,
+     11.3629
+    ]
+   }
+  ],
+  "hubs": [
+   {
+    "id": "siem-reap",
+    "nom": "Siem Reap",
+    "coord": [
+     103.8667,
+     13.3622
+    ]
+   },
+   {
+    "id": "phnom-penh",
+    "nom": "Phnom Penh",
+    "coord": [
+     104.9282,
+     11.5564
+    ]
+   },
+   {
+    "id": "battambang",
+    "nom": "Battambang",
+    "coord": [
+     103.2022,
+     13.0956
+    ]
+   },
+   {
+    "id": "kampot",
+    "nom": "Kampot",
+    "coord": [
+     104.1819,
+     10.6104
+    ]
+   },
+   {
+    "id": "sihanoukville",
+    "nom": "Sihanoukville",
+    "coord": [
+     103.5296,
+     10.6253
+    ]
+   },
+   {
+    "id": "kratie",
+    "nom": "Kratie",
+    "coord": [
+     106.0188,
+     12.4881
+    ]
+   },
+   {
+    "id": "banlung",
+    "nom": "Banlung",
+    "coord": [
+     106.9897,
+     13.7394
+    ]
+   },
+   {
+    "id": "sen-monorom",
+    "nom": "Sen Monorom",
+    "coord": [
+     107.1881,
+     12.4558
+    ]
+   },
+   {
+    "id": "tbeng-meanchey",
+    "nom": "Tbeng Meanchey",
+    "coord": [
+     104.9373,
+     13.8072
+    ]
+   },
+   {
+    "id": "koh-kong",
+    "nom": "Koh Kong",
+    "coord": [
+     103.0083,
+     11.6153
+    ]
+   },
+   {
+    "id": "kampong-cham",
+    "nom": "Kampong Cham",
+    "coord": [
+     105.4636,
+     11.9933
+    ]
+   }
+  ],
+  "corridors": "outils : tools/transport.mjs (18 liaisons datées et sourcées)",
+  "couverture": "complete"
+ },
+ "presets": {
+  "pages": 6000,
+  "profondeur": 2,
+  "parDomaine": 40,
+  "delaiParHote": 200,
+  "sources": [
+   "wikidata",
+   "overpass",
+   "wikivoyage",
+   "serp"
+  ],
+  "ia": true
+ }
+}

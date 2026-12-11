@@ -1,0 +1,217 @@
+{
+ "slug": "thailande",
+ "nom": "Thaïlande",
+ "pays_qid": "Q869",
+ "bbox": [
+  97.3,
+  5.6,
+  105.7,
+  20.5
+ ],
+ "langues": [
+  "fr",
+  "en",
+  "th"
+ ],
+ "devise": "THB",
+ "genere_le": "2026-12-11",
+ "unesco": [
+  {
+   "nom": "Ville historique d'Ayutthaya",
+   "qid": "Q194949"
+  },
+  {
+   "nom": "Ville historique de Sukhothaï",
+   "qid": "Q199923"
+  },
+  {
+   "nom": "Sanctuaire de faune de Thung Yai–Huai Kha Khaeng",
+   "qid": "Q594754"
+  },
+  {
+   "nom": "Site archéologique de Ban Chiang",
+   "qid": "Q176311"
+  },
+  {
+   "nom": "Parc historique de Phimai",
+   "qid": "Q1203059"
+  },
+  {
+   "nom": "Forêts de Dong Phayayen–Khao Yai",
+   "qid": "Q594718"
+  }
+ ],
+ "transport": {
+  "aeroports": [
+   {
+    "code": "BKK",
+    "nom": "Suvarnabhumi",
+    "coord": [
+     100.7501,
+     13.69
+    ]
+   },
+   {
+    "code": "DMK",
+    "nom": "Don Mueang",
+    "coord": [
+     100.6067,
+     13.9126
+    ]
+   },
+   {
+    "code": "CNX",
+    "nom": "Chiang Mai",
+    "coord": [
+     98.9626,
+     18.7712
+    ]
+   },
+   {
+    "code": "HKT",
+    "nom": "Phuket",
+    "coord": [
+     98.3169,
+     8.1132
+    ]
+   },
+   {
+    "code": "CEI",
+    "nom": "Chiang Rai",
+    "coord": [
+     99.8829,
+     19.9523
+    ]
+   },
+   {
+    "code": "KBV",
+    "nom": "Krabi",
+    "coord": [
+     98.9862,
+     8.0959
+    ]
+   }
+  ],
+  "hubs": [
+   {
+    "id": "bangkok",
+    "nom": "Bangkok",
+    "coord": [
+     100.5018,
+     13.7563
+    ]
+   },
+   {
+    "id": "chiang-mai",
+    "nom": "Chiang Mai",
+    "coord": [
+     98.9853,
+     18.7883
+    ]
+   },
+   {
+    "id": "chiang-rai",
+    "nom": "Chiang Rai",
+    "coord": [
+     99.8325,
+     19.9072
+    ]
+   },
+   {
+    "id": "sukhothai",
+    "nom": "Sukhothaï",
+    "coord": [
+     99.8237,
+     17.0078
+    ]
+   },
+   {
+    "id": "ayutthaya",
+    "nom": "Ayutthaya",
+    "coord": [
+     100.5689,
+     14.3532
+    ]
+   },
+   {
+    "id": "phitsanulok",
+    "nom": "Phitsanulok",
+    "coord": [
+     100.2586,
+     16.8211
+    ]
+   },
+   {
+    "id": "khon-kaen",
+    "nom": "Khon Kaen",
+    "coord": [
+     102.835,
+     16.4322
+    ]
+   },
+   {
+    "id": "nakhon-ratchasima",
+    "nom": "Nakhon Ratchasima",
+    "coord": [
+     102.0978,
+     14.9799
+    ]
+   },
+   {
+    "id": "ubon",
+    "nom": "Ubon Ratchathani",
+    "coord": [
+     104.8568,
+     15.2448
+    ]
+   },
+   {
+    "id": "phuket",
+    "nom": "Phuket",
+    "coord": [
+     98.3923,
+     7.8804
+    ]
+   },
+   {
+    "id": "krabi",
+    "nom": "Krabi",
+    "coord": [
+     98.9063,
+     8.0863
+    ]
+   },
+   {
+    "id": "surat-thani",
+    "nom": "Surat Thani",
+    "coord": [
+     99.3331,
+     9.1382
+    ]
+   },
+   {
+    "id": "kanchanaburi",
+    "nom": "Kanchanaburi",
+    "coord": [
+     99.532,
+     14.0227
+    ]
+   }
+  ],
+  "couverture": "partielle",
+  "manque": "aucun corridor bus/avion curé : itinéraire en mode dégradé (route seule)"
+ },
+ "presets": {
+  "pages": 6000,
+  "profondeur": 2,
+  "parDomaine": 40,
+  "delaiParHote": 200,
+  "sources": [
+   "wikidata",
+   "overpass",
+   "wikivoyage",
+   "serp"
+  ],
+  "ia": true
+ }
+}

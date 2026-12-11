@@ -243,7 +243,7 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
-| ✓ | **FEAT-230** Un corpus khmer est collecte a partir des sitelinks | Un corpus monolingue laisse des lieux entiers invisibles | `les titres khmers sont resolus par lots et mis en cache`<br>`le certificat nomme la langue du corpus` | ✓ |
+| ✓ | **FEAT-230** Un corpus khmer est collecte a partir des sitelinks | Un corpus monolingue laisse des lieux entiers invisibles | `les titres en langue locale sont resolus par lots et mis en cache`<br>`le certificat nomme la langue du corpus` | ✓ |
 | ✓ | **FEAT-231** Une entite est identifiee par son identifiant, jamais par son nom affiche | Comparer des noms affiches donne 35 nouveautes la ou il y en a 13 | `deux graphies du meme lieu ne comptent pas double` | ✓ |
 
 ## P21 — 4/4 terminées
@@ -297,4 +297,19 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-292** Le theme suit le systeme par defaut, et un choix manuel l emporte | Un bouton a deux etats rend impossible le retour a l automatique | `par defaut, le theme suit le systeme`<br>`un choix manuel est persistant et l emporte sur le systeme`<br>`le fond du document change reellement entre les deux themes`<br>`le selecteur expose trois etats accessibles`<br>`la couleur de barre du navigateur suit le theme` | ✓ |
 | ✓ | **FEAT-293** Le theme est pose avant le premier rendu, sans flash | Un ecran clair qui devient sombre au chargement se voit a chaque visite | `le script anti-flash passe avant la feuille de style` | — |
 | ✓ | **FEAT-294** La carte bascule en full dark sans perdre ses couches | setStyle efface les couches : une carte vide au premier basculement | `la carte change de style avec le theme, sans perdre ses couches`<br>`aucune violation d accessibilite en theme clair`<br>`aucune violation d accessibilite en theme sombre` | ✓ |
+
+## P27 — 4/4 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-300** Un projet est une fiche validee : slug, bbox, pays, langues | Une bbox fausse produit un vivier mondial, donc un resultat faux | `une fiche complete est valide`<br>`une fiche sans bbox est refusee : le vivier serait mondial`<br>`une bbox incoherente est refusee`<br>`un slug invalide est refuse`<br>`un pays_qid invalide est refuse`<br>`un projet sans langue est refuse` | ✓ |
+| ✓ | **FEAT-301** Une tuile porte un etat terminal : complet, partiel, interrompu, jamais lance | Afficher termine sur une campagne degradee est pire que pas d etat | `jamais lance : aucun etat, pas de manque`<br>`en cours prime sur tout le reste`<br>`un certificat absent n est pas un certificat vert`<br>`un certificat avec une ligne rouge bloquante est partiel, pas complet`<br>`un certificat tout vert est complet`<br>`le resume d une tuile agrege etat, lieux et campagne` | ✓ |
+| ✓ | **FEAT-302** Une seule campagne active par projet | Deux collectes simultanees se disputent le CPU, Nominatim et le modele | `une seule campagne active par projet` | — |
+| ✓ | **FEAT-303** La mosaique montre les etats et permet de creer un projet | Un formulaire qui echoue sans dire pourquoi fait perdre la saisie | `la mosaique montre les projets et une tuile de creation`<br>`le formulaire de creation valide ses champs cote client`<br>`creer un projet renvoie 201 et ecrit la fiche`<br>`un projet en double est refuse avec 409`<br>`une fiche invalide est refusee avec la liste des erreurs`<br>`la mosaique ne presente aucune violation serieuse` | ✓ |
+
+## P28 — 1/1 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-304** La campagne est pilotee par la fiche projet, pas par une constante | Un pays code en dur interdit tout second projet | `les titres en langue locale sont resolus par lots et mis en cache` | ✓ |
 

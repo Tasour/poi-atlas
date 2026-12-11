@@ -78,7 +78,10 @@ lancer('tests', ['tests/unit', 'tests/contract', 'tests/golden', 'tests/budgets'
 // 5. tests navigateur, sérialisés : deux Chromium en parallèle rendent le gate instable,
 //    et un gate instable finit par être ignoré.
 if (lane === 'full' || lane === 'fast') {
-  lancer('navigateur', ['tests/e2e', 'tests/visual'], ['--test-concurrency=1']);
+  // --test-force-exit : un serveur de test fermé peut laisser une socket keep-alive
+  // d'undici ouverte, et le processus ne rend jamais la main (mesuré sur le test mosaïque).
+  // Le drapeau ne saute aucune assertion : il force la sortie une fois le rapport écrit.
+  lancer('navigateur', ['tests/e2e', 'tests/visual'], ['--test-concurrency=1', '--test-force-exit']);
 }
 
 const echecs = resultats.filter((r) => !r.ok);
