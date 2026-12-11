@@ -269,6 +269,59 @@ export function lancerServeur({ racine, port = 4173, host = '127.0.0.1', dossier
       return json(res, 200, lu.projection);
     }
 
+    // Historique : une ligne par run, pour choisir un run dans le dashboard et comparer
+    // deux campagnes. Lu à la volée, sans base : chaque run porte déjà son résumé final.
+    if (url.pathname === '/api/historique') {
+      try {
+        const dossiers = readdirSync(RACINE_RUNS, { withFileTypes: true })
+          .filter((d) => d.isDirectory())
+          .map((d) => d.name)
+          .sort()
+          .reverse();
+        const lignes = [];
+        for (const id of dossiers.slice(0, 40)) {
+          const fichier = join(RACINE_RUNS, id, 'events.jsonl');
+          if (!existsSync(fichier)) continue;
+          let pages = 0;
+          let tiers = null;
+          let fin = null;
+          let arret = null;
+          const lu = readFileSync(fichier, 'utf8');
+          for (const ligne of lu.split('\n')) {
+            if (!ligne) continue;
+            let e;
+            try {
+              e = JSON.parse(ligne);
+            } catch {
+              continue;
+            }
+            // une page collectée est un `crawl.item` réussi, ou un `item.done` de corpus
+            if (e.t === 'crawl.item' && e.statut === 'ok') pages += 1;
+            if (e.t === 'item.done' && e.etage === 'corpus' && e.statut === 'ok' && !String(e.id ?? '').startsWith('http')) pages += 1;
+            if (e.t === 'stage.done' && e.etage === 'score') {
+              tiers = { A: e.resume?.A ?? 0, B: e.resume?.B ?? 0, C: e.resume?.C ?? 0 };
+              if (e.resume?.significatif === false) arret = 'score non significatif';
+            }
+            if (e.t === 'run.done') {
+              fin = e.le;
+              arret = e.resume?.arret ?? arret;
+            }
+          }
+          lignes.push({
+            id,
+            slug: id.replace(/^[0-9]{8}T[0-9]{6}-/, ''),
+            pages,
+            tiers,
+            fin,
+            arret,
+          });
+        }
+        return json(res, 200, { runs: lignes });
+      } catch (e) {
+        return json(res, 500, { erreur: String(e.message ?? e) });
+      }
+    }
+
     // Séries temporelles : calculées ici, une fois, avec leurs invariants. Le client ne
     // parcourt jamais 5 000 événements pour dessiner quatre courbes.
     if (url.pathname === '/api/series') {

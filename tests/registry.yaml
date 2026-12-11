@@ -2221,6 +2221,8 @@ features:
       - tests/e2e/dash.test.mjs::le flux liste des evenements recents
       - "tests/e2e/dash.test.mjs::sans run, le dashboard le dit au lieu de rester muet"
       - "tests/e2e/dash.test.mjs::le dashboard est atteignable depuis la navigation"
+      - "tests/e2e/dash.test.mjs::le selecteur de campagne liste les runs et navigue"
+      - "tests/e2e/dash.test.mjs::l historique expose pages et tiers par run"
     preuve: docs/evidence/P42-dash.md
     garde: "Un taux rapporte aux pages reussies au lieu des tentatives affiche 635 %"
 

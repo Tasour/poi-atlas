@@ -28,6 +28,10 @@
         <span class="point" aria-hidden="true"></span>
         <span id="etat-texte">connexion…</span>
       </p>
+      <label class="dash-run">
+        <span class="sr-only">Campagne observée</span>
+        <select id="choix-run" class="dash-select"></select>
+      </label>
       <nav class="dash-actions" aria-label="Actions de campagne">
         <a class="dash-lien" href="/app/index.html">Cartes</a>
         <a class="dash-lien" href="/app/console/index.html" id="lien-details">Détails</a>
@@ -79,6 +83,16 @@
         </header>
         <svg id="g-domaines" class="graphe" viewBox="0 0 420 240" role="img" aria-labelledby="t-g4 desc-domaines"></svg>
         <p class="carte-note" id="desc-domaines">Pages par domaine ; un domaine au plafond arrête de nourrir la collecte.</p>
+      </section>
+
+      <!-- G3 : Sankey statut -> issue -->
+      <section class="carte" aria-labelledby="t-g3">
+        <header class="carte-tete">
+          <h2 id="t-g3">Où passent les pages</h2>
+          <p class="carte-valeur" id="v-sankey">—</p>
+        </header>
+        <svg id="g-sankey" class="graphe" viewBox="0 0 420 200" role="img" aria-labelledby="t-g3 desc-sankey"></svg>
+        <p class="carte-note" id="desc-sankey">Réponse du serveur à gauche, ce qu'on en a tiré à droite : la largeur est le nombre de pages.</p>
       </section>
 
       <!-- diagnostics -->

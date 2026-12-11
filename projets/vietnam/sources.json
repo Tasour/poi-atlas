@@ -1,7 +1,1603 @@
 {
  "version": "1.0",
- "domaines": {},
- "racines": {},
+ "domaines": {
+  "bazantravel.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "tourdumondiste.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "partir.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 39,
+   "lieux": 0
+  },
+  "ventsetvoyages.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 39,
+   "lieux": 0
+  },
+  "vagabondeuse.ca": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "voyageursdumonde.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "comptoirdesvoyages.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "lesdeuxpetitsbaroudeurs.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 26,
+   "lieux": 0
+  },
+  "generationvoyage.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "promovacances.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "fram.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vietnamdecouverte.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 8,
+   "lieux": 0
+  },
+  "voyages.carrefour.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tui.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "routard.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 8,
+   "lieux": 0
+  },
+  "noscoeursvoyageurs.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "jeremybackpacker.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "aventure-vietnam.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 10,
+   "lieux": 0
+  },
+  "weroad.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyageavecnous.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "triptrib.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "les-vadrouilles-de-mbly.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lebonroadtrip.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "mylittlepipedream.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "community.wikidstravel.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "trotteurs-addict.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "so-vietnam-travel.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "claironyva.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "youtube.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 5,
+   "lieux": 0
+  },
+  "oovatu.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "aufilduvietnam.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "aucoeurvietnam.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "horizon-vietnamvoyage.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "terres-lointaines.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "agendatour.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "forumvietnam.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "les-ecrivains-voyageurs.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vietnamoriginal.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "originalvietnam.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "parfumdautomne.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "vietnam-roads.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tourlane.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "visagesdasie.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "authentikvietnam.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "paradisvoyage.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "vietnamtourism.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "voyage-sur-mesure-vietnam.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "nam-viet-voyage.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "un-tour-dans-le-sac.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "amica-travel.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "asiakingtravel.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "vietnamevasion.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "vietnam.travel": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "worldwildbrice.net": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "meilleuresagencesvoyagevietnam.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "guidefrancophone.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "wanderinvietnam.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "maisonsduvoyage.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "gylbag.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "partir.ouest-france.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "blog.maiglobetravels.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vietnamdragontravel.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "komoot.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tonkinvoyage.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "altiplano-voyage.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "fareastour.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "geonautrices.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "marguerite-et-troubadour.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "noscurieuxvoyageurs.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lestrekurieux.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "traditionviet.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "chronomundi.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "bichearoundtheworld.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lemagduvoyageur.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "a-contresens.net": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "jupetteetsalopette.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lesgourmetsnomades.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "casslaroutine.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lesparesseuxcurieux.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lagirafequivole.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "fr.wikivoyage.org": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "en.wikivoyage.org": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "yeutre.vn": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "wetruyen.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "zalo.me": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "messenger.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "oxalisadventure.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "heleneetlacledeschamps.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "linkedin.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "discord.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "whatsapp.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "google.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 37,
+   "lieux": 0
+  },
+  "beenaroundtheglobe.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "booking.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "civitatis.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "evisa.xuatnhapcanh.gov.vn": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyage.gc.ca": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "vietnam-evisa.org": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "doublesens.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "clk.tradedoubler.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "aurorevoyage.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "akismet.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "guidesulysse.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "discovercars.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "quebecesim.ca": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyageursdumonde.be": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyageursdumonde.ch": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "voyageursdumonde.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyageursdumonde.de": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "originaltravel.co.uk": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "originaldiving.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "extraordinaryjourneys.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "policies.google.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "recrutement.comptoirdesvoyages.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0
+  }
+ },
+ "racines": {
+  "bazantravel.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 21,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "tourdumondiste.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 40,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "partir.com/Viet-nam": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 37,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "ventsetvoyages.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 39,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "vagabondeuse.ca": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 11,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "voyageursdumonde.fr/voyage-sur-mesure": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 40,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "comptoirdesvoyages.fr/guide": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "lesdeuxpetitsbaroudeurs.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 26,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "generationvoyage.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "promovacances.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "fram.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "vietnamdecouverte.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 8,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "voyages.carrefour.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "tui.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "routard.com/fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "noscoeursvoyageurs.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "jeremybackpacker.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "aventure-vietnam.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 10,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "weroad.fr/blog": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "voyageavecnous.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "triptrib.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "les-vadrouilles-de-mbly.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "lebonroadtrip.fr/itineraire": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "mylittlepipedream.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "community.wikidstravel.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "trotteurs-addict.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "so-vietnam-travel.com/post": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "claironyva.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "youtube.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 4,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "oovatu.com/voyages": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "aufilduvietnam.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "aucoeurvietnam.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "horizon-vietnamvoyage.com/destination-nation": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "terres-lointaines.com/guide": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "routard.com/forums": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 5,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "agendatour.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "forumvietnam.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "forumvietnam.fr/f": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "les-ecrivains-voyageurs.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "vietnamoriginal.com/temoignages": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "originalvietnam.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "parfumdautomne.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "vietnam-roads.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "tourlane.fr/asie": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "visagesdasie.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "authentikvietnam.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "horizon-vietnamvoyage.com/vietnam-guide": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "paradisvoyage.fr/blog": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "vietnamtourism.com/fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "voyage-sur-mesure-vietnam.com/itineraire-vietnam": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "nam-viet-voyage.com/fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "un-tour-dans-le-sac.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "amica-travel.com/vietnam": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "asiakingtravel.fr/blog": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "vietnamevasion.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "vietnam.travel/fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "worldwildbrice.net/category": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "meilleuresagencesvoyagevietnam.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "guidefrancophone.com/guide-voyage-vietnam": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "wanderinvietnam.com/fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "maisonsduvoyage.com/asie": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "gylbag.com/blogs": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "partir.ouest-france.fr/vietnam": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "blog.maiglobetravels.fr/fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "vietnamdragontravel.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "komoot.com/fr-fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "tonkinvoyage.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "altiplano-voyage.com/asie": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "fareastour.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "geonautrices.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "marguerite-et-troubadour.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "noscurieuxvoyageurs.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "lestrekurieux.fr/voyages-vietnam": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "traditionviet.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "authentikvietnam.com/blog-de-voyage-au-vietnam": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "vietnamoriginal.com/notre-blog": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "chronomundi.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "bichearoundtheworld.fr/asie": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "lemagduvoyageur.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "aufilduvietnam.com/category": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "a-contresens.net": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "jupetteetsalopette.fr/globe-trotter": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "lesgourmetsnomades.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "casslaroutine.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "lesparesseuxcurieux.fr/destinations": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "lagirafequivole.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "fr.wikivoyage.org/wiki": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "en.wikivoyage.org/wiki": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "bazantravel.com/tour-trong-nuoc": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 14,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "bazantravel.com/tour-nuoc-ngoai": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 5,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "yeutre.vn": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "wetruyen.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "zalo.me": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "messenger.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "oxalisadventure.com/tour": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "heleneetlacledeschamps.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "linkedin.com/in": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "discord.com/invite": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "whatsapp.com/channel": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "partir.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "google.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 37,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "partir.com/images": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "youtube.com/channel": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "beenaroundtheglobe.com/fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "booking.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "civitatis.com/fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "evisa.xuatnhapcanh.gov.vn": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "vagabondeuse.ca/category": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 29,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "voyage.gc.ca/destinations": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "voyage.gc.ca": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "vietnam-evisa.org": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "doublesens.fr/votre-voyage-sur-mesure": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "doublesens.fr/destinations": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "clk.tradedoubler.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "aurorevoyage.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "akismet.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "guidesulysse.com/catalogue": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "discovercars.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "quebecesim.ca": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "voyageursdumonde.be": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "voyageursdumonde.ch": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "voyageursdumonde.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "voyageursdumonde.de": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "originaltravel.co.uk": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "originaldiving.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "extraordinaryjourneys.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "comptoirdesvoyages.fr/voyage-pays": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 36,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "comptoirdesvoyages.fr/voyage-region": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "policies.google.com": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  },
+  "recrutement.comptoirdesvoyages.fr": {
+   "premiere": "2026-12-11T12:55:43.910Z",
+   "derniere": "2026-12-11T12:55:43.910Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T123216-vietnam"
+  }
+ },
  "requetes": [
   {
    "requete": "Viêt Nam điểm du lịch",

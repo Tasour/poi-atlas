@@ -1,0 +1,57 @@
+{
+  "bbox": [
+    102.1,
+    8.2,
+    109.5,
+    23.4
+  ],
+  "genere_le": "2026-12-11",
+  "nom": "Viêt Nam",
+  "packs": [
+    {
+      "count": 1324,
+      "id": "base-1",
+      "z_max": 11,
+      "z_min": 6
+    },
+    {
+      "count": 1324,
+      "id": "base-2",
+      "z_max": 11,
+      "z_min": 6
+    },
+    {
+      "count": 1324,
+      "id": "base-3",
+      "z_max": 11,
+      "z_min": 6
+    },
+    {
+      "count": 1324,
+      "id": "base-4",
+      "z_max": 11,
+      "z_min": 6
+    },
+    {
+      "count": 1078,
+      "id": "zones",
+      "z_max": 14,
+      "z_min": 12
+    }
+  ],
+  "slug": "vietnam",
+  "stats": {
+    "sans_coord": 0,
+    "sans_media": 392,
+    "sans_resume": 393,
+    "tiers": {
+      "A": 8,
+      "B": 31,
+      "C": 359
+    },
+    "total": 398,
+    "unesco": 0
+  },
+  "tuiles_total": 6374,
+  "version": "1.0"
+}

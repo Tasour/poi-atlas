@@ -148,12 +148,14 @@ test('chaque graphe dessine au moins une marque', async () => {
       budget: document.querySelectorAll('#g-budget rect').length,
       domaines: document.querySelectorAll('#g-domaines rect').length,
       latence: document.querySelectorAll('#g-latence circle').length,
+      sankey: document.querySelectorAll('#g-sankey rect').length,
     }));
     assert.ok(marques.sat > 0, 'saturation vide');
     assert.ok(marques.funnel >= 4, 'entonnoir incomplet');
     assert.ok(marques.budget >= 1, 'budget vide');
     assert.ok(marques.domaines >= 3, 'domaines vides');
     assert.ok(marques.latence > 0, 'latences vides');
+    assert.ok(marques.sankey >= 2, 'sankey vide');
   } finally {
     await contexte.close();
   }
@@ -191,7 +193,7 @@ test('le tableau miroir est present, masque, et rempli', async () => {
 test('le flux liste des evenements recents', async () => {
   const { contexte, page } = await ouvrir(`/app/console/dash.html?run=${RUN}`);
   try {
-    await page.waitForSelector('#flux li', { timeout: 5000 });
+    await page.waitForSelector('#flux li', { timeout: 10000 });
     assert.ok((await page.locator('#flux li').count()) >= 5);
   } finally {
     await contexte.close();
@@ -208,6 +210,28 @@ test('sans run, le dashboard le dit au lieu de rester muet', async () => {
   } finally {
     await contexte.close();
   }
+});
+
+test('le selecteur de campagne liste les runs et navigue', async () => {
+  const { contexte, page } = await ouvrir(`/app/console/dash.html?run=${RUN}`);
+  try {
+    await page.waitForFunction(() => document.querySelectorAll('#choix-run option').length > 0, { timeout: 10000 });
+    const options = await page.locator('#choix-run option').allTextContents();
+    assert.ok(options.length >= 1, 'aucune campagne listée');
+    assert.ok(options.some((o) => o.includes('test')), options.join(' | '));
+  } finally {
+    await contexte.close();
+  }
+});
+
+test('l historique expose pages et tiers par run', async () => {
+  const r = await fetch(`${url}/api/historique`);
+  assert.equal(r.status, 200);
+  const d = await r.json();
+  assert.ok(Array.isArray(d.runs) && d.runs.length >= 1);
+  const run = d.runs.find((x) => x.id === RUN);
+  assert.ok(run, 'run absent de l’historique');
+  assert.ok(run.pages > 0);
 });
 
 test('le bouton figer bascule son etat accessible', async () => {

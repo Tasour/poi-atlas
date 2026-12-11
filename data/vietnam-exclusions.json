@@ -1,0 +1,972 @@
+[
+ {
+  "id": "Q163607",
+  "nom": "Angkor",
+  "tier": "C",
+  "coord": [
+   103.8333,
+   13.4333
+  ],
+  "distance_km": 296.5
+ },
+ {
+  "id": "Q983252",
+  "nom": "chutes de Ban Gioc",
+  "tier": "C",
+  "coord": [
+   106.721944444,
+   22.856388888
+  ],
+  "distance_km": 3.9
+ },
+ {
+  "id": "osm:node/3756734613",
+  "nom": "Angkor",
+  "tier": "C",
+  "coord": [
+   103.8665921,
+   13.412521
+  ],
+  "distance_km": 292.3
+ },
+ {
+  "id": "Q45949",
+  "nom": "Temple de Preah Vihear",
+  "tier": "C",
+  "coord": [
+   104.6803,
+   14.3906
+  ],
+  "distance_km": 287.5
+ },
+ {
+  "id": "osm:node/2650345620",
+  "nom": "Statues",
+  "tier": "C",
+  "coord": [
+   104.9307465,
+   11.5685441
+  ],
+  "distance_km": 73.8
+ },
+ {
+  "id": "osm:node/469234969",
+  "nom": "Angkor Wat",
+  "tier": "C",
+  "coord": [
+   103.86646,
+   13.41241
+  ],
+  "distance_km": 292.3
+ },
+ {
+  "id": "Q1583627",
+  "nom": "parc national de Xuân Thủy",
+  "tier": "C",
+  "coord": [
+   106.517,
+   20.23
+  ],
+  "distance_km": 5.2
+ },
+ {
+  "id": "Q125333",
+  "nom": "parc national de Mũi Cà Mau",
+  "tier": "C",
+  "coord": [
+   104.79166667,
+   8.675
+  ],
+  "distance_km": 3.7
+ },
+ {
+  "id": "osm:node/4199528958",
+  "nom": "Musée National",
+  "tier": "C",
+  "coord": [
+   104.929,
+   11.5658
+  ],
+  "distance_km": 73.5
+ },
+ {
+  "id": "Q28449757",
+  "nom": "Ocean Park Ha Long",
+  "tier": "C",
+  "coord": [
+   107.049652,
+   20.955479
+  ],
+  "distance_km": 4.4
+ },
+ {
+  "id": "Q32173971",
+  "nom": "Bãi Cây Dừa",
+  "tier": "C",
+  "coord": [
+   104.016666666,
+   10
+  ],
+  "distance_km": 3.2
+ },
+ {
+  "id": "Q1924302",
+  "nom": "Sambor Prei Kuk",
+  "tier": "C",
+  "coord": [
+   105.0426,
+   12.8654
+  ],
+  "distance_km": 161.3
+ },
+ {
+  "id": "osm:node/699421401",
+  "nom": "Le Bayon",
+  "tier": "C",
+  "coord": [
+   103.85901,
+   13.44125
+  ],
+  "distance_km": 295.1
+ },
+ {
+  "id": "osm:node/1804077321",
+  "nom": "La Terrasse des Éléphants",
+  "tier": "C",
+  "coord": [
+   103.85887,
+   13.44583
+  ],
+  "distance_km": 295.4
+ },
+ {
+  "id": "osm:node/4156294597",
+  "nom": "Preah Khan",
+  "tier": "C",
+  "coord": [
+   103.87215,
+   13.46181
+  ],
+  "distance_km": 295.6
+ },
+ {
+  "id": "osm:node/2601654246",
+  "nom": "Ta Som",
+  "tier": "C",
+  "coord": [
+   103.91307,
+   13.46448
+  ],
+  "distance_km": 292.5
+ },
+ {
+  "id": "osm:node/1457008212",
+  "nom": "Prè Rup",
+  "tier": "C",
+  "coord": [
+   103.9206,
+   13.435
+  ],
+  "distance_km": 289.7
+ },
+ {
+  "id": "osm:node/3568660026",
+  "nom": "Palais Royal",
+  "tier": "C",
+  "coord": [
+   104.931,
+   11.563
+  ],
+  "distance_km": 73.2
+ },
+ {
+  "id": "osm:node/2319353690",
+  "nom": "Neak Pean",
+  "tier": "C",
+  "coord": [
+   103.8948473,
+   13.4632367
+  ],
+  "distance_km": 293.9
+ },
+ {
+  "id": "Q3895700",
+  "nom": "parc national de Bái Tử Long",
+  "tier": "C",
+  "coord": [
+   107.5665,
+   21.0797
+  ],
+  "distance_km": 5.3
+ },
+ {
+  "id": "Q107028423",
+  "nom": "monument à la mémoire de Guerman Titov",
+  "tier": "C",
+  "coord": [
+   107.0809,
+   20.85907
+  ],
+  "distance_km": 4.5
+ },
+ {
+  "id": "Q10841674",
+  "nom": "Cua Ong Temple",
+  "tier": "C",
+  "coord": [
+   107.37,
+   21.027
+  ],
+  "distance_km": 3.5
+ },
+ {
+  "id": "Q108124283",
+  "nom": "Hội An wreck",
+  "tier": "C",
+  "coord": [
+   108.6,
+   16.04
+  ],
+  "distance_km": 28.8
+ },
+ {
+  "id": "Q28563538",
+  "nom": "Dragon's Run",
+  "tier": "C",
+  "coord": [
+   107.047806,
+   20.954139
+  ],
+  "distance_km": 4.5
+ },
+ {
+  "id": "Q10748417",
+  "nom": "Hang Pagoda",
+  "tier": "C",
+  "coord": [
+   109.12111,
+   15.39028
+  ],
+  "distance_km": 30.6
+ },
+ {
+  "id": "Q124467243",
+  "nom": "Thánh Duyên Pagoda",
+  "tier": "C",
+  "coord": [
+   107.889838445,
+   16.343449133
+  ],
+  "distance_km": 3.2
+ },
+ {
+  "id": "Q7850623",
+  "nom": "Tuan Chau Aquarium",
+  "tier": "C",
+  "coord": [
+   106.991,
+   20.9277
+  ],
+  "distance_km": 4.9
+ },
+ {
+  "id": "Q32174073",
+  "nom": "Bãi Nam",
+  "tier": "C",
+  "coord": [
+   104.633333333,
+   9.8
+  ],
+  "distance_km": 28.1
+ },
+ {
+  "id": "Q32174166",
+  "nom": "Bãi Tre",
+  "tier": "C",
+  "coord": [
+   109.316666666,
+   12.216666666
+  ],
+  "distance_km": 11.4
+ },
+ {
+  "id": "Q32174334",
+  "nom": "Bãi Ông Bô",
+  "tier": "C",
+  "coord": [
+   104.65,
+   9.816666666
+  ],
+  "distance_km": 26.8
+ },
+ {
+  "id": "Q32205633",
+  "nom": "Khu Nghỉ Mát Đồ Sơn",
+  "tier": "C",
+  "coord": [
+   106.795277777,
+   20.686944444
+  ],
+  "distance_km": 6.8
+ },
+ {
+  "id": "Q32272464",
+  "nom": "Port of Van Don",
+  "tier": "C",
+  "coord": [
+   107.502926,
+   20.887357
+  ],
+  "distance_km": 3.1
+ },
+ {
+  "id": "osm:node/907427842",
+  "nom": "Le Baphûon",
+  "tier": "C",
+  "coord": [
+   103.85611,
+   13.44377
+  ],
+  "distance_km": 295.5
+ },
+ {
+  "id": "osm:node/4095236878",
+  "nom": "La Terrasse du Roi Lépreux",
+  "tier": "C",
+  "coord": [
+   103.85887,
+   13.44764
+  ],
+  "distance_km": 295.5
+ },
+ {
+  "id": "osm:node/3210157412",
+  "nom": "Le Phimeanakas",
+  "tier": "C",
+  "coord": [
+   103.8572,
+   13.44595
+  ],
+  "distance_km": 295.6
+ },
+ {
+  "id": "osm:node/1770548073",
+  "nom": "Ta Keo",
+  "tier": "C",
+  "coord": [
+   103.88243,
+   13.4447
+  ],
+  "distance_km": 293.4
+ },
+ {
+  "id": "osm:node/110498314",
+  "nom": "Ta Phrom",
+  "tier": "C",
+  "coord": [
+   103.88934,
+   13.43487
+  ],
+  "distance_km": 292.1
+ },
+ {
+  "id": "osm:node/1411523967",
+  "nom": "Banteay Kdei",
+  "tier": "C",
+  "coord": [
+   103.89871,
+   13.42982
+  ],
+  "distance_km": 291
+ },
+ {
+  "id": "osm:node/2161084946",
+  "nom": "Mébon oriental",
+  "tier": "C",
+  "coord": [
+   103.92024,
+   13.4465
+  ],
+  "distance_km": 290.6
+ },
+ {
+  "id": "osm:node/1018620666",
+  "nom": "Banteay Srei",
+  "tier": "C",
+  "coord": [
+   103.96312,
+   13.59897
+  ],
+  "distance_km": 299.2
+ },
+ {
+  "id": "osm:node/1623190829",
+  "nom": "Beng Mealea",
+  "tier": "C",
+  "coord": [
+   104.236772,
+   13.476583
+  ],
+  "distance_km": 269.1
+ },
+ {
+  "id": "osm:node/1860868044",
+  "nom": "Groupe Roluos",
+  "tier": "C",
+  "coord": [
+   103.97414,
+   13.33571
+  ],
+  "distance_km": 277.9
+ },
+ {
+  "id": "osm:node/1701558979",
+  "nom": "Wat Phnom",
+  "tier": "C",
+  "coord": [
+   104.923,
+   11.576
+  ],
+  "distance_km": 74.7
+ },
+ {
+  "id": "osm:node/2156711225",
+  "nom": "killing fields",
+  "tier": "C",
+  "coord": [
+   104.902,
+   11.484
+  ],
+  "distance_km": 65.3
+ },
+ {
+  "id": "osm:node/1753882037",
+  "nom": "musée du génocide Tuol Sleng",
+  "tier": "C",
+  "coord": [
+   104.9177,
+   11.5494
+  ],
+  "distance_km": 72
+ },
+ {
+  "id": "osm:node/1671706481",
+  "nom": "Le Psar Nat",
+  "tier": "C",
+  "coord": [
+   103.199,
+   13.102
+  ],
+  "distance_km": 308.1
+ },
+ {
+  "id": "osm:node/110073117",
+  "nom": "Les vieilles maisons coloniales",
+  "tier": "C",
+  "coord": [
+   103.2002,
+   13.105
+  ],
+  "distance_km": 308.4
+ },
+ {
+  "id": "osm:node/2469841983",
+  "nom": "Le musée de Battambang",
+  "tier": "C",
+  "coord": [
+   103.198,
+   13.095
+  ],
+  "distance_km": 307.4
+ },
+ {
+  "id": "osm:node/1868053519",
+  "nom": "Phnom Sampeu",
+  "tier": "C",
+  "coord": [
+   103.1,
+   13.024
+  ],
+  "distance_km": 303.1
+ },
+ {
+  "id": "osm:node/2269232084",
+  "nom": "Kamping Puoy",
+  "tier": "C",
+  "coord": [
+   102.951434,
+   13.044987
+  ],
+  "distance_km": 310.8
+ },
+ {
+  "id": "osm:node/3959831537",
+  "nom": "La zone de Samlaut",
+  "tier": "C",
+  "coord": [
+   102.857,
+   12.622
+  ],
+  "distance_km": 271.6
+ },
+ {
+  "id": "osm:node/336211002",
+  "nom": "Wat Aek Phnom",
+  "tier": "C",
+  "coord": [
+   103.216944,
+   13.142222
+  ],
+  "distance_km": 311.8
+ },
+ {
+  "id": "osm:node/3416183104",
+  "nom": "Le Wat Banon",
+  "tier": "C",
+  "coord": [
+   103.139675,
+   12.951069
+  ],
+  "distance_km": 294.1
+ },
+ {
+  "id": "osm:node/481249462",
+  "nom": "Watkor",
+  "tier": "C",
+  "coord": [
+   103.2015,
+   13.072
+  ],
+  "distance_km": 304.8
+ },
+ {
+  "id": "osm:node/2079233707",
+  "nom": "Phare Ponleu Selpak",
+  "tier": "C",
+  "coord": [
+   103.1855694,
+   13.11192
+  ],
+  "distance_km": 309.5
+ },
+ {
+  "id": "osm:node/3707862494",
+  "nom": "Angkor National Museum",
+  "tier": "C",
+  "coord": [
+   103.8595273,
+   13.3664306
+  ],
+  "distance_km": 289.5
+ },
+ {
+  "id": "osm:node/3399232518",
+  "nom": "APOPO",
+  "tier": "C",
+  "coord": [
+   103.860821,
+   13.3851462
+  ],
+  "distance_km": 290.7
+ },
+ {
+  "id": "osm:node/3836594916",
+  "nom": "Angkor Botanical Garden",
+  "tier": "C",
+  "coord": [
+   103.8623512,
+   13.385457
+  ],
+  "distance_km": 290.6
+ },
+ {
+  "id": "osm:node/3247002748",
+  "nom": "Angkor Eye",
+  "tier": "C",
+  "coord": [
+   103.8329777,
+   13.3766217
+  ],
+  "distance_km": 292.4
+ },
+ {
+  "id": "osm:node/2745163247",
+  "nom": "Wat Bo",
+  "tier": "C",
+  "coord": [
+   103.8625879,
+   13.3565086
+  ],
+  "distance_km": 288.5
+ },
+ {
+  "id": "osm:node/3646308184",
+  "nom": "Wat Damnak",
+  "tier": "C",
+  "coord": [
+   103.8584364,
+   13.3512687
+  ],
+  "distance_km": 288.5
+ },
+ {
+  "id": "osm:node/1332011252",
+  "nom": "Wat Preah Prom Rath",
+  "tier": "C",
+  "coord": [
+   103.8565313,
+   13.3551504
+  ],
+  "distance_km": 288.9
+ },
+ {
+  "id": "osm:node/2817950600",
+  "nom": "Apsara Theatre",
+  "tier": "C",
+  "coord": [
+   103.8594411,
+   13.3539982
+  ],
+  "distance_km": 288.6
+ },
+ {
+  "id": "osm:node/1648482697",
+  "nom": "Phare The Cambodian Circus",
+  "tier": "C",
+  "coord": [
+   103.8389515,
+   13.3538787
+  ],
+  "distance_km": 290.3
+ },
+ {
+  "id": "osm:node/1586232764",
+  "nom": "Banteay Srey Butterfly Centre",
+  "tier": "C",
+  "coord": [
+   103.9409963,
+   13.5086887
+  ],
+  "distance_km": 293.7
+ },
+ {
+  "id": "osm:node/3062158613",
+  "nom": "Butterfly Paradise",
+  "tier": "C",
+  "coord": [
+   103.819137,
+   13.3505796
+  ],
+  "distance_km": 291.7
+ },
+ {
+  "id": "osm:node/840252886",
+  "nom": "Landmine Museum",
+  "tier": "C",
+  "coord": [
+   103.9457988,
+   13.5395683
+  ],
+  "distance_km": 295.8
+ },
+ {
+  "id": "osm:node/1810584098",
+  "nom": "Phnom Bok",
+  "tier": "C",
+  "coord": [
+   103.9832664,
+   13.4661634
+  ],
+  "distance_km": 287.2
+ },
+ {
+  "id": "osm:node/4166402274",
+  "nom": "Phnom Krom",
+  "tier": "C",
+  "coord": [
+   103.8122464,
+   13.2859927
+  ],
+  "distance_km": 287.6
+ },
+ {
+  "id": "osm:node/1701970534",
+  "nom": "War museum",
+  "tier": "C",
+  "coord": [
+   103.8310353,
+   13.3873505
+  ],
+  "distance_km": 293.3
+ },
+ {
+  "id": "osm:node/3907289650",
+  "nom": "Angkor Pottery Center",
+  "tier": "C",
+  "coord": [
+   103.8453511,
+   13.325281
+  ],
+  "distance_km": 287.7
+ },
+ {
+  "id": "osm:node/3798313763",
+  "nom": "Kids Playground",
+  "tier": "C",
+  "coord": [
+   104.8670129,
+   11.5494513
+  ],
+  "distance_km": 73.3
+ },
+ {
+  "id": "osm:node/132816774",
+  "nom": "Adventures Cambodia",
+  "tier": "C",
+  "coord": [
+   103.8551198,
+   13.3504021
+  ],
+  "distance_km": 288.7
+ },
+ {
+  "id": "osm:node/764590140",
+  "nom": "Lemongrass Garden",
+  "tier": "C",
+  "coord": [
+   103.1979681,
+   13.1007428
+  ],
+  "distance_km": 308
+ },
+ {
+  "id": "osm:node/1579925803",
+  "nom": "Royal Angkor International Hospital",
+  "tier": "C",
+  "coord": [
+   103.8284985,
+   13.3817993
+  ],
+  "distance_km": 293.1
+ },
+ {
+  "id": "osm:node/277770268",
+  "nom": "Cambodia Post Office",
+  "tier": "C",
+  "coord": [
+   103.1982173,
+   13.0935078
+  ],
+  "distance_km": 307.2
+ },
+ {
+  "id": "osm:node/2154159034",
+  "nom": "Prasat Kravan",
+  "tier": "C",
+  "coord": [
+   103.8998814,
+   13.4196888
+  ],
+  "distance_km": 290.2
+ },
+ {
+  "id": "osm:node/196602192",
+  "nom": "East Mebon",
+  "tier": "C",
+  "coord": [
+   103.9201826,
+   13.4466091
+  ],
+  "distance_km": 290.6
+ },
+ {
+  "id": "osm:node/3852495296",
+  "nom": "Bakong",
+  "tier": "C",
+  "coord": [
+   103.9741023,
+   13.3359276
+  ],
+  "distance_km": 277.9
+ },
+ {
+  "id": "osm:node/863086680",
+  "nom": "Preah Ko",
+  "tier": "C",
+  "coord": [
+   103.8084817,
+   13.5515999
+  ],
+  "distance_km": 307.4
+ },
+ {
+  "id": "osm:node/1057443804",
+  "nom": "Banteay Samre",
+  "tier": "C",
+  "coord": [
+   103.9591344,
+   13.4421683
+  ],
+  "distance_km": 287.2
+ },
+ {
+  "id": "osm:node/3911347264",
+  "nom": "Banteay Srey",
+  "tier": "C",
+  "coord": [
+   103.9630491,
+   13.5991582
+  ],
+  "distance_km": 299.2
+ },
+ {
+  "id": "osm:node/1646764800",
+  "nom": "Phnom Kulen Waterfall",
+  "tier": "C",
+  "coord": [
+   104.1083175,
+   13.569114
+  ],
+  "distance_km": 286.1
+ },
+ {
+  "id": "osm:node/2225609834",
+  "nom": "Sisowath Quay",
+  "tier": "C",
+  "coord": [
+   104.9325657,
+   11.5655046
+  ],
+  "distance_km": 73.4
+ },
+ {
+  "id": "osm:node/2831079240",
+  "nom": "Olympic Stadium",
+  "tier": "C",
+  "coord": [
+   104.912172,
+   11.5583867
+  ],
+  "distance_km": 73.1
+ },
+ {
+  "id": "osm:node/3122721734",
+  "nom": "Wat Botum",
+  "tier": "C",
+  "coord": [
+   104.9309724,
+   11.5595606
+  ],
+  "distance_km": 72.8
+ },
+ {
+  "id": "osm:node/3568300336",
+  "nom": "Wat Ounalom",
+  "tier": "C",
+  "coord": [
+   104.9296391,
+   11.5679438
+  ],
+  "distance_km": 73.7
+ },
+ {
+  "id": "osm:node/974315223",
+  "nom": "Wat Langka",
+  "tier": "C",
+  "coord": [
+   104.9242103,
+   11.5583223
+  ],
+  "distance_km": 72.8
+ },
+ {
+  "id": "osm:node/1521715713",
+  "nom": "Sosoro Museum",
+  "tier": "C",
+  "coord": [
+   104.9254421,
+   11.5743548
+  ],
+  "distance_km": 74.5
+ },
+ {
+  "id": "osm:node/4041365210",
+  "nom": "Meta House",
+  "tier": "C",
+  "coord": [
+   104.921793,
+   11.5586419
+  ],
+  "distance_km": 72.9
+ },
+ {
+  "id": "osm:node/3473649162",
+  "nom": "NagaWorld Casino",
+  "tier": "C",
+  "coord": [
+   104.9372314,
+   11.5556255
+  ],
+  "distance_km": 72.3
+ },
+ {
+  "id": "osm:node/1801630534",
+  "nom": "Chenda Polyclinic",
+  "tier": "C",
+  "coord": [
+   104.9200686,
+   11.5820389
+  ],
+  "distance_km": 75.5
+ },
+ {
+  "id": "osm:node/1399082032",
+  "nom": "Battambang Circus",
+  "tier": "C",
+  "coord": [
+   103.1853436,
+   13.1114658
+  ],
+  "distance_km": 309.5
+ },
+ {
+  "id": "osm:node/798321625",
+  "nom": "Wat Banan",
+  "tier": "C",
+  "coord": [
+   103.1398479,
+   12.951103
+  ],
+  "distance_km": 294.1
+ },
+ {
+  "id": "osm:node/2453848123",
+  "nom": "Wat Baydamram",
+  "tier": "C",
+  "coord": [
+   103.1625822,
+   12.9930915
+  ],
+  "distance_km": 297.7
+ },
+ {
+  "id": "osm:node/1920096461",
+  "nom": "Bamboo Train",
+  "tier": "C",
+  "coord": [
+   103.2174221,
+   13.0688854
+  ],
+  "distance_km": 304
+ },
+ {
+  "id": "osm:node/2523368438",
+  "nom": "Soksabike Tours",
+  "tier": "C",
+  "coord": [
+   103.1990594,
+   13.1010273
+  ],
+  "distance_km": 308
+ }
+]

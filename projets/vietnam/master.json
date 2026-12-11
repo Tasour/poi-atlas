@@ -1,0 +1,8386 @@
+{
+ "version": "1.0",
+ "destination": {
+  "slug": "vietnam",
+  "nom": "Viêt Nam",
+  "bbox": [
+   102.1,
+   8.2,
+   109.5,
+   23.4
+  ],
+  "langues": [
+   "fr",
+   "en",
+   "vi"
+  ],
+  "pays_qid": "Q881"
+ },
+ "genere_le": "2026-12-11",
+ "source_run": "20261211T123216-vietnam",
+ "pois": [
+  {
+   "id": "Q23513",
+   "nom": "parc national de Phong Nha-Kẻ Bàng",
+   "cat": "nature",
+   "tier": "A",
+   "score": 9.44,
+   "coord": [
+    106.15,
+    17.5333
+   ],
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 14,
+    "domaines": 13,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 127,
+    "pageviews_30j": 1823
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q391406",
+   "nom": "sanctuaire de Mỹ Sơn",
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 8.72,
+   "coord": [
+    108.1244,
+    15.7632
+   ],
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 15,
+    "domaines": 11,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 55,
+    "pageviews_30j": 1174
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q874234",
+   "nom": "mausolée de Hô Chi Minh",
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 8.36,
+   "coord": [
+    105.8347,
+    21.0367
+   ],
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 9,
+    "domaines": 8,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 35,
+    "pageviews_30j": 16835
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1091054",
+   "nom": "pont Japonais",
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 8.08,
+   "coord": [
+    108.326,
+    15.8772
+   ],
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 15,
+    "domaines": 11,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 15,
+    "pageviews_30j": 2572
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1186292",
+   "nom": "Pagode au pilier unique",
+   "cat": "temple",
+   "tier": "A",
+   "score": 7.49,
+   "coord": [
+    105.8336,
+    21.0359
+   ],
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 9,
+    "domaines": 8,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 17,
+    "pageviews_30j": 2490
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q428129",
+   "nom": "cathédrale Notre-Dame de Saïgon",
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 7.16,
+   "coord": [
+    106.6992,
+    10.7797
+   ],
+   "media_src": {
+    "commons_fichier": "Basílica_de_Nuestra_Señora,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_03.JPG",
+    "auteur": "Diego Delso",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_03.JPG"
+   },
+   "resume": "La cathédrale Notre-Dame de Saïgon est une cathédrale au centre de Hô Chi Minh-Ville, au sud du Viêt Nam, dans l'ancienne Cochinchine. Elle fut construite par les Français de 1877 à 1880. Elle se trouve place de la Commune-de-Paris, anciennement place Pigneau de Behaine qui marque le début de la rue Đồng Khởi.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Sa%C3%AFgon",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 6,
+    "domaines": 5,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 22,
+    "pageviews_30j": 5544
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1359941",
+   "nom": "prison de Hỏa Lò",
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 6.97,
+   "coord": [
+    105.8464,
+    21.0253
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 4,
+    "domaines": 4,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 20,
+    "pageviews_30j": 24004
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q975568",
+   "nom": "pagode de la Dame céleste",
+   "cat": "temple",
+   "tier": "A",
+   "score": 6.91,
+   "coord": [
+    107.5448,
+    16.4536
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 6,
+    "domaines": 6,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 17,
+    "pageviews_30j": 1968
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1968747",
+   "nom": "parc national de Ba Bể",
+   "cat": "nature",
+   "tier": "B",
+   "score": 6.81,
+   "coord": [
+    105.6153,
+    22.4053
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 6,
+    "domaines": 6,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 24,
+    "pageviews_30j": 464
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7168306",
+   "nom": "Pagode des Parfums",
+   "cat": "temple",
+   "tier": "B",
+   "score": 6.7,
+   "coord": [
+    105.7475,
+    20.6183
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 7,
+    "domaines": 7,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 12,
+    "pageviews_30j": 679
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q478280",
+   "nom": "parc national de Cuc Phuong",
+   "cat": "nature",
+   "tier": "B",
+   "score": 6.43,
+   "coord": [
+    105.6083,
+    20.3167
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 4,
+    "domaines": 4,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 24,
+    "pageviews_30j": 1183
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1537215",
+   "nom": "parc national de Cat Ba",
+   "cat": "nature",
+   "tier": "B",
+   "score": 6.38,
+   "coord": [
+    107.0106,
+    20.795
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 6,
+    "domaines": 5,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 15,
+    "pageviews_30j": 442
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3395915",
+   "nom": "grotte de Phong Nha",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 6.29,
+   "coord": [
+    106.2824,
+    17.5824
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 6,
+    "domaines": 6,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 9,
+    "pageviews_30j": 668
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q864770",
+   "nom": "pagode Trấn Quốc",
+   "cat": "temple",
+   "tier": "B",
+   "score": 6.29,
+   "coord": [
+    105.837,
+    21.0479
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 4,
+    "domaines": 4,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 13,
+    "pageviews_30j": 3467
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q206219",
+   "nom": "cité impériale de Thang Long",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 6.27,
+   "coord": [
+    105.8397,
+    21.0325
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 2,
+    "domaines": 2,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 43,
+    "pageviews_30j": 6200
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q703871",
+   "nom": "musée des vestiges de guerre",
+   "cat": "musee",
+   "tier": "B",
+   "score": 6.25,
+   "coord": [
+    106.692,
+    10.7795
+   ],
+   "media_src": {
+    "commons_fichier": "War_Remnants_Museum,_HCMC,_front.JPG",
+    "auteur": "Prenn",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:War_Remnants_Museum,_HCMC,_front.JPG"
+   },
+   "resume": "Le musée des vestiges de guerre ou musée des souvenirs de guerre est un musée de la guerre situé à Hô Chi Minh-Ville au Viêt Nam.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_vestiges_de_guerre",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 3,
+    "domaines": 3,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 19,
+    "pageviews_30j": 5984
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1202019",
+   "nom": "temple de la Littérature de Hanoï",
+   "cat": "temple",
+   "tier": "B",
+   "score": 6.13,
+   "coord": [
+    105.8356,
+    21.0286
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 2,
+    "domaines": 2,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 30,
+    "pageviews_30j": 9233
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3517494",
+   "nom": "Temple Ngoc Son",
+   "cat": "temple",
+   "tier": "B",
+   "score": 6.09,
+   "coord": [
+    105.8524,
+    21.0307
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 5,
+    "domaines": 5,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7,
+    "pageviews_30j": 1769
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q782099",
+   "nom": "cathédrale de Phat Diem",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 6.06,
+   "coord": [
+    106.0797,
+    20.0928
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 4,
+    "domaines": 4,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 12,
+    "pageviews_30j": 1560
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q600269",
+   "nom": "Po Nagar",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 5.75,
+   "coord": [
+    109.1956,
+    12.2653
+   ],
+   "foule": "fréquenté",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.7
+   },
+   "trace": {
+    "mentions": 3,
+    "domaines": 2,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 18,
+    "pageviews_30j": 2209
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q649680",
+   "nom": "parc national de Bạch Mã",
+   "cat": "nature",
+   "tier": "B",
+   "score": 5.56,
+   "coord": [
+    107.8667,
+    16.2
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 3,
+    "domaines": 3,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 15,
+    "pageviews_30j": 497
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1749599",
+   "nom": "parc national de Phú Quốc",
+   "cat": "nature",
+   "tier": "B",
+   "score": 5.42,
+   "coord": [
+    103.95,
+    10.325
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 5,
+    "domaines": 4,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 243
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q43171",
+   "nom": "grotte de Thien Duong",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 5.36,
+   "coord": [
+    106.223,
+    17.5195
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 67,
+    "pageviews_30j": 664
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10810559",
+   "nom": "Complexe paysager de Trang An",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 5.29,
+   "coord": [
+    105.8964,
+    20.2567
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 36,
+    "pageviews_30j": 2934
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q6121304",
+   "nom": "pagode de l'Empereur de Jade",
+   "cat": "temple",
+   "tier": "B",
+   "score": 5.19,
+   "coord": [
+    106.6978,
+    10.7917
+   ],
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 3,
+    "domaines": 3,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 1051
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q44889",
+   "nom": "grotte Sơn Đông",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 4.98,
+   "coord": [
+    106.2875,
+    17.4569
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 84,
+    "pageviews_30j": 14691
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7481070",
+   "nom": "tombeau de Minh Mạng",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 4.82,
+   "coord": [
+    107.5678,
+    16.3878
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 3,
+    "domaines": 3,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 189
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q123376181",
+   "nom": "Grand World",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 4.51,
+   "coord": [
+    103.8615,
+    10.3291
+   ],
+   "foule": "modéré",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1
+   },
+   "trace": {
+    "mentions": 5,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 400
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1063916",
+   "nom": "temple de Bà Thiên Hậu",
+   "cat": "temple",
+   "tier": "B",
+   "score": 4.18,
+   "coord": [
+    106.6612,
+    10.7529
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 10,
+    "pageviews_30j": 658
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q190060",
+   "nom": "citadelle de la dynastie Hô",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 4.11,
+   "coord": [
+    105.6047,
+    20.0781
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 53,
+    "pageviews_30j": 1041
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q286546",
+   "nom": "parc national de Yok Đôn",
+   "cat": "nature",
+   "tier": "B",
+   "score": 3.92,
+   "coord": [
+    107.671,
+    12.8038
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 10,
+    "pageviews_30j": 199
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748576",
+   "nom": "pagode Tu Hieu",
+   "cat": "temple",
+   "tier": "B",
+   "score": 3.84,
+   "coord": [
+    107.573,
+    16.4386
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 2,
+    "domaines": 2,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3,
+    "pageviews_30j": 111
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1421202",
+   "nom": "parc national de Cat Tien",
+   "cat": "nature",
+   "tier": "B",
+   "score": 3.77,
+   "coord": [
+    107.1514,
+    11.3472
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 28,
+    "pageviews_30j": 1397
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2344822",
+   "nom": "Óc Eo",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 3.75,
+   "coord": [
+    105.163,
+    10.2329
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 22,
+    "pageviews_30j": 2550
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3360457",
+   "nom": "pagode Giac Lam",
+   "cat": "temple",
+   "tier": "B",
+   "score": 3.69,
+   "coord": [
+    106.6492,
+    10.7794
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 268
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2421186",
+   "nom": "Hoa Lu (capitale historique)",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 3.68,
+   "coord": [
+    105.9542,
+    20.2553
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 16,
+    "pageviews_30j": 4567
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1923783",
+   "nom": "cathédrale Saint-Joseph de Hanoï",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 3.67,
+   "coord": [
+    105.849,
+    21.0286
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 14,
+    "pageviews_30j": 6580
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q30744118",
+   "nom": "Precious Heritage Art Gallery Museum",
+   "cat": "musee",
+   "tier": "B",
+   "score": 3.62,
+   "coord": [
+    108.3342,
+    15.8772
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 8,
+    "pageviews_30j": 93
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10771972",
+   "nom": "lac Huu Tiep",
+   "cat": "eau",
+   "tier": "B",
+   "score": 3.55,
+   "coord": [
+    105.8271,
+    21.0379
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 387
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32199900",
+   "nom": "Bãi Sao",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 3.46,
+   "coord": [
+    104.0364,
+    10.0573
+   ],
+   "foule": "modéré",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.7
+   },
+   "trace": {
+    "mentions": 7,
+    "domaines": 3,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q277837",
+   "nom": "Christ de Vũng Tàu",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 3.4,
+   "coord": [
+    107.0844,
+    10.3264
+   ],
+   "foule": "modéré",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.2
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 15,
+    "pageviews_30j": 1551
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16481254",
+   "nom": "Bãi Khem",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 3.32,
+   "coord": [
+    104.0333,
+    10.0333
+   ],
+   "foule": "modéré",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.9
+   },
+   "trace": {
+    "mentions": 4,
+    "domaines": 3,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1055897",
+   "nom": "musée Hồ Chí Minh",
+   "cat": "musee",
+   "tier": "C",
+   "score": 3.31,
+   "coord": [
+    105.8326,
+    21.0357
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 14,
+    "pageviews_30j": 1221
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q798059",
+   "nom": "citadelle de Cổ Loa",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 3.28,
+   "coord": [
+    105.8732,
+    21.1134
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 15,
+    "pageviews_30j": 901
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748440",
+   "nom": "pagode Keo",
+   "cat": "temple",
+   "tier": "C",
+   "score": 3.27,
+   "coord": [
+    106.2972,
+    20.3606
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 106
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10796763",
+   "nom": "My Khe Beach",
+   "cat": "plage",
+   "tier": "C",
+   "score": 3.26,
+   "coord": [
+    108.2464,
+    16.0703
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 2,
+    "domaines": 2,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1069757",
+   "nom": "Temple de Po Klong Garai",
+   "cat": "temple",
+   "tier": "C",
+   "score": 3.25,
+   "coord": [
+    108.9465,
+    11.6018
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 14,
+    "pageviews_30j": 935
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3798365",
+   "nom": "Indrapura",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 3.24,
+   "coord": [
+    108.3831,
+    15.6669
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 12,
+    "pageviews_30j": 1352
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3360468",
+   "nom": "pagode de Bái Đính",
+   "cat": "temple",
+   "tier": "C",
+   "score": 3.2,
+   "coord": [
+    105.8628,
+    20.2769
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 8,
+    "pageviews_30j": 3460
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3162430",
+   "nom": "jardin botanique et zoologique de Saigon",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 3.19,
+   "coord": [
+    106.7047,
+    10.7881
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 13,
+    "pageviews_30j": 868
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7818621",
+   "nom": "tombeau de Khải Định",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 3.18,
+   "coord": [
+    107.588,
+    16.3986
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 10,
+    "pageviews_30j": 1746
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7481171",
+   "nom": "tombeau de Tự Đức",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 3.17,
+   "coord": [
+    107.566,
+    16.4325
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7,
+    "pageviews_30j": 4194
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10743287",
+   "nom": "musée des Femmes du Viêt Nam",
+   "cat": "musee",
+   "tier": "C",
+   "score": 3.15,
+   "coord": [
+    105.8516,
+    21.0235
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 13,
+    "pageviews_30j": 735
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q864767",
+   "nom": "musée de Hô-Chi-Minh-Ville",
+   "cat": "musee",
+   "tier": "C",
+   "score": 3.14,
+   "coord": [
+    106.6997,
+    10.7761
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 12,
+    "pageviews_30j": 867
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3654706",
+   "nom": "musée des Beaux-Arts du Viêt Nam",
+   "cat": "musee",
+   "tier": "C",
+   "score": 3.13,
+   "coord": [
+    105.8369,
+    21.0306
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 15,
+    "pageviews_30j": 440
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q6940790",
+   "nom": "musée de la sculpture cham",
+   "cat": "musee",
+   "tier": "C",
+   "score": 3.11,
+   "coord": [
+    108.2226,
+    16.0599
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 12,
+    "pageviews_30j": 752
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q5370414",
+   "nom": "musée national d'Histoire vietnamienne",
+   "cat": "musee",
+   "tier": "C",
+   "score": 3.1,
+   "coord": [
+    105.8597,
+    21.0247
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 12,
+    "pageviews_30j": 722
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7682043",
+   "nom": "église du Sacré-Cœur de Tan Dinh",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 3.09,
+   "coord": [
+    106.6907,
+    10.7884
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 9,
+    "pageviews_30j": 1537
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1048785",
+   "nom": "musée d'histoire militaire du Viet Nam",
+   "cat": "musee",
+   "tier": "C",
+   "score": 3.08,
+   "coord": [
+    105.7542,
+    21.0107
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 9,
+    "pageviews_30j": 1425
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1134517",
+   "nom": "parc national de Ba Vì",
+   "cat": "nature",
+   "tier": "C",
+   "score": 3.07,
+   "coord": [
+    105.3583,
+    21.0781
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 12,
+    "pageviews_30j": 638
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1137913",
+   "nom": "parc national de Hoàng Liên",
+   "cat": "nature",
+   "tier": "C",
+   "score": 3.04,
+   "coord": [
+    103.7751,
+    22.3034
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 12,
+    "pageviews_30j": 546
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1048345",
+   "nom": "musée d'ethnographie du Viêt Nam",
+   "cat": "musee",
+   "tier": "C",
+   "score": 3.04,
+   "coord": [
+    105.7983,
+    21.0406
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 10,
+    "pageviews_30j": 893
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q4448947",
+   "nom": "temple de Mariamman",
+   "cat": "temple",
+   "tier": "C",
+   "score": 3.03,
+   "coord": [
+    106.6956,
+    10.7723
+   ],
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 10,
+    "pageviews_30j": 852
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q6983802",
+   "nom": "mémorial de Sơn Mỹ",
+   "cat": "memoire",
+   "tier": "C",
+   "score": 3.03,
+   "coord": [
+    108.8864,
+    15.18
+   ],
+   "foule": "modéré",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.2
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7,
+    "pageviews_30j": 2292
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2756351",
+   "nom": "musée des Beaux-Arts de Saïgon",
+   "cat": "musee",
+   "tier": "C",
+   "score": 3,
+   "coord": [
+    106.7,
+    10.7694
+   ],
+   "media_src": {
+    "commons_fichier": "Museum_of_Fine_Arts,_HCMC.jpg",
+    "auteur": "thalling55",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Fine_Arts,_HCMC.jpg"
+   },
+   "resume": "Le musée des Beaux-Arts de Saïgon est un élégant musée consacré à l'art vietnamien et cham. On peut y trouver des peintures et sculptures réalisées par des artistes vietnamiens. Le musée a un grand intérêt ethnographique. Il est installé dans une très belle et rare villa au style colonial français au centre sud de Saïgon.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_H%C3%B4_Chi_Minh-Ville",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 9,
+    "pageviews_30j": 1016
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1005868",
+   "nom": "Pagode Xá Lợi",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.97,
+   "coord": [
+    106.6867,
+    10.7781
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 10,
+    "pageviews_30j": 663
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2942901",
+   "nom": "cathédrale du Christ-Roi de Nha Trang",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.89,
+   "coord": [
+    109.1881,
+    12.2468
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 11,
+    "pageviews_30j": 354
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q6941045",
+   "nom": "musée d’histoire de Hô Chi Minh-Ville",
+   "cat": "musee",
+   "tier": "C",
+   "score": 2.89,
+   "coord": [
+    106.7076,
+    10.7848
+   ],
+   "media_src": {
+    "commons_fichier": "Vietnam_History_Museum_HCMC.JPG",
+    "auteur": "Nguyễn Thanh Quang",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vietnam_History_Museum_HCMC.JPG"
+   },
+   "resume": "Le musée d’histoire de Hô Chi Minh-Ville, autrefois musée Blanchard-de-La Brosse, puis de 1956 à 1979 musée national du Viêt Nam à Saïgon, est un musée d'histoire situé dans le premier arrondissement d'Hô Chi Minh-Ville (Saïgon), au sud du Viêt Nam.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%E2%80%99histoire_de_H%C3%B4_Chi_Minh-Ville",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 9,
+    "pageviews_30j": 590
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1749057",
+   "nom": "parc national de Tam Đảo",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.88,
+   "coord": [
+    105.55,
+    21.5167
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 9,
+    "pageviews_30j": 582
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800904",
+   "nom": "cathédrale Saint-Nicolas de Dalat",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.84,
+   "coord": [
+    108.4377,
+    11.9365
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 11,
+    "pageviews_30j": 282
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2930683",
+   "nom": "parc d'attractions Suoi Tien",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.82,
+   "coord": [
+    106.8022,
+    10.8639
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 11,
+    "pageviews_30j": 254
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1088224",
+   "nom": "église des Martyrs",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.82,
+   "coord": [
+    105.8407,
+    21.0414
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 9,
+    "pageviews_30j": 436
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1536917",
+   "nom": "parc national d'U Minh Thượng",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.82,
+   "coord": [
+    105.083,
+    9.5833
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 9,
+    "pageviews_30j": 440
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q11697940",
+   "nom": "parc national de Vũ Quang",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.81,
+   "coord": [
+    105.408,
+    18.2917
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 9,
+    "pageviews_30j": 417
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q5370148",
+   "nom": "temple de Quan Thanh",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.8,
+   "coord": [
+    105.8365,
+    21.0431
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7,
+    "pageviews_30j": 779
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1258339",
+   "nom": "parc national de Con Dao",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.76,
+   "coord": [
+    106.6333,
+    8.6917
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 12,
+    "pageviews_30j": 150
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3895701",
+   "nom": "parc national de Bidoup Núi Bà",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.76,
+   "coord": [
+    108.5667,
+    12.1833
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 10,
+    "pageviews_30j": 253
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1091048",
+   "nom": "Bút Tháp Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.75,
+   "coord": [
+    106.0222,
+    21.0608
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 8,
+    "pageviews_30j": 442
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2610809",
+   "nom": "parc national de Pù Mát",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.74,
+   "coord": [
+    104.6667,
+    18.9833
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 10,
+    "pageviews_30j": 222
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7932540",
+   "nom": "Vinh Trang Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.73,
+   "coord": [
+    106.3737,
+    10.3628
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7,
+    "pageviews_30j": 562
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1320113",
+   "nom": "parc national de Núi Chúa",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.72,
+   "coord": [
+    109.1528,
+    11.7003
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 10,
+    "pageviews_30j": 206
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q5370392",
+   "nom": "Presidential Palace Historical Site",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.72,
+   "coord": [
+    105.8335,
+    21.0379
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 784
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q586985",
+   "nom": "parc national de Tràm Chim",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.71,
+   "coord": [
+    105.517,
+    10.725
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 10,
+    "pageviews_30j": 197
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1835176",
+   "nom": "musée de Hanoï",
+   "cat": "musee",
+   "tier": "C",
+   "score": 2.7,
+   "coord": [
+    105.786,
+    21.011
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 9,
+    "pageviews_30j": 250
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2234243",
+   "nom": "Phú Xuân",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.7,
+   "coord": [
+    107.5833,
+    16.4667
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 1145
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q135915695",
+   "nom": "Pagode Pho Lai",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.63,
+   "coord": [
+    107.3884,
+    16.5244
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 9,
+    "pageviews_30j": 184
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q28197251",
+   "nom": "Phủ Cam Cathedral",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.63,
+   "coord": [
+    107.5878,
+    16.4525
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 529
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q482355",
+   "nom": "An Quang Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.6,
+   "coord": [
+    106.6717,
+    10.7658
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 1243
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10831162",
+   "nom": "Great Divine Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.6,
+   "coord": [
+    106.1335,
+    11.3039
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 1254
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1932222",
+   "nom": "église Saint-Antoine-de-Padoue",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.59,
+   "coord": [
+    105.8539,
+    21.0186
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 9,
+    "pageviews_30j": 149
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7273080",
+   "nom": "Pagode des Ambassadeurs",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.58,
+   "coord": [
+    105.8453,
+    21.0245
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 8,
+    "pageviews_30j": 201
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800882",
+   "nom": "domaine de Marie",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.58,
+   "coord": [
+    108.4303,
+    11.9495
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7,
+    "pageviews_30j": 281
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3895703",
+   "nom": "parc national de Bù Gia Mập",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.56,
+   "coord": [
+    107.1903,
+    12.1769
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 382
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q770339",
+   "nom": "parc national de Bến En",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.55,
+   "coord": [
+    105.525,
+    19.6167
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 10,
+    "pageviews_30j": 95
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2056423",
+   "nom": "Dam Sen Cultural Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.55,
+   "coord": [
+    106.6378,
+    10.7661
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7,
+    "pageviews_30j": 241
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2277986",
+   "nom": "Long Sơn Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.54,
+   "coord": [
+    109.1808,
+    12.2516
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 347
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q15272244",
+   "nom": "basilique Notre-Dame de La Vang",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.53,
+   "coord": [
+    107.1955,
+    16.7069
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 8,
+    "pageviews_30j": 158
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10834009",
+   "nom": "basilique de l'Immaculée-Conception de Phu Nhai",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.52,
+   "coord": [
+    106.3298,
+    20.3077
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 8,
+    "pageviews_30j": 150
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10752053",
+   "nom": "parc Lénine",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.51,
+   "coord": [
+    105.8394,
+    21.0317
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 480
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1934378",
+   "nom": "parc national de Chư Mom Ray",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.49,
+   "coord": [
+    107.6333,
+    14.4667
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 8,
+    "pageviews_30j": 133
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10752055",
+   "nom": "parc Tao Đàn",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.49,
+   "coord": [
+    106.6931,
+    10.7747
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 282
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1749733",
+   "nom": "parc national de Xuân Sơn",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.48,
+   "coord": [
+    104.933,
+    21.15
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 9,
+    "pageviews_30j": 91
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q5370340",
+   "nom": "musée de la Révolution",
+   "cat": "musee",
+   "tier": "C",
+   "score": 2.47,
+   "coord": [
+    105.8587,
+    21.0253
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7,
+    "pageviews_30j": 172
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7799949",
+   "nom": "Pagode Thiên Phúc",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.47,
+   "coord": [
+    105.6455,
+    21.0227
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 251
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q6420770",
+   "nom": "Parc technologique de Saïgon",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.45,
+   "coord": [
+    106.8114,
+    10.8389
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 367
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q5964889",
+   "nom": "Hùng Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.44,
+   "coord": [
+    105.3246,
+    21.3655
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 604
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7187240",
+   "nom": "Phong Châu",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.43,
+   "coord": [
+    105.442,
+    21.2817
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 342
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10743440",
+   "nom": "maison du Dragon",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.42,
+   "coord": [
+    106.7068,
+    10.7682
+   ],
+   "media_src": {
+    "commons_fichier": "Nha_Rong_-_quan_4,_duong_nguyen_tat_thanh,tpHcm,photo_by_Dyt_-_panoramio.jpg",
+    "auteur": "trungydang",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nha_Rong_-_quan_4,_duong_nguyen_tat_thanh,tpHcm,photo_by_Dyt_-_panoramio.jpg"
+   },
+   "resume": "La maison du Dragon officiellement appelé musée Hồ Chí Minh - site de Hô Chi Minh-Ville, désigne le bâtiment et musée du 4e arrondissement d'Hô Chi Minh-Ville au Viêt Nam.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Maison_du_Dragon",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 323
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3211275",
+   "nom": "Temple Thê",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.4,
+   "coord": [
+    107.5767,
+    16.4672
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 287
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q18415661",
+   "nom": "Kính Thiên Palace",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.39,
+   "coord": [
+    105.8403,
+    21.0374
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 472
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800893",
+   "nom": "église de Mằng Lăng",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.38,
+   "coord": [
+    109.226,
+    13.3342
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 170
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7932538",
+   "nom": "Vinh Nghiem Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.38,
+   "coord": [
+    106.682,
+    10.7904
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 262
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1960947",
+   "nom": "plage de Nhât Lê",
+   "cat": "plage",
+   "tier": "C",
+   "score": 2.36,
+   "coord": [
+    106.583,
+    17.467
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 9,
+    "pageviews_30j": 52
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q20026052",
+   "nom": "cathédrale du Sacré-Cœur de Buôn Ma Thuột",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.36,
+   "coord": [
+    108.0451,
+    12.6806
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 8,
+    "pageviews_30j": 71
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1749839",
+   "nom": "parc national de Kon Ka Kinh",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.36,
+   "coord": [
+    108.3667,
+    14.3333
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 151
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10833486",
+   "nom": "temple de Tran Bien",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.36,
+   "coord": [
+    106.8015,
+    10.9648
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 243
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10788178",
+   "nom": "Tomb of Dục Đức",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.36,
+   "coord": [
+    107.5929,
+    16.4515
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 238
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16480532",
+   "nom": "cathédrale Regina Pacis de Long Xuyên",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.35,
+   "coord": [
+    105.4396,
+    10.3816
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 8,
+    "pageviews_30j": 67
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q180566",
+   "nom": "Lý Bát Đế Shrine",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.34,
+   "coord": [
+    105.9602,
+    21.1072
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 140
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748461",
+   "nom": "Linh Phuoc Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.34,
+   "coord": [
+    108.4995,
+    11.9443
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 218
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7818615",
+   "nom": "tombeau royal de Gia Long",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.34,
+   "coord": [
+    107.596,
+    16.375
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 218
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10752046",
+   "nom": "parc du 23 septembre (Hô-Chi-Minh-Ville)",
+   "cat": "ville",
+   "tier": "C",
+   "score": 2.34,
+   "coord": [
+    106.6938,
+    10.7694
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 225
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1320437",
+   "nom": "parc national de Chư Yang Sin",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.31,
+   "coord": [
+    108.4381,
+    12.8769
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7,
+    "pageviews_30j": 79
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q8052668",
+   "nom": "Yersin Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 2.3,
+   "coord": [
+    109.196,
+    12.2515
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.7
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 185
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3485391",
+   "nom": "site archéologique de Cat Tiên",
+   "cat": "site_archeo",
+   "tier": "C",
+   "score": 2.29,
+   "coord": [
+    107.3989,
+    11.5283
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 175
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10832864",
+   "nom": "Pagode Quốc Tự",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.28,
+   "coord": [
+    106.6732,
+    10.7712
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 103
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10742297",
+   "nom": "Bãi Sau",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.27,
+   "coord": [
+    107.0881,
+    10.3275
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.1
+   },
+   "trace": {
+    "mentions": 2,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10742301",
+   "nom": "Bãi Trước",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.27,
+   "coord": [
+    107.0742,
+    10.3439
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1
+   },
+   "trace": {
+    "mentions": 2,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748515",
+   "nom": "pagode de Pho Minh",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.26,
+   "coord": [
+    106.1633,
+    20.4544
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 151
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7847137",
+   "nom": "Truc Lam Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.26,
+   "coord": [
+    108.436,
+    11.9025
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 263
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2857598",
+   "nom": "Dâu pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.26,
+   "coord": [
+    106.0416,
+    21.0372
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 258
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825862",
+   "nom": "Đồng Dương",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.25,
+   "coord": [
+    108.2249,
+    15.707
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7400088",
+   "nom": "Saigon Water Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.25,
+   "coord": [
+    106.7451,
+    10.8406
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 147
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7680488",
+   "nom": "Tam Toa Church",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.24,
+   "coord": [
+    106.6234,
+    17.475
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 138
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q692472",
+   "nom": "parc national de Phước Bình",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.21,
+   "coord": [
+    108.7506,
+    12.0711
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 74
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q5877747",
+   "nom": "temple Hoi Khanh",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.21,
+   "coord": [
+    106.6596,
+    10.981
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 122
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7698740",
+   "nom": "temple de la Littérature de Hung Yen",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.2,
+   "coord": [
+    106.0489,
+    20.6619
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7,
+    "pageviews_30j": 49
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10841729",
+   "nom": "temple du Souvenir",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.18,
+   "coord": [
+    106.7057,
+    10.7872
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 179
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q944021",
+   "nom": "zoo de Hanoï",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.17,
+   "coord": [
+    105.8075,
+    21.0303
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7,
+    "pageviews_30j": 42
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q5929149",
+   "nom": "Hue Museum of Royal Fine Arts",
+   "cat": "musee",
+   "tier": "C",
+   "score": 2.17,
+   "coord": [
+    107.5819,
+    16.4713
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 63
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2817231",
+   "nom": "Hai Bà Trưng Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.14,
+   "coord": [
+    105.857,
+    21.0123
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 148
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q6837230",
+   "nom": "église Saint-François-Xavier",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.13,
+   "coord": [
+    106.653,
+    10.752
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 84
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q377998",
+   "nom": "parc national de Lò Gò-Xa Mát",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.12,
+   "coord": [
+    106.0083,
+    11.4083
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 80
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825842",
+   "nom": "Thap Hoa Lai",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.11,
+   "coord": [
+    109.0361,
+    11.6764
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1320876",
+   "nom": "plage de Da Nhay",
+   "cat": "plage",
+   "tier": "C",
+   "score": 2.11,
+   "coord": [
+    106.583,
+    17.467
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7,
+    "pageviews_30j": 31
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7268821",
+   "nom": "Quan Am Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.11,
+   "coord": [
+    106.6596,
+    10.7541
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 131
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q6941034",
+   "nom": "Museum of Trade Ceramics",
+   "cat": "musee",
+   "tier": "C",
+   "score": 2.1,
+   "coord": [
+    108.3297,
+    15.8772
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 74
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q9010921",
+   "nom": "jardin botanique de Hanoï",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.09,
+   "coord": [
+    105.8317,
+    21.0406
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 69
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q4885571",
+   "nom": "Ben Duoc Memorial Temple",
+   "cat": "memoire",
+   "tier": "C",
+   "score": 2.09,
+   "coord": [
+    106.4594,
+    11.1464
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 118
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q5029086",
+   "nom": "Can Tho Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 2.07,
+   "coord": [
+    105.7867,
+    10.0352
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 62
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3895714",
+   "nom": "parc national d'U Minh Hạ",
+   "cat": "nature",
+   "tier": "C",
+   "score": 2.07,
+   "coord": [
+    104.9453,
+    9.2514
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 64
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q6554125",
+   "nom": "Linh Son Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.07,
+   "coord": [
+    108.4369,
+    11.95
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 112
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q114397271",
+   "nom": "Hoi An Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 2.02,
+   "coord": [
+    108.329,
+    15.879
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 49
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q6941009",
+   "nom": "Museum of Sa Huynh Culture",
+   "cat": "musee",
+   "tier": "C",
+   "score": 2.01,
+   "coord": [
+    108.3264,
+    15.877
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 47
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7850514",
+   "nom": "Tu Dam Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.01,
+   "coord": [
+    107.5817,
+    16.4514
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 82
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7189921",
+   "nom": "Phật Tích Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 1.98,
+   "coord": [
+    106.0244,
+    21.0965
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 71
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q6840705",
+   "nom": "Parc technologique de Hoa Lac",
+   "cat": "eau",
+   "tier": "C",
+   "score": 1.97,
+   "coord": [
+    105.5422,
+    20.9981
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 40
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10834010",
+   "nom": "basilique de l'Immaculée-Conception de Kiện Khê",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.95,
+   "coord": [
+    105.8808,
+    20.5031
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 22
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q18460002",
+   "nom": "cathédrale Saint-Joseph de Lang Son",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.95,
+   "coord": [
+    106.7546,
+    21.8406
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 36
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10752058",
+   "nom": "Parc Thống Nhất",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.94,
+   "coord": [
+    105.8448,
+    21.0158
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6,
+    "pageviews_30j": 21
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q138466306",
+   "nom": "Đình thần Thắng Tam",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.92,
+   "coord": [
+    107.0831,
+    10.3402
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.1
+   },
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10841667",
+   "nom": "Bach Ma temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 1.92,
+   "coord": [
+    105.851,
+    21.0358
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q24957573",
+   "nom": "Đền Cấm",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.92,
+   "coord": [
+    103.9777,
+    22.4953
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32206985",
+   "nom": "Nền Chùa",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.92,
+   "coord": [
+    105.1074,
+    10.1116
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800896",
+   "nom": "église Sainte-Jeanne-d'Arc de Saïgon",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.91,
+   "coord": [
+    106.6672,
+    10.7569
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 30
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1532226",
+   "nom": "temple de la Littérature de Mao Điền",
+   "cat": "temple",
+   "tier": "C",
+   "score": 1.9,
+   "coord": [
+    106.1861,
+    20.935
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 50
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10833485",
+   "nom": "temple de la Littérature de Hué",
+   "cat": "temple",
+   "tier": "C",
+   "score": 1.89,
+   "coord": [
+    107.539,
+    16.4529
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 48
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q18207723",
+   "nom": "Southeastern Armed Forces Museum Military Zone 7",
+   "cat": "musee",
+   "tier": "C",
+   "score": 1.85,
+   "coord": [
+    106.666,
+    10.8
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2,
+    "pageviews_30j": 188
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q4356187",
+   "nom": "Hoằng Pháp Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 1.84,
+   "coord": [
+    106.5818,
+    10.9003
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 38
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3360470",
+   "nom": "pagode de Chuông",
+   "cat": "temple",
+   "tier": "C",
+   "score": 1.83,
+   "coord": [
+    106.05,
+    20.6558
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 35
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800884",
+   "nom": "église Chợ Quán",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.82,
+   "coord": [
+    106.6817,
+    10.7575
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 19
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800886",
+   "nom": "église Saint-Philippe",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.81,
+   "coord": [
+    106.415,
+    10.7547
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 18
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q8079932",
+   "nom": "Đình Bảng Communal House",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.81,
+   "coord": [
+    105.952,
+    21.1083
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 32
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10833431",
+   "nom": "temple de la Littérature de Cao Lãnh",
+   "cat": "temple",
+   "tier": "C",
+   "score": 1.77,
+   "coord": [
+    105.635,
+    10.4616
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 27
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10788196",
+   "nom": "tombeau de Đồng Khánh",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.74,
+   "coord": [
+    107.5683,
+    16.4294
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 23
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748567",
+   "nom": "Pagode Tây Phương",
+   "cat": "temple",
+   "tier": "C",
+   "score": 1.73,
+   "coord": [
+    105.583,
+    21.029
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 22
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q14208956",
+   "nom": "Ca Na",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.66,
+   "coord": [
+    108.893,
+    11.3358
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.3
+   },
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32174127",
+   "nom": "Bãi Thùy Vân",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.66,
+   "coord": [
+    107.0983,
+    10.3456
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.2
+   },
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32174297",
+   "nom": "Bãi Tắm Non Nước",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.66,
+   "coord": [
+    108.2681,
+    16.0072
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.3
+   },
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32174315",
+   "nom": "Bãi Vòng",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.66,
+   "coord": [
+    104.05,
+    10.15
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0
+   },
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32174355",
+   "nom": "Bãi Đại",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.66,
+   "coord": [
+    103.85,
+    10.3333
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.8
+   },
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800888",
+   "nom": "église Saint-Joseph",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.59,
+   "coord": [
+    106.6589,
+    10.837
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 6
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825837",
+   "nom": "Tháp Cánh Tiên",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.59,
+   "coord": [
+    109.0753,
+    13.9288
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 11
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1322460",
+   "nom": "plage de Sầm Sơn",
+   "cat": "plage",
+   "tier": "C",
+   "score": 1.5,
+   "coord": [
+    105.9019,
+    19.7345
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.6
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4,
+    "pageviews_30j": 7
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7361011",
+   "nom": "Roller Coaster",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.28,
+   "coord": [
+    106.6325,
+    11.0433
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1,
+    "pageviews_30j": 44
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16480521",
+   "nom": "Hai Phòng Cathedral",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.27,
+   "coord": [
+    106.6807,
+    20.8608
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800905",
+   "nom": "Da Nang Cathedral",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.17,
+   "coord": [
+    108.2231,
+    16.0667
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800901",
+   "nom": "Kontum Cathedral",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.17,
+   "coord": [
+    108.0132,
+    14.345
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748377",
+   "nom": "Bich Dong Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    105.9144,
+    20.2181
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16480501",
+   "nom": "Cathedral of Sts. James and Philip",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    107.1702,
+    10.4967
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16480514",
+   "nom": "Cần Thơ Cathedral",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    105.7849,
+    10.0272
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800900",
+   "nom": "Cathedral of the Queen of the Rosary, Xuân Trường",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    106.3301,
+    20.3076
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16480508",
+   "nom": "Queen of the Rosary Cathedral",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    106.0623,
+    21.1802
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16480539",
+   "nom": "Sacred Heart Cathedral",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    108.0949,
+    10.9221
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16480544",
+   "nom": "Quy Nhơn Cathedral",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    109.235,
+    13.7754
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.5
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16480550",
+   "nom": "cathédrale du Sacré-Cœur de Thái Bình",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    106.3441,
+    20.4526
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16480554",
+   "nom": "Immaculate Conception Cathedral",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    105.7786,
+    19.8138
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16481386",
+   "nom": "Sơn Lộc Cathedral",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    105.4886,
+    21.1117
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q18460004",
+   "nom": "Mỹ Tho Cathedral",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    106.3649,
+    10.3614
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q18460005",
+   "nom": "Assumption Cathedral, Xã Đoài",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    105.6149,
+    18.7856
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q25418303",
+   "nom": "Vĩnh Long cathedral",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    105.964,
+    10.2532
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q86010735",
+   "nom": "Sacred Heart Cathedral, Thu Dau Mot",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    106.6541,
+    10.9816
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q86010738",
+   "nom": "Christ the King Cathedral",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    107.2434,
+    10.9317
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825838",
+   "nom": "Duong Long Cham Towers",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    108.9904,
+    13.925
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q115525590",
+   "nom": "Hồ Thủy Tiên",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    107.5785,
+    16.4079
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7928536",
+   "nom": "Vietnam People's Air Force Museum, Hanoi",
+   "cat": "musee",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    105.829,
+    20.9997
+   ],
+   "media_src": {
+    "commons_fichier": "น้ำตกนางรอง - panoramio.jpg",
+    "auteur": "lopsura",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%87_-_panoramio.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10784247",
+   "nom": "Lam Kinh",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    105.4071,
+    19.9299
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10799456",
+   "nom": "mausolée de Nguyễn Sinh Sắc",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    105.7694,
+    10.2904
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16511573",
+   "nom": "tombeau de Thiệu Trị",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    107.573,
+    16.418
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10752054",
+   "nom": "Le Van Tam Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    106.6937,
+    10.7886
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q14489975",
+   "nom": "Danang Hi-tech Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    108.0842,
+    16.0684
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16480647",
+   "nom": "Văn Thánh Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    106.7146,
+    10.7975
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q66439466",
+   "nom": "Chi Lăng Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    106.7017,
+    10.7777
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q66585294",
+   "nom": "April 30 Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.05,
+   "coord": [
+    106.6971,
+    10.7786
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748406",
+   "nom": "Mahatup Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    105.9722,
+    9.5789
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748429",
+   "nom": "Hòe Nhai Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    105.8474,
+    21.0424
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10841685",
+   "nom": "Lý Quốc Sư Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    105.8489,
+    21.0294
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q11839840",
+   "nom": "Kh'Leang Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    105.9768,
+    9.6102
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q65171300",
+   "nom": "église Bác Trạch",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    106.4773,
+    20.3654
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2791723",
+   "nom": "temple de Bà Triệu",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    105.8195,
+    19.9293
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748470",
+   "nom": "Doi Son pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    105.9751,
+    20.5847
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q61133365",
+   "nom": "Văn Hạnh Cathedral",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    105.8777,
+    18.3749
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q5004764",
+   "nom": "Bà Chúa Kho",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    106.0839,
+    21.2064
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800887",
+   "nom": "Hòn Gai Church",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    107.0824,
+    20.9532
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.8
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800885",
+   "nom": "Redemptorist Church",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    107.5954,
+    16.458
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800894",
+   "nom": "Phương Chính Church",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    106.2727,
+    20.0938
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.2
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800898",
+   "nom": "Trung Lao Church",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    106.2622,
+    20.3058
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825819",
+   "nom": "Thánh thất Đa Phước",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    108.5028,
+    11.9442
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825817",
+   "nom": "Cao Dai Temple of Saigon",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    106.6795,
+    10.7546
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10841684",
+   "nom": "Kiep Bac Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    106.3281,
+    21.1513
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10841709",
+   "nom": "Voi Phục Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    105.8041,
+    21.0306
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10841714",
+   "nom": "Đinh Tiên Hoàng Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    105.9197,
+    20.2544
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q31666335",
+   "nom": "Bao Ha Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    104.3525,
+    22.1705
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825825",
+   "nom": "Banh It Cham Towers",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    109.1352,
+    13.8684
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825853",
+   "nom": "Thap Po Sah Inu temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    108.1462,
+    10.9359
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825860",
+   "nom": "Doi Cham Towers",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    109.2111,
+    13.7863
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q5157981",
+   "nom": "Con Moong Cave",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    105.605,
+    20.2875
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q8079948",
+   "nom": "Đại La",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    105.8542,
+    21.0283
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825849",
+   "nom": "Thap Phu Dien",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    107.7461,
+    16.4958
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.3
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q61127244",
+   "nom": "Điện Phụng Tiên",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    107.576,
+    16.468
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q8079949",
+   "nom": "Đại Nam Văn Hiến",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    106.6325,
+    11.0433
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q28197238",
+   "nom": "Tú Làn Caves System",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    106.1163,
+    17.7598
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q6409093",
+   "nom": "Kim Liên museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    105.5544,
+    18.674
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10743286",
+   "nom": "Southern Women's Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    106.6883,
+    10.7806
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10743288",
+   "nom": "Vietnam National Museum of Nature",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    105.8046,
+    21.0438
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q18164670",
+   "nom": "Zone 5 Military Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    108.218,
+    16.0487
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q98137184",
+   "nom": "Museum of Quang Trung",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    108.9208,
+    13.9206
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10812144",
+   "nom": "Sa Huỳnh",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    109.0698,
+    14.668
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.7
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10739843",
+   "nom": "Vinh Lang stele",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    105.4071,
+    19.9299
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q60853845",
+   "nom": "Quan Âm de Sơn Trà",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    108.2769,
+    16.0996
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.5
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q4914339",
+   "nom": "Binh Quoi Tourist Village",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    106.742,
+    10.833
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q66423823",
+   "nom": "Bách Tùng Diệp Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    106.6991,
+    10.7762
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q66439765",
+   "nom": "Lê Thị Riêng Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    106.6644,
+    10.7851
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q4857424",
+   "nom": "Báo Quốc Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    107.5804,
+    16.4547
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q5003209",
+   "nom": "Buu Phong Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.8,
+    10.9675
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7272817",
+   "nom": "Quoc An Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    107.5873,
+    16.4427
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748399",
+   "nom": "Con Son pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.3823,
+    21.1508
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748412",
+   "nom": "Giác Viên Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.6392,
+    10.763
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748428",
+   "nom": "Chùa Hà",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.7949,
+    21.0371
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748538",
+   "nom": "Tam Bảo Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.0842,
+    10.0078
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.8
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748540",
+   "nom": "Chùa Tam Bửu",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    104.9078,
+    10.4983
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748598",
+   "nom": "Tà Cú Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    107.8828,
+    10.8281
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825843",
+   "nom": "Tour Hòa Phong",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.8533,
+    21.0266
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16481078",
+   "nom": "Đền Bà Kiệu",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.8535,
+    21.0312
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q5275217",
+   "nom": "Dieu De Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    107.5875,
+    16.4779
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748407",
+   "nom": "Thần-quang Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.1022,
+    21.1445
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825222",
+   "nom": "Truc Lam Monastery of Yen Tu",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.7295,
+    21.1096
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10831650",
+   "nom": "Đình Thổ Tang",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.4897,
+    21.2546
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10840582",
+   "nom": "Đình Chí Hòa",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.6731,
+    10.7814
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10840581",
+   "nom": "Salle communale Thụy Phương",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.7743,
+    21.0942
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10840594",
+   "nom": "Lạc Giao Communal House",
+   "cat": "eau",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    108.0406,
+    12.6831
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16480582",
+   "nom": "pagode Minh Thành",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    108.0062,
+    13.9661
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16481088",
+   "nom": "Đình Bình Hòa",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.6964,
+    10.8117
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16481110",
+   "nom": "Phu Cuong Communal House",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.6616,
+    10.9472
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q18461586",
+   "nom": "Tan An Communal House",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.6183,
+    11.0197
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32608093",
+   "nom": "Buu Long Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.836,
+    10.8788
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q49055776",
+   "nom": "Đình Bình Đông",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.6414,
+    10.7279
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q65174837",
+   "nom": "temple de Hoi Phuoc",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.5854,
+    10.2592
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q66092478",
+   "nom": "Ham Long Buddhist temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.1052,
+    21.1454
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800878",
+   "nom": "Cam Ly Church",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    108.4219,
+    11.9438
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800899",
+   "nom": "Vĩnh Trị Church",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.0528,
+    20.2452
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10841726",
+   "nom": "Tran Hung Dao Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.6944,
+    10.7911
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10841733",
+   "nom": "Doan Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.4004,
+    20.73
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16481270",
+   "nom": "Thanh Mai pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.4633,
+    21.2176
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16481388",
+   "nom": "Năng Gù Church",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.331,
+    10.4937
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q49054330",
+   "nom": "Noi temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.7663,
+    20.8955
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q56320631",
+   "nom": "temple de Quan Cong",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    108.335,
+    15.8794
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825827",
+   "nom": "Binh Lam Cham Tower",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    109.1855,
+    13.8903
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825850",
+   "nom": "Tháp Nhạn",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    109.3018,
+    13.0825
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825851",
+   "nom": "Phu Loc Cham Tower",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    109.0897,
+    13.9546
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825854",
+   "nom": "Thu Thien Cham Tower",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    108.9913,
+    13.899
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825852",
+   "nom": "Tháp Po Dam",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    108.6922,
+    11.2665
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10763514",
+   "nom": "Gò Tháp",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.8249,
+    10.5974
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q109438230",
+   "nom": "Vinh Hung tower",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.5782,
+    9.3931
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10743290",
+   "nom": "Nghe An – Soviet Nghe Tinh Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.6912,
+    18.6707
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q109536619",
+   "nom": "Nam Định Textile Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.17,
+    20.4249
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q112182634",
+   "nom": "Quang Ninh Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    107.0975,
+    20.9488
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q112648602",
+   "nom": "Dong Nai Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.8296,
+    10.9585
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q61133370",
+   "nom": "Du Già National Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.2167,
+    22.95
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q117835609",
+   "nom": "Tà Đùng National Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    107.9167,
+    11.89
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q1813105",
+   "nom": "plage de Bảo Ninh",
+   "cat": "plage",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.6392,
+    17.4707
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.7
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q5965378",
+   "nom": "Hải Hòa Beach",
+   "cat": "plage",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.809,
+    19.457
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q24957113",
+   "nom": "Khu Du Lịch Bãi Tắm Ba Động",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.5689,
+    9.6328
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.3
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3917231",
+   "nom": "Dien Hai Citadel",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    108.2218,
+    16.0763
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7849235",
+   "nom": "Trường Sơn Cemetery",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.9549,
+    16.9586
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7928570",
+   "nom": "Vietnam War Memorial, Hanoi",
+   "cat": "memoire",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.8387,
+    21.036
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10763516",
+   "nom": "Đống Đa Mound",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.824,
+    21.012
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825861",
+   "nom": "Phan Thiet water tower",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    108.1,
+    10.9288
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10840415",
+   "nom": "Monument for Fallen Soldiers",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    107.5825,
+    16.461
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32178090",
+   "nom": "Tomb of Nguyen Dinh Chieu",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.5823,
+    10.0371
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q49079720",
+   "nom": "Tomb of Kiến Phúc",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    107.5667,
+    16.4342
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10752047",
+   "nom": "Gia Dinh Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.6751,
+    10.8123
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10752061",
+   "nom": "Đà Lạt flower park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    108.4497,
+    11.9504
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q25418011",
+   "nom": "Parc Chí Linh",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    105.8544,
+    21.0275
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32176308",
+   "nom": "March 29 Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    108.2048,
+    16.0627
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q66424095",
+   "nom": "Hoàng Văn Thụ Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.72,
+   "coord": [
+    106.6643,
+    10.8012
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748387",
+   "nom": "Bo Da pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.0522,
+    21.2425
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748415",
+   "nom": "Chùa Hang, Bình Thuận",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.7156,
+    11.1806
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.7
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748422",
+   "nom": "Chùa Hanh Cù",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.3846,
+    20.4041
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748432",
+   "nom": "Chùa Hương Tích",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.785,
+    18.5283
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748439",
+   "nom": "Chùa Keo temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.9911,
+    21.0267
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748441",
+   "nom": "Chùa Keo Hành Thiện",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.3217,
+    20.3422
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748486",
+   "nom": "Nga My Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.8522,
+    20.9909
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748490",
+   "nom": "Nhat Tru pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.9071,
+    20.2895
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748510",
+   "nom": "Chùa Phước Lâm",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    107.0422,
+    10.8864
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748508",
+   "nom": "Phuc Lam pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.0022,
+    21.1642
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748531",
+   "nom": "Sét Pagoda",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.8464,
+    20.9831
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748541",
+   "nom": "Chùa Tam Thanh",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.7334,
+    21.8491
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748564",
+   "nom": "Chùa Trầm",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.69,
+    20.9385
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748589",
+   "nom": "Chùa Vĩnh Nghiêm",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.3245,
+    21.2143
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10748618",
+   "nom": "Chùa Địch Lộng",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.9119,
+    20.3692
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10825152",
+   "nom": "Thiên Vương Cổ Sát",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.4595,
+    11.9307
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10828780",
+   "nom": "Chùa Long Thiền",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.8146,
+    10.9393
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10842286",
+   "nom": "Động Am Tiên",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.9119,
+    20.2831
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10842301",
+   "nom": "Động Thiên Tôn",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.9428,
+    20.2992
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q16481441",
+   "nom": "Thiền viện Quảng Đức",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.6837,
+    10.7904
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32255007",
+   "nom": "Đình Bình Thới",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.6404,
+    10.7632
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32297446",
+   "nom": "Đình Phú Thạnh",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.6852,
+    10.7752
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q65427837",
+   "nom": "Đình Xuân Hòa",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.6849,
+    10.7866
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2111912",
+   "nom": "Bùi Chu church",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.9506,
+    10.9594
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2286935",
+   "nom": "Tân Thành church",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.9592,
+    10.9564
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10834146",
+   "nom": "Thuy Tu Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.1,
+    10.9232
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q31634903",
+   "nom": "Đền An Xá",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.1051,
+    20.6818
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32208850",
+   "nom": "Miếu Bà Chúa Xứ Núi Sam",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.0801,
+    10.6823
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q61133576",
+   "nom": "Guandi Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.6544,
+    10.7496
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q89576998",
+   "nom": "Evangelical Church of Hội An",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.3233,
+    15.8788
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q124131180",
+   "nom": "Giáo Phòng Church",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.4901,
+    20.2574
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.1
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q124155903",
+   "nom": "Du Sinh Church",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.4184,
+    11.9336
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q124156643",
+   "nom": "Sa Pa Church",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    103.8423,
+    22.3351
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q31619970",
+   "nom": "Hainan Thien Hau Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.6633,
+    10.7526
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q85597599",
+   "nom": "Subramaniam Swamy Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.6999,
+    10.7742
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q109425443",
+   "nom": "Tịnh thất Bồng Lai",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.3984,
+    10.8583
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q111578514",
+   "nom": "Sri Thenday Yutthapani Temple",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.7016,
+    10.7736
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q132483343",
+   "nom": "Minh Huong Temple of Literature, Hoi An",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.3305,
+    15.8787
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q130218117",
+   "nom": "Mỹ Sơn Group A",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.1252,
+    15.7629
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q132456930",
+   "nom": "Mỹ Sơn Group G",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.1252,
+    15.7633
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q132456931",
+   "nom": "Mỹ Sơn Groups E and F",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.1252,
+    15.7647
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q132456943",
+   "nom": "Mỹ Sơn Groups B, C and D",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.1242,
+    15.763
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7928535",
+   "nom": "Vietnam People's Air Force Museum, Ho Chi Minh City",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.6611,
+    10.805
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10743280",
+   "nom": "B-52 Victory Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.8261,
+    21.0356
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q65165794",
+   "nom": "Binh Dinh Provincial General Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    109.2335,
+    13.7712
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.6
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q111188078",
+   "nom": "Thua Thien Hue History Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    107.5818,
+    16.4724
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q140915999",
+   "nom": "Tan Ky Old House",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.3278,
+    15.8765
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10779395",
+   "nom": "Vườn quốc gia Ea Sô",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.625,
+    12.925
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q61128002",
+   "nom": "Phia Oac – Phia Den National Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.8833,
+    22.5833
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q86008640",
+   "nom": "Sông Thanh National Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    107.715,
+    15.6704
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q140795518",
+   "nom": "Vườn quốc gia Bát Xát",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    103.6264,
+    22.5604
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32173951",
+   "nom": "Bãi Cà Tiên",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    109.1833,
+    11.8
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.5
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32173987",
+   "nom": "Bãi Cửa Cạn",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    103.9167,
+    10.2667
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.1
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32174022",
+   "nom": "Bãi Hòn Cat Tham",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    109.4167,
+    12.6944
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.9
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32174039",
+   "nom": "Bãi Hòn Ngang",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    109.4042,
+    12.7028
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32174146",
+   "nom": "Bãi Thơm",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    104.0497,
+    10.4061
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32174220",
+   "nom": "Bãi Tú Lâm",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.1833,
+    10.9333
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.3
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32174239",
+   "nom": "Bãi Tắm Lăng Cô",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.0744,
+    16.2522
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.7
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32174278",
+   "nom": "Bãi Tắm Nam Ô",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.1231,
+    16.1356
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q49320274",
+   "nom": "Q49320274",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    107.0592,
+    10.3706
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.3
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q49322694",
+   "nom": "plage de Thủy Triều",
+   "cat": "plage",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    109.2,
+    12.0667
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1.9
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q86012180",
+   "nom": "Ky Co Beach",
+   "cat": "plage",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    109.2926,
+    13.85
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 1
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2163750",
+   "nom": "Q2163750",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.3147,
+    15.794
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2854971",
+   "nom": "Q2854971",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.6803,
+    10.7753
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10788174",
+   "nom": "Tombeau de l'Evêque d'Adran",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.661,
+    10.8004
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q10800296",
+   "nom": "Ngã Tư Đức Hoà",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.4574,
+    10.825
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q18737219",
+   "nom": "Emperor Lê Thái Tổ Monument",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.8511,
+    21.0291
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q26877732",
+   "nom": "Tân Sơn Nhứt cemetery",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.6547,
+    10.7956
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32247548",
+   "nom": "Memorial site of Nguyen Du",
+   "cat": "memoire",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.7667,
+    18.665
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q110923596",
+   "nom": "Well of Heavenly Clarity",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.8359,
+    21.0298
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q119404409",
+   "nom": "Thich Quang Duc Monument",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.6868,
+    10.7753
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q132524026",
+   "nom": "Bửu Thành, Tomb of Emperor Minh Mạng",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    107.5668,
+    16.3879
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q137452374",
+   "nom": "Đình Hiệp Ninh",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.0982,
+    11.3064
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q142317054",
+   "nom": "Khu di tích lịch sử Bạch Đằng",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.778,
+    20.946
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 2.7
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32176022",
+   "nom": "Công Viên Nước Sài Gòn",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.74,
+    10.8381
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32213534",
+   "nom": "Lâm Viên Ea Kao",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.0458,
+    12.6072
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32255950",
+   "nom": "Vườn Quốc Gia Ba Vì",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.3647,
+    21.0642
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32255979",
+   "nom": "Vườn Quốc Gia Cát Bà",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    107.02,
+    20.8053
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q32255999",
+   "nom": "Vườn Quốc Gia Cúc Phương",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.6133,
+    20.3289
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q113003348",
+   "nom": "Hoi An Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    108.3341,
+    15.8803
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q138841481",
+   "nom": "Yen Binh Industrial Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    105.896,
+    21.429
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q141254344",
+   "nom": "No. 1 Lý Thái Tổ Park",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.6798,
+    10.7652
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  }
+ ]
+}

@@ -335,6 +335,112 @@ function dessinerDomaines() {
   $('#v-domaines').textContent = `${doc.domaines.length} domaines · ${doc.domaines.filter((x) => x.plafond).length} au plafond`;
 }
 
+/**
+ * G3 — Sankey à deux colonnes : statut de réponse → issue (utile / sans indice / écartée).
+ * Deux colonnes suffisent : au-delà, les rubans deviennent illisibles sous 420 px de large.
+ */
+function dessinerSankey() {
+  const doc = etat.doc;
+  const svg = $('#g-sankey');
+  if (!doc?.series) return vide(svg, 'aucune donnée');
+  const d3 = globalThis.d3;
+  const n = (k) => doc.series.statuts[k]?.at(-1) ?? 0;
+  const utiles = doc.series.corpus.indices?.at(-1) ?? 0;
+  const ok = n('ok');
+  const sources = [
+    { nom: 'ok', v: ok, couleur: token('--accent', '') },
+    { nom: 'robots', v: n('robots'), couleur: token('--encre-doux', '') },
+    { nom: '404', v: n('404'), couleur: token('--alerte', '') },
+    { nom: '429', v: n('429'), couleur: token('--tier-a', '') },
+    { nom: 'plafond', v: n('plafond'), couleur: token('--tier-c', '') },
+    { nom: 'doublon', v: n('doublon'), couleur: token('--tier-b', '') },
+  ].filter((s) => s.v > 0);
+
+  // conservation : ce qui est « utile » sort de ok, le reste de ok est « sans indice »
+  const issues = [
+    { nom: 'cite un lieu', v: Math.min(utiles, ok), couleur: token('--succes', '') },
+    { nom: 'sans indice', v: Math.max(0, ok - utiles), couleur: token('--surface', '') },
+    { nom: 'non collectée', v: Math.max(0, (doc.tentatives ?? 0) - ok), couleur: token('--bord', '') },
+  ].filter((s) => s.v > 0);
+
+  const L = 420;
+  const H = 200;
+  svg.setAttribute('viewBox', `0 0 ${L} ${H}`);
+  d3.select(svg).selectAll('*').remove();
+
+  const total = Math.max(1, doc.tentatives ?? 0);
+  const hauteurUtile = H - 40;
+  const poser = (liste, x) => {
+    let y = 20;
+    return liste.map((s) => {
+      const h = Math.max(3, (s.v / total) * hauteurUtile);
+      const bloc = { ...s, x, y, h };
+      y += h + 5;
+      return bloc;
+    });
+  };
+  const gSources = poser(sources, 8);
+  const gIssues = poser(issues, L - 120);
+
+  // rubans : chaque source reliée proportionnellement aux issues
+  let resteUtile = issues.find((i) => i.nom === 'cite un lieu')?.v ?? 0;
+  gSources.forEach((s) => {
+    let ySrc = s.y;
+    const parts = [];
+    if (s.nom === 'ok') {
+      if (resteUtile > 0) parts.push({ v: resteUtile, cible: 'cite un lieu' });
+      const sans = Math.max(0, s.v - resteUtile);
+      if (sans > 0) parts.push({ v: sans, cible: 'sans indice' });
+      resteUtile = 0;
+    } else parts.push({ v: s.v, cible: 'non collectée' });
+
+    for (const p of parts) {
+      const cible = gIssues.find((i) => i.nom === p.cible);
+      if (!cible) continue;
+      const hSrc = (p.v / total) * hauteurUtile;
+      const hDst = (p.v / total) * hauteurUtile;
+      const yDst = cible.y + (cible._pris ?? 0);
+      const x1 = s.x + 96;
+      const y1 = ySrc + hSrc / 2;
+      const x2 = cible.x;
+      const y2 = yDst + hDst / 2;
+      const mx = (x1 + x2) / 2;
+      // courbe en S : d3 v7 a retiré `linkHorizontal`, et cette formule n'emprunte plus rien
+      const chemin = `M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}`;
+      d3.select(svg)
+        .append('path')
+        .attr('d', chemin)
+        .attr('fill', s.couleur || token('--encre-doux', ''))
+        .attr('opacity', 0.28);
+      ySrc += hSrc;
+      cible._pris = (cible._pris ?? 0) + hDst;
+    }
+  });
+
+  const bloc = (b, libelle, cote) => {
+    d3.select(svg)
+      .append('rect')
+      .attr('x', b.x)
+      .attr('y', b.y)
+      .attr('width', 96)
+      .attr('height', b.h)
+      .attr('rx', 2)
+      .attr('fill', b.couleur || token('--encre-doux', ''))
+      .attr('opacity', 0.9);
+    d3.select(svg)
+      .append('text')
+      .attr('x', cote === 'gauche' ? b.x + 100 : b.x - 4)
+      .attr('y', b.y + b.h / 2 + 3)
+      .attr('text-anchor', cote === 'gauche' ? 'start' : 'end')
+      .attr('font-size', 9)
+      .attr('fill', token('--encre', ''))
+      .text(`${libelle} ${nombre(b.v)}`);
+  };
+  gSources.forEach((b) => bloc(b, b.nom, 'gauche'));
+  gIssues.forEach((b) => bloc(b, b.nom, 'droite'));
+  $('#v-sankey').textContent = `${nombre(utiles)} page(s) citant un lieu sur ${nombre(ok)} collectées`;
+}
+
 function dessinerLatence() {
   const doc = etat.doc;
   const svg = $('#g-latence');
@@ -397,16 +503,30 @@ function rendreFlux() {
 
 function rendreTout() {
   if (!etat.doc) return;
-  rendreEtat();
-  rendreEtages();
-  rendreCompteurs();
-  rendreDiagnostics();
-  dessinerSaturation();
-  dessinerEntonnoir();
-  dessinerBudget();
-  dessinerDomaines();
-  dessinerLatence();
-  rendreFlux();
+  // un graphe défaillant ne doit pas vider les autres ni le flux : on isole chaque rendu
+  const etapes = [
+    ['état', rendreEtat],
+    ['étages', rendreEtages],
+    ['compteurs', rendreCompteurs],
+    ['diagnostics', rendreDiagnostics],
+    ['saturation', dessinerSaturation],
+    ['entonnoir', dessinerEntonnoir],
+    ['budget', dessinerBudget],
+    ['domaines', dessinerDomaines],
+    ['sankey', dessinerSankey],
+    ['latences', dessinerLatence],
+    ['flux', rendreFlux],
+  ];
+  for (const [nom, f] of etapes) {
+    try {
+      f();
+    } catch (e) {
+      if (!etat.panneauxEnEchec?.has(nom)) {
+        (etat.panneauxEnEchec ??= new Set()).add(nom);
+        console.error(`graphe « ${nom} » en échec :`, e.message);
+      }
+    }
+  }
 }
 
 async function rafraichir() {
@@ -438,6 +558,42 @@ async function rafraichir() {
   }
 }
 
+/**
+ * Sélecteur de campagne : sans lui, on n'atteint un run qu'en tapant son identifiant, et
+ * comparer deux collectes demande de jongler avec l'historique du navigateur.
+ */
+async function remplirChoixRun() {
+  const select = $('#choix-run');
+  if (!select) return;
+  const courant = new URLSearchParams(location.search).get('run') ?? '';
+  try {
+    const r = await fetch('/api/historique', { headers: { accept: 'application/json' } });
+    if (!r.ok || !(r.headers.get('content-type') ?? '').includes('json')) {
+      select.hidden = true;
+      return;
+    }
+    const { runs } = await r.json();
+    select.replaceChildren();
+    if (!runs.length) {
+      select.hidden = true;
+      return;
+    }
+    for (const run of runs) {
+      const option = document.createElement('option');
+      option.value = run.id;
+      const tiers = run.tiers ? ` · A${run.tiers.A}/B${run.tiers.B}` : '';
+      option.textContent = `${run.slug} · ${run.pages} p${tiers}${run.arret ? ` · ${run.arret}` : ''}`;
+      if (run.id === courant) option.selected = true;
+      select.append(option);
+    }
+    select.addEventListener('change', () => {
+      location.search = `?run=${encodeURIComponent(select.value)}`;
+    });
+  } catch {
+    select.hidden = true;
+  }
+}
+
 $('#btn-pause')?.addEventListener('click', (e) => {
   etat.figé = !etat.figé;
   e.currentTarget.setAttribute('aria-pressed', String(etat.figé));
@@ -455,6 +611,7 @@ const run = new URLSearchParams(location.search).get('run');
 if (run) $('#lien-details').href = `/app/console/index.html?vue=apercu&run=${encodeURIComponent(run)}`;
 
 $('#btn-pause').hidden = !run;
+await remplirChoixRun();
 await rafraichir();
 setInterval(() => {
   if (!document.hidden && !etat.figé) rafraichir();

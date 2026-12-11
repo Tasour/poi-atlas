@@ -93,6 +93,22 @@ body.dash {
   background: var(--tier-a);
 }
 
+.dash-run {
+  margin-left: auto;
+}
+
+.dash-select {
+  min-height: var(--tap-min);
+  max-width: 320px;
+  padding: 0 var(--e2);
+  font: inherit;
+  font-size: 0.8rem;
+  color: var(--encre);
+  background: var(--fond);
+  border: 1px solid var(--bord);
+  border-radius: var(--r1);
+}
+
 .dash-actions {
   display: flex;
   align-items: center;

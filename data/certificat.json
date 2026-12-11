@@ -15,19 +15,19 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "85/99",
+   "valeur": "3/149",
    "ok": false,
    "detail": [
-    "absente : parc national de Ream",
-    "absente : Địa Đạo Bến Đình Củ Chi",
-    "absente : Long Tan Cross",
-    "absente : ปราสาทหินเขาพนมรุ้ง",
-    "absente : Bưu điện Trung tâm Sài Gòn",
-    "absente : Chợ Bến Thành",
-    "absente : Dinh Độc Lập",
-    "absente : Bảo tàng Chứng tích Chiến tranh",
-    "absente : Trụ sở Ủy ban nhân dân Thành phố Hồ Chí Minh",
-    "absente : Nhà hát Thành phố"
+    "absente : cathédrale Notre-Dame de Saïgon",
+    "absente : pont Japonais",
+    "absente : cathédrale Saint-Joseph de Hanoï",
+    "absente : cathédrale du Christ-Roi de Nha Trang",
+    "absente : temple Hoi Khanh",
+    "absente : pagode de l'Empereur de Jade",
+    "absente : Pagode des Parfums",
+    "absente : Pagode des Ambassadeurs",
+    "absente : Tam Toa Church",
+    "absente : Pagode Thiên Phúc"
    ]
   },
   {
@@ -71,18 +71,16 @@
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "19/20 (95 %)",
+   "valeur": "9/9 (100 %)",
    "ok": true,
-   "detail": [
-    "manquant : Galaxy Web"
-   ]
+   "detail": []
   }
  ],
  "angles_morts": [
   {
    "id": "listings-hors-vivier",
    "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
-   "valeur": 121
+   "valeur": 132
   },
   {
    "id": "sans-coordonnee",
@@ -93,18 +91,18 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 974
+   "valeur": 497
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 380,
+   "valeur": 417,
    "exemple": [
-    "parc zoologique de Kaoh Kong",
-    "parc national de Ream",
-    "Independence beach",
-    "Hawaii beach",
-    "ปราสาทเมืองต่ำ"
+    "cathédrale Notre-Dame de Saïgon",
+    "pont Japonais",
+    "cathédrale Saint-Joseph de Hanoï",
+    "cathédrale du Christ-Roi de Nha Trang",
+    "Hoằng Pháp Temple"
    ]
   },
   {
