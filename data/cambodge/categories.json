@@ -1,0 +1,1746 @@
+{
+ "version": "1.0",
+ "modele": "qwen3:4b",
+ "entrees": {
+  "Q43473": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Angkor Vat"
+  },
+  "Q163607": {
+   "cat": "site_archeo",
+   "confiance": 0.95,
+   "nom": "Angkor"
+  },
+  "Q850268": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Tuol Sleng"
+  },
+  "Q654024": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Bayon"
+  },
+  "Q223665": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Angkor Thom"
+  },
+  "Q592846": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Ta Prohm"
+  },
+  "Q45949": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Preah Vihear"
+  },
+  "Q790099": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Banteay Srei"
+  },
+  "Q817162": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Beng Mealea"
+  },
+  "Q944217": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Preah Khan"
+  },
+  "Q1778458": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Koh Ker"
+  },
+  "Q956515": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Phnom Kulen"
+  },
+  "Q1818746": {
+   "cat": "site_archeo",
+   "confiance": 0.95,
+   "nom": "Sambor Prei Kuk"
+  },
+  "Q1092603": {
+   "cat": "site_archeo",
+   "confiance": 0.95,
+   "nom": "Kbal Spean"
+  },
+  "Q767080": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "terrasse des éléphants"
+  },
+  "Q790118": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Baphûon"
+  },
+  "Q616520": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "terrasse du Roi lépreux"
+  },
+  "Q4930319": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "parc national de Preah Monivong"
+  },
+  "osm:node/469234969": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Angkor Wat"
+  },
+  "Q834830": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Khleang"
+  },
+  "Q1075826": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prè Rup"
+  },
+  "Q601605": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Banteay Kdei"
+  },
+  "Q609935": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Srah Srang"
+  },
+  "Q1929750": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "musée national du Cambodge"
+  },
+  "Q578075": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Phnom Bakheng"
+  },
+  "Q788982": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Bakong"
+  },
+  "Q2235932": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "parc national de Virachey"
+  },
+  "Q1015194": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Roluos"
+  },
+  "Q1092609": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Ta Som"
+  },
+  "Q4930309": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "parc national de Kep"
+  },
+  "Q1066013": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Neak Pean"
+  },
+  "osm:node/3568660026": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Palais Royal"
+  },
+  "Q1092258": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Preah Kô"
+  },
+  "Q4018495": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Vat Banon"
+  },
+  "Q22704084": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Wat Ek Phnom"
+  },
+  "Q510882": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "parc national de Phnom Kulen"
+  },
+  "Q430246": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Ta Keo"
+  },
+  "Q1092616": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Spean Thma"
+  },
+  "Q307181": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Mebon oriental"
+  },
+  "osm:node/2156711225": {
+   "cat": "memoire",
+   "confiance": 0.95,
+   "nom": "killing fields"
+  },
+  "Q15961573": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Musée national d'Angkor"
+  },
+  "Q604708": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Banteay Samré"
+  },
+  "osm:node/4279278591": {
+   "cat": "ville",
+   "confiance": 0.95,
+   "nom": "Pub Street"
+  },
+  "osm:node/4199528958": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Musée National"
+  },
+  "osm:node/1920096461": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Bamboo Train"
+  },
+  "Q584347": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Phimeanakas"
+  },
+  "Q960387": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Phnom Krom"
+  },
+  "Q597206": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Thommanon"
+  },
+  "osm:node/1701558979": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Wat Phnom"
+  },
+  "Q874573": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Chau Say Tevoda"
+  },
+  "osm:node/4508809735": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Fish"
+  },
+  "Q2480644": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Ta Nei"
+  },
+  "Q789081": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Baksei Chamkrong"
+  },
+  "osm:node/2650345620": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Statues"
+  },
+  "Q1628273": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Phnom Chisor"
+  },
+  "Q957050": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Hariharalaya"
+  },
+  "Q2654910": {
+   "cat": "ville",
+   "confiance": 0.95,
+   "nom": "Yasodharapura"
+  },
+  "Q307080": {
+   "cat": "site_archeo",
+   "confiance": 0.95,
+   "nom": "Baray oriental"
+  },
+  "osm:node/8588820006": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Pagoda"
+  },
+  "Q7186565": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Phnom Chhnork"
+  },
+  "Q5025157": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "musée cambodgien des mines terrestres"
+  },
+  "Q807293": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Baray"
+  },
+  "Q1074982": {
+   "cat": "eau",
+   "confiance": 0.95,
+   "nom": "Baray occidental"
+  },
+  "Q1927205": {
+   "cat": "point_de_vue",
+   "confiance": 0.95,
+   "nom": "Phnom Bok"
+  },
+  "Q1092265": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Lolei"
+  },
+  "Q1929766": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "parc national de Kirirom"
+  },
+  "Q4350416": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "parc national de Botum Sakor"
+  },
+  "Q15530942": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Ta Prohm Kel"
+  },
+  "Q4930565": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Bou Sra Waterfall"
+  },
+  "Q50635": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Prasat Suor Prat"
+  },
+  "Q806972": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Banteay Prey Nokor"
+  },
+  "Q2399488": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Preah Pithu"
+  },
+  "Q7235909": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Popokvil"
+  },
+  "osm:node/14454980527": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Waterfall"
+  },
+  "osm:way/988190370": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Banteay Chhmar"
+  },
+  "osm:node/2079233707": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Phare Ponleu Selpak"
+  },
+  "osm:node/1753882037": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "musée du génocide Tuol Sleng"
+  },
+  "osm:way/98600288": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Preah Vihear"
+  },
+  "osm:node/2745163247": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Wat Bo"
+  },
+  "osm:node/798321625": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Wat Banan"
+  },
+  "osm:way/227956213": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "ភ្នំក្រោម"
+  },
+  "Q3518241": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Tep Pranam"
+  },
+  "osm:way/787662502": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Thom"
+  },
+  "osm:node/2225609834": {
+   "cat": "ville",
+   "confiance": 0.95,
+   "nom": "Sisowath Quay"
+  },
+  "osm:node/3911347264": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Banteay Srey"
+  },
+  "Q5025146": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "village culturel Cambodgien"
+  },
+  "osm:node/3399232518": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "APOPO"
+  },
+  "Q78150582": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Prei Monti"
+  },
+  "osm:node/1063576358": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Stupa"
+  },
+  "osm:node/10055228418": {
+   "cat": "ville",
+   "confiance": 0.95,
+   "nom": "Portail"
+  },
+  "Q64023328": {
+   "cat": "plage",
+   "confiance": 0.95,
+   "nom": "Serendipity Beach"
+  },
+  "Q28146533": {
+   "cat": "patrimoine",
+   "confiance": 0,
+   "nom": "Banteay Srey Butterfly Centre"
+  },
+  "osm:node/110498314": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Ta Phrom"
+  },
+  "osm:node/863086680": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Preah Ko"
+  },
+  "Q107584119": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Angkor Borei Museum"
+  },
+  "osm:node/13534619301": {
+   "cat": "ville",
+   "confiance": 0.95,
+   "nom": "Bassac Lane"
+  },
+  "osm:way/785451840": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Ta Prohm Temple"
+  },
+  "osm:node/3568300336": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Wat Ounalom"
+  },
+  "osm:node/2393687557": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Bat Cave"
+  },
+  "osm:node/3122721734": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Wat Botum"
+  },
+  "osm:node/1868053519": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Phnom Sampeu"
+  },
+  "osm:node/3707862494": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Angkor National Museum"
+  },
+  "osm:node/840252886": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Landmine Museum"
+  },
+  "osm:node/196602192": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "East Mebon"
+  },
+  "Q64019746": {
+   "cat": "plage",
+   "confiance": 0.95,
+   "nom": "Ochheuteal Beach"
+  },
+  "osm:way/516273681": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Pinnacles"
+  },
+  "Q25437129": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Wat Preah Prom Rath"
+  },
+  "Q55523914": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Prei"
+  },
+  "Q65427334": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Wat Samrong Knong"
+  },
+  "osm:node/645727695": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Artisans d'Angkor"
+  },
+  "osm:node/6351676158": {
+   "cat": "point_de_vue",
+   "confiance": 0.95,
+   "nom": "Independence Monument"
+  },
+  "osm:way/958714564": {
+   "cat": "point_de_vue",
+   "confiance": 0.95,
+   "nom": "Lighthouse"
+  },
+  "osm:way/1165569951": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Angkor Botanical Garden"
+  },
+  "osm:relation/6901826": {
+   "cat": "marche",
+   "confiance": 0.95,
+   "nom": "Angkor Night Market"
+  },
+  "osm:node/2817950600": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Apsara Theatre"
+  },
+  "osm:node/1648482697": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Phare The Cambodian Circus"
+  },
+  "Q599465": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Mebon occidental"
+  },
+  "Q1075833": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Kravan"
+  },
+  "osm:way/993603114": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "ប្រាសាទ​ព្រៃមន្ទីរ"
+  },
+  "Q1377254": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Preah Palilay"
+  },
+  "Q281329": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Krol Kô"
+  },
+  "Q986338": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Angkor Borei and Phnom Da"
+  },
+  "Q1108673": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Monument de l'indépendance, Phnom Penh"
+  },
+  "Q62788749": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Phnom Pros"
+  },
+  "Q389395": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Ak Yum"
+  },
+  "Q845513": {
+   "cat": "site_archeo",
+   "confiance": 0.95,
+   "nom": "Preah Khan de Kompong Svay"
+  },
+  "osm:node/4467210190": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "ប្រាសាទភ្នំបាយ៉ង់"
+  },
+  "osm:node/6349216296": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Garuda"
+  },
+  "osm:relation/6983650": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "បារាយណ៍ទឹកថ្លា"
+  },
+  "osm:node/110073117": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Les vieilles maisons coloniales"
+  },
+  "Q1646149": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Mangalārtha"
+  },
+  "Q2887754": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Bat Chum"
+  },
+  "Q2942753": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "cathédrale de Phnom Penh"
+  },
+  "Q19694003": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "cathédrale de Battambang"
+  },
+  "Q24745": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Kbal Chhay Waterfall"
+  },
+  "Q11335399": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Bei"
+  },
+  "Q85802366": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Southern Cardamom National Park"
+  },
+  "Q22341656": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "église principale de Phnom Penh"
+  },
+  "Q107361117": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "église du Mont Bokor"
+  },
+  "osm:node/2174681659": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Krahom"
+  },
+  "osm:node/2174681665": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Damrei"
+  },
+  "osm:node/2218644463": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Dharmasala"
+  },
+  "osm:node/2601243364": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Sen Monorom Waterfall"
+  },
+  "osm:node/3850759180": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Popokvil Waterfall"
+  },
+  "osm:node/4474516289": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Angkor Ballon"
+  },
+  "osm:node/5265770722": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "រូបចំលាក់ស្តេចកន"
+  },
+  "osm:node/4493451289": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "នាងនាគ"
+  },
+  "osm:node/6277708785": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "រង្វង់​មូល​"
+  },
+  "osm:node/7341491630": {
+   "cat": "patrimoine",
+   "confiance": 0,
+   "nom": "Apsara National Authority"
+  },
+  "osm:node/12450629801": {
+   "cat": "point_de_vue",
+   "confiance": 0.95,
+   "nom": "The Plateau"
+  },
+  "osm:node/12480444201": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Bird watching"
+  },
+  "osm:node/12555869318": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Shipwreck"
+  },
+  "osm:node/13681946701": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Mosque"
+  },
+  "osm:node/13687538902": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Tree House"
+  },
+  "osm:node/13711286970": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Turtles"
+  },
+  "osm:way/227985276": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "ប្រាសាទ​លលៃ"
+  },
+  "osm:way/250650216": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Banteay Prei Nokor"
+  },
+  "osm:way/391554776": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Sambor"
+  },
+  "osm:way/457433263": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Royal Gardens"
+  },
+  "osm:way/614620846": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Chong Kneas floating village"
+  },
+  "osm:way/806985511": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Lingam"
+  },
+  "osm:way/807292348": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Battambang Museum"
+  },
+  "osm:way/999304465": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "ប្រាសាទភ្នំជីសូរ"
+  },
+  "osm:way/1458087372": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Small Temple"
+  },
+  "osm:node/1671706481": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Le Psar Nat"
+  },
+  "osm:node/2469841983": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Le musée de Battambang"
+  },
+  "osm:node/2269232084": {
+   "cat": "nature",
+   "confiance": 0.9,
+   "nom": "Kamping Puoy"
+  },
+  "osm:node/3959831537": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "La zone de Samlaut"
+  },
+  "osm:node/336211002": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Wat Aek Phnom"
+  },
+  "osm:node/3416183104": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Le Wat Banon"
+  },
+  "osm:node/481249462": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Watkor"
+  },
+  "osm:node/3247002748": {
+   "cat": "point_de_vue",
+   "confiance": 0.95,
+   "nom": "Angkor Eye"
+  },
+  "osm:node/3646308184": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Wat Damnak"
+  },
+  "osm:node/3907289650": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Angkor Pottery Center"
+  },
+  "osm:node/1579925803": {
+   "cat": "patrimoine",
+   "confiance": 0,
+   "nom": "Royal Angkor International Hospital"
+  },
+  "osm:node/1646764800": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Phnom Kulen Waterfall"
+  },
+  "Q1794663": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Kutisvara"
+  },
+  "Q2107828": {
+   "cat": "patrimoine",
+   "confiance": 0,
+   "nom": "Prasat Chrung"
+  },
+  "Q5025211": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Monument de l'amitié khméro-vietnamienne"
+  },
+  "Q7186581": {
+   "cat": "patrimoine",
+   "confiance": 0,
+   "nom": "Phnom Sorsia"
+  },
+  "Q7238482": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Kuh Nokor"
+  },
+  "Q17063809": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "parc zoologique de Kampot"
+  },
+  "Q25679727": {
+   "cat": "site_archeo",
+   "confiance": 0.95,
+   "nom": "Grotte de Laang Spean"
+  },
+  "Q16253871": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Zoo de Bayap"
+  },
+  "Q3401370": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Prasat Ta Muen Toch"
+  },
+  "Q7186583": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "parc zoologique de Phnom Tamao"
+  },
+  "Q21575029": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "War Museum Cambodia"
+  },
+  "Q22159266": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Wat Kampong Tralach Leu"
+  },
+  "Q16891436": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Freedom Park"
+  },
+  "Q96605088": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "église Saint-Michel de Sihanoukville"
+  },
+  "Q105490967": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "sanctuaire Marie-Reine-de-la-Paix"
+  },
+  "Q107571076": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Preah Norodom Sihanouk-Angkor Museum"
+  },
+  "Q111170133": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Angkor Panorama Museum"
+  },
+  "Q7410304": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Samrong Sen"
+  },
+  "Q15531001": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Leak Neang"
+  },
+  "Q25679553": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Wat Svay Pope"
+  },
+  "Q39836387": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Maison d'adoration bahá'íe pour Battambang, Cambodge"
+  },
+  "Q40889217": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "palais royal d'Angkor Thom"
+  },
+  "Q60851924": {
+   "cat": "patrimoine",
+   "confiance": 0,
+   "nom": "Q60851924"
+  },
+  "Q108032769": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Wat Vihear Suor"
+  },
+  "Q111950806": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prohear, Cambodia"
+  },
+  "Q113317765": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Angkor Ceramic Museum at Tani"
+  },
+  "Q126960054": {
+   "cat": "patrimoine",
+   "confiance": 0,
+   "nom": "Koh Rong Marine National Park"
+  },
+  "Q137756657": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "O'Yadav National Park"
+  },
+  "Q1805560": {
+   "cat": "patrimoine",
+   "confiance": 0,
+   "nom": "Q1805560"
+  },
+  "Q18388389": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Phum Snay"
+  },
+  "Q19951182": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "musée provincial de Kampot"
+  },
+  "Q24951182": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Paroisse de l'enfant Jésus de Phnom Penh"
+  },
+  "Q58322404": {
+   "cat": "patrimoine",
+   "confiance": 0,
+   "nom": "Q58322404"
+  },
+  "Q27221153": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Chhay Chrei Rapid"
+  },
+  "Q62788923": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Phnom Srei"
+  },
+  "Q64010092": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Pagoda Leu"
+  },
+  "Q64019698": {
+   "cat": "plage",
+   "confiance": 0.95,
+   "nom": "Prek Treng beach"
+  },
+  "Q64019706": {
+   "cat": "plage",
+   "confiance": 0.95,
+   "nom": "Hun Sen beach"
+  },
+  "Q75840976": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Ta Prohm Tonle Bati"
+  },
+  "Q76871929": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Banteay Prei Temple"
+  },
+  "Q78717829": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Trapeang Phong Temple"
+  },
+  "Q104870409": {
+   "cat": "memoire",
+   "confiance": 0.95,
+   "nom": "Win-Win Memorial"
+  },
+  "Q79443855": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Banteay Toap"
+  },
+  "Q111953700": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Lovea"
+  },
+  "Q137654693": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Veun Sai-Siem Pang National Park"
+  },
+  "Q136746706": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Preah Srey Içanavarman Museum of Economy and Money"
+  },
+  "osm:node/148819178": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Linga"
+  },
+  "osm:node/148819180": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Sralau"
+  },
+  "osm:node/148819181": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Kra Chap"
+  },
+  "osm:node/256843249": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Kampong Phnow Rapids"
+  },
+  "osm:node/325589459": {
+   "cat": "eau",
+   "confiance": 0.95,
+   "nom": "Historic water basin"
+  },
+  "osm:node/539342737": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Spean Preah Chang-ae (Ancient Bridge)"
+  },
+  "osm:node/539342806": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Khu"
+  },
+  "osm:node/569851522": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Bantey Srey"
+  },
+  "osm:node/569860784": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Sam Yot Temple"
+  },
+  "osm:node/569877406": {
+   "cat": "patrimoine",
+   "confiance": 0,
+   "nom": "Prasat Prom Teous"
+  },
+  "osm:node/569882995": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Tor"
+  },
+  "osm:node/613272106": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Wat Phnom Sambok"
+  },
+  "osm:node/678826997": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Pottery factories"
+  },
+  "osm:node/679024093": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Phneat Koh Pong Sat"
+  },
+  "osm:node/679494497": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Sambor Prei Kuk temple"
+  },
+  "osm:node/679494498": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Trapeang Ropeak"
+  },
+  "osm:node/679494545": {
+   "cat": "nature",
+   "confiance": 0.9,
+   "nom": "Boch Riam"
+  },
+  "osm:node/679494546": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Sambor N9"
+  },
+  "osm:node/681284746": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "L'Bak nKamronh rapids"
+  },
+  "osm:node/907854557": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Wat Phnum Santuk"
+  },
+  "osm:node/995506416": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Two Golden Lions"
+  },
+  "osm:node/999293694": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Phnom Kulen Waterfall (2nd stage, big)"
+  },
+  "osm:node/1058558752": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Sambor N10"
+  },
+  "osm:node/1058558788": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Sambor N7"
+  },
+  "osm:node/1059596386": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "រង្វង់មូលវិស្ណុ"
+  },
+  "osm:node/1060217951": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Pottery factory"
+  },
+  "osm:node/1063576333": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "White Elephant Cave"
+  },
+  "osm:node/1063630451": {
+   "cat": "point_de_vue",
+   "confiance": 0.95,
+   "nom": "Angkor Beach Viewpoint"
+  },
+  "osm:node/1063701984": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Phnom Totoeng"
+  },
+  "osm:node/1063798531": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Ta Prohm"
+  },
+  "osm:node/1154261898": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "ហង្សមាស"
+  },
+  "osm:node/1245510822": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Chay Khpos Waterfall"
+  },
+  "osm:node/1215235319": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Old Steam Locomotive"
+  },
+  "osm:node/1247737766": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Pailin Waterfall Stage 1"
+  },
+  "osm:node/1287006068": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Ta Mok's Former House"
+  },
+  "osm:node/1343634540": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Sras Dam Rey (Elephant Statue)"
+  },
+  "osm:node/1434560485": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Banteay Torp"
+  },
+  "osm:node/1434560532": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Yeay Chou"
+  },
+  "osm:node/1434706177": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Trapeang Phong"
+  },
+  "osm:node/1434706270": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Totoeng Thngai"
+  },
+  "osm:node/1451387837": {
+   "cat": "memoire",
+   "confiance": 0.95,
+   "nom": "Monument for the Dead"
+  },
+  "osm:node/1452782023": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Tatai River Rapids"
+  },
+  "osm:node/1467565207": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Preah Damrei"
+  },
+  "Q1897936": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "ហ្វារពន្លឺសិល្ប"
+  },
+  "osm:node/1478410287": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "The well of shadows"
+  },
+  "osm:node/1524484407": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "វិមានឯករាជ្យ"
+  },
+  "osm:node/1650510819": {
+   "cat": "point_de_vue",
+   "confiance": 0.95,
+   "nom": "Bokor Viewpoint"
+  },
+  "osm:node/1650462082": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "White Horse"
+  },
+  "osm:node/1673296815": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Pailin Waterfall Stage 2"
+  },
+  "osm:node/1717690726": {
+   "cat": "memoire",
+   "confiance": 0.95,
+   "nom": "Pol Pot Cremation Site"
+  },
+  "osm:node/1765739210": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "ព្រះបាទជ័យវរន្ម័នទី​ ៧"
+  },
+  "osm:node/1765743313": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Angkor Conservancy"
+  },
+  "osm:node/1831797969": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Buddha's place"
+  },
+  "osm:node/2079531597": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "រង្វង់​មូល​ ស្រះ​វង់​"
+  },
+  "osm:node/2146096112": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Mekong Dolphines"
+  },
+  "osm:node/2146096108": {
+   "cat": "eau",
+   "confiance": 0.95,
+   "nom": "Boat to Mekong Dolphines"
+  },
+  "osm:node/2172739895": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Kuk"
+  },
+  "osm:node/2172739896": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Kat Kdei"
+  },
+  "osm:node/2172751741": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Ta Meas Bridge"
+  },
+  "osm:node/2172751746": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Angkorian Bridge"
+  },
+  "osm:node/2172761322": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "French Colonial Bridge"
+  },
+  "osm:node/2174681660": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Banteay Pir Chean"
+  },
+  "osm:node/2174681661": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Plae Beng"
+  },
+  "osm:node/2174681662": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "ប្រាសាទ បឹងខ្នារ"
+  },
+  "osm:node/2174681663": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Chen"
+  },
+  "osm:node/2174681668": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Rohal"
+  },
+  "osm:node/2199392327": {
+   "cat": "point_de_vue",
+   "confiance": 0.95,
+   "nom": "Islands View"
+  },
+  "osm:node/2298534255": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Phnom Khyang"
+  },
+  "osm:node/2310417051": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Rorng Ramong"
+  },
+  "osm:node/2327003316": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Thạch Động"
+  },
+  "osm:node/2423697511": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Ta Mok´s House"
+  },
+  "osm:node/2562996303": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Vietnamese Friendship Monument"
+  },
+  "osm:node/2582449755": {
+   "cat": "patrimoine",
+   "confiance": 0,
+   "nom": "Kiri Sela"
+  },
+  "osm:node/2600871160": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Brick Factory"
+  },
+  "osm:node/2625735283": {
+   "cat": "eau",
+   "confiance": 0.95,
+   "nom": "River Dolphins Viewing Boats"
+  },
+  "osm:node/2627876367": {
+   "cat": "point_de_vue",
+   "confiance": 0.95,
+   "nom": "Hill Top Viewpoint"
+  },
+  "osm:node/2627891056": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Chrey Thom Waterfall"
+  },
+  "osm:node/2627939928": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Kachanh Waterfall រមណីយដ្ឋាន​ទឹក​ធ្លាក់​កាចាញ"
+  },
+  "osm:node/2627939934": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Ka Teang (Katieng) Waterfall"
+  },
+  "osm:node/2627940150": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Cha Ong Waterfall"
+  },
+  "osm:node/2629854692": {
+   "cat": "musee",
+   "confiance": 0.95,
+   "nom": "Cultural Center"
+  },
+  "osm:node/2630126000": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Mekong Rapids"
+  },
+  "osm:node/2807798611": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "រូបសំណាកដូនពេញ"
+  },
+  "osm:node/2905672920": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Căn cứ Trung ương Cục miền Nam"
+  },
+  "osm:node/3143485032": {
+   "cat": "point_de_vue",
+   "confiance": 0.95,
+   "nom": "Saltworker's Monument"
+  },
+  "osm:node/3162763564": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Jayavarman The 7-th"
+  },
+  "osm:node/3194982480": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "ទឹកធ្លាក់ ក្បាលស្ពាន"
+  },
+  "osm:node/3210036350": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Concrete 'Mushroom'"
+  },
+  "osm:node/3245708919": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Chitapich Mountain Big Buddha Sculpture"
+  },
+  "osm:node/3266348267": {
+   "cat": "point_de_vue",
+   "confiance": 0.95,
+   "nom": "Bridge view"
+  },
+  "osm:node/3377796268": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat O Keak"
+  },
+  "osm:node/3377796269": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Olok"
+  },
+  "osm:node/3393821095": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "น้ำตกสะพานหิน"
+  },
+  "osm:node/3412331605": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "น้ำตกคลองแก้ว"
+  },
+  "osm:node/3424400077": {
+   "cat": "point_de_vue",
+   "confiance": 0.95,
+   "nom": "Observation Spot"
+  },
+  "osm:node/3563874418": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "ឆាយតាហ៊ីង"
+  },
+  "osm:node/3564924202": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Chhay Thmor Bang Rapid"
+  },
+  "osm:node/3626842664": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Thmea Village Bridge"
+  },
+  "osm:node/3626846896": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Tnaot Te Terrace Bridge"
+  },
+  "osm:node/3627470168": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "រង្វង់មូលដំរី៥០៥"
+  },
+  "osm:node/3702822543": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Preah Noreai-Naraya Statue"
+  },
+  "osm:node/3710962190": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Preah Norodom Suramarit"
+  },
+  "osm:node/3725909998": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "តាស្វុិត ក្រុងតាខ្មៅ"
+  },
+  "osm:node/3730618038": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Windy Stone"
+  },
+  "osm:node/3784030592": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "រថយន្តបុរាណ"
+  },
+  "osm:node/3788513064": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "រូបសំណាក សម្ដេច ជួនណាត"
+  },
+  "osm:node/3788551869": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "ព្រះសក្យមុនីចេតិយ"
+  },
+  "osm:node/3793154050": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Prohm Bayon Statue"
+  },
+  "osm:node/3800705415": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Ganesha Statue"
+  },
+  "osm:node/3818356693": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Bak"
+  },
+  "osm:node/3818356695": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Op Own"
+  },
+  "osm:node/3875836525": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "រង្វង់មូលរាម"
+  },
+  "osm:node/3885556358": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Sreytal Waterfall (dried out)"
+  },
+  "osm:node/3929879816": {
+   "cat": "ville",
+   "confiance": 0.95,
+   "nom": "រង្វង់មូលផ្សារដើមថ្កូវ"
+  },
+  "osm:node/3947794007": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Prasat Sambor N8"
+  },
+  "osm:node/3971467859": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Phnom Chhngok Cave Temple"
+  },
+  "osm:node/3997187926": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Dragon Head"
+  },
+  "osm:node/4100963589": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Stupa of Prey Veng Province"
+  },
+  "osm:node/4100992790": {
+   "cat": "point_de_vue",
+   "confiance": 0.95,
+   "nom": "Phumi Svay At view"
+  },
+  "osm:node/4102823989": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Rukh Kiri ADP of ACPC"
+  },
+  "osm:node/4102833792": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Peace Road Club MBRI of ACPC"
+  },
+  "osm:node/4102879290": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "MongKul Borei 1 ADP of ACPC"
+  },
+  "osm:node/4102910489": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "MongKul Borei 2 ADP of ACPC"
+  },
+  "osm:node/4102910490": {
+   "cat": "patrimoine",
+   "confiance": 0.95,
+   "nom": "Entrance to Rukh Kiri ADP of ACPC"
+  },
+  "osm:node/4104435190": {
+   "cat": "temple",
+   "confiance": 0.95,
+   "nom": "Babaong"
+  },
+  "osm:node/4104439991": {
+   "cat": "nature",
+   "confiance": 0.95,
+   "nom": "Khsach Sar Lake"
+  }
+ }
+}

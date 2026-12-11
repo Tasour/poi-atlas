@@ -19,10 +19,10 @@ const POIS = [
   { id: 'Q5', nom: 'Bokor', coord: [104.0173, 10.6304], tier: 'C', cat: 'ville' },
 ];
 
-test('le hash vide donne les trois tiers et aucun filtre', () => {
+test('le hash vide donne le defaut : A et B, sans filtre de categorie', () => {
   for (const h of ['', '#', null, undefined]) {
     const e = lireHash(h);
-    assert.deepEqual([...e.tiers].sort(), ['A', 'B', 'C']);
+    assert.deepEqual([...e.tiers].sort(), ['A', 'B']);
     assert.equal(e.cat, '');
     assert.equal(e.q, '');
   }
@@ -52,10 +52,11 @@ test('le hash ecrit ne garde que ce qui s ecarte du defaut', () => {
   assert.equal(ecrireHash(defaut), '');
   defaut.tiers = new Set(['A']);
   assert.equal(ecrireHash(defaut), '#t=a');
-  assert.equal(ecrireHash({ tiers: new Set(['A', 'B', 'C']), cat: 'eau', q: '' }), '#c=eau');
+  // A+B+C est désormais un écart au défaut : le hash doit le dire
+  assert.equal(ecrireHash({ tiers: new Set(['A', 'B', 'C']), cat: 'eau', q: '' }), '#t=abc&c=eau');
   assert.equal(
     ecrireHash({ tiers: new Set(['A', 'B']), cat: 'temple', q: 'angkor vat' }),
-    '#t=ab&c=temple&q=angkor+vat',
+    '#c=temple&q=angkor+vat',
   );
 });
 
@@ -80,7 +81,10 @@ test('normaliser ignore accents casse et espaces', () => {
 });
 
 test('filtrer applique les trois criteres ensemble', () => {
-  const tous = filtrer(POIS, etatParDefaut());
+  // le défaut affiche A et B : 4 lieux sur 5 dans la fixture locale de ce test
+  const defaut = filtrer(POIS, etatParDefaut());
+  assert.equal(defaut.length, 4);
+  const tous = filtrer(POIS, { tiers: new Set(['A', 'B', 'C']), cat: '', q: '' });
   assert.equal(tous.length, 5);
 
   const tierA = filtrer(POIS, { tiers: new Set(['A']), cat: '', q: '' });

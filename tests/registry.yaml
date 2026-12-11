@@ -310,13 +310,13 @@ features:
     garde: "Une info portee par la couleur disparait pour un daltonien"
 
   - id: FEAT-044
-    phase: P3
-    titre: "Le QR code ouvre la page sur telephone et se referme proprement"
+    phase: P34
+    titre: "Le QR code est retire : l URL est deja visible a l ecran"
     statut: done
     tests:
-      - tests/e2e/catalogue.test.mjs::le QR s ouvre, se dessine et se ferme
+      - tests/e2e/navigation.test.mjs::la mosaique porte la navigation et marque Cartes
     preuve: null
-    garde: "Un QR sans module suffisant ne scanne pas"
+    garde: "Un QR sur un ecran de bureau qui affiche deja l URL n apporte rien"
 
   - id: FEAT-045
     phase: P3
@@ -376,7 +376,7 @@ features:
     statut: done
     tests:
       - tests/e2e/carte.test.mjs::les marqueurs sont rendus sans aucune tuile
-      - tests/e2e/carte.test.mjs::la carte affiche les lieux et la liste
+      - "tests/e2e/carte.test.mjs::la carte affiche les lieux : A et B par defaut, sans le tier C"
     preuve: null
     garde: "Une carte qui attend ses tuiles pour montrer ses lieux est une carte vide"
 
@@ -1019,10 +1019,10 @@ features:
     titre: "La navigation porte quatre destinations, identiques sur tous les ecrans"
     statut: done
     tests:
-      - tests/e2e/navigation.test.mjs::la mosaique porte la navigation et marque Projets
-      - tests/e2e/navigation.test.mjs::la carte porte la navigation et marque Carte
+      - tests/e2e/navigation.test.mjs::la mosaique porte la navigation et marque Cartes
+      - tests/e2e/navigation.test.mjs::la carte porte la navigation et marque Cartes
       - tests/e2e/navigation.test.mjs::les parametres portent la navigation et marquent Parametres
-      - tests/e2e/navigation.test.mjs::la campagne porte la navigation et marque Campagne
+      - tests/e2e/navigation.test.mjs::la campagne porte la navigation et marque Campagnes
       - tests/e2e/navigation.test.mjs::tous les liens de la navigation repondent 200
       - tests/e2e/navigation.test.mjs::on peut sortir de la console
     preuve: docs/evidence/P29-quatre-ecrans.md
@@ -1215,9 +1215,9 @@ features:
     titre: "Chaque page de l application porte la navigation, y compris la console"
     statut: done
     tests:
-      - tests/e2e/navigation.test.mjs::la mosaique porte la navigation et marque Projets
-      - tests/e2e/navigation.test.mjs::la campagne porte la navigation et marque Campagne
-      - tests/e2e/navigation.test.mjs::la carte porte la navigation et marque Carte
+      - tests/e2e/navigation.test.mjs::la mosaique porte la navigation et marque Cartes
+      - tests/e2e/navigation.test.mjs::la campagne porte la navigation et marque Campagnes
+      - tests/e2e/navigation.test.mjs::la carte porte la navigation et marque Cartes
       - tests/e2e/navigation.test.mjs::on peut sortir de la console
     preuve: docs/evidence/P24-navigation.md
     garde: "Une console sans sortie est un cul-de-sac"
@@ -1595,7 +1595,7 @@ features:
     statut: done
     tests:
       - tests/e2e/catalogue.test.mjs::la tuile porte les trois tiers en chiffres, pas seulement en couleur
-      - tests/e2e/carte.test.mjs::la carte affiche les lieux et la liste
+      - "tests/e2e/carte.test.mjs::la carte affiche les lieux : A et B par defaut, sans le tier C"
       - tests/e2e/carte.test.mjs::le filtre de tier reduit la source et met a jour le hash
       - tests/e2e/fiche.test.mjs::une fiche sans image montre un aplat typographique
     preuve: null

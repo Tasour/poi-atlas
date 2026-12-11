@@ -14,17 +14,19 @@ import { monterSelecteur } from './theme.mjs';
 
 const RACINE = new URL('../', import.meta.url);
 
+// Trois destinations : « Carte » n'avait pas de sens sans destination choisie — la carte
+// s'ouvre depuis une tuile. Paramètres est rendu en icône, à droite de la barre.
 const DESTINATIONS = [
-  { cle: 'cartes', libelle: 'Projets', fichier: 'index.html' },
-  { cle: 'carte', libelle: 'Carte', fichier: 'carte.html' },
-  { cle: 'console', libelle: 'Campagne', fichier: 'console/index.html' },
-  { cle: 'parametres', libelle: 'Paramètres', fichier: 'parametres.html' },
+  { cle: 'cartes', libelle: 'Cartes', fichier: 'index.html' },
+  { cle: 'console', libelle: 'Campagnes', fichier: 'console/index.html' },
 ];
+
+const PARAMETRES = { cle: 'parametres', libelle: 'Paramètres', fichier: 'parametres.html' };
 
 const pageCourante = () => {
   const p = location.pathname.replace(/\/+$/, '');
   if (p.endsWith('/console/index.html') || p.endsWith('/console')) return 'console';
-  if (p.endsWith('carte.html') || p.endsWith('itineraire.html')) return 'carte';
+  if (p.endsWith('carte.html') || p.endsWith('itineraire.html')) return 'cartes';
   if (p.endsWith('parametres.html') || p.endsWith('nouveau.html')) return 'parametres';
   if (p.endsWith('index.html') || p.endsWith('/app')) return 'cartes';
   return null;
@@ -60,18 +62,42 @@ function monterBarre() {
   nav.className = 'nav-app';
   nav.setAttribute('aria-label', 'Navigation principale');
 
+  // logo seul : le nom accessible le rend utilisable au lecteur d'écran
   const marque = document.createElement('a');
   marque.href = urlDe('index.html');
   marque.className = 'nav-app-marque';
-  marque.textContent = 'POI-ATLAS';
+  marque.setAttribute('aria-label', 'Accueil — Cartes');
+  const logo = document.createElement('img');
+  logo.src = urlDe('icon.svg');
+  logo.alt = '';
+  logo.width = 26;
+  logo.height = 26;
+  marque.append(logo);
 
   const liste = document.createElement('div');
   liste.className = 'nav-app-liens';
   liste.append(...liens());
 
+  // Paramètres en icône, à l'extrême droite ; le thème vit désormais dans la page Paramètres
   const outils = document.createElement('div');
   outils.className = 'nav-app-outils';
-  monterSelecteur(outils, { compact: true });
+  const reglages = document.createElement('a');
+  reglages.href = urlDe(PARAMETRES.fichier);
+  reglages.className = 'nav-app-reglages';
+  reglages.setAttribute('aria-label', PARAMETRES.libelle);
+  reglages.title = PARAMETRES.libelle;
+  if (pageCourante() === PARAMETRES.cle) reglages.setAttribute('aria-current', 'page');
+  reglages.innerHTML =
+    '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">' +
+    '<path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z" fill="none" stroke="currentColor" stroke-width="1.6"/>' +
+    '<path d="M19.4 13.5a7.7 7.7 0 0 0 0-3l1.7-1.3-1.7-3-2 .8a7.6 7.6 0 0 0-2.6-1.5L14.5 3h-3.4l-.3 2.5a7.6 7.6 0 0 0-2.6 1.5l-2-.8-1.7 3 1.7 1.3a7.7 7.7 0 0 0 0 3l-1.7 1.3 1.7 3 2-.8a7.6 7.6 0 0 0 2.6 1.5l.3 2.5h3.4l.3-2.5a7.6 7.6 0 0 0 2.6-1.5l2 .8 1.7-3-1.7-1.3Z" fill="none" stroke="currentColor" stroke-width="1.6"/>' +
+    '</svg>';
+  // sur grand écran, le sélecteur de thème reste à portée de main ; sur mobile il vit
+  // dans la page Paramètres, où il ne prend pas la place d'une destination
+  const selecteur = document.createElement('div');
+  selecteur.className = 'nav-app-selecteur';
+  monterSelecteur(selecteur, { compact: true });
+  outils.append(selecteur, reglages);
 
   nav.append(marque, liste, outils);
   document.body.prepend(nav);

@@ -4,7 +4,6 @@
  * Cinq états, sans exception : chargement, prêt, vide, erreur, hors ligne.
  * Aucun spinner plein écran : les squelettes du HTML ont le format final.
  */
-import qrcode from '../vendor/qr/qrcode.mjs';
 import { enregistrer } from './enregistrement.mjs';
 
 const $ = (sel, racine = document) => racine.querySelector(sel);
@@ -12,9 +11,7 @@ const $ = (sel, racine = document) => racine.querySelector(sel);
 const grille = $('#grille');
 const etat = $('#etat');
 const modele = $('#modele-tuile');
-const boutonQr = $('#bouton-qr');
 const boutonInstaller = $('#bouton-installer');
-const dialogue = $('#dialogue-qr');
 
 const CATALOGUE = new URL('../../data/destinations.json', import.meta.url);
 const CARTE = new URL('../carte.html', import.meta.url);
@@ -225,36 +222,6 @@ boutonInstaller?.addEventListener('click', async () => {
 });
 
 if (estInstallee()) boutonInstaller.hidden = true;
-
-// ---------- QR ----------
-
-function dessinerQr(texte) {
-  const cible = $('#qr-cible');
-  const q = qrcode(0, 'M');
-  q.addData(texte);
-  q.make();
-  const n = q.getModuleCount();
-  const rects = [];
-  for (let y = 0; y < n; y++) {
-    for (let x = 0; x < n; x++) {
-      if (q.isDark(y, x)) rects.push(`<rect x="${x}" y="${y}" width="1" height="1"/>`);
-    }
-  }
-  cible.innerHTML =
-    `<svg viewBox="0 0 ${n} ${n}" role="img" aria-label="QR code de l'adresse du catalogue" ` +
-    `shape-rendering="crispEdges"><g fill="currentColor">${rects.join('')}</g></svg>`;
-}
-
-boutonQr?.addEventListener('click', () => {
-  const url = new URL('.', location.href).href;
-  dessinerQr(url);
-  $('#qr-url').textContent = url;
-  dialogue.showModal();
-});
-
-dialogue?.addEventListener('close', () => {
-  $('#qr-cible').replaceChildren();
-});
 
 // ---------- réseau ----------
 

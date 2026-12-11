@@ -40,9 +40,6 @@
         ça coûte en temps et en argent. Lisible hors ligne.
       </p>
       <div class="actions">
-        <button id="bouton-qr" class="bouton bouton-discret" type="button">
-          Ouvrir sur téléphone
-        </button>
         <button id="bouton-installer" class="bouton" type="button" hidden>
           Installer l'application
         </button>
@@ -90,15 +87,6 @@
         </a>
       </li>
     </template>
-
-    <dialog id="dialogue-qr" class="dialogue" aria-labelledby="titre-qr">
-      <h2 id="titre-qr">Ouvrir sur téléphone</h2>
-      <div id="qr-cible" class="qr"></div>
-      <p class="dialogue-url" id="qr-url"></p>
-      <form method="dialog">
-        <button class="bouton">Fermer</button>
-      </form>
-    </dialog>
 
     <script type="module" src="js/menu.js"></script>
       <script type="module">import { monterNav } from './js/nav.mjs';

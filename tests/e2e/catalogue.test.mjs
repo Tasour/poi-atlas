@@ -136,24 +136,6 @@ test('la tuile porte les trois tiers en chiffres, pas seulement en couleur', asy
   assert.match(textes.join(' '), /si sur place/);
 });
 
-test('le QR s ouvre, se dessine et se ferme', async () => {
-  const { page, catalogue, url } = ctx;
-  await page.goto(catalogue, { waitUntil: 'networkidle' });
-  await page.click('#bouton-qr');
-  const dialogue = page.locator('#dialogue-qr');
-  assert.equal(await dialogue.evaluate((d) => d.open), true);
-  const rects = await page.locator('#qr-cible svg rect').count();
-  assert.ok(rects > 100, `QR trop pauvre : ${rects} modules`);
-  assert.match(await page.textContent('#qr-url'), /^http:\/\/127\.0\.0\.1:\d+\/app\/$/);
-  await page.click('#dialogue-qr button');
-  // l'événement `close` est asynchrone : on attend le nettoyage au lieu de le supposer
-  await page.waitForFunction(
-    () => !document.querySelector('#dialogue-qr').open && !document.querySelector('#qr-cible svg'),
-  );
-  assert.equal(await dialogue.evaluate((d) => d.open), false);
-  assert.equal(await page.locator('#qr-cible svg').count(), 0);
-});
-
 test('aucune requete hors du serveur local', async () => {
   const { page, catalogue, url } = ctx;
   ctx.requetes.length = 0;
@@ -172,7 +154,8 @@ test('aucune erreur console', async () => {
 test('les cibles tactiles font au moins 44 px', async () => {
   const { page, catalogue, url } = ctx;
   await page.goto(catalogue, { waitUntil: 'networkidle' });
-  for (const sel of ['#bouton-qr', 'a.tuile']) {
+  // le bouton QR a été retiré : on mesure les cibles qui restent
+  for (const sel of ['a.tuile', '.nav-app-marque']) {
     const box = await page.locator(sel).first().boundingBox();
     assert.ok(box.height >= 44, `${sel} : ${box.height} px de haut`);
   }

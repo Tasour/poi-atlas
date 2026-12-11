@@ -35,9 +35,10 @@
     <a class="saut" href="#panneau">Aller à la liste des lieux</a>
 
     <div id="carte" class="carte"></div>
+    <div id="calques" class="calques" role="group" aria-label="Calques de la carte"></div>
 
     <header class="bandeau">
-      <a class="retour" href="index.html">Projets</a>
+      <a class="retour" href="index.html">Cartes</a>
       <h1 id="titre-destination">Carte</h1>
       <p id="sous-titre" class="sous-titre"></p>
     </header>
@@ -68,8 +69,38 @@
         <span class="poignee-trait" aria-hidden="true"></span>
         <span id="compte">Chargement…</span>
       </button>
-      <ul id="liste" class="liste"></ul>
-      <div id="fiche" class="fiche" hidden></div>
+      <div class="onglets" role="tablist" aria-label="Contenu du panneau">
+        <button role="tab" id="onglet-lieux" aria-controls="vue-lieux" aria-selected="true" tabindex="0">
+          Lieux
+        </button>
+        <button role="tab" id="onglet-itineraire" aria-controls="vue-itineraire" aria-selected="false" tabindex="-1">
+          Itinéraire
+        </button>
+      </div>
+      <div id="vue-lieux" role="tabpanel" aria-labelledby="onglet-lieux">
+        <ul id="liste" class="liste"></ul>
+        <div id="fiche" class="fiche" hidden></div>
+      </div>
+      <div id="vue-itineraire" role="tabpanel" aria-labelledby="onglet-itineraire" hidden>
+        <div id="iti-etat" class="iti-etat"></div>
+        <div id="iti-preuves" class="iti-preuves"></div>
+        <h3 class="iti-titre">Plans possibles</h3>
+        <p id="iti-note" class="note"></p>
+        <figure class="pareto">
+          <figcaption class="sr-only">
+            Chaque point est un plan : jours en abscisse, coût en ordonnée, la couleur indique
+            la couverture.
+          </figcaption>
+          <svg id="iti-graphe" role="group" aria-label="Plans d'itinéraire : jours, coût, couverture"></svg>
+        </figure>
+        <div id="iti-detail" class="iti-detail" role="status" aria-live="polite"></div>
+        <div class="iti-tableau" role="listbox" aria-label="Plans d'itinéraire" id="iti-plans"></div>
+        <h3 class="iti-titre">Journées</h3>
+        <ol id="iti-jours" class="iti-jours"></ol>
+        <div class="iti-actions">
+          <a id="iti-kmz" class="bouton-lien" href="#" download>Télécharger le KMZ</a>
+        </div>
+      </div>
       <div class="relance" id="relance" hidden>
         <button type="button" class="relance-bouton" id="relance-ouvrir">
           Relancer une campagne
@@ -108,6 +139,7 @@
       <p class="message">La carte se construit dans le navigateur et ne peut pas s'afficher sans JavaScript.</p>
     </noscript>
 
+    <script src="vendor/d3/d3.min.js"></script>
     <script type="module" src="js/carte.js"></script>
       <script type="module">import { monterNav } from './js/nav.mjs';
 monterNav({ flottante: true });</script>

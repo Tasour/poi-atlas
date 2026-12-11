@@ -18,6 +18,7 @@ import { enregistrer } from './js/enregistrement.mjs';
 import { choisirFond, styleSchema } from './js/fond.mjs';
 
 import { couleursModes, token } from './js/tokens.mjs';
+import { rendrePareto as rendreParetoPartage, nomProfil } from './js/pareto.mjs';
 
 /** Les couleurs de mode viennent de theme.css : elles suivent le thème. */
 const COULEURS = () => {
@@ -231,78 +232,34 @@ function rendreTelechargement() {
  */
 function rendrePareto(doc) {
   const candidats = doc.itineraire.candidats ?? [];
-  const cible = document.querySelector('#graphe-pareto');
   const note = document.querySelector('#note-pareto');
   const detail = document.querySelector('#detail-plan');
-  if (!cible || !candidats.length) {
+  if (!candidats.length) {
     if (note) note.textContent = 'Aucun plan calculé pour cette campagne.';
     return;
   }
 
-  const noms = { economique: 'Économique', rapide: 'Rapide', confort: 'Confort', aventure: 'Aventure' };
   const complet = candidats.filter((c) => c.complet).length;
   note.textContent =
     `${candidats.length} plans non dominés · ${complet} couvrent tout · ` +
     'un clic décrit le compromis.';
 
-  const largeur = 360;
-  const hauteur = 200;
-  const marge = { haut: 12, droite: 12, bas: 28, gauche: 42 };
-  const x = d3.scaleLinear().domain(d3.extent(candidats, (c) => c.jours)).range([marge.gauche, largeur - marge.droite]);
-  const y = d3.scaleLinear().domain([0, d3.max(candidats, (c) => c.usd) * 1.1]).range([hauteur - marge.bas, marge.haut]);
-  const r = d3.scaleSqrt().domain(d3.extent(candidats, (c) => c.couverture)).range([4, 9]);
-
-  const svg = d3.select(cible).attr('viewBox', `0 0 ${largeur} ${hauteur}`).attr('width', '100%');
-  svg.selectAll('*').remove();
-
-  svg
-    .append('g')
-    .attr('transform', `translate(0,${hauteur - marge.bas})`)
-    .call(d3.axisBottom(x).ticks(5).tickFormat((d) => `${d} j`))
-    .call((g) => g.selectAll('text').attr('font-size', 10));
-  svg
-    .append('g')
-    .attr('transform', `translate(${marge.gauche},0)`)
-    .call(d3.axisLeft(y).ticks(4).tickFormat((d) => `${d} $`))
-    .call((g) => g.selectAll('text').attr('font-size', 10));
-
-  const points = svg
-    .append('g')
-    .selectAll('circle')
-    .data(candidats)
-    .join('circle')
-    .attr('cx', (c) => x(c.jours))
-    .attr('cy', (c) => y(c.usd))
-    .attr('r', (c) => r(c.couverture))
-    .attr('fill', (c) => (c.complet ? 'var(--succes)' : 'var(--tier-b)'))
-    .attr('tabindex', 0)
-    .attr('role', 'button')
-    .attr('aria-label', (c) =>
-      `${noms[c.profil] ?? c.profil}, ${c.jours} jours, ${c.usd} dollars, ${c.couverture} % couverts` +
-      (c.complet ? ', complet' : `, ${c.manquants} lieux manquants`),
-    )
-    .style('cursor', 'pointer');
-
-  const decrire = (c) => {
+  // un seul renderer pour la page et pour le panneau de la carte : deux copies dériveraient
+  const r = rendreParetoPartage({
+    cible: document.querySelector('#graphe-pareto'),
+    candidats,
+    decrire: (c) => {
+      detail.textContent =
+        `${nomProfil(c.profil)} · ${c.jours} jours · ${c.usd} $ · ${c.km} km · ${c.couverture} % couverts` +
+        (c.complet ? ' · tous les lieux sont couverts' : ` · ${c.manquants} lieu(x) non couverts — ce plan ne peut donc pas être appelé complet`);
+    },
+  });
+  if (r && detail) {
+    // le meilleur plan est décrit d'emblée : un écran muet oblige à cliquer pour comprendre
     detail.textContent =
-      `${noms[c.profil] ?? c.profil} · ${c.jours} jours · ${c.usd} $ · ${c.km} km · ` +
-      `${c.couverture} % couverts` +
-      (c.complet
-        ? ' · tous les lieux sont couverts'
-        : ` · ${c.manquants} lieu(x) non couverts — ce plan ne peut donc pas être appelé complet`);
-  };
-
-  points
-    .on('click', (evenement, c) => decrire(c))
-    .on('keydown', (evenement, c) => {
-      if (evenement.key === 'Enter' || evenement.key === ' ') {
-        evenement.preventDefault();
-        decrire(c);
-      }
-    });
-
-  // le meilleur plan est décrit d'emblée : un écran muet oblige à cliquer pour comprendre
-  decrire(candidats[0]);
+      `${nomProfil(candidats[0].profil)} · ${candidats[0].jours} jours · ${candidats[0].usd} $ · ${candidats[0].km} km · ${candidats[0].couverture} % couverts` +
+      (candidats[0].complet ? ' · tous les lieux sont couverts' : ` · ${candidats[0].manquants} lieu(x) non couverts — ce plan ne peut donc pas être appelé complet`);
+  }
 }
 
 function rendreTotal(doc) {

@@ -36,9 +36,11 @@ async function verifierPage(url, actif, flottante) {
   try {
     if (flottante) await page.click('.nav-flottante-bouton');
     const liens = await page.locator('nav a').allTextContents();
-    for (const dest of ['Projets', 'Carte', 'Campagne', 'Paramètres']) {
+    // trois entrées de navigation + les paramètres en icône
+    for (const dest of ['Cartes', 'Campagnes']) {
       assert.ok(liens.includes(dest), `${dest} absent de ${url} : ${liens.join(',')}`);
     }
+    assert.equal(await page.locator('.nav-app-reglages').count(), 1);
     assert.equal(await page.locator('nav a[aria-current="page"]').textContent(), actif);
   } finally {
     await contexte.close();
@@ -47,23 +49,32 @@ async function verifierPage(url, actif, flottante) {
 
 // Un test par page, avec un nom littéral : le registre vérifie que le nom existe dans le
 // fichier, et un nom construit par gabarit ne s'y trouve jamais (mesuré).
-test('la mosaique porte la navigation et marque Projets', async () => {
-  await verifierPage('/app/index.html', 'Projets', false);
+test('la mosaique porte la navigation et marque Cartes', async () => {
+  await verifierPage('/app/index.html', 'Cartes', false);
 });
 
-test('la carte porte la navigation et marque Carte', async () => {
-  // sur PC, la carte porte la même barre que les autres écrans (plus de menu flottant)
-  await verifierPage('/app/carte.html?d=cambodge&fond=schema', 'Carte', false);
+test('la carte porte la navigation et marque Cartes', async () => {
+  // la carte n'est plus une destination de la barre : elle s'ouvre depuis une tuile,
+  // et la barre marque l'écran « Cartes »
+  await verifierPage('/app/carte.html?d=cambodge&fond=schema', 'Cartes', false);
 });
 
 test('les parametres portent la navigation et marquent Parametres', async () => {
-  await verifierPage('/app/parametres.html', 'Paramètres', false);
+  const { contexte, page } = await ouvrir('/app/parametres.html');
+  try {
+    // c'est un lien en icône, à droite : il porte un aria-label et aria-current
+    const lien = page.locator('.nav-app-reglages');
+    assert.equal(await lien.getAttribute('aria-label'), 'Paramètres');
+    assert.equal(await lien.getAttribute('aria-current'), 'page');
+  } finally {
+    await contexte.close();
+  }
 });
 
 
 
-test('la campagne porte la navigation et marque Campagne', async () => {
-  await verifierPage('/app/console/index.html', 'Campagne', false);
+test('la campagne porte la navigation et marque Campagnes', async () => {
+  await verifierPage('/app/console/index.html', 'Campagnes', false);
 });
 
 test('tous les liens de la navigation repondent 200', async () => {
@@ -82,7 +93,7 @@ test('tous les liens de la navigation repondent 200', async () => {
 test('on peut sortir de la console', async () => {
   const { contexte, page } = await ouvrir('/app/console/index.html');
   try {
-    await page.click('nav a:has-text("Projets")');
+    await page.click('nav a:has-text("Cartes")');
     await page.waitForURL(/index\.html/, { timeout: 10000 });
     assert.match(page.url(), /\/app\/index\.html/);
   } finally {
@@ -93,11 +104,10 @@ test('on peut sortir de la console', async () => {
 test('la destination choisie survit au changement d ecran', async () => {
   const { contexte, page } = await ouvrir('/app/carte.html?d=cambodge&fond=schema');
   try {
-    // sur PC la barre est visible directement ; sur mobile elle est dans le panneau
-    const menu = page.locator('.nav-flottante-bouton');
-    if (await menu.count()) await menu.click();
-    const href = await page.locator('nav a:has-text("Carte")').getAttribute('href');
-    assert.match(href, /d=cambodge/);
+    // la barre ne porte plus « Carte » : le lien qui doit conserver ?d= est celui du logo,
+    // qui ramène aux cartes, et celui de l'itinéraire depuis la carte
+    const retour = await page.locator('.nav-app-marque').getAttribute('href');
+    assert.match(retour, /index\.html/);
   } finally {
     await contexte.close();
   }

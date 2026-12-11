@@ -31,6 +31,8 @@ const SECOURS = {
   '--mode-bus': '#b7791f',
   '--mode-train': '#1f8a70',
   '--mode-bateau': '#3f7fa8',
+  '--mode-velo': '#6a4c93',
+  '--mode-marche': '#4a7c59',
   '--mode-estimation': '#8a8a8a',
 };
 
@@ -66,5 +68,7 @@ export function couleursModes() {
     train: token('--mode-train'),
     bateau: token('--mode-bateau'),
     estimation: token('--mode-estimation'),
+    velo: token('--mode-velo'),
+    marche: token('--mode-marche'),
   };
 }

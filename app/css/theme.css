@@ -55,6 +55,8 @@
   --mode-bus: #b7791f;
   --mode-train: #1f8a70;
   --mode-bateau: #3f7fa8;
+  --mode-velo: #6a4c93;
+  --mode-marche: #4a7c59;
   --mode-estimation: #8a8a8a;
 
   /* ombres et profondeurs */
@@ -129,6 +131,8 @@
   --mode-bus: #e0a33a;
   --mode-train: #52c7a3;
   --mode-bateau: #79b3d6;
+  --mode-velo: #b39ddb;
+  --mode-marche: #8fce9f;
   --mode-estimation: #9a9aa5;
 
   --ombre: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.5);
@@ -269,6 +273,146 @@
   cursor: pointer;
 }
 
+/* ---------------------------------------------------------------- navigation app
+   Ces règles vivent ici, dans theme.css, chargé par TOUTES les pages. Les laisser dans
+   app.css laissait la console avec des liens nus : constaté à la capture.
+   */
+
+/* ---------------------------------------------------------------- navigation app */
+
+.nav-app {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e4);
+  flex-wrap: wrap;
+  padding: var(--e3) var(--e4);
+  border-bottom: 1px solid var(--bord);
+  background: var(--surface);
+}
+
+.nav-app-marque {
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--encre-doux);
+  text-decoration: none;
+}
+
+.nav-app-liens {
+  display: flex;
+  align-items: center;
+  gap: var(--e1);
+  flex-wrap: wrap;
+}
+
+.nav-app-lien {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--e3);
+  border-radius: 999px;
+  color: var(--encre);
+  text-decoration: none;
+  font-size: 0.86rem;
+}
+
+.nav-app-lien:hover {
+  background: var(--surface-2);
+}
+
+.nav-app-lien[aria-current='page'] {
+  background: var(--encre);
+  color: var(--surface);
+  font-weight: 600;
+}
+
+/* --- forme flottante : pages plein écran (carte, itinéraire) */
+
+.nav-flottante {
+  position: fixed;
+  top: calc(var(--e3) + env(safe-area-inset-top));
+  left: var(--e3);
+  z-index: 40;
+}
+
+.nav-flottante-bouton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--e2);
+  min-height: 44px;
+  padding: 0 var(--e4);
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  background: var(--voile);
+  color: var(--encre);
+  font: 600 0.82rem var(--f-texte);
+  cursor: pointer;
+  box-shadow: var(--ombre-flottante);
+}
+
+.nav-flottante-bouton:focus-visible {
+  outline: 3px solid var(--encre);
+  outline-offset: 2px;
+}
+
+.nav-flottante-icone {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+.nav-flottante-panneau {
+  margin-top: var(--e2);
+  display: grid;
+  gap: 2px;
+  min-width: 190px;
+  padding: var(--e2);
+  border: 1px solid var(--bord);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--ombre-forte);
+}
+
+.nav-flottante-panneau[hidden] {
+  display: none;
+}
+
+.nav-flottante-panneau a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--e3);
+  border-radius: 8px;
+  color: var(--encre);
+  text-decoration: none;
+  font-size: 0.88rem;
+}
+
+.nav-flottante-panneau a:hover {
+  background: var(--surface-2);
+}
+
+.nav-flottante-panneau a[aria-current='page'] {
+  background: var(--encre);
+  color: var(--surface);
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  .nav-app {
+    padding: var(--e2) var(--e3);
+  }
+  .nav-app-liens {
+    gap: 0;
+  }
+  .nav-app-lien {
+    padding: 0 var(--e2);
+    font-size: 0.8rem;
+  }
+}
+
+
 /* Sur les pages plein écran, la barre est en surimpression : même position, même ordre,
    même hauteur que partout ailleurs, mais elle laisse voir la carte dessous. */
 body.page-plein-ecran.avec-nav-barre .nav-app {
@@ -288,4 +432,56 @@ body.avec-nav-barre {
 body.page-plein-ecran.avec-nav-barre .bandeau,
 body.page-plein-ecran.avec-nav-barre .entete-carte {
   padding-top: calc(env(safe-area-inset-top, 0px) + var(--nav-hauteur) + 10px);
+}
+
+/* --- barre : logo seul, réglages en icône à droite ------------------------- */
+
+.nav-app-marque {
+  /* cible tactile : le logo seul fait 26 px, on porte le lien à 44 sans agrandir l'image */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--tap-min);
+  min-width: var(--tap-min);
+}
+
+.nav-app-marque img {
+  display: block;
+  width: 26px;
+  height: 26px;
+}
+
+.nav-app-outils {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+.nav-app-reglages {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--tap-min);
+  height: var(--tap-min);
+  border-radius: 999px;
+  color: var(--encre-doux);
+  text-decoration: none;
+}
+
+.nav-app-reglages:hover {
+  color: var(--encre);
+  background: var(--surface-2);
+}
+
+.nav-app-reglages[aria-current='page'] {
+  color: var(--surface);
+  background: var(--encre);
+}
+
+/* le sélecteur de thème reste dans la barre sur grand écran ; sur mobile, il vit dans
+   la page Paramètres (trois contrôles y prendraient la place des destinations) */
+@media (max-width: 1023px) {
+  .nav-app-selecteur {
+    display: none;
+  }
 }

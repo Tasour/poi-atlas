@@ -45,7 +45,7 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-037** Le KMZ porte une liste par tier avec une description de decision | Un exporter qui casse sur une apostrophe est un export inutilisable | `le kmz produit une liste par tier non vide`<br>`la description porte les elements de decision`<br>`le xml echappe les caracteres dangereux`<br>`le cdata ne peut pas etre ferme par le contenu` | — |
 | ✓ | **FEAT-038** Toute image publiee porte son attribution et figure au manifeste | Une image sans licence est une image interdite de publication | `toute image publiee porte son attribution`<br>`le manifeste du service worker couvre toutes les donnees` | — |
 
-## P3 — 9/9 terminées
+## P3 — 8/8 terminées
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
@@ -53,7 +53,6 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-041** Les squelettes ont le format final et disparaissent au rendu | Un squelette qui reste est un faux chargement qui ne finit jamais | `les squelettes disparaissent apres le rendu` | — |
 | ✓ | **FEAT-042** Le badge hors ligne suit l etat reel du reseau | Le hors ligne est un mode, pas une erreur : il doit se voir | `le badge hors ligne apparait et disparait selon le reseau` | — |
 | ✓ | **FEAT-043** Les tiers sont lisibles en chiffres et en texte, jamais par la couleur seule | Une info portee par la couleur disparait pour un daltonien | `la tuile porte les trois tiers en chiffres, pas seulement en couleur` | — |
-| ✓ | **FEAT-044** Le QR code ouvre la page sur telephone et se referme proprement | Un QR sans module suffisant ne scanne pas | `le QR s ouvre, se dessine et se ferme` | — |
 | ✓ | **FEAT-045** Le catalogue ne fait aucune requete hors du serveur local | Un CDN qui s invite est une dependance qu on n a pas choisie | `aucune requete hors du serveur local`<br>`aucune erreur console` | — |
 | ✓ | **FEAT-046** Zero violation d accessibilite serieuse et cibles tactiles de 44 px | Le contraste et le nom accessible se degradent a chaque retouche visuelle | `aucune violation d accessibilite serieuse`<br>`les cibles tactiles font au moins 44 px` | — |
 | ✓ | **FEAT-047** Le catalogue tient ses budgets sur profil mobile bride | Sans mesure, un budget n est qu une intention | `la fiche respecte les budgets de chargement sur profil bride` | — |
@@ -64,7 +63,7 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
 | ✓ | **FEAT-050** Les filtres sont persistes dans le hash d URL et restaures au rechargement | Un lien partage qui perd ses filtres est un lien casse | `le filtre de tier reduit la source et met a jour le hash`<br>`le hash est restaure au rechargement`<br>`le hash fait un aller-retour sans perte`<br>`le hash ecrit ne garde que ce qui s ecarte du defaut` | ✓ |
-| ✓ | **FEAT-051** Les marqueurs sont rendus sans dependre des tuiles | Une carte qui attend ses tuiles pour montrer ses lieux est une carte vide | `les marqueurs sont rendus sans aucune tuile`<br>`la carte affiche les lieux et la liste` | — |
+| ✓ | **FEAT-051** Les marqueurs sont rendus sans dependre des tuiles | Une carte qui attend ses tuiles pour montrer ses lieux est une carte vide | `les marqueurs sont rendus sans aucune tuile`<br>`la carte affiche les lieux : A et B par defaut, sans le tier C` | — |
 | ✓ | **FEAT-052** Le style distant injoignable bascule sur le fond schematique embarque | Un fournisseur qui tombe ne doit pas emporter la carte avec lui | `le style distant injoignable bascule sur le fond schematique` | — |
 | ✓ | **FEAT-053** La carte reste bornee a la destination | Sans bornes, un glissement malheureux montre l ocean et on ne retrouve plus rien | `la carte est bornee a la destination` | — |
 | ✓ | **FEAT-054** Les filtres se combinent et la recherche ignore les accents | Personne ne tape les accents dans un champ de recherche | `filtrer applique les trois criteres ensemble`<br>`normaliser ignore accents casse et espaces`<br>`la recherche ignore les accents`<br>`le filtre de categorie se combine au tier` | — |
@@ -190,7 +189,7 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-170** Le score est monotone, borne et insensible aux valeurs absentes | Un NaN dans un seul champ rend tout le classement inutilisable | `le score est monotone : plus de signaux, jamais moins de score`<br>`le score reste borne et arrondi`<br>`les valeurs negatives ou absentes ne cassent pas le score`<br>`la frequentation suit le score et les mentions` | ✓ |
 | ✓ | **FEAT-171** Les vues Wikimedia sont un signal de notoriete, pas un doublon du SEO | Sans signal independant, le classement ne mesure que le referencement | `le score est monotone : plus de signaux, jamais moins de score` | ✓ |
 | ✓ | **FEAT-172** Le master produit ne contient que des donnees sourcees | Une image sans licence publiee est un manquement, pas un detail | `le meta compte les trous reels, sans les inventer`<br>`score hors bornes rejete` | ✓ |
-| ✓ | **FEAT-173** Les attendus des tests viennent des donnees publiees, pas d une fixture | Un test qui fige 15 POI casse a la premiere campagne reelle | `la tuile porte les trois tiers en chiffres, pas seulement en couleur`<br>`la carte affiche les lieux et la liste`<br>`le filtre de tier reduit la source et met a jour le hash`<br>`une fiche sans image montre un aplat typographique` | — |
+| ✓ | **FEAT-173** Les attendus des tests viennent des donnees publiees, pas d une fixture | Un test qui fige 15 POI casse a la premiere campagne reelle | `la tuile porte les trois tiers en chiffres, pas seulement en couleur`<br>`la carte affiche les lieux : A et B par defaut, sans le tier C`<br>`le filtre de tier reduit la source et met a jour le hash`<br>`une fiche sans image montre un aplat typographique` | — |
 
 ## P14 — 3/3 terminées
 
@@ -276,7 +275,7 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
-| ✓ | **FEAT-270** Chaque page de l application porte la navigation, y compris la console | Une console sans sortie est un cul-de-sac | `la mosaique porte la navigation et marque Projets`<br>`la campagne porte la navigation et marque Campagne`<br>`la carte porte la navigation et marque Carte`<br>`on peut sortir de la console` | ✓ |
+| ✓ | **FEAT-270** Chaque page de l application porte la navigation, y compris la console | Une console sans sortie est un cul-de-sac | `la mosaique porte la navigation et marque Cartes`<br>`la campagne porte la navigation et marque Campagnes`<br>`la carte porte la navigation et marque Cartes`<br>`on peut sortir de la console` | ✓ |
 | ✓ | **FEAT-271** La destination choisie suit d une page a l autre | Perdre la destination oblige a la re-choisir a chaque ecran | `la destination choisie survit au changement d ecran` | — |
 | ✓ | **FEAT-272** Sur une carte plein ecran, la navigation est flottante et accessible au clavier | Un bandeau en haut d une carte 100dvh vole la carte | `le panneau flottant se ferme avec Echap et rend le focus`<br>`aucune violation d accessibilite sur la carte avec sa navigation`<br>`tous les liens de la navigation repondent 200` | ✓ |
 
@@ -317,7 +316,7 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
-| ✓ | **FEAT-310** La navigation porte quatre destinations, identiques sur tous les ecrans | Deux formes de navigation selon la page obligent a reapprendre l app | `la mosaique porte la navigation et marque Projets`<br>`la carte porte la navigation et marque Carte`<br>`les parametres portent la navigation et marquent Parametres`<br>`la campagne porte la navigation et marque Campagne`<br>`tous les liens de la navigation repondent 200`<br>`on peut sortir de la console` | ✓ |
+| ✓ | **FEAT-310** La navigation porte quatre destinations, identiques sur tous les ecrans | Deux formes de navigation selon la page obligent a reapprendre l app | `la mosaique porte la navigation et marque Cartes`<br>`la carte porte la navigation et marque Cartes`<br>`les parametres portent la navigation et marquent Parametres`<br>`la campagne porte la navigation et marque Campagnes`<br>`tous les liens de la navigation repondent 200`<br>`on peut sortir de la console` | ✓ |
 | ✓ | **FEAT-311** Sur PC la barre est identique partout ; le menu flottant est reserve au mobile | Une barre en haut d une carte plein ecran vole 56 px de carte sur mobile | `sur mobile, le panneau flottant se ferme avec Echap et rend le focus`<br>`aucune violation d accessibilite sur la carte avec sa navigation`<br>`la destination choisie survit au changement d ecran` | ✓ |
 | ✓ | **FEAT-312** L ecran de parametres sonde les services et n invente aucune valeur | Un ecran de reglages qui affiche des valeurs par defaut fictives est pire que vide | `les cinq sections sont presentes et nommees`<br>`le selecteur de theme est monte et fonctionne`<br>`les services sont sondes, pas affirmes`<br>`aucune valeur inventee : les inconnues sont dites`<br>`l ecran ne presente aucune violation serieuse, en clair comme en sombre` | ✓ |
 
@@ -341,4 +340,10 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
 | ✓ | **FEAT-340** Construire une destination met a jour son entree sans effacer les autres | Ecraser le catalogue en construisant la Thailande effacerait le Cambodge | `le premier projet cree le catalogue`<br>`un second projet s ajoute sans effacer le premier`<br>`reconstruire un projet met a jour son entree, sans doublon`<br>`le catalogue est trie, donc le build reste deterministe`<br>`un catalogue illisible ne fait pas echouer le build` | ✓ |
+
+## P34 — 1/1 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-044** Le QR code est retire : l URL est deja visible a l ecran | Un QR sur un ecran de bureau qui affiche deja l URL n apporte rien | `la mosaique porte la navigation et marque Cartes` | — |
 

@@ -712,3 +712,238 @@ body.avec-nav-flottante .filtres {
   color: var(--encre);
   font: inherit;
 }
+
+/* --- calques --------------------------------------------------------------- */
+
+.calques {
+  /* en surimpression, indépendamment du bandeau : dans le flux, les puces passaient sous la
+     rangée de filtres puis sous le panneau (mesuré deux fois) */
+  position: absolute;
+  z-index: 3;
+  right: var(--e4);
+  top: calc(env(safe-area-inset-top, 0px) + var(--nav-hauteur, 56px) + 8px);
+  display: flex;
+  gap: var(--e2);
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  max-width: 60vw;
+}
+
+@media (max-width: 1023px) {
+  .calques {
+    top: calc(env(safe-area-inset-top, 0px) + var(--nav-hauteur, 56px) + 130px);
+    left: var(--e4);
+    right: var(--e4);
+    max-width: none;
+    justify-content: flex-start;
+  }
+}
+
+.calque {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 var(--e3);
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--encre);
+  font: 600 0.78rem var(--f-texte);
+  cursor: pointer;
+}
+
+.calque[aria-pressed='true'] {
+  border-color: var(--encre);
+  background: var(--encre);
+  color: var(--fond);
+}
+
+.calque-eteint {
+  opacity: 1;
+  color: var(--encre-doux);
+  border-style: dashed;
+}
+
+.calque:disabled {
+  cursor: not-allowed;
+  color: var(--encre-doux);
+  border-style: dotted;
+}
+
+/* --- onglets du panneau ---------------------------------------------------- */
+
+.onglets {
+  display: flex;
+  gap: var(--e1);
+  padding: var(--e2) var(--e4) 0;
+  border-bottom: 1px solid var(--bord);
+}
+
+.onglets [role='tab'] {
+  min-height: var(--tap-min);
+  padding: 0 var(--e3);
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--encre-doux);
+  font: 600 0.84rem var(--f-texte);
+  cursor: pointer;
+}
+
+.onglets [role='tab'][aria-selected='true'] {
+  color: var(--encre);
+  border-bottom-color: var(--encre);
+}
+
+.onglets [role='tab']:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+/* --- itinéraire dans le panneau -------------------------------------------- */
+
+#vue-itineraire {
+  padding: var(--e3) var(--e4) var(--e4);
+  overflow: auto;
+}
+
+.iti-etat {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.iti-preuves {
+  margin-top: var(--e1);
+  color: var(--encre-doux);
+  font-size: 0.8rem;
+}
+
+.iti-titre {
+  margin: var(--e4) 0 var(--e1);
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--encre-doux);
+}
+
+.iti-detail {
+  min-height: 2.5em;
+  margin-top: var(--e2);
+  font-size: 0.84rem;
+}
+
+.iti-plans,
+.iti-jours {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--e2);
+}
+
+.iti-plans li {
+  padding: var(--e2) var(--e3);
+  border: 1px solid var(--bord);
+  border-radius: var(--r1);
+  font-size: 0.82rem;
+}
+
+.iti-jours li {
+  padding: var(--e2) 0;
+  border-bottom: 1px solid var(--bord);
+}
+
+.iti-jour-entete {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.84rem;
+}
+
+.iti-jour-detail {
+  margin: 2px 0 0;
+  color: var(--encre-doux);
+  font-size: 0.78rem;
+}
+
+.iti-actions {
+  margin-top: var(--e4);
+}
+
+.pareto {
+  margin: var(--e2) 0 0;
+  padding: var(--e2);
+  border: 1px solid var(--bord);
+  border-radius: var(--r1);
+  background: var(--surface);
+}
+
+.pareto svg text {
+  fill: var(--encre-doux);
+}
+
+.point-pareto:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* --- tableau de la frontière ----------------------------------------------- */
+
+.iti-tableau {
+  display: grid;
+  gap: 4px;
+  margin-top: var(--e2);
+}
+
+.iti-plan {
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  gap: 2px var(--e2);
+  align-items: baseline;
+  padding: var(--e2) var(--e3);
+  border: 1px solid var(--bord);
+  border-radius: var(--r1);
+  cursor: pointer;
+  min-height: var(--tap-min);
+  background: var(--surface);
+}
+
+.iti-plan:hover,
+.iti-plan:focus-visible {
+  border-color: var(--encre);
+  outline: none;
+}
+
+.iti-plan[aria-selected='true'] {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.iti-plan-jours {
+  font-family: var(--f-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.iti-plan-couv {
+  font-size: 0.8rem;
+}
+
+.iti-plan-cout {
+  font-family: var(--f-mono);
+  font-size: 0.74rem;
+  color: var(--encre-doux);
+  text-align: right;
+}
+
+.iti-plan-modes {
+  grid-column: 2 / -1;
+  font-size: 0.72rem;
+  color: var(--encre-doux);
+}
+
+.iti-vide {
+  padding: var(--e3);
+  color: var(--encre-doux);
+  font-size: 0.84rem;
+}

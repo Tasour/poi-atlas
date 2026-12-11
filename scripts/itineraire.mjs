@@ -133,54 +133,166 @@ if (candidats.length) {
 itineraire.jours_retenus = calendrier.jours.length;
 itineraire.jours_du_benchmark = joursRetenus;
 itineraire.borne_valeur = borneSuperieure({ pois, jours: joursRetenus, heuresJour });
+itineraire.valeur_collectee =
+  (itineraire.total?.A ?? 0) * 10 + (itineraire.total?.B ?? 0) * 4;
 itineraire.valeur_totale = valeurTotale(pois);
 itineraire.corridors = true;
 itineraire.aeroports = AEROPORTS;
 
 // ---- géométrie : le tracé réel par mode, pour la carte et le KML
-console.log('tracés…');
 const cacheTraces = join(RACINE, '.cache', 'valhalla', 'traces');
-const segments = [];
-let precedent = entrees.find((e) => e.coord) ?? entrees[0];
-let coordPrecedente = entrees[0].coord;
 
-for (const etape of itineraire.etapes) {
-  const vol = etape.mode === 'avion+accès' || etape.mode === 'bateau+accès' || etape.mode === 'avion';
-  let coord = [];
-  if (vol) {
-    // un vol ne suit aucune route : la ligne droite est la seule vérité disponible
-    coord = [coordPrecedente, etape.coord];
-  } else {
-    const t = await trace({ points: [coordPrecedente, etape.coord], profil: 'auto', cache: cacheTraces });
-    coord = t?.coordonnees?.length ? t.coordonnees : [coordPrecedente, etape.coord];
+/**
+ * Réduit une polyligne par Douglas-Peucker. Un tracé routier de 4 000 points pour 20 km
+ * ne se voit pas à l'écran : 8 plans × 900 Ko alourdiraient la PWA pour rien.
+ */
+function simplifier(coords, tolerance = 0.0006) {
+  if (coords.length <= 2) return coords;
+  const [a, b] = [coords[0], coords.at(-1)];
+  let maxDist = 0;
+  let index = 0;
+  for (let i = 1; i < coords.length - 1; i++) {
+    const [x, y] = coords[i];
+    const dx = b[0] - a[0];
+    const dy = b[1] - a[1];
+    const norme = Math.hypot(dx, dy) || 1e-9;
+    const dist = Math.abs(dy * (x - a[0]) - dx * (y - a[1])) / norme;
+    if (dist > maxDist) {
+      maxDist = dist;
+      index = i;
+    }
   }
+  if (maxDist <= tolerance) return [a, b];
+  const gauche = simplifier(coords.slice(0, index + 1), tolerance);
+  const droite = simplifier(coords.slice(index), tolerance);
+  return [...gauche.slice(0, -1), ...droite];
+}
+
+const simplifierTraces = (features) =>
+  features.map((f) => ({
+    ...f,
+    geometry: {
+      ...f.geometry,
+      coordinates: simplifier(f.geometry.coordinates).map(([x, y]) => [
+        Number(x.toFixed(4)),
+        Number(y.toFixed(4)),
+      ]),
+    },
+  }));
+
+async function tracer(it) {
+  const segments = [];
+  let coordPrecedente = entrees[0].coord;
+  for (const etape of it.etapes) {
+    const vol = etape.mode === 'avion+accès' || etape.mode === 'bateau+accès' || etape.mode === 'avion';
+    let coord = [];
+    if (vol) {
+      // un vol ne suit aucune route : la ligne droite est la seule vérité disponible
+      coord = [coordPrecedente, etape.coord];
+    } else {
+      const t = await trace({ points: [coordPrecedente, etape.coord], profil: 'auto', cache: cacheTraces });
+      coord = t?.coordonnees?.length ? t.coordonnees : [coordPrecedente, etape.coord];
+    }
+    segments.push({
+      type: 'Feature',
+      properties: {
+        mode: etape.mode,
+        vers: etape.nom,
+        tier: etape.tier,
+        km: etape.trajet_km,
+        h: etape.trajet_h,
+        usd: etape.usd,
+        jour: etape.jour ?? null,
+        geometrie: vol ? 'vol d’oiseau' : 'routier',
+      },
+      geometry: { type: 'LineString', coordinates: coord },
+    });
+    coordPrecedente = etape.coord;
+  }
+  const retour = await trace({ points: [coordPrecedente, sorties[0].coord], profil: 'auto', cache: cacheTraces });
   segments.push({
     type: 'Feature',
     properties: {
-      mode: etape.mode,
-      vers: etape.nom,
-      tier: etape.tier,
-      km: etape.trajet_km,
-      h: etape.trajet_h,
-      usd: etape.usd,
-      geometrie: vol ? 'vol d’oiseau' : t_ok(cacheTraces),
+      mode: it.total.retour_mode,
+      vers: `retour ${sorties[0].nom}`,
+      tier: 'sortie',
+      km: Math.round(it.total.retour_h * 60),
+      h: it.total.retour_h,
+      geometrie: 'routier',
     },
-    geometry: { type: 'LineString', coordinates: coord },
+    geometry: {
+      type: 'LineString',
+      coordinates: retour?.coordonnees?.length ? retour.coordonnees : [coordPrecedente, sorties[0].coord],
+    },
   });
-  coordPrecedente = etape.coord;
+  return segments;
 }
-const retourTrace = await trace({ points: [coordPrecedente, sorties[0].coord], profil: 'auto', cache: cacheTraces });
-segments.push({
-  type: 'Feature',
-  properties: { mode: itineraire.total.retour_mode, vers: `retour ${sorties[0].nom}`, tier: 'sortie', km: Math.round(itineraire.total.retour_h * 60), h: itineraire.total.retour_h, geometrie: 'routier' },
-  geometry: { type: 'LineString', coordinates: retourTrace?.coordonnees?.length ? retourTrace.coordonnees : [coordPrecedente, sorties[0].coord] },
-});
 
-writeFileSync(
-  join(RACINE, 'data', master.destination.slug, 'itineraire.geojson'),
-  JSON.stringify({ type: 'FeatureCollection', features: segments }),
-);
+console.log('tracés…');
+const segments = await tracer(itineraire);
 console.log(`  ${segments.length} segments tracés`);
+
+// ---- les plans de la frontière, pré-calculés : la carte et la page d'étude les lisent
+//      directement. Un plan calculé à la demande ne marcherait pas sur le site publié.
+const dirPlans = join(RACINE, 'data', master.destination.slug, 'plans');
+mkdirSync(dirPlans, { recursive: true });
+const plans = [];
+for (const c of candidats) {
+  const [profil, joursTexte] = c.id.split('-');
+  const jours = Number(joursTexte);
+  const it = construireItineraire({ pois, entrees, sorties, jours, heuresJour, profil, matrices, hubs });
+  const cal = repartirEnJours(it.etapes, {
+    heuresJour,
+    hubs: HUBS.map((h) => ({ nom: h.nom, coord: h.coord })),
+    depart: entrees[0].coord,
+  });
+  it.etapes = cal.etapes;
+  it.jours = cal.jours;
+
+  // les modes réellement utilisés, agrégés : le tableau du plan doit les montrer
+  const parMode = {};
+  for (const e of it.etapes) parMode[e.mode] = (parMode[e.mode] ?? 0) + 1;
+  const modes = Object.entries(parMode)
+    .sort((a, b) => b[1] - a[1])
+    .map(([m]) => m);
+
+  const segs = simplifierTraces(await tracer(it));
+  writeFileSync(
+    join(dirPlans, `${c.id}.geojson`),
+    JSON.stringify({ type: 'FeatureCollection', features: segs }),
+  );
+
+  plans.push({
+    id: c.id,
+    profil: c.profil,
+    // `jours` est le chiffre du benchmark (celui qu'on choisit) ; le calendrier peut en
+    // compter davantage, parce qu'il découpe en journées de 9 h. Les deux sont affichés.
+    jours,
+    jours_calendrier: cal.jours.length,
+    couverture: c.couverture,
+    manquants: c.manquants,
+    complet: c.complet,
+    usd: it.total.usd,
+    km: it.total.km,
+    temps_h: it.total.temps_h,
+    etapes: it.etapes.length,
+    A: it.total.A,
+    B: it.total.B,
+    modes,
+    jours_detail: cal.jours.map((j) => ({
+      jour: j.jour,
+      nuit: j.nuit ?? null,
+      etapes: j.etapes,
+      km: j.km,
+      minutes: j.minutes,
+    })),
+  });
+  console.log(`  plan ${c.id} : ${segs.length} segments, ${jours} j (${cal.jours.length} journées)`);
+}
+writeFileSync(
+  join(RACINE, 'data', master.destination.slug, 'plans.json'),
+  JSON.stringify({ version: '1.0', slug: master.destination.slug, plans }, null, 1),
+);
 
 // ---- KMZ de l'itinéraire : une liste par jour, pour Organic Maps
 const traceJours = segments.map((seg, i) => ({

@@ -4,6 +4,28 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P34 — Barre, cadrage, panneau et étude des itinéraires (2026-12-11)
+
+- **Barre** : logo seul (nom accessible « Accueil — Cartes »), **Cartes · Campagnes**, engrenage
+  à droite. « Carte » quitte la barre : sans destination choisie, elle ne menait nulle part.
+  Le sélecteur de thème reste sur grand écran, descend dans Paramètres sur mobile.
+- **Bouton QR supprimé** (module, dialogue, 4 tests) : un QR sur un écran qui affiche déjà l'URL
+  n'apporte rien.
+- **Cadrage** : `setPadding` déplace le centre optique de MapLibre quand le panneau est ouvert →
+  le zoom et `fitBounds` raisonnent sur la zone visible, plus sur la fenêtre.
+- **Tier C masqué par défaut** (98 affichés sur 830). Le hash ne s'écrit que si l'état s'écarte
+  du défaut, sinon un lien partagé figerait l'ancien défaut.
+- **Panneau fermé au chargement**, ouvert par la recherche, refermé quand on vide : trois états,
+  pas un booléen.
+- **Étude des itinéraires** : `plans.json` + 8 `plans/<id>.geojson` pré-calculés (572 Ko après
+  simplification Douglas-Peucker, contre 7,2 Mo bruts). Le tableau du panneau liste les 8 plans
+  (jours, couverture, manquants, coût, km, modes) ; **cliquer une ligne change le tracé, les
+  journées et le KMZ**. Pré-calculé, donc fonctionne aussi sur le site publié, sans serveur.
+- **Couleurs de mode** complétées (vélo, marche, bus+accès, avion+accès) : les tracés n'étaient
+  plus tous « estimation ».
+- `scripts/categoriser.mjs` : reclassement Qwen3 local, sortie contrainte, cache par identifiant,
+  seuil de confiance 0,6 (sous le seuil → « patrimoine » et mention au rapport).
+
 ### P32 — Plusieurs projets dans un catalogue (2026-12-11)
 
 - `data/destinations.json` était **écrasé** à chaque build : construire la Thaïlande aurait fait

@@ -38,19 +38,24 @@ async function chargerAttendus() {
     total: pois.length,
     tiers: pois.reduce((a, p) => ({ ...a, [p.tier]: (a[p.tier] ?? 0) + 1 }), {}),
     parCat: pois.reduce((a, p) => ({ ...a, [p.cat]: (a[p.cat] ?? 0) + 1 }), {}),
+    parCatAB: pois
+      .filter((p) => p.tier !== 'C')
+      .reduce((a, p) => ({ ...a, [p.cat]: (a[p.cat] ?? 0) + 1 }), {}),
     // un lieu dont le nom contient « Tonlé » sert au test d'accents, s'il existe
     accent: pois.find((p) => /[éèê]/.test(p.nom))?.nom ?? null,
   };
   return attendus;
 }
 
-test('la carte affiche les lieux et la liste', async () => {
+test('la carte affiche les lieux : A et B par defaut, sans le tier C', async () => {
   await ouvrir();
   assert.equal(await ctx.page.textContent('#titre-destination'), 'Cambodge');
   assert.match(await ctx.page.textContent('#sous-titre'), /mis à jour le /);
-  const { total } = await chargerAttendus();
-  assert.match(await ctx.page.textContent('#compte'), new RegExp(`${total} lieux`));
-  assert.equal(await ctx.page.locator('.ligne').count(), total);
+  const { total, tiers } = await chargerAttendus();
+  const attendus = tiers.A + tiers.B;
+  // le défaut affiche A et B ; C (732 lieux) reste publié mais éteint
+  assert.match(await ctx.page.textContent('#compte'), new RegExp(`${attendus} sur ${total} lieux`));
+  assert.equal(await ctx.page.locator('.ligne').count(), attendus);
 });
 
 test('les marqueurs sont rendus sans aucune tuile', async () => {
@@ -65,16 +70,25 @@ test('les marqueurs sont rendus sans aucune tuile', async () => {
 
 test('le filtre de tier reduit la source et met a jour le hash', async () => {
   await ouvrir();
+  // défaut = A et B : éteindre B et allumer C laisse {A, C}
   await ctx.page.click('.filtres-tiers input[value="B"]');
   await ctx.page.click('.filtres-tiers input[value="C"]');
-  await ctx.page.waitForFunction(() => window.__carte.etat.tiers.size === 1);
+  await ctx.page.waitForFunction(() => {
+    const t = window.__carte.etat().tiers;
+    return t.size === 2 && t.has('A') && t.has('C');
+  });
+  // le panneau s'ouvre au clic sur la poignée : sans ça, les lignes ne sont pas rendues
+  if (!(await ctx.page.evaluate(() => document.querySelector('#panneau').classList.contains('ouvert')))) {
+    await ctx.page.click('#poignee');
+  }
 
   const { tiers, total } = await chargerAttendus();
+  const attendus = tiers.A + tiers.C;
   const n = await nombreDansLaSource();
-  assert.equal(n, tiers.A, `${tiers.A} immanquables attendus, ${n} dans la source`);
-  assert.match(await ctx.page.textContent('#compte'), new RegExp(`${tiers.A} sur ${total} lieux`));
-  assert.equal(await ctx.page.evaluate(() => location.hash), '#t=a');
-  assert.equal(await ctx.page.locator('.ligne').count(), tiers.A);
+  assert.equal(n, attendus, `${attendus} attendus, ${n} dans la source`);
+  assert.match(await ctx.page.textContent('#compte'), new RegExp(`${attendus} sur ${total} lieux`));
+  assert.equal(await ctx.page.evaluate(() => location.hash), '#t=ac');
+  assert.equal(await ctx.page.locator('.ligne').count(), attendus);
 });
 
 test('le hash est restaure au rechargement', async () => {
@@ -112,10 +126,11 @@ test('le filtre de categorie se combine au tier', async () => {
   await ctx.page.goto(carte, { waitUntil: 'domcontentloaded' });
   await ctx.page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 20000 });
   await ctx.page.selectOption('#categorie', 'temple');
-  await ctx.page.waitForFunction(() => window.__carte.etat.cat === 'temple');
-  const { parCat } = await chargerAttendus();
+  await ctx.page.waitForFunction(() => window.__carte.etat().cat === 'temple');
+  // le défaut affiche A et B : le compte des temples doit exclure le tier C
+  const { parCatAB } = await chargerAttendus();
   const n = await nombreDansLaSource();
-  assert.equal(n, parCat.temple ?? 0, `${n} temples, ${parCat.temple ?? 0} attendus`);
+  assert.equal(n, parCatAB.temple ?? 0, `${n} temples A+B, ${parCatAB.temple ?? 0} attendus`);
   assert.match(await ctx.page.evaluate(() => location.hash), /c=temple/);
 });
 

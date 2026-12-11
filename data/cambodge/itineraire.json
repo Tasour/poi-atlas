@@ -2835,6 +2835,7 @@
   "jours_retenus": 18,
   "jours_du_benchmark": 14,
   "borne_valeur": 480,
+  "valeur_collectee": 420,
   "valeur_totale": 536,
   "corridors": true,
   "aeroports": [

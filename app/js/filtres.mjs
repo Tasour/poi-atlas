@@ -8,6 +8,12 @@
 
 export const TIERS = ['A', 'B', 'C'];
 
+/**
+ * Le défaut affiche A et B. Le tier C (732 lieux sur 830) noie la carte : il reste publié,
+ * mais il faut l'allumer. C'est un choix produit, pas un filtre technique.
+ */
+export const TIERS_PAR_DEFAUT = ['A', 'B'];
+
 export const CATEGORIES = [
   'temple',
   'site_archeo',
@@ -49,7 +55,7 @@ export function normaliser(texte) {
 }
 
 export function etatParDefaut() {
-  return { tiers: new Set(TIERS), cat: '', q: '' };
+  return { tiers: new Set(TIERS_PAR_DEFAUT), cat: '', q: '' };
 }
 
 /** `#t=ab&c=temple&q=angkor` → état. Accepte aussi `#` vide. */
@@ -58,7 +64,7 @@ export function lireHash(hash) {
   const params = new URLSearchParams(brut);
   const t = params.get('t');
   const tiers = new Set(
-    (t ?? 'abc')
+    (t ?? TIERS_PAR_DEFAUT.join('').toLowerCase())
       .toUpperCase()
       .split('')
       .filter((c) => TIERS.includes(c)),
@@ -75,7 +81,10 @@ export function lireHash(hash) {
 export function ecrireHash(etat) {
   const params = new URLSearchParams();
   const tiers = TIERS.filter((t) => etat.tiers.has(t));
-  if (tiers.length !== TIERS.length) params.set('t', tiers.join('').toLowerCase());
+  // on n'écrit le hash que si l'état s'écarte du défaut : sinon un lien partagé figerait
+  // « ab » et ignorerait tout futur changement de défaut
+  const defaut = TIERS.filter((t) => TIERS_PAR_DEFAUT.includes(t));
+  if (tiers.join('') !== defaut.join('')) params.set('t', tiers.join('').toLowerCase());
   if (etat.cat) params.set('c', etat.cat);
   if (etat.q) params.set('q', etat.q);
   const s = params.toString();

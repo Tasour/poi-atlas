@@ -34,7 +34,9 @@ const $ = (sel, racine = document) => racine.querySelector(sel);
 const STYLE_DISTANT = 'https://tiles.openfreemap.org/styles/liberty';
 const FOND_SCHEMA = 'basemap/cambodge-natural-earth.geojson';
 // les couleurs viennent de theme.css via tokens.mjs : elles changent avec le thème
-import { token, couleursCarte } from './tokens.mjs';
+import { calquesDisponibles, libelleCalque } from './calques.mjs';
+import { rendrePareto as rendreParetoPartage, nomProfil, textePlan } from './pareto.mjs';
+import { token, couleursCarte, couleursModes } from './tokens.mjs';
 const COULEURS = couleursCarte;
 
 const params = new URLSearchParams(location.search);
@@ -53,6 +55,10 @@ let messageFond = '';
 let fiches = new Map();
 let chargerFichesEnCours = null;
 let pois = [];
+let itineraire = null;
+let geometrieIti = null;
+let calques = [];
+let pretCarte = Promise.resolve();
 let etat = lireHash(location.hash);
 let filtreActuel = [];
 
@@ -94,6 +100,59 @@ function ajouterCouches() {
     clusterRadius: 48,
     clusterMaxZoom: 12,
     promoteId: 'id',
+  });
+
+  // le calque de l'itinéraire : source vide au départ, remplie dès que la géométrie arrive.
+  // Il est ajouté AVANT les grappes dans le code, mais l'ordre visuel est fixé plus bas par
+  // moveLayer : une ligne doit passer sous les points, pas les masquer.
+  carte.addSource('iti', {
+    type: 'geojson',
+    data: { type: 'FeatureCollection', features: [] },
+  });
+
+  carte.addLayer({
+    id: 'iti-fond',
+    type: 'line',
+    source: 'iti',
+    layout: { 'line-cap': 'round', 'line-join': 'round' },
+    paint: {
+      'line-color': token('--surface'),
+      'line-width': ['interpolate', ['linear'], ['zoom'], 5, 5, 12, 9],
+      'line-opacity': 0.85,
+    },
+  });
+
+  carte.addLayer({
+    id: 'iti-trace',
+    type: 'line',
+    source: 'iti',
+    layout: { 'line-cap': 'round', 'line-join': 'round' },
+    paint: {
+      'line-color': [
+        'match',
+        ['get', 'mode'],
+        'taxi', couleursModes().route,
+        'auto', couleursModes().route,
+        'bus', couleursModes().bus,
+        'bus+accès', couleursModes().bus,
+        'train', couleursModes().train,
+        'bateau', couleursModes().bateau,
+        'bateau+accès', couleursModes().bateau,
+        'avion', couleursModes().avion,
+        'avion+accès', couleursModes().avion,
+        'bicycle', couleursModes().velo,
+        'pedestrian', couleursModes().marche,
+        'estimation', couleursModes().estimation,
+        couleursModes().estimation,
+      ],
+      'line-width': ['interpolate', ['linear'], ['zoom'], 5, 2.5, 12, 5],
+      'line-dasharray': [
+        'case',
+        ['==', ['get', 'mode'], 'estimation'],
+        ['literal', [2, 2]],
+        ['literal', [1, 0]],
+      ],
+    },
   });
 
   carte.addLayer({
@@ -160,12 +219,16 @@ function appliquerFiltre() {
 
 // ---------------------------------------------------------------- liste
 
-function rendreCompte() {
+/** Le texte du compteur, partagé par le rendu et par le bandeau du panneau. */
+function rendreCompteTexte() {
   const n = filtreActuel.length;
-  compteEl.textContent =
-    n === pois.length
-      ? `${n} ${n > 1 ? 'lieux' : 'lieu'}`
-      : `${n} sur ${pois.length} lieux`;
+  return n === pois.length
+    ? `${n} ${n > 1 ? 'lieux' : 'lieu'}`
+    : `${n} sur ${pois.length} lieux`;
+}
+
+function rendreCompte() {
+  compteEl.textContent = rendreCompteTexte();
 }
 
 function rendreListe() {
@@ -375,6 +438,7 @@ function rendreFiche(poi) {
 
   listeEl.hidden = true;
   poignee.hidden = true;
+  document.body.classList.add('panneau-ouvert');
   etatEl.hidden = true;
   conteneur.hidden = false;
   panneau.classList.add('ouvert');
@@ -394,6 +458,7 @@ function fermerFiche() {
   $('#fiche').replaceChildren();
   listeEl.hidden = false;
   poignee.hidden = false;
+  document.body.classList.remove('panneau-ouvert');
   etatEl.hidden = false;
 }
 
@@ -430,17 +495,32 @@ function brancherFiltres() {
   const recherche = $('#recherche');
   recherche.value = etat.q;
   let minuteur;
+  // la recherche ouvre le panneau et filtre : la liste ne s'affiche pas au chargement
   recherche.addEventListener('input', () => {
     clearTimeout(minuteur);
     minuteur = setTimeout(() => {
       etat.q = recherche.value;
       appliquerFiltre();
+      const saisie = etat.q.trim().length > 0;
+      if (saisie) {
+        panneau.classList.add('ouvert');
+        poignee.setAttribute('aria-expanded', 'true');
+        document.body.classList.add('panneau-ouvert');
+      } else {
+        // vider le champ referme : sinon on retombe sur 830 lignes non demandées
+        panneau.classList.remove('ouvert');
+        poignee.setAttribute('aria-expanded', 'false');
+        document.body.classList.remove('panneau-ouvert');
+      }
+      appliquerPadding();
     }, 120);
   });
 
   poignee.addEventListener('click', () => {
     const ouvert = panneau.classList.toggle('ouvert');
     poignee.setAttribute('aria-expanded', String(ouvert));
+    document.body.classList.toggle('panneau-ouvert', ouvert);
+    appliquerPadding();
   });
 
   window.addEventListener('hashchange', () => {
@@ -539,6 +619,9 @@ async function construireCarte(fond, meta) {
     [meta.bbox[2] + marge, meta.bbox[3] + marge],
   ]);
 
+  // `load` arrive après le retour de cette fonction : on expose une promesse pour que le
+  // tracé ne soit pas posé sur une source qui n'existe pas encore (mesuré : data: null)
+  pretCarte = new Promise((resolve) => {
   carte.on('load', () => {
     ajouterCouches();
     appliquerFiltre();
@@ -547,6 +630,9 @@ async function construireCarte(fond, meta) {
       [meta.bbox[2], meta.bbox[3]],
     ];
     const large = window.matchMedia('(min-width: 1024px)').matches;
+    // `setPadding` déplace le centre optique de MapLibre : fitBounds, easeTo et le zoom
+    // molette raisonnent ensuite sur la zone visible, pas sur la fenêtre entière.
+    appliquerPadding();
     carte.fitBounds(coins, {
       padding: large
         ? { top: 120, bottom: 48, left: 430, right: 48 }
@@ -556,8 +642,23 @@ async function construireCarte(fond, meta) {
     // un peu d'air autour de la destination : sans cela le pays remplit l'écran
     // et on ne lit plus sa silhouette
     carte.setZoom(carte.getZoom() - 0.4);
+    // ordre visuel explicite : grappes et points au-dessus, tracé en dessous
+    for (const id of ['grappes', 'grappes-nombre', 'points']) {
+      if (carte.getLayer(id)) carte.moveLayer(id);
+    }
     carte.getCanvas().setAttribute('aria-label', 'Carte des lieux');
-    window.__carte = { carte, etat, pois, filtre: () => filtreActuel, fond: fond.schema ? 'schema' : 'distant' };
+    window.__carte = {
+      carte,
+      // `etat` est lu à chaque appel : une copie figée au chargement laissait les tests voir
+      // l'état d'avant l'initialisation (mesuré : deux timeouts de 33 s)
+      etat: () => etat,
+      pois,
+      filtre: () => filtreActuel,
+      fond: fond.schema ? 'schema' : 'distant',
+      itineraire: () => itineraire,
+    };
+    resolve();
+  });
   });
 
   carte.on('click', 'grappes', async (e) => {
@@ -614,8 +715,12 @@ async function demarrer() {
 
     const fond = await choisirFondPartage(fondImpose, document.documentElement.dataset.theme);
     await construireCarte(fond, meta);
+    await chargerItineraire();
     monterRelance();
     brancherFiltres();
+    panneau.classList.remove('ouvert');
+    poignee.setAttribute('aria-expanded', 'false');
+    document.body.classList.remove('panneau-ouvert');
     etat = lireHash(location.hash);
     synchroniserUi();
     dire(messageFond);
@@ -631,3 +736,328 @@ async function demarrer() {
 
 demarrer();
 enregistrer();
+
+// ---------------------------------------------------------------- cadrage
+
+/** Marge réservée au panneau : le centre de la carte devient le centre de la zone visible. */
+function appliquerPadding() {
+  if (!carte) return;
+  const large = window.matchMedia('(min-width: 1024px)').matches;
+  const ouvert = document.body.classList.contains('panneau-ouvert');
+  carte.setPadding(
+    large
+      ? { left: ouvert ? 412 : 0, right: 0, top: 0, bottom: 0 }
+      : { left: 0, right: 0, top: 0, bottom: ouvert ? 321 : 0 },
+  );
+}
+
+// ---------------------------------------------------------------- calques et itinéraire
+
+/**
+ * Monte la barre de calques. Les deux calques sont actifs par défaut : les lieux ET le tracé.
+ * Un calque sans donnée est grisé avec sa raison, jamais absent.
+ */
+function monterCalques() {
+  const zone = $('#calques');
+  if (!zone) return;
+  zone.replaceChildren();
+  for (const calque of calques) {
+    const bouton = document.createElement('button');
+    bouton.type = 'button';
+    bouton.className = 'calque';
+    bouton.dataset.calque = calque.id;
+    bouton.setAttribute('aria-pressed', String(calque.actif));
+    bouton.disabled = calque.etat === 'indisponible' || calque.etat === 'vide';
+    bouton.textContent = libelleCalque(calque);
+    if (calque.raison && !calque.actif) bouton.title = calque.raison;
+    bouton.addEventListener('click', () => basculerCalque(calque, bouton));
+    zone.append(bouton);
+  }
+}
+
+function basculerCalque(calque, bouton) {
+  calque.actif = !calque.actif;
+  bouton.setAttribute('aria-pressed', String(calque.actif));
+  bouton.classList.toggle('calque-eteint', !calque.actif);
+  const visibilite = calque.actif ? 'visible' : 'none';
+  if (calque.id === 'lieux') {
+    for (const id of ['grappes', 'grappes-nombre', 'points']) {
+      if (carte.getLayer(id)) carte.setLayoutProperty(id, 'visibility', visibilite);
+    }
+  } else {
+    for (const id of ['iti-fond', 'iti-trace']) {
+      if (carte.getLayer(id)) carte.setLayoutProperty(id, 'visibility', visibilite);
+    }
+  }
+}
+
+/** Remplit la source du tracé et affiche la liste des journées. */
+async function poserItineraire(doc, geometrie) {
+  await pretCarte;
+  if (!carte.getSource('iti')) return;
+  carte.getSource('iti').setData(geometrie ?? { type: 'FeatureCollection', features: [] });
+
+  const etatEl = $('#iti-etat');
+  const preuvesEl = $('#iti-preuves');
+  const joursEl = $('#iti-jours');
+  if (!etatEl) return;
+
+  if (!doc?.itineraire) {
+    etatEl.textContent = 'Aucun itinéraire calculé pour cette campagne.';
+    const lien = $('#iti-kmz');
+    if (lien) lien.hidden = true;
+    return;
+  }
+
+  const it = doc.itineraire;
+  const total = it.total ?? {};
+  etatEl.textContent =
+    `${it.jours_retenus ?? it.jours?.length ?? 0} jours · ${it.etapes?.length ?? 0} étapes · ` +
+    `${Math.round(total.km ?? 0).toLocaleString('fr-FR')} km · ${Math.round(total.usd ?? 0)} $`;
+  preuvesEl.textContent =
+    `valeur collectée ${Math.round(it.valeur_collectee ?? 0)} / borne ${Math.round(it.borne_valeur ?? 0)}` +
+    (it.non_visites?.length ? ` · ${it.non_visites.length} lieu(x) non couverts` : ' · tous les lieux couverts');
+
+  // journées
+  joursEl.replaceChildren();
+  for (const j of it.jours ?? []) {
+    const li = document.createElement('li');
+    const entete = document.createElement('p');
+    entete.className = 'iti-jour-entete';
+    entete.textContent = `J${j.jour}${j.nuit ? ` · nuit à ${j.nuit}` : ''}${j.de ? ` · ${j.de} → ${j.vers}` : ''}`;
+    const detail = document.createElement('p');
+    detail.className = 'iti-jour-detail';
+    // `etapes` est un compte, pas une liste : on affiche ce que la donnée contient
+    detail.textContent = `${j.etapes ?? 0} étape(s) · ${Math.round(j.km ?? 0)} km · ${Math.round((j.minutes ?? 0) / 60)} h`;
+    li.append(entete, detail);
+    joursEl.append(li);
+  }
+
+  const lien = $('#iti-kmz');
+  if (lien) {
+    lien.href = `../kml/itineraire-${slug}.kmz`;
+    lien.hidden = false;
+  }
+}
+
+/** Les onglets du panneau : Lieux / Itinéraire, au clavier comme à la souris. */
+function monterOnglets() {
+  const onglets = [...document.querySelectorAll('.onglets [role="tab"]')];
+  if (!onglets.length) return;
+  const panneaux = onglets.map((o) => document.getElementById(o.getAttribute('aria-controls')));
+
+  const compteEl = $('#compte');
+  const libelleCompte = () => {
+    const iti = onglets.findIndex((o) => o.id === 'onglet-itineraire');
+    if (iti === indexCourant) {
+      const plan = plansDisponibles.find((p) => p.id === planActif);
+      const j = plan?.jours ?? itineraire?.itineraire?.jours_retenus ?? 0;
+      compteEl.textContent = j ? `Itinéraire · ${j} jours` : 'Itinéraire';
+    } else {
+      compteEl.textContent = rendreCompteTexte();
+    }
+  };
+  let indexCourant = 0;
+
+  const activer = (index, focus = true) => {
+    indexCourant = index;
+    onglets.forEach((o, i) => {
+      const actif = i === index;
+      o.setAttribute('aria-selected', String(actif));
+      o.tabIndex = actif ? 0 : -1;
+      panneaux[i].hidden = !actif;
+    });
+    if (compteEl) libelleCompte();
+    if (focus) onglets[index].focus();
+  };
+
+  onglets.forEach((onglet, i) => {
+    onglet.addEventListener('click', () => activer(i, false));
+    onglet.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') activer((i + 1) % onglets.length);
+      else if (e.key === 'ArrowLeft') activer((i - 1 + onglets.length) % onglets.length);
+      else if (e.key === 'Home') activer(0);
+      else if (e.key === 'End') activer(onglets.length - 1);
+    });
+  });
+}
+
+/**
+ * Le tableau de la frontière : une ligne par plan, cliquable. Choisir une ligne change le
+ * tracé de la carte, les journées et le KMZ — c'est l'étude comparative demandée.
+ */
+let plansDisponibles = [];
+let planActif = null;
+const geometriesPlans = new Map();
+
+function rendreTableauPlans() {
+  const liste = $('#iti-plans');
+  if (!liste) return;
+  liste.replaceChildren();
+
+  if (!plansDisponibles.length) {
+    const li = document.createElement('li');
+    li.className = 'iti-vide';
+    li.textContent = 'Aucun plan : l’itinéraire n’a pas encore été calculé.';
+    liste.append(li);
+    return;
+  }
+
+  for (const plan of plansDisponibles) {
+    const li = document.createElement('li');
+    li.className = 'iti-plan';
+    li.dataset.plan = plan.id;
+    li.setAttribute('role', 'option');
+    li.setAttribute('aria-selected', String(plan.id === planActif));
+    li.tabIndex = 0;
+
+    const jours = document.createElement('span');
+    jours.className = 'iti-plan-jours';
+    jours.textContent = `${plan.jours} j`;
+
+    const couv = document.createElement('span');
+    couv.className = 'iti-plan-couv';
+    couv.textContent = plan.complet ? `${plan.couverture} %` : `${plan.couverture} % · ${plan.manquants} manque`;
+
+    const cout = document.createElement('span');
+    cout.className = 'iti-plan-cout';
+    cout.textContent = `${plan.usd} $ · ${Math.round(plan.km / 100) * 100} km`;
+
+    const modes = document.createElement('span');
+    modes.className = 'iti-plan-modes';
+    modes.textContent = plan.modes.slice(0, 3).join(', ');
+
+    li.append(jours, couv, cout, modes);
+    li.addEventListener('click', () => choisirPlan(plan.id));
+    li.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        choisirPlan(plan.id);
+      }
+    });
+    liste.append(li);
+  }
+}
+
+async function choisirPlan(id) {
+  const plan = plansDisponibles.find((p) => p.id === id);
+  if (!plan) return;
+  planActif = id;
+
+  let geo = geometriesPlans.get(id);
+  if (!geo) {
+    const r = await fetch(`../data/${slug}/plans/${id}.geojson`, { cache: 'no-cache' });
+    if (!r.ok) return;
+    geo = await r.json();
+    geometriesPlans.set(id, geo);
+  }
+  carte.getSource('iti').setData(geo);
+
+  const etatEl = $('#iti-etat');
+  if (etatEl) {
+    etatEl.textContent =
+      `${plan.jours} jours (${plan.jours_calendrier} journées) · ${plan.etapes} étapes · ` +
+      `${Math.round(plan.km).toLocaleString('fr-FR')} km · ${plan.usd} $`;
+  }
+  const preuves = $('#iti-preuves');
+  if (preuves) {
+    preuves.textContent =
+      `${plan.profil} · ${plan.A} immanquables et ${plan.B} à voir` +
+      (plan.complet ? ' · tous les lieux couverts' : ` · ${plan.manquants} lieu(x) non couverts`) +
+      ` · modes : ${plan.modes.slice(0, 3).join(', ')}`;
+  }
+
+  const joursEl = $('#iti-jours');
+  if (joursEl) {
+    joursEl.replaceChildren();
+    for (const j of plan.jours_detail ?? []) {
+      const li = document.createElement('li');
+      const entete = document.createElement('p');
+      entete.className = 'iti-jour-entete';
+      entete.textContent = `J${j.jour}${j.nuit ? ` · nuit à ${j.nuit}` : ''}`;
+      const detail = document.createElement('p');
+      detail.className = 'iti-jour-detail';
+      detail.textContent = `${j.etapes} étape(s) · ${Math.round(j.km)} km · ${Math.round((j.minutes ?? 0) / 60)} h`;
+      li.append(entete, detail);
+      joursEl.append(li);
+    }
+  }
+
+  const lien = $('#iti-kmz');
+  if (lien) {
+    lien.href = `../kml/itineraire-${slug}.kmz`;
+    lien.hidden = false;
+  }
+
+  for (const li of document.querySelectorAll('.iti-plan')) {
+    li.setAttribute('aria-selected', String(li.dataset.plan === id));
+  }
+  // le bandeau du panneau suit le plan choisi, pas celui du chargement
+  const compteEl = $('#compte');
+  if (compteEl) compteEl.textContent = `Itinéraire · ${plan.jours} jours`;
+}
+
+/** Le graphe et le tableau, alimentés par les plans pré-calculés. */
+function monterPlans(doc) {
+  const candidats = doc?.itineraire?.candidats ?? [];
+  const cible = $('#iti-graphe');
+  const note = $('#iti-note');
+  const detail = $('#iti-detail');
+  if (!cible) return;
+
+  if (!candidats.length) {
+    if (note) note.textContent = 'Aucun plan : l’itinéraire n’a pas encore été calculé.';
+    rendreTableauPlans();
+    return;
+  }
+
+  const complet = candidats.filter((c) => c.complet).length;
+  if (note) note.textContent = `${candidats.length} plans · ${complet} couvrent tout · clique une ligne pour l’appliquer`;
+
+  rendreParetoPartage({
+    cible,
+    candidats,
+    decrire: (c) => {
+      if (detail) {
+        detail.textContent =
+          `${nomProfil(c.profil)} · ${c.jours} jours · ${c.usd} $ · ${c.km} km · ${c.couverture} % couverts` +
+          (c.complet ? ' · complet' : ` · ${c.manquants} lieu(x) non couverts`);
+      }
+    },
+    onChoix: (c) => {
+      const correspond = plansDisponibles.find((p) => p.id === c.id);
+      if (correspond) choisirPlan(correspond.id);
+    },
+  });
+
+  rendreTableauPlans();
+}
+
+/** Charge l'itinéraire s'il existe : son absence n'est pas une erreur. */
+async function chargerItineraire() {
+  try {
+    const [rJson, rGeo] = await Promise.all([
+      fetch(`../data/${slug}/itineraire.json`, { cache: 'no-cache' }),
+      fetch(`../data/${slug}/itineraire.geojson`, { cache: 'no-cache' }),
+    ]);
+    if (rJson.ok) itineraire = await rJson.json();
+    if (rGeo.ok) geometrieIti = await rGeo.json();
+  } catch {
+    itineraire = null;
+    geometrieIti = null;
+  }
+
+  try {
+    const rPlans = await fetch(`../data/${slug}/plans.json`, { cache: 'no-cache' });
+    if (rPlans.ok) plansDisponibles = (await rPlans.json()).plans ?? [];
+  } catch {
+    plansDisponibles = [];
+  }
+  planActif = plansDisponibles[0]?.id ?? null;
+
+  calques = calquesDisponibles({ meta: {}, pois, itineraire, geometrie: geometrieIti });
+  monterCalques();
+  await poserItineraire(itineraire, geometrieIti);
+  monterPlans(itineraire);
+  monterOnglets();
+}
