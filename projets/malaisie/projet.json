@@ -1,0 +1,30 @@
+{
+ "slug": "malaisie",
+ "nom": "Malaisie",
+ "pays_qid": "Q833",
+ "bbox": [
+  98.7365109,
+  0.8538205,
+  119.4699634,
+  8.3801468
+ ],
+ "langues": [
+  "ms",
+  "fr",
+  "en",
+  "de",
+  "es",
+  "ru",
+  "it",
+  "ja"
+ ],
+ "devise": null,
+ "genere_le": "2026-12-11",
+ "unesco": [],
+ "transport": {
+  "aeroports": [],
+  "hubs": [],
+  "couverture": "absente"
+ },
+ "presets": {}
+}

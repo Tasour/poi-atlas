@@ -47,7 +47,7 @@ export function racineDe(url) {
 }
 
 /** Registre vide. */
-export const registreVide = () => ({ version: '1.0', domaines: {}, racines: {} });
+export const registreVide = () => ({ version: '1.0', domaines: {}, racines: {}, requetes: [] });
 
 /**
  * Charge le registre d'un projet, ou en crée un vide.
@@ -62,6 +62,7 @@ export function chargerRegistre(racineProjet) {
       version: d.version ?? '1.0',
       domaines: d.domaines ?? {},
       racines: d.racines ?? {},
+      requetes: Array.isArray(d.requetes) ? d.requetes : [],
       fichier,
     };
   } catch {
@@ -110,6 +111,21 @@ export function enregistrerExploration(registre, pages, meta = {}) {
     d.derniere = maintenant;
     d.pages += 1;
     d.lieux += lieu;
+  }
+  return registre;
+}
+
+/**
+ * Note les requêtes posées : une requête identique ramène les mêmes domaines, donc la
+ * prochaine campagne doit en poser d'autres. C'est ce qui évite de payer 26 minutes pour
+ * zéro découverte.
+ */
+export function enregistrerRequetes(registre, requetes, { run, maintenant } = {}) {
+  const quand = maintenant ?? new Date().toISOString();
+  const deja = new Set(registre.requetes.map((r) => r.requete));
+  for (const requete of requetes) {
+    if (deja.has(requete)) continue;
+    registre.requetes.push({ requete, run: run ?? null, le: quand });
   }
   return registre;
 }

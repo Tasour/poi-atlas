@@ -942,6 +942,16 @@ features:
     garde: "Un itineraire sans borne affichee est une affirmation"
 
   # ---- P36 · sources, publication, tuiles, calibrage -------------------------
+  - id: FEAT-368
+    phase: P37
+    titre: "Les requetes SERP tournent : la campagne suivante n en repose aucune"
+    statut: done
+    tests:
+      - tests/unit/sources.test.mjs::les requetes posees ne sont pas reposees par la campagne suivante
+      - tests/unit/sources.test.mjs::le registre retient les requetes et refuse les doublons
+    preuve: docs/evidence/P36-vitesse.md
+    garde: "Une requete identique ramene les memes domaines : la campagne suivante ne trouverait rien"
+
   - id: FEAT-367
     phase: P36
     titre: "Chaque plan d itineraire porte son propre KMZ et la carte affiche une echelle"

@@ -371,3 +371,9 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-361** Le parallelisme du modele est mesure, pas suppose | Une constante de parallelisme est fausse des qu'on change de machine | `le calibrage retient le niveau au meilleur debit`<br>`le calibrage s arrete quand le debit baisse`<br>`sans modele disponible, le calibrage le dit et ne bloque pas` | ✓ |
 | ✓ | **FEAT-362** Publier produit la tuile, et les tuiles se gerent (favori, masquee) | Une campagne terminee sans publication ne produit aucune tuile : c'est le defaut constate | `la mosaique montre les projets et une tuile de creation`<br>`le formulaire ne demande qu un nom et deduit le reste` | ✓ |
 
+## P37 — 1/1 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-368** Les requetes SERP tournent : la campagne suivante n en repose aucune | Une requete identique ramene les memes domaines : la campagne suivante ne trouverait rien | `les requetes posees ne sont pas reposees par la campagne suivante`<br>`le registre retient les requetes et refuse les doublons` | ✓ |
+

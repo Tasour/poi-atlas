@@ -81,8 +81,8 @@
   },
   "filovent.com": {
    "premiere": "2026-12-11T07:48:04.380Z",
-   "derniere": "2026-12-11T08:41:25.744Z",
-   "pages": 12,
+   "derniere": "2026-12-11T09:04:15.809Z",
+   "pages": 15,
    "lieux": 0
   },
   "okvoyage.com": {
@@ -219,8 +219,8 @@
   },
   "routes-du-cambodge.com": {
    "premiere": "2026-12-11T08:09:02.738Z",
-   "derniere": "2026-12-11T08:20:55.210Z",
-   "pages": 2,
+   "derniere": "2026-12-11T08:57:20.235Z",
+   "pages": 3,
    "lieux": 0
   },
   "partir.com": {
@@ -243,8 +243,8 @@
   },
   "selectour.com": {
    "premiere": "2026-12-11T08:12:50.439Z",
-   "derniere": "2026-12-11T08:12:50.439Z",
-   "pages": 1,
+   "derniere": "2026-12-11T09:04:15.809Z",
+   "pages": 2,
    "lieux": 0
   },
   "viventura.fr": {
@@ -366,6 +366,102 @@
    "derniere": "2026-12-11T08:41:25.744Z",
    "pages": 1,
    "lieux": 0
+  },
+  "youtube.com": {
+   "premiere": "2026-12-11T08:57:20.235Z",
+   "derniere": "2026-12-11T08:57:20.235Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "tiktok.com": {
+   "premiere": "2026-12-11T08:57:20.235Z",
+   "derniere": "2026-12-11T08:57:20.235Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "travelofemotions.com": {
+   "premiere": "2026-12-11T08:58:40.232Z",
+   "derniere": "2026-12-11T08:58:40.232Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ethik-and-trips.com": {
+   "premiere": "2026-12-11T08:58:40.232Z",
+   "derniere": "2026-12-11T08:58:40.232Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "doublesens.fr": {
+   "premiere": "2026-12-11T08:58:40.232Z",
+   "derniere": "2026-12-11T08:58:40.232Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lesdeuxpiedsdehors.com": {
+   "premiere": "2026-12-11T08:58:40.232Z",
+   "derniere": "2026-12-11T08:58:40.232Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "farandwild.travel": {
+   "premiere": "2026-12-11T08:58:40.232Z",
+   "derniere": "2026-12-11T08:58:40.232Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "snaphappytravel.com": {
+   "premiere": "2026-12-11T08:58:40.232Z",
+   "derniere": "2026-12-11T08:58:40.232Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "asiakingtravel.fr": {
+   "premiere": "2026-12-11T08:59:53.191Z",
+   "derniere": "2026-12-11T08:59:53.191Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "destinationpaschere.com": {
+   "premiere": "2026-12-11T08:59:53.191Z",
+   "derniere": "2026-12-11T08:59:53.191Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "actimania.fr": {
+   "premiere": "2026-12-11T08:59:53.191Z",
+   "derniere": "2026-12-11T08:59:53.191Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "cambodge-voyage.com": {
+   "premiere": "2026-12-11T08:59:53.191Z",
+   "derniere": "2026-12-11T08:59:53.191Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "easy-cambodia.com": {
+   "premiere": "2026-12-11T09:04:15.809Z",
+   "derniere": "2026-12-11T09:04:15.809Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "fareastour.fr": {
+   "premiere": "2026-12-11T09:04:15.809Z",
+   "derniere": "2026-12-11T09:04:15.809Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lesguidesdumekong.fr": {
+   "premiere": "2026-12-11T09:04:15.809Z",
+   "derniere": "2026-12-11T09:04:15.809Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tribudexplorateurs.com": {
+   "premiere": "2026-12-11T09:04:15.809Z",
+   "derniere": "2026-12-11T09:04:15.809Z",
+   "pages": 1,
+   "lieux": 0
   }
  },
  "racines": {
@@ -462,10 +558,10 @@
   },
   "filovent.com": {
    "premiere": "2026-12-11T07:48:04.380Z",
-   "derniere": "2026-12-11T08:41:25.744Z",
-   "pages": 12,
+   "derniere": "2026-12-11T09:04:15.809Z",
+   "pages": 15,
    "lieux": 0,
-   "run": "20261211T084040-cambodge"
+   "run": "20261211T090314-cambodge"
   },
   "okvoyage.com/post": {
    "premiere": "2026-12-11T07:55:34.227Z",
@@ -851,6 +947,229 @@
    "pages": 1,
    "lieux": 0,
    "run": "20261211T084040-cambodge"
+  },
+  "youtube.com": {
+   "premiere": "2026-12-11T08:57:20.235Z",
+   "derniere": "2026-12-11T08:57:20.235Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T085612-cambodge"
+  },
+  "tiktok.com/@sokha.real.estate": {
+   "premiere": "2026-12-11T08:57:20.235Z",
+   "derniere": "2026-12-11T08:57:20.235Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T085612-cambodge"
+  },
+  "routes-du-cambodge.com/tag": {
+   "premiere": "2026-12-11T08:57:20.235Z",
+   "derniere": "2026-12-11T08:57:20.235Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T085612-cambodge"
+  },
+  "travelofemotions.com": {
+   "premiere": "2026-12-11T08:58:40.232Z",
+   "derniere": "2026-12-11T08:58:40.232Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T085828-cambodge"
+  },
+  "ethik-and-trips.com/fr": {
+   "premiere": "2026-12-11T08:58:40.232Z",
+   "derniere": "2026-12-11T08:58:40.232Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T085828-cambodge"
+  },
+  "doublesens.fr/destinations": {
+   "premiere": "2026-12-11T08:58:40.232Z",
+   "derniere": "2026-12-11T08:58:40.232Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T085828-cambodge"
+  },
+  "lesdeuxpiedsdehors.com": {
+   "premiere": "2026-12-11T08:58:40.232Z",
+   "derniere": "2026-12-11T08:58:40.232Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T085828-cambodge"
+  },
+  "farandwild.travel/us": {
+   "premiere": "2026-12-11T08:58:40.232Z",
+   "derniere": "2026-12-11T08:58:40.232Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T085828-cambodge"
+  },
+  "snaphappytravel.com": {
+   "premiere": "2026-12-11T08:58:40.232Z",
+   "derniere": "2026-12-11T08:58:40.232Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T085828-cambodge"
+  },
+  "asiakingtravel.fr/blog": {
+   "premiere": "2026-12-11T08:59:53.191Z",
+   "derniere": "2026-12-11T08:59:53.191Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T085846-cambodge"
+  },
+  "destinationpaschere.com": {
+   "premiere": "2026-12-11T08:59:53.191Z",
+   "derniere": "2026-12-11T08:59:53.191Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T085846-cambodge"
+  },
+  "actimania.fr": {
+   "premiere": "2026-12-11T08:59:53.191Z",
+   "derniere": "2026-12-11T08:59:53.191Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T085846-cambodge"
+  },
+  "cambodge-voyage.com": {
+   "premiere": "2026-12-11T08:59:53.191Z",
+   "derniere": "2026-12-11T08:59:53.191Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T085846-cambodge"
+  },
+  "easy-cambodia.com/fr": {
+   "premiere": "2026-12-11T09:04:15.809Z",
+   "derniere": "2026-12-11T09:04:15.809Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T090314-cambodge"
+  },
+  "selectour.com/asie": {
+   "premiere": "2026-12-11T09:04:15.809Z",
+   "derniere": "2026-12-11T09:04:15.809Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T090314-cambodge"
+  },
+  "fareastour.fr/nos-circuits": {
+   "premiere": "2026-12-11T09:04:15.809Z",
+   "derniere": "2026-12-11T09:04:15.809Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T090314-cambodge"
+  },
+  "lesguidesdumekong.fr/nos-voyages": {
+   "premiere": "2026-12-11T09:04:15.809Z",
+   "derniere": "2026-12-11T09:04:15.809Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T090314-cambodge"
+  },
+  "tribudexplorateurs.com": {
+   "premiere": "2026-12-11T09:04:15.809Z",
+   "derniere": "2026-12-11T09:04:15.809Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T090314-cambodge"
   }
- }
+ },
+ "requetes": [
+  {
+   "requete": "Cambodge កន្លែងទេសចរណ៍",
+   "run": "20261211T085612-cambodge",
+   "le": "2026-12-11T08:56:28.920Z"
+  },
+  {
+   "requete": "voyage Cambodge que faire",
+   "run": "20261211T085612-cambodge",
+   "le": "2026-12-11T08:56:28.920Z"
+  },
+  {
+   "requete": "Cambodge roadtrip itinéraire",
+   "run": "20261211T085612-cambodge",
+   "le": "2026-12-11T08:56:28.920Z"
+  },
+  {
+   "requete": "Cambodge à voir incontournables",
+   "run": "20261211T085612-cambodge",
+   "le": "2026-12-11T08:56:28.920Z"
+  },
+  {
+   "requete": "Cambodge forum voyage conseils",
+   "run": "20261211T085612-cambodge",
+   "le": "2026-12-11T08:56:28.920Z"
+  },
+  {
+   "requete": "que visiter Cambodge en 10 jours",
+   "run": "20261211T085612-cambodge",
+   "le": "2026-12-11T08:56:28.920Z"
+  },
+  {
+   "requete": "Cambodge hors des sentiers battus",
+   "run": "20261211T085612-cambodge",
+   "le": "2026-12-11T08:56:28.920Z"
+  },
+  {
+   "requete": "meilleure période visiter Cambodge",
+   "run": "20261211T085612-cambodge",
+   "le": "2026-12-11T08:56:28.920Z"
+  },
+  {
+   "requete": "Cambodge temples cascades nature",
+   "run": "20261211T085612-cambodge",
+   "le": "2026-12-11T08:56:28.920Z"
+  },
+  {
+   "requete": "Cambodge blog voyage retour d'expérience",
+   "run": "20261211T085612-cambodge",
+   "le": "2026-12-11T08:56:28.920Z"
+  },
+  {
+   "requete": "Cambodge road trip guide",
+   "run": "20261211T085828-cambodge",
+   "le": "2026-12-11T08:58:39.365Z"
+  },
+  {
+   "requete": "Cambodge best places to visit",
+   "run": "20261211T085828-cambodge",
+   "le": "2026-12-11T08:58:39.365Z"
+  },
+  {
+   "requete": "Cambodge travel forum reddit",
+   "run": "20261211T085828-cambodge",
+   "le": "2026-12-11T08:58:39.365Z"
+  },
+  {
+   "requete": "Cambodge off the beaten path",
+   "run": "20261211T085828-cambodge",
+   "le": "2026-12-11T08:58:39.365Z"
+  },
+  {
+   "requete": "Cambodge hidden gems locals",
+   "run": "20261211T085828-cambodge",
+   "le": "2026-12-11T08:58:39.365Z"
+  },
+  {
+   "requete": "Cambodge two week itinerary",
+   "run": "20261211T085828-cambodge",
+   "le": "2026-12-11T08:58:39.365Z"
+  },
+  {
+   "requete": "Cambodge national parks waterfalls",
+   "run": "20261211T085828-cambodge",
+   "le": "2026-12-11T08:58:39.365Z"
+  },
+  {
+   "requete": "Cambodge trip report blog",
+   "run": "20261211T085828-cambodge",
+   "le": "2026-12-11T08:58:39.365Z"
+  },
+  {
+   "requete": "Cambodge itinerary things to do",
+   "run": "20261211T085828-cambodge",
+   "le": "2026-12-11T08:58:39.365Z"
+  }
+ ]
 }

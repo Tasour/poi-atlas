@@ -38,25 +38,78 @@ const empreinte = (s) => createHash('sha1').update(s).digest('hex').slice(0, 16)
 const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** Requêtes par destination : variantes FR, EN et locales. */
-export function requetesPour(nom, { langues = ['fr', 'en'] } = {}) {
-  const base = [];
-  if (langues.includes('fr')) {
-    base.push(
-      `voyage ${nom} que faire`,
-      `${nom} roadtrip itinéraire`,
-      `${nom} à voir incontournables`,
-      `${nom} forum voyage conseils`,
-    );
+/**
+ * Les requêtes d'une campagne.
+ *
+ * Mesure qui a motivé la rotation : la 2ᵉ campagne thaïlandaise a posé **8 requêtes** et
+ * ramené **101 domaines déjà visités, 0 nouveau**. Des requêtes identiques donnent des
+ * résultats identiques — le registre des sources évitera alors ces domaines, et la campagne
+ * ne trouvera plus rien du tout.
+ *
+ * On fait donc tourner trois leviers :
+ *   1. des **modèles** de requête différents (durée, saison, « hors des sentiers battus ») ;
+ *   2. des **langues** non encore utilisées (la langue locale apporte des lieux absents du
+ *      corpus francophone) ;
+ *   3. l'**exclusion** des requêtes déjà posées dans les campagnes précédentes.
+ *
+ * @param {string} nom
+ * @param {{langues?: string[], graine?: number, dejaPosees?: string[]}} [options]
+ *   `graine` est le nombre de campagnes déjà faites : à chaque tour, on décale les modèles.
+ * @returns {string[]}
+ */
+export function requetesPour(nom, { langues = ['fr', 'en'], graine = 0, dejaPosees = [], taille = 10 } = {}) {
+  const modeles = {
+    fr: [
+      (n) => `voyage ${n} que faire`,
+      (n) => `${n} roadtrip itinéraire`,
+      (n) => `${n} à voir incontournables`,
+      (n) => `${n} forum voyage conseils`,
+      (n) => `que visiter ${n} en 10 jours`,
+      (n) => `${n} hors des sentiers battus`,
+      (n) => `meilleure période visiter ${n}`,
+      (n) => `${n} temples cascades nature`,
+      (n) => `${n} blog voyage retour d'expérience`,
+    ],
+    en: [
+      (n) => `${n} itinerary things to do`,
+      (n) => `${n} road trip guide`,
+      (n) => `${n} best places to visit`,
+      (n) => `${n} travel forum reddit`,
+      (n) => `${n} off the beaten path`,
+      (n) => `${n} hidden gems locals`,
+      (n) => `${n} two week itinerary`,
+      (n) => `${n} national parks waterfalls`,
+      (n) => `${n} trip report blog`,
+    ],
+    th: [(n) => `${n} ที่เที่ยว`, (n) => `${n} เที่ยวไหนดี`],
+    km: [(n) => `${n} កន្លែងទេសចរណ៍`],
+    ms: [(n) => `${n} tempat menarik`, (n) => `${n} perjalanan`],
+    vi: [(n) => `${n} điểm du lịch`],
+    lo: [(n) => `${n} ສະຖານທີ່ທ່ອງທ່ຽວ`],
+  };
+
+  const posees = new Set(dejaPosees);
+  const toutes = [];
+
+  // les langues locales d'abord : ce sont elles qui apportent du neuf
+  const ordre = [...langues].sort((a, b) => (a === 'fr' || a === 'en' ? 1 : -1) - (b === 'fr' || b === 'en' ? 1 : -1));
+  for (const langue of ordre) {
+    const liste = modeles[langue];
+    if (!liste?.length) continue;
+    // le décalage dépend du numéro de campagne : deux campagnes ne commencent pas pareil
+    for (let i = 0; i < liste.length; i++) toutes.push(liste[(i + graine) % liste.length](nom));
   }
-  if (langues.includes('en')) {
-    base.push(
-      `${nom} itinerary things to do`,
-      `${nom} road trip guide`,
-      `${nom} best places to visit`,
-      `${nom} travel forum reddit`,
-    );
-  }
-  return base;
+
+  const pool = [...new Set(toutes)];
+  const neuves = pool.filter((r) => !posees.has(r));
+
+  // On ne pose pas 20 requêtes à chaque fois : on prend une fenêtre. Les requêtes jamais
+  // posées passent d'abord ; s'il n'y en a plus assez, on complète en tournant sur le pool
+  // (les domaines déjà vus seront de toute façon écartés par le registre des sources).
+  const fenetre = Math.max(4, Math.min(taille, pool.length));
+  if (neuves.length >= fenetre) return neuves.slice(0, fenetre);
+  const complement = pool.filter((r) => !neuves.includes(r)).slice(0, fenetre - neuves.length);
+  return [...neuves, ...complement];
 }
 
 /**
@@ -128,10 +181,13 @@ export async function grainesDepuisSerp({
   journal = null,
 }) {
   const urls = new Map();
-  const stats = { requetes: 0, resultats: 0, retenus: 0, erreurs: [], moteurs: {} };
+  // `requetes` est un compteur ; `posees` liste les requêtes réellement envoyées, ce que la
+  // campagne suivante doit éviter de reposer
+  const stats = { requetes: 0, posees: [], resultats: 0, retenus: 0, erreurs: [], moteurs: {} };
 
   for (const q of requetes) {
     stats.requetes++;
+    stats.posees.push(q);
     const { resultats, erreur, depuisCache } = await chercher(q, { url, cache, delaiMs });
     if (erreur) {
       stats.erreurs.push({ requete: q, erreur });

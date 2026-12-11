@@ -80,7 +80,18 @@ test('une campagne se lance depuis l app et produit un journal valide', async ()
   assert.equal(lignes.filter((e) => e.t === 'run.start').length, 1);
   assert.equal(lignes.filter((e) => e.t === 'run.done').length, 1);
   assert.ok(lignes.some((e) => e.t === 'pool.item'), 'aucun candidat journalisé');
-  assert.ok(lignes.some((e) => e.t === 'score.item'), 'aucun score journalisé');
+
+  // Le score note **toutes** les entités admises : le compte doit correspondre exactement.
+  // Un `some(score.item)` échouait dès que le vivier était vide (réseau indisponible),
+  // ce qui n'est pas une régression du journal mais une absence de candidats.
+  const poolItem = lignes.find((e) => e.t === 'item.done' && e.etage === 'pool');
+  const admis = poolItem?.nouveaux_poi ?? 0;
+  const notes = lignes.filter((e) => e.t === 'score.item').length;
+  assert.equal(notes, admis, `${notes} entités notées pour ${admis} admises`);
+  assert.ok(
+    lignes.some((e) => e.t === 'stage.done' && e.etage === 'score'),
+    'l’étage score doit se terminer, même sans candidat',
+  );
   // la progression d'un run terminé est complète, sinon la barre mentirait
   assert.equal(etat.run.progression, 1);
 });

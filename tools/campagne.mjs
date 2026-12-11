@@ -15,7 +15,7 @@ import { Journal, idDeRun } from './events.mjs';
 import { lireProjet } from './projets.mjs';
 import { scorePopularite } from './pageviews.mjs';
 import { grainesDepuisSerp, requetesPour, disponible as serpDisponible, SEARXNG_URL } from './serp.mjs';
-import { chargerRegistre, racinesVues, enregistrerExploration, sauverRegistre } from './sources.mjs';
+import { chargerRegistre, racinesVues, enregistrerExploration, enregistrerRequetes, sauverRegistre } from './sources.mjs';
 
 export const PAYS = {
   cambodge: {
@@ -143,6 +143,17 @@ export async function lancerCampagne({
       resume: { total: pool.total, admis: pool.admis, erreurs: pool.erreurs },
     });
 
+    // ce qui a déjà été exploré : la campagne s'arrête à ces racines au lieu de refaire
+    const registre = chargerRegistre(join(racine, 'projets', slug));
+    const racinesDejaVues = racinesVues(registre);
+    journal.ecrire({
+      t: 'log',
+      le: new Date().toISOString(),
+      niveau: 'info',
+      msg: `sources : ${racinesDejaVues.size} racine(s) déjà explorée(s) — elles seront évitées`,
+      run: identifiant,
+    });
+
     // ---- 2. découverte par recherche web
     let graines = pays.graines;
     if (sources.includes('serp')) {
@@ -153,7 +164,13 @@ export async function lancerCampagne({
         journal.item('serp', 'moteur indisponible', 0, {});
       } else {
         const { urls, stats } = await grainesDepuisSerp({
-          requetes: requetesPour(pays.nom, { langues: pays.langues }),
+          requetes: requetesPour(pays.nom, {
+            langues: pays.langues,
+            // le numéro de campagne décale les modèles : deux campagnes ne posent pas les
+            // mêmes requêtes, sinon elles ramènent les mêmes domaines
+            graine: registre.requetes.length,
+            dejaPosees: registre.requetes.map((r) => r.requete),
+          }),
           cache: join(racine, '.cache', 'serp'),
           delaiMs: 1000,
           parRequete: 20,
@@ -163,6 +180,12 @@ export async function lancerCampagne({
         graines = [...urls.slice(0, 400), ...pays.graines];
         journal.log('info', `recherche : ${stats.retenus} URLs retenues sur ${stats.resultats} résultats`);
         journal.item('serp', `${stats.retenus} graines`, 0, {});
+      }
+      // on note les requêtes réellement posées : la suivante en cherchera d'autres
+      if (Array.isArray(resume.serp?.posees) && resume.serp.posees.length) {
+        enregistrerRequetes(registre, resume.serp.posees, { run: identifiant });
+        sauverRegistre(registre);
+        journal.log('info', `sources : ${resume.serp.posees.length} requête(s) notée(s) comme posées`);
       }
       journal.ecrire({ t: 'stage.done', le: new Date().toISOString(), etage: 'serp', resume: resume.serp ?? {} });
     }
@@ -226,17 +249,6 @@ export async function lancerCampagne({
       }
       return false;
     };
-
-    // ce qui a déjà été exploré : la campagne s'arrête à ces racines au lieu de refaire
-    const registre = chargerRegistre(join(racine, 'projets', slug));
-    const racinesDejaVues = racinesVues(registre);
-    journal.ecrire({
-      t: 'log',
-      le: new Date().toISOString(),
-      niveau: 'info',
-      msg: `sources : ${racinesDejaVues.size} racine(s) déjà explorée(s) — elles seront évitées`,
-      run: identifiant,
-    });
 
     const collecte = await explorer({
       graines,

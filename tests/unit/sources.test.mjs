@@ -53,3 +53,20 @@ test('un registre illisible ne bloque pas : on repart d un registre vide', () =>
   assert.deepEqual(Object.keys(r.racines), []);
   assert.equal(rendement(undefined), 0);
 });
+
+test('les requetes posees ne sont pas reposees par la campagne suivante', async () => {
+  const { requetesPour } = await import('../../tools/serp.mjs');
+  const langues = ['fr', 'en', 'th'];
+  const c1 = requetesPour('Thaïlande', { langues, graine: 0 });
+  const c2 = requetesPour('Thaïlande', { langues, graine: c1.length, dejaPosees: c1 });
+  const communes = c1.filter((r) => c2.includes(r));
+  assert.equal(communes.length, 0, `requêtes rejouées : ${communes.join(', ')}`);
+});
+
+test('le registre retient les requetes et refuse les doublons', async () => {
+  const { enregistrerRequetes } = await import('../../tools/sources.mjs');
+  const r = registreVide();
+  enregistrerRequetes(r, ['a', 'b'], { run: 'r1' });
+  enregistrerRequetes(r, ['b', 'c'], { run: 'r2' });
+  assert.deepEqual(r.requetes.map((x) => x.requete), ['a', 'b', 'c']);
+});

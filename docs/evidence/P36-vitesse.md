@@ -98,3 +98,24 @@ s'affichaient plus (0 ligne), sans aucune erreur visible à l'écran.
 
 C'est le troisième bug de cette famille (couper au premier motif textuel dans un fichier de
 1 400 lignes). La leçon est déjà écrite dans `AGENTS.md` ; elle s'applique aussi à mes scripts.
+
+## La rotation des requêtes
+
+Mesure : la 2ᵉ campagne thaïlandaise a posé **8 requêtes** et ramené **101 domaines déjà vus, 0
+nouveau**. Avec le registre des sources, ces domaines auraient été écartés — et la campagne
+n'aurait alors **rien trouvé du tout**. Éviter le travail déjà fait ne suffit pas : il faut
+chercher ailleurs.
+
+Trois leviers, mesurés sur `requetesPour` :
+
+```
+campagne 1 : 10 requêtes
+campagne 2 : 10 requêtes, 0 en commun avec la 1
+campagne 3 : 10 requêtes, 1 en commun avec la 2
+```
+
+- **modèles variés** : durée (« en 10 jours »), saison, « hors des sentiers battus », retour
+  d'expérience, parcs et cascades ;
+- **langues locales d'abord** : le thaï, le khmer, le malais — ce sont eux qui apportent des
+  lieux absents du corpus francophone ;
+- **les requêtes posées sont notées** dans `sources.json` (`requetes[]`) et exclues ensuite.

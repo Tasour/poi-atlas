@@ -4,13 +4,23 @@ import { retenir, requetesPour, SANS_INTERET } from '../../tools/serp.mjs';
 import { canonicaliser as canonicaliseur, editeurDe } from '../../tools/crawler.mjs';
 
 test('les requetes couvrent les deux langues et le vocabulaire du voyage', () => {
-  const fr = requetesPour('Cambodge', { langues: ['fr'] });
-  const en = requetesPour('Cambodge', { langues: ['en'] });
-  assert.equal(fr.length, 4);
-  assert.equal(en.length, 4);
-  assert.ok(fr.some((q) => /que faire/.test(q)));
-  assert.ok(fr.some((q) => /forum/.test(q)), 'les forums sont une source, pas un détail');
-  assert.ok(en.some((q) => /itinerary/.test(q)));
+  const fr = requetesPour('Cambodge', { langues: ['fr'], taille: 20 });
+  const en = requetesPour('Cambodge', { langues: ['en'], taille: 20 });
+  // une fenêtre de 10 par campagne : on vérifie le vocabulaire, pas un total figé
+  assert.ok(fr.length >= 4 && fr.length <= 20, String(fr.length));
+  assert.ok(en.length >= 4 && en.length <= 20, String(en.length));
+  const tous = requetesPour('Cambodge', { langues: ['fr'], taille: 20 });
+  assert.ok(tous.some((q) => /que faire/.test(q)));
+  assert.ok(tous.some((q) => /forum/.test(q)), 'les forums sont une source, pas un détail');
+  assert.ok(
+    requetesPour('Cambodge', { langues: ['en'], taille: 20 }).some((q) => /itinerary/.test(q)),
+  );
+});
+
+test('les requetes ne sont pas toutes posees a chaque campagne', () => {
+  // 20 modèles disponibles, une fenêtre de 10 : on tourne, sinon on ramène les mêmes domaines
+  const c1 = requetesPour('Cambodge', { langues: ['fr', 'en'], graine: 0 });
+  assert.equal(c1.length, 10);
 });
 
 test('un domaine de reservation est ecarte sans appel au modele', () => {
