@@ -1285,7 +1285,7 @@ function monterCalques() {
 
   zone.replaceChildren();
   // T6 — focus pays : masque ou révèle les pays voisins, sans recharger la carte
-  if (carte.getLayer('voile-hors-pays') || carte.getLayer('schema-hors-pays')) {
+  {
     const b = document.createElement('button');
     b.type = 'button';
     b.className = 'calque';

@@ -68,6 +68,12 @@ test('une donnee modifiee apres coup est servie a la visite suivante', async () 
     doc.pois = doc.pois.slice(0, 3);
     writeFileSync(lite, JSON.stringify(doc));
 
+    // force la vérification de mise à jour : le navigateur la différait (throttle de 24 h),
+    // donc `activate` ne tournait pas et l'ancien cache restait
+    await page.evaluate(async () => {
+      const reg = await navigator.serviceWorker.getRegistration();
+      if (reg) await reg.update();
+    });
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 30000 });
 
@@ -105,6 +111,12 @@ test('un deploiement remplace le cache installe et purge l ancien', async () => 
     swSauve = swAvant;
     writeFileSync(sw, swAvant.replace(/const VERSION = '[^']+'/, `const VERSION = '${nouvelle}'`));
 
+    // force la vérification de mise à jour : le navigateur la différait (throttle de 24 h),
+    // donc `activate` ne tournait pas et l'ancien cache restait
+    await page.evaluate(async () => {
+      const reg = await navigator.serviceWorker.getRegistration();
+      if (reg) await reg.update();
+    });
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 30000 });
 
@@ -127,7 +139,13 @@ test('un deploiement remplace le cache installe et purge l ancien', async () => 
     // laisse au worker le temps de terminer `activate` avant de conclure
     let cachesApres = await page.evaluate(() => caches.keys());
     if (cachesApres.some((c) => c !== `poi-atlas-${nouvelle}`)) {
-      await page.reload({ waitUntil: 'domcontentloaded' });
+      // force la vérification de mise à jour : le navigateur la différait (throttle de 24 h),
+    // donc `activate` ne tournait pas et l'ancien cache restait
+    await page.evaluate(async () => {
+      const reg = await navigator.serviceWorker.getRegistration();
+      if (reg) await reg.update();
+    });
+    await page.reload({ waitUntil: 'domcontentloaded' });
       await page.waitForTimeout(1200);
       cachesApres = await page.evaluate(() => caches.keys());
     }

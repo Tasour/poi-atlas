@@ -6,191 +6,63 @@
    "id": "economique-6",
    "profil": "economique",
    "jours": 6,
-   "jours_calendrier": 7,
+   "jours_calendrier": 6,
    "couverture": 100,
    "manquants": 0,
    "complet": true,
-   "usd": 138,
-   "km": 2761,
-   "temps_h": 49.9,
-   "etapes": 9,
-   "A": 1,
-   "B": 8,
+   "usd": 346,
+   "km": 2408,
+   "temps_h": 52.1,
+   "etapes": 10,
+   "A": 4,
+   "B": 6,
    "modes": [
-    "estimation"
+    "estimation",
+    "auto"
    ],
    "jours_detail": [
     {
      "jour": 1,
      "budget_min": {
       "visite": 90,
-      "trajet": 810,
-      "total": 900,
+      "trajet": 345,
+      "total": 435,
       "max": 540,
-      "fin": "21:30",
-      "realisable": false
+      "fin": "13:45",
+      "realisable": true
      },
      "etapes": [
       {
        "rang": 1,
-       "id": "Q655853",
-       "nom": "parc du Bouddha",
-       "tier": "B",
+       "id": "Q38161",
+       "nom": "chutes de Khone",
+       "tier": "A",
        "depuis": null,
-       "mode": "estimation",
-       "km": 742,
-       "min": 810,
-       "usd": 37,
+       "mode": "auto",
+       "km": 458,
+       "min": 345,
+       "usd": 249,
        "visite_min": 90,
-       "arrivee": "20:00",
-       "depart": "21:30",
+       "arrivee": "12:15",
+       "depart": "13:45",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 742,
-      "usd": 37,
+      "km": 458,
+      "usd": 249,
       "etapes": 1
      }
     },
     {
      "jour": 2,
      "budget_min": {
-      "visite": 180,
-      "trajet": 328,
-      "total": 508,
-      "max": 540,
-      "fin": "14:58",
-      "realisable": true
-     },
-     "etapes": [
-      {
-       "rang": 1,
-       "id": "Q870258",
-       "nom": "Plaine des Jarres",
-       "tier": "B",
-       "depuis": null,
-       "mode": "estimation",
-       "km": 174,
-       "min": 190,
-       "usd": 9,
-       "visite_min": 90,
-       "arrivee": "09:40",
-       "depart": "11:10",
-       "cat": "patrimoine"
-      },
-      {
-       "rang": 2,
-       "id": "Q2584261",
-       "nom": "chutes de Kouang Si",
-       "tier": "B",
-       "depuis": null,
-       "mode": "estimation",
-       "km": 127,
-       "min": 138,
-       "usd": 6,
-       "visite_min": 90,
-       "arrivee": "13:28",
-       "depart": "14:58",
-       "cat": "patrimoine"
-      }
-     ],
-     "totaux": {
-      "km": 301,
-      "usd": 15,
-      "etapes": 2
-     }
-    },
-    {
-     "jour": 3,
-     "budget_min": {
-      "visite": 180,
-      "trajet": 260,
-      "total": 440,
-      "max": 540,
-      "fin": "13:50",
-      "realisable": true
-     },
-     "etapes": [
-      {
-       "rang": 1,
-       "id": "Q190165",
-       "nom": "Luang Prabang",
-       "tier": "B",
-       "depuis": null,
-       "mode": "estimation",
-       "km": 118,
-       "min": 129,
-       "usd": 6,
-       "visite_min": 90,
-       "arrivee": "08:39",
-       "depart": "10:09",
-       "cat": "patrimoine"
-      },
-      {
-       "rang": 2,
-       "id": "Q2671098",
-       "nom": "grottes de Pak Ou",
-       "tier": "B",
-       "depuis": null,
-       "mode": "estimation",
-       "km": 120,
-       "min": 131,
-       "usd": 6,
-       "visite_min": 90,
-       "arrivee": "12:20",
-       "depart": "13:50",
-       "cat": "patrimoine"
-      }
-     ],
-     "totaux": {
-      "km": 238,
-      "usd": 12,
-      "etapes": 2
-     }
-    },
-    {
-     "jour": 4,
-     "budget_min": {
-      "visite": 90,
-      "trajet": 99,
-      "total": 189,
-      "max": 540,
-      "fin": "09:39",
-      "realisable": true
-     },
-     "etapes": [
-      {
-       "rang": 1,
-       "id": "Q27922296",
-       "nom": "grotte de Tam Pa Ling",
-       "tier": "B",
-       "depuis": null,
-       "mode": "estimation",
-       "km": 91,
-       "min": 99,
-       "usd": 5,
-       "visite_min": 90,
-       "arrivee": "08:09",
-       "depart": "09:39",
-       "cat": "patrimoine"
-      }
-     ],
-     "totaux": {
-      "km": 91,
-      "usd": 5,
-      "etapes": 1
-     }
-    },
-    {
-     "jour": 5,
-     "budget_min": {
       "visite": 150,
-      "trajet": 742,
-      "total": 892,
+      "trajet": 434,
+      "total": 584,
       "max": 540,
-      "fin": "21:22",
-      "realisable": false
+      "fin": "16:14",
+      "realisable": true
      },
      "etapes": [
       {
@@ -200,23 +72,23 @@
        "tier": "A",
        "depuis": null,
        "mode": "estimation",
-       "km": 680,
-       "min": 742,
-       "usd": 34,
+       "km": 398,
+       "min": 434,
+       "usd": 20,
        "visite_min": 150,
-       "arrivee": "18:52",
-       "depart": "21:22",
+       "arrivee": "13:44",
+       "depart": "16:14",
        "cat": "nature"
       }
      ],
      "totaux": {
-      "km": 680,
-      "usd": 34,
+      "km": 398,
+      "usd": 20,
       "etapes": 1
      }
     },
     {
-     "jour": 6,
+     "jour": 3,
      "budget_min": {
       "visite": 90,
       "trajet": 26,
@@ -249,36 +121,162 @@
      }
     },
     {
-     "jour": 7,
+     "jour": 4,
      "budget_min": {
       "visite": 90,
-      "trajet": 424,
-      "total": 514,
+      "trajet": 415,
+      "total": 505,
       "max": 540,
-      "fin": "15:04",
+      "fin": "14:55",
       "realisable": true
      },
      "etapes": [
       {
        "rang": 1,
-       "id": "Q38161",
-       "nom": "chutes de Khone",
-       "tier": "B",
+       "id": "Q870258",
+       "nom": "Plaine des Jarres",
+       "tier": "A",
        "depuis": null,
        "mode": "estimation",
-       "km": 389,
-       "min": 424,
+       "km": 380,
+       "min": 415,
        "usd": 19,
        "visite_min": 90,
-       "arrivee": "13:34",
-       "depart": "15:04",
+       "arrivee": "13:25",
+       "depart": "14:55",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 389,
+      "km": 380,
       "usd": 19,
       "etapes": 1
+     }
+    },
+    {
+     "jour": 5,
+     "budget_min": {
+      "visite": 360,
+      "trajet": 153,
+      "total": 514,
+      "max": 540,
+      "fin": "15:03",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q2671098",
+       "nom": "grottes de Pak Ou",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 120,
+       "min": 131,
+       "usd": 6,
+       "visite_min": 90,
+       "arrivee": "08:41",
+       "depart": "10:11",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q7972957",
+       "nom": "Wat Sen",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 18,
+       "min": 20,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "10:31",
+       "depart": "12:01",
+       "cat": "temple"
+      },
+      {
+       "rang": 3,
+       "id": "Q190165",
+       "nom": "Luang Prabang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 1,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "12:02",
+       "depart": "13:32",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 4,
+       "id": "Q51670402",
+       "nom": "Wat That Luang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 1,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "13:33",
+       "depart": "15:03",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 140,
+      "usd": 7,
+      "etapes": 4
+     }
+    },
+    {
+     "jour": 6,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 290,
+      "total": 470,
+      "max": 540,
+      "fin": "14:20",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q2584261",
+       "nom": "chutes de Kouang Si",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 21,
+       "min": 23,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "06:53",
+       "depart": "08:23",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q655853",
+       "nom": "parc du Bouddha",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 245,
+       "min": 267,
+       "usd": 12,
+       "visite_min": 90,
+       "arrivee": "12:50",
+       "depart": "14:20",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 266,
+      "usd": 13,
+      "etapes": 2
      }
     }
    ]
@@ -287,211 +285,63 @@
    "id": "economique-5",
    "profil": "economique",
    "jours": 5,
-   "jours_calendrier": 4,
-   "couverture": 57.1,
-   "manquants": 3,
+   "jours_calendrier": 5,
+   "couverture": 68.8,
+   "manquants": 5,
    "complet": false,
-   "usd": 118,
-   "km": 2348,
-   "temps_h": 36.9,
-   "etapes": 6,
-   "A": 0,
-   "B": 6,
+   "usd": 345,
+   "km": 2366,
+   "temps_h": 43.8,
+   "etapes": 5,
+   "A": 4,
+   "B": 1,
    "modes": [
-    "estimation"
+    "estimation",
+    "auto"
    ],
    "jours_detail": [
     {
      "jour": 1,
      "budget_min": {
       "visite": 90,
-      "trajet": 810,
-      "total": 900,
+      "trajet": 345,
+      "total": 435,
       "max": 540,
-      "fin": "21:30",
-      "realisable": false
+      "fin": "13:45",
+      "realisable": true
      },
      "etapes": [
       {
        "rang": 1,
-       "id": "Q655853",
-       "nom": "parc du Bouddha",
-       "tier": "B",
+       "id": "Q38161",
+       "nom": "chutes de Khone",
+       "tier": "A",
        "depuis": null,
-       "mode": "estimation",
-       "km": 742,
-       "min": 810,
-       "usd": 37,
+       "mode": "auto",
+       "km": 458,
+       "min": 345,
+       "usd": 249,
        "visite_min": 90,
-       "arrivee": "20:00",
-       "depart": "21:30",
+       "arrivee": "12:15",
+       "depart": "13:45",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 742,
-      "usd": 37,
+      "km": 458,
+      "usd": 249,
       "etapes": 1
      }
     },
     {
      "jour": 2,
      "budget_min": {
-      "visite": 180,
-      "trajet": 328,
-      "total": 508,
-      "max": 540,
-      "fin": "14:58",
-      "realisable": true
-     },
-     "etapes": [
-      {
-       "rang": 1,
-       "id": "Q870258",
-       "nom": "Plaine des Jarres",
-       "tier": "B",
-       "depuis": null,
-       "mode": "estimation",
-       "km": 174,
-       "min": 190,
-       "usd": 9,
-       "visite_min": 90,
-       "arrivee": "09:40",
-       "depart": "11:10",
-       "cat": "patrimoine"
-      },
-      {
-       "rang": 2,
-       "id": "Q2584261",
-       "nom": "chutes de Kouang Si",
-       "tier": "B",
-       "depuis": null,
-       "mode": "estimation",
-       "km": 127,
-       "min": 138,
-       "usd": 6,
-       "visite_min": 90,
-       "arrivee": "13:28",
-       "depart": "14:58",
-       "cat": "patrimoine"
-      }
-     ],
-     "totaux": {
-      "km": 301,
-      "usd": 15,
-      "etapes": 2
-     }
-    },
-    {
-     "jour": 3,
-     "budget_min": {
-      "visite": 180,
-      "trajet": 260,
-      "total": 440,
-      "max": 540,
-      "fin": "13:50",
-      "realisable": true
-     },
-     "etapes": [
-      {
-       "rang": 1,
-       "id": "Q190165",
-       "nom": "Luang Prabang",
-       "tier": "B",
-       "depuis": null,
-       "mode": "estimation",
-       "km": 118,
-       "min": 129,
-       "usd": 6,
-       "visite_min": 90,
-       "arrivee": "08:39",
-       "depart": "10:09",
-       "cat": "patrimoine"
-      },
-      {
-       "rang": 2,
-       "id": "Q2671098",
-       "nom": "grottes de Pak Ou",
-       "tier": "B",
-       "depuis": null,
-       "mode": "estimation",
-       "km": 120,
-       "min": 131,
-       "usd": 6,
-       "visite_min": 90,
-       "arrivee": "12:20",
-       "depart": "13:50",
-       "cat": "patrimoine"
-      }
-     ],
-     "totaux": {
-      "km": 238,
-      "usd": 12,
-      "etapes": 2
-     }
-    },
-    {
-     "jour": 4,
-     "budget_min": {
-      "visite": 90,
-      "trajet": 99,
-      "total": 189,
-      "max": 540,
-      "fin": "09:39",
-      "realisable": true
-     },
-     "etapes": [
-      {
-       "rang": 1,
-       "id": "Q27922296",
-       "nom": "grotte de Tam Pa Ling",
-       "tier": "B",
-       "depuis": null,
-       "mode": "estimation",
-       "km": 91,
-       "min": 99,
-       "usd": 5,
-       "visite_min": 90,
-       "arrivee": "08:09",
-       "depart": "09:39",
-       "cat": "patrimoine"
-      }
-     ],
-     "totaux": {
-      "km": 91,
-      "usd": 5,
-      "etapes": 1
-     }
-    }
-   ]
-  },
-  {
-   "id": "economique-3",
-   "profil": "economique",
-   "jours": 3,
-   "jours_calendrier": 3,
-   "couverture": 42.9,
-   "manquants": 6,
-   "complet": false,
-   "usd": 69,
-   "km": 1389,
-   "temps_h": 23.8,
-   "etapes": 3,
-   "A": 1,
-   "B": 2,
-   "modes": [
-    "estimation"
-   ],
-   "jours_detail": [
-    {
-     "jour": 1,
-     "budget_min": {
       "visite": 150,
-      "trajet": 742,
-      "total": 892,
+      "trajet": 434,
+      "total": 584,
       "max": 540,
-      "fin": "21:22",
-      "realisable": false
+      "fin": "16:14",
+      "realisable": true
      },
      "etapes": [
       {
@@ -501,23 +351,23 @@
        "tier": "A",
        "depuis": null,
        "mode": "estimation",
-       "km": 680,
-       "min": 742,
-       "usd": 34,
+       "km": 398,
+       "min": 434,
+       "usd": 20,
        "visite_min": 150,
-       "arrivee": "18:52",
-       "depart": "21:22",
+       "arrivee": "13:44",
+       "depart": "16:14",
        "cat": "nature"
       }
      ],
      "totaux": {
-      "km": 680,
-      "usd": 34,
+      "km": 398,
+      "usd": 20,
       "etapes": 1
      }
     },
     {
-     "jour": 2,
+     "jour": 3,
      "budget_min": {
       "visite": 90,
       "trajet": 26,
@@ -550,13 +400,100 @@
      }
     },
     {
-     "jour": 3,
+     "jour": 4,
      "budget_min": {
       "visite": 90,
-      "trajet": 424,
-      "total": 514,
+      "trajet": 415,
+      "total": 505,
       "max": 540,
-      "fin": "15:04",
+      "fin": "14:55",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q870258",
+       "nom": "Plaine des Jarres",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 380,
+       "min": 415,
+       "usd": 19,
+       "visite_min": 90,
+       "arrivee": "13:25",
+       "depart": "14:55",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 380,
+      "usd": 19,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 5,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 131,
+      "total": 221,
+      "max": 540,
+      "fin": "10:11",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q2671098",
+       "nom": "grottes de Pak Ou",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 120,
+       "min": 131,
+       "usd": 6,
+       "visite_min": 90,
+       "arrivee": "08:41",
+       "depart": "10:11",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 120,
+      "usd": 6,
+      "etapes": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "economique-4",
+   "profil": "economique",
+   "jours": 4,
+   "jours_calendrier": 2,
+   "couverture": 31.3,
+   "manquants": 8,
+   "complet": false,
+   "usd": 303,
+   "km": 1536,
+   "temps_h": 24.6,
+   "etapes": 2,
+   "A": 2,
+   "B": 0,
+   "modes": [
+    "auto",
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 345,
+      "total": 435,
+      "max": 540,
+      "fin": "13:45",
       "realisable": true
      },
      "etapes": [
@@ -564,21 +501,107 @@
        "rang": 1,
        "id": "Q38161",
        "nom": "chutes de Khone",
-       "tier": "B",
+       "tier": "A",
        "depuis": null,
-       "mode": "estimation",
-       "km": 389,
-       "min": 424,
-       "usd": 19,
+       "mode": "auto",
+       "km": 458,
+       "min": 345,
+       "usd": 249,
        "visite_min": 90,
-       "arrivee": "13:34",
-       "depart": "15:04",
+       "arrivee": "12:15",
+       "depart": "13:45",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 389,
-      "usd": 19,
+      "km": 458,
+      "usd": 249,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 2,
+     "budget_min": {
+      "visite": 150,
+      "trajet": 434,
+      "total": 584,
+      "max": 540,
+      "fin": "16:14",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q23513",
+       "nom": "parc national de Phong Nha-Kẻ Bàng",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 398,
+       "min": 434,
+       "usd": 20,
+       "visite_min": 150,
+       "arrivee": "13:44",
+       "depart": "16:14",
+       "cat": "nature"
+      }
+     ],
+     "totaux": {
+      "km": 398,
+      "usd": 20,
+      "etapes": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "economique-2",
+   "profil": "economique",
+   "jours": 2,
+   "jours_calendrier": 1,
+   "couverture": 15.6,
+   "manquants": 9,
+   "complet": false,
+   "usd": 264,
+   "km": 753,
+   "temps_h": 12.6,
+   "etapes": 1,
+   "A": 1,
+   "B": 0,
+   "modes": [
+    "auto"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 345,
+      "total": 435,
+      "max": 540,
+      "fin": "13:45",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q38161",
+       "nom": "chutes de Khone",
+       "tier": "A",
+       "depuis": null,
+       "mode": "auto",
+       "km": 458,
+       "min": 345,
+       "usd": 249,
+       "visite_min": 90,
+       "arrivee": "12:15",
+       "depart": "13:45",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 458,
+      "usd": 249,
       "etapes": 1
      }
     }
@@ -590,7 +613,7 @@
    "jours": 1,
    "jours_calendrier": 0,
    "couverture": 0,
-   "manquants": 9,
+   "manquants": 10,
    "complet": false,
    "usd": 0,
    "km": 0,

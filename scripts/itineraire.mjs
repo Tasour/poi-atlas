@@ -305,6 +305,22 @@ writeFileSync(
   JSON.stringify({ version: '1.0', slug: master.destination.slug, plans }, null, 1),
 );
 
+// la carte lit `data/<slug>/itineraire.geojson` pour le plan retenu : sans cette copie,
+// l'onglet « Itinéraire » annonçait « aucun tracé calculé » sur quatre pays sur cinq
+{
+  const retenu = plans[0];
+  if (retenu) {
+    const geo = JSON.parse(
+      readFileSync(join(RACINE, 'data', master.destination.slug, 'plans', `${retenu.id}.geojson`), 'utf8'),
+    );
+    writeFileSync(
+      join(RACINE, 'data', master.destination.slug, 'itineraire.geojson'),
+      JSON.stringify(geo),
+    );
+    console.log(`  itineraire.geojson ← plan ${retenu.id} (${geo.features?.length ?? 0} segments)`);
+  }
+}
+
 mkdirSync(join(RACINE, 'kml'), { recursive: true });
 const dossierKml = join(RACINE, 'kml');
 

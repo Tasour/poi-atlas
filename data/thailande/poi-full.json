@@ -33325,6 +33325,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/806236706",
+      "media": {
+        "alt": "Photographie de Pha Bong Viewpoint",
+        "auteur": "lopsura",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%87_-_panoramio.jpg",
+        "thumb": "img/osm-node-806236706-320.avif"
+      },
       "nom": "Pha Bong Viewpoint",
       "score": 0,
       "tier": "C",
@@ -33345,6 +33352,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/820323678",
+      "media": {
+        "alt": "Photographie de อนุสาวรีย์สมเด็จพระนเรศวรมหาราช",
+        "auteur": "江上清风1961",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E6%B3%B0%E5%9B%BDpai%E5%8E%BF%E9%A3%8E%E5%85%89_-_panoramio_(63).jpg",
+        "thumb": "img/osm-node-820323678-320.avif"
+      },
       "nom": "อนุสาวรีย์สมเด็จพระนเรศวรมหาราช",
       "score": 0,
       "tier": "C",
@@ -33385,6 +33399,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/866488188",
+      "media": {
+        "alt": "Photographie de ภูชี้ฟ้า",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Unnamed_Road,_Amphoe_Thoeng,_Chang_Wat_Chiang_Rai,_Thailand_-_panoramio_(2).jpg",
+        "thumb": "img/osm-node-866488188-320.avif"
+      },
       "nom": "ภูชี้ฟ้า",
       "score": 0,
       "tier": "C",
@@ -33445,6 +33466,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/891253823",
+      "media": {
+        "alt": "Photographie de สำนักพิพิธภัณฑ์และวัฒนธรรมการเกษตร",
+        "auteur": "Phaotep",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chakaphan_Rd._(%E0%B8%96.%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C)_-_panoramio.jpg",
+        "thumb": "img/osm-node-891253823-320.avif"
+      },
       "nom": "สำนักพิพิธภัณฑ์และวัฒนธรรมการเกษตร",
       "score": 0,
       "tier": "C",
@@ -33465,6 +33493,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/891272542",
+      "media": {
+        "alt": "Photographie de พิพิธภัณฑ์สัตว์น้ำบางเขน",
+        "auteur": "D5481026",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Radioactive_keeper_drums.JPG",
+        "thumb": "img/osm-node-891272542-320.avif"
+      },
       "nom": "พิพิธภัณฑ์สัตว์น้ำบางเขน",
       "score": 0,
       "tier": "C",
@@ -33485,6 +33520,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/891273702",
+      "media": {
+        "alt": "Photographie de ศาลากลางจังหวัดปทุมธานี(หลังเก่า)",
+        "auteur": "Doug Smith",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Millipede_Couple.jpg",
+        "thumb": "img/osm-node-891273702-320.avif"
+      },
       "nom": "ศาลากลางจังหวัดปทุมธานี(หลังเก่า)",
       "score": 0,
       "tier": "C",
@@ -33505,6 +33547,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/893975263",
+      "media": {
+        "alt": "Photographie de โรงเรียนชาลีสมุทร",
+        "auteur": "Manrat Thiusthas",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Royal_Thai_Army,_Nissan_Diesel_UD_dump_truck..jpg",
+        "thumb": "img/osm-node-893975263-320.avif"
+      },
       "nom": "โรงเรียนชาลีสมุทร",
       "score": 0,
       "tier": "C",
@@ -33525,6 +33574,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/894060393",
+      "media": {
+        "alt": "Photographie de วัดขุนเมืองใจ",
+        "auteur": "CKasa",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%82%E0%B8%9E%E0%B8%87395.jpg",
+        "thumb": "img/osm-node-894060393-320.avif"
+      },
       "nom": "วัดขุนเมืองใจ",
       "score": 0,
       "tier": "C",
@@ -33545,6 +33601,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/903660664",
+      "media": {
+        "alt": "Photographie de จุดชมวิวห้วยทรายมาน ที่ 1",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rim_Khong,_Chiang_Khong_District,_Chiang_Rai,_Thailand_-_panoramio_(5).jpg",
+        "thumb": "img/osm-node-903660664-320.avif"
+      },
       "nom": "จุดชมวิวห้วยทรายมาน ที่ 1",
       "score": 0,
       "tier": "C",
@@ -33565,6 +33628,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/935358254",
+      "media": {
+        "alt": "Photographie de หอคำหลวง",
+        "auteur": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ho_Kum_Luang_(III).jpg",
+        "thumb": "img/osm-node-935358254-320.avif"
+      },
       "nom": "หอคำหลวง",
       "score": 0,
       "tier": "C",
@@ -33585,6 +33655,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/938711547",
+      "media": {
+        "alt": "Photographie de จุดชมวิวสะพานรันตี",
+        "auteur": "SIAMSEARCH",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94_-_panoramio_(1).jpg",
+        "thumb": "img/osm-node-938711547-320.avif"
+      },
       "nom": "จุดชมวิวสะพานรันตี",
       "score": 0,
       "tier": "C",
@@ -33605,6 +33682,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/947378519",
+      "media": {
+        "alt": "Photographie de ช่องเขาขาด",
+        "auteur": "Athikhun.suw",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hellfire_pass_2023.jpg",
+        "thumb": "img/osm-node-947378519-320.avif"
+      },
       "nom": "ช่องเขาขาด",
       "score": 0,
       "tier": "C",
@@ -33625,6 +33709,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/960961428",
+      "media": {
+        "alt": "Photographie de จุดชมทิวทัศน์",
+        "auteur": "Boonchai C",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nong_Lu,_Sangkhla_Buri_District,_Kanchanaburi,_Thailand_-_panoramio_-_Boonchai_C_(33).jpg",
+        "thumb": "img/osm-node-960961428-320.avif"
+      },
       "nom": "จุดชมทิวทัศน์",
       "score": 0,
       "tier": "C",
@@ -33645,6 +33736,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/966242380",
+      "media": {
+        "alt": "Photographie de น้ำตกเจ็ดสาวน้อย ชั้นที่ 1",
+        "auteur": "Jomis 9",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Namtok_Chet_Sao_Noi_National_Park_2024_2.jpg",
+        "thumb": "img/osm-node-966242380-320.avif"
+      },
       "nom": "น้ำตกเจ็ดสาวน้อย ชั้นที่ 1",
       "score": 0,
       "tier": "C",
@@ -33665,6 +33763,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/968280866",
+      "media": {
+        "alt": "Photographie de ปราสาทตะเปรียงเตีย",
+        "auteur": "Ddalbiez",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prasat_Tha_Piang_Tia-001.jpg",
+        "thumb": "img/osm-node-968280866-320.avif"
+      },
       "nom": "ปราสาทตะเปรียงเตีย",
       "score": 0,
       "tier": "C",
@@ -33745,6 +33850,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1034877297",
+      "media": {
+        "alt": "Photographie de ป้อมพระจุลจอมเกล้า",
+        "auteur": "Kasom SKULTAB",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:King_Chulalongkorn_Monument,_Chulachomklao_Fort_Museum_-_panoramio.jpg",
+        "thumb": "img/osm-node-1034877297-320.avif"
+      },
       "nom": "ป้อมพระจุลจอมเกล้า",
       "score": 0,
       "tier": "C",
@@ -33785,6 +33897,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1036607978",
+      "media": {
+        "alt": "Photographie de ชั้นที่๕ \"เบื่อไม่ลจ\"",
+        "auteur": "Phong Phat G",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tha_Kradan,_Si_Sawat_District,_Kanchanaburi_71250,_Thailand_-_panoramio_(4).jpg",
+        "thumb": "img/osm-node-1036607978-320.avif"
+      },
       "nom": "ชั้นที่๕ \"เบื่อไม่ลจ\"",
       "score": 0,
       "tier": "C",
@@ -33825,6 +33944,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1038806397",
+      "media": {
+        "alt": "Photographie de อนุสาวรีย์ไทยานุสรณ์",
+        "auteur": "Xiengyod~commonswiki",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Chaophraya_Maha_Yodha_(Binnya_Sein),_Kanchanaburi_World_War_II_Museum.jpg",
+        "thumb": "img/osm-node-1038806397-320.avif"
+      },
       "nom": "อนุสาวรีย์ไทยานุสรณ์",
       "score": 0,
       "tier": "C",
@@ -33845,6 +33971,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1111283781",
+      "media": {
+        "alt": "Photographie de Hueang/Mekong Confluence viewpoint",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B2%E0%B8%99_,_Big_Buddha_@_Chiang_Khan_-_panoramio.jpg",
+        "thumb": "img/osm-node-1111283781-320.avif"
+      },
       "nom": "Hueang/Mekong Confluence viewpoint",
       "score": 0,
       "tier": "C",
@@ -33865,6 +33998,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1116453651",
+      "media": {
+        "alt": "Photographie de น้ำตกโตนหญ้าปล้อง",
+        "auteur": "Wich'yanan L",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Leptobrachium_hendricksoni_249660567.jpg",
+        "thumb": "img/osm-node-1116453651-320.avif"
+      },
       "nom": "น้ำตกโตนหญ้าปล้อง",
       "score": 0,
       "tier": "C",
@@ -33885,6 +34025,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1121030565",
+      "media": {
+        "alt": "Photographie de พิพิธภัณฑสถานแห่งชาติพระปฐมเจดีย์",
+        "auteur": "Supanut Arunoprayote",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Head_of_Buddha_in_Dvaravati_kingdom.jpg",
+        "thumb": "img/osm-node-1121030565-320.avif"
+      },
       "nom": "พิพิธภัณฑสถานแห่งชาติพระปฐมเจดีย์",
       "score": 0,
       "tier": "C",
@@ -33905,6 +34052,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1121782389",
+      "media": {
+        "alt": "Photographie de อนุสาวรีย์พญากง",
+        "auteur": "Phong  Phat G",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bo_Phlap,_Mueang_Nakhon_Pathom_District,_Nakhon_Pathom_73000,_Thailand_-_panoramio.jpg",
+        "thumb": "img/osm-node-1121782389-320.avif"
+      },
       "nom": "อนุสาวรีย์พญากง",
       "score": 0,
       "tier": "C",
@@ -33945,6 +34099,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1137074730",
+      "media": {
+        "alt": "Photographie de ปราสาทภูมิโปน",
+        "auteur": "Grefeuille",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prasatphumponlateritebase.jpg",
+        "thumb": "img/osm-node-1137074730-320.avif"
+      },
       "nom": "ปราสาทภูมิโปน",
       "score": 0,
       "tier": "C",
@@ -33965,6 +34126,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1141879177",
+      "media": {
+        "alt": "Photographie de Tsunami Museum",
+        "auteur": "Sgroey",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Engrish_Thailand_Octopus_Obstreperous.jpg",
+        "thumb": "img/osm-node-1141879177-320.avif"
+      },
       "nom": "Tsunami Museum",
       "score": 0,
       "tier": "C",
@@ -33985,6 +34153,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1163005201",
+      "media": {
+        "alt": "Photographie de น้ำตกชุมแสง",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pak_Chan,_Kra_Buri_District,_Ranong_85110,_Thailand_-_panoramio_(1).jpg",
+        "thumb": "img/osm-node-1163005201-320.avif"
+      },
       "nom": "น้ำตกชุมแสง",
       "score": 0,
       "tier": "C",
@@ -34205,6 +34380,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1208557982",
+      "media": {
+        "alt": "Photographie de พระใหญ่ภูคกงิ้ว",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B2%E0%B8%99_,_Big_Buddha_@_Chiang_Khan_-_panoramio.jpg",
+        "thumb": "img/osm-node-1208557982-320.avif"
+      },
       "nom": "พระใหญ่ภูคกงิ้ว",
       "score": 0,
       "tier": "C",
@@ -34305,6 +34487,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1226778776",
+      "media": {
+        "alt": "Photographie de อนุสาวรีย์ประชาธิปไตย",
+        "auteur": "PattayaPatrol",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:DFC_2500_Nighttime_city_street_with_streaking_car_lights_and_illuminated_buildings_lining_the_wet_pavement.jpg",
+        "thumb": "img/osm-node-1226778776-320.avif"
+      },
       "nom": "อนุสาวรีย์ประชาธิปไตย",
       "score": 0,
       "tier": "C",
@@ -34385,6 +34574,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1289896144",
+      "media": {
+        "alt": "Photographie de พิพิธภัณฑ์หมู่บ้านชาวเขา",
+        "auteur": "mohigan",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Su_Thep,_Mueang_Chiang_Mai_District,_Chiang_Mai,_Thailand_-_panoramio_(47).jpg",
+        "thumb": "img/osm-node-1289896144-320.avif"
+      },
       "nom": "พิพิธภัณฑ์หมู่บ้านชาวเขา",
       "score": 0,
       "tier": "C",
@@ -34405,6 +34601,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1297531633",
+      "media": {
+        "alt": "Photographie de น้ำตกร้อนคลองท่อม",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Khlong_Thom_Nuea,_Khlong_Thom_District,_Krabi,_Thailand_-_panoramio_(5).jpg",
+        "thumb": "img/osm-node-1297531633-320.avif"
+      },
       "nom": "น้ำตกร้อนคลองท่อม",
       "score": 0,
       "tier": "C",
@@ -34425,6 +34628,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1300407647",
+      "media": {
+        "alt": "Photographie de พิพิธพันธภัณฑ์ไชยา",
+        "auteur": "Ahoerstemeier",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wat_Phra_Boro_That_Chaiya_Ahoerstemeier_4.jpg",
+        "thumb": "img/osm-node-1300407647-320.avif"
+      },
       "nom": "พิพิธพันธภัณฑ์ไชยา",
       "score": 0,
       "tier": "C",
@@ -34465,6 +34675,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1311831567",
+      "media": {
+        "alt": "Photographie de จุดชมวิวเดโช",
+        "auteur": "lopsura",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%87_-_panoramio.jpg",
+        "thumb": "img/osm-node-1311831567-320.avif"
+      },
       "nom": "จุดชมวิวเดโช",
       "score": 0,
       "tier": "C",
@@ -34505,6 +34722,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1311831572",
+      "media": {
+        "alt": "Photographie de ผาโหล่นน้อย",
+        "auteur": "Astro Boy ei ei",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phu_Ruea_National_Park.JPG",
+        "thumb": "img/osm-node-1311831572-320.avif"
+      },
       "nom": "ผาโหล่นน้อย",
       "score": 0,
       "tier": "C",
@@ -34525,6 +34749,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1319907792",
+      "media": {
+        "alt": "Photographie de วัดสันกู่(เจดีย์ร้าง)",
+        "auteur": "Cheongweei Gan",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bhagadatta_austenia_185975223.jpg",
+        "thumb": "img/osm-node-1319907792-320.avif"
+      },
       "nom": "วัดสันกู่(เจดีย์ร้าง)",
       "score": 0,
       "tier": "C",
@@ -34545,6 +34776,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1374585057",
+      "media": {
+        "alt": "Photographie de สถานแสดงพันธุ์สัตว์น้ำจืด เกษตรกลาง",
+        "auteur": "auteur inconnu",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4_%D0%9D%D0%BE%D0%BD%D0%B3_%D0%9D%D1%83%D1%87.jpg",
+        "thumb": "img/osm-node-1374585057-320.avif"
+      },
       "nom": "สถานแสดงพันธุ์สัตว์น้ำจืด เกษตรกลาง",
       "score": 0,
       "tier": "C",
@@ -34565,6 +34803,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1383976812",
+      "media": {
+        "alt": "Photographie de หอเกียรติยศรัฐบุรุษ พลเอกเปรม ตีณสูลานนท์",
+        "auteur": "Azoma",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prem_Tinsulanonda_Public_Library.jpg",
+        "thumb": "img/osm-node-1383976812-320.avif"
+      },
       "nom": "หอเกียรติยศรัฐบุรุษ พลเอกเปรม ตีณสูลานนท์",
       "score": 0,
       "tier": "C",
@@ -34585,6 +34830,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1397567186",
+      "media": {
+        "alt": "Photographie de สุสานไตรลักษณ์",
+        "auteur": "มะเดื่อ แสลงหลวง",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0_-_panoramio_(2).jpg",
+        "thumb": "img/osm-node-1397567186-320.avif"
+      },
       "nom": "สุสานไตรลักษณ์",
       "score": 0,
       "tier": "C",
@@ -34645,6 +34897,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1440408109",
+      "media": {
+        "alt": "Photographie de ทุ่งศรีเมือง",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Thung_Si_Muang_2.jpg",
+        "thumb": "img/osm-node-1440408109-320.avif"
+      },
       "nom": "ทุ่งศรีเมือง",
       "score": 0,
       "tier": "C",
@@ -34685,6 +34944,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1482298381",
+      "media": {
+        "alt": "Photographie de บ้านเสานัก",
+        "auteur": "auteur inconnu",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4_%D0%9D%D0%BE%D0%BD%D0%B3_%D0%9D%D1%83%D1%87.jpg",
+        "thumb": "img/osm-node-1482298381-320.avif"
+      },
       "nom": "บ้านเสานัก",
       "score": 0,
       "tier": "C",
@@ -34705,6 +34971,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1517547080",
+      "media": {
+        "alt": "Photographie de น้ำพุร้อนโป่งเดือด",
+        "auteur": "luluchouette",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phyllanthus_emblica_266048584.jpg",
+        "thumb": "img/osm-node-1517547080-320.avif"
+      },
       "nom": "น้ำพุร้อนโป่งเดือด",
       "score": 0,
       "tier": "C",
@@ -34725,6 +34998,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1544106576",
+      "media": {
+        "alt": "Photographie de น้ำตกเจ็ดสาวน้อย ชั้นที่ 5",
+        "auteur": "Nikomw",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B9%80%E0%B8%88%E0%B9%87%E0%B8%94%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2-%E0%B8%9E%E0%B8%8D%E0%B8%B2%E0%B9%80%E0%B8%A2%E0%B9%87%E0%B8%99_%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%8A.jpg",
+        "thumb": "img/osm-node-1544106576-320.avif"
+      },
       "nom": "น้ำตกเจ็ดสาวน้อย ชั้นที่ 5",
       "score": 0,
       "tier": "C",
@@ -34745,6 +35025,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1550011245",
+      "media": {
+        "alt": "Photographie de Bottle Art Museum",
+        "auteur": "Olexdj",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%96-%D0%A1%D1%96%D0%B0%D0%BC,_%D0%9F%D0%B0%D1%82%D1%82%D0%B0%D0%B9%D1%8F-25.jpg",
+        "thumb": "img/osm-node-1550011245-320.avif"
+      },
       "nom": "Bottle Art Museum",
       "score": 0,
       "tier": "C",
@@ -34765,6 +35052,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1555845109",
+      "media": {
+        "alt": "Photographie de Ripley's Believe it or not",
+        "auteur": "MikSed",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BD%D1%81%D1%82%D0%B0%D0%BB%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%B2_Royal_Garden_Plaza_(20260417160020).jpg",
+        "thumb": "img/osm-node-1555845109-320.avif"
+      },
       "nom": "Ripley's Believe it or not",
       "score": 0,
       "tier": "C",
@@ -34785,6 +35079,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1561609726",
+      "media": {
+        "alt": "Photographie de น้ำตกหน้าเมือง ชั้น 1",
+        "auteur": "Roma Neus",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Samui_2013_May_-_panoramio_(86).jpg",
+        "thumb": "img/osm-node-1561609726-320.avif"
+      },
       "nom": "น้ำตกหน้าเมือง ชั้น 1",
       "score": 0,
       "tier": "C",
@@ -34805,6 +35106,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1561660901",
+      "media": {
+        "alt": "Photographie de Klong Phanom Park Viewpoint with Coffe House",
+        "auteur": "Vyacheslav Argenberg",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Empty_road_in_southern_Thailand_wilderness,_Surat_Thani.jpg",
+        "thumb": "img/osm-node-1561660901-320.avif"
+      },
       "nom": "Klong Phanom Park Viewpoint with Coffe House",
       "score": 0,
       "tier": "C",
@@ -34825,6 +35133,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1561803233",
+      "media": {
+        "alt": "Photographie de Klong Phanom Park Viewpoint",
+        "auteur": "Vyacheslav Argenberg",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Empty_road_in_southern_Thailand_wilderness,_Surat_Thani.jpg",
+        "thumb": "img/osm-node-1561803233-320.avif"
+      },
       "nom": "Klong Phanom Park Viewpoint",
       "score": 0,
       "tier": "C",
@@ -34865,6 +35180,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1562239992",
+      "media": {
+        "alt": "Photographie de จุดชมวิวกะรน",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%B6%E0%B9%89%E0%B8%99%E0%B9%84%E0%B8%9B%E0%B8%8A%E0%B8%A1%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%B9%E0%B8%87-%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%82%E0%B8%AA%E0%B8%A1_%E0%B9%80%E0%B8%AB%E0%B9%87%E0%B8%99%E0%B8%A1%E0%B8%B5%E0%B8%8B%E0%B8%B5%E0%B9%88%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%84%E0%B9%89%E0%B8%B3%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%AB%E0%B8%B4%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88_-_panoramio.jpg",
+        "thumb": "img/osm-node-1562239992-320.avif"
+      },
       "nom": "จุดชมวิวกะรน",
       "score": 0,
       "tier": "C",
@@ -34885,6 +35207,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1572174522",
+      "media": {
+        "alt": "Photographie de พิพิธภัณฑ์ตั้งเซียมฮะ",
+        "auteur": "Chainwit.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bang_Khonthi_Bridge_%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B8%99%E0%B8%97%E0%B8%B5_(2022)_-_img_02.jpg",
+        "thumb": "img/osm-node-1572174522-320.avif"
+      },
       "nom": "พิพิธภัณฑ์ตั้งเซียมฮะ",
       "score": 0,
       "tier": "C",
@@ -34905,6 +35234,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1575877877",
+      "media": {
+        "alt": "Photographie de น้ำตกโตนช่องฟ้า 5",
+        "auteur": "Somphongph",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%82%E0%B8%A1%E0%B8%B4%E0%B9%89%E0%B8%99%E0%B8%8A%E0%B8%B1%E0%B9%89%E0%B8%994.jpg",
+        "thumb": "img/osm-node-1575877877-320.avif"
+      },
       "nom": "น้ำตกโตนช่องฟ้า 5",
       "score": 0,
       "tier": "C",
@@ -34925,6 +35261,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1575877909",
+      "media": {
+        "alt": "Photographie de น้ำตกโตนช่องฟ้า",
+        "auteur": "Maleewan1wanpen2thai",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:TONCHONGFAH.jpg",
+        "thumb": "img/osm-node-1575877909-320.avif"
+      },
       "nom": "น้ำตกโตนช่องฟ้า",
       "score": 0,
       "tier": "C",
@@ -34965,6 +35308,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1578549625",
+      "media": {
+        "alt": "Photographie de น้ำตกรามัญ",
+        "auteur": "Oscar Hopgood",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Schistura_robertsi_-_Oscar_Hopgood_-_608859711.jpeg",
+        "thumb": "img/osm-node-1578549625-320.avif"
+      },
       "nom": "น้ำตกรามัญ",
       "score": 0,
       "tier": "C",
@@ -34985,6 +35335,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1578550064",
+      "media": {
+        "alt": "Photographie de น้ำตกนางมโนราห์",
+        "auteur": "Oscar Hopgood",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sceliphron_fervens_(609463237).jpg",
+        "thumb": "img/osm-node-1578550064-320.avif"
+      },
       "nom": "น้ำตกนางมโนราห์",
       "score": 0,
       "tier": "C",
@@ -35045,6 +35402,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1586071740",
+      "media": {
+        "alt": "Photographie de พิพิธภัณฑ์หนังตะลุง สุชาติ ทรัพย์สิน",
+        "auteur": "Seksan Phonsuwan",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nai_Mueang,_Mueang_Nakhon_Si_Thammarat_District,_Nakhon_Si_Thammarat_80000,_Thailand_-_panoramio.jpg",
+        "thumb": "img/osm-node-1586071740-320.avif"
+      },
       "nom": "พิพิธภัณฑ์หนังตะลุง สุชาติ ทรัพย์สิน",
       "score": 0,
       "tier": "C",
@@ -35085,6 +35449,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1595547756",
+      "media": {
+        "alt": "Photographie de ผาเงิบ",
+        "auteur": "Pongkaew.pr",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:HUAMOO01.jpg",
+        "thumb": "img/osm-node-1595547756-320.avif"
+      },
       "nom": "ผาเงิบ",
       "score": 0,
       "tier": "C",
@@ -35105,6 +35476,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1595547758",
+      "media": {
+        "alt": "Photographie de น้ำตกห้วยแก้ว",
+        "auteur": "FredTC",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Huay_Kaew_Waterval_uitzicht_richting_stad_september_2025_IMG20250920103606.jpg",
+        "thumb": "img/osm-node-1595547758-320.avif"
+      },
       "nom": "น้ำตกห้วยแก้ว",
       "score": 0,
       "tier": "C",
@@ -35125,6 +35503,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1597528308",
+      "media": {
+        "alt": "Photographie de อนุสรณ์สถานแห่งชาติ",
+        "auteur": "Xiengyod~commonswiki",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Belongings_of_Vibhavadi_Rangsit,_National_Memorial_(Thailand)_1.jpg",
+        "thumb": "img/osm-node-1597528308-320.avif"
+      },
       "nom": "อนุสรณ์สถานแห่งชาติ",
       "score": 0,
       "tier": "C",
@@ -35145,6 +35530,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1603596577",
+      "media": {
+        "alt": "Photographie de Palm View Point",
+        "auteur": "Anil Kaushik",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Palm_World_-_panoramio.jpg",
+        "thumb": "img/osm-node-1603596577-320.avif"
+      },
       "nom": "Palm View Point",
       "score": 0,
       "tier": "C",
@@ -35165,6 +35557,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1612877643",
+      "media": {
+        "alt": "Photographie de น้ำตกบัวตอง",
+        "auteur": "chootrong",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%9A%E0%B8%B1%E0%B8%A7%E0%B8%95%E0%B8%AD%E0%B8%87_Buatong_Waterfall_Thailand_-_panoramio_(8).jpg",
+        "thumb": "img/osm-node-1612877643-320.avif"
+      },
       "nom": "น้ำตกบัวตอง",
       "score": 0,
       "tier": "C",
@@ -35185,6 +35584,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1614111156",
+      "media": {
+        "alt": "Photographie de ถ้ำเมืองออน",
+        "auteur": "FredTC",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tham_Muang_On_P1120702a.jpg",
+        "thumb": "img/osm-node-1614111156-320.avif"
+      },
       "nom": "ถ้ำเมืองออน",
       "score": 0,
       "tier": "C",
@@ -35285,6 +35691,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1641043450",
+      "media": {
+        "alt": "Photographie de น้ำตกภูสอยดาว",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Huai_Mun,_Nam_Pat_District,_Uttaradit,_Thailand_-_panoramio.jpg",
+        "thumb": "img/osm-node-1641043450-320.avif"
+      },
       "nom": "น้ำตกภูสอยดาว",
       "score": 0,
       "tier": "C",
@@ -35305,6 +35718,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1641043469",
+      "media": {
+        "alt": "Photographie de ปราสาทศีขรภูมิ",
+        "auteur": "JJ Harrison (https://www.jjharrison.com.au/)",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prasat_Sikhoraphum_Detail_1_-_Sikhoraphum.jpg",
+        "thumb": "img/osm-node-1641043469-320.avif"
+      },
       "nom": "ปราสาทศีขรภูมิ",
       "score": 0,
       "tier": "C",
@@ -35325,6 +35745,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1642379813",
+      "media": {
+        "alt": "Photographie de น้ำตกพาเจริญ",
+        "auteur": "auteur inconnu",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4_%D0%9D%D0%BE%D0%BD%D0%B3_%D0%9D%D1%83%D1%87.jpg",
+        "thumb": "img/osm-node-1642379813-320.avif"
+      },
       "nom": "น้ำตกพาเจริญ",
       "score": 0,
       "tier": "C",
@@ -35425,6 +35852,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1673702846",
+      "media": {
+        "alt": "Photographie de Pra Putta Teepangkorn",
+        "auteur": "Roma Neus",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D1%83%D0%B8_%D0%BC%D0%B0%D0%B9_2013_-_panoramio_(27).jpg",
+        "thumb": "img/osm-node-1673702846-320.avif"
+      },
       "nom": "Pra Putta Teepangkorn",
       "score": 0,
       "tier": "C",
@@ -35465,6 +35899,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1674589528",
+      "media": {
+        "alt": "Photographie de วัดเขาพลอยแหวน",
+        "auteur": "Cat2you",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%9E%E0%B8%A5%E0%B8%AD%E0%B8%A2%E0%B9%81%E0%B8%AB%E0%B8%A7%E0%B8%99DSC_0435.jpg",
+        "thumb": "img/osm-node-1674589528-320.avif"
+      },
       "nom": "วัดเขาพลอยแหวน",
       "score": 0,
       "tier": "C",
@@ -35485,6 +35926,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1674619997",
+      "media": {
+        "alt": "Photographie de อนุเสาวรีย์สมเด็จพระเจ้าตากสิน",
+        "auteur": "Adriaan Castermans",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:King_Taksin_Great_park_1_-_panoramio.jpg",
+        "thumb": "img/osm-node-1674619997-320.avif"
+      },
       "nom": "อนุเสาวรีย์สมเด็จพระเจ้าตากสิน",
       "score": 0,
       "tier": "C",
@@ -35525,6 +35973,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1687584773",
+      "media": {
+        "alt": "Photographie de พระบรมราชานุสาวรีย์รัชกาลที่ 7",
+        "auteur": "Tvcccp",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sukhothai_Thammathirat_Open_University,_Pakkret,_Nonthaburi_07.11.2025_(03).jpg",
+        "thumb": "img/osm-node-1687584773-320.avif"
+      },
       "nom": "พระบรมราชานุสาวรีย์รัชกาลที่ 7",
       "score": 0,
       "tier": "C",
@@ -35545,6 +36000,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1696984912",
+      "media": {
+        "alt": "Photographie de มาดามทุสโซ กรุงเทพฯ",
+        "auteur": "MITENT",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:CANNONIMG1.jpg",
+        "thumb": "img/osm-node-1696984912-320.avif"
+      },
       "nom": "มาดามทุสโซ กรุงเทพฯ",
       "score": 0,
       "tier": "C",
@@ -35565,6 +36027,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1697593671",
+      "media": {
+        "alt": "Photographie de พระบรมราชานุสาวรีย์พระบาทสมเด็จพระเจ้าอยู่หัวอานันทมหิดล",
+        "auteur": "BunBn",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:MDCUK81.JPG",
+        "thumb": "img/osm-node-1697593671-320.avif"
+      },
       "nom": "พระบรมราชานุสาวรีย์พระบาทสมเด็จพระเจ้าอยู่หัวอานันทมหิดล",
       "score": 0,
       "tier": "C",
@@ -35585,6 +36054,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1700620255",
+      "media": {
+        "alt": "Photographie de ปราสาทเปือยน้อย",
+        "auteur": "Yakuzakorat",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%AA%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%8A%E0%B9%89%E0%B8%B2_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%AF.JPG",
+        "thumb": "img/osm-node-1700620255-320.avif"
+      },
       "nom": "ปราสาทเปือยน้อย",
       "score": 0,
       "tier": "C",
@@ -35665,6 +36141,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1735417852",
+      "media": {
+        "alt": "Photographie de วัดธาตุขาว",
+        "auteur": "Iudexvivorum",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wat_That_Khao_-_2017-07-08_(001).jpg",
+        "thumb": "img/osm-node-1735417852-320.avif"
+      },
       "nom": "วัดธาตุขาว",
       "score": 0,
       "tier": "C",
@@ -35765,6 +36248,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1799203298",
+      "media": {
+        "alt": "Photographie de พิพิธภัณฑ์ปลากัดสยาม",
+        "auteur": "mohigan",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bang_Kachao,_Phra_Pradaeng_District,_Samut_Prakan,_Thailand_-_panoramio_(3).jpg",
+        "thumb": "img/osm-node-1799203298-320.avif"
+      },
       "nom": "พิพิธภัณฑ์ปลากัดสยาม",
       "score": 0,
       "tier": "C",
@@ -35805,6 +36295,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1822525760",
+      "media": {
+        "alt": "Photographie de น้ำตกแพงใหญ่",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ko_Tae_Nai.jpg",
+        "thumb": "img/osm-node-1822525760-320.avif"
+      },
       "nom": "น้ำตกแพงใหญ่",
       "score": 0,
       "tier": "C",
@@ -35965,6 +36462,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1856849894",
+      "media": {
+        "alt": "Photographie de Ancient tamarind tree",
+        "auteur": "Supernasher",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:River_Market_alms.jpg",
+        "thumb": "img/osm-node-1856849894-320.avif"
+      },
       "nom": "Ancient tamarind tree",
       "score": 0,
       "tier": "C",
@@ -35985,6 +36489,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1873065953",
+      "media": {
+        "alt": "Photographie de พระเจ้าบรมวงศ์เธอ กรมหลวงชุมพรเขตอุดมศักดิ์",
+        "auteur": "ยุทธนาสาระขันธ์",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Government_House2023.jpg",
+        "thumb": "img/osm-node-1873065953-320.avif"
+      },
       "nom": "พระเจ้าบรมวงศ์เธอ กรมหลวงชุมพรเขตอุดมศักดิ์",
       "score": 0,
       "tier": "C",
@@ -36005,6 +36516,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1876291633",
+      "media": {
+        "alt": "Photographie de Namuang 3 Waterfall",
+        "auteur": "Roma Neus",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Samui_2013_May_-_panoramio_(90).jpg",
+        "thumb": "img/osm-node-1876291633-320.avif"
+      },
       "nom": "Namuang 3 Waterfall",
       "score": 0,
       "tier": "C",
@@ -36025,6 +36543,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1876291639",
+      "media": {
+        "alt": "Photographie de น้ำตกหน้าเมือง ชั้น 2",
+        "auteur": "Иван Ковтун",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Centotheca_lappacea_172857539.jpg",
+        "thumb": "img/osm-node-1876291639-320.avif"
+      },
       "nom": "น้ำตกหน้าเมือง ชั้น 2",
       "score": 0,
       "tier": "C",
@@ -36045,6 +36570,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1880989238",
+      "media": {
+        "alt": "Photographie de ปางสีดา",
+        "auteur": "Nineouan",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Huai_Somong_Valley.jpg",
+        "thumb": "img/osm-node-1880989238-320.avif"
+      },
       "nom": "ปางสีดา",
       "score": 0,
       "tier": "C",
@@ -36065,6 +36597,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1921487077",
+      "media": {
+        "alt": "Photographie de หอนาฬิกา",
+        "auteur": "Thanate Tan from Bangkok, Thailand",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Lampang_Luang_(29671184960).jpg",
+        "thumb": "img/osm-node-1921487077-320.avif"
+      },
       "nom": "หอนาฬิกา",
       "score": 0,
       "tier": "C",
@@ -36165,6 +36704,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1957082023",
+      "media": {
+        "alt": "Photographie de จุดชมวิวเขาขาด",
+        "auteur": "Rom870",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kao-Khad_Views_tower_-_panoramio.jpg",
+        "thumb": "img/osm-node-1957082023-320.avif"
+      },
       "nom": "จุดชมวิวเขาขาด",
       "score": 0,
       "tier": "C",
@@ -36245,6 +36791,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2036129600",
+      "media": {
+        "alt": "Photographie de น้ำตกชันตาเถร",
+        "auteur": "Oleg Kosterin",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Algia_fasciata_108008113.jpg",
+        "thumb": "img/osm-node-2036129600-320.avif"
+      },
       "nom": "น้ำตกชันตาเถร",
       "score": 0,
       "tier": "C",
@@ -36265,6 +36818,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2066042909",
+      "media": {
+        "alt": "Photographie de พิพิธภัณฑ์หอโสภณศิลป์",
+        "auteur": "Heinrich Damm (User:Hdamm, Hdamm at de.wikipedia.org)",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lopbprnivet0306c.jpg",
+        "thumb": "img/osm-node-2066042909-320.avif"
+      },
       "nom": "พิพิธภัณฑ์หอโสภณศิลป์",
       "score": 0,
       "tier": "C",
@@ -36285,6 +36845,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2066042913",
+      "media": {
+        "alt": "Photographie de ปรางค์แขก",
+        "auteur": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ban_Wichayen_(I).jpg",
+        "thumb": "img/osm-node-2066042913-320.avif"
+      },
       "nom": "ปรางค์แขก",
       "score": 0,
       "tier": "C",
@@ -36305,6 +36872,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2067868492",
+      "media": {
+        "alt": "Photographie de ขากระโดง",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Samet,_Mueang_Buri_Ram_District,_Buri_Ram,_Thailand_-_panoramio_(1).jpg",
+        "thumb": "img/osm-node-2067868492-320.avif"
+      },
       "nom": "ขากระโดง",
       "score": 0,
       "tier": "C",
@@ -36325,6 +36899,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2068589206",
+      "media": {
+        "alt": "Photographie de วัดโคกม่วง",
+        "auteur": "lopsura",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%87_-_panoramio.jpg",
+        "thumb": "img/osm-node-2068589206-320.avif"
+      },
       "nom": "วัดโคกม่วง",
       "score": 0,
       "tier": "C",
@@ -36365,6 +36946,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2071161275",
+      "media": {
+        "alt": "Photographie de พิพิธพัณฑ์ขนมไทย",
+        "auteur": "mohigan",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Amphawa,_Amphawa_District,_Samut_Songkhram_75110,_Thailand_-_panoramio_(10).jpg",
+        "thumb": "img/osm-node-2071161275-320.avif"
+      },
       "nom": "พิพิธพัณฑ์ขนมไทย",
       "score": 0,
       "tier": "C",
@@ -36405,6 +36993,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2077509721",
+      "media": {
+        "alt": "Photographie de พระบรมราชานุสาวรีย์สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง)",
+        "auteur": "No(0)GoodNamesLeft",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:02c-Wat_Phra_Si_Sanphet_(NgnL)-08627.jpg",
+        "thumb": "img/osm-node-2077509721-320.avif"
+      },
       "nom": "พระบรมราชานุสาวรีย์สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง)",
       "score": 0,
       "tier": "C",
@@ -36445,6 +37040,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2082869799",
+      "media": {
+        "alt": "Photographie de วงเวียนกะรน",
+        "auteur": "Neeavu",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pasaarien_hedelmi%C3%A4.jpg",
+        "thumb": "img/osm-node-2082869799-320.avif"
+      },
       "nom": "วงเวียนกะรน",
       "score": 0,
       "tier": "C",
@@ -36485,6 +37087,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2089847314",
+      "media": {
+        "alt": "Photographie de จุดชมวิว 5",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Khao_Hin_Lek_Fai_2.jpg",
+        "thumb": "img/osm-node-2089847314-320.avif"
+      },
       "nom": "จุดชมวิว 5",
       "score": 0,
       "tier": "C",
@@ -36645,6 +37254,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2121910374",
+      "media": {
+        "alt": "Photographie de น้ำพุร้อนแม่ขะจาน",
+        "auteur": "Edgardo W. Olivera from Montevideo, Uruguay",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vendedoras_ambulantes_en_Mae_Khachan_Hot_Spring,_Chiang_Rai,_Tailandia_(37692100425).jpg",
+        "thumb": "img/osm-node-2121910374-320.avif"
+      },
       "nom": "น้ำพุร้อนแม่ขะจาน",
       "score": 0,
       "tier": "C",
@@ -36705,6 +37321,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2131210799",
+      "media": {
+        "alt": "Photographie de ลานหินแตก",
+        "auteur": "per-schultz",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phu_Hin_Rong_Kla_National_Park_-_panoramio.jpg",
+        "thumb": "img/osm-node-2131210799-320.avif"
+      },
       "nom": "ลานหินแตก",
       "score": 0,
       "tier": "C",
@@ -36825,6 +37448,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2195684341",
+      "media": {
+        "alt": "Photographie de น้ำตกศรีสังวาลย์",
+        "auteur": "Cheryl Stinchcomb",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Traulia_antennata_100363593.jpg",
+        "thumb": "img/osm-node-2195684341-320.avif"
+      },
       "nom": "น้ำตกศรีสังวาลย์",
       "score": 0,
       "tier": "C",
@@ -36865,6 +37495,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2226179757",
+      "media": {
+        "alt": "Photographie de กิ่วฝิ่น",
+        "auteur": "mohigan",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Huai_Kaeo,_Mae_On_District,_Chiang_Mai,_Thailand_-_panoramio_(11).jpg",
+        "thumb": "img/osm-node-2226179757-320.avif"
+      },
       "nom": "กิ่วฝิ่น",
       "score": 0,
       "tier": "C",
@@ -36945,6 +37582,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2262155283",
+      "media": {
+        "alt": "Photographie de Siribhume Waterfall",
+        "auteur": "Chris D Thomas",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Neptis_zaida,_Thailand_635161956.jpg",
+        "thumb": "img/osm-node-2262155283-320.avif"
+      },
       "nom": "Siribhume Waterfall",
       "score": 0,
       "tier": "C",
@@ -37085,6 +37729,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2301901230",
+      "media": {
+        "alt": "Photographie de วัดเขาแก้ว",
+        "auteur": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wat_Khao_Suwan_Kiri_20231226_(IV).jpg",
+        "thumb": "img/osm-node-2301901230-320.avif"
+      },
       "nom": "วัดเขาแก้ว",
       "score": 0,
       "tier": "C",
@@ -37105,6 +37756,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2311815071",
+      "media": {
+        "alt": "Photographie de Phang Ma Pha Viewpoint",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pang_Mapha,_Pang_Mapha_District,_Mae_Hong_Son,_Thailand_-_panoramio_(1).jpg",
+        "thumb": "img/osm-node-2311815071-320.avif"
+      },
       "nom": "Phang Ma Pha Viewpoint",
       "score": 0,
       "tier": "C",
@@ -37125,6 +37783,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2326555296",
+      "media": {
+        "alt": "Photographie de ประตูเชียงแสน",
+        "auteur": "mohigan",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wiang,_Chiang_Saen_District,_Chiang_Rai,_Thailand_-_panoramio_(21).jpg",
+        "thumb": "img/osm-node-2326555296-320.avif"
+      },
       "nom": "ประตูเชียงแสน",
       "score": 0,
       "tier": "C",
@@ -37145,6 +37810,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2326556966",
+      "media": {
+        "alt": "Photographie de วัดพระยืน",
+        "auteur": "ร้อยตรี โชคดี",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wat_Phar_Chao_Thong_Noi_(1).jpg",
+        "thumb": "img/osm-node-2326556966-320.avif"
+      },
       "nom": "วัดพระยืน",
       "score": 0,
       "tier": "C",
@@ -37165,6 +37837,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2326557478",
+      "media": {
+        "alt": "Photographie de Wat Ku Kham",
+        "auteur": "CHAMRAT CHAROENKHET",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:My_Car_at_Rim_Khong_-_panoramio.jpg",
+        "thumb": "img/osm-node-2326557478-320.avif"
+      },
       "nom": "Wat Ku Kham",
       "score": 0,
       "tier": "C",
@@ -37185,6 +37864,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2333112603",
+      "media": {
+        "alt": "Photographie de วัดมุมเมือง",
+        "auteur": "Ninara from Helsinki, Finland",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:4Y1A0454_Sukhothai,_Thailand_(34353667862).jpg",
+        "thumb": "img/osm-node-2333112603-320.avif"
+      },
       "nom": "วัดมุมเมือง",
       "score": 0,
       "tier": "C",
@@ -37205,6 +37891,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2337055730",
+      "media": {
+        "alt": "Photographie de อนุสรณ์สถาน 14 ตุลา 16",
+        "auteur": "Marcin Konsek",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Bangkok,_Dystrykt_Phra_Nakhon,_Aleja_Ratchadamnoen,_O%C5%82tarz_z_wizerunkiem_kr%C3%B3la_Ramy_IX_(03).jpg",
+        "thumb": "img/osm-node-2337055730-320.avif"
+      },
       "nom": "อนุสรณ์สถาน 14 ตุลา 16",
       "score": 0,
       "tier": "C",
@@ -37245,6 +37938,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2354788512",
+      "media": {
+        "alt": "Photographie de ปรางค์กู่",
+        "auteur": "Adriaan Castermans",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prang_Ku_-_panoramio.jpg",
+        "thumb": "img/osm-node-2354788512-320.avif"
+      },
       "nom": "ปรางค์กู่",
       "score": 0,
       "tier": "C",
@@ -37265,6 +37965,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2358873457",
+      "media": {
+        "alt": "Photographie de พระบรมรูปพระบรมราชชนก-ชนนี",
+        "auteur": "Reversemos.sapanaht",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Srinagarind_Hospital,_Khon_Kaen_University_02.jpg",
+        "thumb": "img/osm-node-2358873457-320.avif"
+      },
       "nom": "พระบรมรูปพระบรมราชชนก-ชนนี",
       "score": 0,
       "tier": "C",
@@ -37285,6 +37992,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2377440071",
+      "media": {
+        "alt": "Photographie de ผาหมากดูก",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Si_Than,_Phu_Kradueng_District,_Loei_42180,_Thailand_-_panoramio_(21).jpg",
+        "thumb": "img/osm-node-2377440071-320.avif"
+      },
       "nom": "ผาหมากดูก",
       "score": 0,
       "tier": "C",
@@ -37305,6 +38019,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2377478132",
+      "media": {
+        "alt": "Photographie de ภูกระดึง",
+        "auteur": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lang_Pae_(I).jpg",
+        "thumb": "img/osm-node-2377478132-320.avif"
+      },
       "nom": "ภูกระดึง",
       "score": 0,
       "tier": "C",
@@ -37325,6 +38046,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2378454589",
+      "media": {
+        "alt": "Photographie de ผานกแอ่น",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Si_Than,_Phu_Kradueng_District,_Loei_42180,_Thailand_-_panoramio_(21).jpg",
+        "thumb": "img/osm-node-2378454589-320.avif"
+      },
       "nom": "ผานกแอ่น",
       "score": 0,
       "tier": "C",
@@ -37365,6 +38093,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2378495620",
+      "media": {
+        "alt": "Photographie de น้ำตกวังกวาง",
+        "auteur": "Rushen",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Polypedates_megacephalus,_Spot-legged_tree_frog_-_Phu_Kradueng_National_Park_(42854248261).jpg",
+        "thumb": "img/osm-node-2378495620-320.avif"
+      },
       "nom": "น้ำตกวังกวาง",
       "score": 0,
       "tier": "C",
@@ -37385,6 +38120,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2378501254",
+      "media": {
+        "alt": "Photographie de น้ำตกเพ็ญพบ",
+        "auteur": "Nicetory",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_waterfall_in_Phu_Kradueng_forest.jpg",
+        "thumb": "img/osm-node-2378501254-320.avif"
+      },
       "nom": "น้ำตกเพ็ญพบ",
       "score": 0,
       "tier": "C",
@@ -37445,6 +38187,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2378530519",
+      "media": {
+        "alt": "Photographie de ผาแดง",
+        "auteur": "Nicetory",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cliff_view_from_Phu_Kradueng.jpg",
+        "thumb": "img/osm-node-2378530519-320.avif"
+      },
       "nom": "ผาแดง",
       "score": 0,
       "tier": "C",
@@ -37465,6 +38214,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2378530521",
+      "media": {
+        "alt": "Photographie de ผาหล่มสัก",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Si_Than,_Phu_Kradueng_District,_Loei_42180,_Thailand_-_panoramio_(21).jpg",
+        "thumb": "img/osm-node-2378530521-320.avif"
+      },
       "nom": "ผาหล่มสัก",
       "score": 0,
       "tier": "C",
@@ -37485,6 +38241,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2378530523",
+      "media": {
+        "alt": "Photographie de ผาเหยียบเมฆ",
+        "auteur": "Pulperm Phungprachit",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Yiap_Mek_Cliff_-_Phu_Kradueng_National_Park.jpg",
+        "thumb": "img/osm-node-2378530523-320.avif"
+      },
       "nom": "ผาเหยียบเมฆ",
       "score": 0,
       "tier": "C",
@@ -37505,6 +38268,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2401119016",
+      "media": {
+        "alt": "Photographie de ศาลหลักเมืองประจวบคีรีขันธ์",
+        "auteur": "rudy.rijen Dav",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prachuap_Khiri_Khan,_Mueang_Prachuap_Khiri_Khan_District,_Prachuap_Khiri_Khan,_Thailand_-_panoramio_(29).jpg",
+        "thumb": "img/osm-node-2401119016-320.avif"
+      },
       "nom": "ศาลหลักเมืองประจวบคีรีขันธ์",
       "score": 0,
       "tier": "C",
@@ -37565,6 +38335,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2415640457",
+      "media": {
+        "alt": "Photographie de โผน กิ่งเพชร",
+        "auteur": "josef knecht",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hua_Hin_Fire_Station_-_panoramio.jpg",
+        "thumb": "img/osm-node-2415640457-320.avif"
+      },
       "nom": "โผน กิ่งเพชร",
       "score": 0,
       "tier": "C",
@@ -37585,6 +38362,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2420202264",
+      "media": {
+        "alt": "Photographie de วัดปันสาท",
+        "auteur": "FredTC",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chang_Phuak_Busstation_WatPanSat_P_20170115_120637.jpg",
+        "thumb": "img/osm-node-2420202264-320.avif"
+      },
       "nom": "วัดปันสาท",
       "score": 0,
       "tier": "C",
@@ -37605,6 +38389,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2420388160",
+      "media": {
+        "alt": "Photographie de อนุสาวรีย์ท้าวเทพกระษัตรีและท้าวศรีสุนทร",
+        "auteur": "Roma Neus",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phuket_2014_December_-_panoramio_(4).jpg",
+        "thumb": "img/osm-node-2420388160-320.avif"
+      },
       "nom": "อนุสาวรีย์ท้าวเทพกระษัตรีและท้าวศรีสุนทร",
       "score": 0,
       "tier": "C",
@@ -37685,6 +38476,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2438944868",
+      "media": {
+        "alt": "Photographie de King Rama V Monument",
+        "auteur": "Vano111ru",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Na_Phralan_Beach.jpg",
+        "thumb": "img/osm-node-2438944868-320.avif"
+      },
       "nom": "King Rama V Monument",
       "score": 0,
       "tier": "C",
@@ -37705,6 +38503,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2439189994",
+      "media": {
+        "alt": "Photographie de อนุสาวรีย์ผู้เสียสละ เขาค้อ",
+        "auteur": "lopsura",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%87_-_panoramio.jpg",
+        "thumb": "img/osm-node-2439189994-320.avif"
+      },
       "nom": "อนุสาวรีย์ผู้เสียสละ เขาค้อ",
       "score": 0,
       "tier": "C",
@@ -37725,6 +38530,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2452260190",
+      "media": {
+        "alt": "Photographie de น้ำตกป่าละอู",
+        "auteur": "Amonrat Sanedee",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Small_mushrooms_in_rainforest_habitat_at_Pa_La-U_Waterfall,_Thailand.jpg",
+        "thumb": "img/osm-node-2452260190-320.avif"
+      },
       "nom": "น้ำตกป่าละอู",
       "score": 0,
       "tier": "C",
@@ -37945,6 +38757,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2487510837",
+      "media": {
+        "alt": "Photographie de สถาบันวิจัยศิลปะและวัฒนธรรมอีสาน มหาวิทยาลัยมหาสารคาม",
+        "auteur": "Tonnamth",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cultural_MSU.jpg",
+        "thumb": "img/osm-node-2487510837-320.avif"
+      },
       "nom": "สถาบันวิจัยศิลปะและวัฒนธรรมอีสาน มหาวิทยาลัยมหาสารคาม",
       "score": 0,
       "tier": "C",
@@ -37965,6 +38784,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2488959422",
+      "media": {
+        "alt": "Photographie de Maekampong Museum",
+        "auteur": "Iudexvivorum",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Beef_khao_soi_-_Chiang_Mai_-_2017-07-09_(002).jpg",
+        "thumb": "img/osm-node-2488959422-320.avif"
+      },
       "nom": "Maekampong Museum",
       "score": 0,
       "tier": "C",
@@ -37985,6 +38811,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2510353917",
+      "media": {
+        "alt": "Photographie de Golden Buddha",
+        "auteur": "Ppitchapa",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Behind_The_Buddha.jpg",
+        "thumb": "img/osm-node-2510353917-320.avif"
+      },
       "nom": "Golden Buddha",
       "score": 0,
       "tier": "C",
@@ -38005,6 +38838,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2511826214",
+      "media": {
+        "alt": "Photographie de น้ำตกเจ็ดสาวน้อย ชั้นที่ 2",
+        "auteur": "Jomis 9",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Namtok_Chet_Sao_Noi_National_Park_2024_2.jpg",
+        "thumb": "img/osm-node-2511826214-320.avif"
+      },
       "nom": "น้ำตกเจ็ดสาวน้อย ชั้นที่ 2",
       "score": 0,
       "tier": "C",
@@ -38025,6 +38865,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2511826226",
+      "media": {
+        "alt": "Photographie de น้ำตกเจ็ดสาวน้อย ชั้นที่ 3",
+        "auteur": "Thanapoomlikit",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chet_sao_noi_national_park.jpg",
+        "thumb": "img/osm-node-2511826226-320.avif"
+      },
       "nom": "น้ำตกเจ็ดสาวน้อย ชั้นที่ 3",
       "score": 0,
       "tier": "C",
@@ -38045,6 +38892,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2511826235",
+      "media": {
+        "alt": "Photographie de น้ำตกเจ็ดสาวน้อย ชั้นที่ 4",
+        "auteur": "Thanapoomlikit",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chet_sao_noi_national_park.jpg",
+        "thumb": "img/osm-node-2511826235-320.avif"
+      },
       "nom": "น้ำตกเจ็ดสาวน้อย ชั้นที่ 4",
       "score": 0,
       "tier": "C",
@@ -38065,6 +38919,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2511826244",
+      "media": {
+        "alt": "Photographie de น้ำตกเจ็ดสาวน้อย ชั้นที่ 6",
+        "auteur": "Nikomw",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B9%80%E0%B8%88%E0%B9%87%E0%B8%94%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2-%E0%B8%9E%E0%B8%8D%E0%B8%B2%E0%B9%80%E0%B8%A2%E0%B9%87%E0%B8%99_%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%8A.jpg",
+        "thumb": "img/osm-node-2511826244-320.avif"
+      },
       "nom": "น้ำตกเจ็ดสาวน้อย ชั้นที่ 6",
       "score": 0,
       "tier": "C",
@@ -38085,6 +38946,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2511826252",
+      "media": {
+        "alt": "Photographie de น้ำตกเจ็ดสาวน้อย ชั้นที่ 7",
+        "auteur": "Nikomw",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B9%80%E0%B8%88%E0%B9%87%E0%B8%94%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2-%E0%B8%9E%E0%B8%8D%E0%B8%B2%E0%B9%80%E0%B8%A2%E0%B9%87%E0%B8%99_%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%8A.jpg",
+        "thumb": "img/osm-node-2511826252-320.avif"
+      },
       "nom": "น้ำตกเจ็ดสาวน้อย ชั้นที่ 7",
       "score": 0,
       "tier": "C",
@@ -38125,6 +38993,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2513821648",
+      "media": {
+        "alt": "Photographie de Windmill Viewpoint",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ya_Nui_beach_and_the_road_to_Promthep_Cape.jpg",
+        "thumb": "img/osm-node-2513821648-320.avif"
+      },
       "nom": "Windmill Viewpoint",
       "score": 0,
       "tier": "C",
@@ -38145,6 +39020,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2515567261",
+      "media": {
+        "alt": "Photographie de น้ำตกวังไทร",
+        "auteur": "Nick Steemans",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Welcome_-_panoramio_-_Nick_Steemans.jpg",
+        "thumb": "img/osm-node-2515567261-320.avif"
+      },
       "nom": "น้ำตกวังไทร",
       "score": 0,
       "tier": "C",
@@ -38165,6 +39047,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2521475748",
+      "media": {
+        "alt": "Photographie de พระธาตุยาคู",
+        "auteur": "Yakuzakorat",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%AA%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%8A%E0%B9%89%E0%B8%B2_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%AF.JPG",
+        "thumb": "img/osm-node-2521475748-320.avif"
+      },
       "nom": "พระธาตุยาคู",
       "score": 0,
       "tier": "C",
@@ -38185,6 +39074,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2521797663",
+      "media": {
+        "alt": "Photographie de Viewpoint of Samoeng forest",
+        "auteur": "lopsura",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%87_-_panoramio.jpg",
+        "thumb": "img/osm-node-2521797663-320.avif"
+      },
       "nom": "Viewpoint of Samoeng forest",
       "score": 0,
       "tier": "C",
@@ -38205,6 +39101,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2531880018",
+      "media": {
+        "alt": "Photographie de Doi Kiew Lom Viewpoint",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tham_Lot,_Pang_Mapha_District,_Mae_Hong_Son,_Thailand_-_panoramio_(2).jpg",
+        "thumb": "img/osm-node-2531880018-320.avif"
+      },
       "nom": "Doi Kiew Lom Viewpoint",
       "score": 0,
       "tier": "C",
@@ -38225,6 +39128,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2534273752",
+      "media": {
+        "alt": "Photographie de Viewpoint Hill",
+        "auteur": "Krzysztof Golik",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Andaman_See_from_Ko_Lanta_(2).jpg",
+        "thumb": "img/osm-node-2534273752-320.avif"
+      },
       "nom": "Viewpoint Hill",
       "score": 0,
       "tier": "C",
@@ -38285,6 +39195,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2541783380",
+      "media": {
+        "alt": "Photographie de ผาหว้าค้ำ",
+        "auteur": "Praepurr",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phu_Hin_Rong_Kla_National_Park-%E0%B8%A5%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%B4%E0%B8%99%E0%B8%9B%E0%B8%B8%E0%B9%88%E0%B8%A1.jpg",
+        "thumb": "img/osm-node-2541783380-320.avif"
+      },
       "nom": "ผาหว้าค้ำ",
       "score": 0,
       "tier": "C",
@@ -38305,6 +39222,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2541915870",
+      "media": {
+        "alt": "Photographie de น้ำตกปอย",
+        "auteur": "lopsura",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:FIO_Kaograyang_Plantation_Resort_-_panoramio.jpg",
+        "thumb": "img/osm-node-2541915870-320.avif"
+      },
       "nom": "น้ำตกปอย",
       "score": 0,
       "tier": "C",
@@ -38325,6 +39249,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2552696897",
+      "media": {
+        "alt": "Photographie de ศาลตาผาแดง",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:San_Ta_Pha_Daeng_(Sukhothai).jpg",
+        "thumb": "img/osm-node-2552696897-320.avif"
+      },
       "nom": "ศาลตาผาแดง",
       "score": 0,
       "tier": "C",
@@ -38365,6 +39296,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2570894392",
+      "media": {
+        "alt": "Photographie de จุดชมวิวม่อนสน",
+        "auteur": "scaup",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sitta_nagaensis_73754490.jpg",
+        "thumb": "img/osm-node-2570894392-320.avif"
+      },
       "nom": "จุดชมวิวม่อนสน",
       "score": 0,
       "tier": "C",
@@ -38385,6 +39323,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2580280571",
+      "media": {
+        "alt": "Photographie de น้ำตกห้วยยาง",
+        "auteur": "Rushen",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hylarana_nigrovittata,_Dark-sided_frog_-_Huai_Yang_Waterfall_National_Park_(29956135995).jpg",
+        "thumb": "img/osm-node-2580280571-320.avif"
+      },
       "nom": "น้ำตกห้วยยาง",
       "score": 0,
       "tier": "C",
@@ -38525,6 +39470,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2592369613",
+      "media": {
+        "alt": "Photographie de วัดต้นมะขาม",
+        "auteur": "Gary Todd",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:13th_Century_Thai_City_of_Sukhothai-_Wat_Ton_Makham_1.jpg",
+        "thumb": "img/osm-node-2592369613-320.avif"
+      },
       "nom": "วัดต้นมะขาม",
       "score": 0,
       "tier": "C",
@@ -38605,6 +39557,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2609686255",
+      "media": {
+        "alt": "Photographie de พระโคตมพุทธเจ้า",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kuan_Yin_Temple_Ko_Pha_Ngan_03.jpg",
+        "thumb": "img/osm-node-2609686255-320.avif"
+      },
       "nom": "พระโคตมพุทธเจ้า",
       "score": 0,
       "tier": "C",
@@ -38685,6 +39644,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2622028405",
+      "media": {
+        "alt": "Photographie de ประตูขะด๊ำ",
+        "auteur": "Stefan Fussan",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chiang_Rai_-_City_Pillar_Shrine_-_0004.jpg",
+        "thumb": "img/osm-node-2622028405-320.avif"
+      },
       "nom": "ประตูขะด๊ำ",
       "score": 0,
       "tier": "C",
@@ -38745,6 +39711,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2622028552",
+      "media": {
+        "alt": "Photographie de พระราชานุสาวรีย์พญามังราย",
+        "auteur": "lopsura",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:King_Mengrai_Statue_at_night_-_panoramio.jpg",
+        "thumb": "img/osm-node-2622028552-320.avif"
+      },
       "nom": "พระราชานุสาวรีย์พญามังราย",
       "score": 0,
       "tier": "C",
@@ -38805,6 +39778,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2630714092",
+      "media": {
+        "alt": "Photographie de น้ำตกห้วยหลวง",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:BUG_TEW_Waterfall_12-2008_,_%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%9A%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%95%E0%B8%A7(%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87)_%E0%B8%AD.%E0%B8%99%E0%B8%B2%E0%B8%88%E0%B8%B0%E0%B8%AB%E0%B8%A3%E0%B8%A7%E0%B8%A2_%E0%B8%88.%E0%B8%AD%E0%B8%B8%E0%B8%9A%E0%B8%A5%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5_-_panoramio.jpg",
+        "thumb": "img/osm-node-2630714092-320.avif"
+      },
       "nom": "น้ำตกห้วยหลวง",
       "score": 0,
       "tier": "C",
@@ -38865,6 +39845,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2638516614",
+      "media": {
+        "alt": "Photographie de พิพิธภัณฑ์ตราไปรษณียากร เชียงใหม่",
+        "auteur": "FredTC",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chiang_Mai_Northern_Telecoms_of_Thailand_Museum_IMG20251217102511b.jpg",
+        "thumb": "img/osm-node-2638516614-320.avif"
+      },
       "nom": "พิพิธภัณฑ์ตราไปรษณียากร เชียงใหม่",
       "score": 0,
       "tier": "C",
@@ -38905,6 +39892,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2648427918",
+      "media": {
+        "alt": "Photographie de อนุสาวรีย์พระเจ้ากาวิละ",
+        "auteur": "lopsura",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%87_-_panoramio.jpg",
+        "thumb": "img/osm-node-2648427918-320.avif"
+      },
       "nom": "อนุสาวรีย์พระเจ้ากาวิละ",
       "score": 0,
       "tier": "C",
@@ -38945,6 +39939,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2653537260",
+      "media": {
+        "alt": "Photographie de View Point 1",
+        "auteur": "Stefan Fussan",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ngon_Nak_Nature_Trail_SF0001.jpg",
+        "thumb": "img/osm-node-2653537260-320.avif"
+      },
       "nom": "View Point 1",
       "score": 0,
       "tier": "C",
@@ -38965,6 +39966,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2653537261",
+      "media": {
+        "alt": "Photographie de View Point 2",
+        "auteur": "Stefan Fussan",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ngon_Nak_Nature_Trail_SF0002.jpg",
+        "thumb": "img/osm-node-2653537261-320.avif"
+      },
       "nom": "View Point 2",
       "score": 0,
       "tier": "C",
@@ -39005,6 +40013,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2661309253",
+      "media": {
+        "alt": "Photographie de Fishing Harbour",
+        "auteur": "Mozhar",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Khlong_Wan,_Mueang_Prachuap_Khiri_Khan_District,_Prachuap_Khiri_Khan_77000,_Thailand_-_panoramio.jpg",
+        "thumb": "img/osm-node-2661309253-320.avif"
+      },
       "nom": "Fishing Harbour",
       "score": 0,
       "tier": "C",
@@ -39105,6 +40120,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2676390502",
+      "media": {
+        "alt": "Photographie de ดอยเสมอดาว",
+        "auteur": "Piith.hant",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:1104_Camp_site_on_Doy_Samur_Dow_-_Si_Nan_National_Park,_Nan,_Thailand.jpg",
+        "thumb": "img/osm-node-2676390502-320.avif"
+      },
       "nom": "ดอยเสมอดาว",
       "score": 0,
       "tier": "C",
@@ -39185,6 +40207,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2685095263",
+      "media": {
+        "alt": "Photographie de กู่พระเจ้าอินทวิชยานนท์",
+        "auteur": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stupa_of_Inthawichayanon_(I).jpg",
+        "thumb": "img/osm-node-2685095263-320.avif"
+      },
       "nom": "กู่พระเจ้าอินทวิชยานนท์",
       "score": 0,
       "tier": "C",
@@ -39325,6 +40354,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2760165016",
+      "media": {
+        "alt": "Photographie de อนุสาวรีย์พระยารัษฎานุประดิษฐมหิศรภักดี",
+        "auteur": "กิตติ เลขะกุล",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Trang,_Mueang_Trang_District,_Trang,_Thailand_-_panoramio.jpg",
+        "thumb": "img/osm-node-2760165016-320.avif"
+      },
       "nom": "อนุสาวรีย์พระยารัษฎานุประดิษฐมหิศรภักดี",
       "score": 0,
       "tier": "C",
@@ -39385,6 +40421,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2783250295",
+      "media": {
+        "alt": "Photographie de Teddy Bear Museum",
+        "auteur": "Evgeniy Metyolkin",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pattaya_city_beach_-_panoramio_(1).jpg",
+        "thumb": "img/osm-node-2783250295-320.avif"
+      },
       "nom": "Teddy Bear Museum",
       "score": 0,
       "tier": "C",
