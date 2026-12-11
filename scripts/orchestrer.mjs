@@ -170,7 +170,19 @@ for (const slug of pays) {
   p.etat = 'build';
   ecrireEtat();
 
-  // 4. certificat
+  // 4. itinéraire — recalculé dès que la campagne a apporté des lieux, pour ne plus jamais
+  // publier une carte dont l'onglet « Itinéraire » dit « pas encore calculé ».
+  if (process.env.POI_ATLAS_SANS_ITINERAIRE !== '1') {
+    if (lancer('itineraire', ['scripts/itineraire.mjs', '--slug', slug])) {
+      log('itinéraire recalculé');
+    } else {
+      // Valhalla éteint n'est pas un échec de campagne : la carte reste valide, l'onglet
+      // explique l'absence de plan.
+      log('itinéraire indisponible (Valhalla ?) — campagne terminée quand même');
+    }
+  }
+
+  // 5. certificat
   lancer('certificat', ['scripts/certificat.mjs', '--run', p.run]);
   p.etat = 'fini';
   p.fini_le = new Date().toISOString();

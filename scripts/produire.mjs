@@ -239,6 +239,50 @@ async function resumeFr(titre) {
 }
 
 /** Auteur, licence et page source d'un fichier Commons. */
+/**
+ * T4 — photo par proximité (Commons geosearch) quand ni Wikidata ni l'article n'en donnent.
+ * On prend le fichier le plus proche à moins de 500 m **et** on vérifie sa licence : une
+ * photo sans licence exploitable ne vaut pas mieux que pas de photo.
+ */
+// Commons limite la recherche géo (« cirrussearch-too-busy-error ») : une requête à la fois,
+// espacées, avec repli silencieux. Sans ce frein, la production reste bloquée des heures.
+let dernierGeo = 0;
+async function attendreTourGeo() {
+  const maintenant = Date.now();
+  const attente = Math.max(0, 400 - (maintenant - dernierGeo));
+  dernierGeo = maintenant + attente;
+  if (attente) await new Promise((r) => setTimeout(r, attente));
+}
+
+async function mediaParProximite(coord) {
+  if (!Array.isArray(coord)) return null;
+  const [lon, lat] = coord;
+  const cle = `geo-${lat.toFixed(3)}-${lon.toFixed(3)}`;
+  const fichierCache = join(cacheApi, `geo-${cle}.json`);
+  if (existsSync(fichierCache)) {
+    const c = JSON.parse(readFileSync(fichierCache, 'utf8'));
+    return c.fichier ? mediaSrc(c.fichier).catch(() => null) : null;
+  }
+  try {
+    await attendreTourGeo();
+    const url =
+      'https://commons.wikimedia.org/w/api.php?action=query&list=geosearch' +
+      `&gscoord=${lat}|${lon}&gsradius=500&gslimit=5&gsnamespace=6&format=json&origin=*`;
+    const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(15000) });
+    if (!r.ok) return null;
+    const doc = await r.json();
+    // « trop occupé » n'est pas « rien trouvé » : on ne met pas en cache négatif un refus
+    if (doc.error) return null;
+    const titre = doc.query?.geosearch?.[0]?.title ?? null;
+    const nom = titre ? titre.replace(/^File:/, '') : null;
+    writeFileSync(fichierCache, JSON.stringify({ fichier: nom }));
+    if (!nom) return null;
+    return await mediaSrc(nom);
+  } catch {
+    return null;
+  }
+}
+
 async function mediaSrc(fichier) {
   if (!fichier) return null;
   const f = join(cacheApi, `media-${fichier.replace(/[^\w-]+/g, '_').slice(0, 60)}.json`);
@@ -495,7 +539,9 @@ const enrichissements = new Map();
             const m = await mediaSrc(fichier.replace(/^(Fichier|File):/, '')).catch(() => null);
             if (m) return { media: m };
           }
-          return { media: null };
+          // dernier recours : une photo Commons géolocalisée à moins de 500 m
+          const proche = await mediaParProximite(e.coord).catch(() => null);
+          return { media: proche ?? null };
         })(),
       ]);
       // le schéma exige 60 caractères : un extrait plus court est une ébauche, pas un résumé

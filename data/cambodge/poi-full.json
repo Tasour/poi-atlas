@@ -772,6 +772,15 @@
       ],
       "foule": "très fréquenté",
       "id": "osm:node/469234969",
+      "media": {
+        "alt": "Photographie de Angkor Wat",
+        "auteur": "Evgeniy Metyolkin",
+        "card": "img/osm-node-469234969-800.avif",
+        "hero": "img/osm-node-469234969-1600.avif",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_-_panoramio_(17).jpg",
+        "thumb": "img/osm-node-469234969-320.avif"
+      },
       "nom": "Angkor Wat",
       "score": 7.66,
       "tier": "A",
@@ -1201,6 +1210,14 @@
       ],
       "foule": "très fréquenté",
       "id": "osm:node/3568660026",
+      "media": {
+        "alt": "Photographie de Palais Royal",
+        "auteur": "PsamatheM",
+        "card": "img/osm-node-3568660026-800.avif",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:03-Hor_Samritvimean_Royal_Palace-nX-2.jpg",
+        "thumb": "img/osm-node-3568660026-320.avif"
+      },
       "nom": "Palais Royal",
       "score": 6.66,
       "tier": "B",
@@ -1483,6 +1500,14 @@
       ],
       "foule": "très fréquenté",
       "id": "osm:node/2156711225",
+      "media": {
+        "alt": "Photographie de killing fields",
+        "auteur": "Christophe95",
+        "card": "img/osm-node-2156711225-800.avif",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stupa_Choeung_Ek.jpg",
+        "thumb": "img/osm-node-2156711225-320.avif"
+      },
       "nom": "killing fields",
       "score": 6.02,
       "tier": "B",
@@ -1579,6 +1604,14 @@
       ],
       "foule": "très fréquenté",
       "id": "osm:node/4279278591",
+      "media": {
+        "alt": "Photographie de Pub Street",
+        "auteur": "Fumihiko Ueno",
+        "card": "img/osm-node-4279278591-800.avif",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sangkat_Svay_Dangkum,_Krong_Siem_Reap,_Cambodia_-_panoramio_(5).jpg",
+        "thumb": "img/osm-node-4279278591-320.avif"
+      },
       "nom": "Pub Street",
       "score": 5.76,
       "tier": "B",
@@ -1599,6 +1632,14 @@
       ],
       "foule": "très fréquenté",
       "id": "osm:node/4199528958",
+      "media": {
+        "alt": "Photographie de Musée National",
+        "auteur": "Marcin Konsek",
+        "card": "img/osm-node-4199528958-800.avif",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Tradycyjny_Kambod%C5%BCa%C5%84ski_Pokaz_Ta%C5%84ca_(004).jpg",
+        "thumb": "img/osm-node-4199528958-320.avif"
+      },
       "nom": "Musée National",
       "score": 5.65,
       "tier": "B",
@@ -1751,6 +1792,14 @@
       ],
       "foule": "très fréquenté",
       "id": "osm:node/1701558979",
+      "media": {
+        "alt": "Photographie de Wat Phnom",
+        "auteur": "diego_cue",
+        "card": "img/osm-node-1701558979-800.avif",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wat_Phnom_-_Phnom_Penh_-_Cambodia_-_panoramio_-_diego_cue.jpg",
+        "thumb": "img/osm-node-1701558979-320.avif"
+      },
       "nom": "Wat Phnom",
       "score": 5.37,
       "tier": "B",
@@ -2050,6 +2099,14 @@
       ],
       "foule": "modéré",
       "id": "Q7186565",
+      "media": {
+        "alt": "Photographie de Phnom Chhnork",
+        "auteur": "Paul Arps from The Netherlands",
+        "card": "img/q7186565-800.avif",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phnom_Chhnork_temple_in_a_cave_(Kampot,_Cambodia_2012)_(6659923977).jpg",
+        "thumb": "img/q7186565-320.avif"
+      },
       "nom": "Phnom Chhnork",
       "resume": "Phnom Chhnork is a Hindu cave temple in Kampot Province, southern Cambodia, located about 5 miles (8.0 km) north-east of Kampot. The temple was built in the 7th century from Funan brick and is dedicated to Shiva. It is accessed via stone steps.",
       "resume_src": {
@@ -2554,6 +2611,14 @@
       ],
       "foule": "modéré",
       "id": "Q134721311",
+      "media": {
+        "alt": "Photographie de Cambodian Memorial Sites: From centres of repression to places of peace and r…",
+        "auteur": "Christophe95",
+        "card": "img/q134721311-800.avif",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stupa_Choeung_Ek.jpg",
+        "thumb": "img/q134721311-320.avif"
+      },
       "nom": "Cambodian Memorial Sites: From centres of repression to places of peace and r…",
       "resume": "The Cambodian Memorial Sites: From centres of repression to places of peace and reflection is a UNESCO World Heritage Site which consists of the former M-13 prison, the Tuol Sleng Genocide Museum and the Choeung Ek Genocidal Center. These sites have been preserved and memorialized since the fall of the Khmer Rouge regime. They stand as testimony to the horrors carried out by the communist Khmer Rouge from 1975 to 1979. Formerly sites of mass detention, torture, and execution, these locations have been transformed into profound spaces of remembrance and learning. Today, they serve as solemn memorials to one of the 20th century’s most tragic genocides and offer opportunities for reflection, healing, and the pursuit of peace.",
       "resume_src": {
@@ -2602,6 +2667,14 @@
       ],
       "foule": "fréquenté",
       "id": "osm:node/2079233707",
+      "media": {
+        "alt": "Photographie de Phare Ponleu Selpak",
+        "auteur": "Nandinigupta14",
+        "card": "img/osm-node-2079233707-800.avif",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phare_Ponleu_Selpak.jpg",
+        "thumb": "img/osm-node-2079233707-320.avif"
+      },
       "nom": "Phare Ponleu Selpak",
       "score": 3.71,
       "tier": "B",
@@ -2622,6 +2695,14 @@
       ],
       "foule": "modéré",
       "id": "osm:node/1753882037",
+      "media": {
+        "alt": "Photographie de musée du génocide Tuol Sleng",
+        "auteur": "Dmitry A. Mottl",
+        "card": "img/osm-node-1753882037-800.avif",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tuol_Sleng_(S21).jpg",
+        "thumb": "img/osm-node-1753882037-320.avif"
+      },
       "nom": "musée du génocide Tuol Sleng",
       "score": 3.61,
       "tier": "B",
@@ -2680,6 +2761,14 @@
       ],
       "foule": "modéré",
       "id": "osm:way/98600288",
+      "media": {
+        "alt": "Photographie de Prasat Preah Vihear",
+        "auteur": "PsamatheM",
+        "card": "img/osm-way-98600288-800.avif",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:03_Prasat_Preah_Vihear-nX-06488.jpg",
+        "thumb": "img/osm-way-98600288-320.avif"
+      },
       "nom": "Prasat Preah Vihear",
       "score": 3.5,
       "tier": "B",
@@ -2700,6 +2789,14 @@
       ],
       "foule": "modéré",
       "id": "osm:node/2745163247",
+      "media": {
+        "alt": "Photographie de Wat Bo",
+        "auteur": "No(0)GoodNamesLeft",
+        "card": "img/osm-node-2745163247-800.avif",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:01-Wat_Bo_Siem_Reap-NglL-06615.jpg",
+        "thumb": "img/osm-node-2745163247-320.avif"
+      },
       "nom": "Wat Bo",
       "score": 3.5,
       "tier": "B",
@@ -2720,6 +2817,14 @@
       ],
       "foule": "modéré",
       "id": "osm:node/798321625",
+      "media": {
+        "alt": "Photographie de Wat Banan",
+        "auteur": "kiensvay",
+        "card": "img/osm-node-798321625-800.avif",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Banon_Temple.jpg",
+        "thumb": "img/osm-node-798321625-320.avif"
+      },
       "nom": "Wat Banan",
       "score": 3.5,
       "tier": "B",
@@ -2740,6 +2845,14 @@
       ],
       "foule": "très fréquenté",
       "id": "osm:way/227956213",
+      "media": {
+        "alt": "Photographie de ភ្នំក្រោម",
+        "auteur": "Stefan Fussan",
+        "card": "img/osm-way-227956213-800.avif",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phnom_Krom_003.jpg",
+        "thumb": "img/osm-way-227956213-320.avif"
+      },
       "nom": "ភ្នំក្រោម",
       "score": 3.46,
       "tier": "B",
@@ -2795,6 +2908,14 @@
       ],
       "foule": "modéré",
       "id": "osm:way/787662502",
+      "media": {
+        "alt": "Photographie de Prasat Thom",
+        "auteur": "PsamatheM",
+        "card": "img/osm-way-787662502-800.avif",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:04-Koh_Ker-nX-19.jpg",
+        "thumb": "img/osm-way-787662502-320.avif"
+      },
       "nom": "Prasat Thom",
       "score": 3.38,
       "tier": "B",
@@ -2835,6 +2956,14 @@
       ],
       "foule": "modéré",
       "id": "osm:node/3911347264",
+      "media": {
+        "alt": "Photographie de Banteay Srey",
+        "auteur": "Gary Todd from Xinzheng, China",
+        "card": "img/osm-node-3911347264-800.avif",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Banteay_Srei_(9722712720).jpg",
+        "thumb": "img/osm-node-3911347264-320.avif"
+      },
       "nom": "Banteay Srey",
       "score": 3.36,
       "tier": "B",
@@ -2931,6 +3060,14 @@
       ],
       "foule": "modéré",
       "id": "osm:node/3399232518",
+      "media": {
+        "alt": "Photographie de APOPO",
+        "auteur": "Elmschrat",
+        "card": "img/osm-node-3399232518-800.avif",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Man_wearing_a_jeans_skirt_and_holding_a_rat.jpg",
+        "thumb": "img/osm-node-3399232518-320.avif"
+      },
       "nom": "APOPO",
       "score": 3.2,
       "tier": "B",
@@ -3155,6 +3292,14 @@
       ],
       "foule": "modéré",
       "id": "osm:node/110498314",
+      "media": {
+        "alt": "Photographie de Ta Phrom",
+        "auteur": "No(0)GoodNamesLeft",
+        "card": "img/osm-node-110498314-800.avif",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:02f-Ta_Prohm_(NgnL)-06420.jpg",
+        "thumb": "img/osm-node-110498314-320.avif"
+      },
       "nom": "Ta Phrom",
       "score": 2.95,
       "tier": "B",
@@ -3455,6 +3600,13 @@
       ],
       "foule": "modéré",
       "id": "osm:node/3122721734",
+      "media": {
+        "alt": "Photographie de Wat Botum",
+        "auteur": "Marcin Konsek",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Wat_Botum_(04).jpg",
+        "thumb": "img/osm-node-3122721734-320.avif"
+      },
       "nom": "Wat Botum",
       "score": 2.6,
       "tier": "C",
@@ -3653,6 +3805,13 @@
       ],
       "foule": "modéré",
       "id": "osm:node/1868053519",
+      "media": {
+        "alt": "Photographie de Phnom Sampeu",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Shrine_on_Phnom_Sampeau.jpg",
+        "thumb": "img/osm-node-1868053519-320.avif"
+      },
       "nom": "Phnom Sampeu",
       "score": 2.41,
       "tier": "C",
@@ -3673,6 +3832,13 @@
       ],
       "foule": "modéré",
       "id": "osm:node/3707862494",
+      "media": {
+        "alt": "Photographie de Angkor National Museum",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Khao_Hin_Lek_Fai_5.jpg",
+        "thumb": "img/osm-node-3707862494-320.avif"
+      },
       "nom": "Angkor National Museum",
       "score": 2.41,
       "tier": "C",
@@ -3693,6 +3859,13 @@
       ],
       "foule": "modéré",
       "id": "osm:node/840252886",
+      "media": {
+        "alt": "Photographie de Landmine Museum",
+        "auteur": "Jwslubbock",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cambodia_2011_monuments_41.jpg",
+        "thumb": "img/osm-node-840252886-320.avif"
+      },
       "nom": "Landmine Museum",
       "score": 2.41,
       "tier": "C",
@@ -3713,6 +3886,13 @@
       ],
       "foule": "modéré",
       "id": "osm:node/196602192",
+      "media": {
+        "alt": "Photographie de East Mebon",
+        "auteur": "No(0)GoodNamesLeft",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:02f-East_Mebon_(NgnL)-07014.jpg",
+        "thumb": "img/osm-node-196602192-320.avif"
+      },
       "nom": "East Mebon",
       "score": 2.41,
       "tier": "C",
@@ -4263,6 +4443,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/645727695",
+      "media": {
+        "alt": "Photographie de Artisans d'Angkor",
+        "auteur": "Pierre André Leclercq",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cambodge_atelier_des_artisans_Angkor.-_Stung_Thmey_Street_en_2014_(4).jpg",
+        "thumb": "img/osm-node-645727695-320.avif"
+      },
       "nom": "Artisans d'Angkor",
       "score": 1.91,
       "tier": "C",
@@ -4283,6 +4470,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/6351676158",
+      "media": {
+        "alt": "Photographie de Independence Monument",
+        "auteur": "Udo Schmidt from Deutschland",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Xylorhiza_adusta_(Wiedemann,_1819)_(5327379500).jpg",
+        "thumb": "img/osm-node-6351676158-320.avif"
+      },
       "nom": "Independence Monument",
       "score": 1.91,
       "tier": "C",
@@ -4303,6 +4497,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/958714564",
+      "media": {
+        "alt": "Photographie de Lighthouse",
+        "auteur": "Bunsong Kao",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:20200517_131008_Original_(1).jpg",
+        "thumb": "img/osm-way-958714564-320.avif"
+      },
       "nom": "Lighthouse",
       "score": 1.91,
       "tier": "C",
@@ -4323,6 +4524,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/1165569951",
+      "media": {
+        "alt": "Photographie de Angkor Botanical Garden",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:MD_82_B_mines.jpg",
+        "thumb": "img/osm-way-1165569951-320.avif"
+      },
       "nom": "Angkor Botanical Garden",
       "score": 1.91,
       "tier": "C",
@@ -4343,6 +4551,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:relation/6901826",
+      "media": {
+        "alt": "Photographie de Angkor Night Market",
+        "auteur": "PIERRE ANDRE LECLERCQ",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Siem_Reap_Night_Market_entrance_.ogv",
+        "thumb": "img/osm-relation-6901826-320.avif"
+      },
       "nom": "Angkor Night Market",
       "score": 1.91,
       "tier": "C",
@@ -4363,6 +4578,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2817950600",
+      "media": {
+        "alt": "Photographie de Apsara Theatre",
+        "auteur": "Dan Koehl",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:DKoehl_Siem_Reap_Angkor_Village_Apsara_Theatre_2023.jpg",
+        "thumb": "img/osm-node-2817950600-320.avif"
+      },
       "nom": "Apsara Theatre",
       "score": 1.91,
       "tier": "C",
@@ -4383,6 +4605,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1648482697",
+      "media": {
+        "alt": "Photographie de Phare The Cambodian Circus",
+        "auteur": "LayannAlkasaji",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_Dynamic_Rope_Performance_at_the_Phare_Circus.jpg",
+        "thumb": "img/osm-node-1648482697-320.avif"
+      },
       "nom": "Phare The Cambodian Circus",
       "score": 1.91,
       "tier": "C",
@@ -4467,6 +4696,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q22159266",
+      "media": {
+        "alt": "Photographie de Wat Kampong Tralach Leu",
+        "auteur": "Olaf Tausch",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wat_Kampong_Tralach_Leu_Vihara_31.jpg",
+        "thumb": "img/q22159266-320.avif"
+      },
       "nom": "Wat Kampong Tralach Leu",
       "resume": "Wat Puthi Rokha Ram, also known as Wat Kampong Tralach Leu, is a historic Buddhist temple located in the village of Kampong Tralach district, Kampong Chhnang Province, Cambodia. Renowned as one of the oldest pagodas in the province, the temple is celebrated for its deep historical roots and its culturally significant 17th-century murals, which reflect Cambodia’s rich artistic heritage.",
       "resume_src": {
@@ -4596,6 +4832,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q107571076",
+      "media": {
+        "alt": "Photographie de Preah Norodom Sihanouk-Angkor Museum",
+        "auteur": "Caleb Catto",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Borassus_flabellifer_237493166.jpg",
+        "thumb": "img/q107571076-320.avif"
+      },
       "nom": "Preah Norodom Sihanouk-Angkor Museum",
       "resume": "The Preah Norodom Sihanouk-Angkor Museum is a museum located in Siem Reap, Cambodia. The museum is dedicated to displaying exhibits on the history of Cambodia's civilization through various cultural and archaeological artifacts.",
       "resume_src": {
@@ -4623,6 +4866,13 @@
       ],
       "foule": "modéré",
       "id": "osm:way/993603114",
+      "media": {
+        "alt": "Photographie de ប្រាសាទ​ព្រៃមន្ទីរ",
+        "auteur": "Aubin NORMAND",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Delias_hyparete,_Cambodia_760700534.jpg",
+        "thumb": "img/osm-way-993603114-320.avif"
+      },
       "nom": "ប្រាសាទ​ព្រៃមន្ទីរ",
       "score": 1.81,
       "tier": "C",
@@ -4846,6 +5096,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q25679553",
+      "media": {
+        "alt": "Photographie de Wat Svay Pope",
+        "auteur": "Vanquish0",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:AEON_MALL_PHNOM_PENH_008.JPG",
+        "thumb": "img/q25679553-320.avif"
+      },
       "nom": "Wat Svay Pope",
       "resume": "Wat Svay Pope is a Theravada Buddhist temple located in Phnom Penh, Cambodia, and built in 1929.",
       "resume_src": {
@@ -4893,6 +5150,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/6349216296",
+      "media": {
+        "alt": "Photographie de Garuda",
+        "auteur": "PIERRE ANDRE LECLERCQ",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Siem-Reap_Dance_of_Cambodia_(9).jpg",
+        "thumb": "img/osm-node-6349216296-320.avif"
+      },
       "nom": "Garuda",
       "score": 1.56,
       "tier": "C",
@@ -4933,6 +5197,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/110073117",
+      "media": {
+        "alt": "Photographie de Les vieilles maisons coloniales",
+        "auteur": "Greenwich Photography",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ferry_boat.Battambang.2010.jpg",
+        "thumb": "img/osm-node-110073117-320.avif"
+      },
       "nom": "Les vieilles maisons coloniales",
       "score": 1.56,
       "tier": "C",
@@ -5304,6 +5575,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2218644463",
+      "media": {
+        "alt": "Photographie de Dharmasala",
+        "auteur": "Lohen11",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Banteay_Chhmar_-_Garuda.jpg",
+        "thumb": "img/osm-node-2218644463-320.avif"
+      },
       "nom": "Dharmasala",
       "score": 1.2,
       "tier": "C",
@@ -5364,6 +5642,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4474516289",
+      "media": {
+        "alt": "Photographie de Angkor Ballon",
+        "auteur": "Gary Todd from Xinzheng, China",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Angkor_Balloon_(9731461116).jpg",
+        "thumb": "img/osm-node-4474516289-320.avif"
+      },
       "nom": "Angkor Ballon",
       "score": 1.2,
       "tier": "C",
@@ -5384,6 +5669,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4493451289",
+      "media": {
+        "alt": "Photographie de នាងនាគ",
+        "auteur": "cloud.shepherd",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Storm_over_Angkor_Wat_(20100943382).jpg",
+        "thumb": "img/osm-node-4493451289-320.avif"
+      },
       "nom": "នាងនាគ",
       "score": 1.2,
       "tier": "C",
@@ -5504,6 +5796,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/12555869318",
+      "media": {
+        "alt": "Photographie de Shipwreck",
+        "auteur": "Dmitry Makeev",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ou_Tracheak_Chet_23_km.jpg",
+        "thumb": "img/osm-node-12555869318-320.avif"
+      },
       "nom": "Shipwreck",
       "score": 1.2,
       "tier": "C",
@@ -5624,6 +5923,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/391554776",
+      "media": {
+        "alt": "Photographie de Prasat Sambor",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk-nX-4.jpg",
+        "thumb": "img/osm-way-391554776-320.avif"
+      },
       "nom": "Prasat Sambor",
       "score": 1.2,
       "tier": "C",
@@ -5644,6 +5950,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/457433263",
+      "media": {
+        "alt": "Photographie de Royal Gardens",
+        "auteur": "Lohen11",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Siem_Reap_-_Art_for_Peace.jpg",
+        "thumb": "img/osm-way-457433263-320.avif"
+      },
       "nom": "Royal Gardens",
       "score": 1.2,
       "tier": "C",
@@ -5664,6 +5977,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/614620846",
+      "media": {
+        "alt": "Photographie de Chong Kneas floating village",
+        "auteur": "Fumihiko Ueno",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chong_Khneas,_Cambodia_-_panoramio_(2).jpg",
+        "thumb": "img/osm-way-614620846-320.avif"
+      },
       "nom": "Chong Kneas floating village",
       "score": 1.2,
       "tier": "C",
@@ -5684,6 +6004,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/806985511",
+      "media": {
+        "alt": "Photographie de Lingam",
+        "auteur": "auteur inconnu",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4_%D0%9D%D0%BE%D0%BD%D0%B3_%D0%9D%D1%83%D1%87.jpg",
+        "thumb": "img/osm-way-806985511-320.avif"
+      },
       "nom": "Lingam",
       "score": 1.2,
       "tier": "C",
@@ -5724,6 +6051,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/999304465",
+      "media": {
+        "alt": "Photographie de ប្រាសាទភ្នំជីសូរ",
+        "auteur": "Colin W",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Khmer_Braan_Temple,_Phnom_Chisor_-_panoramio.jpg",
+        "thumb": "img/osm-way-999304465-320.avif"
+      },
       "nom": "ប្រាសាទភ្នំជីសូរ",
       "score": 1.2,
       "tier": "C",
@@ -5744,6 +6078,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1671706481",
+      "media": {
+        "alt": "Photographie de Le Psar Nat",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phsar_Nat_5.jpg",
+        "thumb": "img/osm-node-1671706481-320.avif"
+      },
       "nom": "Le Psar Nat",
       "score": 1.2,
       "tier": "C",
@@ -5764,6 +6105,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2469841983",
+      "media": {
+        "alt": "Photographie de Le musée de Battambang",
+        "auteur": "Udo Schmidt from Deutschland",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Xylorhiza_adusta_(Wiedemann,_1819)_(5327379500).jpg",
+        "thumb": "img/osm-node-2469841983-320.avif"
+      },
       "nom": "Le musée de Battambang",
       "score": 1.2,
       "tier": "C",
@@ -5844,6 +6192,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3416183104",
+      "media": {
+        "alt": "Photographie de Le Wat Banon",
+        "auteur": "kiensvay",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Banon_Temple.jpg",
+        "thumb": "img/osm-node-3416183104-320.avif"
+      },
       "nom": "Le Wat Banon",
       "score": 1.2,
       "tier": "C",
@@ -5864,6 +6219,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/481249462",
+      "media": {
+        "alt": "Photographie de Watkor",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wat_Kor_in_Battambang.jpg",
+        "thumb": "img/osm-node-481249462-320.avif"
+      },
       "nom": "Watkor",
       "score": 1.2,
       "tier": "C",
@@ -5884,6 +6246,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3247002748",
+      "media": {
+        "alt": "Photographie de Angkor Eye",
+        "auteur": "Jason Quinn",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Angkor_Eye_January_16,_2022_morning.jpg",
+        "thumb": "img/osm-node-3247002748-320.avif"
+      },
       "nom": "Angkor Eye",
       "score": 1.2,
       "tier": "C",
@@ -5904,6 +6273,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3646308184",
+      "media": {
+        "alt": "Photographie de Wat Damnak",
+        "auteur": "jokertrekker",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Les_Orientalistes_Restuarant_-_panoramio.jpg",
+        "thumb": "img/osm-node-3646308184-320.avif"
+      },
       "nom": "Wat Damnak",
       "score": 1.2,
       "tier": "C",
@@ -5944,6 +6320,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1646764800",
+      "media": {
+        "alt": "Photographie de Phnom Kulen Waterfall",
+        "auteur": "Oleg Kosterin",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pantoporia_sandaka_davidsoni,_Cambodia_63082876.jpg",
+        "thumb": "img/osm-node-1646764800-320.avif"
+      },
       "nom": "Phnom Kulen Waterfall",
       "score": 1.2,
       "tier": "C",
@@ -6079,6 +6462,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q24951182",
+      "media": {
+        "alt": "Photographie de Paroisse de l'enfant Jésus de Phnom Penh",
+        "auteur": "Willuconquer",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wat_Phnom_and_Cathedral_of_Phnom_Penh.jpg",
+        "thumb": "img/q24951182-320.avif"
+      },
       "nom": "Paroisse de l'enfant Jésus de Phnom Penh",
       "resume": "Le vicariat apostolique de Phnom Penh est une juridiction de l'Église catholique romaine couvrant actuellement le Sud-Ouest du Cambodge. Il fut établi le 30 août 1850 par le pape Pie IX. Olivier Schmitthaeusler en est l'ordinaire depuis le 1er octobre 2010.",
       "resume_src": {
@@ -6160,6 +6550,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q60851924",
+      "media": {
+        "alt": "Photographie de Q60851924",
+        "auteur": "Jadoreus",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:City_view_phnom_penh_from_monument_hotel_roof_top_restaurant.jpg",
+        "thumb": "img/q60851924-320.avif"
+      },
       "nom": "Q60851924",
       "score": 0.72,
       "tier": "C",
@@ -6519,6 +6916,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/325589459",
+      "media": {
+        "alt": "Photographie de Historic water basin",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk-nX-20.jpg",
+        "thumb": "img/osm-node-325589459-320.avif"
+      },
       "nom": "Historic water basin",
       "score": 0,
       "tier": "C",
@@ -6659,6 +7063,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/613272106",
+      "media": {
+        "alt": "Photographie de Wat Phnom Sambok",
+        "auteur": "Adriaan Castermans",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stairs_Phnom_Sambok_002_-_panoramio.jpg",
+        "thumb": "img/osm-node-613272106-320.avif"
+      },
       "nom": "Wat Phnom Sambok",
       "score": 0,
       "tier": "C",
@@ -6719,6 +7130,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/679494497",
+      "media": {
+        "alt": "Photographie de Sambor Prei Kuk temple",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk-nX-35.jpg",
+        "thumb": "img/osm-node-679494497-320.avif"
+      },
       "nom": "Sambor Prei Kuk temple",
       "score": 0,
       "tier": "C",
@@ -6739,6 +7157,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/679494498",
+      "media": {
+        "alt": "Photographie de Trapeang Ropeak",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk-nX-38.jpg",
+        "thumb": "img/osm-node-679494498-320.avif"
+      },
       "nom": "Trapeang Ropeak",
       "score": 0,
       "tier": "C",
@@ -6759,6 +7184,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/679494545",
+      "media": {
+        "alt": "Photographie de Boch Riam",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk-nX-55.jpg",
+        "thumb": "img/osm-node-679494545-320.avif"
+      },
       "nom": "Boch Riam",
       "score": 0,
       "tier": "C",
@@ -6779,6 +7211,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/679494546",
+      "media": {
+        "alt": "Photographie de Prasat Sambor N9",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk-nX-4.jpg",
+        "thumb": "img/osm-node-679494546-320.avif"
+      },
       "nom": "Prasat Sambor N9",
       "score": 0,
       "tier": "C",
@@ -6819,6 +7258,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/907854557",
+      "media": {
+        "alt": "Photographie de Wat Phnum Santuk",
+        "auteur": "Stefan Brending (2eight)",
+        "licence": "CC BY-SA 3.0 de",
+        "source": "https://commons.wikimedia.org/wiki/File:Parts_of_the_temple_from_phnom_santuk_by_2eight_dsc3707.jpg",
+        "thumb": "img/osm-node-907854557-320.avif"
+      },
       "nom": "Wat Phnum Santuk",
       "score": 0,
       "tier": "C",
@@ -6839,6 +7285,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/995506416",
+      "media": {
+        "alt": "Photographie de Two Golden Lions",
+        "auteur": "Kiensvay",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_Lions_roundabout_May_2023.jpg",
+        "thumb": "img/osm-node-995506416-320.avif"
+      },
       "nom": "Two Golden Lions",
       "score": 0,
       "tier": "C",
@@ -6859,6 +7312,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/999293694",
+      "media": {
+        "alt": "Photographie de Phnom Kulen Waterfall (2nd stage, big)",
+        "auteur": "Oleg Kosterin",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pantoporia_sandaka_davidsoni,_Cambodia_63082876.jpg",
+        "thumb": "img/osm-node-999293694-320.avif"
+      },
       "nom": "Phnom Kulen Waterfall (2nd stage, big)",
       "score": 0,
       "tier": "C",
@@ -6879,6 +7339,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1058558752",
+      "media": {
+        "alt": "Photographie de Prasat Sambor N10",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk-nX-4.jpg",
+        "thumb": "img/osm-node-1058558752-320.avif"
+      },
       "nom": "Prasat Sambor N10",
       "score": 0,
       "tier": "C",
@@ -6899,6 +7366,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1058558788",
+      "media": {
+        "alt": "Photographie de Prasat Sambor N7",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk-nX-4.jpg",
+        "thumb": "img/osm-node-1058558788-320.avif"
+      },
       "nom": "Prasat Sambor N7",
       "score": 0,
       "tier": "C",
@@ -6919,6 +7393,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1059596386",
+      "media": {
+        "alt": "Photographie de រង្វង់មូលវិស្ណុ",
+        "auteur": "Adriaan Castermans",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Statue_at_crossroad_-_panoramio.jpg",
+        "thumb": "img/osm-node-1059596386-320.avif"
+      },
       "nom": "រង្វង់មូលវិស្ណុ",
       "score": 0,
       "tier": "C",
@@ -6939,6 +7420,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1063576333",
+      "media": {
+        "alt": "Photographie de White Elephant Cave",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:04-White_Elephant_Cave,_Phnom_Sorsia-nX-1.jpg",
+        "thumb": "img/osm-node-1063576333-320.avif"
+      },
       "nom": "White Elephant Cave",
       "score": 0,
       "tier": "C",
@@ -6959,6 +7447,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1063630451",
+      "media": {
+        "alt": "Photographie de Angkor Beach Viewpoint",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kep_National_Park_6.jpg",
+        "thumb": "img/osm-node-1063630451-320.avif"
+      },
       "nom": "Angkor Beach Viewpoint",
       "score": 0,
       "tier": "C",
@@ -6999,6 +7494,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1063798531",
+      "media": {
+        "alt": "Photographie de Prasat Ta Prohm",
+        "auteur": "Dion Hinchcliffe",
+        "licence": "CC BY 2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Kids_with_instruments_Cambodia.jpg",
+        "thumb": "img/osm-node-1063798531-320.avif"
+      },
       "nom": "Prasat Ta Prohm",
       "score": 0,
       "tier": "C",
@@ -7019,6 +7521,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1154261898",
+      "media": {
+        "alt": "Photographie de ហង្សមាស",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_bird_statue_in_Phnom_Penh.jpg",
+        "thumb": "img/osm-node-1154261898-320.avif"
+      },
       "nom": "ហង្សមាស",
       "score": 0,
       "tier": "C",
@@ -7039,6 +7548,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1215235319",
+      "media": {
+        "alt": "Photographie de Old Steam Locomotive",
+        "auteur": "Aubin NORMAND",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pachliopta_aristolochiae_759576308.jpg",
+        "thumb": "img/osm-node-1215235319-320.avif"
+      },
       "nom": "Old Steam Locomotive",
       "score": 0,
       "tier": "C",
@@ -7279,6 +7795,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1478410287",
+      "media": {
+        "alt": "Photographie de The well of shadows",
+        "auteur": "Willuconquer",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ossuary_of_The_Well_of_Shadows_at_Wat_Samraong_Knong.jpg",
+        "thumb": "img/osm-node-1478410287-320.avif"
+      },
       "nom": "The well of shadows",
       "score": 0,
       "tier": "C",
@@ -7419,6 +7942,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1765743313",
+      "media": {
+        "alt": "Photographie de Angkor Conservancy",
+        "auteur": "U.S. Department of State from United States",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Secretary_Clinton_at_the_U.S.-ASEAN_Business_Forum_and_Dinner_(7563429388).jpg",
+        "thumb": "img/osm-node-1765743313-320.avif"
+      },
       "nom": "Angkor Conservancy",
       "score": 0,
       "tier": "C",
@@ -7519,6 +8049,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2172739895",
+      "media": {
+        "alt": "Photographie de Prasat Kuk",
+        "auteur": "Alison Kyra Carter",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:PKKS_Fire_Shrine.jpg",
+        "thumb": "img/osm-node-2172739895-320.avif"
+      },
       "nom": "Prasat Kuk",
       "score": 0,
       "tier": "C",
@@ -7719,6 +8256,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2199392327",
+      "media": {
+        "alt": "Photographie de Islands View",
+        "auteur": "Dmitry Makeev",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sihanoukville._Crossroads_705_street_and_Boray_Kamakor_street.jpg",
+        "thumb": "img/osm-node-2199392327-320.avif"
+      },
       "nom": "Islands View",
       "score": 0,
       "tier": "C",
@@ -7759,6 +8303,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2310417051",
+      "media": {
+        "alt": "Photographie de Prasat Rorng Ramong",
+        "auteur": "auteur inconnu",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4_%D0%9D%D0%BE%D0%BD%D0%B3_%D0%9D%D1%83%D1%87.jpg",
+        "thumb": "img/osm-node-2310417051-320.avif"
+      },
       "nom": "Prasat Rorng Ramong",
       "score": 0,
       "tier": "C",
@@ -7799,6 +8350,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2423697511",
+      "media": {
+        "alt": "Photographie de Ta Mok´s House",
+        "auteur": "Gonzo Gooner",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pol_Pot%27s_Cremation_Place_-_panoramio.jpg",
+        "thumb": "img/osm-node-2423697511-320.avif"
+      },
       "nom": "Ta Mok´s House",
       "score": 0,
       "tier": "C",
@@ -7859,6 +8417,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2625735283",
+      "media": {
+        "alt": "Photographie de River Dolphins Viewing Boats",
+        "auteur": "Pierre André",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kratie_site_des_dauphins_de_l%27Irrawaddy_(3).jpg",
+        "thumb": "img/osm-node-2625735283-320.avif"
+      },
       "nom": "River Dolphins Viewing Boats",
       "score": 0,
       "tier": "C",
@@ -8019,6 +8584,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2807798611",
+      "media": {
+        "alt": "Photographie de រូបសំណាកដូនពេញ",
+        "auteur": "PIERRE ANDRE LECLERCQ",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wat_Phnom_Daun_Penh,_(2).jpg",
+        "thumb": "img/osm-node-2807798611-320.avif"
+      },
       "nom": "រូបសំណាកដូនពេញ",
       "score": 0,
       "tier": "C",
@@ -8059,6 +8631,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3143485032",
+      "media": {
+        "alt": "Photographie de Saltworker's Monument",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Salt_Workers_Monument_roundabout.jpg",
+        "thumb": "img/osm-node-3143485032-320.avif"
+      },
       "nom": "Saltworker's Monument",
       "score": 0,
       "tier": "C",
@@ -8079,6 +8658,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3162763564",
+      "media": {
+        "alt": "Photographie de Jayavarman The 7-th",
+        "auteur": "Adriaan Castermans",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Park_in_town_center_-_panoramio.jpg",
+        "thumb": "img/osm-node-3162763564-320.avif"
+      },
       "nom": "Jayavarman The 7-th",
       "score": 0,
       "tier": "C",
@@ -8099,6 +8685,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3194982480",
+      "media": {
+        "alt": "Photographie de ទឹកធ្លាក់ ក្បាលស្ពាន",
+        "auteur": "::::=UT=::::",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Banteay_Srei,_Cambodia_-_panoramio_(2).jpg",
+        "thumb": "img/osm-node-3194982480-320.avif"
+      },
       "nom": "ទឹកធ្លាក់ ក្បាលស្ពាន",
       "score": 0,
       "tier": "C",
@@ -8119,6 +8712,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3210036350",
+      "media": {
+        "alt": "Photographie de Concrete 'Mushroom'",
+        "auteur": "Aubin NORMAND",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tirumala_septentrionis,_Cambodia_768164737.jpg",
+        "thumb": "img/osm-node-3210036350-320.avif"
+      },
       "nom": "Concrete 'Mushroom'",
       "score": 0,
       "tier": "C",
@@ -8139,6 +8739,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3245708919",
+      "media": {
+        "alt": "Photographie de Chitapich Mountain Big Buddha Sculpture",
+        "auteur": "มะเดื่อ แสลงหลวง",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0_-_panoramio_(2).jpg",
+        "thumb": "img/osm-node-3245708919-320.avif"
+      },
       "nom": "Chitapich Mountain Big Buddha Sculpture",
       "score": 0,
       "tier": "C",
@@ -8219,6 +8826,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3412331605",
+      "media": {
+        "alt": "Photographie de น้ำตกคลองแก้ว",
+        "auteur": "Chaiyathat",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Klongkae_Waterfall_National_Park_(1).jpg",
+        "thumb": "img/osm-node-3412331605-320.avif"
+      },
       "nom": "น้ำตกคลองแก้ว",
       "score": 0,
       "tier": "C",
@@ -8379,6 +8993,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3710962190",
+      "media": {
+        "alt": "Photographie de Preah Norodom Suramarit",
+        "auteur": "diego_cue",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wat_Phnom_-_Phnom_Penh_-_Cambodia_-_panoramio_-_diego_cue.jpg",
+        "thumb": "img/osm-node-3710962190-320.avif"
+      },
       "nom": "Preah Norodom Suramarit",
       "score": 0,
       "tier": "C",
@@ -8419,6 +9040,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3730618038",
+      "media": {
+        "alt": "Photographie de Windy Stone",
+        "auteur": "TomFitzhenry",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Long-beach-kog-rong-cambodia.jpg",
+        "thumb": "img/osm-node-3730618038-320.avif"
+      },
       "nom": "Windy Stone",
       "score": 0,
       "tier": "C",
@@ -8439,6 +9067,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3784030592",
+      "media": {
+        "alt": "Photographie de រថយន្តបុរាណ",
+        "auteur": "Dmitry Makeev",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sihanoukville._Crossroads_705_street_and_Boray_Kamakor_street.jpg",
+        "thumb": "img/osm-node-3784030592-320.avif"
+      },
       "nom": "រថយន្តបុរាណ",
       "score": 0,
       "tier": "C",
@@ -8459,6 +9094,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3788513064",
+      "media": {
+        "alt": "Photographie de រូបសំណាក សម្ដេច ជួនណាត",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Buddhist_Institute_in_Phnom_Penh.jpg",
+        "thumb": "img/osm-node-3788513064-320.avif"
+      },
       "nom": "រូបសំណាក សម្ដេច ជួនណាត",
       "score": 0,
       "tier": "C",
@@ -8479,6 +9121,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3788551869",
+      "media": {
+        "alt": "Photographie de ព្រះសក្យមុនីចេតិយ",
+        "auteur": "Io Herodotus",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Train-sianoukville.JPG",
+        "thumb": "img/osm-node-3788551869-320.avif"
+      },
       "nom": "ព្រះសក្យមុនីចេតិយ",
       "score": 0,
       "tier": "C",
@@ -8499,6 +9148,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3793154050",
+      "media": {
+        "alt": "Photographie de Prohm Bayon Statue",
+        "auteur": "Io Herodotus",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:East_Statue_Chroy_Changvar_Bridge.jpg",
+        "thumb": "img/osm-node-3793154050-320.avif"
+      },
       "nom": "Prohm Bayon Statue",
       "score": 0,
       "tier": "C",
@@ -8519,6 +9175,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3800705415",
+      "media": {
+        "alt": "Photographie de Ganesha Statue",
+        "auteur": "kaart_2",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mapillary_(714043513846061,_arpuNnhj4BHGUTR1MPdEWo)_(kaart_2)_2023-01-06_09H04M47S000.jpg",
+        "thumb": "img/osm-node-3800705415-320.avif"
+      },
       "nom": "Ganesha Statue",
       "score": 0,
       "tier": "C",
@@ -8539,6 +9202,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3818356693",
+      "media": {
+        "alt": "Photographie de Prasat Bak",
+        "auteur": "Graham Maclachlan",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Srayang,_Cambodia_-_panoramio_(1).jpg",
+        "thumb": "img/osm-node-3818356693-320.avif"
+      },
       "nom": "Prasat Bak",
       "score": 0,
       "tier": "C",
@@ -8579,6 +9249,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3875836525",
+      "media": {
+        "alt": "Photographie de រង្វង់មូលរាម",
+        "auteur": "MCantsin",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:KOS_VOR_near_VDSV_Airport_-_panoramio.jpg",
+        "thumb": "img/osm-node-3875836525-320.avif"
+      },
       "nom": "រង្វង់មូលរាម",
       "score": 0,
       "tier": "C",
@@ -8599,6 +9276,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3885556358",
+      "media": {
+        "alt": "Photographie de Sreytal Waterfall (dried out)",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kep_National_Park_5.jpg",
+        "thumb": "img/osm-node-3885556358-320.avif"
+      },
       "nom": "Sreytal Waterfall (dried out)",
       "score": 0,
       "tier": "C",
@@ -8619,6 +9303,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3929879816",
+      "media": {
+        "alt": "Photographie de រង្វង់មូលផ្សារដើមថ្កូវ",
+        "auteur": "Kiensvay",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wat_Sansam_Kosal.jpg",
+        "thumb": "img/osm-node-3929879816-320.avif"
+      },
       "nom": "រង្វង់មូលផ្សារដើមថ្កូវ",
       "score": 0,
       "tier": "C",
@@ -8639,6 +9330,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3947794007",
+      "media": {
+        "alt": "Photographie de Prasat Sambor N8",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk-nX-4.jpg",
+        "thumb": "img/osm-node-3947794007-320.avif"
+      },
       "nom": "Prasat Sambor N8",
       "score": 0,
       "tier": "C",
@@ -8659,6 +9357,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3971467859",
+      "media": {
+        "alt": "Photographie de Phnom Chhngok Cave Temple",
+        "auteur": "Paul Arps from The Netherlands",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phnom_Chhnork_temple_in_a_cave_(Kampot,_Cambodia_2012)_(6659923977).jpg",
+        "thumb": "img/osm-node-3971467859-320.avif"
+      },
       "nom": "Phnom Chhngok Cave Temple",
       "score": 0,
       "tier": "C",
@@ -8679,6 +9384,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3997187926",
+      "media": {
+        "alt": "Photographie de Dragon Head",
+        "auteur": "Николай Максимович",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sohka_Resort,_Sihanoukville,_Cambodia_-_panoramio_(16).jpg",
+        "thumb": "img/osm-node-3997187926-320.avif"
+      },
       "nom": "Dragon Head",
       "score": 0,
       "tier": "C",
@@ -8699,6 +9411,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4100963589",
+      "media": {
+        "alt": "Photographie de Stupa of Prey Veng Province",
+        "auteur": "Adriaan Castermans",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prey_Veng_marriage_-_panoramio.jpg",
+        "thumb": "img/osm-node-4100963589-320.avif"
+      },
       "nom": "Stupa of Prey Veng Province",
       "score": 0,
       "tier": "C",
@@ -9239,6 +9958,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4349813595",
+      "media": {
+        "alt": "Photographie de Flooded Forest",
+        "auteur": "Codas",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mangrove_forest_in_Kampong_Phluk_2.jpg",
+        "thumb": "img/osm-node-4349813595-320.avif"
+      },
       "nom": "Flooded Forest",
       "score": 0,
       "tier": "C",
@@ -9299,6 +10025,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4391233490",
+      "media": {
+        "alt": "Photographie de Prasat Ta Em",
+        "auteur": "Lohen11",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Banteay_Chhmar_-_Garuda.jpg",
+        "thumb": "img/osm-node-4391233490-320.avif"
+      },
       "nom": "Prasat Ta Em",
       "score": 0,
       "tier": "C",
@@ -9379,6 +10112,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4428740690",
+      "media": {
+        "alt": "Photographie de ទឹកធ្លាក់ច្រកល្អៀង",
+        "auteur": "Graham Maclachlan",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cambodia_2014_-_panoramio_(6).jpg",
+        "thumb": "img/osm-node-4428740690-320.avif"
+      },
       "nom": "ទឹកធ្លាក់ច្រកល្អៀង",
       "score": 0,
       "tier": "C",
@@ -9439,6 +10179,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4452212813",
+      "media": {
+        "alt": "Photographie de MGC Asian Traditional Textiles Museum",
+        "auteur": "Hans A. Rosbach",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Durian_prepare_for_sale_20110421-8.JPG",
+        "thumb": "img/osm-node-4452212813-320.avif"
+      },
       "nom": "MGC Asian Traditional Textiles Museum",
       "score": 0,
       "tier": "C",
@@ -9559,6 +10306,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4574521177",
+      "media": {
+        "alt": "Photographie de អតីតរោងភាពយន្តលុច្ស",
+        "auteur": "semsaran",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sangkat_Phsar_Kandal_Ti_Pir,_Phnom_Penh,_Cambodia_-_panoramio_(2).jpg",
+        "thumb": "img/osm-node-4574521177-320.avif"
+      },
       "nom": "អតីតរោងភាពយន្តលុច្ស",
       "score": 0,
       "tier": "C",
@@ -9579,6 +10333,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4574521185",
+      "media": {
+        "alt": "Photographie de អតីតរោងភាពយន្តសូរីយា",
+        "auteur": "kaart_2",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mapillary_(1887597484916694,_arpuNnhj4BHGUTR1MPdEWo)_(kaart_2)_2023-01-06_08H55M21S000.jpg",
+        "thumb": "img/osm-node-4574521185-320.avif"
+      },
       "nom": "អតីតរោងភាពយន្តសូរីយា",
       "score": 0,
       "tier": "C",
@@ -9599,6 +10360,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4574522296",
+      "media": {
+        "alt": "Photographie de អតីតរោងភាពយន្តវិមានទិព្",
+        "auteur": "trungydang",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sangkat_Boeng_Reang,_Phnom_Penh,_Cambodia_-_panoramio.jpg",
+        "thumb": "img/osm-node-4574522296-320.avif"
+      },
       "nom": "អតីតរោងភាពយន្តវិមានទិព្",
       "score": 0,
       "tier": "C",
@@ -9639,6 +10407,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4574522303",
+      "media": {
+        "alt": "Photographie de អតីតរោងភាពយន្តគិរីរម្យ",
+        "auteur": "trungydang",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:St141,Preah_Sihanouk_Blvd(274),Sangkat_Veal_Vong,_Phnom_Penh_12253,_Campuchia,25-06-16-Dyt_-_panoramio.jpg",
+        "thumb": "img/osm-node-4574522303-320.avif"
+      },
       "nom": "អតីតរោងភាពយន្តគិរីរម្យ",
       "score": 0,
       "tier": "C",
@@ -9679,6 +10454,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4597686502",
+      "media": {
+        "alt": "Photographie de Kep butterfly garden",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kep_National_Park_6.jpg",
+        "thumb": "img/osm-node-4597686502-320.avif"
+      },
       "nom": "Kep butterfly garden",
       "score": 0,
       "tier": "C",
@@ -9739,6 +10521,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4646432089",
+      "media": {
+        "alt": "Photographie de Kampot Viewpoint",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kep_National_Park_5.jpg",
+        "thumb": "img/osm-node-4646432089-320.avif"
+      },
       "nom": "Kampot Viewpoint",
       "score": 0,
       "tier": "C",
@@ -9939,6 +10728,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4728782828",
+      "media": {
+        "alt": "Photographie de Wat Phnom Sampov",
+        "auteur": "No(0)GoodNamesLeft",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:01_Phnom_Sampeau-NgnL-07297.jpg",
+        "thumb": "img/osm-node-4728782828-320.avif"
+      },
       "nom": "Wat Phnom Sampov",
       "score": 0,
       "tier": "C",
@@ -9959,6 +10755,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4745409394",
+      "media": {
+        "alt": "Photographie de Angkorian Statue",
+        "auteur": "Vatanak 2.0",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Blue_sky_and_lake.jpg",
+        "thumb": "img/osm-node-4745409394-320.avif"
+      },
       "nom": "Angkorian Statue",
       "score": 0,
       "tier": "C",
@@ -10059,6 +10862,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4772640619",
+      "media": {
+        "alt": "Photographie de Sunset Rock",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kep_National_Park_1.jpg",
+        "thumb": "img/osm-node-4772640619-320.avif"
+      },
       "nom": "Sunset Rock",
       "score": 0,
       "tier": "C",
@@ -10159,6 +10969,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4833854122",
+      "media": {
+        "alt": "Photographie de សួន​ចំការ​ព្រីង",
+        "auteur": "Vanna 0885599228",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cham_ka_prin_near_Somrong_Ondert_paogoda._Phnom_Penh_-_panoramio.jpg",
+        "thumb": "img/osm-node-4833854122-320.avif"
+      },
       "nom": "សួន​ចំការ​ព្រីង",
       "score": 0,
       "tier": "C",
@@ -10679,6 +11496,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4911805522",
+      "media": {
+        "alt": "Photographie de Preh Tuk Cave",
+        "auteur": "BluesyPete",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:VatBanonEscalier1.JPG",
+        "thumb": "img/osm-node-4911805522-320.avif"
+      },
       "nom": "Preh Tuk Cave",
       "score": 0,
       "tier": "C",
@@ -10699,6 +11523,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4934959651",
+      "media": {
+        "alt": "Photographie de Antonov 24B Plane",
+        "auteur": "Dmitry Makeev",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sihanoukville._Crossroads_705_street_and_Boray_Kamakor_street.jpg",
+        "thumb": "img/osm-node-4934959651-320.avif"
+      },
       "nom": "Antonov 24B Plane",
       "score": 0,
       "tier": "C",
@@ -10799,6 +11630,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4986363001",
+      "media": {
+        "alt": "Photographie de Shapely Women Statue",
+        "auteur": "Rik Schuiling / TropCrop-TCS",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2022.09-517-033atp1_statue,roundabout_Serei_Saophoan%3DSisophon(Banteay_Meanchey_Prv),KH_fri09sep2022-0933h.jpg",
+        "thumb": "img/osm-node-4986363001-320.avif"
+      },
       "nom": "Shapely Women Statue",
       "score": 0,
       "tier": "C",
@@ -10839,6 +11677,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/5031436422",
+      "media": {
+        "alt": "Photographie de Coloso KTV",
+        "auteur": "Anilakeo",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pailin_sunset.jpg",
+        "thumb": "img/osm-node-5031436422-320.avif"
+      },
       "nom": "Coloso KTV",
       "score": 0,
       "tier": "C",
@@ -10879,6 +11724,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/5036806730",
+      "media": {
+        "alt": "Photographie de ព្រះគណេស",
+        "auteur": "Greenwich Photography",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ferry_boat.Battambang.2010.jpg",
+        "thumb": "img/osm-node-5036806730-320.avif"
+      },
       "nom": "ព្រះគណេស",
       "score": 0,
       "tier": "C",
@@ -10919,6 +11771,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/5103774917",
+      "media": {
+        "alt": "Photographie de Vishnu Roundabout",
+        "auteur": "Dickelbers",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hard_Rock_Cafe_Angkor_03.jpg",
+        "thumb": "img/osm-node-5103774917-320.avif"
+      },
       "nom": "Vishnu Roundabout",
       "score": 0,
       "tier": "C",
@@ -11039,6 +11898,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/5167991824",
+      "media": {
+        "alt": "Photographie de ផ្ទះទេព រមា",
+        "auteur": "Kiensvay",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tiger_Statue_at_Wat_Samrong_Andeth.jpg",
+        "thumb": "img/osm-node-5167991824-320.avif"
+      },
       "nom": "ផ្ទះទេព រមា",
       "score": 0,
       "tier": "C",
@@ -11099,6 +11965,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/5318753022",
+      "media": {
+        "alt": "Photographie de Banan Bamboo Train Station",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bamboo_Train_Banan.jpg",
+        "thumb": "img/osm-node-5318753022-320.avif"
+      },
       "nom": "Banan Bamboo Train Station",
       "score": 0,
       "tier": "C",
@@ -11119,6 +11992,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/5336423321",
+      "media": {
+        "alt": "Photographie de មជ្ឍមណ្ឌល ត្រួតពិនិត្យសំបុត្រ",
+        "auteur": "© Pierre André",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kbal_Spean,_sur_les_pentes_sud-ouest_du_mont_Kulen_(12).jpg",
+        "thumb": "img/osm-node-5336423321-320.avif"
+      },
       "nom": "មជ្ឍមណ្ឌល ត្រួតពិនិត្យសំបុត្រ",
       "score": 0,
       "tier": "C",
@@ -11159,6 +12039,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/5367327121",
+      "media": {
+        "alt": "Photographie de No Name",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phnom_Sampeau_statues_2.jpg",
+        "thumb": "img/osm-node-5367327121-320.avif"
+      },
       "nom": "No Name",
       "score": 0,
       "tier": "C",
@@ -11179,6 +12066,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/5411774721",
+      "media": {
+        "alt": "Photographie de Banan Bamboo Train",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bamboo_Train_Banan_2.jpg",
+        "thumb": "img/osm-node-5411774721-320.avif"
+      },
       "nom": "Banan Bamboo Train",
       "score": 0,
       "tier": "C",
@@ -11199,6 +12093,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/5413926632",
+      "media": {
+        "alt": "Photographie de រង្វង់មូល ជ័យវរ្ម័នទី ៧",
+        "auteur": "Helt",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Samdach_Euv_High_School.jpg",
+        "thumb": "img/osm-node-5413926632-320.avif"
+      },
       "nom": "រង្វង់មូល ជ័យវរ្ម័នទី ៧",
       "score": 0,
       "tier": "C",
@@ -11259,6 +12160,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/5477035526",
+      "media": {
+        "alt": "Photographie de Spean Prabtus",
+        "auteur": "Bahnfrend",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Spean_Praptos,_2018_(09).jpg",
+        "thumb": "img/osm-node-5477035526-320.avif"
+      },
       "nom": "Spean Prabtus",
       "score": 0,
       "tier": "C",
@@ -11319,6 +12227,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/5499222072",
+      "media": {
+        "alt": "Photographie de Змеи-наги",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:07-Beng_Mealea-nX-26.jpg",
+        "thumb": "img/osm-node-5499222072-320.avif"
+      },
       "nom": "Змеи-наги",
       "score": 0,
       "tier": "C",
@@ -11379,6 +12294,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/5537609996",
+      "media": {
+        "alt": "Photographie de The Giant Clock of Phnom Penh",
+        "auteur": "diego_cue",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wat_Phnom_-_Phnom_Penh_-_Cambodia_-_panoramio_-_diego_cue.jpg",
+        "thumb": "img/osm-node-5537609996-320.avif"
+      },
       "nom": "The Giant Clock of Phnom Penh",
       "score": 0,
       "tier": "C",
@@ -11419,6 +12341,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/5561465200",
+      "media": {
+        "alt": "Photographie de ស្តូបអនុស្សាវរីយ៍​ ២​ ធ្នូ",
+        "auteur": "Photasia from Bangkok, Thailand",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Memorial_Monument_-_Kratie_province_-_Cambodia.jpeg",
+        "thumb": "img/osm-node-5561465200-320.avif"
+      },
       "nom": "ស្តូបអនុស្សាវរីយ៍​ ២​ ធ្នូ",
       "score": 0,
       "tier": "C",
@@ -11579,6 +12508,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/5640396821",
+      "media": {
+        "alt": "Photographie de ផ្កាភ្លើង",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:D%C3%A2mrei_Mountains_2.jpg",
+        "thumb": "img/osm-node-5640396821-320.avif"
+      },
       "nom": "ផ្កាភ្លើង",
       "score": 0,
       "tier": "C",
@@ -11639,6 +12575,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/5790530348",
+      "media": {
+        "alt": "Photographie de Memorial Stupa of Diamond Bridge stampede",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Koh_Pich.jpg",
+        "thumb": "img/osm-node-5790530348-320.avif"
+      },
       "nom": "Memorial Stupa of Diamond Bridge stampede",
       "score": 0,
       "tier": "C",
@@ -11759,6 +12702,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/6139804022",
+      "media": {
+        "alt": "Photographie de បាពួន​បាន​ដំឡើង​ផ្លូវ​ចូល",
+        "auteur": "Marcin Konsek",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Thom,_Baphuon_(09).jpg",
+        "thumb": "img/osm-node-6139804022-320.avif"
+      },
       "nom": "បាពួន​បាន​ដំឡើង​ផ្លូវ​ចូល",
       "score": 0,
       "tier": "C",
@@ -11839,6 +12789,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/6165208085",
+      "media": {
+        "alt": "Photographie de Sacred Dancers of Angkor",
+        "auteur": "Willuconquer",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Funeral_stele_of_Vann_Molyvann.jpg",
+        "thumb": "img/osm-node-6165208085-320.avif"
+      },
       "nom": "Sacred Dancers of Angkor",
       "score": 0,
       "tier": "C",
@@ -11859,6 +12816,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/6205494312",
+      "media": {
+        "alt": "Photographie de Little Buddha",
+        "auteur": "Sebastian Doak",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Acanthosaura_cardamomensis_48860975.jpg",
+        "thumb": "img/osm-node-6205494312-320.avif"
+      },
       "nom": "Little Buddha",
       "score": 0,
       "tier": "C",
@@ -12059,6 +13023,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/6308020224",
+      "media": {
+        "alt": "Photographie de Epic Arts Dance, Old Cinema",
+        "auteur": "Hans A. Rosbach",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kampot_20110429-057.JPG",
+        "thumb": "img/osm-node-6308020224-320.avif"
+      },
       "nom": "Epic Arts Dance, Old Cinema",
       "score": 0,
       "tier": "C",
@@ -12139,6 +13110,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/6349199189",
+      "media": {
+        "alt": "Photographie de Damrey Joan Khla",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:05-Kampong_Thom-nX-7.jpg",
+        "thumb": "img/osm-node-6349199189-320.avif"
+      },
       "nom": "Damrey Joan Khla",
       "score": 0,
       "tier": "C",
@@ -12159,6 +13137,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/6349202235",
+      "media": {
+        "alt": "Photographie de Breastfeeding Woman",
+        "auteur": "Николай Максимович",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Siem_Reap,_Cambodia_-_panoramio_(3).jpg",
+        "thumb": "img/osm-node-6349202235-320.avif"
+      },
       "nom": "Breastfeeding Woman",
       "score": 0,
       "tier": "C",
@@ -12399,6 +13384,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/6709334354",
+      "media": {
+        "alt": "Photographie de Sosoro",
+        "auteur": "Kiensvay",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Preah_Srey_I%C3%A7anavarman_Museum.jpg",
+        "thumb": "img/osm-node-6709334354-320.avif"
+      },
       "nom": "Sosoro",
       "score": 0,
       "tier": "C",
@@ -12439,6 +13431,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/6894428260",
+      "media": {
+        "alt": "Photographie de Independence Monumet",
+        "auteur": "Fumihiko Ueno",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sangkat_Kampong_Roteh,_Krong_Stueng_Saen,_Cambodia_-_panoramio_(1).jpg",
+        "thumb": "img/osm-node-6894428260-320.avif"
+      },
       "nom": "Independence Monumet",
       "score": 0,
       "tier": "C",
@@ -12479,6 +13478,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/6971069896",
+      "media": {
+        "alt": "Photographie de Floating Village Boat Tours",
+        "auteur": "Bahnfrend",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kampong_Khleang,_2018_(02).jpg",
+        "thumb": "img/osm-node-6971069896-320.avif"
+      },
       "nom": "Floating Village Boat Tours",
       "score": 0,
       "tier": "C",
@@ -12499,6 +13505,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/6982753985",
+      "media": {
+        "alt": "Photographie de Good place for sunset",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:06-Kep_Cambodia-nX-18.jpg",
+        "thumb": "img/osm-node-6982753985-320.avif"
+      },
       "nom": "Good place for sunset",
       "score": 0,
       "tier": "C",
@@ -12559,6 +13572,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/7113078277",
+      "media": {
+        "alt": "Photographie de สถูปคู่",
+        "auteur": "Markus G. Klötzer",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Twin_Stupas_(MGK20795).jpg",
+        "thumb": "img/osm-node-7113078277-320.avif"
+      },
       "nom": "สถูปคู่",
       "score": 0,
       "tier": "C",
@@ -12619,6 +13639,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/7194871647",
+      "media": {
+        "alt": "Photographie de រង្វង់មូល ផ្តិល",
+        "auteur": "LacanAndStockhausen",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pursat_Skyline.jpg",
+        "thumb": "img/osm-node-7194871647-320.avif"
+      },
       "nom": "រង្វង់មូល ផ្តិល",
       "score": 0,
       "tier": "C",
@@ -12639,6 +13666,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/7223802718",
+      "media": {
+        "alt": "Photographie de Two Deers",
+        "auteur": "Kiensvay",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2-Deer_Garden.jpg",
+        "thumb": "img/osm-node-7223802718-320.avif"
+      },
       "nom": "Two Deers",
       "score": 0,
       "tier": "C",
@@ -12679,6 +13713,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/7341634755",
+      "media": {
+        "alt": "Photographie de Bayon Temple East Entrance",
+        "auteur": "Bahnfrend",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bayon,_2018_(02).jpg",
+        "thumb": "img/osm-node-7341634755-320.avif"
+      },
       "nom": "Bayon Temple East Entrance",
       "score": 0,
       "tier": "C",
@@ -12699,6 +13740,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/7343348848",
+      "media": {
+        "alt": "Photographie de Phimeanakas Temple West Entrance",
+        "auteur": "McKay Savage from London, UK",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cambodia_08_-_111_-_Angkor_Thom_-_Phimeanakas_(3228921900).jpg",
+        "thumb": "img/osm-node-7343348848-320.avif"
+      },
       "nom": "Phimeanakas Temple West Entrance",
       "score": 0,
       "tier": "C",
@@ -12719,6 +13767,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/7343651451",
+      "media": {
+        "alt": "Photographie de Phimeanakas Temple East Entrance",
+        "auteur": "lopsura",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%87_-_panoramio.jpg",
+        "thumb": "img/osm-node-7343651451-320.avif"
+      },
       "nom": "Phimeanakas Temple East Entrance",
       "score": 0,
       "tier": "C",
@@ -12739,6 +13794,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/7343651466",
+      "media": {
+        "alt": "Photographie de North Khleang Temple West Entrance",
+        "auteur": "Gary Todd from Xinzheng, China",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:North_Khleang,_Angkor_Thom_(9725541067).jpg",
+        "thumb": "img/osm-node-7343651466-320.avif"
+      },
       "nom": "North Khleang Temple West Entrance",
       "score": 0,
       "tier": "C",
@@ -12799,6 +13861,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/7344689779",
+      "media": {
+        "alt": "Photographie de Terrace of the Leper King East Entrance",
+        "auteur": "Marcin Konsek",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Thom,_Taras_S%C5%82oni_(40).jpg",
+        "thumb": "img/osm-node-7344689779-320.avif"
+      },
       "nom": "Terrace of the Leper King East Entrance",
       "score": 0,
       "tier": "C",
@@ -12819,6 +13888,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/7344723505",
+      "media": {
+        "alt": "Photographie de Tep Pranam Temple  East Entrance",
+        "auteur": "Marcin Konsek",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Thom,_Brama_p%C3%B3%C5%82nocna_(01).jpg",
+        "thumb": "img/osm-node-7344723505-320.avif"
+      },
       "nom": "Tep Pranam Temple  East Entrance",
       "score": 0,
       "tier": "C",
@@ -12839,6 +13915,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/7344723523",
+      "media": {
+        "alt": "Photographie de Budda",
+        "auteur": "Gary Todd from Xinzheng, China",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tep_Prenam,_Angkor_Thom_(9725646933).jpg",
+        "thumb": "img/osm-node-7344723523-320.avif"
+      },
       "nom": "Budda",
       "score": 0,
       "tier": "C",
@@ -12859,6 +13942,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/7354567961",
+      "media": {
+        "alt": "Photographie de Bakong Temple East Entrance",
+        "auteur": "Dmitry A. Mottl",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bakong_2014.JPG",
+        "thumb": "img/osm-node-7354567961-320.avif"
+      },
       "nom": "Bakong Temple East Entrance",
       "score": 0,
       "tier": "C",
@@ -12879,6 +13969,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/7490069215",
+      "media": {
+        "alt": "Photographie de Samdech Sangha Raja Jhotañano Chuon Nath",
+        "auteur": "Udo Schmidt from Deutschland",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Xylorhiza_adusta_(Wiedemann,_1819)_(5327379500).jpg",
+        "thumb": "img/osm-node-7490069215-320.avif"
+      },
       "nom": "Samdech Sangha Raja Jhotañano Chuon Nath",
       "score": 0,
       "tier": "C",
@@ -12919,6 +14016,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/7491664555",
+      "media": {
+        "alt": "Photographie de Battambang Provincial Court of frist instance",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Battambang_City_Hall.jpg",
+        "thumb": "img/osm-node-7491664555-320.avif"
+      },
       "nom": "Battambang Provincial Court of frist instance",
       "score": 0,
       "tier": "C",
@@ -13079,6 +14183,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/8123348767",
+      "media": {
+        "alt": "Photographie de ទុរេនធំ",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Baguettes_in_Kampot.jpg",
+        "thumb": "img/osm-node-8123348767-320.avif"
+      },
       "nom": "ទុរេនធំ",
       "score": 0,
       "tier": "C",
@@ -13159,6 +14270,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/8169952222",
+      "media": {
+        "alt": "Photographie de ប្រាសាទគុកព្រះធាតុ",
+        "auteur": "sophyan2005",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hunt_chay_mountine_-_panoramio.jpg",
+        "thumb": "img/osm-node-8169952222-320.avif"
+      },
       "nom": "ប្រាសាទគុកព្រះធាតុ",
       "score": 0,
       "tier": "C",
@@ -13319,6 +14437,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/8211275817",
+      "media": {
+        "alt": "Photographie de កណ្ដាល (ភូមិ)",
+        "auteur": "Olaf Tausch",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lan_Diep_02.jpg",
+        "thumb": "img/osm-node-8211275817-320.avif"
+      },
       "nom": "កណ្ដាល (ភូមិ)",
       "score": 0,
       "tier": "C",
@@ -13919,6 +15044,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/8566939117",
+      "media": {
+        "alt": "Photographie de Ta Prohm - South gate",
+        "auteur": "Saphabodi",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ta_Prohm,_2017-12-31_(013).jpg",
+        "thumb": "img/osm-node-8566939117-320.avif"
+      },
       "nom": "Ta Prohm - South gate",
       "score": 0,
       "tier": "C",
@@ -13959,6 +15091,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/8635058459",
+      "media": {
+        "alt": "Photographie de Phnom Kulen Waterfall (1st stage, small)",
+        "auteur": "Eddie Smith",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Euripus_nyctelius_64503693.jpg",
+        "thumb": "img/osm-node-8635058459-320.avif"
+      },
       "nom": "Phnom Kulen Waterfall (1st stage, small)",
       "score": 0,
       "tier": "C",
@@ -13999,6 +15138,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/8654631677",
+      "media": {
+        "alt": "Photographie de រង្វង់មូលព្រះសីវ",
+        "auteur": "Dmitry Makeev",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Waves_on_the_coast_of_Cambodia._img_080.jpg",
+        "thumb": "img/osm-node-8654631677-320.avif"
+      },
       "nom": "រង្វង់មូលព្រះសីវ",
       "score": 0,
       "tier": "C",
@@ -14199,6 +15345,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/9555221717",
+      "media": {
+        "alt": "Photographie de Bakong_BK18",
+        "auteur": "Adriaan Castermans",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prasat_Bakong_2_-_panoramio.jpg",
+        "thumb": "img/osm-node-9555221717-320.avif"
+      },
       "nom": "Bakong_BK18",
       "score": 0,
       "tier": "C",
@@ -14219,6 +15372,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/9555223317",
+      "media": {
+        "alt": "Photographie de Bakong_BK20",
+        "auteur": "Adriaan Castermans",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prasat_Bakong_School_-_panoramio.jpg",
+        "thumb": "img/osm-node-9555223317-320.avif"
+      },
       "nom": "Bakong_BK20",
       "score": 0,
       "tier": "C",
@@ -14239,6 +15399,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/9664894443",
+      "media": {
+        "alt": "Photographie de តោ (ច្រកទ្វារខាងលិច)",
+        "auteur": "Manfred Werner (User:Tsui)",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Reisfelder_Kambodscha_Angkor2001.jpg",
+        "thumb": "img/osm-node-9664894443-320.avif"
+      },
       "nom": "តោ (ច្រកទ្វារខាងលិច)",
       "score": 0,
       "tier": "C",
@@ -14259,6 +15426,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/9669431910",
+      "media": {
+        "alt": "Photographie de Unamed ruine",
+        "auteur": "lopsura",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%87_-_panoramio.jpg",
+        "thumb": "img/osm-node-9669431910-320.avif"
+      },
       "nom": "Unamed ruine",
       "score": 0,
       "tier": "C",
@@ -14499,6 +15673,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/9994090048",
+      "media": {
+        "alt": "Photographie de Angkorian Sandstone Quarry",
+        "auteur": "Aubin NORMAND",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lebadea_martha_761990540.jpg",
+        "thumb": "img/osm-node-9994090048-320.avif"
+      },
       "nom": "Angkorian Sandstone Quarry",
       "score": 0,
       "tier": "C",
@@ -14539,6 +15720,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/10316371810",
+      "media": {
+        "alt": "Photographie de Rusai Kriem Cave",
+        "auteur": "BluesyPete",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:VatBanonEscalier1.JPG",
+        "thumb": "img/osm-node-10316371810-320.avif"
+      },
       "nom": "Rusai Kriem Cave",
       "score": 0,
       "tier": "C",
@@ -14659,6 +15847,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/11012377742",
+      "media": {
+        "alt": "Photographie de Khmer Kite Museum",
+        "auteur": "trungydang",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sangkat_Tonle_Basak,_Phnom_Penh,_Cambodia_-_panoramio_(2).jpg",
+        "thumb": "img/osm-node-11012377742-320.avif"
+      },
       "nom": "Khmer Kite Museum",
       "score": 0,
       "tier": "C",
@@ -14679,6 +15874,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/11054452684",
+      "media": {
+        "alt": "Photographie de Viewpoint over Kep Beach",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:06-Kep_Beach_Cambodia-nX-20.jpg",
+        "thumb": "img/osm-node-11054452684-320.avif"
+      },
       "nom": "Viewpoint over Kep Beach",
       "score": 0,
       "tier": "C",
@@ -14699,6 +15901,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/11054470329",
+      "media": {
+        "alt": "Photographie de ខ្សែរ៉កលើដើមឈើ",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:06-Kep_Beach_Cambodia-nX-20.jpg",
+        "thumb": "img/osm-node-11054470329-320.avif"
+      },
       "nom": "ខ្សែរ៉កលើដើមឈើ",
       "score": 0,
       "tier": "C",
@@ -14759,6 +15968,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/11448932637",
+      "media": {
+        "alt": "Photographie de Touleap Scenic Train",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phnom_Penh_train_station.jpg",
+        "thumb": "img/osm-node-11448932637-320.avif"
+      },
       "nom": "Touleap Scenic Train",
       "score": 0,
       "tier": "C",
@@ -14799,6 +16015,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/11448958475",
+      "media": {
+        "alt": "Photographie de Railway Street",
+        "auteur": "U.S. Department of State from United States",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:President_Obama_at_the_ASEAN-U.S._Leaders%27_Meeting_(8200889176).jpg",
+        "thumb": "img/osm-node-11448958475-320.avif"
+      },
       "nom": "Railway Street",
       "score": 0,
       "tier": "C",
@@ -14819,6 +16042,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/11475908622",
+      "media": {
+        "alt": "Photographie de Flying dogs tree",
+        "auteur": "Dickelbers",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Government_license_plate_Cambodia_car.jpg",
+        "thumb": "img/osm-node-11475908622-320.avif"
+      },
       "nom": "Flying dogs tree",
       "score": 0,
       "tier": "C",
@@ -14839,6 +16069,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/11541154369",
+      "media": {
+        "alt": "Photographie de Klein afdak",
+        "auteur": "Aubin NORMAND",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pachliopta_aristolochiae_759576308.jpg",
+        "thumb": "img/osm-node-11541154369-320.avif"
+      },
       "nom": "Klein afdak",
       "score": 0,
       "tier": "C",
@@ -14879,6 +16116,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/11568574019",
+      "media": {
+        "alt": "Photographie de ปราสาทเขาน้อยสีีชมพูู",
+        "auteur": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prasat_Khao_Noi_(I).jpg",
+        "thumb": "img/osm-node-11568574019-320.avif"
+      },
       "nom": "ปราสาทเขาน้อยสีีชมพูู",
       "score": 0,
       "tier": "C",
@@ -14919,6 +16163,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/12006846296",
+      "media": {
+        "alt": "Photographie de សេះសមុទ្របាញ់ទឹក",
+        "auteur": "Hans A. Rosbach",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kampot_20110429-025.JPG",
+        "thumb": "img/osm-node-12006846296-320.avif"
+      },
       "nom": "សេះសមុទ្របាញ់ទឹក",
       "score": 0,
       "tier": "C",
@@ -14939,6 +16190,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/12014593972",
+      "media": {
+        "alt": "Photographie de Bokor Buddha-Statue",
+        "auteur": "rjtizard",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Delias_descombesi,_Cambodia_342636775.jpg",
+        "thumb": "img/osm-node-12014593972-320.avif"
+      },
       "nom": "Bokor Buddha-Statue",
       "score": 0,
       "tier": "C",
@@ -14979,6 +16237,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/12149307901",
+      "media": {
+        "alt": "Photographie de Langka Lane",
+        "auteur": "Marcin Konsek",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Wat_Langka_(10).jpg",
+        "thumb": "img/osm-node-12149307901-320.avif"
+      },
       "nom": "Langka Lane",
       "score": 0,
       "tier": "C",
@@ -15059,6 +16324,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/12592564828",
+      "media": {
+        "alt": "Photographie de ថ្មសុភមង្គល",
+        "auteur": "Dmitry Makeev",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Waves_on_the_coast_of_Cambodia._img_002.jpg",
+        "thumb": "img/osm-node-12592564828-320.avif"
+      },
       "nom": "ថ្មសុភមង្គល",
       "score": 0,
       "tier": "C",
@@ -15099,6 +16371,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/12679132201",
+      "media": {
+        "alt": "Photographie de KC Heritage Gallery",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phsar_Nat_4.jpg",
+        "thumb": "img/osm-node-12679132201-320.avif"
+      },
       "nom": "KC Heritage Gallery",
       "score": 0,
       "tier": "C",
@@ -15179,6 +16458,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13038175014",
+      "media": {
+        "alt": "Photographie de Stèlee commémorative des soldats cambodgiens",
+        "auteur": "Professor Cheng Ing",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Endoscopy_Surgery.jpg",
+        "thumb": "img/osm-node-13038175014-320.avif"
+      },
       "nom": "Stèlee commémorative des soldats cambodgiens",
       "score": 0,
       "tier": "C",
@@ -15239,6 +16525,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13083954143",
+      "media": {
+        "alt": "Photographie de លាភ ហេង លក់គ្រឿងសំណង់",
+        "auteur": "Kiensvay",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prek_Chrey_Market.jpg",
+        "thumb": "img/osm-node-13083954143-320.avif"
+      },
       "nom": "លាភ ហេង លក់គ្រឿងសំណង់",
       "score": 0,
       "tier": "C",
@@ -15499,6 +16792,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13329930901",
+      "media": {
+        "alt": "Photographie de រៀនភាសារុស្ស៊ី",
+        "auteur": "auteur inconnu",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4_%D0%9D%D0%BE%D0%BD%D0%B3_%D0%9D%D1%83%D1%87.jpg",
+        "thumb": "img/osm-node-13329930901-320.avif"
+      },
       "nom": "រៀនភាសារុស្ស៊ី",
       "score": 0,
       "tier": "C",
@@ -15559,6 +16859,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13411248099",
+      "media": {
+        "alt": "Photographie de Angkor Thom Depository",
+        "auteur": "Marcin Konsek",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Thom,_Baphuon_(04).jpg",
+        "thumb": "img/osm-node-13411248099-320.avif"
+      },
       "nom": "Angkor Thom Depository",
       "score": 0,
       "tier": "C",
@@ -15599,6 +16906,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13451247065",
+      "media": {
+        "alt": "Photographie de Mortar",
+        "auteur": "MoonsMoon",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Khmer_Buddha_head_sculpture.jpg",
+        "thumb": "img/osm-node-13451247065-320.avif"
+      },
       "nom": "Mortar",
       "score": 0,
       "tier": "C",
@@ -15619,6 +16933,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13535835401",
+      "media": {
+        "alt": "Photographie de Bird from weapons",
+        "auteur": "KK70088",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:3D_0963_(23625567143).jpg",
+        "thumb": "img/osm-node-13535835401-320.avif"
+      },
       "nom": "Bird from weapons",
       "score": 0,
       "tier": "C",
@@ -15699,6 +17020,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13711280647",
+      "media": {
+        "alt": "Photographie de Ostriches",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:MD_82_B_mines.jpg",
+        "thumb": "img/osm-node-13711280647-320.avif"
+      },
       "nom": "Ostriches",
       "score": 0,
       "tier": "C",
@@ -15719,6 +17047,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13711286823",
+      "media": {
+        "alt": "Photographie de Peacocks",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:MD_82_B_mines.jpg",
+        "thumb": "img/osm-node-13711286823-320.avif"
+      },
       "nom": "Peacocks",
       "score": 0,
       "tier": "C",
@@ -15739,6 +17074,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13711286824",
+      "media": {
+        "alt": "Photographie de Sopheap the Gibbon",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:MD_82_B_mines.jpg",
+        "thumb": "img/osm-node-13711286824-320.avif"
+      },
       "nom": "Sopheap the Gibbon",
       "score": 0,
       "tier": "C",
@@ -15759,6 +17101,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13711286825",
+      "media": {
+        "alt": "Photographie de Red junglefowls",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:MD_82_B_mines.jpg",
+        "thumb": "img/osm-node-13711286825-320.avif"
+      },
       "nom": "Red junglefowls",
       "score": 0,
       "tier": "C",
@@ -15779,6 +17128,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13711286826",
+      "media": {
+        "alt": "Photographie de White chickens",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:MD_82_B_mines.jpg",
+        "thumb": "img/osm-node-13711286826-320.avif"
+      },
       "nom": "White chickens",
       "score": 0,
       "tier": "C",
@@ -15799,6 +17155,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13711286951",
+      "media": {
+        "alt": "Photographie de Geese",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:MD_82_B_mines.jpg",
+        "thumb": "img/osm-node-13711286951-320.avif"
+      },
       "nom": "Geese",
       "score": 0,
       "tier": "C",
@@ -15819,6 +17182,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13711286954",
+      "media": {
+        "alt": "Photographie de Rabbits",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:MD_82_B_mines.jpg",
+        "thumb": "img/osm-node-13711286954-320.avif"
+      },
       "nom": "Rabbits",
       "score": 0,
       "tier": "C",
@@ -15839,6 +17209,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13711286955",
+      "media": {
+        "alt": "Photographie de Guinea pigs",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:MD_82_B_mines.jpg",
+        "thumb": "img/osm-node-13711286955-320.avif"
+      },
       "nom": "Guinea pigs",
       "score": 0,
       "tier": "C",
@@ -15859,6 +17236,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13711286971",
+      "media": {
+        "alt": "Photographie de Pigeons",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:MD_82_B_mines.jpg",
+        "thumb": "img/osm-node-13711286971-320.avif"
+      },
       "nom": "Pigeons",
       "score": 0,
       "tier": "C",
@@ -15879,6 +17263,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/13718113782",
+      "media": {
+        "alt": "Photographie de Iguana",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:MD_82_B_mines.jpg",
+        "thumb": "img/osm-node-13718113782-320.avif"
+      },
       "nom": "Iguana",
       "score": 0,
       "tier": "C",
@@ -15919,6 +17310,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/14030298001",
+      "media": {
+        "alt": "Photographie de ผามออีแดง",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:03_Prasat_Preah_Vihear-nX-06455.jpg",
+        "thumb": "img/osm-node-14030298001-320.avif"
+      },
       "nom": "ผามออีแดง",
       "score": 0,
       "tier": "C",
@@ -15939,6 +17337,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q62684030",
+      "media": {
+        "alt": "Photographie de Wat Damrey Sar",
+        "auteur": "Udo Schmidt from Deutschland",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Xylorhiza_adusta_(Wiedemann,_1819)_(5327379500).jpg",
+        "thumb": "img/q62684030-320.avif"
+      },
       "nom": "Wat Damrey Sar",
       "score": 0,
       "tier": "C",
@@ -15979,6 +17384,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/162891761",
+      "media": {
+        "alt": "Photographie de ปราสาทตาเมือนโต๊ด",
+        "auteur": "Paul Cornelis",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prasat_Ta_Muan,_Surin,_Thailand.jpg",
+        "thumb": "img/osm-way-162891761-320.avif"
+      },
       "nom": "ปราสาทตาเมือนโต๊ด",
       "score": 0,
       "tier": "C",
@@ -15999,6 +17411,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/170080205",
+      "media": {
+        "alt": "Photographie de Choeung Ek Skull Stupa",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stupa_Choeung_Ek.jpg",
+        "thumb": "img/osm-way-170080205-320.avif"
+      },
       "nom": "Choeung Ek Skull Stupa",
       "score": 0,
       "tier": "C",
@@ -16019,6 +17438,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/191526708",
+      "media": {
+        "alt": "Photographie de Art Market Bridge",
+        "auteur": "dalbera from Paris, France",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sculpteur_sur_bois_(Siem_Reap,_Cambodge)_(6850150108).jpg",
+        "thumb": "img/osm-way-191526708-320.avif"
+      },
       "nom": "Art Market Bridge",
       "score": 0,
       "tier": "C",
@@ -16262,6 +17688,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/222188497",
+      "media": {
+        "alt": "Photographie de Belfry",
+        "auteur": "Marcin Konsek",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Pa%C5%82ac_Kr%C3%B3lewski,_Mandapa_Satry_i_Tripitaki_(04).jpg",
+        "thumb": "img/osm-way-222188497-320.avif"
+      },
       "nom": "Belfry",
       "score": 0,
       "tier": "C",
@@ -16282,6 +17715,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/222188498",
+      "media": {
+        "alt": "Photographie de Kantha Bopha Memorial",
+        "auteur": "Olaf Tausch",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phnom_Penh_Stupa_Kantha_Bopha_01.jpg",
+        "thumb": "img/osm-way-222188498-320.avif"
+      },
       "nom": "Kantha Bopha Memorial",
       "score": 0,
       "tier": "C",
@@ -16362,6 +17802,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/258600270",
+      "media": {
+        "alt": "Photographie de Statue of King Norodom Sihanouk",
+        "auteur": "Marcin Konsek",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Skwer-park_w_centrum_miasta.jpg",
+        "thumb": "img/osm-way-258600270-320.avif"
+      },
       "nom": "Statue of King Norodom Sihanouk",
       "score": 0,
       "tier": "C",
@@ -16382,6 +17829,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/378423088",
+      "media": {
+        "alt": "Photographie de បា្រសាទធំ",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:04-Koh_Ker-nX-17.jpg",
+        "thumb": "img/osm-way-378423088-320.avif"
+      },
       "nom": "បា្រសាទធំ",
       "score": 0,
       "tier": "C",
@@ -16402,6 +17856,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/391561298",
+      "media": {
+        "alt": "Photographie de Prasat Tao",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk-nX-21.jpg",
+        "thumb": "img/osm-way-391561298-320.avif"
+      },
       "nom": "Prasat Tao",
       "score": 0,
       "tier": "C",
@@ -16422,6 +17883,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/391642135",
+      "media": {
+        "alt": "Photographie de Prasat Sambor N1",
+        "auteur": "PsamatheM",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk-nX-4.jpg",
+        "thumb": "img/osm-way-391642135-320.avif"
+      },
       "nom": "Prasat Sambor N1",
       "score": 0,
       "tier": "C",
@@ -16442,6 +17910,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/391642136",
+      "media": {
+        "alt": "Photographie de Prasat Yeah Puon",
+        "auteur": "Ms Sarah Welch",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:01222025_Sambour_S_Group_of_Hindu_temples,_Prasat_Yeah_Puon,_Central_Cambodia_033.jpg",
+        "thumb": "img/osm-way-391642136-320.avif"
+      },
       "nom": "Prasat Yeah Puon",
       "score": 0,
       "tier": "C",
@@ -16482,6 +17957,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/445943676",
+      "media": {
+        "alt": "Photographie de French Colonial Watchtower",
+        "auteur": "sophyan2005",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kom_pong_cham_porm_-_panoramio.jpg",
+        "thumb": "img/osm-way-445943676-320.avif"
+      },
       "nom": "French Colonial Watchtower",
       "score": 0,
       "tier": "C",
@@ -16502,6 +17984,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/454317471",
+      "media": {
+        "alt": "Photographie de Silk Island Garden",
+        "auteur": "MoonsMoon",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Khmer_silk_Cambodia.jpg",
+        "thumb": "img/osm-way-454317471-320.avif"
+      },
       "nom": "Silk Island Garden",
       "score": 0,
       "tier": "C",
@@ -16522,6 +18011,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/472292260",
+      "media": {
+        "alt": "Photographie de Angkor Panorama Museum (closed)",
+        "auteur": "Hans A. Rosbach",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Durian_prepare_for_sale_20110421-8.JPG",
+        "thumb": "img/osm-way-472292260-320.avif"
+      },
       "nom": "Angkor Panorama Museum (closed)",
       "score": 0,
       "tier": "C",
@@ -16562,6 +18058,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/478547486",
+      "media": {
+        "alt": "Photographie de Arc de Triomphe",
+        "auteur": "Io Herodotus",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:KohPich-2018-5.jpg",
+        "thumb": "img/osm-way-478547486-320.avif"
+      },
       "nom": "Arc de Triomphe",
       "score": 0,
       "tier": "C",
@@ -16582,6 +18085,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/489255074",
+      "media": {
+        "alt": "Photographie de Angkor Centre for Conservation of Biodiversity",
+        "auteur": "Greg Willis",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kbal_Spean_Parking_-_(greg-willis.com)_-_panoramio.jpg",
+        "thumb": "img/osm-way-489255074-320.avif"
+      },
       "nom": "Angkor Centre for Conservation of Biodiversity",
       "score": 0,
       "tier": "C",
@@ -16622,6 +18132,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/502822452",
+      "media": {
+        "alt": "Photographie de Red Khmers Museum",
+        "auteur": "Jijey",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Le_N%C3%A2ga_protecteur_de_Bouddha_Sien_reap.jpg",
+        "thumb": "img/osm-way-502822452-320.avif"
+      },
       "nom": "Red Khmers Museum",
       "score": 0,
       "tier": "C",
@@ -16642,6 +18159,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/503074884",
+      "media": {
+        "alt": "Photographie de Khamer Habitat Interpretation Center",
+        "auteur": "Oleg Kosterin",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lexias_albopunctata_albopunctata_63398948.jpg",
+        "thumb": "img/osm-way-503074884-320.avif"
+      },
       "nom": "Khamer Habitat Interpretation Center",
       "score": 0,
       "tier": "C",
@@ -16922,6 +18446,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q109583758",
+      "media": {
+        "alt": "Photographie de ស្ពានឫស្សីកោះប៉ែន",
+        "auteur": "James Antrobus",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kampong_Cham,_Cambodia._43.jpg",
+        "thumb": "img/q109583758-320.avif"
+      },
       "nom": "ស្ពានឫស្សីកោះប៉ែន",
       "score": 0,
       "tier": "C",
@@ -16962,6 +18493,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/764330236",
+      "media": {
+        "alt": "Photographie de La Seine Clock Tower",
+        "auteur": "trungydang",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sangkat_Tonle_Basak,_Phnom_Penh,_Cambodia_-_panoramio_(1).jpg",
+        "thumb": "img/osm-way-764330236-320.avif"
+      },
       "nom": "La Seine Clock Tower",
       "score": 0,
       "tier": "C",
@@ -16982,6 +18520,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/785463225",
+      "media": {
+        "alt": "Photographie de Victory Gate",
+        "auteur": "Gary Todd from Xinzheng, China",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Angkor_Thom_Victory_Gate_(9725545960).jpg",
+        "thumb": "img/osm-way-785463225-320.avif"
+      },
       "nom": "Victory Gate",
       "score": 0,
       "tier": "C",
@@ -17142,6 +18687,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/958713298",
+      "media": {
+        "alt": "Photographie de Sydney Opera",
+        "auteur": "Bunsong Kao",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:20200517_131008_Original_(1).jpg",
+        "thumb": "img/osm-way-958713298-320.avif"
+      },
       "nom": "Sydney Opera",
       "score": 0,
       "tier": "C",
@@ -17162,6 +18714,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/958714848",
+      "media": {
+        "alt": "Photographie de Windmill",
+        "auteur": "Bunsong Kao",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:20200517_131008_Original_(1).jpg",
+        "thumb": "img/osm-way-958714848-320.avif"
+      },
       "nom": "Windmill",
       "score": 0,
       "tier": "C",
@@ -17182,6 +18741,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/958715568",
+      "media": {
+        "alt": "Photographie de Elizabeth Tower",
+        "auteur": "Bunsong Kao",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:20200517_131008_Original_(1).jpg",
+        "thumb": "img/osm-way-958715568-320.avif"
+      },
       "nom": "Elizabeth Tower",
       "score": 0,
       "tier": "C",
@@ -17242,6 +18808,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/958725596",
+      "media": {
+        "alt": "Photographie de Watch- Belltower",
+        "auteur": "Bunsong Kao",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:20200517_131008_Original_(1).jpg",
+        "thumb": "img/osm-way-958725596-320.avif"
+      },
       "nom": "Watch- Belltower",
       "score": 0,
       "tier": "C",
@@ -17302,6 +18875,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/987938418",
+      "media": {
+        "alt": "Photographie de Indratataka baray",
+        "auteur": "Gary Todd from Xinzheng, China",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lolei_(9723988456).jpg",
+        "thumb": "img/osm-way-987938418-320.avif"
+      },
       "nom": "Indratataka baray",
       "score": 0,
       "tier": "C",
@@ -17342,6 +18922,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/988277100",
+      "media": {
+        "alt": "Photographie de Preah Koh",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Preah_Ko_1.jpg",
+        "thumb": "img/osm-way-988277100-320.avif"
+      },
       "nom": "Preah Koh",
       "score": 0,
       "tier": "C",
@@ -17422,6 +19009,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/996200208",
+      "media": {
+        "alt": "Photographie de Prasat Preah Stung",
+        "auteur": "Astraftis",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:PreahKhanKampongSvayBuddha.jpg",
+        "thumb": "img/osm-way-996200208-320.avif"
+      },
       "nom": "Prasat Preah Stung",
       "score": 0,
       "tier": "C",
@@ -17462,6 +19056,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/1124088487",
+      "media": {
+        "alt": "Photographie de Norea Garden",
+        "auteur": "Io Herodotus",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:KohPich2018-3.jpg",
+        "thumb": "img/osm-way-1124088487-320.avif"
+      },
       "nom": "Norea Garden",
       "score": 0,
       "tier": "C",
@@ -17502,6 +19103,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/1158882456",
+      "media": {
+        "alt": "Photographie de សារមន្ទីរខេត្តព្រៃវែង",
+        "auteur": "Adriaan Castermans",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prey_Veng_marriage_-_panoramio.jpg",
+        "thumb": "img/osm-way-1158882456-320.avif"
+      },
       "nom": "សារមន្ទីរខេត្តព្រៃវែង",
       "score": 0,
       "tier": "C",
@@ -17542,6 +19150,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/1170446199",
+      "media": {
+        "alt": "Photographie de សារមន្ទីរខេត្ត បន្ទាយមានជ័យ",
+        "auteur": "Adriaan Castermans",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Park_in_town_center_-_panoramio.jpg",
+        "thumb": "img/osm-way-1170446199-320.avif"
+      },
       "nom": "សារមន្ទីរខេត្ត បន្ទាយមានជ័យ",
       "score": 0,
       "tier": "C",
@@ -17602,6 +19217,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/1214484407",
+      "media": {
+        "alt": "Photographie de Guards House",
+        "auteur": "Aubin NORMAND",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tirumala_septentrionis,_Cambodia_768164737.jpg",
+        "thumb": "img/osm-way-1214484407-320.avif"
+      },
       "nom": "Guards House",
       "score": 0,
       "tier": "C",
@@ -17642,6 +19264,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/1254308752",
+      "media": {
+        "alt": "Photographie de Ta Keo Watermill",
+        "auteur": "Radosław Botev",
+        "licence": "CC BY 3.0 pl",
+        "source": "https://commons.wikimedia.org/wiki/File:Spean_Thma_-_Angkor_Archaeological_Park_2025_(2).jpg",
+        "thumb": "img/osm-way-1254308752-320.avif"
+      },
       "nom": "Ta Keo Watermill",
       "score": 0,
       "tier": "C",
@@ -17782,6 +19411,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:way/1550298132",
+      "media": {
+        "alt": "Photographie de Prasat Sâk Krâop",
+        "auteur": "Gary Todd from Xinzheng, China",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prasat_Bei_(9716910928).jpg",
+        "thumb": "img/osm-way-1550298132-320.avif"
+      },
       "nom": "Prasat Sâk Krâop",
       "score": 0,
       "tier": "C",
@@ -17842,6 +19478,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1860868044",
+      "media": {
+        "alt": "Photographie de Groupe Roluos",
+        "auteur": "Greg Willis from Denver, CO, usa",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bakong_-_Central_Shrine_(4192579495).jpg",
+        "thumb": "img/osm-node-1860868044-320.avif"
+      },
       "nom": "Groupe Roluos",
       "score": 0,
       "tier": "C",
@@ -17862,6 +19505,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1701970534",
+      "media": {
+        "alt": "Photographie de War museum",
+        "auteur": "Gary Todd from Xinzheng, China",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Soviet-made_Artillery_(9729591179).jpg",
+        "thumb": "img/osm-node-1701970534-320.avif"
+      },
       "nom": "War museum",
       "score": 0,
       "tier": "C",
@@ -17902,6 +19552,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/132816774",
+      "media": {
+        "alt": "Photographie de Adventures Cambodia",
+        "auteur": "Su--May from London, UK",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tropical_Breeze_Guesthouse_(10513025515).jpg",
+        "thumb": "img/osm-node-132816774-320.avif"
+      },
       "nom": "Adventures Cambodia",
       "score": 0,
       "tier": "C",
@@ -17922,6 +19579,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/764590140",
+      "media": {
+        "alt": "Photographie de Lemongrass Garden",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phsar_Nat_4.jpg",
+        "thumb": "img/osm-node-764590140-320.avif"
+      },
       "nom": "Lemongrass Garden",
       "score": 0,
       "tier": "C",
@@ -17962,6 +19626,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/974315223",
+      "media": {
+        "alt": "Photographie de Wat Langka",
+        "auteur": "trungydang",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pastuer_street_,240_street-Sangkat_Chakto_Mukh,_Phnom_Penh,_Campuchia_-_panoramio.jpg",
+        "thumb": "img/osm-node-974315223-320.avif"
+      },
       "nom": "Wat Langka",
       "score": 0,
       "tier": "C",
@@ -17982,6 +19653,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/1521715713",
+      "media": {
+        "alt": "Photographie de Sosoro Museum",
+        "auteur": "Kiensvay",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Preah_Srey_I%C3%A7anavarman_Museum.jpg",
+        "thumb": "img/osm-node-1521715713-320.avif"
+      },
       "nom": "Sosoro Museum",
       "score": 0,
       "tier": "C",
@@ -18002,6 +19680,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/4041365210",
+      "media": {
+        "alt": "Photographie de Meta House",
+        "auteur": "trungydang",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sangkat_Boeng_Reang,_Phnom_Penh,_Cambodia_-_panoramio.jpg",
+        "thumb": "img/osm-node-4041365210-320.avif"
+      },
       "nom": "Meta House",
       "score": 0,
       "tier": "C",
@@ -18022,6 +19707,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/3473649162",
+      "media": {
+        "alt": "Photographie de NagaWorld Casino",
+        "auteur": "Fumihiko Ueno",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sangkat_Tonle_Basak,_Phnom_Penh_12301,_Cambodia_-_panoramio_(6).jpg",
+        "thumb": "img/osm-node-3473649162-320.avif"
+      },
       "nom": "NagaWorld Casino",
       "score": 0,
       "tier": "C",
@@ -18082,6 +19774,13 @@
       ],
       "foule": "confidentiel",
       "id": "osm:node/2523368438",
+      "media": {
+        "alt": "Photographie de Soksabike Tours",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Battambang_Road_No_1_(4).jpg",
+        "thumb": "img/osm-node-2523368438-320.avif"
+      },
       "nom": "Soksabike Tours",
       "score": 0,
       "tier": "C",

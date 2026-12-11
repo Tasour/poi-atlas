@@ -7,11 +7,9 @@
    "id": "unesco",
    "bloquant": true,
    "libelle": "Sites UNESCO sur la carte",
-   "valeur": "8/9",
-   "ok": false,
-   "detail": [
-    "absent : baie d'Along"
-   ]
+   "valeur": "9/9",
+   "ok": true,
+   "detail": []
   },
   {
    "id": "notoriete",
@@ -39,7 +37,7 @@
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "42/42 (100 %)",
+   "valeur": "43/43 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -47,11 +45,10 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "40/42 (95 %)",
+   "valeur": "42/43 (98 %)",
    "ok": true,
    "detail": [
-    "sans image sur Commons : Grand World",
-    "sans image sur Commons : Hoi An Ancient Town"
+    "sans image sur Commons : baie d'Along"
    ]
   },
   {

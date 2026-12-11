@@ -1,7 +1,7 @@
 {
  "genere_le": "2026-12-11",
  "slug": "cambodge",
- "complet": true,
+ "complet": false,
  "lignes": [
   {
    "id": "unesco",
@@ -15,25 +15,25 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "99/99",
-   "ok": true,
-   "detail": []
+   "valeur": "82/83",
+   "ok": false,
+   "detail": [
+    "absente : parc national de Ream (Q4930573, 19 éditions)"
+   ]
   },
   {
    "id": "saturation",
    "bloquant": false,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "non mesurée",
+   "valeur": "+16.3 lieux / 100 pages sur 500 pages (1200 pages collectées) — non convergent",
    "ok": false,
-   "detail": [
-    "le run ne porte pas de mesure de saturation (fenêtre plus longue que la collecte)"
-   ]
+   "detail": []
   },
   {
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "55/55 (100 %)",
+   "valeur": "102/102 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -41,18 +41,26 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "53/55 (96 %)",
+   "valeur": "92/102 (90 %)",
    "ok": true,
    "detail": [
-    "sans image sur Commons : Cambodian Memorial Sites: From centres of repression to places of peace and r…",
-    "sans image sur Commons : Angkor"
+    "sans image sur Commons : Bamboo Train",
+    "sans image sur Commons : Fish",
+    "sans image sur Commons : Banteay Chhmar",
+    "sans image sur Commons : Sisowath Quay",
+    "sans image sur Commons : Prasat Prei Monti",
+    "sans image sur Commons : Preah Ko",
+    "sans image sur Commons : Angkor Borei Museum",
+    "sans image sur Commons : Bassac Lane",
+    "sans image sur Commons : Ta Prohm Temple",
+    "sans image sur Commons : Wat Ounalom"
    ]
   },
   {
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "19/20 (95 %)",
+   "valeur": "23/24 (96 %)",
    "ok": true,
    "detail": [
     "manquant : Galaxy Web"
@@ -63,7 +71,7 @@
   {
    "id": "listings-hors-vivier",
    "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
-   "valeur": 121
+   "valeur": 117
   },
   {
    "id": "sans-coordonnee",
@@ -74,24 +82,24 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 974
+   "valeur": 1286
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 382,
+   "valeur": 533,
    "exemple": [
+    "parc national de Ream",
     "parc zoologique de Kaoh Kong",
     "Independence beach",
     "Hawaii beach",
-    "ปราสาทเมืองต่ำ",
-    "Bia ghi công Mặt trận Cầu Kiệu"
+    "ปราสาทเมืองต่ำ"
    ]
   },
   {
    "id": "langues",
-   "libelle": "Corpus : français et anglais seulement — aucun article khmer collecté",
-   "valeur": null
+   "libelle": "Corpus : français, anglais et khmer (89 articles Wikipédia en khmer)",
+   "valeur": 89
   }
  ]
 }

@@ -61,36 +61,15 @@
         105.7,
         20.5
       ],
-      "count": 1664,
+      "count": 1649,
       "cover": "img/q630024-800.avif",
-      "invalide": {
-        "entites": 1664,
-        "exemples": [
-          {
-            "distance_km": 54.9,
-            "id": "Q25046183",
-            "nom": "Mu Ko Surin National Park"
-          },
-          {
-            "distance_km": 118.5,
-            "id": "Q2671098",
-            "nom": "Pak Ou Caves"
-          },
-          {
-            "distance_km": 84.7,
-            "id": "Q2584261",
-            "nom": "Kuang Si"
-          }
-        ],
-        "hors_pays": 11
-      },
       "maj": "2026-12-11",
       "nom": "Thaïlande",
       "slug": "thailande",
       "tiers": {
         "A": 42,
         "B": 346,
-        "C": 1276
+        "C": 1261
       }
     },
     {

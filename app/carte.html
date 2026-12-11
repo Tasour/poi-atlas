@@ -63,10 +63,6 @@
         <select id="categorie"></select>
       </label>
 
-      <label class="filtres-recherche">
-        <span class="sr">Rechercher un lieu</span>
-        <input id="recherche" type="search" placeholder="Rechercher un lieu" autocomplete="off" />
-      </label>
     </div>
 
     <p id="etat" class="etat etat-carte" role="status" aria-live="polite"></p>
@@ -76,6 +72,10 @@
         <span class="poignee-trait" aria-hidden="true"></span>
         <span id="compte">Chargement…</span>
       </button>
+      <label class="filtres-recherche panneau-recherche">
+        <span class="sr">Rechercher un lieu</span>
+        <input id="recherche" type="search" placeholder="Rechercher un lieu" autocomplete="off" />
+      </label>
       <div class="onglets" role="tablist" aria-label="Contenu du panneau">
         <button role="tab" id="onglet-lieux" aria-controls="vue-lieux" aria-selected="true" tabindex="0">
           Lieux

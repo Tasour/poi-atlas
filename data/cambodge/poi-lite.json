@@ -217,6 +217,7 @@
       ],
       "id": "osm:node/469234969",
       "nom": "Angkor Wat",
+      "thumb": "img/osm-node-469234969-320.avif",
       "tier": "A"
     },
     {
@@ -349,6 +350,7 @@
       ],
       "id": "osm:node/3568660026",
       "nom": "Palais Royal",
+      "thumb": "img/osm-node-3568660026-320.avif",
       "tier": "B"
     },
     {
@@ -436,6 +438,7 @@
       ],
       "id": "osm:node/2156711225",
       "nom": "killing fields",
+      "thumb": "img/osm-node-2156711225-320.avif",
       "tier": "B"
     },
     {
@@ -468,6 +471,7 @@
       ],
       "id": "osm:node/4279278591",
       "nom": "Pub Street",
+      "thumb": "img/osm-node-4279278591-320.avif",
       "tier": "B"
     },
     {
@@ -478,6 +482,7 @@
       ],
       "id": "osm:node/4199528958",
       "nom": "Musée National",
+      "thumb": "img/osm-node-4199528958-320.avif",
       "tier": "B"
     },
     {
@@ -531,6 +536,7 @@
       ],
       "id": "osm:node/1701558979",
       "nom": "Wat Phnom",
+      "thumb": "img/osm-node-1701558979-320.avif",
       "tier": "B"
     },
     {
@@ -629,6 +635,7 @@
       ],
       "id": "Q7186565",
       "nom": "Phnom Chhnork",
+      "thumb": "img/q7186565-320.avif",
       "tier": "B"
     },
     {
@@ -782,6 +789,7 @@
       ],
       "id": "Q134721311",
       "nom": "Cambodian Memorial Sites: From centres of repression to places of peace and r…",
+      "thumb": "img/q134721311-320.avif",
       "tier": "B"
     },
     {
@@ -802,6 +810,7 @@
       ],
       "id": "osm:node/2079233707",
       "nom": "Phare Ponleu Selpak",
+      "thumb": "img/osm-node-2079233707-320.avif",
       "tier": "B"
     },
     {
@@ -812,6 +821,7 @@
       ],
       "id": "osm:node/1753882037",
       "nom": "musée du génocide Tuol Sleng",
+      "thumb": "img/osm-node-1753882037-320.avif",
       "tier": "B"
     },
     {
@@ -834,6 +844,7 @@
       "id": "osm:way/98600288",
       "limite": 2,
       "nom": "Prasat Preah Vihear",
+      "thumb": "img/osm-way-98600288-320.avif",
       "tier": "B"
     },
     {
@@ -844,6 +855,7 @@
       ],
       "id": "osm:node/2745163247",
       "nom": "Wat Bo",
+      "thumb": "img/osm-node-2745163247-320.avif",
       "tier": "B"
     },
     {
@@ -854,6 +866,7 @@
       ],
       "id": "osm:node/798321625",
       "nom": "Wat Banan",
+      "thumb": "img/osm-node-798321625-320.avif",
       "tier": "B"
     },
     {
@@ -864,6 +877,7 @@
       ],
       "id": "osm:way/227956213",
       "nom": "ភ្នំក្រោម",
+      "thumb": "img/osm-way-227956213-320.avif",
       "tier": "B"
     },
     {
@@ -885,6 +899,7 @@
       ],
       "id": "osm:way/787662502",
       "nom": "Prasat Thom",
+      "thumb": "img/osm-way-787662502-320.avif",
       "tier": "B"
     },
     {
@@ -905,6 +920,7 @@
       ],
       "id": "osm:node/3911347264",
       "nom": "Banteay Srey",
+      "thumb": "img/osm-node-3911347264-320.avif",
       "tier": "B"
     },
     {
@@ -937,6 +953,7 @@
       ],
       "id": "osm:node/3399232518",
       "nom": "APOPO",
+      "thumb": "img/osm-node-3399232518-320.avif",
       "tier": "B"
     },
     {
@@ -1013,6 +1030,7 @@
       ],
       "id": "osm:node/110498314",
       "nom": "Ta Phrom",
+      "thumb": "img/osm-node-110498314-320.avif",
       "tier": "B"
     },
     {
@@ -1127,6 +1145,7 @@
       ],
       "id": "osm:node/3122721734",
       "nom": "Wat Botum",
+      "thumb": "img/osm-node-3122721734-320.avif",
       "tier": "C"
     },
     {
@@ -1192,6 +1211,7 @@
       ],
       "id": "osm:node/1868053519",
       "nom": "Phnom Sampeu",
+      "thumb": "img/osm-node-1868053519-320.avif",
       "tier": "C"
     },
     {
@@ -1202,6 +1222,7 @@
       ],
       "id": "osm:node/3707862494",
       "nom": "Angkor National Museum",
+      "thumb": "img/osm-node-3707862494-320.avif",
       "tier": "C"
     },
     {
@@ -1212,6 +1233,7 @@
       ],
       "id": "osm:node/840252886",
       "nom": "Landmine Museum",
+      "thumb": "img/osm-node-840252886-320.avif",
       "tier": "C"
     },
     {
@@ -1222,6 +1244,7 @@
       ],
       "id": "osm:node/196602192",
       "nom": "East Mebon",
+      "thumb": "img/osm-node-196602192-320.avif",
       "tier": "C"
     },
     {
@@ -1417,6 +1440,7 @@
       ],
       "id": "osm:node/645727695",
       "nom": "Artisans d'Angkor",
+      "thumb": "img/osm-node-645727695-320.avif",
       "tier": "C"
     },
     {
@@ -1427,6 +1451,7 @@
       ],
       "id": "osm:node/6351676158",
       "nom": "Independence Monument",
+      "thumb": "img/osm-node-6351676158-320.avif",
       "tier": "C"
     },
     {
@@ -1437,6 +1462,7 @@
       ],
       "id": "osm:way/958714564",
       "nom": "Lighthouse",
+      "thumb": "img/osm-way-958714564-320.avif",
       "tier": "C"
     },
     {
@@ -1447,6 +1473,7 @@
       ],
       "id": "osm:way/1165569951",
       "nom": "Angkor Botanical Garden",
+      "thumb": "img/osm-way-1165569951-320.avif",
       "tier": "C"
     },
     {
@@ -1457,6 +1484,7 @@
       ],
       "id": "osm:relation/6901826",
       "nom": "Angkor Night Market",
+      "thumb": "img/osm-relation-6901826-320.avif",
       "tier": "C"
     },
     {
@@ -1467,6 +1495,7 @@
       ],
       "id": "osm:node/2817950600",
       "nom": "Apsara Theatre",
+      "thumb": "img/osm-node-2817950600-320.avif",
       "tier": "C"
     },
     {
@@ -1477,6 +1506,7 @@
       ],
       "id": "osm:node/1648482697",
       "nom": "Phare The Cambodian Circus",
+      "thumb": "img/osm-node-1648482697-320.avif",
       "tier": "C"
     },
     {
@@ -1508,6 +1538,7 @@
       ],
       "id": "Q22159266",
       "nom": "Wat Kampong Tralach Leu",
+      "thumb": "img/q22159266-320.avif",
       "tier": "C"
     },
     {
@@ -1551,6 +1582,7 @@
       ],
       "id": "Q107571076",
       "nom": "Preah Norodom Sihanouk-Angkor Museum",
+      "thumb": "img/q107571076-320.avif",
       "tier": "C"
     },
     {
@@ -1561,6 +1593,7 @@
       ],
       "id": "osm:way/993603114",
       "nom": "ប្រាសាទ​ព្រៃមន្ទីរ",
+      "thumb": "img/osm-way-993603114-320.avif",
       "tier": "C"
     },
     {
@@ -1646,6 +1679,7 @@
       ],
       "id": "Q25679553",
       "nom": "Wat Svay Pope",
+      "thumb": "img/q25679553-320.avif",
       "tier": "C"
     },
     {
@@ -1666,6 +1700,7 @@
       ],
       "id": "osm:node/6349216296",
       "nom": "Garuda",
+      "thumb": "img/osm-node-6349216296-320.avif",
       "tier": "C"
     },
     {
@@ -1686,6 +1721,7 @@
       ],
       "id": "osm:node/110073117",
       "nom": "Les vieilles maisons coloniales",
+      "thumb": "img/osm-node-110073117-320.avif",
       "tier": "C"
     },
     {
@@ -1830,6 +1866,7 @@
       ],
       "id": "osm:node/2218644463",
       "nom": "Dharmasala",
+      "thumb": "img/osm-node-2218644463-320.avif",
       "tier": "C"
     },
     {
@@ -1860,6 +1897,7 @@
       ],
       "id": "osm:node/4474516289",
       "nom": "Angkor Ballon",
+      "thumb": "img/osm-node-4474516289-320.avif",
       "tier": "C"
     },
     {
@@ -1870,6 +1908,7 @@
       ],
       "id": "osm:node/4493451289",
       "nom": "នាងនាគ",
+      "thumb": "img/osm-node-4493451289-320.avif",
       "tier": "C"
     },
     {
@@ -1932,6 +1971,7 @@
       "id": "osm:node/12555869318",
       "limite": 1,
       "nom": "Shipwreck",
+      "thumb": "img/osm-node-12555869318-320.avif",
       "tier": "C"
     },
     {
@@ -1993,6 +2033,7 @@
       ],
       "id": "osm:way/391554776",
       "nom": "Prasat Sambor",
+      "thumb": "img/osm-way-391554776-320.avif",
       "tier": "C"
     },
     {
@@ -2003,6 +2044,7 @@
       ],
       "id": "osm:way/457433263",
       "nom": "Royal Gardens",
+      "thumb": "img/osm-way-457433263-320.avif",
       "tier": "C"
     },
     {
@@ -2013,6 +2055,7 @@
       ],
       "id": "osm:way/614620846",
       "nom": "Chong Kneas floating village",
+      "thumb": "img/osm-way-614620846-320.avif",
       "tier": "C"
     },
     {
@@ -2023,6 +2066,7 @@
       ],
       "id": "osm:way/806985511",
       "nom": "Lingam",
+      "thumb": "img/osm-way-806985511-320.avif",
       "tier": "C"
     },
     {
@@ -2043,6 +2087,7 @@
       ],
       "id": "osm:way/999304465",
       "nom": "ប្រាសាទភ្នំជីសូរ",
+      "thumb": "img/osm-way-999304465-320.avif",
       "tier": "C"
     },
     {
@@ -2053,6 +2098,7 @@
       ],
       "id": "osm:node/1671706481",
       "nom": "Le Psar Nat",
+      "thumb": "img/osm-node-1671706481-320.avif",
       "tier": "C"
     },
     {
@@ -2063,6 +2109,7 @@
       ],
       "id": "osm:node/2469841983",
       "nom": "Le musée de Battambang",
+      "thumb": "img/osm-node-2469841983-320.avif",
       "tier": "C"
     },
     {
@@ -2103,6 +2150,7 @@
       ],
       "id": "osm:node/3416183104",
       "nom": "Le Wat Banon",
+      "thumb": "img/osm-node-3416183104-320.avif",
       "tier": "C"
     },
     {
@@ -2113,6 +2161,7 @@
       ],
       "id": "osm:node/481249462",
       "nom": "Watkor",
+      "thumb": "img/osm-node-481249462-320.avif",
       "tier": "C"
     },
     {
@@ -2123,6 +2172,7 @@
       ],
       "id": "osm:node/3247002748",
       "nom": "Angkor Eye",
+      "thumb": "img/osm-node-3247002748-320.avif",
       "tier": "C"
     },
     {
@@ -2133,6 +2183,7 @@
       ],
       "id": "osm:node/3646308184",
       "nom": "Wat Damnak",
+      "thumb": "img/osm-node-3646308184-320.avif",
       "tier": "C"
     },
     {
@@ -2153,6 +2204,7 @@
       ],
       "id": "osm:node/1646764800",
       "nom": "Phnom Kulen Waterfall",
+      "thumb": "img/osm-node-1646764800-320.avif",
       "tier": "C"
     },
     {
@@ -2205,6 +2257,7 @@
       ],
       "id": "Q24951182",
       "nom": "Paroisse de l'enfant Jésus de Phnom Penh",
+      "thumb": "img/q24951182-320.avif",
       "tier": "C"
     },
     {
@@ -2237,6 +2290,7 @@
       ],
       "id": "Q60851924",
       "nom": "Q60851924",
+      "thumb": "img/q60851924-320.avif",
       "tier": "C"
     },
     {
@@ -2398,6 +2452,7 @@
       ],
       "id": "osm:node/325589459",
       "nom": "Historic water basin",
+      "thumb": "img/osm-node-325589459-320.avif",
       "tier": "C"
     },
     {
@@ -2468,6 +2523,7 @@
       ],
       "id": "osm:node/613272106",
       "nom": "Wat Phnom Sambok",
+      "thumb": "img/osm-node-613272106-320.avif",
       "tier": "C"
     },
     {
@@ -2498,6 +2554,7 @@
       ],
       "id": "osm:node/679494497",
       "nom": "Sambor Prei Kuk temple",
+      "thumb": "img/osm-node-679494497-320.avif",
       "tier": "C"
     },
     {
@@ -2508,6 +2565,7 @@
       ],
       "id": "osm:node/679494498",
       "nom": "Trapeang Ropeak",
+      "thumb": "img/osm-node-679494498-320.avif",
       "tier": "C"
     },
     {
@@ -2518,6 +2576,7 @@
       ],
       "id": "osm:node/679494545",
       "nom": "Boch Riam",
+      "thumb": "img/osm-node-679494545-320.avif",
       "tier": "C"
     },
     {
@@ -2528,6 +2587,7 @@
       ],
       "id": "osm:node/679494546",
       "nom": "Prasat Sambor N9",
+      "thumb": "img/osm-node-679494546-320.avif",
       "tier": "C"
     },
     {
@@ -2548,6 +2608,7 @@
       ],
       "id": "osm:node/907854557",
       "nom": "Wat Phnum Santuk",
+      "thumb": "img/osm-node-907854557-320.avif",
       "tier": "C"
     },
     {
@@ -2559,6 +2620,7 @@
       "id": "osm:node/995506416",
       "limite": 1,
       "nom": "Two Golden Lions",
+      "thumb": "img/osm-node-995506416-320.avif",
       "tier": "C"
     },
     {
@@ -2569,6 +2631,7 @@
       ],
       "id": "osm:node/999293694",
       "nom": "Phnom Kulen Waterfall (2nd stage, big)",
+      "thumb": "img/osm-node-999293694-320.avif",
       "tier": "C"
     },
     {
@@ -2579,6 +2642,7 @@
       ],
       "id": "osm:node/1058558752",
       "nom": "Prasat Sambor N10",
+      "thumb": "img/osm-node-1058558752-320.avif",
       "tier": "C"
     },
     {
@@ -2589,6 +2653,7 @@
       ],
       "id": "osm:node/1058558788",
       "nom": "Prasat Sambor N7",
+      "thumb": "img/osm-node-1058558788-320.avif",
       "tier": "C"
     },
     {
@@ -2599,6 +2664,7 @@
       ],
       "id": "osm:node/1059596386",
       "nom": "រង្វង់មូលវិស្ណុ",
+      "thumb": "img/osm-node-1059596386-320.avif",
       "tier": "C"
     },
     {
@@ -2609,6 +2675,7 @@
       ],
       "id": "osm:node/1063576333",
       "nom": "White Elephant Cave",
+      "thumb": "img/osm-node-1063576333-320.avif",
       "tier": "C"
     },
     {
@@ -2620,6 +2687,7 @@
       "id": "osm:node/1063630451",
       "limite": 1,
       "nom": "Angkor Beach Viewpoint",
+      "thumb": "img/osm-node-1063630451-320.avif",
       "tier": "C"
     },
     {
@@ -2640,6 +2708,7 @@
       ],
       "id": "osm:node/1063798531",
       "nom": "Prasat Ta Prohm",
+      "thumb": "img/osm-node-1063798531-320.avif",
       "tier": "C"
     },
     {
@@ -2650,6 +2719,7 @@
       ],
       "id": "osm:node/1154261898",
       "nom": "ហង្សមាស",
+      "thumb": "img/osm-node-1154261898-320.avif",
       "tier": "C"
     },
     {
@@ -2661,6 +2731,7 @@
       "id": "osm:node/1215235319",
       "limite": 2,
       "nom": "Old Steam Locomotive",
+      "thumb": "img/osm-node-1215235319-320.avif",
       "tier": "C"
     },
     {
@@ -2782,6 +2853,7 @@
       ],
       "id": "osm:node/1478410287",
       "nom": "The well of shadows",
+      "thumb": "img/osm-node-1478410287-320.avif",
       "tier": "C"
     },
     {
@@ -2852,6 +2924,7 @@
       ],
       "id": "osm:node/1765743313",
       "nom": "Angkor Conservancy",
+      "thumb": "img/osm-node-1765743313-320.avif",
       "tier": "C"
     },
     {
@@ -2904,6 +2977,7 @@
       ],
       "id": "osm:node/2172739895",
       "nom": "Prasat Kuk",
+      "thumb": "img/osm-node-2172739895-320.avif",
       "tier": "C"
     },
     {
@@ -3005,6 +3079,7 @@
       "id": "osm:node/2199392327",
       "limite": 3,
       "nom": "Islands View",
+      "thumb": "img/osm-node-2199392327-320.avif",
       "tier": "C"
     },
     {
@@ -3025,6 +3100,7 @@
       ],
       "id": "osm:node/2310417051",
       "nom": "Prasat Rorng Ramong",
+      "thumb": "img/osm-node-2310417051-320.avif",
       "tier": "C"
     },
     {
@@ -3046,6 +3122,7 @@
       ],
       "id": "osm:node/2423697511",
       "nom": "Ta Mok´s House",
+      "thumb": "img/osm-node-2423697511-320.avif",
       "tier": "C"
     },
     {
@@ -3076,6 +3153,7 @@
       ],
       "id": "osm:node/2625735283",
       "nom": "River Dolphins Viewing Boats",
+      "thumb": "img/osm-node-2625735283-320.avif",
       "tier": "C"
     },
     {
@@ -3156,6 +3234,7 @@
       ],
       "id": "osm:node/2807798611",
       "nom": "រូបសំណាកដូនពេញ",
+      "thumb": "img/osm-node-2807798611-320.avif",
       "tier": "C"
     },
     {
@@ -3177,6 +3256,7 @@
       ],
       "id": "osm:node/3143485032",
       "nom": "Saltworker's Monument",
+      "thumb": "img/osm-node-3143485032-320.avif",
       "tier": "C"
     },
     {
@@ -3187,6 +3267,7 @@
       ],
       "id": "osm:node/3162763564",
       "nom": "Jayavarman The 7-th",
+      "thumb": "img/osm-node-3162763564-320.avif",
       "tier": "C"
     },
     {
@@ -3197,6 +3278,7 @@
       ],
       "id": "osm:node/3194982480",
       "nom": "ទឹកធ្លាក់ ក្បាលស្ពាន",
+      "thumb": "img/osm-node-3194982480-320.avif",
       "tier": "C"
     },
     {
@@ -3207,6 +3289,7 @@
       ],
       "id": "osm:node/3210036350",
       "nom": "Concrete 'Mushroom'",
+      "thumb": "img/osm-node-3210036350-320.avif",
       "tier": "C"
     },
     {
@@ -3217,6 +3300,7 @@
       ],
       "id": "osm:node/3245708919",
       "nom": "Chitapich Mountain Big Buddha Sculpture",
+      "thumb": "img/osm-node-3245708919-320.avif",
       "tier": "C"
     },
     {
@@ -3259,6 +3343,7 @@
       "id": "osm:node/3412331605",
       "limite": 1,
       "nom": "น้ำตกคลองแก้ว",
+      "thumb": "img/osm-node-3412331605-320.avif",
       "tier": "C"
     },
     {
@@ -3339,6 +3424,7 @@
       ],
       "id": "osm:node/3710962190",
       "nom": "Preah Norodom Suramarit",
+      "thumb": "img/osm-node-3710962190-320.avif",
       "tier": "C"
     },
     {
@@ -3360,6 +3446,7 @@
       "id": "osm:node/3730618038",
       "limite": 2,
       "nom": "Windy Stone",
+      "thumb": "img/osm-node-3730618038-320.avif",
       "tier": "C"
     },
     {
@@ -3371,6 +3458,7 @@
       "id": "osm:node/3784030592",
       "limite": 3,
       "nom": "រថយន្តបុរាណ",
+      "thumb": "img/osm-node-3784030592-320.avif",
       "tier": "C"
     },
     {
@@ -3381,6 +3469,7 @@
       ],
       "id": "osm:node/3788513064",
       "nom": "រូបសំណាក សម្ដេច ជួនណាត",
+      "thumb": "img/osm-node-3788513064-320.avif",
       "tier": "C"
     },
     {
@@ -3391,6 +3480,7 @@
       ],
       "id": "osm:node/3788551869",
       "nom": "ព្រះសក្យមុនីចេតិយ",
+      "thumb": "img/osm-node-3788551869-320.avif",
       "tier": "C"
     },
     {
@@ -3401,6 +3491,7 @@
       ],
       "id": "osm:node/3793154050",
       "nom": "Prohm Bayon Statue",
+      "thumb": "img/osm-node-3793154050-320.avif",
       "tier": "C"
     },
     {
@@ -3411,6 +3502,7 @@
       ],
       "id": "osm:node/3800705415",
       "nom": "Ganesha Statue",
+      "thumb": "img/osm-node-3800705415-320.avif",
       "tier": "C"
     },
     {
@@ -3421,6 +3513,7 @@
       ],
       "id": "osm:node/3818356693",
       "nom": "Prasat Bak",
+      "thumb": "img/osm-node-3818356693-320.avif",
       "tier": "C"
     },
     {
@@ -3441,6 +3534,7 @@
       ],
       "id": "osm:node/3875836525",
       "nom": "រង្វង់មូលរាម",
+      "thumb": "img/osm-node-3875836525-320.avif",
       "tier": "C"
     },
     {
@@ -3452,6 +3546,7 @@
       "id": "osm:node/3885556358",
       "limite": 1,
       "nom": "Sreytal Waterfall (dried out)",
+      "thumb": "img/osm-node-3885556358-320.avif",
       "tier": "C"
     },
     {
@@ -3462,6 +3557,7 @@
       ],
       "id": "osm:node/3929879816",
       "nom": "រង្វង់មូលផ្សារដើមថ្កូវ",
+      "thumb": "img/osm-node-3929879816-320.avif",
       "tier": "C"
     },
     {
@@ -3472,6 +3568,7 @@
       ],
       "id": "osm:node/3947794007",
       "nom": "Prasat Sambor N8",
+      "thumb": "img/osm-node-3947794007-320.avif",
       "tier": "C"
     },
     {
@@ -3482,6 +3579,7 @@
       ],
       "id": "osm:node/3971467859",
       "nom": "Phnom Chhngok Cave Temple",
+      "thumb": "img/osm-node-3971467859-320.avif",
       "tier": "C"
     },
     {
@@ -3493,6 +3591,7 @@
       "id": "osm:node/3997187926",
       "limite": 2,
       "nom": "Dragon Head",
+      "thumb": "img/osm-node-3997187926-320.avif",
       "tier": "C"
     },
     {
@@ -3503,6 +3602,7 @@
       ],
       "id": "osm:node/4100963589",
       "nom": "Stupa of Prey Veng Province",
+      "thumb": "img/osm-node-4100963589-320.avif",
       "tier": "C"
     },
     {
@@ -3773,6 +3873,7 @@
       ],
       "id": "osm:node/4349813595",
       "nom": "Flooded Forest",
+      "thumb": "img/osm-node-4349813595-320.avif",
       "tier": "C"
     },
     {
@@ -3803,6 +3904,7 @@
       ],
       "id": "osm:node/4391233490",
       "nom": "Prasat Ta Em",
+      "thumb": "img/osm-node-4391233490-320.avif",
       "tier": "C"
     },
     {
@@ -3843,6 +3945,7 @@
       ],
       "id": "osm:node/4428740690",
       "nom": "ទឹកធ្លាក់ច្រកល្អៀង",
+      "thumb": "img/osm-node-4428740690-320.avif",
       "tier": "C"
     },
     {
@@ -3873,6 +3976,7 @@
       ],
       "id": "osm:node/4452212813",
       "nom": "MGC Asian Traditional Textiles Museum",
+      "thumb": "img/osm-node-4452212813-320.avif",
       "tier": "C"
     },
     {
@@ -3935,6 +4039,7 @@
       ],
       "id": "osm:node/4574521177",
       "nom": "អតីតរោងភាពយន្តលុច្ស",
+      "thumb": "img/osm-node-4574521177-320.avif",
       "tier": "C"
     },
     {
@@ -3945,6 +4050,7 @@
       ],
       "id": "osm:node/4574521185",
       "nom": "អតីតរោងភាពយន្តសូរីយា",
+      "thumb": "img/osm-node-4574521185-320.avif",
       "tier": "C"
     },
     {
@@ -3955,6 +4061,7 @@
       ],
       "id": "osm:node/4574522296",
       "nom": "អតីតរោងភាពយន្តវិមានទិព្",
+      "thumb": "img/osm-node-4574522296-320.avif",
       "tier": "C"
     },
     {
@@ -3975,6 +4082,7 @@
       ],
       "id": "osm:node/4574522303",
       "nom": "អតីតរោងភាពយន្តគិរីរម្យ",
+      "thumb": "img/osm-node-4574522303-320.avif",
       "tier": "C"
     },
     {
@@ -3997,6 +4105,7 @@
       "id": "osm:node/4597686502",
       "limite": 1,
       "nom": "Kep butterfly garden",
+      "thumb": "img/osm-node-4597686502-320.avif",
       "tier": "C"
     },
     {
@@ -4028,6 +4137,7 @@
       "id": "osm:node/4646432089",
       "limite": 1,
       "nom": "Kampot Viewpoint",
+      "thumb": "img/osm-node-4646432089-320.avif",
       "tier": "C"
     },
     {
@@ -4128,6 +4238,7 @@
       ],
       "id": "osm:node/4728782828",
       "nom": "Wat Phnom Sampov",
+      "thumb": "img/osm-node-4728782828-320.avif",
       "tier": "C"
     },
     {
@@ -4138,6 +4249,7 @@
       ],
       "id": "osm:node/4745409394",
       "nom": "Angkorian Statue",
+      "thumb": "img/osm-node-4745409394-320.avif",
       "tier": "C"
     },
     {
@@ -4189,6 +4301,7 @@
       "id": "osm:node/4772640619",
       "limite": 2,
       "nom": "Sunset Rock",
+      "thumb": "img/osm-node-4772640619-320.avif",
       "tier": "C"
     },
     {
@@ -4239,6 +4352,7 @@
       ],
       "id": "osm:node/4833854122",
       "nom": "សួន​ចំការ​ព្រីង",
+      "thumb": "img/osm-node-4833854122-320.avif",
       "tier": "C"
     },
     {
@@ -4508,6 +4622,7 @@
       ],
       "id": "osm:node/4911805522",
       "nom": "Preh Tuk Cave",
+      "thumb": "img/osm-node-4911805522-320.avif",
       "tier": "C"
     },
     {
@@ -4519,6 +4634,7 @@
       "id": "osm:node/4934959651",
       "limite": 3,
       "nom": "Antonov 24B Plane",
+      "thumb": "img/osm-node-4934959651-320.avif",
       "tier": "C"
     },
     {
@@ -4569,6 +4685,7 @@
       ],
       "id": "osm:node/4986363001",
       "nom": "Shapely Women Statue",
+      "thumb": "img/osm-node-4986363001-320.avif",
       "tier": "C"
     },
     {
@@ -4589,6 +4706,7 @@
       ],
       "id": "osm:node/5031436422",
       "nom": "Coloso KTV",
+      "thumb": "img/osm-node-5031436422-320.avif",
       "tier": "C"
     },
     {
@@ -4609,6 +4727,7 @@
       ],
       "id": "osm:node/5036806730",
       "nom": "ព្រះគណេស",
+      "thumb": "img/osm-node-5036806730-320.avif",
       "tier": "C"
     },
     {
@@ -4629,6 +4748,7 @@
       ],
       "id": "osm:node/5103774917",
       "nom": "Vishnu Roundabout",
+      "thumb": "img/osm-node-5103774917-320.avif",
       "tier": "C"
     },
     {
@@ -4690,6 +4810,7 @@
       ],
       "id": "osm:node/5167991824",
       "nom": "ផ្ទះទេព រមា",
+      "thumb": "img/osm-node-5167991824-320.avif",
       "tier": "C"
     },
     {
@@ -4720,6 +4841,7 @@
       ],
       "id": "osm:node/5318753022",
       "nom": "Banan Bamboo Train Station",
+      "thumb": "img/osm-node-5318753022-320.avif",
       "tier": "C"
     },
     {
@@ -4730,6 +4852,7 @@
       ],
       "id": "osm:node/5336423321",
       "nom": "មជ្ឍមណ្ឌល ត្រួតពិនិត្យសំបុត្រ",
+      "thumb": "img/osm-node-5336423321-320.avif",
       "tier": "C"
     },
     {
@@ -4750,6 +4873,7 @@
       ],
       "id": "osm:node/5367327121",
       "nom": "No Name",
+      "thumb": "img/osm-node-5367327121-320.avif",
       "tier": "C"
     },
     {
@@ -4760,6 +4884,7 @@
       ],
       "id": "osm:node/5411774721",
       "nom": "Banan Bamboo Train",
+      "thumb": "img/osm-node-5411774721-320.avif",
       "tier": "C"
     },
     {
@@ -4770,6 +4895,7 @@
       ],
       "id": "osm:node/5413926632",
       "nom": "រង្វង់មូល ជ័យវរ្ម័នទី ៧",
+      "thumb": "img/osm-node-5413926632-320.avif",
       "tier": "C"
     },
     {
@@ -4802,6 +4928,7 @@
       ],
       "id": "osm:node/5477035526",
       "nom": "Spean Prabtus",
+      "thumb": "img/osm-node-5477035526-320.avif",
       "tier": "C"
     },
     {
@@ -4832,6 +4959,7 @@
       ],
       "id": "osm:node/5499222072",
       "nom": "Змеи-наги",
+      "thumb": "img/osm-node-5499222072-320.avif",
       "tier": "C"
     },
     {
@@ -4862,6 +4990,7 @@
       ],
       "id": "osm:node/5537609996",
       "nom": "The Giant Clock of Phnom Penh",
+      "thumb": "img/osm-node-5537609996-320.avif",
       "tier": "C"
     },
     {
@@ -4882,6 +5011,7 @@
       ],
       "id": "osm:node/5561465200",
       "nom": "ស្តូបអនុស្សាវរីយ៍​ ២​ ធ្នូ",
+      "thumb": "img/osm-node-5561465200-320.avif",
       "tier": "C"
     },
     {
@@ -4963,6 +5093,7 @@
       ],
       "id": "osm:node/5640396821",
       "nom": "ផ្កាភ្លើង",
+      "thumb": "img/osm-node-5640396821-320.avif",
       "tier": "C"
     },
     {
@@ -4993,6 +5124,7 @@
       ],
       "id": "osm:node/5790530348",
       "nom": "Memorial Stupa of Diamond Bridge stampede",
+      "thumb": "img/osm-node-5790530348-320.avif",
       "tier": "C"
     },
     {
@@ -5053,6 +5185,7 @@
       ],
       "id": "osm:node/6139804022",
       "nom": "បាពួន​បាន​ដំឡើង​ផ្លូវ​ចូល",
+      "thumb": "img/osm-node-6139804022-320.avif",
       "tier": "C"
     },
     {
@@ -5093,6 +5226,7 @@
       ],
       "id": "osm:node/6165208085",
       "nom": "Sacred Dancers of Angkor",
+      "thumb": "img/osm-node-6165208085-320.avif",
       "tier": "C"
     },
     {
@@ -5104,6 +5238,7 @@
       "id": "osm:node/6205494312",
       "limite": 2,
       "nom": "Little Buddha",
+      "thumb": "img/osm-node-6205494312-320.avif",
       "tier": "C"
     },
     {
@@ -5205,6 +5340,7 @@
       ],
       "id": "osm:node/6308020224",
       "nom": "Epic Arts Dance, Old Cinema",
+      "thumb": "img/osm-node-6308020224-320.avif",
       "tier": "C"
     },
     {
@@ -5245,6 +5381,7 @@
       ],
       "id": "osm:node/6349199189",
       "nom": "Damrey Joan Khla",
+      "thumb": "img/osm-node-6349199189-320.avif",
       "tier": "C"
     },
     {
@@ -5255,6 +5392,7 @@
       ],
       "id": "osm:node/6349202235",
       "nom": "Breastfeeding Woman",
+      "thumb": "img/osm-node-6349202235-320.avif",
       "tier": "C"
     },
     {
@@ -5375,6 +5513,7 @@
       ],
       "id": "osm:node/6709334354",
       "nom": "Sosoro",
+      "thumb": "img/osm-node-6709334354-320.avif",
       "tier": "C"
     },
     {
@@ -5395,6 +5534,7 @@
       ],
       "id": "osm:node/6894428260",
       "nom": "Independence Monumet",
+      "thumb": "img/osm-node-6894428260-320.avif",
       "tier": "C"
     },
     {
@@ -5415,6 +5555,7 @@
       ],
       "id": "osm:node/6971069896",
       "nom": "Floating Village Boat Tours",
+      "thumb": "img/osm-node-6971069896-320.avif",
       "tier": "C"
     },
     {
@@ -5426,6 +5567,7 @@
       "id": "osm:node/6982753985",
       "limite": 3,
       "nom": "Good place for sunset",
+      "thumb": "img/osm-node-6982753985-320.avif",
       "tier": "C"
     },
     {
@@ -5457,6 +5599,7 @@
       "id": "osm:node/7113078277",
       "limite": 1,
       "nom": "สถูปคู่",
+      "thumb": "img/osm-node-7113078277-320.avif",
       "tier": "C"
     },
     {
@@ -5487,6 +5630,7 @@
       ],
       "id": "osm:node/7194871647",
       "nom": "រង្វង់មូល ផ្តិល",
+      "thumb": "img/osm-node-7194871647-320.avif",
       "tier": "C"
     },
     {
@@ -5497,6 +5641,7 @@
       ],
       "id": "osm:node/7223802718",
       "nom": "Two Deers",
+      "thumb": "img/osm-node-7223802718-320.avif",
       "tier": "C"
     },
     {
@@ -5517,6 +5662,7 @@
       ],
       "id": "osm:node/7341634755",
       "nom": "Bayon Temple East Entrance",
+      "thumb": "img/osm-node-7341634755-320.avif",
       "tier": "C"
     },
     {
@@ -5527,6 +5673,7 @@
       ],
       "id": "osm:node/7343348848",
       "nom": "Phimeanakas Temple West Entrance",
+      "thumb": "img/osm-node-7343348848-320.avif",
       "tier": "C"
     },
     {
@@ -5537,6 +5684,7 @@
       ],
       "id": "osm:node/7343651451",
       "nom": "Phimeanakas Temple East Entrance",
+      "thumb": "img/osm-node-7343651451-320.avif",
       "tier": "C"
     },
     {
@@ -5547,6 +5695,7 @@
       ],
       "id": "osm:node/7343651466",
       "nom": "North Khleang Temple West Entrance",
+      "thumb": "img/osm-node-7343651466-320.avif",
       "tier": "C"
     },
     {
@@ -5577,6 +5726,7 @@
       ],
       "id": "osm:node/7344689779",
       "nom": "Terrace of the Leper King East Entrance",
+      "thumb": "img/osm-node-7344689779-320.avif",
       "tier": "C"
     },
     {
@@ -5587,6 +5737,7 @@
       ],
       "id": "osm:node/7344723505",
       "nom": "Tep Pranam Temple  East Entrance",
+      "thumb": "img/osm-node-7344723505-320.avif",
       "tier": "C"
     },
     {
@@ -5597,6 +5748,7 @@
       ],
       "id": "osm:node/7344723523",
       "nom": "Budda",
+      "thumb": "img/osm-node-7344723523-320.avif",
       "tier": "C"
     },
     {
@@ -5607,6 +5759,7 @@
       ],
       "id": "osm:node/7354567961",
       "nom": "Bakong Temple East Entrance",
+      "thumb": "img/osm-node-7354567961-320.avif",
       "tier": "C"
     },
     {
@@ -5617,6 +5770,7 @@
       ],
       "id": "osm:node/7490069215",
       "nom": "Samdech Sangha Raja Jhotañano Chuon Nath",
+      "thumb": "img/osm-node-7490069215-320.avif",
       "tier": "C"
     },
     {
@@ -5637,6 +5791,7 @@
       ],
       "id": "osm:node/7491664555",
       "nom": "Battambang Provincial Court of frist instance",
+      "thumb": "img/osm-node-7491664555-320.avif",
       "tier": "C"
     },
     {
@@ -5717,6 +5872,7 @@
       ],
       "id": "osm:node/8123348767",
       "nom": "ទុរេនធំ",
+      "thumb": "img/osm-node-8123348767-320.avif",
       "tier": "C"
     },
     {
@@ -5757,6 +5913,7 @@
       ],
       "id": "osm:node/8169952222",
       "nom": "ប្រាសាទគុកព្រះធាតុ",
+      "thumb": "img/osm-node-8169952222-320.avif",
       "tier": "C"
     },
     {
@@ -5837,6 +5994,7 @@
       ],
       "id": "osm:node/8211275817",
       "nom": "កណ្ដាល (ភូមិ)",
+      "thumb": "img/osm-node-8211275817-320.avif",
       "tier": "C"
     },
     {
@@ -6138,6 +6296,7 @@
       ],
       "id": "osm:node/8566939117",
       "nom": "Ta Prohm - South gate",
+      "thumb": "img/osm-node-8566939117-320.avif",
       "tier": "C"
     },
     {
@@ -6158,6 +6317,7 @@
       ],
       "id": "osm:node/8635058459",
       "nom": "Phnom Kulen Waterfall (1st stage, small)",
+      "thumb": "img/osm-node-8635058459-320.avif",
       "tier": "C"
     },
     {
@@ -6180,6 +6340,7 @@
       "id": "osm:node/8654631677",
       "limite": 0,
       "nom": "រង្វង់មូលព្រះសីវ",
+      "thumb": "img/osm-node-8654631677-320.avif",
       "tier": "C"
     },
     {
@@ -6281,6 +6442,7 @@
       ],
       "id": "osm:node/9555221717",
       "nom": "Bakong_BK18",
+      "thumb": "img/osm-node-9555221717-320.avif",
       "tier": "C"
     },
     {
@@ -6291,6 +6453,7 @@
       ],
       "id": "osm:node/9555223317",
       "nom": "Bakong_BK20",
+      "thumb": "img/osm-node-9555223317-320.avif",
       "tier": "C"
     },
     {
@@ -6301,6 +6464,7 @@
       ],
       "id": "osm:node/9664894443",
       "nom": "តោ (ច្រកទ្វារខាងលិច)",
+      "thumb": "img/osm-node-9664894443-320.avif",
       "tier": "C"
     },
     {
@@ -6311,6 +6475,7 @@
       ],
       "id": "osm:node/9669431910",
       "nom": "Unamed ruine",
+      "thumb": "img/osm-node-9669431910-320.avif",
       "tier": "C"
     },
     {
@@ -6432,6 +6597,7 @@
       ],
       "id": "osm:node/9994090048",
       "nom": "Angkorian Sandstone Quarry",
+      "thumb": "img/osm-node-9994090048-320.avif",
       "tier": "C"
     },
     {
@@ -6452,6 +6618,7 @@
       ],
       "id": "osm:node/10316371810",
       "nom": "Rusai Kriem Cave",
+      "thumb": "img/osm-node-10316371810-320.avif",
       "tier": "C"
     },
     {
@@ -6512,6 +6679,7 @@
       ],
       "id": "osm:node/11012377742",
       "nom": "Khmer Kite Museum",
+      "thumb": "img/osm-node-11012377742-320.avif",
       "tier": "C"
     },
     {
@@ -6523,6 +6691,7 @@
       "id": "osm:node/11054452684",
       "limite": 3,
       "nom": "Viewpoint over Kep Beach",
+      "thumb": "img/osm-node-11054452684-320.avif",
       "tier": "C"
     },
     {
@@ -6534,6 +6703,7 @@
       "id": "osm:node/11054470329",
       "limite": 3,
       "nom": "ខ្សែរ៉កលើដើមឈើ",
+      "thumb": "img/osm-node-11054470329-320.avif",
       "tier": "C"
     },
     {
@@ -6564,6 +6734,7 @@
       ],
       "id": "osm:node/11448932637",
       "nom": "Touleap Scenic Train",
+      "thumb": "img/osm-node-11448932637-320.avif",
       "tier": "C"
     },
     {
@@ -6584,6 +6755,7 @@
       ],
       "id": "osm:node/11448958475",
       "nom": "Railway Street",
+      "thumb": "img/osm-node-11448958475-320.avif",
       "tier": "C"
     },
     {
@@ -6594,6 +6766,7 @@
       ],
       "id": "osm:node/11475908622",
       "nom": "Flying dogs tree",
+      "thumb": "img/osm-node-11475908622-320.avif",
       "tier": "C"
     },
     {
@@ -6605,6 +6778,7 @@
       "id": "osm:node/11541154369",
       "limite": 2,
       "nom": "Klein afdak",
+      "thumb": "img/osm-node-11541154369-320.avif",
       "tier": "C"
     },
     {
@@ -6626,6 +6800,7 @@
       "id": "osm:node/11568574019",
       "limite": 0,
       "nom": "ปราสาทเขาน้อยสีีชมพูู",
+      "thumb": "img/osm-node-11568574019-320.avif",
       "tier": "C"
     },
     {
@@ -6646,6 +6821,7 @@
       ],
       "id": "osm:node/12006846296",
       "nom": "សេះសមុទ្របាញ់ទឹក",
+      "thumb": "img/osm-node-12006846296-320.avif",
       "tier": "C"
     },
     {
@@ -6656,6 +6832,7 @@
       ],
       "id": "osm:node/12014593972",
       "nom": "Bokor Buddha-Statue",
+      "thumb": "img/osm-node-12014593972-320.avif",
       "tier": "C"
     },
     {
@@ -6676,6 +6853,7 @@
       ],
       "id": "osm:node/12149307901",
       "nom": "Langka Lane",
+      "thumb": "img/osm-node-12149307901-320.avif",
       "tier": "C"
     },
     {
@@ -6720,6 +6898,7 @@
       "id": "osm:node/12592564828",
       "limite": 2,
       "nom": "ថ្មសុភមង្គល",
+      "thumb": "img/osm-node-12592564828-320.avif",
       "tier": "C"
     },
     {
@@ -6740,6 +6919,7 @@
       ],
       "id": "osm:node/12679132201",
       "nom": "KC Heritage Gallery",
+      "thumb": "img/osm-node-12679132201-320.avif",
       "tier": "C"
     },
     {
@@ -6781,6 +6961,7 @@
       ],
       "id": "osm:node/13038175014",
       "nom": "Stèlee commémorative des soldats cambodgiens",
+      "thumb": "img/osm-node-13038175014-320.avif",
       "tier": "C"
     },
     {
@@ -6811,6 +6992,7 @@
       ],
       "id": "osm:node/13083954143",
       "nom": "លាភ ហេង លក់គ្រឿងសំណង់",
+      "thumb": "img/osm-node-13083954143-320.avif",
       "tier": "C"
     },
     {
@@ -6941,6 +7123,7 @@
       ],
       "id": "osm:node/13329930901",
       "nom": "រៀនភាសារុស្ស៊ី",
+      "thumb": "img/osm-node-13329930901-320.avif",
       "tier": "C"
     },
     {
@@ -6971,6 +7154,7 @@
       ],
       "id": "osm:node/13411248099",
       "nom": "Angkor Thom Depository",
+      "thumb": "img/osm-node-13411248099-320.avif",
       "tier": "C"
     },
     {
@@ -6991,6 +7175,7 @@
       ],
       "id": "osm:node/13451247065",
       "nom": "Mortar",
+      "thumb": "img/osm-node-13451247065-320.avif",
       "tier": "C"
     },
     {
@@ -7001,6 +7186,7 @@
       ],
       "id": "osm:node/13535835401",
       "nom": "Bird from weapons",
+      "thumb": "img/osm-node-13535835401-320.avif",
       "tier": "C"
     },
     {
@@ -7042,6 +7228,7 @@
       ],
       "id": "osm:node/13711280647",
       "nom": "Ostriches",
+      "thumb": "img/osm-node-13711280647-320.avif",
       "tier": "C"
     },
     {
@@ -7052,6 +7239,7 @@
       ],
       "id": "osm:node/13711286823",
       "nom": "Peacocks",
+      "thumb": "img/osm-node-13711286823-320.avif",
       "tier": "C"
     },
     {
@@ -7062,6 +7250,7 @@
       ],
       "id": "osm:node/13711286824",
       "nom": "Sopheap the Gibbon",
+      "thumb": "img/osm-node-13711286824-320.avif",
       "tier": "C"
     },
     {
@@ -7072,6 +7261,7 @@
       ],
       "id": "osm:node/13711286825",
       "nom": "Red junglefowls",
+      "thumb": "img/osm-node-13711286825-320.avif",
       "tier": "C"
     },
     {
@@ -7082,6 +7272,7 @@
       ],
       "id": "osm:node/13711286826",
       "nom": "White chickens",
+      "thumb": "img/osm-node-13711286826-320.avif",
       "tier": "C"
     },
     {
@@ -7092,6 +7283,7 @@
       ],
       "id": "osm:node/13711286951",
       "nom": "Geese",
+      "thumb": "img/osm-node-13711286951-320.avif",
       "tier": "C"
     },
     {
@@ -7102,6 +7294,7 @@
       ],
       "id": "osm:node/13711286954",
       "nom": "Rabbits",
+      "thumb": "img/osm-node-13711286954-320.avif",
       "tier": "C"
     },
     {
@@ -7112,6 +7305,7 @@
       ],
       "id": "osm:node/13711286955",
       "nom": "Guinea pigs",
+      "thumb": "img/osm-node-13711286955-320.avif",
       "tier": "C"
     },
     {
@@ -7122,6 +7316,7 @@
       ],
       "id": "osm:node/13711286971",
       "nom": "Pigeons",
+      "thumb": "img/osm-node-13711286971-320.avif",
       "tier": "C"
     },
     {
@@ -7132,6 +7327,7 @@
       ],
       "id": "osm:node/13718113782",
       "nom": "Iguana",
+      "thumb": "img/osm-node-13718113782-320.avif",
       "tier": "C"
     },
     {
@@ -7153,6 +7349,7 @@
       "id": "osm:node/14030298001",
       "limite": 1,
       "nom": "ผามออีแดง",
+      "thumb": "img/osm-node-14030298001-320.avif",
       "tier": "C"
     },
     {
@@ -7163,6 +7360,7 @@
       ],
       "id": "Q62684030",
       "nom": "Wat Damrey Sar",
+      "thumb": "img/q62684030-320.avif",
       "tier": "C"
     },
     {
@@ -7184,6 +7382,7 @@
       "id": "osm:way/162891761",
       "limite": 1,
       "nom": "ปราสาทตาเมือนโต๊ด",
+      "thumb": "img/osm-way-162891761-320.avif",
       "tier": "C"
     },
     {
@@ -7194,6 +7393,7 @@
       ],
       "id": "osm:way/170080205",
       "nom": "Choeung Ek Skull Stupa",
+      "thumb": "img/osm-way-170080205-320.avif",
       "tier": "C"
     },
     {
@@ -7204,6 +7404,7 @@
       ],
       "id": "osm:way/191526708",
       "nom": "Art Market Bridge",
+      "thumb": "img/osm-way-191526708-320.avif",
       "tier": "C"
     },
     {
@@ -7324,6 +7525,7 @@
       ],
       "id": "osm:way/222188497",
       "nom": "Belfry",
+      "thumb": "img/osm-way-222188497-320.avif",
       "tier": "C"
     },
     {
@@ -7334,6 +7536,7 @@
       ],
       "id": "osm:way/222188498",
       "nom": "Kantha Bopha Memorial",
+      "thumb": "img/osm-way-222188498-320.avif",
       "tier": "C"
     },
     {
@@ -7374,6 +7577,7 @@
       ],
       "id": "osm:way/258600270",
       "nom": "Statue of King Norodom Sihanouk",
+      "thumb": "img/osm-way-258600270-320.avif",
       "tier": "C"
     },
     {
@@ -7384,6 +7588,7 @@
       ],
       "id": "osm:way/378423088",
       "nom": "បា្រសាទធំ",
+      "thumb": "img/osm-way-378423088-320.avif",
       "tier": "C"
     },
     {
@@ -7394,6 +7599,7 @@
       ],
       "id": "osm:way/391561298",
       "nom": "Prasat Tao",
+      "thumb": "img/osm-way-391561298-320.avif",
       "tier": "C"
     },
     {
@@ -7404,6 +7610,7 @@
       ],
       "id": "osm:way/391642135",
       "nom": "Prasat Sambor N1",
+      "thumb": "img/osm-way-391642135-320.avif",
       "tier": "C"
     },
     {
@@ -7414,6 +7621,7 @@
       ],
       "id": "osm:way/391642136",
       "nom": "Prasat Yeah Puon",
+      "thumb": "img/osm-way-391642136-320.avif",
       "tier": "C"
     },
     {
@@ -7434,6 +7642,7 @@
       ],
       "id": "osm:way/445943676",
       "nom": "French Colonial Watchtower",
+      "thumb": "img/osm-way-445943676-320.avif",
       "tier": "C"
     },
     {
@@ -7444,6 +7653,7 @@
       ],
       "id": "osm:way/454317471",
       "nom": "Silk Island Garden",
+      "thumb": "img/osm-way-454317471-320.avif",
       "tier": "C"
     },
     {
@@ -7454,6 +7664,7 @@
       ],
       "id": "osm:way/472292260",
       "nom": "Angkor Panorama Museum (closed)",
+      "thumb": "img/osm-way-472292260-320.avif",
       "tier": "C"
     },
     {
@@ -7474,6 +7685,7 @@
       ],
       "id": "osm:way/478547486",
       "nom": "Arc de Triomphe",
+      "thumb": "img/osm-way-478547486-320.avif",
       "tier": "C"
     },
     {
@@ -7484,6 +7696,7 @@
       ],
       "id": "osm:way/489255074",
       "nom": "Angkor Centre for Conservation of Biodiversity",
+      "thumb": "img/osm-way-489255074-320.avif",
       "tier": "C"
     },
     {
@@ -7505,6 +7718,7 @@
       ],
       "id": "osm:way/502822452",
       "nom": "Red Khmers Museum",
+      "thumb": "img/osm-way-502822452-320.avif",
       "tier": "C"
     },
     {
@@ -7515,6 +7729,7 @@
       ],
       "id": "osm:way/503074884",
       "nom": "Khamer Habitat Interpretation Center",
+      "thumb": "img/osm-way-503074884-320.avif",
       "tier": "C"
     },
     {
@@ -7656,6 +7871,7 @@
       ],
       "id": "Q109583758",
       "nom": "ស្ពានឫស្សីកោះប៉ែន",
+      "thumb": "img/q109583758-320.avif",
       "tier": "C"
     },
     {
@@ -7677,6 +7893,7 @@
       ],
       "id": "osm:way/764330236",
       "nom": "La Seine Clock Tower",
+      "thumb": "img/osm-way-764330236-320.avif",
       "tier": "C"
     },
     {
@@ -7687,6 +7904,7 @@
       ],
       "id": "osm:way/785463225",
       "nom": "Victory Gate",
+      "thumb": "img/osm-way-785463225-320.avif",
       "tier": "C"
     },
     {
@@ -7767,6 +7985,7 @@
       ],
       "id": "osm:way/958713298",
       "nom": "Sydney Opera",
+      "thumb": "img/osm-way-958713298-320.avif",
       "tier": "C"
     },
     {
@@ -7777,6 +7996,7 @@
       ],
       "id": "osm:way/958714848",
       "nom": "Windmill",
+      "thumb": "img/osm-way-958714848-320.avif",
       "tier": "C"
     },
     {
@@ -7787,6 +8007,7 @@
       ],
       "id": "osm:way/958715568",
       "nom": "Elizabeth Tower",
+      "thumb": "img/osm-way-958715568-320.avif",
       "tier": "C"
     },
     {
@@ -7817,6 +8038,7 @@
       ],
       "id": "osm:way/958725596",
       "nom": "Watch- Belltower",
+      "thumb": "img/osm-way-958725596-320.avif",
       "tier": "C"
     },
     {
@@ -7847,6 +8069,7 @@
       ],
       "id": "osm:way/987938418",
       "nom": "Indratataka baray",
+      "thumb": "img/osm-way-987938418-320.avif",
       "tier": "C"
     },
     {
@@ -7867,6 +8090,7 @@
       ],
       "id": "osm:way/988277100",
       "nom": "Preah Koh",
+      "thumb": "img/osm-way-988277100-320.avif",
       "tier": "C"
     },
     {
@@ -7907,6 +8131,7 @@
       ],
       "id": "osm:way/996200208",
       "nom": "Prasat Preah Stung",
+      "thumb": "img/osm-way-996200208-320.avif",
       "tier": "C"
     },
     {
@@ -7927,6 +8152,7 @@
       ],
       "id": "osm:way/1124088487",
       "nom": "Norea Garden",
+      "thumb": "img/osm-way-1124088487-320.avif",
       "tier": "C"
     },
     {
@@ -7947,6 +8173,7 @@
       ],
       "id": "osm:way/1158882456",
       "nom": "សារមន្ទីរខេត្តព្រៃវែង",
+      "thumb": "img/osm-way-1158882456-320.avif",
       "tier": "C"
     },
     {
@@ -7967,6 +8194,7 @@
       ],
       "id": "osm:way/1170446199",
       "nom": "សារមន្ទីរខេត្ត បន្ទាយមានជ័យ",
+      "thumb": "img/osm-way-1170446199-320.avif",
       "tier": "C"
     },
     {
@@ -7997,6 +8225,7 @@
       ],
       "id": "osm:way/1214484407",
       "nom": "Guards House",
+      "thumb": "img/osm-way-1214484407-320.avif",
       "tier": "C"
     },
     {
@@ -8017,6 +8246,7 @@
       ],
       "id": "osm:way/1254308752",
       "nom": "Ta Keo Watermill",
+      "thumb": "img/osm-way-1254308752-320.avif",
       "tier": "C"
     },
     {
@@ -8089,6 +8319,7 @@
       ],
       "id": "osm:way/1550298132",
       "nom": "Prasat Sâk Krâop",
+      "thumb": "img/osm-way-1550298132-320.avif",
       "tier": "C"
     },
     {
@@ -8119,6 +8350,7 @@
       ],
       "id": "osm:node/1860868044",
       "nom": "Groupe Roluos",
+      "thumb": "img/osm-node-1860868044-320.avif",
       "tier": "C"
     },
     {
@@ -8129,6 +8361,7 @@
       ],
       "id": "osm:node/1701970534",
       "nom": "War museum",
+      "thumb": "img/osm-node-1701970534-320.avif",
       "tier": "C"
     },
     {
@@ -8149,6 +8382,7 @@
       ],
       "id": "osm:node/132816774",
       "nom": "Adventures Cambodia",
+      "thumb": "img/osm-node-132816774-320.avif",
       "tier": "C"
     },
     {
@@ -8159,6 +8393,7 @@
       ],
       "id": "osm:node/764590140",
       "nom": "Lemongrass Garden",
+      "thumb": "img/osm-node-764590140-320.avif",
       "tier": "C"
     },
     {
@@ -8179,6 +8414,7 @@
       ],
       "id": "osm:node/974315223",
       "nom": "Wat Langka",
+      "thumb": "img/osm-node-974315223-320.avif",
       "tier": "C"
     },
     {
@@ -8189,6 +8425,7 @@
       ],
       "id": "osm:node/1521715713",
       "nom": "Sosoro Museum",
+      "thumb": "img/osm-node-1521715713-320.avif",
       "tier": "C"
     },
     {
@@ -8199,6 +8436,7 @@
       ],
       "id": "osm:node/4041365210",
       "nom": "Meta House",
+      "thumb": "img/osm-node-4041365210-320.avif",
       "tier": "C"
     },
     {
@@ -8209,6 +8447,7 @@
       ],
       "id": "osm:node/3473649162",
       "nom": "NagaWorld Casino",
+      "thumb": "img/osm-node-3473649162-320.avif",
       "tier": "C"
     },
     {
@@ -8239,6 +8478,7 @@
       ],
       "id": "osm:node/2523368438",
       "nom": "Soksabike Tours",
+      "thumb": "img/osm-node-2523368438-320.avif",
       "tier": "C"
     }
   ],

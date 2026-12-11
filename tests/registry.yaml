@@ -2292,3 +2292,85 @@ features:
       - "tests/unit/projets.test.mjs::la saturation n est plus bloquante : un corpus non converge ne degrade pas le label"
     preuve: docs/evidence/P46-label.md
     garde: "La Malaisie n avait que 9 images et 0 resume sur 1 628 lieux, sans que rien ne le signale"
+
+  # ---- P47 · contrôles de carte et recherche ---------------------------------
+  - id: FEAT-470
+    phase: P47
+    titre: "Le focus pays se coupe et se remet sans recharger la carte"
+    statut: done
+    tests:
+      - "tests/e2e/carte-calques.test.mjs::le focus pays masque puis révèle les voisins"
+    preuve: docs/evidence/T1-malaisie-distant.png
+    garde: "Un voile qu on ne peut pas desactiver empeche de regarder le pays voisin"
+
+  - id: FEAT-471
+    phase: P47
+    titre: "Le regroupement se coupe sans perdre les points ni les couches"
+    statut: done
+    tests:
+      - "tests/e2e/carte-calques.test.mjs::le regroupement se coupe sans perdre les points ni les couches"
+    preuve: null
+    garde: "Recreer une source efface ses couches : le premier clic vidait la carte"
+
+  - id: FEAT-472
+    phase: P47
+    titre: "La minimap situe la vue dans le pays et suit le zoom"
+    statut: done
+    tests:
+      - tests/e2e/carte-calques.test.mjs::la minimap dessine le pays et suit la vue
+    preuve: docs/evidence/T9-minimap.png
+    garde: "Une minimap figee ne sert a rien"
+
+  - id: FEAT-473
+    phase: P47
+    titre: "Un clic hors d une fenetre la ferme"
+    statut: done
+    tests:
+      - tests/e2e/carte-calques.test.mjs::un clic hors de la fenêtre la ferme
+    preuve: null
+    garde: "Un dialogue qu on ne peut fermer qu au clavier est un piege"
+
+  - id: FEAT-474
+    phase: P47
+    titre: "Le dezoom minimal laisse voir tout le pays"
+    statut: done
+    tests:
+      - "tests/e2e/carte-calques.test.mjs::le dézoom minimal laisse voir tout le pays"
+    preuve: docs/evidence/T9-minimap.png
+    garde: "maxBounds releve le zoom minimal : garder les deux bridait le recul"
+
+  - id: FEAT-475
+    phase: P47
+    titre: "La recherche regarde le resume et les alias, pas seulement le nom"
+    statut: done
+    tests:
+      - "tests/unit/filtres.test.mjs::la recherche regarde aussi le résumé et les alias"
+    preuve: null
+    garde: "Chercher un theme ne doit pas demander de connaitre le nom exact"
+
+  - id: FEAT-476
+    phase: P47
+    titre: "La liste est plafonnee et annonce le reste"
+    statut: done
+    tests:
+      - tests/e2e/carte.test.mjs::le filtre de tier reduit la source et met a jour le hash
+    preuve: null
+    garde: "1 664 lignes re-peintes a chaque frappe bloquent la saisie"
+
+  - id: FEAT-477
+    phase: P47
+    titre: "Une photo Commons geolocalisee comble les fiches sans image"
+    statut: done
+    tests:
+      - tests/contract/generated.test.mjs::le meta compte les trous reels, sans les inventer
+    preuve: null
+    garde: "Une photo sans licence exploitable ne vaut pas mieux que pas de photo"
+
+  - id: FEAT-478
+    phase: P47
+    titre: "L itineraire est recalcule apres une campagne qui apporte du neuf"
+    statut: done
+    tests:
+      - "tests/unit/jours.test.mjs::v2 : chaque étape porte son mode, sa distance, sa durée et ses heures"
+    preuve: null
+    garde: "Publier une carte dont l onglet Itineraire dit « pas calcule » est un demi-livrable"

@@ -1,49 +1,8 @@
 {
- "verdict": "invalide",
- "entites": 1664,
- "hors": 11,
- "exemples": [
-  {
-   "id": "Q25046183",
-   "nom": "Mu Ko Surin National Park",
-   "distance_km": 54.9
-  },
-  {
-   "id": "Q2671098",
-   "nom": "Pak Ou Caves",
-   "distance_km": 118.5
-  },
-  {
-   "id": "Q2584261",
-   "nom": "Kuang Si",
-   "distance_km": 84.7
-  },
-  {
-   "id": "Q4018495",
-   "nom": "Wat Banan",
-   "distance_km": 69.2
-  },
-  {
-   "id": "Q1092616",
-   "nom": "ស្ពានថ្ម",
-   "distance_km": 101.3
-  },
-  {
-   "id": "Q1092603",
-   "nom": "ក្បាលស្ពាន",
-   "distance_km": 88.4
-  },
-  {
-   "id": "Q5025157",
-   "nom": "Landmine Museum",
-   "distance_km": 90.6
-  },
-  {
-   "id": "Q24745",
-   "nom": "Kbal Chhay Waterfall",
-   "distance_km": 135.8
-  }
- ],
+ "verdict": "ok",
+ "entites": 1649,
+ "hors": 0,
+ "exemples": [],
  "polygone": true,
  "seuil": 0,
  "marge_km": 40,

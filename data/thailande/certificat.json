@@ -1,7 +1,7 @@
 {
  "genere_le": "2026-12-11",
  "slug": "thailande",
- "complet": true,
+ "complet": false,
  "lignes": [
   {
    "id": "unesco",
@@ -15,9 +15,24 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "269/269",
-   "ok": true,
-   "detail": []
+   "valeur": "255/269",
+   "ok": false,
+   "detail": [
+    "absente : parc national de Mu Ko Ang Thong (Q1255783, 19 éditions)",
+    "absente : parc national de Mu Ko Phetra (Q1463394, 7 éditions)",
+    "absente : parc national de Hat Nopparatthara-Mu Ko Phi Phi (Q15707827, 8 éditions)",
+    "absente : Mu Ko Surin National Park (Q25046183, 15 éditions)",
+    "absente : Pak Ou Caves (Q2671098, 13 éditions)",
+    "absente : Kuang Si (Q2584261, 26 éditions)",
+    "absente : Wat Banan (Q4018495, 8 éditions)",
+    "absente : ស្ពានថ្ម (Q1092616, 12 éditions)",
+    "absente : ក្បាលស្ពាន (Q1092603, 13 éditions)",
+    "absente : Landmine Museum (Q5025157, 5 éditions)",
+    "absente : Kbal Chhay Waterfall (Q24745, 6 éditions)",
+    "absente : ဇွဲကပင်​​တောင်​ (Q27701173, 10 éditions)",
+    "absente : သရက်ချောင်း (Q7711563, 7 éditions)",
+    "absente : Angkor (Q163607, 91 éditions)"
+   ]
   },
   {
    "id": "saturation",
@@ -39,10 +54,9 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "297/388 (77 %)",
+   "valeur": "324/388 (84 %)",
    "ok": true,
    "detail": [
-    "sans image sur Commons : Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat",
     "sans image sur Commons : Historic Town of Sukhothai and Associated Historic Towns",
     "sans image sur Commons : complexe forestier de Dong Phayayen-Khao Yai",
     "sans image sur Commons : complexe des forêts de Kaeng Krachan",
@@ -51,17 +65,26 @@
     "sans image sur Commons : Spirit Cave, Thailand",
     "sans image sur Commons : Prasat Ta krabey",
     "sans image sur Commons : parc national de Doi Luang",
-    "sans image sur Commons : Khao Kho National Park"
+    "sans image sur Commons : Khao Kho National Park",
+    "sans image sur Commons : parc national de Phu Pha Man"
    ]
   },
   {
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "11/12 (92 %)",
+   "valeur": "3/12 (25 %)",
    "ok": false,
    "detail": [
-    "manquant : Wat Phnom"
+    "manquant : Angkor",
+    "manquant : Angkor Wat",
+    "manquant : Angkor Wat au lever du soleil.",
+    "manquant : Wat Phnom",
+    "manquant : Angkor National Museum",
+    "manquant : Angkor Botanical Garden",
+    "manquant : Angkor Eye",
+    "manquant : Angkor Pottery Center",
+    "manquant : Angkor Photography Festival: Photography for Change"
    ]
   }
  ],
@@ -85,7 +108,7 @@
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 758,
+   "valeur": 782,
    "exemple": [
     "Sala Dan Bureau of Monks",
     "USS LSM-333",

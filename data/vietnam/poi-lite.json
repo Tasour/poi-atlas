@@ -318,6 +318,7 @@
       "id": "Q123376181",
       "limite": 1,
       "nom": "Grand World",
+      "thumb": "img/q123376181-320.avif",
       "tier": "B"
     },
     {
@@ -416,6 +417,7 @@
       ],
       "id": "Q5965459",
       "nom": "Hoi An Ancient Town",
+      "thumb": "img/q5965459-320.avif",
       "tier": "B"
     },
     {
@@ -494,6 +496,7 @@
       "id": "Q16481254",
       "limite": 1,
       "nom": "Bãi Khem",
+      "thumb": "img/q16481254-320.avif",
       "tier": "C"
     },
     {
@@ -998,6 +1001,7 @@
       ],
       "id": "Q482355",
       "nom": "An Quang Pagoda",
+      "thumb": "img/q482355-320.avif",
       "tier": "C"
     },
     {
@@ -1258,6 +1262,7 @@
       ],
       "id": "Q18415661",
       "nom": "Kính Thiên Palace",
+      "thumb": "img/q18415661-320.avif",
       "tier": "C"
     },
     {
@@ -1444,6 +1449,7 @@
       "id": "Q10742297",
       "limite": 1,
       "nom": "Bãi Sau",
+      "thumb": "img/q10742297-320.avif",
       "tier": "C"
     },
     {
@@ -1620,6 +1626,7 @@
       ],
       "id": "Q10841714",
       "nom": "Đinh Tiên Hoàng Temple",
+      "thumb": "img/q10841714-320.avif",
       "tier": "C"
     },
     {
@@ -1630,6 +1637,7 @@
       ],
       "id": "Q8079948",
       "nom": "Đại La",
+      "thumb": "img/q8079948-320.avif",
       "tier": "C"
     },
     {
@@ -1826,6 +1834,7 @@
       ],
       "id": "Q7928570",
       "nom": "Vietnam War Memorial, Hanoi",
+      "thumb": "img/q7928570-320.avif",
       "tier": "C"
     },
     {
@@ -2085,6 +2094,7 @@
       ],
       "id": "Q4356187",
       "nom": "Hoằng Pháp Temple",
+      "thumb": "img/q4356187-320.avif",
       "tier": "C"
     },
     {
@@ -2202,6 +2212,7 @@
       ],
       "id": "Q11839840",
       "nom": "Kh'Leang Temple",
+      "thumb": "img/q11839840-320.avif",
       "tier": "C"
     },
     {
@@ -2322,6 +2333,7 @@
       "id": "Q32174127",
       "limite": 0,
       "nom": "Bãi Thùy Vân",
+      "thumb": "img/q32174127-320.avif",
       "tier": "C"
     },
     {
@@ -2333,6 +2345,7 @@
       "id": "Q32174297",
       "limite": 1,
       "nom": "Bãi Tắm Non Nước",
+      "thumb": "img/q32174297-320.avif",
       "tier": "C"
     },
     {
@@ -2355,6 +2368,7 @@
       "id": "Q32174355",
       "limite": 2,
       "nom": "Bãi Đại",
+      "thumb": "img/q32174355-320.avif",
       "tier": "C"
     },
     {
@@ -2387,6 +2401,7 @@
       ],
       "id": "Q7928535",
       "nom": "Vietnam People's Air Force Museum, Ho Chi Minh City",
+      "thumb": "img/q7928535-320.avif",
       "tier": "C"
     },
     {
@@ -2491,6 +2506,7 @@
       ],
       "id": "Q7272817",
       "nom": "Quoc An Temple",
+      "thumb": "img/q7272817-320.avif",
       "tier": "C"
     },
     {
@@ -2809,6 +2825,7 @@
       ],
       "id": "Q10748406",
       "nom": "Mahatup Pagoda",
+      "thumb": "img/q10748406-320.avif",
       "tier": "C"
     },
     {
@@ -3007,6 +3024,7 @@
       ],
       "id": "Q10743288",
       "nom": "Vietnam National Museum of Nature",
+      "thumb": "img/q10743288-320.avif",
       "tier": "C"
     },
     {
@@ -3040,6 +3058,7 @@
       ],
       "id": "Q10748399",
       "nom": "Con Son pagoda",
+      "thumb": "img/q10748399-320.avif",
       "tier": "C"
     },
     {
@@ -3061,6 +3080,7 @@
       ],
       "id": "Q10748428",
       "nom": "Chùa Hà",
+      "thumb": "img/q10748428-320.avif",
       "tier": "C"
     },
     {
@@ -3071,6 +3091,7 @@
       ],
       "id": "Q10748540",
       "nom": "Chùa Tam Bửu",
+      "thumb": "img/q10748540-320.avif",
       "tier": "C"
     },
     {
@@ -3081,6 +3102,7 @@
       ],
       "id": "Q10825843",
       "nom": "Tour Hòa Phong",
+      "thumb": "img/q10825843-320.avif",
       "tier": "C"
     },
     {
@@ -3187,6 +3209,7 @@
       ],
       "id": "Q32608093",
       "nom": "Buu Long Pagoda",
+      "thumb": "img/q32608093-320.avif",
       "tier": "C"
     },
     {
@@ -3461,6 +3484,7 @@
       ],
       "id": "Q49079720",
       "nom": "Tomb of Kiến Phúc",
+      "thumb": "img/q49079720-320.avif",
       "tier": "C"
     },
     {
@@ -3504,6 +3528,7 @@
       ],
       "id": "Q32176308",
       "nom": "March 29 Park",
+      "thumb": "img/q32176308-320.avif",
       "tier": "C"
     },
     {
@@ -3607,6 +3632,7 @@
       ],
       "id": "Q10748508",
       "nom": "Phuc Lam pagoda",
+      "thumb": "img/q10748508-320.avif",
       "tier": "C"
     },
     {
@@ -3689,6 +3715,7 @@
       ],
       "id": "Q10842286",
       "nom": "Động Am Tiên",
+      "thumb": "img/q10842286-320.avif",
       "tier": "C"
     },
     {
@@ -3709,6 +3736,7 @@
       ],
       "id": "Q16481441",
       "nom": "Thiền viện Quảng Đức",
+      "thumb": "img/q16481441-320.avif",
       "tier": "C"
     },
     {
@@ -3772,6 +3800,7 @@
       ],
       "id": "Q10834146",
       "nom": "Thuy Tu Temple",
+      "thumb": "img/q10834146-320.avif",
       "tier": "C"
     },
     {
@@ -3792,6 +3821,7 @@
       ],
       "id": "Q32208850",
       "nom": "Miếu Bà Chúa Xứ Núi Sam",
+      "thumb": "img/q32208850-320.avif",
       "tier": "C"
     },
     {
@@ -4083,6 +4113,7 @@
       "id": "Q32174220",
       "limite": 1,
       "nom": "Bãi Tú Lâm",
+      "thumb": "img/q32174220-320.avif",
       "tier": "C"
     },
     {
@@ -4273,6 +4304,7 @@
       ],
       "id": "Q32176022",
       "nom": "Công Viên Nước Sài Gòn",
+      "thumb": "img/q32176022-320.avif",
       "tier": "C"
     },
     {

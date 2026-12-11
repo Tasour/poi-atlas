@@ -34,19 +34,19 @@
       "z_min": 6
     },
     {
-      "count": 1476,
+      "count": 1451,
       "id": "zones-1",
       "z_max": 14,
       "z_min": 12
     },
     {
-      "count": 1476,
+      "count": 1451,
       "id": "zones-2",
       "z_max": 14,
       "z_min": 12
     },
     {
-      "count": 1475,
+      "count": 1450,
       "id": "zones-3",
       "z_max": 14,
       "z_min": 12
@@ -55,16 +55,16 @@
   "slug": "thailande",
   "stats": {
     "sans_coord": 0,
-    "sans_media": 1112,
-    "sans_resume": 1302,
+    "sans_media": 718,
+    "sans_resume": 1222,
     "tiers": {
       "A": 42,
       "B": 346,
-      "C": 1276
+      "C": 1261
     },
-    "total": 1664,
+    "total": 1649,
     "unesco": 11
   },
-  "tuiles_total": 10332,
+  "tuiles_total": 10257,
   "version": "1.0"
 }

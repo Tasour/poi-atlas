@@ -119,6 +119,7 @@
       ],
       "id": "osm:node/3865639637",
       "nom": "Station",
+      "thumb": "img/osm-node-3865639637-320.avif",
       "tier": "A"
     },
     {
@@ -238,6 +239,7 @@
       ],
       "id": "Q6912158",
       "nom": "Pantai Morib",
+      "thumb": "img/q6912158-320.avif",
       "tier": "B"
     },
     {
@@ -284,6 +286,7 @@
       "id": "osm:node/5505189926",
       "limite": 2,
       "nom": "Sunset",
+      "thumb": "img/osm-node-5505189926-320.avif",
       "tier": "B"
     },
     {
@@ -347,6 +350,7 @@
       ],
       "id": "Q6361061",
       "nom": "Air Terjun Kanching",
+      "thumb": "img/q6361061-320.avif",
       "tier": "B"
     },
     {
@@ -1016,6 +1020,7 @@
       ],
       "id": "Q6738654",
       "nom": "Makam Pahlawan",
+      "thumb": "img/q6738654-320.avif",
       "tier": "B"
     },
     {
@@ -1639,6 +1644,7 @@
       ],
       "id": "Q135315506",
       "nom": "Forest Research Institute Malaysia Forest Park Selangor",
+      "thumb": "img/q135315506-320.avif",
       "tier": "B"
     },
     {
@@ -1726,6 +1732,7 @@
       ],
       "id": "Q60756139",
       "nom": "Kuil Sri Maha Mariamman",
+      "thumb": "img/q60756139-320.avif",
       "tier": "C"
     },
     {
@@ -2171,6 +2178,7 @@
       ],
       "id": "Q134331146",
       "nom": "Gunung Singai",
+      "thumb": "img/q134331146-320.avif",
       "tier": "C"
     },
     {
@@ -2272,6 +2280,7 @@
       ],
       "id": "Q5089731",
       "nom": "Chek Jawa Wetlands",
+      "thumb": "img/q5089731-320.avif",
       "tier": "C"
     },
     {
@@ -2326,6 +2335,7 @@
       ],
       "id": "osm:node/5316288322",
       "nom": "River of Life",
+      "thumb": "img/osm-node-5316288322-320.avif",
       "tier": "C"
     },
     {
@@ -2336,6 +2346,7 @@
       ],
       "id": "osm:node/6046961944",
       "nom": "Mari Mari Cultural Village",
+      "thumb": "img/osm-node-6046961944-320.avif",
       "tier": "C"
     },
     {
@@ -2638,6 +2649,7 @@
       ],
       "id": "Q28079069",
       "nom": "Muzium Warisan Kapal Korek",
+      "thumb": "img/q28079069-320.avif",
       "tier": "C"
     },
     {
@@ -2659,6 +2671,7 @@
       ],
       "id": "Q132126705",
       "nom": "Kompleks Sejarah Pengkalan Kempas",
+      "thumb": "img/q132126705-320.avif",
       "tier": "C"
     },
     {
@@ -2758,6 +2771,7 @@
       ],
       "id": "Q6869564",
       "nom": "Mint Museum of Toys",
+      "thumb": "img/q6869564-320.avif",
       "tier": "C"
     },
     {
@@ -2768,6 +2782,7 @@
       ],
       "id": "Q135855587",
       "nom": "Top Fast-Food Toy Collections Museum",
+      "thumb": "img/q135855587-320.avif",
       "tier": "C"
     },
     {
@@ -2833,6 +2848,7 @@
       ],
       "id": "Q6980376",
       "nom": "Nattukkottai Chettiar Temple, Penang",
+      "thumb": "img/q6980376-320.avif",
       "tier": "C"
     },
     {
@@ -2855,6 +2871,7 @@
       "id": "Q7162248",
       "limite": 1,
       "nom": "Muzium Mainan Pulau Pinang",
+      "thumb": "img/q7162248-320.avif",
       "tier": "C"
     },
     {
@@ -2897,6 +2914,7 @@
       ],
       "id": "Q5619977",
       "nom": "Gurdwara Sahib Klang",
+      "thumb": "img/q5619977-320.avif",
       "tier": "C"
     },
     {
@@ -2919,6 +2937,7 @@
       ],
       "id": "Q7131629",
       "nom": "Pantai Merdeka",
+      "thumb": "img/q7131629-320.avif",
       "tier": "C"
     },
     {
@@ -2929,6 +2948,7 @@
       ],
       "id": "Q123501362",
       "nom": "Shah Alam Lake Garden",
+      "thumb": "img/q123501362-320.avif",
       "tier": "C"
     },
     {
@@ -3005,6 +3025,7 @@
       ],
       "id": "Q7585646",
       "nom": "Sree Maha Mariamman Devasthanam Temple, Butterworth",
+      "thumb": "img/q7585646-320.avif",
       "tier": "C"
     },
     {
@@ -3037,6 +3058,7 @@
       ],
       "id": "Q122809619",
       "nom": "Muzium Warisan India Pulau Pinang",
+      "thumb": "img/q122809619-320.avif",
       "tier": "C"
     },
     {
@@ -3101,6 +3123,7 @@
       ],
       "id": "Q6734955",
       "nom": "Mahua Waterfall",
+      "thumb": "img/q6734955-320.avif",
       "tier": "C"
     },
     {
@@ -3202,6 +3225,7 @@
       "id": "Q7402698",
       "limite": 1,
       "nom": "Pantai Pengkalan Balak",
+      "thumb": "img/q7402698-320.avif",
       "tier": "C"
     },
     {
@@ -3352,6 +3376,7 @@
       ],
       "id": "Q123474617",
       "nom": "Rumah Muzik Pulau Pinang",
+      "thumb": "img/q123474617-320.avif",
       "tier": "C"
     },
     {
@@ -3539,6 +3564,7 @@
       "id": "Q6808067",
       "limite": 0,
       "nom": "megazip adventure park",
+      "thumb": "img/q6808067-320.avif",
       "tier": "C"
     },
     {
@@ -3613,6 +3639,7 @@
       ],
       "id": "Q64853392",
       "nom": "Mat Sator",
+      "thumb": "img/q64853392-320.avif",
       "tier": "C"
     },
     {
@@ -3646,6 +3673,7 @@
       ],
       "id": "Q123399047",
       "nom": "Nagore Durgha Sheriff",
+      "thumb": "img/q123399047-320.avif",
       "tier": "C"
     },
     {
@@ -3677,6 +3705,7 @@
       ],
       "id": "Q1781720",
       "nom": "Taman Memorial Tun Datu Mustapha",
+      "thumb": "img/q1781720-320.avif",
       "tier": "C"
     },
     {
@@ -3806,6 +3835,7 @@
       ],
       "id": "osm:node/4525864189",
       "nom": "Dinding",
+      "thumb": "img/osm-node-4525864189-320.avif",
       "tier": "C"
     },
     {
@@ -3837,6 +3867,7 @@
       ],
       "id": "Q30621525",
       "nom": "Perdana Park",
+      "thumb": "img/q30621525-320.avif",
       "tier": "C"
     },
     {
@@ -3847,6 +3878,7 @@
       ],
       "id": "Q19646084",
       "nom": "Church of Our Lady of Lourdes, Ipoh, Perak, Malaysia.",
+      "thumb": "img/q19646084-320.avif",
       "tier": "C"
     },
     {
@@ -3857,6 +3889,7 @@
       ],
       "id": "Q30622200",
       "nom": "Tun Fuad Stephens Park",
+      "thumb": "img/q30622200-320.avif",
       "tier": "C"
     },
     {
@@ -3940,6 +3973,7 @@
       ],
       "id": "osm:node/1446135122",
       "nom": "Robinson Falls",
+      "thumb": "img/osm-node-1446135122-320.avif",
       "tier": "C"
     },
     {
@@ -3950,6 +3984,7 @@
       ],
       "id": "osm:node/1447892295",
       "nom": "Parit Falls",
+      "thumb": "img/osm-node-1447892295-320.avif",
       "tier": "C"
     },
     {
@@ -3971,6 +4006,7 @@
       "id": "osm:node/2248167729",
       "limite": 0,
       "nom": "Southern Ridges",
+      "thumb": "img/osm-node-2248167729-320.avif",
       "tier": "C"
     },
     {
@@ -4001,6 +4037,7 @@
       ],
       "id": "osm:node/5599660021",
       "nom": "Observation Tower",
+      "thumb": "img/osm-node-5599660021-320.avif",
       "tier": "C"
     },
     {
@@ -4031,6 +4068,7 @@
       ],
       "id": "osm:node/6354392233",
       "nom": "Sang Nila Utama",
+      "thumb": "img/osm-node-6354392233-320.avif",
       "tier": "C"
     },
     {
@@ -4041,6 +4079,7 @@
       ],
       "id": "Q5118040",
       "nom": "Church of the Risen Christ, Penang",
+      "thumb": "img/q5118040-320.avif",
       "tier": "C"
     },
     {
@@ -4224,6 +4263,7 @@
       ],
       "id": "Q12686914",
       "nom": "Gereja Metro Tabernacle",
+      "thumb": "img/q12686914-320.avif",
       "tier": "C"
     },
     {
@@ -4399,6 +4439,7 @@
       ],
       "id": "Q137939709",
       "nom": "Tokong Han Jiang",
+      "thumb": "img/q137939709-320.avif",
       "tier": "C"
     },
     {
@@ -4466,6 +4507,7 @@
       ],
       "id": "Q12697605",
       "nom": "Memorial P. Ramlee",
+      "thumb": "img/q12697605-320.avif",
       "tier": "C"
     },
     {
@@ -4585,6 +4627,7 @@
       ],
       "id": "Q49568973",
       "nom": "Q49568973",
+      "thumb": "img/q49568973-320.avif",
       "tier": "C"
     },
     {
@@ -4617,6 +4660,7 @@
       ],
       "id": "Q140104008",
       "nom": "Twin Pagoda",
+      "thumb": "img/q140104008-320.avif",
       "tier": "C"
     },
     {
@@ -4648,6 +4692,7 @@
       "id": "Q110083639",
       "limite": 0,
       "nom": "Wat Prachumthat Chanaram",
+      "thumb": "img/q110083639-320.avif",
       "tier": "C"
     },
     {
@@ -4680,6 +4725,7 @@
       ],
       "id": "Q136392216",
       "nom": "Q136392216",
+      "thumb": "img/q136392216-320.avif",
       "tier": "C"
     },
     {
@@ -4782,6 +4828,7 @@
       ],
       "id": "Q136394458",
       "nom": "Q136394458",
+      "thumb": "img/q136394458-320.avif",
       "tier": "C"
     },
     {
@@ -4792,6 +4839,7 @@
       ],
       "id": "Q136394467",
       "nom": "Q136394467",
+      "thumb": "img/q136394467-320.avif",
       "tier": "C"
     },
     {
@@ -4822,6 +4870,7 @@
       ],
       "id": "Q141474490",
       "nom": "Gereja Assumption",
+      "thumb": "img/q141474490-320.avif",
       "tier": "C"
     },
     {
@@ -4842,6 +4891,7 @@
       ],
       "id": "Q141475046",
       "nom": "Gereja Holy Redeemer",
+      "thumb": "img/q141475046-320.avif",
       "tier": "C"
     },
     {
@@ -4852,6 +4902,7 @@
       ],
       "id": "Q141489043",
       "nom": "Gereja Saint Jude",
+      "thumb": "img/q141489043-320.avif",
       "tier": "C"
     },
     {
@@ -4862,6 +4913,7 @@
       ],
       "id": "Q141489166",
       "nom": "Gereja Katolik St. Paul",
+      "thumb": "img/q141489166-320.avif",
       "tier": "C"
     },
     {
@@ -4872,6 +4924,7 @@
       ],
       "id": "Q141489209",
       "nom": "Gereja Saint Paul Hermit",
+      "thumb": "img/q141489209-320.avif",
       "tier": "C"
     },
     {
@@ -4892,6 +4945,7 @@
       ],
       "id": "Q141493045",
       "nom": "Gereja Saint Theresa",
+      "thumb": "img/q141493045-320.avif",
       "tier": "C"
     },
     {
@@ -4912,6 +4966,7 @@
       ],
       "id": "Q141493116",
       "nom": "Gereja Kristus Raja",
+      "thumb": "img/q141493116-320.avif",
       "tier": "C"
     },
     {
@@ -4922,6 +4977,7 @@
       ],
       "id": "Q141493211",
       "nom": "Gereja Saint Joseph",
+      "thumb": "img/q141493211-320.avif",
       "tier": "C"
     },
     {
@@ -4952,6 +5008,7 @@
       ],
       "id": "Q2218832",
       "nom": "Tow Boe Keong Kew Ong Tai Tay temple",
+      "thumb": "img/q2218832-320.avif",
       "tier": "C"
     },
     {
@@ -4972,6 +5029,7 @@
       ],
       "id": "Q2684527",
       "nom": "Rumah Berhala Tow Boo Kong Butterworth",
+      "thumb": "img/q2684527-320.avif",
       "tier": "C"
     },
     {
@@ -5071,6 +5129,7 @@
       ],
       "id": "Q142283739",
       "nom": "Q142283739",
+      "thumb": "img/q142283739-320.avif",
       "tier": "C"
     },
     {
@@ -5081,6 +5140,7 @@
       ],
       "id": "Q7342989",
       "nom": "Gua Gunung Runtuh",
+      "thumb": "img/q7342989-320.avif",
       "tier": "C"
     },
     {
@@ -5176,6 +5236,7 @@
       ],
       "id": "Q133274431",
       "nom": "Penang Bird Park",
+      "thumb": "img/q133274431-320.avif",
       "tier": "C"
     },
     {
@@ -5186,6 +5247,7 @@
       ],
       "id": "Q135227930",
       "nom": "Taman Kupu-Kupu Poring",
+      "thumb": "img/q135227930-320.avif",
       "tier": "C"
     },
     {
@@ -5236,6 +5298,7 @@
       ],
       "id": "Q7393441",
       "nom": "Muzium Pendidikan Universiti Pendidikan Sultan Idris",
+      "thumb": "img/q7393441-320.avif",
       "tier": "C"
     },
     {
@@ -5246,6 +5309,7 @@
       ],
       "id": "Q7393452",
       "nom": "Muzium Penyelidikan Perhutanan Malaysia",
+      "thumb": "img/q7393452-320.avif",
       "tier": "C"
     },
     {
@@ -5268,6 +5332,7 @@
       "id": "Q7393483",
       "limite": 0,
       "nom": "Muzium Perhutanan Negeri Pulau Pinang",
+      "thumb": "img/q7393483-320.avif",
       "tier": "C"
     },
     {
@@ -5288,6 +5353,7 @@
       ],
       "id": "Q12698634",
       "nom": "Muzium Arkeologi Lembah Bujang",
+      "thumb": "img/q12698634-320.avif",
       "tier": "C"
     },
     {
@@ -5345,6 +5411,7 @@
       "id": "Q20454745",
       "limite": 1,
       "nom": "Muzium Kota Kuala Kedah",
+      "thumb": "img/q20454745-320.avif",
       "tier": "C"
     },
     {
@@ -5365,6 +5432,7 @@
       ],
       "id": "Q20454792",
       "nom": "Muzium Sungai Lembing",
+      "thumb": "img/q20454792-320.avif",
       "tier": "C"
     },
     {
@@ -5714,6 +5782,7 @@
       ],
       "id": "Q34832001",
       "nom": "Air Terjun Robinson",
+      "thumb": "img/q34832001-320.avif",
       "tier": "C"
     },
     {
@@ -5880,6 +5949,7 @@
       ],
       "id": "Q33327291",
       "nom": "Likas Beach",
+      "thumb": "img/q33327291-320.avif",
       "tier": "C"
     },
     {
@@ -5944,6 +6014,7 @@
       "id": "Q33328289",
       "limite": 2,
       "nom": "Pantai Kundor",
+      "thumb": "img/q33328289-320.avif",
       "tier": "C"
     },
     {
@@ -5966,6 +6037,7 @@
       "id": "Q33328357",
       "limite": 1,
       "nom": "Pantai Merang",
+      "thumb": "img/q33328357-320.avif",
       "tier": "C"
     },
     {
@@ -6103,6 +6175,7 @@
       ],
       "id": "Q33328837",
       "nom": "Pasir Elok",
+      "thumb": "img/q33328837-320.avif",
       "tier": "C"
     },
     {
@@ -6168,6 +6241,7 @@
       "id": "Q33329170",
       "limite": 1,
       "nom": "Pasir Pandak",
+      "thumb": "img/q33329170-320.avif",
       "tier": "C"
     },
     {
@@ -6344,6 +6418,7 @@
       ],
       "id": "Q122965933",
       "nom": "Sarawak War Memorial",
+      "thumb": "img/q122965933-320.avif",
       "tier": "C"
     },
     {
@@ -6449,6 +6524,7 @@
       ],
       "id": "Q49509550",
       "nom": "Q49509550",
+      "thumb": "img/q49509550-320.avif",
       "tier": "C"
     },
     {
@@ -6480,6 +6556,7 @@
       ],
       "id": "Q49509552",
       "nom": "Q49509552",
+      "thumb": "img/q49509552-320.avif",
       "tier": "C"
     },
     {
@@ -6500,6 +6577,7 @@
       ],
       "id": "Q49509558",
       "nom": "Q49509558",
+      "thumb": "img/q49509558-320.avif",
       "tier": "C"
     },
     {
@@ -6590,6 +6668,7 @@
       ],
       "id": "Q49569008",
       "nom": "Q49569008",
+      "thumb": "img/q49569008-320.avif",
       "tier": "C"
     },
     {
@@ -6620,6 +6699,7 @@
       ],
       "id": "Q49569022",
       "nom": "Q49569022",
+      "thumb": "img/q49569022-320.avif",
       "tier": "C"
     },
     {
@@ -6662,6 +6742,7 @@
       ],
       "id": "Q96144040",
       "nom": "Taman Tanjung Emas",
+      "thumb": "img/q96144040-320.avif",
       "tier": "C"
     },
     {
@@ -6856,6 +6937,7 @@
       ],
       "id": "Q7353881",
       "nom": "Istana Raja Billah",
+      "thumb": "img/q7353881-320.avif",
       "tier": "C"
     },
     {
@@ -6886,6 +6968,7 @@
       ],
       "id": "osm:node/316365132",
       "nom": "Morib Landing Memorial",
+      "thumb": "img/osm-node-316365132-320.avif",
       "tier": "C"
     },
     {
@@ -6906,6 +6989,7 @@
       ],
       "id": "osm:node/512071002",
       "nom": "Sir Stamford Raffles Statue",
+      "thumb": "img/osm-node-512071002-320.avif",
       "tier": "C"
     },
     {
@@ -6926,6 +7010,7 @@
       ],
       "id": "osm:node/661034238",
       "nom": "Jelutong Tower",
+      "thumb": "img/osm-node-661034238-320.avif",
       "tier": "C"
     },
     {
@@ -6936,6 +7021,7 @@
       ],
       "id": "osm:node/777468587",
       "nom": "Orang-Utan Viewpoint",
+      "thumb": "img/osm-node-777468587-320.avif",
       "tier": "C"
     },
     {
@@ -6956,6 +7042,7 @@
       ],
       "id": "osm:node/908300990",
       "nom": "Niah Caves",
+      "thumb": "img/osm-node-908300990-320.avif",
       "tier": "C"
     },
     {
@@ -6966,6 +7053,7 @@
       ],
       "id": "osm:node/916006204",
       "nom": "Kipungit Waterfall",
+      "thumb": "img/osm-node-916006204-320.avif",
       "tier": "C"
     },
     {
@@ -6976,6 +7064,7 @@
       ],
       "id": "osm:node/924815250",
       "nom": "Carmichael Road Playground",
+      "thumb": "img/osm-node-924815250-320.avif",
       "tier": "C"
     },
     {
@@ -6987,6 +7076,7 @@
       "id": "osm:node/1110010020",
       "limite": 0,
       "nom": "Scentopia",
+      "thumb": "img/osm-node-1110010020-320.avif",
       "tier": "C"
     },
     {
@@ -6997,6 +7087,7 @@
       ],
       "id": "osm:node/1225975686",
       "nom": "Bukit Teresik",
+      "thumb": "img/osm-node-1225975686-320.avif",
       "tier": "C"
     },
     {
@@ -7007,6 +7098,7 @@
       ],
       "id": "osm:node/1283644880",
       "nom": "Pokok Getah Tertua Malaysia",
+      "thumb": "img/osm-node-1283644880-320.avif",
       "tier": "C"
     },
     {
@@ -7017,6 +7109,7 @@
       ],
       "id": "osm:node/1285282423",
       "nom": "Aerie",
+      "thumb": "img/osm-node-1285282423-320.avif",
       "tier": "C"
     },
     {
@@ -7027,6 +7120,7 @@
       ],
       "id": "osm:node/1315968963",
       "nom": "SkyPark Observation Deck",
+      "thumb": "img/osm-node-1315968963-320.avif",
       "tier": "C"
     },
     {
@@ -7037,6 +7131,7 @@
       ],
       "id": "osm:node/1339926078",
       "nom": "Tree Top Tower",
+      "thumb": "img/osm-node-1339926078-320.avif",
       "tier": "C"
     },
     {
@@ -7077,6 +7172,7 @@
       ],
       "id": "osm:node/1524820466",
       "nom": "Bukit Gasing - Puchong view",
+      "thumb": "img/osm-node-1524820466-320.avif",
       "tier": "C"
     },
     {
@@ -7087,6 +7183,7 @@
       ],
       "id": "osm:node/1541260942",
       "nom": "Police Heritage Centre",
+      "thumb": "img/osm-node-1541260942-320.avif",
       "tier": "C"
     },
     {
@@ -7097,6 +7194,7 @@
       ],
       "id": "osm:node/1549431211",
       "nom": "Painted Cave",
+      "thumb": "img/osm-node-1549431211-320.avif",
       "tier": "C"
     },
     {
@@ -7107,6 +7205,7 @@
       ],
       "id": "osm:node/1656860348",
       "nom": "Vista Point",
+      "thumb": "img/osm-node-1656860348-320.avif",
       "tier": "C"
     },
     {
@@ -7117,6 +7216,7 @@
       ],
       "id": "osm:node/1696988220",
       "nom": "Traditional House",
+      "thumb": "img/osm-node-1696988220-320.avif",
       "tier": "C"
     },
     {
@@ -7137,6 +7237,7 @@
       ],
       "id": "osm:node/1720151718",
       "nom": "Gabai Waterfall (mid cascade)",
+      "thumb": "img/osm-node-1720151718-320.avif",
       "tier": "C"
     },
     {
@@ -7147,6 +7248,7 @@
       ],
       "id": "osm:node/1720151729",
       "nom": "Gabai Waterfall (upper cascade)",
+      "thumb": "img/osm-node-1720151729-320.avif",
       "tier": "C"
     },
     {
@@ -7157,6 +7259,7 @@
       ],
       "id": "osm:node/1721357618",
       "nom": "Broga Hill Peak 1",
+      "thumb": "img/osm-node-1721357618-320.avif",
       "tier": "C"
     },
     {
@@ -7167,6 +7270,7 @@
       ],
       "id": "osm:node/1721357627",
       "nom": "Broga Hill Peak 2",
+      "thumb": "img/osm-node-1721357627-320.avif",
       "tier": "C"
     },
     {
@@ -7177,6 +7281,7 @@
       ],
       "id": "osm:node/1721892269",
       "nom": "Dialogue in the Dark Singapore",
+      "thumb": "img/osm-node-1721892269-320.avif",
       "tier": "C"
     },
     {
@@ -7187,6 +7292,7 @@
       ],
       "id": "osm:node/1725089065",
       "nom": "Bukit Botak",
+      "thumb": "img/osm-node-1725089065-320.avif",
       "tier": "C"
     },
     {
@@ -7197,6 +7303,7 @@
       ],
       "id": "osm:node/1726755078",
       "nom": "Sungei Palas Boh Plantation Viewpoint",
+      "thumb": "img/osm-node-1726755078-320.avif",
       "tier": "C"
     },
     {
@@ -7218,6 +7325,7 @@
       ],
       "id": "osm:node/1794708188",
       "nom": "Penang Waterfall (Lower section)",
+      "thumb": "img/osm-node-1794708188-320.avif",
       "tier": "C"
     },
     {
@@ -7239,6 +7347,7 @@
       ],
       "id": "osm:node/1860433216",
       "nom": "Bukit Melawati Viewpoint",
+      "thumb": "img/osm-node-1860433216-320.avif",
       "tier": "C"
     },
     {
@@ -7249,6 +7358,7 @@
       ],
       "id": "osm:node/1919715404",
       "nom": "Galeri Interaktif NRE",
+      "thumb": "img/osm-node-1919715404-320.avif",
       "tier": "C"
     },
     {
@@ -7259,6 +7369,7 @@
       ],
       "id": "osm:node/1928907661",
       "nom": "Muzium Perang Penang",
+      "thumb": "img/osm-node-1928907661-320.avif",
       "tier": "C"
     },
     {
@@ -7269,6 +7380,7 @@
       ],
       "id": "osm:node/1931861592",
       "nom": "The Pinnacle@Duxton",
+      "thumb": "img/osm-node-1931861592-320.avif",
       "tier": "C"
     },
     {
@@ -7310,6 +7422,7 @@
       "id": "osm:node/1985259385",
       "limite": 1,
       "nom": "Singapore Maritime Gallery",
+      "thumb": "img/osm-node-1985259385-320.avif",
       "tier": "C"
     },
     {
@@ -7340,6 +7453,7 @@
       ],
       "id": "osm:node/2085534362",
       "nom": "Apek Waterfall",
+      "thumb": "img/osm-node-2085534362-320.avif",
       "tier": "C"
     },
     {
@@ -7350,6 +7464,7 @@
       ],
       "id": "osm:node/2105153637",
       "nom": "Sabah State Museum & Heritage Village",
+      "thumb": "img/osm-node-2105153637-320.avif",
       "tier": "C"
     },
     {
@@ -7360,6 +7475,7 @@
       ],
       "id": "osm:node/2138337478",
       "nom": "Galeri Sate",
+      "thumb": "img/osm-node-2138337478-320.avif",
       "tier": "C"
     },
     {
@@ -7380,6 +7496,7 @@
       ],
       "id": "osm:node/2217201572",
       "nom": "The Heritage Museum",
+      "thumb": "img/osm-node-2217201572-320.avif",
       "tier": "C"
     },
     {
@@ -7391,6 +7508,7 @@
       "id": "osm:node/2270325272",
       "limite": 1,
       "nom": "Penang Toy Museum",
+      "thumb": "img/osm-node-2270325272-320.avif",
       "tier": "C"
     },
     {
@@ -7413,6 +7531,7 @@
       "id": "osm:node/2292011571",
       "limite": 1,
       "nom": "The Fourth Gun Position",
+      "thumb": "img/osm-node-2292011571-320.avif",
       "tier": "C"
     },
     {
@@ -7424,6 +7543,7 @@
       "id": "osm:node/2292012664",
       "limite": 1,
       "nom": "Gun Emplacement IV",
+      "thumb": "img/osm-node-2292012664-320.avif",
       "tier": "C"
     },
     {
@@ -7475,6 +7595,7 @@
       ],
       "id": "osm:node/2415167359",
       "nom": "Brooke Memorial",
+      "thumb": "img/osm-node-2415167359-320.avif",
       "tier": "C"
     },
     {
@@ -7515,6 +7636,7 @@
       ],
       "id": "osm:node/2449610197",
       "nom": "La Salle Wall of Fame",
+      "thumb": "img/osm-node-2449610197-320.avif",
       "tier": "C"
     },
     {
@@ -7535,6 +7657,7 @@
       ],
       "id": "osm:node/2453773636",
       "nom": "Statue of St. John Baptist de La Salle",
+      "thumb": "img/osm-node-2453773636-320.avif",
       "tier": "C"
     },
     {
@@ -7625,6 +7748,7 @@
       ],
       "id": "osm:node/2612019106",
       "nom": "Seri Perigi",
+      "thumb": "img/osm-node-2612019106-320.avif",
       "tier": "C"
     },
     {
@@ -7635,6 +7759,7 @@
       ],
       "id": "osm:node/2612020327",
       "nom": "Titi Hayun",
+      "thumb": "img/osm-node-2612020327-320.avif",
       "tier": "C"
     },
     {
@@ -7666,6 +7791,7 @@
       "id": "osm:node/2645016490",
       "limite": 1,
       "nom": "UM Cultural & Heritage Research Centre",
+      "thumb": "img/osm-node-2645016490-320.avif",
       "tier": "C"
     },
     {
@@ -7817,6 +7943,7 @@
       ],
       "id": "osm:node/2737881745",
       "nom": "Lata Jarum",
+      "thumb": "img/osm-node-2737881745-320.avif",
       "tier": "C"
     },
     {
@@ -7847,6 +7974,7 @@
       ],
       "id": "osm:node/2749205371",
       "nom": "Heroes' Monument",
+      "thumb": "img/osm-node-2749205371-320.avif",
       "tier": "C"
     },
     {
@@ -7857,6 +7985,7 @@
       ],
       "id": "osm:node/2749216785",
       "nom": "Square Tower",
+      "thumb": "img/osm-node-2749216785-320.avif",
       "tier": "C"
     },
     {
@@ -7867,6 +7996,7 @@
       ],
       "id": "osm:node/2854344984",
       "nom": "Gopeng Museum",
+      "thumb": "img/osm-node-2854344984-320.avif",
       "tier": "C"
     },
     {
@@ -7877,6 +8007,7 @@
       ],
       "id": "osm:node/2854344985",
       "nom": "Gopeng Museum - Heritage House",
+      "thumb": "img/osm-node-2854344985-320.avif",
       "tier": "C"
     },
     {
@@ -7888,6 +8019,7 @@
       "id": "osm:node/2883322211",
       "limite": 1,
       "nom": "Malaqa House",
+      "thumb": "img/osm-node-2883322211-320.avif",
       "tier": "C"
     },
     {
@@ -7898,6 +8030,7 @@
       ],
       "id": "osm:node/2903624916",
       "nom": "Menara Tanjung Chali",
+      "thumb": "img/osm-node-2903624916-320.avif",
       "tier": "C"
     },
     {
@@ -7929,6 +8062,7 @@
       ],
       "id": "osm:node/2967080194",
       "nom": "Jejawi Tower",
+      "thumb": "img/osm-node-2967080194-320.avif",
       "tier": "C"
     },
     {
@@ -7939,6 +8073,7 @@
       ],
       "id": "osm:node/2992069046",
       "nom": "Bukit Pala (Sunset)",
+      "thumb": "img/osm-node-2992069046-320.avif",
       "tier": "C"
     },
     {
@@ -7949,6 +8084,7 @@
       ],
       "id": "osm:node/3103757000",
       "nom": "The Owl Museum",
+      "thumb": "img/osm-node-3103757000-320.avif",
       "tier": "C"
     },
     {
@@ -7969,6 +8105,7 @@
       ],
       "id": "osm:node/3223162097",
       "nom": "Parit Sulong Memorial",
+      "thumb": "img/osm-node-3223162097-320.avif",
       "tier": "C"
     },
     {
@@ -7990,6 +8127,7 @@
       ],
       "id": "osm:node/3270110552",
       "nom": "Confucius statue",
+      "thumb": "img/osm-node-3270110552-320.avif",
       "tier": "C"
     },
     {
@@ -8000,6 +8138,7 @@
       ],
       "id": "osm:node/3324020268",
       "nom": "1-Altitude Viewing Gallery",
+      "thumb": "img/osm-node-3324020268-320.avif",
       "tier": "C"
     },
     {
@@ -8010,6 +8149,7 @@
       ],
       "id": "osm:node/3336340738",
       "nom": "Langanan Waterfall",
+      "thumb": "img/osm-node-3336340738-320.avif",
       "tier": "C"
     },
     {
@@ -8020,6 +8160,7 @@
       ],
       "id": "osm:node/3457467259",
       "nom": "Jambatan Sungai Duuh",
+      "thumb": "img/osm-node-3457467259-320.avif",
       "tier": "C"
     },
     {
@@ -8040,6 +8181,7 @@
       ],
       "id": "osm:node/3573629093",
       "nom": "Admiral Zheng-He Statue",
+      "thumb": "img/osm-node-3573629093-320.avif",
       "tier": "C"
     },
     {
@@ -8050,6 +8192,7 @@
       ],
       "id": "osm:node/3608357127",
       "nom": "Band Stand Pavillion",
+      "thumb": "img/osm-node-3608357127-320.avif",
       "tier": "C"
     },
     {
@@ -8060,6 +8203,7 @@
       ],
       "id": "osm:node/3622853793",
       "nom": "Sampan Monument",
+      "thumb": "img/osm-node-3622853793-320.avif",
       "tier": "C"
     },
     {
@@ -8081,6 +8225,7 @@
       ],
       "id": "osm:node/3695992242",
       "nom": "The Southernmost Tip of Mainland Asia",
+      "thumb": "img/osm-node-3695992242-320.avif",
       "tier": "C"
     },
     {
@@ -8091,6 +8236,7 @@
       ],
       "id": "osm:node/3756799298",
       "nom": "Chinatown Heritage Centre",
+      "thumb": "img/osm-node-3756799298-320.avif",
       "tier": "C"
     },
     {
@@ -8101,6 +8247,7 @@
       ],
       "id": "osm:node/3756807018",
       "nom": "Singapore Coin and Notes Museum",
+      "thumb": "img/osm-node-3756807018-320.avif",
       "tier": "C"
     },
     {
@@ -8111,6 +8258,7 @@
       ],
       "id": "osm:node/3775055830",
       "nom": "Muzium UiTM & Galeri Seni",
+      "thumb": "img/osm-node-3775055830-320.avif",
       "tier": "C"
     },
     {
@@ -8121,6 +8269,7 @@
       ],
       "id": "osm:node/3786211568",
       "nom": "Alor Star 250 Tahun",
+      "thumb": "img/osm-node-3786211568-320.avif",
       "tier": "C"
     },
     {
@@ -8131,6 +8280,7 @@
       ],
       "id": "osm:node/3856046951",
       "nom": "Musical Box Museum",
+      "thumb": "img/osm-node-3856046951-320.avif",
       "tier": "C"
     },
     {
@@ -8141,6 +8291,7 @@
       ],
       "id": "osm:node/3865639558",
       "nom": "Midway Station",
+      "thumb": "img/osm-node-3865639558-320.avif",
       "tier": "C"
     },
     {
@@ -8161,6 +8312,7 @@
       ],
       "id": "osm:node/3987228518",
       "nom": "Raptor Tower",
+      "thumb": "img/osm-node-3987228518-320.avif",
       "tier": "C"
     },
     {
@@ -8192,6 +8344,7 @@
       "id": "osm:node/4045929376",
       "limite": 2,
       "nom": "Observation Platform",
+      "thumb": "img/osm-node-4045929376-320.avif",
       "tier": "C"
     },
     {
@@ -8202,6 +8355,7 @@
       ],
       "id": "osm:node/4047321689",
       "nom": "Rosli Dhobi Warriors Memorial",
+      "thumb": "img/osm-node-4047321689-320.avif",
       "tier": "C"
     },
     {
@@ -8212,6 +8366,7 @@
       ],
       "id": "osm:node/4047389534",
       "nom": "Civil Defense Heritage Gallery",
+      "thumb": "img/osm-node-4047389534-320.avif",
       "tier": "C"
     },
     {
@@ -8232,6 +8387,7 @@
       ],
       "id": "osm:node/4108805599",
       "nom": "Skyville@Dawson",
+      "thumb": "img/osm-node-4108805599-320.avif",
       "tier": "C"
     },
     {
@@ -8252,6 +8408,7 @@
       ],
       "id": "osm:node/4184889189",
       "nom": "Boston Trials",
+      "thumb": "img/osm-node-4184889189-320.avif",
       "tier": "C"
     },
     {
@@ -8273,6 +8430,7 @@
       "id": "osm:node/4196250393",
       "limite": 1,
       "nom": "Oceanfront",
+      "thumb": "img/osm-node-4196250393-320.avif",
       "tier": "C"
     },
     {
@@ -8293,6 +8451,7 @@
       ],
       "id": "osm:node/4206629990",
       "nom": "Upside Down Museum",
+      "thumb": "img/osm-node-4206629990-320.avif",
       "tier": "C"
     },
     {
@@ -8313,6 +8472,7 @@
       ],
       "id": "osm:node/4210148112",
       "nom": "Signal Hill Observatory Tower",
+      "thumb": "img/osm-node-4210148112-320.avif",
       "tier": "C"
     },
     {
@@ -8333,6 +8493,7 @@
       ],
       "id": "osm:node/4216637789",
       "nom": "Penang Heritage Gallery",
+      "thumb": "img/osm-node-4216637789-320.avif",
       "tier": "C"
     },
     {
@@ -8383,6 +8544,7 @@
       ],
       "id": "osm:node/4236688589",
       "nom": "outcrop 2",
+      "thumb": "img/osm-node-4236688589-320.avif",
       "tier": "C"
     },
     {
@@ -8393,6 +8555,7 @@
       ],
       "id": "osm:node/4241588189",
       "nom": "Istana Diraja Perlis",
+      "thumb": "img/osm-node-4241588189-320.avif",
       "tier": "C"
     },
     {
@@ -8403,6 +8566,7 @@
       ],
       "id": "osm:node/4242270489",
       "nom": "Penang 3D Trick Art Museum",
+      "thumb": "img/osm-node-4242270489-320.avif",
       "tier": "C"
     },
     {
@@ -8413,6 +8577,7 @@
       ],
       "id": "osm:node/4248787292",
       "nom": "Top of The Pagoda",
+      "thumb": "img/osm-node-4248787292-320.avif",
       "tier": "C"
     },
     {
@@ -8453,6 +8618,7 @@
       ],
       "id": "osm:node/4300677694",
       "nom": "Istana Mahkota",
+      "thumb": "img/osm-node-4300677694-320.avif",
       "tier": "C"
     },
     {
@@ -8483,6 +8649,7 @@
       ],
       "id": "osm:node/4329437500",
       "nom": "居銮中华纪念馆",
+      "thumb": "img/osm-node-4329437500-320.avif",
       "tier": "C"
     },
     {
@@ -8503,6 +8670,7 @@
       ],
       "id": "osm:node/4362541694",
       "nom": "The Archeological Dig and Exhibition Area",
+      "thumb": "img/osm-node-4362541694-320.avif",
       "tier": "C"
     },
     {
@@ -8513,6 +8681,7 @@
       ],
       "id": "osm:node/4378685092",
       "nom": "Monsoon Point Break",
+      "thumb": "img/osm-node-4378685092-320.avif",
       "tier": "C"
     },
     {
@@ -8533,6 +8702,7 @@
       ],
       "id": "osm:node/4380717489",
       "nom": "Balai Polis Lama Teluk Intan",
+      "thumb": "img/osm-node-4380717489-320.avif",
       "tier": "C"
     },
     {
@@ -8574,6 +8744,7 @@
       ],
       "id": "osm:node/4420170042",
       "nom": "WW2 Broken Bridge Memorial",
+      "thumb": "img/osm-node-4420170042-320.avif",
       "tier": "C"
     },
     {
@@ -8584,6 +8755,7 @@
       ],
       "id": "osm:node/4428820478",
       "nom": "Kubu Bentayan",
+      "thumb": "img/osm-node-4428820478-320.avif",
       "tier": "C"
     },
     {
@@ -8604,6 +8776,7 @@
       ],
       "id": "osm:node/4443332991",
       "nom": "The monument at the grave of Russian sailors from the cruiser \"Zhemchug\"",
+      "thumb": "img/osm-node-4443332991-320.avif",
       "tier": "C"
     },
     {
@@ -8634,6 +8807,7 @@
       ],
       "id": "osm:node/4450182216",
       "nom": "Hanuman Statue",
+      "thumb": "img/osm-node-4450182216-320.avif",
       "tier": "C"
     },
     {
@@ -8675,6 +8849,7 @@
       ],
       "id": "osm:node/4499824989",
       "nom": "Teochew Puppet and Opera",
+      "thumb": "img/osm-node-4499824989-320.avif",
       "tier": "C"
     },
     {
@@ -8695,6 +8870,7 @@
       ],
       "id": "osm:node/4507530591",
       "nom": "Waterfall #7",
+      "thumb": "img/osm-node-4507530591-320.avif",
       "tier": "C"
     },
     {
@@ -8725,6 +8901,7 @@
       ],
       "id": "osm:node/4524156693",
       "nom": "Curtain Falls",
+      "thumb": "img/osm-node-4524156693-320.avif",
       "tier": "C"
     },
     {
@@ -8735,6 +8912,7 @@
       ],
       "id": "osm:node/4525501694",
       "nom": "Nibong",
+      "thumb": "img/osm-node-4525501694-320.avif",
       "tier": "C"
     },
     {
@@ -8765,6 +8943,7 @@
       ],
       "id": "osm:node/4525889589",
       "nom": "Pantu",
+      "thumb": "img/osm-node-4525889589-320.avif",
       "tier": "C"
     },
     {
@@ -8785,6 +8964,7 @@
       ],
       "id": "osm:node/4527898890",
       "nom": "Bumbun Tabing",
+      "thumb": "img/osm-node-4527898890-320.avif",
       "tier": "C"
     },
     {
@@ -8795,6 +8975,7 @@
       ],
       "id": "osm:node/4530892089",
       "nom": "The Intan",
+      "thumb": "img/osm-node-4530892089-320.avif",
       "tier": "C"
     },
     {
@@ -8815,6 +8996,7 @@
       ],
       "id": "osm:node/4549309107",
       "nom": "Antique Shop",
+      "thumb": "img/osm-node-4549309107-320.avif",
       "tier": "C"
     },
     {
@@ -8825,6 +9007,7 @@
       ],
       "id": "osm:node/4558623157",
       "nom": "Former Hock Eng Seng Cemetery",
+      "thumb": "img/osm-node-4558623157-320.avif",
       "tier": "C"
     },
     {
@@ -8867,6 +9050,7 @@
       "id": "osm:node/4576375890",
       "limite": 1,
       "nom": "Santiago Bastion Ruins",
+      "thumb": "img/osm-node-4576375890-320.avif",
       "tier": "C"
     },
     {
@@ -8918,6 +9102,7 @@
       ],
       "id": "osm:node/4643907344",
       "nom": "Air Terjun Lepoh",
+      "thumb": "img/osm-node-4643907344-320.avif",
       "tier": "C"
     },
     {
@@ -8958,6 +9143,7 @@
       ],
       "id": "osm:node/4670504387",
       "nom": "Istana Sri Angkasa",
+      "thumb": "img/osm-node-4670504387-320.avif",
       "tier": "C"
     },
     {
@@ -8968,6 +9154,7 @@
       ],
       "id": "osm:node/4671587876",
       "nom": "Historic Cannon",
+      "thumb": "img/osm-node-4671587876-320.avif",
       "tier": "C"
     },
     {
@@ -9070,6 +9257,7 @@
       ],
       "id": "osm:node/4740111762",
       "nom": "Former Power Station",
+      "thumb": "img/osm-node-4740111762-320.avif",
       "tier": "C"
     },
     {
@@ -9080,6 +9268,7 @@
       ],
       "id": "osm:node/4740115067",
       "nom": "Dairy Farm Ruins",
+      "thumb": "img/osm-node-4740115067-320.avif",
       "tier": "C"
     },
     {
@@ -9101,6 +9290,7 @@
       "id": "osm:node/4749908922",
       "limite": 1,
       "nom": "Southernmost Point of Continental Asia",
+      "thumb": "img/osm-node-4749908922-320.avif",
       "tier": "C"
     },
     {
@@ -9134,6 +9324,7 @@
       "id": "osm:node/4750279922",
       "limite": 1,
       "nom": "Sunbird Shed",
+      "thumb": "img/osm-node-4750279922-320.avif",
       "tier": "C"
     },
     {
@@ -9155,6 +9346,7 @@
       ],
       "id": "osm:node/4750664221",
       "nom": "Betong City Museum พิพิธภัณฑ์เมืองเบตง",
+      "thumb": "img/osm-node-4750664221-320.avif",
       "tier": "C"
     },
     {
@@ -9166,6 +9358,7 @@
       "id": "osm:node/4750790321",
       "limite": 1,
       "nom": "Bristlehead Tower",
+      "thumb": "img/osm-node-4750790321-320.avif",
       "tier": "C"
     },
     {
@@ -9177,6 +9370,7 @@
       "id": "osm:node/4751860722",
       "limite": 1,
       "nom": "Broadbill Tower",
+      "thumb": "img/osm-node-4751860722-320.avif",
       "tier": "C"
     },
     {
@@ -9188,6 +9382,7 @@
       "id": "osm:node/4751860822",
       "limite": 1,
       "nom": "Drongo House",
+      "thumb": "img/osm-node-4751860822-320.avif",
       "tier": "C"
     },
     {
@@ -9210,6 +9405,7 @@
       "id": "osm:node/4751861023",
       "limite": 1,
       "nom": "Lakeside Pavilion",
+      "thumb": "img/osm-node-4751861023-320.avif",
       "tier": "C"
     },
     {
@@ -9230,6 +9426,7 @@
       ],
       "id": "osm:node/4757969324",
       "nom": "ming tombstone",
+      "thumb": "img/osm-node-4757969324-320.avif",
       "tier": "C"
     },
     {
@@ -9271,6 +9468,7 @@
       ],
       "id": "osm:node/4792759211",
       "nom": "Kek Lok Seah Monument",
+      "thumb": "img/osm-node-4792759211-320.avif",
       "tier": "C"
     },
     {
@@ -9281,6 +9479,7 @@
       ],
       "id": "osm:node/4808455745",
       "nom": "Navy Museum",
+      "thumb": "img/osm-node-4808455745-320.avif",
       "tier": "C"
     },
     {
@@ -9301,6 +9500,7 @@
       ],
       "id": "osm:node/4817168621",
       "nom": "Taksu Gallery",
+      "thumb": "img/osm-node-4817168621-320.avif",
       "tier": "C"
     },
     {
@@ -9342,6 +9542,7 @@
       "id": "osm:node/4850910633",
       "limite": 3,
       "nom": "Istana Laguna Biru",
+      "thumb": "img/osm-node-4850910633-320.avif",
       "tier": "C"
     },
     {
@@ -9352,6 +9553,7 @@
       ],
       "id": "osm:node/4851185622",
       "nom": "Overseas Chinese Anti-War Memorial",
+      "thumb": "img/osm-node-4851185622-320.avif",
       "tier": "C"
     },
     {
@@ -9362,6 +9564,7 @@
       ],
       "id": "osm:node/4870445676",
       "nom": "Muzium Kota Lukut",
+      "thumb": "img/osm-node-4870445676-320.avif",
       "tier": "C"
     },
     {
@@ -9372,6 +9575,7 @@
       ],
       "id": "osm:node/4895337422",
       "nom": "Sabak Bernam Museum",
+      "thumb": "img/osm-node-4895337422-320.avif",
       "tier": "C"
     },
     {
@@ -9412,6 +9616,7 @@
       ],
       "id": "osm:node/4976827022",
       "nom": "The Borneo House",
+      "thumb": "img/osm-node-4976827022-320.avif",
       "tier": "C"
     },
     {
@@ -9432,6 +9637,7 @@
       ],
       "id": "osm:node/5018172528",
       "nom": "HSBC TreeTop Walk",
+      "thumb": "img/osm-node-5018172528-320.avif",
       "tier": "C"
     },
     {
@@ -9452,6 +9658,7 @@
       ],
       "id": "osm:node/5037812522",
       "nom": "Marina Bay Laser show viewpoint",
+      "thumb": "img/osm-node-5037812522-320.avif",
       "tier": "C"
     },
     {
@@ -9472,6 +9679,7 @@
       ],
       "id": "osm:node/5043095022",
       "nom": "Kiansom Falls",
+      "thumb": "img/osm-node-5043095022-320.avif",
       "tier": "C"
     },
     {
@@ -9502,6 +9710,7 @@
       ],
       "id": "osm:node/5085088321",
       "nom": "Tea Museum",
+      "thumb": "img/osm-node-5085088321-320.avif",
       "tier": "C"
     },
     {
@@ -9512,6 +9721,7 @@
       ],
       "id": "osm:node/5085552221",
       "nom": "Ipoh World",
+      "thumb": "img/osm-node-5085552221-320.avif",
       "tier": "C"
     },
     {
@@ -9522,6 +9732,7 @@
       ],
       "id": "osm:node/5098778729",
       "nom": "Kipandi Butterfly Park",
+      "thumb": "img/osm-node-5098778729-320.avif",
       "tier": "C"
     },
     {
@@ -9542,6 +9753,7 @@
       ],
       "id": "osm:node/5132733234",
       "nom": "Waterfall 1",
+      "thumb": "img/osm-node-5132733234-320.avif",
       "tier": "C"
     },
     {
@@ -9552,6 +9764,7 @@
       ],
       "id": "osm:node/5132733235",
       "nom": "Latak Waterfall",
+      "thumb": "img/osm-node-5132733235-320.avif",
       "tier": "C"
     },
     {
@@ -9562,6 +9775,7 @@
       ],
       "id": "osm:node/5132739130",
       "nom": "Waterfall 2",
+      "thumb": "img/osm-node-5132739130-320.avif",
       "tier": "C"
     },
     {
@@ -9604,6 +9818,7 @@
       ],
       "id": "osm:node/5149398321",
       "nom": "Sunset Point",
+      "thumb": "img/osm-node-5149398321-320.avif",
       "tier": "C"
     },
     {
@@ -9634,6 +9849,7 @@
       ],
       "id": "osm:node/5240833760",
       "nom": "Old Kallang Airport Gateway",
+      "thumb": "img/osm-node-5240833760-320.avif",
       "tier": "C"
     },
     {
@@ -9644,6 +9860,7 @@
       ],
       "id": "osm:node/5243798722",
       "nom": "Canaan Valley, Serendah",
+      "thumb": "img/osm-node-5243798722-320.avif",
       "tier": "C"
     },
     {
@@ -9654,6 +9871,7 @@
       ],
       "id": "osm:node/5264169557",
       "nom": "陈嘉庚纪念碑",
+      "thumb": "img/osm-node-5264169557-320.avif",
       "tier": "C"
     },
     {
@@ -9674,6 +9892,7 @@
       ],
       "id": "osm:node/5265386452",
       "nom": "Lower Sungai Tua Waterfall",
+      "thumb": "img/osm-node-5265386452-320.avif",
       "tier": "C"
     },
     {
@@ -9744,6 +9963,7 @@
       ],
       "id": "osm:node/5287341250",
       "nom": "Menara Jam Kampar",
+      "thumb": "img/osm-node-5287341250-320.avif",
       "tier": "C"
     },
     {
@@ -9784,6 +10004,7 @@
       ],
       "id": "osm:node/5325160322",
       "nom": "Taiping Municipal Gallery",
+      "thumb": "img/osm-node-5325160322-320.avif",
       "tier": "C"
     },
     {
@@ -9794,6 +10015,7 @@
       ],
       "id": "osm:node/5326820122",
       "nom": "Old House Museum",
+      "thumb": "img/osm-node-5326820122-320.avif",
       "tier": "C"
     },
     {
@@ -9825,6 +10047,7 @@
       ],
       "id": "osm:node/5344299020",
       "nom": "Replica Royal Palace Melawar",
+      "thumb": "img/osm-node-5344299020-320.avif",
       "tier": "C"
     },
     {
@@ -9845,6 +10068,7 @@
       ],
       "id": "osm:node/5352193422",
       "nom": "Viewpoint (westward)",
+      "thumb": "img/osm-node-5352193422-320.avif",
       "tier": "C"
     },
     {
@@ -9855,6 +10079,7 @@
       ],
       "id": "osm:node/5352193423",
       "nom": "Viewpoint (eastward)",
+      "thumb": "img/osm-node-5352193423-320.avif",
       "tier": "C"
     },
     {
@@ -9916,6 +10141,7 @@
       ],
       "id": "osm:node/5455084577",
       "nom": "Tugu Sabah 100 Tahun",
+      "thumb": "img/osm-node-5455084577-320.avif",
       "tier": "C"
     },
     {
@@ -9956,6 +10182,7 @@
       ],
       "id": "osm:node/5490277124",
       "nom": "Path continues North",
+      "thumb": "img/osm-node-5490277124-320.avif",
       "tier": "C"
     },
     {
@@ -9976,6 +10203,7 @@
       ],
       "id": "osm:node/5490277126",
       "nom": "tree lookout",
+      "thumb": "img/osm-node-5490277126-320.avif",
       "tier": "C"
     },
     {
@@ -9986,6 +10214,7 @@
       ],
       "id": "osm:node/5490305725",
       "nom": "junction to Nibong Waterfall",
+      "thumb": "img/osm-node-5490305725-320.avif",
       "tier": "C"
     },
     {
@@ -10006,6 +10235,7 @@
       ],
       "id": "osm:node/5510544921",
       "nom": "Kinabalu Earthquake Monument",
+      "thumb": "img/osm-node-5510544921-320.avif",
       "tier": "C"
     },
     {
@@ -10076,6 +10306,7 @@
       ],
       "id": "osm:node/5599041322",
       "nom": "Rafflesia Information Centre",
+      "thumb": "img/osm-node-5599041322-320.avif",
       "tier": "C"
     },
     {
@@ -10096,6 +10327,7 @@
       ],
       "id": "osm:node/5643671051",
       "nom": "Merlion Guardian Statue",
+      "thumb": "img/osm-node-5643671051-320.avif",
       "tier": "C"
     },
     {
@@ -10107,6 +10339,7 @@
       "id": "osm:node/5655516944",
       "limite": 0,
       "nom": "Footreflexology Circle Walkway",
+      "thumb": "img/osm-node-5655516944-320.avif",
       "tier": "C"
     },
     {
@@ -10137,6 +10370,7 @@
       ],
       "id": "osm:node/5691797572",
       "nom": "Generator room",
+      "thumb": "img/osm-node-5691797572-320.avif",
       "tier": "C"
     },
     {
@@ -10158,6 +10392,7 @@
       "id": "osm:node/5703730934",
       "limite": 1,
       "nom": "Replica Flor de la Mar",
+      "thumb": "img/osm-node-5703730934-320.avif",
       "tier": "C"
     },
     {
@@ -10168,6 +10403,7 @@
       ],
       "id": "osm:node/5748492921",
       "nom": "Muzium Kapit",
+      "thumb": "img/osm-node-5748492921-320.avif",
       "tier": "C"
     },
     {
@@ -10199,6 +10435,7 @@
       ],
       "id": "osm:node/5774741555",
       "nom": "Small Waterfall Next To Picnic Table",
+      "thumb": "img/osm-node-5774741555-320.avif",
       "tier": "C"
     },
     {
@@ -10259,6 +10496,7 @@
       ],
       "id": "osm:node/5855900491",
       "nom": "Old Field Station",
+      "thumb": "img/osm-node-5855900491-320.avif",
       "tier": "C"
     },
     {
@@ -10269,6 +10507,7 @@
       ],
       "id": "osm:node/5860017251",
       "nom": "Puncak Tinjau Bukit Jugra",
+      "thumb": "img/osm-node-5860017251-320.avif",
       "tier": "C"
     },
     {
@@ -10279,6 +10518,7 @@
       ],
       "id": "osm:node/5860160003",
       "nom": "Sungai Langat Lookout Point & Fishing Area",
+      "thumb": "img/osm-node-5860160003-320.avif",
       "tier": "C"
     },
     {
@@ -10299,6 +10539,7 @@
       ],
       "id": "osm:node/5894362782",
       "nom": "Gold Station",
+      "thumb": "img/osm-node-5894362782-320.avif",
       "tier": "C"
     },
     {
@@ -10309,6 +10550,7 @@
       ],
       "id": "osm:node/5896594836",
       "nom": "Kuala Lumpur Cenotaph",
+      "thumb": "img/osm-node-5896594836-320.avif",
       "tier": "C"
     },
     {
@@ -10319,6 +10561,7 @@
       ],
       "id": "osm:node/5900763516",
       "nom": "Station 2",
+      "thumb": "img/osm-node-5900763516-320.avif",
       "tier": "C"
     },
     {
@@ -10329,6 +10572,7 @@
       ],
       "id": "osm:node/5923733886",
       "nom": "Old Dutch House",
+      "thumb": "img/osm-node-5923733886-320.avif",
       "tier": "C"
     },
     {
@@ -10349,6 +10593,7 @@
       ],
       "id": "osm:node/5943496015",
       "nom": "Susung Falls",
+      "thumb": "img/osm-node-5943496015-320.avif",
       "tier": "C"
     },
     {
@@ -10359,6 +10604,7 @@
       ],
       "id": "osm:node/5949076126",
       "nom": "Convent Alor Setar",
+      "thumb": "img/osm-node-5949076126-320.avif",
       "tier": "C"
     },
     {
@@ -10369,6 +10615,7 @@
       ],
       "id": "osm:node/6001858685",
       "nom": "Gunung Perdah (sunset)",
+      "thumb": "img/osm-node-6001858685-320.avif",
       "tier": "C"
     },
     {
@@ -10479,6 +10726,7 @@
       ],
       "id": "osm:node/6090148669",
       "nom": "Kekabu Falls",
+      "thumb": "img/osm-node-6090148669-320.avif",
       "tier": "C"
     },
     {
@@ -10599,6 +10847,7 @@
       ],
       "id": "osm:node/6090858900",
       "nom": "Lata Yuk",
+      "thumb": "img/osm-node-6090858900-320.avif",
       "tier": "C"
     },
     {
@@ -10719,6 +10968,7 @@
       ],
       "id": "osm:node/6157002047",
       "nom": "Muzium Mempelam Kedah",
+      "thumb": "img/osm-node-6157002047-320.avif",
       "tier": "C"
     },
     {
@@ -10729,6 +10979,7 @@
       ],
       "id": "osm:node/6177522386",
       "nom": "Asia Comic Cultural Museum",
+      "thumb": "img/osm-node-6177522386-320.avif",
       "tier": "C"
     },
     {
@@ -10740,6 +10991,7 @@
       "id": "osm:node/6192272088",
       "limite": 2,
       "nom": "Sejarah Tok Pasai",
+      "thumb": "img/osm-node-6192272088-320.avif",
       "tier": "C"
     },
     {
@@ -10770,6 +11022,7 @@
       ],
       "id": "osm:node/6209879703",
       "nom": "Fence Ruins",
+      "thumb": "img/osm-node-6209879703-320.avif",
       "tier": "C"
     },
     {
@@ -10810,6 +11063,7 @@
       ],
       "id": "osm:node/6246346788",
       "nom": "Petronas Towers Viewpoint #1",
+      "thumb": "img/osm-node-6246346788-320.avif",
       "tier": "C"
     },
     {
@@ -10830,6 +11084,7 @@
       ],
       "id": "osm:node/6259611407",
       "nom": "Viewpoint of KL TV Tower between 2 buildings",
+      "thumb": "img/osm-node-6259611407-320.avif",
       "tier": "C"
     },
     {
@@ -10860,6 +11115,7 @@
       ],
       "id": "osm:node/6288208673",
       "nom": "Kiara Waterfall",
+      "thumb": "img/osm-node-6288208673-320.avif",
       "tier": "C"
     },
     {
@@ -10890,6 +11146,7 @@
       ],
       "id": "osm:node/6354392234",
       "nom": "Munshi Abdullah",
+      "thumb": "img/osm-node-6354392234-320.avif",
       "tier": "C"
     },
     {
@@ -10900,6 +11157,7 @@
       ],
       "id": "osm:node/6354392235",
       "nom": "Naraina Pillai",
+      "thumb": "img/osm-node-6354392235-320.avif",
       "tier": "C"
     },
     {
@@ -10910,6 +11168,7 @@
       ],
       "id": "osm:node/6354392236",
       "nom": "Tan Tock Seng",
+      "thumb": "img/osm-node-6354392236-320.avif",
       "tier": "C"
     },
     {
@@ -10940,6 +11199,7 @@
       ],
       "id": "osm:node/6423030825",
       "nom": "Malabar Muslim Jama'atah Mosque",
+      "thumb": "img/osm-node-6423030825-320.avif",
       "tier": "C"
     },
     {
@@ -11010,6 +11270,7 @@
       ],
       "id": "osm:node/6449379442",
       "nom": "Sepetir daun tebal",
+      "thumb": "img/osm-node-6449379442-320.avif",
       "tier": "C"
     },
     {
@@ -11020,6 +11281,7 @@
       ],
       "id": "osm:node/6449379480",
       "nom": "The Huabiao, or Chinese totem,...",
+      "thumb": "img/osm-node-6449379480-320.avif",
       "tier": "C"
     },
     {
@@ -11050,6 +11312,7 @@
       ],
       "id": "osm:node/6453999086",
       "nom": "civic center tower",
+      "thumb": "img/osm-node-6453999086-320.avif",
       "tier": "C"
     },
     {
@@ -11060,6 +11323,7 @@
       ],
       "id": "osm:node/6454487485",
       "nom": "View of rolling tea hills",
+      "thumb": "img/osm-node-6454487485-320.avif",
       "tier": "C"
     },
     {
@@ -11070,6 +11334,7 @@
       ],
       "id": "osm:node/6456635891",
       "nom": "The Cupolas",
+      "thumb": "img/osm-node-6456635891-320.avif",
       "tier": "C"
     },
     {
@@ -11081,6 +11346,7 @@
       "id": "osm:node/6459060875",
       "limite": 2,
       "nom": "This Columbarium...",
+      "thumb": "img/osm-node-6459060875-320.avif",
       "tier": "C"
     },
     {
@@ -11091,6 +11357,7 @@
       ],
       "id": "osm:node/6461052304",
       "nom": "Somdech Phra Paramidr Maha Chulalonkorn",
+      "thumb": "img/osm-node-6461052304-320.avif",
       "tier": "C"
     },
     {
@@ -11101,6 +11368,7 @@
       ],
       "id": "osm:node/6461052323",
       "nom": "Prime Minister Jawaharlal Nehru (1889-1964)",
+      "thumb": "img/osm-node-6461052323-320.avif",
       "tier": "C"
     },
     {
@@ -11121,6 +11389,7 @@
       ],
       "id": "osm:node/6461052326",
       "nom": "Deng Xiaoping (1904-1997)",
+      "thumb": "img/osm-node-6461052326-320.avif",
       "tier": "C"
     },
     {
@@ -11131,6 +11400,7 @@
       ],
       "id": "osm:node/6483210585",
       "nom": "Observations tower - self guided",
+      "thumb": "img/osm-node-6483210585-320.avif",
       "tier": "C"
     },
     {
@@ -11141,6 +11411,7 @@
       ],
       "id": "osm:node/6483210685",
       "nom": "Start of path to observations tower",
+      "thumb": "img/osm-node-6483210685-320.avif",
       "tier": "C"
     },
     {
@@ -11151,6 +11422,7 @@
       ],
       "id": "osm:node/6487655209",
       "nom": "Viewpoint of Mount Kinabalu (Popular)",
+      "thumb": "img/osm-node-6487655209-320.avif",
       "tier": "C"
     },
     {
@@ -11161,6 +11433,7 @@
       ],
       "id": "osm:node/6497742269",
       "nom": "Pagoda Street",
+      "thumb": "img/osm-node-6497742269-320.avif",
       "tier": "C"
     },
     {
@@ -11171,6 +11444,7 @@
       ],
       "id": "osm:node/6503247896",
       "nom": "Battle for Bukit Timah",
+      "thumb": "img/osm-node-6503247896-320.avif",
       "tier": "C"
     },
     {
@@ -11181,6 +11455,7 @@
       ],
       "id": "osm:node/6503749171",
       "nom": "Hindhede Nature Park",
+      "thumb": "img/osm-node-6503749171-320.avif",
       "tier": "C"
     },
     {
@@ -11191,6 +11466,7 @@
       ],
       "id": "osm:node/6503749172",
       "nom": "Outdor Classroom",
+      "thumb": "img/osm-node-6503749172-320.avif",
       "tier": "C"
     },
     {
@@ -11221,6 +11497,7 @@
       ],
       "id": "osm:node/6504943824",
       "nom": "St. John Baptist De La Salle",
+      "thumb": "img/osm-node-6504943824-320.avif",
       "tier": "C"
     },
     {
@@ -11231,6 +11508,7 @@
       ],
       "id": "osm:node/6515952377",
       "nom": "This Rosary Garden...",
+      "thumb": "img/osm-node-6515952377-320.avif",
       "tier": "C"
     },
     {
@@ -11241,6 +11519,7 @@
       ],
       "id": "osm:node/6516545402",
       "nom": "Joseph Conrad Korzeniowski",
+      "thumb": "img/osm-node-6516545402-320.avif",
       "tier": "C"
     },
     {
@@ -11251,6 +11530,7 @@
       ],
       "id": "osm:node/6516545403",
       "nom": "Fullerton Building",
+      "thumb": "img/osm-node-6516545403-320.avif",
       "tier": "C"
     },
     {
@@ -11262,6 +11542,7 @@
       "id": "osm:node/6517812687",
       "limite": 2,
       "nom": "The Eng Choon Communal Ritual Tomb",
+      "thumb": "img/osm-node-6517812687-320.avif",
       "tier": "C"
     },
     {
@@ -11292,6 +11573,7 @@
       ],
       "id": "osm:node/6555179088",
       "nom": "Takah Tempaang",
+      "thumb": "img/osm-node-6555179088-320.avif",
       "tier": "C"
     },
     {
@@ -11313,6 +11595,7 @@
       "id": "osm:node/6572417385",
       "limite": 1,
       "nom": "Melaka, Malaysia Independent Area by Tunku Abdul Rahman",
+      "thumb": "img/osm-node-6572417385-320.avif",
       "tier": "C"
     },
     {
@@ -11323,6 +11606,7 @@
       ],
       "id": "osm:node/6578252178",
       "nom": "Former Port Weld KTM Station Signboard",
+      "thumb": "img/osm-node-6578252178-320.avif",
       "tier": "C"
     },
     {
@@ -11345,6 +11629,7 @@
       "id": "osm:node/6601918985",
       "limite": 1,
       "nom": "Pantai Ban Pecah",
+      "thumb": "img/osm-node-6601918985-320.avif",
       "tier": "C"
     },
     {
@@ -11387,6 +11672,7 @@
       "id": "osm:node/6620645723",
       "limite": 1,
       "nom": "Muzium Kemaman",
+      "thumb": "img/osm-node-6620645723-320.avif",
       "tier": "C"
     },
     {
@@ -11418,6 +11704,7 @@
       ],
       "id": "osm:node/6694313128",
       "nom": "Bird Interpretive Center",
+      "thumb": "img/osm-node-6694313128-320.avif",
       "tier": "C"
     },
     {
@@ -11449,6 +11736,7 @@
       ],
       "id": "osm:node/6717808987",
       "nom": "Lena Viewpoint",
+      "thumb": "img/osm-node-6717808987-320.avif",
       "tier": "C"
     },
     {
@@ -11459,6 +11747,7 @@
       ],
       "id": "osm:node/6718626143",
       "nom": "Dr. Sun Yat Sen",
+      "thumb": "img/osm-node-6718626143-320.avif",
       "tier": "C"
     },
     {
@@ -11469,6 +11758,7 @@
       ],
       "id": "osm:node/6722078885",
       "nom": "Route 2 - closed 2019",
+      "thumb": "img/osm-node-6722078885-320.avif",
       "tier": "C"
     },
     {
@@ -11500,6 +11790,7 @@
       ],
       "id": "osm:node/6755490385",
       "nom": "Perak Hydro Building (#17)",
+      "thumb": "img/osm-node-6755490385-320.avif",
       "tier": "C"
     },
     {
@@ -11510,6 +11801,7 @@
       ],
       "id": "osm:node/6755490486",
       "nom": "Chung Thye Pin Building (#12)",
+      "thumb": "img/osm-node-6755490486-320.avif",
       "tier": "C"
     },
     {
@@ -11520,6 +11812,7 @@
       ],
       "id": "osm:node/6755490585",
       "nom": "S.P.H De Silva Building (#11)",
+      "thumb": "img/osm-node-6755490585-320.avif",
       "tier": "C"
     },
     {
@@ -11540,6 +11833,7 @@
       ],
       "id": "osm:node/6755503486",
       "nom": "Straights Trading Building (#13)",
+      "thumb": "img/osm-node-6755503486-320.avif",
       "tier": "C"
     },
     {
@@ -11550,6 +11844,7 @@
       ],
       "id": "osm:node/6755503489",
       "nom": "Han Chin Pet Soo (#23)",
+      "thumb": "img/osm-node-6755503489-320.avif",
       "tier": "C"
     },
     {
@@ -11560,6 +11855,7 @@
       ],
       "id": "osm:node/6755503490",
       "nom": "Perak Ku Kong Chow Association (#22)",
+      "thumb": "img/osm-node-6755503490-320.avif",
       "tier": "C"
     },
     {
@@ -11570,6 +11866,7 @@
       ],
       "id": "osm:node/6797999685",
       "nom": "rumah pekerja hortpark",
+      "thumb": "img/osm-node-6797999685-320.avif",
       "tier": "C"
     },
     {
@@ -11580,6 +11877,7 @@
       ],
       "id": "osm:node/6801058093",
       "nom": "rumah datin sarah",
+      "thumb": "img/osm-node-6801058093-320.avif",
       "tier": "C"
     },
     {
@@ -11590,6 +11888,7 @@
       ],
       "id": "osm:node/6807575789",
       "nom": "NUS Museum",
+      "thumb": "img/osm-node-6807575789-320.avif",
       "tier": "C"
     },
     {
@@ -11600,6 +11899,7 @@
       ],
       "id": "osm:node/6813433886",
       "nom": "MMHE-Malaysia Marine Heavy Engineering",
+      "thumb": "img/osm-node-6813433886-320.avif",
       "tier": "C"
     },
     {
@@ -11610,6 +11910,7 @@
       ],
       "id": "osm:node/6837406386",
       "nom": "Marina Bay View",
+      "thumb": "img/osm-node-6837406386-320.avif",
       "tier": "C"
     },
     {
@@ -11620,6 +11921,7 @@
       ],
       "id": "osm:node/6873083886",
       "nom": "Street Art - Kungfu Girl",
+      "thumb": "img/osm-node-6873083886-320.avif",
       "tier": "C"
     },
     {
@@ -11630,6 +11932,7 @@
       ],
       "id": "osm:node/6884053285",
       "nom": "Fuk Tak Chi",
+      "thumb": "img/osm-node-6884053285-320.avif",
       "tier": "C"
     },
     {
@@ -11640,6 +11943,7 @@
       ],
       "id": "osm:node/6908365147",
       "nom": "Stamford Bridge",
+      "thumb": "img/osm-node-6908365147-320.avif",
       "tier": "C"
     },
     {
@@ -11660,6 +11964,7 @@
       ],
       "id": "osm:node/6948416085",
       "nom": "Great Cave",
+      "thumb": "img/osm-node-6948416085-320.avif",
       "tier": "C"
     },
     {
@@ -11671,6 +11976,7 @@
       "id": "osm:node/6991510467",
       "limite": 1,
       "nom": "Muzium Masjid Sultan Abdullah",
+      "thumb": "img/osm-node-6991510467-320.avif",
       "tier": "C"
     },
     {
@@ -11681,6 +11987,7 @@
       ],
       "id": "osm:node/6994428885",
       "nom": "Fort Alice",
+      "thumb": "img/osm-node-6994428885-320.avif",
       "tier": "C"
     },
     {
@@ -11691,6 +11998,7 @@
       ],
       "id": "osm:node/7004195463",
       "nom": "Budiman Peak Lookout Point",
+      "thumb": "img/osm-node-7004195463-320.avif",
       "tier": "C"
     },
     {
@@ -11711,6 +12019,7 @@
       ],
       "id": "osm:node/7015806929",
       "nom": "The Private Museum",
+      "thumb": "img/osm-node-7015806929-320.avif",
       "tier": "C"
     },
     {
@@ -11731,6 +12040,7 @@
       ],
       "id": "osm:node/7083277892",
       "nom": "Woodlands Jetty",
+      "thumb": "img/osm-node-7083277892-320.avif",
       "tier": "C"
     },
     {
@@ -11742,6 +12052,7 @@
       "id": "osm:node/7083901685",
       "limite": 0,
       "nom": "Tempinis Cascade",
+      "thumb": "img/osm-node-7083901685-320.avif",
       "tier": "C"
     },
     {
@@ -11752,6 +12063,7 @@
       ],
       "id": "osm:node/7115807385",
       "nom": "Viewing Point",
+      "thumb": "img/osm-node-7115807385-320.avif",
       "tier": "C"
     },
     {
@@ -11762,6 +12074,7 @@
       ],
       "id": "osm:node/7132902788",
       "nom": "双溪威新村 Kg. Baru Sg. Way",
+      "thumb": "img/osm-node-7132902788-320.avif",
       "tier": "C"
     },
     {
@@ -11772,6 +12085,7 @@
       ],
       "id": "osm:node/7174772433",
       "nom": "高渊历史文物馆",
+      "thumb": "img/osm-node-7174772433-320.avif",
       "tier": "C"
     },
     {
@@ -11782,6 +12096,7 @@
       ],
       "id": "osm:node/7176829770",
       "nom": "Aveling Steam Roller",
+      "thumb": "img/osm-node-7176829770-320.avif",
       "tier": "C"
     },
     {
@@ -11792,6 +12107,7 @@
       ],
       "id": "osm:node/7213798515",
       "nom": "Replika Pintu Gerbang Kacapuri",
+      "thumb": "img/osm-node-7213798515-320.avif",
       "tier": "C"
     },
     {
@@ -11812,6 +12128,7 @@
       ],
       "id": "osm:node/7365813597",
       "nom": "Memorial Tun Hussein Onn",
+      "thumb": "img/osm-node-7365813597-320.avif",
       "tier": "C"
     },
     {
@@ -11822,6 +12139,7 @@
       ],
       "id": "osm:node/7365813622",
       "nom": "Memorial Negarawan",
+      "thumb": "img/osm-node-7365813622-320.avif",
       "tier": "C"
     },
     {
@@ -11883,6 +12201,7 @@
       ],
       "id": "osm:node/7642194458",
       "nom": "House of Yeap Chor Ee",
+      "thumb": "img/osm-node-7642194458-320.avif",
       "tier": "C"
     },
     {
@@ -11933,6 +12252,7 @@
       ],
       "id": "osm:node/7807192023",
       "nom": "Ruin",
+      "thumb": "img/osm-node-7807192023-320.avif",
       "tier": "C"
     },
     {
@@ -11973,6 +12293,7 @@
       ],
       "id": "osm:node/7983307632",
       "nom": "Fake Waterfall",
+      "thumb": "img/osm-node-7983307632-320.avif",
       "tier": "C"
     },
     {
@@ -12015,6 +12336,7 @@
       ],
       "id": "osm:node/8150714223",
       "nom": "World of Birdnest Museum",
+      "thumb": "img/osm-node-8150714223-320.avif",
       "tier": "C"
     },
     {
@@ -12035,6 +12357,7 @@
       ],
       "id": "osm:node/8226751375",
       "nom": "Rumah Persinggahan Sultan",
+      "thumb": "img/osm-node-8226751375-320.avif",
       "tier": "C"
     },
     {
@@ -12055,6 +12378,7 @@
       ],
       "id": "osm:node/8324288699",
       "nom": "Teratak Kasih Cascade 2",
+      "thumb": "img/osm-node-8324288699-320.avif",
       "tier": "C"
     },
     {
@@ -12106,6 +12430,7 @@
       "id": "osm:node/8441932299",
       "limite": 1,
       "nom": "Jetty Ruin",
+      "thumb": "img/osm-node-8441932299-320.avif",
       "tier": "C"
     },
     {
@@ -12126,6 +12451,7 @@
       ],
       "id": "osm:node/8485491035",
       "nom": "Supertree Observatory",
+      "thumb": "img/osm-node-8485491035-320.avif",
       "tier": "C"
     },
     {
@@ -12220,6 +12546,7 @@
       "id": "osm:node/8945893688",
       "limite": 2,
       "nom": "#Sungai Udang",
+      "thumb": "img/osm-node-8945893688-320.avif",
       "tier": "C"
     },
     {
@@ -12240,6 +12567,7 @@
       ],
       "id": "osm:node/9063431463",
       "nom": "Penang Diocesan Museum",
+      "thumb": "img/osm-node-9063431463-320.avif",
       "tier": "C"
     },
     {
@@ -12250,6 +12578,7 @@
       ],
       "id": "osm:node/9120196841",
       "nom": "Mutiara Damansara view from hill",
+      "thumb": "img/osm-node-9120196841-320.avif",
       "tier": "C"
     },
     {
@@ -12260,6 +12589,7 @@
       ],
       "id": "osm:node/9120196843",
       "nom": "Kuala Lumpur viewpoint",
+      "thumb": "img/osm-node-9120196843-320.avif",
       "tier": "C"
     },
     {
@@ -12300,6 +12630,7 @@
       ],
       "id": "osm:node/9144054335",
       "nom": "World Peace Memorial",
+      "thumb": "img/osm-node-9144054335-320.avif",
       "tier": "C"
     },
     {
@@ -12310,6 +12641,7 @@
       ],
       "id": "osm:node/9150559753",
       "nom": "Padang Brown",
+      "thumb": "img/osm-node-9150559753-320.avif",
       "tier": "C"
     },
     {
@@ -12320,6 +12652,7 @@
       ],
       "id": "osm:node/9211880464",
       "nom": "Rain Gauge 6",
+      "thumb": "img/osm-node-9211880464-320.avif",
       "tier": "C"
     },
     {
@@ -12330,6 +12663,7 @@
       ],
       "id": "osm:node/9284717786",
       "nom": "Ruins (NBE)",
+      "thumb": "img/osm-node-9284717786-320.avif",
       "tier": "C"
     },
     {
@@ -12340,6 +12674,7 @@
       ],
       "id": "osm:node/9288364808",
       "nom": "Ah Meng Memorial",
+      "thumb": "img/osm-node-9288364808-320.avif",
       "tier": "C"
     },
     {
@@ -12350,6 +12685,7 @@
       ],
       "id": "osm:node/9321123175",
       "nom": "Batu kenangan Terusan Wan Muhammad Saman",
+      "thumb": "img/osm-node-9321123175-320.avif",
       "tier": "C"
     },
     {
@@ -12360,6 +12696,7 @@
       ],
       "id": "osm:node/9345386656",
       "nom": "Toilet Ruins (NBE)",
+      "thumb": "img/osm-node-9345386656-320.avif",
       "tier": "C"
     },
     {
@@ -12370,6 +12707,7 @@
       ],
       "id": "osm:node/9345441482",
       "nom": "Toilet Showers Ruins (NBE)",
+      "thumb": "img/osm-node-9345441482-320.avif",
       "tier": "C"
     },
     {
@@ -12390,6 +12728,7 @@
       ],
       "id": "osm:node/9345441484",
       "nom": "Wall Ruins (NBE)",
+      "thumb": "img/osm-node-9345441484-320.avif",
       "tier": "C"
     },
     {
@@ -12410,6 +12749,7 @@
       ],
       "id": "osm:node/9358634139",
       "nom": "Veranda (NBE)",
+      "thumb": "img/osm-node-9358634139-320.avif",
       "tier": "C"
     },
     {
@@ -12420,6 +12760,7 @@
       ],
       "id": "osm:node/9378018810",
       "nom": "Relau Villa",
+      "thumb": "img/osm-node-9378018810-320.avif",
       "tier": "C"
     },
     {
@@ -12431,6 +12772,7 @@
       "id": "osm:node/9451765608",
       "limite": 2,
       "nom": "SAM at Tanjong Pagar Distripark",
+      "thumb": "img/osm-node-9451765608-320.avif",
       "tier": "C"
     },
     {
@@ -12441,6 +12783,7 @@
       ],
       "id": "osm:node/9505728378",
       "nom": "Archaeological Site A",
+      "thumb": "img/osm-node-9505728378-320.avif",
       "tier": "C"
     },
     {
@@ -12481,6 +12824,7 @@
       ],
       "id": "osm:node/9572727988",
       "nom": "Memorial Lim Lian Geok",
+      "thumb": "img/osm-node-9572727988-320.avif",
       "tier": "C"
     },
     {
@@ -12491,6 +12835,7 @@
       ],
       "id": "osm:node/9653219407",
       "nom": "Geylang Serai Heritage Gallery",
+      "thumb": "img/osm-node-9653219407-320.avif",
       "tier": "C"
     },
     {
@@ -12501,6 +12846,7 @@
       ],
       "id": "osm:node/9671017625",
       "nom": "Lonely tree",
+      "thumb": "img/osm-node-9671017625-320.avif",
       "tier": "C"
     },
     {
@@ -12511,6 +12857,7 @@
       ],
       "id": "osm:node/9717823648",
       "nom": "blue birds",
+      "thumb": "img/osm-node-9717823648-320.avif",
       "tier": "C"
     },
     {
@@ -12541,6 +12888,7 @@
       ],
       "id": "osm:node/9793143772",
       "nom": "Muzium Warisan India",
+      "thumb": "img/osm-node-9793143772-320.avif",
       "tier": "C"
     },
     {
@@ -12561,6 +12909,7 @@
       ],
       "id": "osm:node/9810686286",
       "nom": "Our Tampines Gallery",
+      "thumb": "img/osm-node-9810686286-320.avif",
       "tier": "C"
     },
     {
@@ -12571,6 +12920,7 @@
       ],
       "id": "osm:node/9839016996",
       "nom": "Historical Museum of Traditional Chinese Medicine in Malaysia",
+      "thumb": "img/osm-node-9839016996-320.avif",
       "tier": "C"
     },
     {
@@ -12611,6 +12961,7 @@
       ],
       "id": "osm:node/9917404934",
       "nom": "Pusat Warisan Kajang",
+      "thumb": "img/osm-node-9917404934-320.avif",
       "tier": "C"
     },
     {
@@ -12631,6 +12982,7 @@
       ],
       "id": "osm:node/9924537176",
       "nom": "Prisms by Axiata",
+      "thumb": "img/osm-node-9924537176-320.avif",
       "tier": "C"
     },
     {
@@ -12641,6 +12993,7 @@
       ],
       "id": "osm:node/9937154951",
       "nom": "Tugu Peringatan Jambori Malaysia Ke-8 Tambunan Sabah",
+      "thumb": "img/osm-node-9937154951-320.avif",
       "tier": "C"
     },
     {
@@ -12651,6 +13004,7 @@
       ],
       "id": "osm:node/9939455792",
       "nom": "Tugu Pahlawan Tambunan",
+      "thumb": "img/osm-node-9939455792-320.avif",
       "tier": "C"
     },
     {
@@ -12661,6 +13015,7 @@
       ],
       "id": "osm:node/9954031463",
       "nom": "Big Rock",
+      "thumb": "img/osm-node-9954031463-320.avif",
       "tier": "C"
     },
     {
@@ -12671,6 +13026,7 @@
       ],
       "id": "osm:node/9954031465",
       "nom": "Rest Stop 39 ViewPoint",
+      "thumb": "img/osm-node-9954031465-320.avif",
       "tier": "C"
     },
     {

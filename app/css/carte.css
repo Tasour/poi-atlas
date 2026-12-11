@@ -1220,3 +1220,64 @@ body.avec-nav-flottante .filtres {
     display: none;
   }
 }
+
+/* La recherche appartient au panneau : elle filtre sa liste, elle vit donc dedans. */
+.panneau-recherche {
+  display: block;
+  padding: var(--e2) var(--e3) 0;
+}
+
+.panneau-recherche input {
+  width: 100%;
+  min-height: var(--tap-min);
+  padding: 0 var(--e3);
+  font: inherit;
+  color: var(--encre);
+  background: var(--fond);
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+}
+
+.panneau:not(.ouvert) .panneau-recherche {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  /* sur desktop, le champ reste visible même replié : c'est la porte d'entrée de la liste */
+  .panneau:not(.ouvert) .panneau-recherche {
+    display: block;
+    padding-bottom: var(--e2);
+  }
+}
+
+/* Fiche : la hiérarchie de décision — image, titre, résumé court, puis le technique. */
+.fiche-heros img {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  width: 100%;
+}
+
+.fiche-titre {
+  font-size: 1.25rem;
+  line-height: 1.25;
+  margin: 0 0 4px;
+}
+
+.fiche-resume {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.fiche-corps details.details {
+  margin-top: var(--e2);
+  border-top: 1px solid var(--bord);
+  padding-top: var(--e2);
+}
+
+.fiche-corps details.details summary {
+  cursor: pointer;
+  font-size: 0.8rem;
+  color: var(--encre-doux);
+}

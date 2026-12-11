@@ -102,7 +102,14 @@ export function filtrer(pois, etat) {
   return pois.filter((p) => {
     if (!etat.tiers.has(p.tier)) return false;
     if (etat.cat && p.cat !== etat.cat) return false;
-    if (q && !normaliser(p.nom).includes(q)) return false;
+    if (q) {
+      // le nom ne suffit pas : « royaume khmer » ne désigne aucun lieu par son nom mais
+      // plusieurs par leur description. On cherche dans le nom, le résumé et les alias.
+      const dansNom = normaliser(p.nom).includes(q);
+      const dansResume = p.resume ? normaliser(p.resume).includes(q) : false;
+      const dansAlias = Array.isArray(p.alias) ? p.alias.some((a) => normaliser(a).includes(q)) : false;
+      if (!dansNom && !dansResume && !dansAlias) return false;
+    }
     return true;
   });
 }

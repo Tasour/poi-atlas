@@ -440,6 +440,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q96385539",
+      "media": {
+        "alt": "Photographie de Kaysone Phomvihane Museum",
+        "auteur": "Mx. Granger",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Materials_used_by_Kaysone_Phomvihane_when_taking_an_oath.jpg",
+        "thumb": "img/q96385539-320.avif"
+      },
       "nom": "Kaysone Phomvihane Museum",
       "resume": "Kaysone Phomvihane Museum is a memorial named after the first leader of the Lao People's Revolutionary Party. It opened on December 13, 1995, and is located in Vientiane.",
       "resume_src": {
@@ -952,6 +959,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q137733883",
+      "media": {
+        "alt": "Photographie de MAG Visitor Centre",
+        "auteur": "Matthew Summerton",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phonsavan,_Laos_-_panoramio_(3).jpg",
+        "thumb": "img/q137733883-320.avif"
+      },
       "nom": "MAG Visitor Centre",
       "score": 0.45,
       "tier": "C",
@@ -1286,6 +1300,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q141120502",
+      "media": {
+        "alt": "Photographie de Cimetière Révolutionnaire Nationale",
+        "auteur": "Adriaan Castermans",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cemetery_for_fallen_Revolutionary_1_-_panoramio.jpg",
+        "thumb": "img/q141120502-320.avif"
+      },
       "nom": "Cimetière Révolutionnaire Nationale",
       "score": 0.45,
       "tier": "C",

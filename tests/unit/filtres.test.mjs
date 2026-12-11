@@ -128,3 +128,17 @@ test('les categories ont un libelle lisible', () => {
   assert.equal(libelle('site_archeo'), 'Site archéologique');
   assert.equal(libelle('inconnue'), 'inconnue');
 });
+
+test('la recherche regarde aussi le résumé et les alias', () => {
+  const pois = [
+    { id: 'Q1', nom: 'Angkor Vat', coord: [1, 1], tier: 'A', cat: 'temple', resume: 'Le plus grand temple du royaume khmer.' },
+    { id: 'Q2', nom: 'Bayon', coord: [1, 1], tier: 'A', cat: 'temple', resume: 'Temple aux visages.' },
+  ];
+  const parResume = filtrer(pois, { tiers: new Set(['A', 'B', 'C']), cat: '', q: 'royaume khmer' });
+  assert.deepEqual(parResume.map((p) => p.id), ['Q1']);
+  const parAlias = filtrer(
+    [{ ...pois[1], alias: ['Prasat Bayon'] }],
+    { tiers: new Set(['A', 'B', 'C']), cat: '', q: 'prasat' },
+  );
+  assert.equal(parAlias.length, 1);
+});

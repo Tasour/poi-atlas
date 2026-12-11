@@ -1,6 +1,6 @@
 {
  "genere_le": "2026-12-11",
- "slug": "malaisie",
+ "slug": "laos",
  "complet": false,
  "lignes": [
   {
@@ -15,37 +15,26 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "188/201",
+   "valeur": "15/17",
    "ok": false,
    "detail": [
-    "absente : Tokong Sam Sing Kung (Q14912624, 5 éditions)",
-    "absente : St. Michael's and All Angels Church, Sandakan (Q14912503, 6 éditions)",
-    "absente : Muzium Labuan (Q25480154, 5 éditions)",
-    "absente : Muzium Chimney (Q27648891, 5 éditions)",
-    "absente : Taman Negara Bako (Q370159, 19 éditions)",
-    "absente : Taman Laut Pulau Penyu (Q2780219, 14 éditions)",
-    "absente : Pulau Tiga National Park (Q7259254, 8 éditions)",
-    "absente : Taman Negara Similajau (Q7446382, 6 éditions)",
-    "absente : Taman Peringatan Sandakan (Q2799368, 7 éditions)",
-    "absente : Tanah Perkuburan Perang Labuan (Q6467670, 6 éditions)",
-    "absente : Museum Huta Bolon Simanindo (Q24929048, 6 éditions)",
-    "absente : Muzium Teknologi Melayu (Q2755110, 8 éditions)",
-    "absente : Patung Sigale Gale (Q7511905, 5 éditions)"
+    "absente : Cocathédrale Sainte-Thérèse de Savannakhet (Q25041111, 7 éditions)",
+    "absente : Temple de Preah Vihear (Q45949, 53 éditions)"
    ]
   },
   {
    "id": "saturation",
    "bloquant": false,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "+3.7 lieux / 100 pages sur 500 pages (1000 pages collectées) — non convergent",
-   "ok": false,
+   "valeur": "+0.3 lieux / 100 pages sur 500 pages (1000 pages collectées) — non convergent",
+   "ok": true,
    "detail": []
   },
   {
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "152/152 (100 %)",
+   "valeur": "10/10 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -53,19 +42,11 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "131/152 (86 %)",
+   "valeur": "8/10 (80 %)",
    "ok": true,
    "detail": [
-    "sans image sur Commons : Station",
-    "sans image sur Commons : parc national de Batang Ai",
-    "sans image sur Commons : Pantai Morib",
-    "sans image sur Commons : Sunset",
-    "sans image sur Commons : Globe",
-    "sans image sur Commons : Bukit Kutu",
-    "sans image sur Commons : Air Terjun Kanching",
-    "sans image sur Commons : Lata Berkoh",
-    "sans image sur Commons : Zoo Taiping",
-    "sans image sur Commons : Pasir Panjang"
+    "sans image sur Commons : Hin Nam No National Protected Area",
+    "sans image sur Commons : parc national de Phong Nha-Kẻ Bàng"
    ]
   },
   {
@@ -92,18 +73,16 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 1662
+   "valeur": 52
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 462,
+   "valeur": 3,
    "exemple": [
-    "Tokong Sam Sing Kung",
-    "Katedral St Joseph Miri",
-    "Lin Je Kong Temple",
-    "St. Michael's and All Angels Church, Sandakan",
-    "Blessed Sacrament Church"
+    "Cocathédrale Sainte-Thérèse de Savannakhet",
+    "Savannakhet Dinosaur Museum",
+    "Temple de Preah Vihear"
    ]
   },
   {

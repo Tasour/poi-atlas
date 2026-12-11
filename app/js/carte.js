@@ -423,7 +423,11 @@ function rendreCompte() {
 
 function rendreListe() {
   listeEl.replaceChildren();
-  for (const p of filtreActuel) {
+  // 1 664 lignes reconstruites à chaque frappe bloquaient la saisie : on en peint 60 et on
+  // annonce le reste. Le compteur, lui, reste exact (il ne ment pas sur le total filtré).
+  const PLAFOND = 60;
+  const visibles = filtreActuel.slice(0, PLAFOND);
+  for (const p of visibles) {
     const frag = modeleLigne.content.cloneNode(true);
     const bouton = frag.querySelector('.ligne');
     const tier = frag.querySelector('.ligne-tier');
@@ -438,6 +442,15 @@ function rendreListe() {
     frag.querySelector('.ligne-cat').textContent = libelle(p.cat);
     bouton.addEventListener('click', () => allerA(p));
     listeEl.append(frag);
+  }
+  if (filtreActuel.length > visibles.length) {
+    const li = document.createElement('li');
+    const p = document.createElement('p');
+    p.className = 'message';
+    p.style.padding = '10px 14px';
+    p.textContent = `${filtreActuel.length - visibles.length} autres lieux — affiner la recherche ou la catégorie`;
+    li.append(p);
+    listeEl.append(li);
   }
   if (filtreActuel.length === 0) {
     const li = document.createElement('li');
@@ -549,7 +562,7 @@ function rendreFiche(poi) {
 
     if (bloc.type === 'resume') {
       const corps = conteneur.querySelector('.fiche-corps');
-      corps.append(el('p', null, bloc.texte));
+      corps.append(el('p', 'fiche-resume', bloc.texte));
       if (bloc.source) {
         const src = el('span', 'fiche-source');
         src.append(document.createTextNode('Source : '));
@@ -703,6 +716,18 @@ function brancherFiltres() {
         document.body.classList.remove('panneau-ouvert');
       }
       appliquerPadding();
+      // au-delà de 3 caractères, la description devient utile : on charge le fichier complet
+      if (etat.q.trim().length >= 3) {
+        enAttenteRecherche = etat.q.trim();
+        enrichirPourRecherche().then(() => {
+          // une frappe plus récente a pu remplacer celle-ci : on ne rend que la dernière
+          if (enAttenteRecherche !== etat.q.trim()) return;
+          filtreActuel = filtrer(pois, etat);
+          rendreListe();
+          rendreCompte();
+          appliquerFiltre();
+        });
+      }
     }, 120);
   });
 
@@ -848,7 +873,13 @@ async function construireCarte(fond, meta) {
     // bbox, moins un cran, plutôt que de laisser MapLibre choisir une limite arbitraire
     try {
       const cam = carte.cameraForBounds(coins, { padding: 24 });
-      if (cam?.zoom) carte.setMinZoom(Math.max(0, cam.zoom - 0.6));
+      // `maxBounds` relève le zoom minimal autorisé : garder les deux empêchait de voir le
+      // pays entier (mesuré : setZoom(4,42) donnait 5,77). On garde donc le seul minZoom,
+      // calculé pour que la bbox du pays tienne dans la vue.
+      if (cam?.zoom) {
+        carte.setMaxBounds(null);
+        carte.setMinZoom(Math.max(0, cam.zoom - 0.35));
+      }
     } catch {
       /* pas de borne : le zoom par défaut reste */
     }
@@ -866,6 +897,8 @@ async function construireCarte(fond, meta) {
       filtre: () => filtreActuel,
       fond: fond.schema ? 'schema' : 'distant',
       itineraire: () => itineraire,
+      meta: () => meta,
+      fermerAuClicExterieur,
     };
     resolve();
   });
@@ -1607,6 +1640,35 @@ function monterPlans(doc) {
 }
 
 /** Charge l'itinéraire s'il existe : son absence n'est pas une erreur. */
+/**
+ * Le fichier « lite » ne porte ni résumé ni alias : une recherche sur la description ne peut
+ * pas fonctionner dessus. On charge `poi-full` **au premier vrai besoin** (3 caractères),
+ * une seule fois, et on enrichit les points en place — le poids n'est payé que par ceux qui
+ * cherchent.
+ */
+async function enrichirPourRecherche() {
+  if (window.__fullCharge) return window.__fullCharge;
+  window.__fullCharge = (async () => {
+    try {
+      const r = await fetch(`../data/${slug}/poi-full.json`, { cache: 'force-cache' });
+      if (!r.ok) return;
+      const d = await r.json();
+      const parId = new Map(d.pois.map((x) => [x.id, x]));
+      for (const p of pois) {
+        const f = parId.get(p.id);
+        if (!f) continue;
+        if (f.resume) p.resume = f.resume;
+        if (f.alias) p.alias = f.alias;
+      }
+    } catch {
+      /* sans résumé, la recherche reste sur le nom */
+    }
+  })();
+  return window.__fullCharge;
+}
+
+let enAttenteRecherche = '';
+
 async function chargerItineraire() {
   try {
     const [rJson, rGeo] = await Promise.all([

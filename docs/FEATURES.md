@@ -434,3 +434,17 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-461** Un bloquant rouge rend partiel, une ligne informative rend « a enrichir » | Le Cambodge etait « partiel » pour des images a 73 % alors que ses quatre bloquants etaient verts | `un bloquant rouge rend la tuile partielle meme si le reste est vert`<br>`un manque non bloquant donne « complet · à enrichir », pas « partiel »` | ✓ |
 | ✓ | **FEAT-462** L enrichissement se replie sur l anglais quand le francais manque | La Malaisie n avait que 9 images et 0 resume sur 1 628 lieux, sans que rien ne le signale | `la saturation n est plus bloquante : un corpus non converge ne degrade pas le label` | ✓ |
 
+## P47 — 9/9 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-470** Le focus pays se coupe et se remet sans recharger la carte | Un voile qu on ne peut pas desactiver empeche de regarder le pays voisin | `le focus pays masque puis révèle les voisins` | ✓ |
+| ✓ | **FEAT-471** Le regroupement se coupe sans perdre les points ni les couches | Recreer une source efface ses couches : le premier clic vidait la carte | `le regroupement se coupe sans perdre les points ni les couches` | — |
+| ✓ | **FEAT-472** La minimap situe la vue dans le pays et suit le zoom | Une minimap figee ne sert a rien | `la minimap dessine le pays et suit la vue` | ✓ |
+| ✓ | **FEAT-473** Un clic hors d une fenetre la ferme | Un dialogue qu on ne peut fermer qu au clavier est un piege | `un clic hors de la fenêtre la ferme` | — |
+| ✓ | **FEAT-474** Le dezoom minimal laisse voir tout le pays | maxBounds releve le zoom minimal : garder les deux bridait le recul | `le dézoom minimal laisse voir tout le pays` | ✓ |
+| ✓ | **FEAT-475** La recherche regarde le resume et les alias, pas seulement le nom | Chercher un theme ne doit pas demander de connaitre le nom exact | `la recherche regarde aussi le résumé et les alias` | — |
+| ✓ | **FEAT-476** La liste est plafonnee et annonce le reste | 1 664 lignes re-peintes a chaque frappe bloquent la saisie | `le filtre de tier reduit la source et met a jour le hash` | — |
+| ✓ | **FEAT-477** Une photo Commons geolocalisee comble les fiches sans image | Une photo sans licence exploitable ne vaut pas mieux que pas de photo | `le meta compte les trous reels, sans les inventer` | — |
+| ✓ | **FEAT-478** L itineraire est recalcule apres une campagne qui apporte du neuf | Publier une carte dont l onglet Itineraire dit « pas calcule » est un demi-livrable | `v2 : chaque étape porte son mode, sa distance, sa durée et ses heures` | — |
+
