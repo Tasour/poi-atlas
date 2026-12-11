@@ -17,6 +17,7 @@ import {
 setWorkerUrl(new URL('../vendor/maplibre/maplibre-gl-worker.mjs', import.meta.url).href);
 import { modeleFiche, srcset } from './fiche.mjs';
 import { enregistrer } from './enregistrement.mjs';
+import { choisirFond as choisirFondPartage } from './fond.mjs';
 import {
   categoriesPresentes,
   compterParTier,
@@ -122,21 +123,11 @@ function styleSchema() {
 }
 
 /**
- * Choisit le fond. On ne demande pas à MapLibre de « se débrouiller » : on
- * vérifie le style avant, pour que la bascule soit déterministe et testable.
+ * Choisit le fond. On ne demande pas à MapLibre de « se débrouiller » : on vérifie le
+ * style avant, pour que la bascule soit déterministe et testable.
+ * La logique vit dans `fond.mjs` : la page itinéraire en a besoin aussi.
  */
-async function choisirFond() {
-  if (fondImpose === 'schema') return { schema: true, raison: 'imposé par l’URL' };
-  try {
-    const r = await fetch(STYLE_DISTANT, { signal: AbortSignal.timeout(4000) });
-    if (!r.ok) return { schema: true, raison: `style distant : ${r.status}` };
-    const j = await r.json();
-    if (!j || j.version !== 8) return { schema: true, raison: 'style illisible' };
-    return { schema: false, style: STYLE_DISTANT };
-  } catch (e) {
-    return { schema: true, raison: `style distant injoignable (${e.name})` };
-  }
-}
+
 
 // ---------------------------------------------------------------- couches
 
@@ -616,7 +607,7 @@ async function demarrer() {
     $('#titre-destination').textContent = meta.nom;
     $('#sous-titre').textContent = `mis à jour le ${dateFr(meta.genere_le)}`;
 
-    const fond = await choisirFond();
+    const fond = await choisirFondPartage(fondImpose);
     construireCarte(fond, meta);
     brancherFiltres();
     etat = lireHash(location.hash);

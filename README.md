@@ -9,7 +9,7 @@ pratique (durée, tarif, horaires, accès).
 
 > **En ligne : <https://tasour.github.io/poi-atlas/>**
 >
-> **Cambodge, 1 321 lieux** — 22 immanquables · 77 à voir · 1 222 si sur place ·
+> **Cambodge, 1 020 lieux** — 23 immanquables · 71 à voir · 926 si sur place ·
 > 100 % géolocalisés · certificat de complétude 4/4 conditions bloquantes vertes
 
 - **Hors ligne total** : PWA installable, contenu précaché, fond de carte schématique embarqué
@@ -58,6 +58,13 @@ ollama pull qwen3:4b                                       # filtre et extractio
 L'application détecte ces deux services et n'active les cases correspondantes que s'ils
 répondent. Sans eux, la campagne se rabat sur les pages Wikivoyage et le pipeline tourne
 normalement : **l'IA n'est jamais un prérequis**.
+
+## Itinéraire
+
+`node scripts/itineraire.mjs --max 45` produit un benchmark de durée : combien de jours pour
+les immanquables, combien pour tout, par profil (économique, rapide, confort, aventure) et par
+moyen (route, vélo, marche, bus, train, avion, bateau). Le routage est mesuré par **Valhalla**
+hébergé localement ; les corridors bus et train sont des tables datées, faute de GTFS ouvert.
 
 ## Démarrage
 

@@ -262,3 +262,21 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-250** Chaque deploiement produit un sw.js different | Un sw.js fige sert la donnee du premier jour indefiniment | `sw.js porte la version du manifeste : un deploiement produit un fichier different`<br>`un deploiement remplace le cache installe et purge l ancien` | ✓ |
 | ✓ | **FEAT-251** Les donnees de carte se rafraichissent, le statique reste en cache | Cache-first sur une donnee quotidienne = carte figee | `une donnee modifiee apres coup est servie a la visite suivante`<br>`le cache n est pas fige : la donnee restauree revient`<br>`en mode avion, la carte s ouvre avec le fond schematique et ses lieux` | ✓ |
 
+## P23 — 5/5 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-260** Le chemin est construit sous contrainte : les A d abord, les B par detour | Un itineraire qui depasse son budget n est pas un plan, c est un souhait | `les A passent avant les B quand le budget est serre`<br>`l itineraire respecte le budget de jours`<br>`plus de jours ne peut pas couvrir moins`<br>`un itineraire infaisable ne depasse pas son budget` | ✓ |
+| ✓ | **FEAT-261** Le mode est choisi par un taux de conversion temps-argent, pas au hasard | Additionner des dollars et des heures donne un profil rapide qui prend le bus | `le profil economique preferera le bus au taxi sur un long trajet`<br>`le profil rapide prend l avion quand la liaison existe`<br>`un trajet court utilise la matrice mesurée, pas une estimation`<br>`les quatre profils sont declares avec une valeur du temps` | ✓ |
+| ✓ | **FEAT-262** Les corridors bus, train, avion et bateau portent leur source et leur confiance | Un prix sans source est une invention ; un GTFS cambodgien n existe pas | `les corridors sont declares avec leur source et leur confiance`<br>`les hubs et aeroports sont dans le pays` | — |
+| ✓ | **FEAT-263** Le benchmark balaie 1 a X jours et s arrete au plateau | Un nombre de jours choisi a la main ne dit pas ce qu on gagne en ajoutant des jours | `la borne superieure est optimiste par construction`<br>`le tableau distingue le jour ou les A sont complets et le jour 100 %`<br>`changer de profil change le benchmark` | ✓ |
+| ✓ | **FEAT-264** L itineraire se lit sur la carte, colore par mode, avec sa preuve | Un itineraire sans borne affichee est une affirmation | `la page affiche le nombre d etapes et le jour de calcul`<br>`chaque etape porte son mode, sa distance et son cout`<br>`le tracé est dessiné et coloré par mode`<br>`la preuve affiche la valeur collectee et la borne`<br>`la page ne presente aucune violation serieuse` | ✓ |
+
+## P24 — 3/3 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-270** Chaque page de l application porte la navigation, y compris la console | Une console sans sortie est un cul-de-sac | `le catalogue porte la navigation et marque Cartes`<br>`la console porte la navigation et marque Console`<br>`la carte porte la navigation et marque Carte`<br>`on peut sortir de la console` | ✓ |
+| ✓ | **FEAT-271** La destination choisie suit d une page a l autre | Perdre la destination oblige a la re-choisir a chaque ecran | `la destination suit d une carte a l itineraire` | — |
+| ✓ | **FEAT-272** Sur une carte plein ecran, la navigation est flottante et accessible au clavier | Un bandeau en haut d une carte 100dvh vole la carte | `le panneau flottant se ferme avec Echap et rend le focus`<br>`aucune violation d accessibilite sur la carte avec sa navigation`<br>`tous les liens de la navigation repondent 200` | ✓ |
+

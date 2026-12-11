@@ -626,3 +626,22 @@
   font-size: 0.84rem;
   color: var(--encre-doux);
 }
+
+/* ---------- navigation flottante ---------- */
+
+/* Le bouton « Menu » occupe le coin haut-gauche. Le bandeau **et** la rangée de filtres
+   descendent de la même hauteur : les filtres sont positionnés en absolu à 86 px, donc
+   décaler le seul bandeau faisait passer le titre dessous (mesuré sur mobile). */
+body.avec-nav-flottante {
+  --nav-hauteur: 56px;
+}
+
+body.avec-nav-flottante .bandeau {
+  padding-top: calc(env(safe-area-inset-top, 0px) + var(--nav-hauteur) + 10px);
+}
+
+body.avec-nav-flottante .filtres {
+  /* +20 px par rapport à la valeur d'origine : le sous-titre (« mis à jour le … »)
+     dépassait sous les pastilles A/B/C (mesuré : bas du sous-titre 148 px, filtres 142 px) */
+  top: calc(env(safe-area-inset-top, 0px) + var(--nav-hauteur) + 106px);
+}

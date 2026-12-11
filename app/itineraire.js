@@ -1,0 +1,251 @@
+/**
+ * app/itineraire.js — le chemin, ses profils et sa preuve.
+ *
+ * Lit `data/<slug>/itineraire.json` (benchmark + itinéraire retenu) et
+ * `itineraire.geojson` (tracés réels par mode), dessine la carte et la timeline.
+ */
+import {
+  Map as CarteMapLibre,
+  Popup,
+  LngLatBounds,
+  setWorkerUrl,
+} from './vendor/maplibre/maplibre-gl.mjs';
+
+setWorkerUrl(new URL('./vendor/maplibre/maplibre-gl-worker.mjs', import.meta.url).href);
+
+const maplibregl = { Map: CarteMapLibre, Popup, LngLatBounds };
+import { enregistrer } from './js/enregistrement.mjs';
+import { choisirFond, styleSchema } from './js/fond.mjs';
+
+const COULEURS = {
+  taxi: '#d1462f',
+  auto: '#d1462f',
+  'avion+accès': '#2f6fd1',
+  avion: '#2f6fd1',
+  'bus+accès': '#b7791f',
+  bus: '#b7791f',
+  'train+accès': '#1f8a70',
+  'bateau+accès': '#3f7fa8',
+  estimation: '#8a8a8a',
+};
+
+const slug = new URLSearchParams(location.search).get('d') ?? 'cambodge';
+const $ = (s) => document.querySelector(s);
+const fmt = (n) => new Intl.NumberFormat('fr-FR').format(n);
+
+let carte = null;
+let itineraire = null;
+let profilActif = 'rapide';
+
+async function charger() {
+  const [doc, geo] = await Promise.all([
+    fetch(`../data/${slug}/itineraire.json`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)),
+    fetch(`../data/${slug}/itineraire.geojson`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)),
+  ]);
+  return { doc, geo };
+}
+
+function couleur(mode) {
+  return COULEURS[mode] ?? '#8a8a8a';
+}
+
+function dessiner(geo) {
+  if (!geo) return;
+  const source = { type: 'geojson', data: geo };
+  carte.addSource('trace', source);
+  carte.addLayer({
+    id: 'trace-fond',
+    type: 'line',
+    source: 'trace',
+    layout: { 'line-cap': 'round', 'line-join': 'round' },
+    paint: { 'line-color': '#ffffff', 'line-width': 7, 'line-opacity': 0.9 },
+  });
+  carte.addLayer({
+    id: 'trace',
+    type: 'line',
+    source: 'trace',
+    layout: { 'line-cap': 'round', 'line-join': 'round' },
+    paint: {
+      'line-color': ['match', ['get', 'mode'],
+        'avion+accès', COULEURS['avion+accès'],
+        'avion', COULEURS.avion,
+        'bus+accès', COULEURS['bus+accès'],
+        'bus', COULEURS.bus,
+        'train+accès', COULEURS['train+accès'],
+        'bateau+accès', COULEURS['bateau+accès'],
+        COULEURS.taxi],
+      'line-width': 3,
+      'line-dasharray': ['case', ['==', ['get', 'geometrie'], 'vol d’oiseau'], ['literal', [2, 2]], ['literal', [1, 0]]],
+    },
+  });
+}
+
+function dessinerEtapes(liste) {
+  const data = {
+    type: 'FeatureCollection',
+    features: liste.map((e, i) => ({
+      type: 'Feature',
+      properties: { rang: i + 1, nom: e.nom, tier: e.tier, jour: Math.floor((e.cumul_h ?? 0) / 9) + 1 },
+      geometry: { type: 'Point', coordinates: e.coord },
+    })),
+  };
+  if (carte.getSource('etapes')) carte.getSource('etapes').setData(data);
+  else {
+    carte.addSource('etapes', { type: 'geojson', data });
+    carte.addLayer({
+      id: 'etapes',
+      type: 'circle',
+      source: 'etapes',
+      paint: {
+        'circle-radius': ['match', ['get', 'tier'], 'A', 7, 5],
+        'circle-color': ['match', ['get', 'tier'], 'A', '#d1462f', 'B', '#b7791f', '#8a8a8a'],
+        'circle-stroke-width': 1.5,
+        'circle-stroke-color': '#ffffff',
+      },
+    });
+    carte.on('click', 'etapes', (e) => {
+      const p = e.features[0].properties;
+      new maplibregl.Popup({ closeButton: true })
+        .setLngLat(e.features[0].geometry.coordinates)
+        .setHTML(`<strong>${p.rang}. ${p.nom}</strong><br>Tier ${p.tier} · jour ${p.jour}`)
+        .addTo(carte);
+    });
+  }
+}
+
+function rendreProfils(doc) {
+  const conteneur = $('#profils');
+  conteneur.replaceChildren();
+  const noms = { economique: 'Économique', rapide: 'Rapide', confort: 'Confort', aventure: 'Aventure' };
+  for (const [cle, r] of Object.entries(doc.profils)) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.role = 'tab';
+    b.id = `profil-${cle}`;
+    b.textContent = noms[cle] ?? cle;
+    b.setAttribute('aria-selected', String(cle === profilActif));
+    b.className = 'profil';
+    b.addEventListener('click', () => {
+      profilActif = cle;
+      for (const autre of conteneur.children) autre.setAttribute('aria-selected', String(autre.id === `profil-${cle}`));
+      rendreBenchmark(doc, cle);
+    });
+    conteneur.append(b);
+  }
+  rendreBenchmark(doc, profilActif);
+}
+
+function rendreBenchmark(doc, cle) {
+  const r = doc.profils[cle];
+  const tbody = $('#benchmark tbody');
+  tbody.replaceChildren();
+  // on n'affiche qu'un point sur deux pour rester lisible, plus les lignes décisives
+  const clefs = new Set([1, 2, 3, 5, 7, 10, 14, 21, 28, 35, r.jours_A_complet, r.jours_complet].filter(Boolean));
+  for (const ligne of r.courbe) {
+    if (!clefs.has(ligne.jours) && ligne.jours % 5 !== 0) continue;
+    const tr = document.createElement('tr');
+    if (ligne.jours === r.jours_A_complet) tr.dataset.jalon = 'A';
+    if (ligne.jours === r.jours_complet) tr.dataset.jalon = 'complet';
+    for (const v of [ligne.jours, `${ligne.A}/23`, `${ligne.A + ligne.B}/94`, `${ligne.couverture} %`]) {
+      const td = document.createElement('td');
+      td.textContent = String(v);
+      tr.append(td);
+    }
+    tbody.append(tr);
+  }
+  $('#note-benchmark').textContent =
+    `${nomsProfil(cle)} — les 23 immanquables en ${r.jours_A_complet ?? '—'} jours, ` +
+    `les 94 points en ${r.jours_complet ?? '—'} jours, plateau à ${r.jours_plateau} jours.`;
+}
+
+const nomsProfil = (c) => ({ economique: 'Économique', rapide: 'Rapide', confort: 'Confort', aventure: 'Aventure' })[c] ?? c;
+
+function rendreEtapes(doc) {
+  const liste = $('#etapes');
+  liste.replaceChildren();
+  const etapes = doc.itineraire.etapes;
+  let jour = 1;
+  let heures = 0;
+  for (const [i, e] of etapes.entries()) {
+    heures += (e.trajet_h ?? 0) + (e.visite_min ?? 90) / 60;
+    if (heures > doc.heures_par_jour) {
+      jour++;
+      heures = (e.trajet_h ?? 0) + (e.visite_min ?? 90) / 60;
+    }
+    const li = document.createElement('li');
+    li.className = 'etape';
+    li.dataset.tier = e.tier;
+    const titre = document.createElement('p');
+    titre.className = 'etape-nom';
+    titre.textContent = `${i + 1}. ${e.nom}`;
+    const detail = document.createElement('p');
+    detail.className = 'etape-detail';
+    detail.textContent = `Jour ${jour} · ${e.mode} · ${e.trajet_km} km · ${e.trajet_h} h · ${e.usd} $`;
+    li.append(titre, detail);
+    liste.append(li);
+  }
+}
+
+function rendreTotal(doc) {
+  const t = doc.itineraire.total;
+  const dl = $('#total');
+  dl.replaceChildren();
+  const lignes = [
+    ['étapes', `${t.etapes} (A ${t.A} · B ${t.B})`],
+    ['distance', `${fmt(t.km)} km`],
+    ['temps', `${t.temps_h} h`],
+    ['budget', `${fmt(t.usd)} $`],
+    ['retour', `${doc.aeroports?.[0]?.nom ?? 'aéroport'} · ${t.retour_h} h`],
+  ];
+  for (const [k, v] of lignes) {
+    const dt = document.createElement('dt');
+    dt.textContent = k;
+    const dd = document.createElement('dd');
+    dd.textContent = String(v);
+    dl.append(dt, dd);
+  }
+  const valeur = t.A * 10 + t.B * 4;
+  $('#note-preuve').textContent =
+    `Valeur collectée ${valeur} sur une borne supérieure de ${doc.itineraire.borne_valeur} ` +
+    `(total disponible ${doc.itineraire.valeur_totale}). L’écart est la marge du solveur, pas une erreur d’affichage.`;
+}
+
+async function demarrer() {
+  const { doc, geo } = await charger();
+  itineraire = doc;
+  if (!doc) {
+    $('#sous-titre').textContent = 'Aucun itinéraire calculé : lance « node scripts/itineraire.mjs ».';
+    return;
+  }
+
+  $('#titre').textContent = doc.slug === 'cambodge' ? 'Cambodge' : doc.slug;
+  $('#sous-titre').textContent =
+    `${doc.itineraire.etapes.length} étapes · ${doc.heures_par_jour} h utiles par jour · calculé le ${doc.genere_le}`;
+
+  const fond = await choisirFond(new URLSearchParams(location.search).get('fond'));
+  const style = fond.schema ? await styleSchema() : fond.style;
+  carte = new maplibregl.Map({
+    container: 'carte',
+    style,
+    center: [104.9, 12.6],
+    zoom: 6.2,
+    attributionControl: { compact: true },
+  });
+  carte.on('load', () => {
+    dessiner(geo);
+    dessinerEtapes(doc.itineraire.etapes);
+    const bornes = new maplibregl.LngLatBounds();
+    for (const e of doc.itineraire.etapes) bornes.extend(e.coord);
+    carte.fitBounds(bornes, { padding: 60, duration: 0 });
+  });
+
+  window.__carteItineraire = carte;
+  rendreProfils(doc);
+  rendreEtapes(doc);
+  rendreTotal(doc);
+}
+
+demarrer().catch((e) => {
+  $('#sous-titre').textContent = `Erreur : ${e.message}`;
+});
+enregistrer();

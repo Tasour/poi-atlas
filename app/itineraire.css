@@ -1,0 +1,144 @@
+.page-itineraire #carte {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+.page-itineraire .entete-carte {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  padding: var(--e4) var(--e4) var(--e3);
+  background: linear-gradient(180deg, rgba(251, 250, 248, 0.96) 60%, rgba(251, 250, 248, 0));
+  pointer-events: none;
+}
+
+.page-itineraire #panneau {
+  position: fixed;
+  z-index: 3;
+  left: var(--e4);
+  bottom: calc(var(--e4) + env(safe-area-inset-bottom));
+  width: min(420px, calc(100vw - 2 * var(--e4)));
+  max-height: calc(100dvh - 220px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-radius: 10px;
+  padding: var(--e4);
+  display: grid;
+  gap: var(--e4);
+}
+
+.page-itineraire #panneau h3 {
+  margin: 0 0 var(--e2);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--doux);
+}
+
+.profils {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e2);
+  margin-bottom: var(--e2);
+}
+
+.profil {
+  min-height: 36px;
+  padding: 0 var(--e3);
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--encre);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.profil[aria-selected='true'] {
+  background: var(--encre);
+  border-color: var(--encre);
+  color: var(--surface);
+}
+
+table.benchmark {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--f-mono);
+  font-size: 0.76rem;
+}
+
+table.benchmark th,
+table.benchmark td {
+  text-align: right;
+  padding: 4px 6px;
+  border-bottom: 1px solid var(--bord);
+}
+
+table.benchmark th:first-child,
+table.benchmark td:first-child {
+  text-align: left;
+}
+
+table.benchmark tr[data-jalon='A'] td {
+  background: rgba(209, 70, 47, 0.08);
+  font-weight: 700;
+}
+
+table.benchmark tr[data-jalon='complet'] td {
+  background: rgba(31, 138, 112, 0.1);
+  font-weight: 700;
+}
+
+.etapes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--e2);
+}
+
+.etape {
+  padding-left: var(--e3);
+  border-left: 3px solid var(--bord);
+}
+
+.etape[data-tier='A'] {
+  border-left-color: #d1462f;
+}
+
+.etape[data-tier='B'] {
+  border-left-color: #b7791f;
+}
+
+.etape-nom {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+
+.etape-detail {
+  margin: 2px 0 0;
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  color: var(--doux);
+}
+
+@media (max-width: 720px) {
+  .page-itineraire #panneau {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    max-height: 52dvh;
+    border-radius: 12px 12px 0 0;
+  }
+}
+
+body.avec-nav-flottante .entete-carte {
+  padding-top: calc(env(safe-area-inset-top, 0px) + 62px);
+}

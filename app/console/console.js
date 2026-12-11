@@ -989,7 +989,11 @@ function fermerSource() {
 }
 
 async function chargerRuns() {
-  const { runs } = await (await fetch('/api/runs')).json();
+  // sur le site publié, /api/runs n'existe pas : le serveur statique renvoie du HTML,
+  // et `r.json()` lève « Unexpected non-whitespace character after JSON »
+  const r = await fetch('/api/runs');
+  if (!r.ok || !(r.headers.get('content-type') ?? '').includes('json')) return [];
+  const { runs } = await r.json();
   const select = $('#runs');
   select.replaceChildren();
   for (const r of runs) {
@@ -1004,7 +1008,9 @@ async function chargerRuns() {
 async function rejouer(id, facteur) {
   fermerSource();
   etatUI.evenements = [];
-  const { evenements } = await (await fetch(`/api/events?run=${encodeURIComponent(id)}`)).json();
+  const reponse = await fetch(`/api/events?run=${encodeURIComponent(id)}`);
+  if (!reponse.ok || !(reponse.headers.get('content-type') ?? '').includes('json')) return;
+  const { evenements } = await reponse.json();
   let precedent = null;
   for (const e of evenements) {
     if (precedent && facteur > 0) {

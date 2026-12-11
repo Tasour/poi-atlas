@@ -4,6 +4,34 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P24 — Navigation de l'application (2026-12-11)
+
+- **La console et l'itinéraire étaient des culs-de-sac** : aucune page ne les atteignait, et la
+  console n'avait aucun lien sortant.
+- `app/js/nav.mjs`, monté sur les **cinq pages** : Cartes · Carte · Itinéraire · Hors ligne ·
+  Console, `aria-current="page"`, destination (`?d=`) propagée.
+- Deux formes : barre classique (catalogue, hors ligne, console) et **contrôle flottant** sur
+  les pages plein écran, pour ne pas voler 60 px de carte.
+- Panneau flottant : Échap ferme, focus rendu au bouton, tabulation piégée, clic extérieur ferme.
+- Correctif : la console publiée levait « Unexpected non-whitespace character after JSON » —
+  `/api/runs` n'existe pas sur un serveur statique. Les appels vérifient le type de contenu.
+- 10 tests e2e : 5 pages, liens 200, sortie de console, destination suivie, Échap + focus, axe.
+
+### P23 — Itinéraire : le chemin et le benchmark (2026-12-11)
+
+- **Valhalla 3.3.0 en Docker**, extrait Cambodge (41,5 Mo), tuiles en 1 min 39 s. Matrices
+  mesurées : auto 321 km/3,7 h, vélo 372 km/22 h, piéton limité à 6 km de rayon.
+- **Corridors curés** pour ce que le routeur ne sait pas : bus, train, avion, bateau — 18
+  liaisons avec source, fourchette et confiance. **Aucun GTFS cambodgien n'existe** (vérifié).
+- **Solveur** : les A sont une contrainte (plus proche voisin + 2-opt), les B s'insèrent par
+  détour minimal, le tout sous budget de jours, retour à l'aéroport compris.
+- **Benchmark 1→45 jours × 4 profils**, arrêt au plateau : A complets en **6–10 jours**,
+  100 % en **22–34 jours**, plateau à 25–37.
+- **Borne supérieure** affichée avec la valeur collectée : « 246 sur une borne de 310 ».
+- Page `app/itineraire.html` : tracé coloré par mode, quatre profils cliquables, timeline.
+- Trois bugs mesurés : matrices ignorées (70 trajets « estimation »), dollars et heures
+  additionnés (« rapide » prenait le bus), budget dépassé par le retour non compté.
+
 ### P22 — La PWA ne se fige plus (2026-12-11)
 
 - **Symptôme** : sur téléphone, le catalogue affichait **15 lieux** (la fixture) alors que le

@@ -567,3 +567,137 @@ a {
 .pack-actions .bouton {
   min-height: 40px;
 }
+
+/* ---------------------------------------------------------------- navigation app */
+
+.nav-app {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e4);
+  flex-wrap: wrap;
+  padding: var(--e3) var(--e4);
+  border-bottom: 1px solid var(--bord);
+  background: var(--surface);
+}
+
+.nav-app-marque {
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--encre-doux);
+  text-decoration: none;
+}
+
+.nav-app-liens {
+  display: flex;
+  align-items: center;
+  gap: var(--e1);
+  flex-wrap: wrap;
+}
+
+.nav-app-lien {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--e3);
+  border-radius: 999px;
+  color: var(--encre);
+  text-decoration: none;
+  font-size: 0.86rem;
+}
+
+.nav-app-lien:hover {
+  background: #f4f2ee;
+}
+
+.nav-app-lien[aria-current='page'] {
+  background: var(--encre);
+  color: var(--surface);
+  font-weight: 600;
+}
+
+/* --- forme flottante : pages plein écran (carte, itinéraire) */
+
+.nav-flottante {
+  position: fixed;
+  top: calc(var(--e3) + env(safe-area-inset-top));
+  left: var(--e3);
+  z-index: 40;
+}
+
+.nav-flottante-bouton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--e2);
+  min-height: 44px;
+  padding: 0 var(--e4);
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--encre);
+  font: 600 0.82rem var(--f-texte);
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.nav-flottante-bouton:focus-visible {
+  outline: 3px solid var(--encre);
+  outline-offset: 2px;
+}
+
+.nav-flottante-icone {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+.nav-flottante-panneau {
+  margin-top: var(--e2);
+  display: grid;
+  gap: 2px;
+  min-width: 190px;
+  padding: var(--e2);
+  border: 1px solid var(--bord);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.16);
+}
+
+.nav-flottante-panneau[hidden] {
+  display: none;
+}
+
+.nav-flottante-panneau a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--e3);
+  border-radius: 8px;
+  color: var(--encre);
+  text-decoration: none;
+  font-size: 0.88rem;
+}
+
+.nav-flottante-panneau a:hover {
+  background: #f4f2ee;
+}
+
+.nav-flottante-panneau a[aria-current='page'] {
+  background: var(--encre);
+  color: var(--surface);
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  .nav-app {
+    padding: var(--e2) var(--e3);
+  }
+  .nav-app-liens {
+    gap: 0;
+  }
+  .nav-app-lien {
+    padding: 0 var(--e2);
+    font-size: 0.8rem;
+  }
+}

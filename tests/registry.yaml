@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -879,6 +879,98 @@ features:
       - tests/e2e/console-vues.test.mjs::les trois vues ne presentent aucune violation d accessibilite serieuse
     preuve: null
     garde: "Les tableaux et les zones defilantes sont les premiers oublies"
+
+  # ---- P23 · itineraires -----------------------------------------------
+  - id: FEAT-260
+    phase: P23
+    titre: "Le chemin est construit sous contrainte : les A d abord, les B par detour"
+    statut: done
+    tests:
+      - tests/unit/itineraire.test.mjs::les A passent avant les B quand le budget est serre
+      - tests/unit/itineraire.test.mjs::l itineraire respecte le budget de jours
+      - tests/unit/itineraire.test.mjs::plus de jours ne peut pas couvrir moins
+      - tests/unit/itineraire.test.mjs::un itineraire infaisable ne depasse pas son budget
+    preuve: docs/evidence/P23-itineraire.md
+    garde: "Un itineraire qui depasse son budget n est pas un plan, c est un souhait"
+
+  - id: FEAT-261
+    phase: P23
+    titre: "Le mode est choisi par un taux de conversion temps-argent, pas au hasard"
+    statut: done
+    tests:
+      - tests/unit/itineraire.test.mjs::le profil economique preferera le bus au taxi sur un long trajet
+      - tests/unit/itineraire.test.mjs::le profil rapide prend l avion quand la liaison existe
+      - tests/unit/itineraire.test.mjs::un trajet court utilise la matrice mesurée, pas une estimation
+      - tests/unit/itineraire.test.mjs::les quatre profils sont declares avec une valeur du temps
+    preuve: docs/evidence/P23-itineraire.md
+    garde: "Additionner des dollars et des heures donne un profil rapide qui prend le bus"
+
+  - id: FEAT-262
+    phase: P23
+    titre: "Les corridors bus, train, avion et bateau portent leur source et leur confiance"
+    statut: done
+    tests:
+      - tests/unit/itineraire.test.mjs::les corridors sont declares avec leur source et leur confiance
+      - tests/unit/itineraire.test.mjs::les hubs et aeroports sont dans le pays
+    preuve: null
+    garde: "Un prix sans source est une invention ; un GTFS cambodgien n existe pas"
+
+  - id: FEAT-263
+    phase: P23
+    titre: "Le benchmark balaie 1 a X jours et s arrete au plateau"
+    statut: done
+    tests:
+      - tests/unit/itineraire.test.mjs::la borne superieure est optimiste par construction
+      - tests/e2e/itineraire.test.mjs::le tableau distingue le jour ou les A sont complets et le jour 100 %
+      - tests/e2e/itineraire.test.mjs::changer de profil change le benchmark
+    preuve: docs/evidence/P23-itineraire.md
+    garde: "Un nombre de jours choisi a la main ne dit pas ce qu on gagne en ajoutant des jours"
+
+  - id: FEAT-264
+    phase: P23
+    titre: "L itineraire se lit sur la carte, colore par mode, avec sa preuve"
+    statut: done
+    tests:
+      - tests/e2e/itineraire.test.mjs::la page affiche le nombre d etapes et le jour de calcul
+      - tests/e2e/itineraire.test.mjs::chaque etape porte son mode, sa distance et son cout
+      - tests/e2e/itineraire.test.mjs::le tracé est dessiné et coloré par mode
+      - tests/e2e/itineraire.test.mjs::la preuve affiche la valeur collectee et la borne
+      - tests/e2e/itineraire.test.mjs::la page ne presente aucune violation serieuse
+    preuve: docs/evidence/P23-itineraire.md
+    garde: "Un itineraire sans borne affichee est une affirmation"
+
+  # ---- P24 · navigation de l application --------------------------------
+  - id: FEAT-270
+    phase: P24
+    titre: "Chaque page de l application porte la navigation, y compris la console"
+    statut: done
+    tests:
+      - tests/e2e/navigation.test.mjs::le catalogue porte la navigation et marque Cartes
+      - tests/e2e/navigation.test.mjs::la console porte la navigation et marque Console
+      - tests/e2e/navigation.test.mjs::la carte porte la navigation et marque Carte
+      - tests/e2e/navigation.test.mjs::on peut sortir de la console
+    preuve: docs/evidence/P24-navigation.md
+    garde: "Une console sans sortie est un cul-de-sac"
+
+  - id: FEAT-271
+    phase: P24
+    titre: "La destination choisie suit d une page a l autre"
+    statut: done
+    tests:
+      - tests/e2e/navigation.test.mjs::la destination suit d une carte a l itineraire
+    preuve: null
+    garde: "Perdre la destination oblige a la re-choisir a chaque ecran"
+
+  - id: FEAT-272
+    phase: P24
+    titre: "Sur une carte plein ecran, la navigation est flottante et accessible au clavier"
+    statut: done
+    tests:
+      - tests/e2e/navigation.test.mjs::le panneau flottant se ferme avec Echap et rend le focus
+      - tests/e2e/navigation.test.mjs::aucune violation d accessibilite sur la carte avec sa navigation
+      - tests/e2e/navigation.test.mjs::tous les liens de la navigation repondent 200
+    preuve: docs/evidence/P24-navigation.md
+    garde: "Un bandeau en haut d une carte 100dvh vole la carte"
 
   # ---- P22 · mise a jour de la PWA -----------------------------------------
   - id: FEAT-250
