@@ -276,8 +276,8 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
-| ✓ | **FEAT-270** Chaque page de l application porte la navigation, y compris la console | Une console sans sortie est un cul-de-sac | `le catalogue porte la navigation et marque Cartes`<br>`la console porte la navigation et marque Console`<br>`la carte porte la navigation et marque Carte`<br>`on peut sortir de la console` | ✓ |
-| ✓ | **FEAT-271** La destination choisie suit d une page a l autre | Perdre la destination oblige a la re-choisir a chaque ecran | `la destination suit d une carte a l itineraire` | — |
+| ✓ | **FEAT-270** Chaque page de l application porte la navigation, y compris la console | Une console sans sortie est un cul-de-sac | `la mosaique porte la navigation et marque Projets`<br>`la campagne porte la navigation et marque Campagne`<br>`la carte porte la navigation et marque Carte`<br>`on peut sortir de la console` | ✓ |
+| ✓ | **FEAT-271** La destination choisie suit d une page a l autre | Perdre la destination oblige a la re-choisir a chaque ecran | `la destination choisie survit au changement d ecran` | — |
 | ✓ | **FEAT-272** Sur une carte plein ecran, la navigation est flottante et accessible au clavier | Un bandeau en haut d une carte 100dvh vole la carte | `le panneau flottant se ferme avec Echap et rend le focus`<br>`aucune violation d accessibilite sur la carte avec sa navigation`<br>`tous les liens de la navigation repondent 200` | ✓ |
 
 ## P25 — 3/3 terminées
@@ -312,4 +312,12 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
 | ✓ | **FEAT-304** La campagne est pilotee par la fiche projet, pas par une constante | Un pays code en dur interdit tout second projet | `les titres en langue locale sont resolus par lots et mis en cache` | ✓ |
+
+## P29 — 3/3 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-310** La navigation porte quatre destinations, identiques sur tous les ecrans | Deux formes de navigation selon la page obligent a reapprendre l app | `la mosaique porte la navigation et marque Projets`<br>`la carte porte la navigation et marque Carte`<br>`les parametres portent la navigation et marquent Parametres`<br>`la campagne porte la navigation et marque Campagne`<br>`tous les liens de la navigation repondent 200`<br>`on peut sortir de la console` | ✓ |
+| ✓ | **FEAT-311** Sur PC la barre est identique partout ; le menu flottant est reserve au mobile | Une barre en haut d une carte plein ecran vole 56 px de carte sur mobile | `sur mobile, le panneau flottant se ferme avec Echap et rend le focus`<br>`aucune violation d accessibilite sur la carte avec sa navigation`<br>`la destination choisie survit au changement d ecran` | ✓ |
+| ✓ | **FEAT-312** L ecran de parametres sonde les services et n invente aucune valeur | Un ecran de reglages qui affiche des valeurs par defaut fictives est pire que vide | `les cinq sections sont presentes et nommees`<br>`le selecteur de theme est monte et fonctionne`<br>`les services sont sondes, pas affirmes`<br>`aucune valeur inventee : les inconnues sont dites`<br>`l ecran ne presente aucune violation serieuse, en clair comme en sombre` | ✓ |
 

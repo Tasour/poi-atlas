@@ -1,0 +1,133 @@
+/* Paramètres — sections, paires clé/valeur, aucune décoration superflue. */
+
+.parametres {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: var(--e5) var(--e4) var(--e7);
+  display: grid;
+  gap: var(--e6);
+}
+
+.parametres h1 {
+  margin: var(--e1) 0 var(--e2);
+  font-family: var(--f-titre);
+  font-size: clamp(1.5rem, 3.4vw, 2rem);
+}
+
+.parametres header .note {
+  margin: 0;
+  max-width: 62ch;
+  color: var(--encre-doux);
+}
+
+.parametres section {
+  display: grid;
+  gap: var(--e3);
+  padding-top: var(--e4);
+  border-top: 1px solid var(--bord);
+}
+
+.parametres h2 {
+  margin: 0;
+  font-family: var(--f-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--encre-doux);
+}
+
+.parametres .ligne {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e4);
+  flex-wrap: wrap;
+}
+
+.parametres .cle {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.parametres .aide {
+  margin: var(--e1) 0 0;
+  color: var(--encre-doux);
+  font-size: 0.82rem;
+  max-width: 56ch;
+}
+
+.valeurs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--e2) var(--e4);
+  margin: 0;
+}
+
+.valeurs dt {
+  color: var(--encre-doux);
+  font-size: 0.88rem;
+}
+
+.valeurs dd {
+  margin: 0;
+  font-family: var(--f-mono);
+  font-size: 0.84rem;
+  text-align: right;
+}
+
+.services {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--e2);
+}
+
+.services li {
+  display: flex;
+  align-items: center;
+  gap: var(--e2);
+  min-height: var(--tap-min);
+}
+
+.pastille {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+}
+
+.pastille-ok {
+  background: var(--succes);
+}
+
+.pastille-off {
+  background: var(--encre-doux);
+}
+
+.etat-service {
+  margin-left: auto;
+  font-family: var(--f-mono);
+  font-size: 0.76rem;
+  color: var(--encre-doux);
+  text-align: right;
+}
+
+.actions {
+  display: flex;
+  gap: var(--e3);
+  flex-wrap: wrap;
+}
+
+.bouton-lien {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-min);
+  padding: 0 var(--e4);
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  color: var(--encre);
+  text-decoration: none;
+  font-size: 0.86rem;
+}

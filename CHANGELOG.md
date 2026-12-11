@@ -4,6 +4,19 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P29 — Quatre écrans, une navigation (2026-12-11)
+
+- **Quatre destinations, une barre** : `Projets · Carte · Campagne · Paramètres`. Sur une page
+  plein écran elle est en surimpression (translucide), pas en bandeau qui pousse la carte.
+  Le menu flottant est **réservé au mobile** (< 1024 px), où une barre volerait 56 px de carte.
+- **Écran Paramètres** : apparence, services (4 sondes réelles), collecte (presets du projet),
+  données, avancé (version de cache, stockage). Ce qui n'est pas connu affiche « inconnu ».
+- Itinéraire et hors ligne quittent la barre : ce sont des pages atteintes depuis la carte.
+  Quatre entrées se retiennent ; cinq obligent à relire.
+- Deux défauts de mise en page mesurés et corrigés : le panneau de la carte recouvrait le champ
+  de recherche (196 px → 236 px, filtres finissant à 226), et deux libellés disaient encore
+  « Catalogue » alors que le parcours parle de projets.
+
 ### P27/P28 — Modèle « projet », mosaïque d'états, second pays (2026-12-11)
 
 - **Un projet est une donnée, plus du code** : `projets/<slug>/projet.json` (pays, bbox,

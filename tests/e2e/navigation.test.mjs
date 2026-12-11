@@ -21,8 +21,8 @@ after(async () => {
   await serveur?.fermer();
 });
 
-async function ouvrir(url) {
-  const contexte = await navigateur.newContext({ viewport: { width: 1280, height: 860 }, serviceWorkers: 'block' });
+async function ouvrir(url, viewport = { width: 1280, height: 860 }) {
+  const contexte = await navigateur.newContext({ viewport, serviceWorkers: 'block' });
   const page = await contexte.newPage();
   await page.goto(serveur.url + url, { waitUntil: 'domcontentloaded' });
   // sur les pages flottantes, les liens vivent dans un panneau fermé : on attend le
@@ -36,7 +36,7 @@ async function verifierPage(url, actif, flottante) {
   try {
     if (flottante) await page.click('.nav-flottante-bouton');
     const liens = await page.locator('nav a').allTextContents();
-    for (const dest of ['Cartes', 'Carte', 'Itinéraire', 'Hors ligne', 'Console']) {
+    for (const dest of ['Projets', 'Carte', 'Campagne', 'Paramètres']) {
       assert.ok(liens.includes(dest), `${dest} absent de ${url} : ${liens.join(',')}`);
     }
     assert.equal(await page.locator('nav a[aria-current="page"]').textContent(), actif);
@@ -47,24 +47,23 @@ async function verifierPage(url, actif, flottante) {
 
 // Un test par page, avec un nom littéral : le registre vérifie que le nom existe dans le
 // fichier, et un nom construit par gabarit ne s'y trouve jamais (mesuré).
-test('le catalogue porte la navigation et marque Cartes', async () => {
-  await verifierPage('/app/index.html', 'Cartes', false);
+test('la mosaique porte la navigation et marque Projets', async () => {
+  await verifierPage('/app/index.html', 'Projets', false);
 });
 
 test('la carte porte la navigation et marque Carte', async () => {
-  await verifierPage('/app/carte.html?d=cambodge&fond=schema', 'Carte', true);
+  // sur PC, la carte porte la même barre que les autres écrans (plus de menu flottant)
+  await verifierPage('/app/carte.html?d=cambodge&fond=schema', 'Carte', false);
 });
 
-test('l itineraire porte la navigation et marque Itinéraire', async () => {
-  await verifierPage('/app/itineraire.html?d=cambodge&fond=schema', 'Itinéraire', true);
+test('les parametres portent la navigation et marquent Parametres', async () => {
+  await verifierPage('/app/parametres.html', 'Paramètres', false);
 });
 
-test('la page hors ligne porte la navigation et marque Hors ligne', async () => {
-  await verifierPage('/app/hors-ligne.html', 'Hors ligne', false);
-});
 
-test('la console porte la navigation et marque Console', async () => {
-  await verifierPage('/app/console/index.html', 'Console', false);
+
+test('la campagne porte la navigation et marque Campagne', async () => {
+  await verifierPage('/app/console/index.html', 'Campagne', false);
 });
 
 test('tous les liens de la navigation repondent 200', async () => {
@@ -83,7 +82,7 @@ test('tous les liens de la navigation repondent 200', async () => {
 test('on peut sortir de la console', async () => {
   const { contexte, page } = await ouvrir('/app/console/index.html');
   try {
-    await page.click('nav a:has-text("Cartes")');
+    await page.click('nav a:has-text("Projets")');
     await page.waitForURL(/index\.html/, { timeout: 10000 });
     assert.match(page.url(), /\/app\/index\.html/);
   } finally {
@@ -91,19 +90,25 @@ test('on peut sortir de la console', async () => {
   }
 });
 
-test('la destination suit d une carte a l itineraire', async () => {
+test('la destination choisie survit au changement d ecran', async () => {
   const { contexte, page } = await ouvrir('/app/carte.html?d=cambodge&fond=schema');
   try {
-    await page.click('.nav-flottante-bouton');
-    const href = await page.locator('nav a:has-text("Itinéraire")').getAttribute('href');
+    // sur PC la barre est visible directement ; sur mobile elle est dans le panneau
+    const menu = page.locator('.nav-flottante-bouton');
+    if (await menu.count()) await menu.click();
+    const href = await page.locator('nav a:has-text("Carte")').getAttribute('href');
     assert.match(href, /d=cambodge/);
   } finally {
     await contexte.close();
   }
 });
 
-test('le panneau flottant se ferme avec Echap et rend le focus', async () => {
-  const { contexte, page } = await ouvrir('/app/carte.html?d=cambodge&fond=schema');
+test('sur mobile, le panneau flottant se ferme avec Echap et rend le focus', async () => {
+  // le menu flottant n'existe que sous 1024 px : la barre plein écran volerait la carte
+  const { contexte, page } = await ouvrir('/app/carte.html?d=cambodge&fond=schema', {
+    width: 390,
+    height: 844,
+  });
   try {
     await page.click('.nav-flottante-bouton');
     assert.equal(await page.getAttribute('.nav-flottante-bouton', 'aria-expanded'), 'true');

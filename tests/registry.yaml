@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -941,6 +941,45 @@ features:
     preuve: docs/evidence/P23-itineraire.md
     garde: "Un itineraire sans borne affichee est une affirmation"
 
+  # ---- P29 · quatre ecrans et navigation uniforme ----------------------------
+  - id: FEAT-310
+    phase: P29
+    titre: "La navigation porte quatre destinations, identiques sur tous les ecrans"
+    statut: done
+    tests:
+      - tests/e2e/navigation.test.mjs::la mosaique porte la navigation et marque Projets
+      - tests/e2e/navigation.test.mjs::la carte porte la navigation et marque Carte
+      - tests/e2e/navigation.test.mjs::les parametres portent la navigation et marquent Parametres
+      - tests/e2e/navigation.test.mjs::la campagne porte la navigation et marque Campagne
+      - tests/e2e/navigation.test.mjs::tous les liens de la navigation repondent 200
+      - tests/e2e/navigation.test.mjs::on peut sortir de la console
+    preuve: docs/evidence/P29-quatre-ecrans.md
+    garde: "Deux formes de navigation selon la page obligent a reapprendre l app"
+
+  - id: FEAT-311
+    phase: P29
+    titre: "Sur PC la barre est identique partout ; le menu flottant est reserve au mobile"
+    statut: done
+    tests:
+      - tests/e2e/navigation.test.mjs::sur mobile, le panneau flottant se ferme avec Echap et rend le focus
+      - tests/e2e/navigation.test.mjs::aucune violation d accessibilite sur la carte avec sa navigation
+      - tests/e2e/navigation.test.mjs::la destination choisie survit au changement d ecran
+    preuve: docs/evidence/P29-quatre-ecrans.md
+    garde: "Une barre en haut d une carte plein ecran vole 56 px de carte sur mobile"
+
+  - id: FEAT-312
+    phase: P29
+    titre: "L ecran de parametres sonde les services et n invente aucune valeur"
+    statut: done
+    tests:
+      - tests/e2e/parametres.test.mjs::les cinq sections sont presentes et nommees
+      - tests/e2e/parametres.test.mjs::le selecteur de theme est monte et fonctionne
+      - tests/e2e/parametres.test.mjs::les services sont sondes, pas affirmes
+      - "tests/e2e/parametres.test.mjs::aucune valeur inventee : les inconnues sont dites"
+      - tests/e2e/parametres.test.mjs::l ecran ne presente aucune violation serieuse, en clair comme en sombre
+    preuve: docs/evidence/P29-quatre-ecrans.md
+    garde: "Un ecran de reglages qui affiche des valeurs par defaut fictives est pire que vide"
+
   # ---- P27 · modele projet et mosaique --------------------------------------
   - id: FEAT-300
     phase: P27
@@ -1104,8 +1143,8 @@ features:
     titre: "Chaque page de l application porte la navigation, y compris la console"
     statut: done
     tests:
-      - tests/e2e/navigation.test.mjs::le catalogue porte la navigation et marque Cartes
-      - tests/e2e/navigation.test.mjs::la console porte la navigation et marque Console
+      - tests/e2e/navigation.test.mjs::la mosaique porte la navigation et marque Projets
+      - tests/e2e/navigation.test.mjs::la campagne porte la navigation et marque Campagne
       - tests/e2e/navigation.test.mjs::la carte porte la navigation et marque Carte
       - tests/e2e/navigation.test.mjs::on peut sortir de la console
     preuve: docs/evidence/P24-navigation.md
@@ -1116,7 +1155,7 @@ features:
     titre: "La destination choisie suit d une page a l autre"
     statut: done
     tests:
-      - tests/e2e/navigation.test.mjs::la destination suit d une carte a l itineraire
+      - tests/e2e/navigation.test.mjs::la destination choisie survit au changement d ecran
     preuve: null
     garde: "Perdre la destination oblige a la re-choisir a chaque ecran"
 

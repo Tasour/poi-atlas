@@ -321,7 +321,9 @@
   .panneau {
     left: var(--e4);
     right: auto;
-    top: calc(env(safe-area-inset-top, 0px) + 196px);
+    /* les filtres finissent à 226 px (mesuré) : le panneau commence 10 px plus bas.
+       À 196 px, il recouvrait le champ de recherche. */
+    top: calc(env(safe-area-inset-top, 0px) + 236px);
     bottom: var(--e4);
     width: 396px;
     max-height: none;

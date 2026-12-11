@@ -15,19 +15,17 @@ import { monterSelecteur } from './theme.mjs';
 const RACINE = new URL('../', import.meta.url);
 
 const DESTINATIONS = [
-  { cle: 'cartes', libelle: 'Cartes', fichier: 'index.html' },
+  { cle: 'cartes', libelle: 'Projets', fichier: 'index.html' },
   { cle: 'carte', libelle: 'Carte', fichier: 'carte.html' },
-  { cle: 'itineraire', libelle: 'Itinéraire', fichier: 'itineraire.html' },
-  { cle: 'hors-ligne', libelle: 'Hors ligne', fichier: 'hors-ligne.html' },
-  { cle: 'console', libelle: 'Console', fichier: 'console/index.html' },
+  { cle: 'console', libelle: 'Campagne', fichier: 'console/index.html' },
+  { cle: 'parametres', libelle: 'Paramètres', fichier: 'parametres.html' },
 ];
 
 const pageCourante = () => {
   const p = location.pathname.replace(/\/+$/, '');
   if (p.endsWith('/console/index.html') || p.endsWith('/console')) return 'console';
-  if (p.endsWith('carte.html')) return 'carte';
-  if (p.endsWith('itineraire.html')) return 'itineraire';
-  if (p.endsWith('hors-ligne.html')) return 'hors-ligne';
+  if (p.endsWith('carte.html') || p.endsWith('itineraire.html')) return 'carte';
+  if (p.endsWith('parametres.html') || p.endsWith('nouveau.html')) return 'parametres';
   if (p.endsWith('index.html') || p.endsWith('/app')) return 'cartes';
   return null;
 };
@@ -158,6 +156,10 @@ function monterFlottante() {
 export function monterNav({ flottante = false } = {}) {
   // la classe permet au bandeau de la page de descendre sous le bouton : sans elle, le
   // titre passait dessous (mesuré sur mobile, 390×844)
-  document.body.classList.add(flottante ? 'avec-nav-flottante' : 'avec-nav-barre');
-  return flottante ? monterFlottante() : monterBarre();
+  // Sur un écran large, la barre est identique partout : c'est le même geste pour changer
+  // d'écran. Sur mobile, une page plein écran garde le contrôle compact.
+  const flottanteEffective = flottante && window.matchMedia('(max-width: 1023px)').matches;
+  document.body.classList.add(flottanteEffective ? 'avec-nav-flottante' : 'avec-nav-barre');
+  if (flottante) document.body.classList.add('page-plein-ecran');
+  return flottanteEffective ? monterFlottante() : monterBarre();
 }

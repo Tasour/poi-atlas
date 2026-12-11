@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Paramètres — POI-ATLAS</title>
+    <meta name="theme-color" content="#fbfaf8" />
+    <script>
+      // anti-flash : le thème est posé sur <html> AVANT le premier rendu.
+      (function () {
+        try {
+          var c = localStorage.getItem('poi-atlas:theme') || 'auto';
+          var sombre = c === 'sombre' || (c === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = sombre ? 'dark' : 'light';
+          document.documentElement.dataset.themeChoix = c;
+        } catch (e) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/app.css" />
+    <link rel="stylesheet" href="css/parametres.css" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <main class="parametres">
+      <header>
+        <p class="sur-titre">Paramètres</p>
+        <h1>Réglages de l'application</h1>
+        <p class="note">
+          Ce qui est stable (thème, services, stockage) se règle ici. Ce qui change à chaque
+          collecte (pages, profondeur, modèle) se règle au lancement d'une campagne.
+        </p>
+      </header>
+
+      <section aria-labelledby="t-apparence">
+        <h2 id="t-apparence">Apparence</h2>
+        <div class="ligne">
+          <div>
+            <p class="cle">Thème</p>
+            <p class="aide">Auto suit le réglage du système, sans rechargement.</p>
+          </div>
+          <div id="theme-monte"></div>
+        </div>
+      </section>
+
+      <section aria-labelledby="t-services">
+        <h2 id="t-services">Services</h2>
+        <p class="aide" id="note-services">Sonde des services locaux…</p>
+        <ul class="services" id="services"></ul>
+      </section>
+
+      <section aria-labelledby="t-collecte">
+        <h2 id="t-collecte">Collecte</h2>
+        <dl class="valeurs" id="collecte"></dl>
+        <p class="aide">
+          Ces valeurs sont les presets enregistrés dans chaque fiche projet. Elles se modifient
+          au lancement d'une campagne, pour ne pas réécrire l'histoire d'un projet déjà collecté.
+        </p>
+      </section>
+
+      <section aria-labelledby="t-donnees">
+        <h2 id="t-donnees">Données</h2>
+        <dl class="valeurs" id="donnees"></dl>
+        <div class="actions">
+          <a class="bouton-lien" href="console/index.html?vue=apercu">Ouvrir la campagne</a>
+          <a class="bouton-lien" href="hors-ligne.html">Packs hors ligne</a>
+        </div>
+      </section>
+
+      <section aria-labelledby="t-avance">
+        <h2 id="t-avance">Avancé</h2>
+        <dl class="valeurs" id="avance"></dl>
+        <p class="aide">
+          Le pilotage n'existe qu'en local : sur le site publié, l'application est en lecture
+          seule et ces blocs restent informatifs.
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="parametres.js"></script>
+  </body>
+</html>

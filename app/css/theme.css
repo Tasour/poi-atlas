@@ -268,3 +268,24 @@
   font: 600 13px var(--f-texte);
   cursor: pointer;
 }
+
+/* Sur les pages plein écran, la barre est en surimpression : même position, même ordre,
+   même hauteur que partout ailleurs, mais elle laisse voir la carte dessous. */
+body.page-plein-ecran.avec-nav-barre .nav-app {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 30;
+  background: var(--voile);
+  backdrop-filter: blur(8px);
+}
+
+body.avec-nav-barre {
+  --nav-hauteur: 56px;
+}
+
+body.page-plein-ecran.avec-nav-barre .bandeau,
+body.page-plein-ecran.avec-nav-barre .entete-carte {
+  padding-top: calc(env(safe-area-inset-top, 0px) + var(--nav-hauteur) + 10px);
+}
