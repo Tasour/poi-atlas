@@ -81,8 +81,8 @@
   },
   "filovent.com": {
    "premiere": "2026-12-11T07:48:04.380Z",
-   "derniere": "2026-12-11T09:04:15.809Z",
-   "pages": 15,
+   "derniere": "2026-12-11T09:15:12.907Z",
+   "pages": 16,
    "lieux": 0
   },
   "okvoyage.com": {
@@ -219,8 +219,8 @@
   },
   "routes-du-cambodge.com": {
    "premiere": "2026-12-11T08:09:02.738Z",
-   "derniere": "2026-12-11T08:57:20.235Z",
-   "pages": 3,
+   "derniere": "2026-12-11T09:15:12.907Z",
+   "pages": 4,
    "lieux": 0
   },
   "partir.com": {
@@ -462,6 +462,30 @@
    "derniere": "2026-12-11T09:04:15.809Z",
    "pages": 1,
    "lieux": 0
+  },
+  "evaneos.fr": {
+   "premiere": "2026-12-11T09:15:12.907Z",
+   "derniere": "2026-12-11T09:15:12.907Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "nirvatravel.com": {
+   "premiere": "2026-12-11T09:15:12.907Z",
+   "derniere": "2026-12-11T09:15:12.907Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "myluxurytravel.fr": {
+   "premiere": "2026-12-11T09:15:12.907Z",
+   "derniere": "2026-12-11T09:15:12.907Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "visagesdasie.com": {
+   "premiere": "2026-12-11T09:15:12.907Z",
+   "derniere": "2026-12-11T09:15:12.907Z",
+   "pages": 1,
+   "lieux": 0
   }
  },
  "racines": {
@@ -558,10 +582,10 @@
   },
   "filovent.com": {
    "premiere": "2026-12-11T07:48:04.380Z",
-   "derniere": "2026-12-11T09:04:15.809Z",
-   "pages": 15,
+   "derniere": "2026-12-11T09:15:12.907Z",
+   "pages": 16,
    "lieux": 0,
-   "run": "20261211T090314-cambodge"
+   "run": "20261211T091406-cambodge"
   },
   "okvoyage.com/post": {
    "premiere": "2026-12-11T07:55:34.227Z",
@@ -1073,6 +1097,41 @@
    "pages": 1,
    "lieux": 0,
    "run": "20261211T090314-cambodge"
+  },
+  "evaneos.fr/cambodge": {
+   "premiere": "2026-12-11T09:15:12.907Z",
+   "derniere": "2026-12-11T09:15:12.907Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T091406-cambodge"
+  },
+  "nirvatravel.com/destinations": {
+   "premiere": "2026-12-11T09:15:12.907Z",
+   "derniere": "2026-12-11T09:15:12.907Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T091406-cambodge"
+  },
+  "myluxurytravel.fr/blog": {
+   "premiere": "2026-12-11T09:15:12.907Z",
+   "derniere": "2026-12-11T09:15:12.907Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T091406-cambodge"
+  },
+  "visagesdasie.com": {
+   "premiere": "2026-12-11T09:15:12.907Z",
+   "derniere": "2026-12-11T09:15:12.907Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T091406-cambodge"
+  },
+  "routes-du-cambodge.com/voyage": {
+   "premiere": "2026-12-11T09:15:12.907Z",
+   "derniere": "2026-12-11T09:15:12.907Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T091406-cambodge"
   }
  },
  "requetes": [

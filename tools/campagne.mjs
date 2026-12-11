@@ -303,26 +303,64 @@ export async function lancerCampagne({
               (calibrage.debits ? ` · ${JSON.stringify(calibrage.debits)}` : ''),
           );
         }
-        let gardees = 0;
-        let rejetees = 0;
-        const lot = aFiltrer.slice(0, limite);
-        for (let i = 0; i < lot.length; i += parallele) {
-          const tranche = lot.slice(i, i + parallele);
-          const verdicts = await Promise.all(
-            tranche.map(async ([url, texte]) => ({ url, verdict: await ta.pertinence(url, texte) })),
-          );
-          for (const { url, verdict } of verdicts) {
-            if (!verdict) continue; // panne ponctuelle : on ne jette pas la page
-            if (verdict.pertinent) gardees++;
-            else {
-              rejetees++;
-              corpus.delete(url);
-              journal.log('debug', `écartée par le modèle : ${url} — ${verdict.raison}`);
-            }
+        // 1. pré-filtre déterministe : ce qui est sans ambiguïté commercial n'a pas besoin
+        //    du modèle. Mesure attendue : −30 à −50 % de pages envoyées.
+        let evitees = 0;
+        const candidates = [];
+        for (const [url, texte] of aFiltrer.slice(0, limite)) {
+          const verdict = ta.preFiltre({ url, titre: url, texte });
+          if (verdict.garde) {
+            candidates.push([url, texte]);
+          } else {
+            evitees++;
+            rejetees++;
+            corpus.delete(url);
+            journal.log('debug', `écartée sans modèle (${verdict.raison}) : ${url}`);
           }
-          journal.log('info', `modèle : ${Math.min(i + parallele, limite)}/${limite} pages examinées`);
         }
-        resume.ia = { examinees: limite, gardees, rejetees };
+        journal.log(
+          'info',
+          `pré-filtre : ${evitees} page(s) écartée(s) sans modèle, ${candidates.length} à examiner`,
+        );
+
+        // 2. le modèle, par lots : un prompt par page paie le préambule à chaque fois
+        const tailleLot = Number(process.env.POI_ATLAS_IA_LOT ?? 8);
+        let vues = 0;
+        const lots = [];
+        for (let i = 0; i < candidates.length; i += tailleLot) lots.push(candidates.slice(i, i + tailleLot));
+
+        for (let i = 0; i < lots.length; i += parallele) {
+          const tranche = lots.slice(i, i + parallele);
+          const resultats = await Promise.all(
+            tranche.map(async (lotPages) => {
+              const pages = lotPages.map(([url, texte]) => ({ url, titre: url, texte }));
+              const parUrl = await ta.pertinenceLot(pages);
+              if (parUrl) return { pages, parUrl };
+              // repli page par page : une réponse de lot invalide ne doit pas perdre le lot
+              const un = new Map();
+              for (const p of pages) {
+                const v = await ta.pertinence(p.titre, p.texte);
+                if (v) un.set(p.url, v);
+              }
+              return { pages, parUrl: un };
+            }),
+          );
+          for (const { pages, parUrl } of resultats) {
+            for (const p of pages) {
+              const verdict = parUrl.get(p.url);
+              if (!verdict) continue; // panne ponctuelle : on ne jette pas la page
+              if (verdict.pertinent) gardees++;
+              else {
+                rejetees++;
+                corpus.delete(p.url);
+                journal.log('debug', `écartée par le modèle : ${p.url} — ${verdict.raison}`);
+              }
+            }
+            vues += pages.length;
+          }
+          journal.log('info', `modèle : ${vues}/${candidates.length} pages examinées`);
+        }
+        resume.ia = { examinees: candidates.length, evitees, gardees, rejetees };
         journal.item('ia', `${gardees} gardées, ${rejetees} écartées`, 0, {});
         journal.log('info', `modèle : ${gardees} pages gardées, ${rejetees} écartées sur ${limite}`);
       }

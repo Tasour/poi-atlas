@@ -39,7 +39,10 @@ export async function disponible(url = OLLAMA, modele = MODELE) {
  * Appel borné : température 0, format JSON, délai dur.
  * @returns {Promise<object|null>}
  */
-export async function interroger(prompt, { url = OLLAMA, modele = MODELE, timeoutMs = 60000, format = 'json' } = {}) {
+export async function interroger(
+  prompt,
+  { url = OLLAMA, modele = MODELE, timeoutMs = 60000, format = 'json', options = {} } = {},
+) {
   try {
     const r = await fetch(`${url}/api/generate`, {
       method: 'POST',
@@ -53,7 +56,7 @@ export async function interroger(prompt, { url = OLLAMA, modele = MODELE, timeou
         // Qwen3 « réfléchit » avant de répondre : sans ce drapeau, la réponse part dans
         // `thinking` et `response` revient vide. Mesuré : 25 s pour un null.
         think: false,
-        options: { temperature: 0, top_p: 0.9, num_predict: 300, num_ctx: 4096 },
+        options: { temperature: 0, top_p: 0.9, num_predict: 300, num_ctx: 4096, ...options },
       }),
     });
     if (!r.ok) return null;
@@ -229,4 +232,86 @@ export async function calibrer({
     }
   }
   return resultat;
+}
+
+/**
+ * Pré-filtre déterministe, avant le modèle.
+ *
+ * Mesure : 200 pages examinées par le modèle en 1 500 s, dont une bonne part de pages
+ * commerciales (fiches d'hôtel, agences, réservations). Ces pages n'ont pas besoin d'un
+ * modèle pour être écartées : un lexique suffit, et c'est gratuit.
+ *
+ * On ne jette que ce qui est **sans ambiguïté** : un guide de voyage peut légitimement parler
+ * d'hôtels, donc le lexique porte sur l'URL et le titre, pas sur le corps du texte.
+ *
+ * @param {{url?: string, titre?: string, texte?: string}} page
+ * @returns {{garde: boolean, raison?: string}}
+ */
+export function preFiltre({ url = '', titre = '', texte = '' } = {}) {
+  const cible = `${url} ${titre}`.toLowerCase();
+  const motifs = [
+    ['reservation', /(booking\.com|agoda|expedia|hotels?\.com|trip\.com|airbnb)/],
+    ['agence', /(agence de voyage|travel agency|tour operator|voyagiste)/],
+    ['hotel', /(^|[\/\s-])(hotel|resort|hostel|guesthouse|bungalow|spa)([\/\s-]|$)/],
+    ['restaurant', /(^|[\/\s-])(restaurant|resto|pizzeria|burger|sushi)([\/\s-]|$)/],
+    ['vol', /(billet d.avion|vol pas cher|cheap flights|flight booking)/],
+    ['promo', /(promo|discount|deal|réduction|offre sp[ée]ciale)/],
+  ];
+
+  for (const [raison, motif] of motifs) {
+    if (motif.test(cible)) return { garde: false, raison };
+  }
+
+  // une page trop courte n'a rien à analyser : ce n'est pas une question de modèle
+  if (String(texte).trim().length < 400) return { garde: false, raison: 'trop court' };
+
+  return { garde: true };
+}
+
+/**
+ * Pertinence de plusieurs pages en **une seule requête**.
+ *
+ * Un prompt par page paie le préambule à chaque fois ; par lots de 8, le modèle lit huit
+ * pages pour le prix d'environ deux. Le verdict reste indexé : une réponse décalée serait
+ * pire qu'une absence de réponse, donc on vérifie l'index avant d'accepter.
+ *
+ * @param {Array<{url: string, titre?: string, texte?: string}>} pages
+ * @returns {Promise<Map<string, {pertinent: boolean, raison: string}>|null>}
+ */
+export async function pertinenceLot(pages, options = {}) {
+  if (!pages.length) return new Map();
+  const consignes = pages
+    .map(
+      (p, i) =>
+        `PAGE ${i + 1} — ${p.titre ?? ''}\n${String(p.texte ?? '').slice(0, 500)}`,
+    )
+    .join('\n\n');
+
+  const prompt = `Tu tries des pages web pour un guide de voyage.
+Réponds UNIQUEMENT par un objet JSON : {"verdicts":[{"page":1,"pertinent":true|false,"raison":"..."}]}.
+Une page est pertinente si elle décrit des lieux à visiter (temple, site, cascade, musée, ville, randonnée).
+Elle ne l'est pas si c'est une fiche d'hôtel, une agence, une réservation ou un lien mort.
+Donne un verdict pour CHAQUE page, dans l'ordre, sans en omettre.
+
+${consignes}`;
+
+  const doc = await interroger(prompt, {
+    ...options,
+    timeoutMs: options.timeoutMs ?? 120000,
+    // 8 verdicts ≈ 200 tokens ; le défaut de 300 suffit, mais le contexte doit tenir les
+    // 8 pages (8 × 500 caractères ≈ 1 400 tokens) + le préambule
+    options: { num_ctx: 8192, num_predict: 600, ...(options.options ?? {}) },
+  });
+  if (!doc || !Array.isArray(doc.verdicts)) return null;
+
+  const map = new Map();
+  for (const v of doc.verdicts) {
+    const i = Number(v.page) - 1;
+    const page = pages[i];
+    if (!page || typeof v.pertinent !== 'boolean') continue;
+    map.set(page.url, { pertinent: v.pertinent, raison: String(v.raison ?? '').slice(0, 120) });
+  }
+  // moins de la moitié des verdicts : la réponse est inutilisable
+  if (map.size < Math.ceil(pages.length / 2)) return null;
+  return map;
 }

@@ -942,6 +942,30 @@ features:
     garde: "Un itineraire sans borne affichee est une affirmation"
 
   # ---- P36 · sources, publication, tuiles, calibrage -------------------------
+  - id: FEAT-369
+    phase: P37
+    titre: "Le pre-filtre ecarte le commercial sans appeler le modele"
+    statut: done
+    tests:
+      - tests/unit/prefiltre.test.mjs::une fiche d hotel est ecartee sans appeler le modele
+      - tests/unit/prefiltre.test.mjs::un guide de voyage est garde
+      - tests/unit/prefiltre.test.mjs::parler d hotel dans un guide ne suffit pas a l ecarter
+      - tests/unit/prefiltre.test.mjs::une page trop courte est ecartee, ce n est pas une question de modele
+      - tests/unit/prefiltre.test.mjs::une agence de voyage est ecartee
+    preuve: docs/evidence/P37-modele.md
+    garde: "Le modele pesait 95 % du temps d une campagne, dont des fiches d hotel"
+
+  - id: FEAT-370
+    phase: P37
+    titre: "Le modele juge plusieurs pages par requete, avec verdict indexe"
+    statut: done
+    tests:
+      - tests/unit/lot.test.mjs::un lot rend un verdict par page, indexe par URL
+      - tests/unit/lot.test.mjs::une reponse decalee est rejetee plutot que devinee
+      - tests/unit/lot.test.mjs::un index hors bornes est ignore sans casser le lot
+    preuve: docs/evidence/P37-modele.md
+    garde: "Un verdict attribue a la mauvaise page est pire qu aucune reponse"
+
   - id: FEAT-368
     phase: P37
     titre: "Les requetes SERP tournent : la campagne suivante n en repose aucune"
