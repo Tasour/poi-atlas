@@ -11,7 +11,7 @@
   right: 0;
   z-index: 2;
   padding: var(--e4) var(--e4) var(--e3);
-  background: linear-gradient(180deg, rgba(251, 250, 248, 0.96) 60%, rgba(251, 250, 248, 0));
+  background: linear-gradient(180deg, var(--voile) 60%, transparent);
   pointer-events: none;
 }
 
@@ -39,7 +39,7 @@
   font-size: 0.78rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .profils {
@@ -87,12 +87,12 @@ table.benchmark td:first-child {
 }
 
 table.benchmark tr[data-jalon='A'] td {
-  background: rgba(209, 70, 47, 0.08);
+  background: color-mix(in srgb, var(--tier-a) 10%, transparent);
   font-weight: 700;
 }
 
 table.benchmark tr[data-jalon='complet'] td {
-  background: rgba(31, 138, 112, 0.1);
+  background: color-mix(in srgb, var(--succes) 12%, transparent);
   font-weight: 700;
 }
 
@@ -110,11 +110,11 @@ table.benchmark tr[data-jalon='complet'] td {
 }
 
 .etape[data-tier='A'] {
-  border-left-color: #d1462f;
+  border-left-color: var(--mode-route);
 }
 
 .etape[data-tier='B'] {
-  border-left-color: #b7791f;
+  border-left-color: var(--tier-b);
 }
 
 .etape-nom {
@@ -127,7 +127,7 @@ table.benchmark tr[data-jalon='complet'] td {
   margin: 2px 0 0;
   font-family: var(--f-mono);
   font-size: 0.72rem;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 @media (max-width: 720px) {

@@ -108,8 +108,9 @@
 }
 
 .puce:has(input:checked) {
-  background: var(--encre);
-  color: var(--fond);
+  background: var(--puce-active-fond);
+  color: var(--puce-active-texte);
+  border: 1px solid var(--puce-active-bord);
 }
 
 .puce:has(input:focus-visible) {
@@ -192,7 +193,7 @@
   flex-direction: column;
   background: var(--surface);
   border-radius: var(--r3) var(--r3) 0 0;
-  box-shadow: 0 -8px 32px rgba(0, 0, 0, 0.14);
+  box-shadow: 0 -8px 32px var(--ombre-forte);
   max-height: 72dvh;
   padding-bottom: env(safe-area-inset-bottom, 0px);
   transform: translateY(calc(100% - 62px));
@@ -272,7 +273,7 @@
   border-radius: 50%;
   font-family: var(--f-mono);
   font-size: 0.72rem;
-  color: #fff;
+  color: var(--surface);
 }
 
 .ligne-tier[data-tier="A"] {
@@ -388,7 +389,7 @@
 .bulle p {
   margin: 0;
   font-size: 0.8rem;
-  color: #5b5b66;
+  color: var(--encre-doux);
 }
 
 .bulle-tier {
@@ -398,7 +399,7 @@
   font-size: 0.7rem;
   padding: 1px 7px;
   border-radius: 999px;
-  color: #fff;
+  color: var(--surface);
 }
 
 /* ---------- fiche ---------- */
@@ -453,7 +454,7 @@
   padding: var(--e4);
   font-family: var(--f-titre);
   font-size: 1.2rem;
-  color: #fff;
+  color: var(--surface);
 }
 
 .fiche-credit {
@@ -505,11 +506,11 @@
   border-radius: 999px;
   font-size: 0.72rem;
   font-family: var(--f-mono);
-  color: #fff;
+  color: var(--surface);
 }
 
 .badge-unesco {
-  background: #6b5b95;
+  background: var(--accent);
 }
 
 .fiche p {

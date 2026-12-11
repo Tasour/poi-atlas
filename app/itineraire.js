@@ -17,16 +17,24 @@ const maplibregl = { Map: CarteMapLibre, Popup, LngLatBounds };
 import { enregistrer } from './js/enregistrement.mjs';
 import { choisirFond, styleSchema } from './js/fond.mjs';
 
-const COULEURS = {
-  taxi: '#d1462f',
-  auto: '#d1462f',
-  'avion+accès': '#2f6fd1',
-  avion: '#2f6fd1',
-  'bus+accès': '#b7791f',
-  bus: '#b7791f',
-  'train+accès': '#1f8a70',
-  'bateau+accès': '#3f7fa8',
-  estimation: '#8a8a8a',
+import { couleursModes, token } from './js/tokens.mjs';
+
+/** Les couleurs de mode viennent de theme.css : elles suivent le thème. */
+const COULEURS = () => {
+  const m = couleursModes();
+  return {
+    taxi: m.route,
+    auto: m.route,
+    'avion+accès': m.avion,
+    avion: m.avion,
+    'bus+accès': m.bus,
+    bus: m.bus,
+    'train+accès': m.train,
+    train: m.train,
+    'bateau+accès': m.bateau,
+    bateau: m.bateau,
+    estimation: m.estimation,
+  };
 };
 
 const slug = new URLSearchParams(location.search).get('d') ?? 'cambodge';
@@ -46,7 +54,7 @@ async function charger() {
 }
 
 function couleur(mode) {
-  return COULEURS[mode] ?? '#8a8a8a';
+  return COULEURS()[mode] ?? couleursModes().estimation;
 }
 
 function dessiner(geo) {
@@ -58,7 +66,7 @@ function dessiner(geo) {
     type: 'line',
     source: 'trace',
     layout: { 'line-cap': 'round', 'line-join': 'round' },
-    paint: { 'line-color': '#ffffff', 'line-width': 7, 'line-opacity': 0.9 },
+    paint: { 'line-color': token('--carte-halo'), 'line-width': 7, 'line-opacity': 0.35 },
   });
   carte.addLayer({
     id: 'trace',
@@ -67,13 +75,13 @@ function dessiner(geo) {
     layout: { 'line-cap': 'round', 'line-join': 'round' },
     paint: {
       'line-color': ['match', ['get', 'mode'],
-        'avion+accès', COULEURS['avion+accès'],
-        'avion', COULEURS.avion,
-        'bus+accès', COULEURS['bus+accès'],
-        'bus', COULEURS.bus,
-        'train+accès', COULEURS['train+accès'],
-        'bateau+accès', COULEURS['bateau+accès'],
-        COULEURS.taxi],
+        'avion+accès', COULEURS().avion,
+        'avion', COULEURS().avion,
+        'bus+accès', COULEURS().bus,
+        'bus', COULEURS().bus,
+        'train+accès', COULEURS().train,
+        'bateau+accès', COULEURS().bateau,
+        COULEURS().taxi],
       'line-width': 3,
       'line-dasharray': ['case', ['==', ['get', 'geometrie'], 'vol d’oiseau'], ['literal', [2, 2]], ['literal', [1, 0]]],
     },
@@ -98,9 +106,9 @@ function dessinerEtapes(liste) {
       source: 'etapes',
       paint: {
         'circle-radius': ['match', ['get', 'tier'], 'A', 7, 5],
-        'circle-color': ['match', ['get', 'tier'], 'A', '#d1462f', 'B', '#b7791f', '#8a8a8a'],
+        'circle-color': ['match', ['get', 'tier'], 'A', token('--tier-a'), 'B', token('--tier-b'), token('--tier-c')],
         'circle-stroke-width': 1.5,
-        'circle-stroke-color': '#ffffff',
+        'circle-stroke-color': token('--carte-halo'),
       },
     });
     carte.on('click', 'etapes', (e) => {

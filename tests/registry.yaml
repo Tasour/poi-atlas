@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -940,6 +940,60 @@ features:
       - tests/e2e/itineraire.test.mjs::le kmz de l itineraire est telechargeable depuis la page
     preuve: docs/evidence/P23-itineraire.md
     garde: "Un itineraire sans borne affichee est une affirmation"
+
+  # ---- P26 · theme ---------------------------------------------------------
+  - id: FEAT-290
+    phase: P26
+    titre: "Aucune couleur litterale hors de theme.css et tokens.mjs"
+    statut: done
+    tests:
+      - tests/unit/tokens.test.mjs::aucune couleur litterale hors de theme.css et tokens.mjs
+      - tests/unit/tokens.test.mjs::aucune variable utilisee n est indefinie
+      - tests/unit/tokens.test.mjs::les jetons lus en JS ont un secours declare
+    preuve: docs/evidence/P26-theme.md
+    garde: "Une couleur ecrite dans un coin est une couleur sans variante sombre"
+
+  - id: FEAT-291
+    phase: P26
+    titre: "Les deux themes portent les memes noms de tokens"
+    statut: done
+    tests:
+      - tests/unit/tokens.test.mjs::theme.css definit les deux themes avec les memes noms
+    preuve: docs/evidence/P26-theme.md
+    garde: "Un token ajoute sans variante sombre produit un trou visuel"
+
+  - id: FEAT-292
+    phase: P26
+    titre: "Le theme suit le systeme par defaut, et un choix manuel l emporte"
+    statut: done
+    tests:
+      - tests/e2e/theme.test.mjs::par defaut, le theme suit le systeme
+      - tests/e2e/theme.test.mjs::un choix manuel est persistant et l emporte sur le systeme
+      - tests/e2e/theme.test.mjs::le fond du document change reellement entre les deux themes
+      - tests/e2e/theme.test.mjs::le selecteur expose trois etats accessibles
+      - tests/e2e/theme.test.mjs::la couleur de barre du navigateur suit le theme
+    preuve: docs/evidence/P26-theme.md
+    garde: "Un bouton a deux etats rend impossible le retour a l automatique"
+
+  - id: FEAT-293
+    phase: P26
+    titre: "Le theme est pose avant le premier rendu, sans flash"
+    statut: done
+    tests:
+      - tests/e2e/theme.test.mjs::le script anti-flash passe avant la feuille de style
+    preuve: null
+    garde: "Un ecran clair qui devient sombre au chargement se voit a chaque visite"
+
+  - id: FEAT-294
+    phase: P26
+    titre: "La carte bascule en full dark sans perdre ses couches"
+    statut: done
+    tests:
+      - tests/e2e/theme.test.mjs::la carte change de style avec le theme, sans perdre ses couches
+      - tests/e2e/theme.test.mjs::aucune violation d accessibilite en theme clair
+      - tests/e2e/theme.test.mjs::aucune violation d accessibilite en theme sombre
+    preuve: docs/evidence/P26-theme.md
+    garde: "setStyle efface les couches : une carte vide au premier basculement"
 
   # ---- P25 · calendrier, export, controle des coordonnees -------------------
   - id: FEAT-280

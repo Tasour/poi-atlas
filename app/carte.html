@@ -4,13 +4,27 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Carte — poi-atlas</title>
+    <meta name="theme-color" content="#fbfaf8" />
     <meta
       name="description"
       content="Carte plein écran des lieux à voir, filtrable par importance et par catégorie, utilisable hors ligne."
     />
-    <meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#121213" media="(prefers-color-scheme: dark)" />
     <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css" />
+        <script>
+      // anti-flash : le thème est posé sur <html> AVANT le premier rendu.
+      // Sans cela, on voit un écran clair puis sombre à chaque chargement.
+      (function () {
+        try {
+          var c = localStorage.getItem('poi-atlas:theme') || 'auto';
+          var sombre = c === 'sombre' || (c === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = sombre ? 'dark' : 'light';
+          document.documentElement.dataset.themeChoix = c;
+        } catch (e) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="css/theme.css" />
     <link rel="stylesheet" href="css/app.css" />
     <link rel="stylesheet" href="css/carte.css" />
     <link rel="icon" href="icon.svg" type="image/svg+xml" />

@@ -288,3 +288,13 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-281** L itineraire s exporte en KMZ, une liste par jour | Un itineraire qui ne s exporte pas ne se suit pas sur le terrain | `le kmz contient un kml par jour, et chaque jour a son nom`<br>`chaque etape apparait une fois et une seule, avec son rang`<br>`le trace d un jour est inclus quand il existe` | ✓ |
 | ✓ | **FEAT-282** Chaque coordonnee publiee porte celle de sa source, verifiable | Un point sans source est un point invente, meme s il tombe juste | `un point qui porte la coordonnee de sa source est confirme`<br>`une coordonnee differente de la source est signalee, avec son ecart`<br>`un point absent du vivier est signale : c est un point sans source`<br>`un point hors du pays est rejete avant tout`<br>`une source sans coordonnee est signalee`<br>`la tolerance est parametrable` | ✓ |
 
+## P26 — 5/5 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-290** Aucune couleur litterale hors de theme.css et tokens.mjs | Une couleur ecrite dans un coin est une couleur sans variante sombre | `aucune couleur litterale hors de theme.css et tokens.mjs`<br>`aucune variable utilisee n est indefinie`<br>`les jetons lus en JS ont un secours declare` | ✓ |
+| ✓ | **FEAT-291** Les deux themes portent les memes noms de tokens | Un token ajoute sans variante sombre produit un trou visuel | `theme.css definit les deux themes avec les memes noms` | ✓ |
+| ✓ | **FEAT-292** Le theme suit le systeme par defaut, et un choix manuel l emporte | Un bouton a deux etats rend impossible le retour a l automatique | `par defaut, le theme suit le systeme`<br>`un choix manuel est persistant et l emporte sur le systeme`<br>`le fond du document change reellement entre les deux themes`<br>`le selecteur expose trois etats accessibles`<br>`la couleur de barre du navigateur suit le theme` | ✓ |
+| ✓ | **FEAT-293** Le theme est pose avant le premier rendu, sans flash | Un ecran clair qui devient sombre au chargement se voit a chaque visite | `le script anti-flash passe avant la feuille de style` | — |
+| ✓ | **FEAT-294** La carte bascule en full dark sans perdre ses couches | setStyle efface les couches : une carte vide au premier basculement | `la carte change de style avec le theme, sans perdre ses couches`<br>`aucune violation d accessibilite en theme clair`<br>`aucune violation d accessibilite en theme sombre` | ✓ |
+

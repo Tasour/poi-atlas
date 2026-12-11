@@ -1,43 +1,4 @@
-/* Console d'acquisition — outil local, dense et sobre. */
-
-:root {
-  color-scheme: light dark;
-  --fond: #f6f5f2;
-  --surface: #fff;
-  --encre: #17171a;
-  --doux: #5b5b66;
-  --bord: #dedbd4;
-  --accent: #1a5fcc;
-  --ok: #2f7a4f;
-  --alerte: #b7791f;
-  --alerte-texte: #8a5a12; /* contraste 5,9:1 sur blanc — #b7791f ne fait que 3,6:1 */
-  --erreur: #c0392b;
-  --tier-a: #e2493a;
-  --tier-b: #d9a33a;
-  --tier-c: #8fa3b8;
-  --f-titre: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
-  --f-mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, monospace;
-  --e1: 4px;
-  --e2: 8px;
-  --e3: 12px;
-  --e4: 16px;
-  --e5: 24px;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --fond: #121213;
-    --surface: #1b1b1e;
-    --encre: #f2f1ee;
-    --doux: #a3a3ad;
-    --bord: #2e2e33;
-    --accent: #6ea8ff;
-    --ok: #6fcf97;
-    --alerte: #e3b341;
-    --alerte-texte: #e3b341;
-    --erreur: #ef6b5f;
-  }
-}
+/* Console d'acquisition — outil local, dense et sobre. Les couleurs viennent de theme.css. */
 
 *,
 *::before,
@@ -109,7 +70,7 @@ body {
   font-size: 0.82rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .barre-run {
@@ -127,7 +88,7 @@ body {
   padding: 2px 8px;
   border-radius: 999px;
   border: 1px solid var(--bord);
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .pastille[data-etat="en cours"] {
@@ -172,7 +133,7 @@ body {
 .barre-chiffres {
   font-family: var(--f-mono);
   font-size: 0.8rem;
-  color: var(--doux);
+  color: var(--encre-doux);
   white-space: nowrap;
 }
 
@@ -210,7 +171,7 @@ select,
 }
 
 .bouton-discret {
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 /* ---------- panneaux ---------- */
@@ -237,7 +198,7 @@ select,
   font-family: var(--f-mono);
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--doux);
+  color: var(--encre-doux);
   font-weight: 400;
 }
 
@@ -322,7 +283,7 @@ select,
 .etape-chiffres {
   font-family: var(--f-mono);
   font-size: 0.74rem;
-  color: var(--doux);
+  color: var(--encre-doux);
   white-space: nowrap;
 }
 
@@ -337,7 +298,7 @@ select,
 }
 
 .compteurs dt {
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .compteurs dd {
@@ -360,7 +321,7 @@ select,
 }
 
 .graphe text {
-  fill: var(--doux);
+  fill: var(--encre-doux);
   font-size: 9px;
   font-family: var(--f-mono);
 }
@@ -375,7 +336,7 @@ select,
   gap: 2px;
   font-family: var(--f-mono);
   font-size: 0.76rem;
-  color: var(--doux);
+  color: var(--encre-doux);
   max-height: 160px;
   overflow: auto;
 }
@@ -389,7 +350,7 @@ select,
   align-items: center;
   margin-bottom: var(--e2);
   font-size: 0.8rem;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .log {
@@ -412,7 +373,7 @@ select,
 }
 
 .log .l-heure {
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .log .l-niveau {
@@ -432,7 +393,7 @@ select,
 .message {
   padding: var(--e5);
   text-align: center;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 /* ---------- onglets ---------- */
@@ -458,7 +419,7 @@ select,
   border: 0;
   border-bottom: 2px solid transparent;
   background: none;
-  color: var(--doux);
+  color: var(--encre-doux);
   padding: 10px var(--e3);
   min-height: 40px;
   cursor: pointer;
@@ -477,7 +438,7 @@ select,
 .compte {
   font-family: var(--f-mono);
   font-size: 0.72rem;
-  color: var(--doux);
+  color: var(--encre-doux);
   margin-left: 4px;
 }
 
@@ -494,7 +455,7 @@ select,
   align-items: center;
   margin-bottom: var(--e3);
   font-size: 0.8rem;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .filtres-compte {
@@ -525,7 +486,7 @@ select,
   font-size: 0.72rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--doux);
+  color: var(--encre-doux);
   padding: var(--e2) var(--e3);
   border-bottom: 1px solid var(--bord);
   white-space: nowrap;
@@ -538,7 +499,7 @@ select,
 }
 
 .tableau tr[data-statut="exclu"] td {
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .tableau .t-statut {
@@ -569,7 +530,7 @@ select,
   font-family: var(--f-mono);
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--doux);
+  color: var(--encre-doux);
   font-weight: 400;
 }
 
@@ -590,7 +551,7 @@ select,
 
 .barre-domaine .d-chiffres {
   font-family: var(--f-mono);
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .barre-domaine .d-barre {
@@ -638,7 +599,7 @@ select,
 .mention-url {
   font-family: var(--f-mono);
   font-size: 0.76rem;
-  color: var(--doux);
+  color: var(--encre-doux);
   margin: 0 0 6px;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -663,14 +624,14 @@ select,
 }
 
 .mention-vide {
-  color: var(--doux);
+  color: var(--encre-doux);
   font-style: italic;
 }
 
 .message {
   padding: var(--e5);
   text-align: center;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 /* ---------- revue ---------- */
@@ -690,7 +651,7 @@ select,
   border: 1px solid var(--bord);
   border-radius: 999px;
   background: var(--surface);
-  color: var(--doux);
+  color: var(--encre-doux);
   cursor: pointer;
 }
 
@@ -702,7 +663,7 @@ select,
 .revue-compte {
   font-family: var(--f-mono);
   font-size: 0.8rem;
-  color: var(--doux);
+  color: var(--encre-doux);
   margin: 0 0 var(--e3);
 }
 
@@ -740,7 +701,7 @@ select,
 }
 
 .duel-cote dt {
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .duel-cote dd {
@@ -753,7 +714,7 @@ select,
   margin: var(--e3) 0;
   font-family: var(--f-mono);
   font-size: 0.8rem;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .duel-mesure strong {
@@ -792,7 +753,7 @@ select,
 .revue-raccourcis {
   margin: var(--e3) 0 0;
   font-size: 0.76rem;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 kbd {
@@ -825,7 +786,7 @@ kbd {
   display: block;
   font-family: var(--f-mono);
   font-size: 0.74rem;
-  color: var(--doux);
+  color: var(--encre-doux);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -843,7 +804,7 @@ kbd {
 .legende {
   margin: var(--e3) 0 0;
   font-size: 0.76rem;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 /* ---------- score ---------- */
@@ -859,7 +820,7 @@ kbd {
   gap: var(--e3);
   margin: var(--e3) 0;
   font-size: 0.82rem;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .seuils output {
@@ -912,7 +873,7 @@ kbd {
 .controles .c-tag {
   font-family: var(--f-mono);
   font-size: 0.7rem;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 /* ---------- campagne ---------- */
@@ -927,7 +888,7 @@ kbd {
   grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
   gap: var(--e3);
   font-size: 0.82rem;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .campagne-champs label {
@@ -961,7 +922,7 @@ kbd {
   font-size: 0.72rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .campagne-sources label {
@@ -972,7 +933,7 @@ kbd {
 }
 
 .campagne-sources .note {
-  color: var(--doux);
+  color: var(--encre-doux);
   font-size: 0.72rem;
 }
 
@@ -980,7 +941,7 @@ kbd {
   margin: 0;
   font-family: var(--f-mono);
   font-size: 0.78rem;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .campagne-actions {
@@ -993,7 +954,7 @@ kbd {
   padding: 0 var(--e5);
   background: var(--accent);
   border-color: var(--accent);
-  color: #fff;
+  color: var(--surface);
   font-size: 0.9rem;
 }
 
@@ -1024,7 +985,7 @@ kbd {
 }
 
 .certificat-ligne[data-ok='false'] .c-marque {
-  color: var(--danger);
+  color: var(--erreur);
   font-weight: 700;
 }
 
@@ -1035,14 +996,14 @@ kbd {
 .certificat-ligne .c-valeur {
   font-family: var(--f-mono);
   font-size: 0.78rem;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 .certificat-ligne .c-detail {
   grid-column: 2 / -1;
   margin: 2px 0 0;
   font-size: 0.76rem;
-  color: var(--doux);
+  color: var(--encre-doux);
 }
 
 #certificat-verdict[data-etat='ok'] {

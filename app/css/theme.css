@@ -1,0 +1,270 @@
+/*
+ * app/css/theme.css — la seule source des couleurs.
+ *
+ * Règle du projet : aucune couleur littérale hors de ce fichier. Un test le vérifie
+ * (`tests/unit/tokens.test.mjs`) — sans lui, la dérive reprend au premier correctif pressé :
+ * app.css avait un thème sombre, les trois autres feuilles non.
+ *
+ * Deux blocs, une seule liste de noms : le thème change les valeurs, jamais les noms.
+ * L'attribut `data-theme` est posé sur <html> par le script anti-flash de chaque page,
+ * avant le premier rendu.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* surfaces */
+  --fond: #fbfaf8;
+  --theme-color: #fbfaf8;
+  --surface: #ffffff;
+  --surface-2: #f4f2ee;
+  --encre: #17171a;
+  --encre-doux: #5b5b66;
+  --bord: #e3e1dc;
+  --voile: rgba(251, 250, 248, 0.96); /* bandeaux en surimpression sur la carte */
+  --voile-forte: rgba(0, 0, 0, 0.5);
+  --grappe-fond: #17171a;
+  --grappe-texte: #fbfaf8;
+  --puce-active-fond: #17171a;
+  --puce-active-texte: #fbfaf8;
+  --puce-active-bord: transparent;
+
+  /* importance des lieux */
+  --tier-a: #c0392b;
+  --tier-b: #b7791f;
+  --tier-b-texte: #8a5a12; /* 5,9:1 sur fond clair — la teinte pure ne passe pas AA */
+  --tier-c: #5b6b7c;
+  --accent: #1a5fcc;
+  --alerte: #b7791f;
+  --alerte-texte: #8a5a12;
+  --succes: #16705a; /* 5,5:1 sur blanc — #1f8a70 n'en fait que 4,1 */
+
+  /* états de l'interface */
+  --ok: #16705a;
+  --warn: #b7791f;
+  --erreur: #c0392b;
+
+  /* carte : fond schématique, tracés, marqueurs */
+  --carte-fond: #f2efe9;
+  --carte-terre: #eee9e0;
+  --carte-eau: #bcd7ea;
+  --carte-trait: #c9c2b4;
+  --carte-halo: #ffffff;
+  --mode-route: #d1462f;
+  --mode-avion: #2f6fd1;
+  --mode-bus: #b7791f;
+  --mode-train: #1f8a70;
+  --mode-bateau: #3f7fa8;
+  --mode-estimation: #8a8a8a;
+
+  /* ombres et profondeurs */
+  --ombre: 0 1px 2px rgba(0, 0, 0, 0.06), 0 8px 24px rgba(0, 0, 0, 0.08);
+  --ombre-forte: 0 10px 30px rgba(0, 0, 0, 0.16);
+  --ombre-flottante: 0 2px 10px rgba(0, 0, 0, 0.08);
+
+  /* échelle d'espacement */
+  --e1: 4px;
+  --e2: 8px;
+  --e3: 12px;
+  --e4: 16px;
+  --e5: 24px;
+  --e6: 32px;
+  --e7: 48px;
+
+  /* typographie */
+  --f-titre: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --f-texte: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-mono: ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* rayons et largeurs */
+  --r1: 6px;
+  --r2: 12px;
+  --r3: 20px;
+  --largeur: 1180px;
+  --tap-min: 44px;
+  --nav-hauteur: 56px; /* hauteur du contrôle flottant sur les cartes */
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --fond: #121213;
+  --theme-color: #121213;
+  --surface: #1b1b1d;
+  --surface-2: #242427;
+  --encre: #f2f1ee;
+  --encre-doux: #a3a3ad;
+  --bord: #2e2e33;
+  --voile: rgba(18, 18, 19, 0.9);
+  --voile-forte: rgba(0, 0, 0, 0.7);
+  /* des grappes claires sur un fond noir éblouissent : on reste dans les gris moyens */
+  --grappe-fond: #3a3a42;
+  --grappe-texte: #f2f1ee;
+  /* une pastille cochée en blanc pur sur fond noir éblouit : on reste dans le gris moyen */
+  --puce-active-fond: #2f3035;
+  --puce-active-texte: #f2f1ee;
+  --puce-active-bord: #4a4b52;
+
+  --tier-a: #ff6b5a;
+  --tier-b: #e0a33a;
+  --tier-b-texte: #e0a33a;
+  --tier-c: #8fa3b8;
+  --accent: #6ea8ff;
+  --alerte: #e0a33a;
+  --alerte-texte: #e0a33a;
+  --succes: #52c7a3;
+
+  --ok: #52c7a3;
+  --warn: #e0a33a;
+  --erreur: #ff6b5a;
+
+  /* mapbox/maplibre « dark » : le fond schématique doit s'y accorder, pas le singer */
+  --carte-fond: #17181a;
+  --carte-terre: #212225;
+  --carte-eau: #1d3a4d;
+  --carte-trait: #34363c;
+  --carte-halo: #0f1011;
+  --mode-route: #ff8a72;
+  --mode-avion: #7fb0ff;
+  --mode-bus: #e0a33a;
+  --mode-train: #52c7a3;
+  --mode-bateau: #79b3d6;
+  --mode-estimation: #9a9aa5;
+
+  --ombre: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.5);
+  --ombre-forte: 0 10px 30px rgba(0, 0, 0, 0.55);
+  --ombre-flottante: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------------------------------------------------------------- MapLibre
+ *
+ * La librairie impose ses propres couleurs (contrôles blancs, popup blanc, attribution
+ * blanche). Elles ne passent pas par nos tokens : il faut les surcharger explicitement,
+ * sinon un bouton blanc flotte sur une carte sombre.
+ */
+
+[data-theme='dark'] .maplibregl-ctrl-group {
+  background: var(--surface);
+}
+
+[data-theme='dark'] .maplibregl-ctrl-group:not(:empty) {
+  box-shadow: 0 0 0 1px var(--bord);
+}
+
+[data-theme='dark'] .maplibregl-ctrl-group button + button {
+  border-top: 1px solid var(--bord);
+}
+
+[data-theme='dark'] .maplibregl-ctrl button.maplibregl-ctrl-zoom-in .maplibregl-ctrl-icon,
+[data-theme='dark'] .maplibregl-ctrl button.maplibregl-ctrl-zoom-out .maplibregl-ctrl-icon,
+[data-theme='dark'] .maplibregl-ctrl button.maplibregl-ctrl-compass .maplibregl-ctrl-icon {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+[data-theme='dark'] .maplibregl-popup-content {
+  background: var(--surface);
+  color: var(--encre);
+}
+
+[data-theme='dark'] .maplibregl-popup-tip {
+  border-bottom-color: var(--surface);
+  border-top-color: var(--surface);
+}
+
+[data-theme='dark'] .maplibregl-ctrl-attrib.maplibregl-compact {
+  background-color: var(--surface);
+  color: var(--encre);
+}
+
+[data-theme='dark'] .maplibregl-ctrl-attrib a {
+  color: var(--encre-doux);
+}
+
+[data-theme='dark'] .maplibregl-ctrl-scale {
+  background-color: var(--voile);
+  border-color: var(--encre);
+  color: var(--encre);
+}
+
+/* ---------------------------------------------------------------- sélecteur de thème */
+
+.theme-selecteur {
+  display: inline-flex;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  background: var(--surface);
+}
+
+.theme-option {
+  min-height: 36px;
+  padding: 0 var(--e3);
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--encre-doux);
+  font: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.theme-option[aria-checked='true'] {
+  background: var(--encre);
+  color: var(--surface);
+  font-weight: 600;
+}
+
+.theme-option:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.theme-selecteur--compact .theme-option {
+  min-height: 32px;
+  padding: 0 var(--e2);
+  font-size: 0.74rem;
+}
+
+.nav-app-outils {
+  display: flex;
+  align-items: center;
+  gap: var(--e2);
+}
+
+.nav-flottante-theme {
+  margin-top: var(--e2);
+  padding-top: var(--e2);
+  border-top: 1px solid var(--bord);
+}
+
+/* ---------------------------------------------------------------- bandeau de mise à jour */
+
+.bandeau-maj {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: calc(var(--e4) + env(safe-area-inset-bottom));
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: var(--e3);
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: var(--encre);
+  color: var(--fond);
+  font: 500 13px/1.3 var(--f-texte);
+  box-shadow: var(--ombre-forte);
+}
+
+.bandeau-maj-bouton {
+  min-height: var(--tap-min);
+  min-width: 88px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--fond);
+  color: var(--encre);
+  font: 600 13px var(--f-texte);
+  cursor: pointer;
+}

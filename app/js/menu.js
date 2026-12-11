@@ -182,7 +182,7 @@ function dessinerQr(texte) {
   }
   cible.innerHTML =
     `<svg viewBox="0 0 ${n} ${n}" role="img" aria-label="QR code de l'adresse du catalogue" ` +
-    `shape-rendering="crispEdges"><g fill="#000">${rects.join('')}</g></svg>`;
+    `shape-rendering="crispEdges"><g fill="currentColor">${rects.join('')}</g></svg>`;
 }
 
 boutonQr?.addEventListener('click', () => {

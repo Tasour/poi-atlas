@@ -10,6 +10,8 @@
  *     (carte, itinéraire), pour ne pas voler 60 px de carte utile.
  */
 
+import { monterSelecteur } from './theme.mjs';
+
 const RACINE = new URL('../', import.meta.url);
 
 const DESTINATIONS = [
@@ -69,7 +71,11 @@ function monterBarre() {
   liste.className = 'nav-app-liens';
   liste.append(...liens());
 
-  nav.append(marque, liste);
+  const outils = document.createElement('div');
+  outils.className = 'nav-app-outils';
+  monterSelecteur(outils, { compact: true });
+
+  nav.append(marque, liste, outils);
   document.body.prepend(nav);
   return nav;
 }
@@ -95,6 +101,10 @@ function monterFlottante() {
   panneau.setAttribute('aria-label', 'Navigation principale');
   panneau.hidden = true;
   panneau.append(...liens());
+  const pied = document.createElement('div');
+  pied.className = 'nav-flottante-theme';
+  monterSelecteur(pied, { compact: true });
+  panneau.append(pied);
 
   const fermer = (rendreFocus = true) => {
     panneau.hidden = true;

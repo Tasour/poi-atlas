@@ -17,7 +17,7 @@ import {
 setWorkerUrl(new URL('../vendor/maplibre/maplibre-gl-worker.mjs', import.meta.url).href);
 import { modeleFiche, srcset } from './fiche.mjs';
 import { enregistrer } from './enregistrement.mjs';
-import { choisirFond as choisirFondPartage } from './fond.mjs';
+import { choisirFond as choisirFondPartage, styleSchema } from './fond.mjs';
 import {
   categoriesPresentes,
   compterParTier,
@@ -33,7 +33,9 @@ const $ = (sel, racine = document) => racine.querySelector(sel);
 
 const STYLE_DISTANT = 'https://tiles.openfreemap.org/styles/liberty';
 const FOND_SCHEMA = 'basemap/cambodge-natural-earth.geojson';
-const COULEURS = { A: '#c0392b', B: '#b7791f', C: '#5b6b7c' };
+// les couleurs viennent de theme.css via tokens.mjs : elles changent avec le thème
+import { token, couleursCarte } from './tokens.mjs';
+const COULEURS = couleursCarte;
 
 const params = new URLSearchParams(location.search);
 const slug = params.get('d');
@@ -70,58 +72,6 @@ const dateFr = (iso) =>
 
 // ---------------------------------------------------------------- fond
 
-/** Style schématique local : aucune tuile, aucun glyphe, donc lisible hors ligne. */
-function styleSchema() {
-  return {
-    version: 8,
-    sources: {
-      fond: { type: 'geojson', data: new URL(FOND_SCHEMA, location.href).href },
-    },
-    layers: [
-      // mer claire, terre crème : la lecture d'un atlas, pas un fond gris
-      { id: 'fond', type: 'background', paint: { 'background-color': '#dbe7ef' } },
-      {
-        id: 'pays',
-        type: 'fill',
-        source: 'fond',
-        filter: ['==', ['get', 'kind'], 'pays'],
-        // la destination se distingue de ses voisins : sans cela, tout est beige
-        paint: {
-          'fill-color': ['match', ['get', 'nom'], 'Cambodia', '#f7f2e6', '#e3ddcf'],
-        },
-      },
-      {
-        id: 'pays-contour',
-        type: 'line',
-        source: 'fond',
-        filter: ['==', ['get', 'kind'], 'pays'],
-        paint: { 'line-color': '#b0a68f', 'line-width': 1 },
-      },
-      {
-        id: 'destination-contour',
-        type: 'line',
-        source: 'fond',
-        filter: ['all', ['==', ['get', 'kind'], 'pays'], ['==', ['get', 'nom'], 'Cambodia']],
-        paint: { 'line-color': '#9d916f', 'line-width': 1.6 },
-      },
-      {
-        id: 'lacs',
-        type: 'fill',
-        source: 'fond',
-        filter: ['==', ['get', 'kind'], 'lac'],
-        paint: { 'fill-color': '#bcd8e8' },
-      },
-      {
-        id: 'fleuves',
-        type: 'line',
-        source: 'fond',
-        filter: ['==', ['get', 'kind'], 'fleuve'],
-        paint: { 'line-color': '#93b8cf', 'line-width': 1.4 },
-      },
-    ],
-  };
-}
-
 /**
  * Choisit le fond. On ne demande pas à MapLibre de « se débrouiller » : on vérifie le
  * style avant, pour que la bascule soit déterministe et testable.
@@ -131,14 +81,10 @@ function styleSchema() {
 
 // ---------------------------------------------------------------- couches
 
-const tete = [
-  'case',
-  ['==', ['get', 'tier'], 'A'],
-  COULEURS.A,
-  ['==', ['get', 'tier'], 'B'],
-  COULEURS.B,
-  COULEURS.C,
-];
+const tete = () => {
+  const c = COULEURS();
+  return ['case', ['==', ['get', 'tier'], 'A'], c.A, ['==', ['get', 'tier'], 'B'], c.B, c.C];
+};
 
 function ajouterCouches() {
   carte.addSource('pois', {
@@ -156,11 +102,11 @@ function ajouterCouches() {
     source: 'pois',
     filter: ['has', 'point_count'],
     paint: {
-      'circle-color': '#17171a',
+      'circle-color': token('--grappe-fond'),
       'circle-opacity': 0.86,
       'circle-radius': ['step', ['get', 'point_count'], 16, 5, 20, 15, 26],
       'circle-stroke-width': 2,
-      'circle-stroke-color': '#ffffff',
+      'circle-stroke-color': COULEURS().halo,
     },
   });
 
@@ -174,7 +120,7 @@ function ajouterCouches() {
       'text-font': ['Noto Sans Regular'],
       'text-size': 12,
     },
-    paint: { 'text-color': '#ffffff' },
+    paint: { 'text-color': token('--grappe-texte') },
   });
 
   carte.addLayer({
@@ -183,10 +129,10 @@ function ajouterCouches() {
     source: 'pois',
     filter: ['!', ['has', 'point_count']],
     paint: {
-      'circle-color': tete,
+      'circle-color': tete(),
       'circle-radius': 8,
       'circle-stroke-width': 2,
-      'circle-stroke-color': '#ffffff',
+      'circle-stroke-color': COULEURS().halo,
     },
   });
 }
@@ -341,7 +287,7 @@ function rendreFiche(poi) {
       if (modele.nom_local) corps.append(el('p', 'fiche-sous', modele.nom_local));
       const badges = el('div', 'fiche-badges');
       const badgeTier = el('span', 'badge', `${modele.tier} · ${modele.tierLibelle}`);
-      badgeTier.style.background = COULEURS[modele.tier] ?? '#5b6b7c';
+      badgeTier.style.background = COULEURS()[modele.tier] ?? token('--tier-c');
       badges.append(badgeTier);
       if (modele.unesco) badges.append(el('span', 'badge badge-unesco', 'UNESCO'));
       corps.append(badges);
@@ -514,10 +460,12 @@ function synchroniserUi() {
 
 // ---------------------------------------------------------------- démarrage
 
-function construireCarte(fond, meta) {
+async function construireCarte(fond, meta) {
   carte = new CarteMapLibre({
     container: 'carte',
-    style: fond.schema ? styleSchema() : fond.style,
+    // styleSchema est asynchrone depuis qu'il lit les tokens : une promesse passée à
+    // MapLibre provoque « missing required property version » (mesuré)
+    style: fond.schema ? await styleSchema() : fond.style,
     center: [(meta.bbox[0] + meta.bbox[2]) / 2, (meta.bbox[1] + meta.bbox[3]) / 2],
     zoom: 6,
     maxZoom: 16,
@@ -607,8 +555,8 @@ async function demarrer() {
     $('#titre-destination').textContent = meta.nom;
     $('#sous-titre').textContent = `mis à jour le ${dateFr(meta.genere_le)}`;
 
-    const fond = await choisirFondPartage(fondImpose);
-    construireCarte(fond, meta);
+    const fond = await choisirFondPartage(fondImpose, document.documentElement.dataset.theme);
+    await construireCarte(fond, meta);
     brancherFiltres();
     etat = lireHash(location.hash);
     synchroniserUi();

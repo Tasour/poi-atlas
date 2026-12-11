@@ -31,42 +31,17 @@ function proposerMiseAJour() {
   if (document.querySelector('#bandeau-maj')) return;
   const barre = document.createElement('div');
   barre.id = 'bandeau-maj';
+  barre.className = 'bandeau-maj';
   barre.setAttribute('role', 'status');
   barre.setAttribute('aria-live', 'polite');
-  barre.style.cssText = [
-    'position:fixed',
-    'left:50%',
-    'transform:translateX(-50%)',
-    'bottom:calc(16px + env(safe-area-inset-bottom))',
-    'z-index:9999',
-    'display:flex',
-    'gap:12px',
-    'align-items:center',
-    'padding:10px 14px',
-    'border-radius:999px',
-    'background:#1b1b1b',
-    'color:#fbfaf8',
-    'font:500 13px/1.3 system-ui,sans-serif',
-    'box-shadow:0 6px 24px rgba(0,0,0,.35)',
-  ].join(';');
 
   const texte = document.createElement('span');
   texte.textContent = 'Nouvelle version disponible.';
 
   const bouton = document.createElement('button');
   bouton.type = 'button';
+  bouton.className = 'bandeau-maj-bouton';
   bouton.textContent = 'Recharger';
-  bouton.style.cssText = [
-    'min-height:44px',
-    'min-width:88px',
-    'padding:0 14px',
-    'border:0',
-    'border-radius:999px',
-    'background:#fbfaf8',
-    'color:#1b1b1b',
-    'font:600 13px system-ui,sans-serif',
-    'cursor:pointer',
-  ].join(';');
   bouton.addEventListener('click', () => location.reload());
 
   barre.append(texte, bouton);

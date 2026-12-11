@@ -4,6 +4,30 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P26 — Thème clair, sombre, automatique (2026-12-11)
+
+- **Un seul fichier de couleurs** : `app/css/theme.css`, deux blocs, les mêmes noms.
+  `app.css` perd ses tokens, `console.css` les siens (dont deux **variables circulaires**
+  `--surface: var(--surface)` et `--tier-a: var(--erreur)`, silencieusement invalides).
+- `app/js/theme.mjs` : trois états (auto/clair/sombre), persistance `localStorage`, écoute de
+  `matchMedia` **uniquement en mode auto**, sélecteur `radiogroup` dans la navigation commune.
+- **Script anti-flash** dans le `<head>` des cinq pages : `data-theme` est posé avant le
+  premier rendu, sinon on voit un écran clair puis sombre à chaque chargement.
+- **Carte full dark** : style distant `liberty` ↔ `dark`, fond schématique tokenisé, CSS de
+  MapLibre surchargé (contrôles, popup, attribution, échelle).
+- `app/js/tokens.mjs` : lecture des tokens en JS, secours centralisés — les valeurs ne sont
+  plus dispersées dans quatre fichiers.
+- **Le test qui empêche la récidive** (`tests/unit/tokens.test.mjs`) : aucune couleur littérale
+  hors `theme.css` et `tokens.mjs`, mêmes noms dans les deux thèmes, aucune variable indéfinie,
+  chaque token lu en JS a un secours.
+- Neuf tests e2e : suivi du système, persistance, priorité du choix manuel, retour à l'auto,
+  trois états accessibles, `theme-color`, anti-flash, carte qui garde ses couches, axe vert
+  **dans les deux thèmes**.
+- Trois bugs corrigés : `styleSchema()` asynchrone passée en promesse à MapLibre (carte vide,
+  `missing required property "version"`) ; clé `train` absente de la table des modes
+  (`line-color[10]: 'undefined'`), qui faisait disparaître la couche de tracé ; `--succes`
+  à 4,09:1 sur blanc (sous AA) passé à 5,5:1.
+
 ### P25 — Le plan devient exécutable (2026-12-11)
 
 - **Jours et nuits** (`build/jours.mjs`) : chaque étape porte son jour, chaque journée finit par
