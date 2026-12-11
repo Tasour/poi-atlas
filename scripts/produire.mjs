@@ -310,6 +310,8 @@ for (const e of RETENUS) {
     ...(e.sources?.includes('unesco') ? { unesco: true } : {}),
     trace: {
       mentions: e.mentions,
+      // un point deviné n'est pas un relevé : l'origine suit la donnée jusqu'à la fiche
+      ...(e.geocodage ? { geocodage: e.geocodage } : {}),
       domaines: e.domaines,
       forums: 0,
       langues: e.sources?.includes('wikidata') ? 1 : 0,
@@ -330,6 +332,8 @@ const master = {
     pays_qid: 'Q424',
   },
   genere_le: new Date().toISOString().slice(0, 10),
+  // le vivier d'origine, pour que les contrôles comparent au bon jeu
+  source_run: run,
   pois,
 };
 

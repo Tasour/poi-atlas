@@ -66,6 +66,11 @@ les immanquables, combien pour tout, par profil (économique, rapide, confort, a
 moyen (route, vélo, marche, bus, train, avion, bateau). Le routage est mesuré par **Valhalla**
 hébergé localement ; les corridors bus et train sont des tables datées, faute de GTFS ouvert.
 
+Le plan porte des **jours et des nuits** : `kml/itineraire-cambodge.kmz` contient un KML par
+jour, donc une liste par jour dans Organic Maps (`J1 · Phnom Penh`, `J2 · Siem Reap`…), avec le
+tracé de la journée. Et `node scripts/verifier-coordonnees.mjs` vérifie que chaque coordonnée
+publiée est bien celle de sa source.
+
 ## Démarrage
 
 ```bash

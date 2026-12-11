@@ -7,7 +7,7 @@
 # Ajouter une feature : nouvelle entrée ici, test écrit, test de retrait effectué,
 # puis `npm run gen:features`.
 
-phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24]
+phases_fermees: [P0, P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25]
 
 features:
   # ---- P0 · documents et structure -----------------------------------------
@@ -938,6 +938,46 @@ features:
       - tests/e2e/itineraire.test.mjs::la page ne presente aucune violation serieuse
     preuve: docs/evidence/P23-itineraire.md
     garde: "Un itineraire sans borne affichee est une affirmation"
+
+  # ---- P25 · calendrier, export, controle des coordonnees -------------------
+  - id: FEAT-280
+    phase: P25
+    titre: "Le plan porte des jours et des nuits, pas seulement des heures"
+    statut: done
+    tests:
+      - tests/unit/jours.test.mjs::une journee se remplit jusqu au budget, pas au dela
+      - tests/unit/jours.test.mjs::chaque journee porte un numero croissant et chaque etape son jour
+      - tests/unit/jours.test.mjs::on dort dans le hub le plus proche, pas dans un temple
+      - tests/unit/jours.test.mjs::un hub lointain ne sert pas de nuit
+      - tests/unit/jours.test.mjs::aucune etape perdue ni dupliquee
+      - tests/unit/jours.test.mjs::les totaux par jour sont coherents avec les etapes
+    preuve: docs/evidence/P25-calendrier-export.md
+    garde: "Un itineraire en heures n est pas un voyage : on dort quelque part"
+
+  - id: FEAT-281
+    phase: P25
+    titre: "L itineraire s exporte en KMZ, une liste par jour"
+    statut: done
+    tests:
+      - tests/contract/kmz-itineraire.test.mjs::le kmz contient un kml par jour, et chaque jour a son nom
+      - tests/contract/kmz-itineraire.test.mjs::chaque etape apparait une fois et une seule, avec son rang
+      - tests/contract/kmz-itineraire.test.mjs::le trace d un jour est inclus quand il existe
+    preuve: docs/evidence/P25-calendrier-export.md
+    garde: "Un itineraire qui ne s exporte pas ne se suit pas sur le terrain"
+
+  - id: FEAT-282
+    phase: P25
+    titre: "Chaque coordonnee publiee porte celle de sa source, verifiable"
+    statut: done
+    tests:
+      - tests/unit/coordonnees.test.mjs::un point qui porte la coordonnee de sa source est confirme
+      - tests/unit/coordonnees.test.mjs::une coordonnee differente de la source est signalee, avec son ecart
+      - "tests/unit/coordonnees.test.mjs::un point absent du vivier est signale : c est un point sans source"
+      - tests/unit/coordonnees.test.mjs::un point hors du pays est rejete avant tout
+      - tests/unit/coordonnees.test.mjs::une source sans coordonnee est signalee
+      - tests/unit/coordonnees.test.mjs::la tolerance est parametrable
+    preuve: docs/evidence/P25-calendrier-export.md
+    garde: "Un point sans source est un point invente, meme s il tombe juste"
 
   # ---- P24 · navigation de l application --------------------------------
   - id: FEAT-270

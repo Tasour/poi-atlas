@@ -99,14 +99,22 @@ test('le badge hors ligne apparait et disparait selon le reseau', async () => {
   await page.goto(catalogue, { waitUntil: 'networkidle' });
   assert.equal(await page.locator('.badge-hors-ligne').count(), 0);
 
-  // vraie coupure réseau : navigator.onLine passe à false, puis on notifie
-  await contexte.setOffline(true);
-  await page.evaluate(() => window.dispatchEvent(new Event('offline')));
-  await page.waitForSelector('.badge-hors-ligne');
-  assert.match(await page.textContent('.badge-hors-ligne'), /hors ligne · version du 10 décembre 2026/);
-
-  await contexte.setOffline(false);
-  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  // vraie coupure réseau : navigator.onLine passe à false, puis on notifie.
+  // La restauration est dans un `finally` : une assertion qui échoue laissait le contexte
+  // hors ligne, et les huit tests suivants tombaient en cascade (mesuré).
+  try {
+    await contexte.setOffline(true);
+    await page.evaluate(() => window.dispatchEvent(new Event('offline')));
+    await page.waitForSelector('.badge-hors-ligne');
+    // la date de version change à chaque build : on vérifie la forme, pas un jour figé
+    assert.match(
+      await page.textContent('.badge-hors-ligne'),
+      /hors ligne · version du \d{1,2} \S+ \d{4}/,
+    );
+  } finally {
+    await contexte.setOffline(false);
+    await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  }
   await page.waitForFunction(() => !document.querySelector('.badge-hors-ligne'));
 });
 

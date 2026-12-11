@@ -280,3 +280,11 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-271** La destination choisie suit d une page a l autre | Perdre la destination oblige a la re-choisir a chaque ecran | `la destination suit d une carte a l itineraire` | — |
 | ✓ | **FEAT-272** Sur une carte plein ecran, la navigation est flottante et accessible au clavier | Un bandeau en haut d une carte 100dvh vole la carte | `le panneau flottant se ferme avec Echap et rend le focus`<br>`aucune violation d accessibilite sur la carte avec sa navigation`<br>`tous les liens de la navigation repondent 200` | ✓ |
 
+## P25 — 3/3 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-280** Le plan porte des jours et des nuits, pas seulement des heures | Un itineraire en heures n est pas un voyage : on dort quelque part | `une journee se remplit jusqu au budget, pas au dela`<br>`chaque journee porte un numero croissant et chaque etape son jour`<br>`on dort dans le hub le plus proche, pas dans un temple`<br>`un hub lointain ne sert pas de nuit`<br>`aucune etape perdue ni dupliquee`<br>`les totaux par jour sont coherents avec les etapes` | ✓ |
+| ✓ | **FEAT-281** L itineraire s exporte en KMZ, une liste par jour | Un itineraire qui ne s exporte pas ne se suit pas sur le terrain | `le kmz contient un kml par jour, et chaque jour a son nom`<br>`chaque etape apparait une fois et une seule, avec son rang`<br>`le trace d un jour est inclus quand il existe` | ✓ |
+| ✓ | **FEAT-282** Chaque coordonnee publiee porte celle de sa source, verifiable | Un point sans source est un point invente, meme s il tombe juste | `un point qui porte la coordonnee de sa source est confirme`<br>`une coordonnee differente de la source est signalee, avec son ecart`<br>`un point absent du vivier est signale : c est un point sans source`<br>`un point hors du pays est rejete avant tout`<br>`une source sans coordonnee est signalee`<br>`la tolerance est parametrable` | ✓ |
+

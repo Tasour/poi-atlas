@@ -5,7 +5,7 @@
     107.6,
     14.7
   ],
-  "genere_le": "2026-12-10",
+  "genere_le": "2026-12-11",
   "nom": "Cambodge",
   "packs": [
     {
@@ -15,13 +15,13 @@
       "z_min": 6
     },
     {
-      "count": 986,
+      "count": 1181,
       "id": "zones-1",
       "z_max": 14,
       "z_min": 12
     },
     {
-      "count": 985,
+      "count": 1180,
       "id": "zones-2",
       "z_max": 14,
       "z_min": 12
@@ -30,16 +30,16 @@
   "slug": "cambodge",
   "stats": {
     "sans_coord": 0,
-    "sans_media": 890,
-    "sans_resume": 923,
+    "sans_media": 1191,
+    "sans_resume": 1224,
     "tiers": {
-      "A": 23,
-      "B": 71,
-      "C": 926
+      "A": 24,
+      "B": 79,
+      "C": 1218
     },
-    "total": 1020,
+    "total": 1321,
     "unesco": 3
   },
-  "tuiles_total": 3146,
+  "tuiles_total": 3536,
   "version": "1.0"
 }

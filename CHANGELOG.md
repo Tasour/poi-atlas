@@ -4,6 +4,24 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P25 — Le plan devient exécutable (2026-12-11)
+
+- **Jours et nuits** (`build/jours.mjs`) : chaque étape porte son jour, chaque journée finit par
+  une nuit dans un hub — ou rien si le hub est à plus de 40 km, plutôt que de prétendre dormir
+  dans une rizière. Résultat : **18 journées, 15 nuits en ville**, totaux par jour vérifiés
+  égaux à la somme des étapes.
+- **Export KMZ de l'itinéraire** : `kml/itineraire-cambodge.kmz`, **un KML par jour** donc une
+  liste par jour dans Organic Maps (`J1 · Phnom Penh`…), avec rang, mode, distance, coût et
+  tracé du jour. Noms échappés — un POI nommé `<script>` reste du texte.
+- **Contrôle des coordonnées** (`scripts/verifier-coordonnees.mjs`) : chaque POI publié doit
+  exister dans le vivier de son run et porter **sa** coordonnée à 100 m près.
+  **1 321/1 321 confirmés, 0 sans source.**
+- Deux contrôles externes écartés et documentés : Nominatim inverse répond
+  `highway/pedestrian` sur Angkor (le chemin le plus proche), Overpass public répond 502.
+- Deux bugs corrigés : le master ne retenait pas son run d'origine (le contrôle comparait au
+  mauvais vivier et signalait 305 faux orphelins) ; `source_run` violait le schéma.
+- Tests : 6 sur le calendrier, 6 sur le KMZ d'itinéraire, 6 sur le contrôle des coordonnées.
+
 ### P24 — Navigation de l'application (2026-12-11)
 
 - **La console et l'itinéraire étaient des culs-de-sac** : aucune page ne les atteignait, et la

@@ -15,6 +15,9 @@ import { fileURLToPath } from 'node:url';
 import { matrice, disponible, trace } from '../tools/routage.mjs';
 import { AEROPORTS, HUBS, hubLePlusProche, corridor } from '../tools/transport.mjs';
 import { balayer, construireItineraire, borneSuperieure, valeurTotale, PROFILS } from '../tools/itineraire.mjs';
+import { repartirEnJours } from '../build/jours.mjs';
+import { entreesKmzItineraire } from '../build/kmz-itineraire.mjs';
+import { zip } from '../build/zip.mjs';
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
 const arg = (nom, defaut) => {
@@ -107,7 +110,16 @@ const itineraire = construireItineraire({
   matrices,
   hubs,
 });
-itineraire.jours_retenus = joursRetenus;
+// le calendrier : jours et nuits, pour que le plan soit exécutable
+const calendrier = repartirEnJours(itineraire.etapes, {
+  heuresJour,
+  hubs: HUBS.map((h) => ({ nom: h.nom, coord: h.coord })),
+  depart: entrees[0].coord,
+});
+itineraire.etapes = calendrier.etapes;
+itineraire.jours = calendrier.jours;
+itineraire.jours_retenus = calendrier.jours.length;
+itineraire.jours_du_benchmark = joursRetenus;
 itineraire.borne_valeur = borneSuperieure({ pois, jours: joursRetenus, heuresJour });
 itineraire.valeur_totale = valeurTotale(pois);
 itineraire.corridors = true;
@@ -158,6 +170,17 @@ writeFileSync(
 );
 console.log(`  ${segments.length} segments tracés`);
 
+// ---- KMZ de l'itinéraire : une liste par jour, pour Organic Maps
+const traceJours = segments.map((seg, i) => ({
+  ...seg,
+  properties: { ...seg.properties, jour: itineraire.etapes[i]?.jour ?? 1 },
+}));
+const entreesItineraire = entreesKmzItineraire(itineraire, traceJours);
+const dossierKml = join(RACINE, 'kml');
+mkdirSync(dossierKml, { recursive: true });
+writeFileSync(join(dossierKml, `itineraire-${master.destination.slug}.kmz`), zip(entreesItineraire, { epoch: 0 }));
+console.log(`  KMZ itinéraire : ${entreesItineraire.length} jour(s)`);
+
 const sortie = {
   genere_le: new Date().toISOString().slice(0, 10),
   slug: master.destination.slug,
@@ -194,7 +217,7 @@ mkdirSync(dossierRun, { recursive: true });
 writeFileSync(join(dossierRun, 'benchmark-itineraire.md'), lignes.join('\n'));
 
 console.log('');
-console.log(`itinéraire retenu : ${joursRetenus} jours (A complet), ${itineraire.total.etapes} étapes, ${itineraire.total.km} km, ${itineraire.total.usd} $`);
+console.log(`itinéraire retenu : ${itineraire.jours_retenus} jours calendaires (A complet dès J${joursRetenus}), ${itineraire.total.etapes} étapes, ${itineraire.total.km} km, ${itineraire.total.usd} $`);
 console.log(`valeur collectée ${itineraire.total.A * 10 + itineraire.total.B * 4} / borne ${itineraire.borne_valeur} (total disponible ${itineraire.valeur_totale})`);
 console.log(`→ data/${master.destination.slug}/itineraire.json`);
 console.log(`→ runs/itineraire-${sortie.genere_le}/benchmark-itineraire.md`);
