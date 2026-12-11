@@ -1172,3 +1172,23 @@ body.avec-nav-flottante .filtres {
   outline: 2px solid var(--accent);
   outline-offset: -2px;
 }
+
+/* Frise des journées : chaque journée liste ses étapes, lisibles d'un coup d'œil. */
+.iti-jour-etapes {
+  margin: 4px 0 0;
+  padding-left: 16px;
+  list-style: decimal;
+}
+
+.iti-etape {
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  line-height: 1.45;
+  color: var(--encre);
+  padding: 1px 0;
+}
+
+.iti-etape[data-id]:hover {
+  color: var(--accent);
+  cursor: pointer;
+}

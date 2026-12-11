@@ -2243,4 +2243,23 @@ features:
       - tests/e2e/dash.test.mjs::le bouton figer bascule son etat accessible
     preuve: docs/evidence/P42-dash.md
     garde: "Sans sonde, la courbe des pages utiles ne pourrait etre tracee qu apres l etage mentions"
+  # ---- P45 · journées détaillées --------------------------------------------
+  - id: FEAT-450
+    phase: P45
+    titre: "Une journee porte ses etapes : heure, mode, distance, cout"
+    statut: done
+    tests:
+      - "tests/unit/jours.test.mjs::v2 : chaque étape porte son mode, sa distance, sa durée et ses heures"
+      - "tests/unit/jours.test.mjs::les totaux par jour sont coherents avec les etapes"
+    preuve: docs/evidence/P45-journees.md
+    garde: "Un compte d etapes ne se suit pas sur le terrain et ne se verifie pas"
+
+  - id: FEAT-451
+    phase: P45
+    titre: "Une journee dit si elle est realisable avant 19 h"
+    statut: done
+    tests:
+      - "tests/unit/jours.test.mjs::v2 : la journée dit si elle est réalisable avant 19 h"
+    preuve: docs/evidence/P45-journees.md
+    garde: "Une journee de 11 h n est pas une journee, c est deux"
 

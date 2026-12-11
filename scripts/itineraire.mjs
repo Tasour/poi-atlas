@@ -289,12 +289,13 @@ for (const c of candidats) {
     A: it.total.A,
     B: it.total.B,
     modes,
+    // modèle v2 : les journées portent leurs étapes (heures, mode, coût), pas un compte
     jours_detail: cal.jours.map((j) => ({
       jour: j.jour,
-      nuit: j.nuit ?? null,
+      ...(j.nuit ? { nuit: j.nuit } : {}),
+      budget_min: j.budget_min,
       etapes: j.etapes,
-      km: j.km,
-      minutes: j.minutes,
+      totaux: j.totaux,
     })),
   });
   console.log(`  plan ${c.id} : ${segs.length} segments, ${jours} j (${cal.jours.length} journées)`);

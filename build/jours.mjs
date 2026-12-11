@@ -87,17 +87,71 @@ export function repartirEnJours(etapes, { heuresJour = 9, hubs = [], depart = nu
     jours.push(courant);
   }
 
+  // Les journées portent leurs **étapes**, pas leur nombre : « 5 étapes · 15 km » ne se
+  // suit pas sur le terrain, et ne se vérifie pas (mesuré : modèle v1).
+  const DEPART_MIN = 6 * 60 + 30; // 6 h 30, début de journée réaliste
+  const joursComplets = jours.map((j) => {
+    let horloge = DEPART_MIN;
+    let km = 0;
+    let usd = 0;
+    let trajetMin = 0;
+    const etapes = j.etapes.map((e, i) => {
+      const trajet = Math.round((e.trajet_h ?? 0) * 60);
+      const visite = Math.round(e.visite_min ?? 90);
+      horloge += trajet;
+      trajetMin += trajet;
+      const arrivee = horloge;
+      horloge += visite;
+      km += e.trajet_km ?? 0;
+      usd += e.usd ?? 0;
+      const fmt = (m) => `${String(Math.floor(m / 60) % 24).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+      return {
+        rang: i + 1,
+        id: e.id,
+        nom: e.nom,
+        tier: e.tier,
+        depuis: e.depuis ?? null,
+        mode: e.mode ?? 'route',
+        km: Math.round((e.trajet_km ?? 0) * 10) / 10,
+        min: trajet,
+        usd: Math.round(e.usd ?? 0),
+        visite_min: visite,
+        arrivee: fmt(arrivee),
+        depart: fmt(horloge),
+        ...(e.horaires ? { horaires: e.horaires } : {}),
+        ...(e.cat ? { cat: e.cat } : {}),
+      };
+    });
+
+    // faisabilité : une journée qui finit après 19 h n'est pas une journée, c'est deux
+    const finMin = horloge;
+    return {
+      jour: j.jour,
+      ...(j.nuit ? { nuit: j.nuit } : {}),
+      budget_min: {
+        visite: etapes.reduce((a, e) => a + e.visite_min, 0),
+        trajet: trajetMin,
+        total: Math.round(j.minutes),
+        max: Math.round(minutesJour),
+        fin: `${String(Math.floor(finMin / 60)).padStart(2, '0')}:${String(finMin % 60).padStart(2, '0')}`,
+        realisable: finMin <= 19 * 60,
+      },
+      etapes,
+      totaux: { km: Math.round(km), usd: Math.round(usd), etapes: etapes.length },
+    };
+  });
+
   return {
     etapes: sortie,
-    jours: jours.map((j) => ({
+    jours: joursComplets,
+    // compatibilité : les lecteurs qui attendaient un compte le trouvent dans `totaux`
+    jours_resume: joursComplets.map((j) => ({
       jour: j.jour,
-      etapes: j.etapes.length,
-      minutes: Math.round(j.minutes),
-      km: Math.round(j.km),
-      usd: Math.round(j.usd),
+      etapes: j.totaux.etapes,
+      minutes: j.budget_min.total,
+      km: j.totaux.km,
+      usd: j.totaux.usd,
       ...(j.nuit ? { nuit: j.nuit } : {}),
-      ...(j.etapes[0] ? { de: j.etapes[0].nom } : {}),
-      ...(j.etapes.at(-1) ? { vers: j.etapes.at(-1).nom } : {}),
     })),
   };
 }

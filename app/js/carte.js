@@ -1302,8 +1302,36 @@ async function choisirPlan(id) {
       entete.textContent = `J${j.jour}${j.nuit ? ` · nuit à ${j.nuit}` : ''}`;
       const detail = document.createElement('p');
       detail.className = 'iti-jour-detail';
-      detail.textContent = `${j.etapes} étape(s) · ${Math.round(j.km)} km · ${Math.round((j.minutes ?? 0) / 60)} h`;
+      const etapes = Array.isArray(j.etapes) ? j.etapes : [];
+      const t = j.totaux ?? { km: j.km ?? 0, usd: j.usd ?? 0, etapes: j.etapes ?? 0 };
+      const budget = j.budget_min ?? {};
+      detail.textContent =
+        `${t.etapes} étape(s) · ${Math.round(t.km ?? 0)} km · ` +
+        `${Math.floor((budget.total ?? j.minutes ?? 0) / 60)} h` +
+        (budget.fin ? ` · fin ${budget.fin}` : '') +
+        (budget.realisable === false ? ' · ⚠ journée trop longue' : '');
       li.append(entete, detail);
+
+      // les étapes, telles qu'on les suit sur le terrain : heure, mode, distance, tier
+      if (etapes.length) {
+        const ol = document.createElement('ol');
+        ol.className = 'iti-jour-etapes';
+        for (const e of etapes) {
+          const eli = document.createElement('li');
+          eli.className = 'iti-etape';
+          eli.dataset.id = e.id ?? '';
+          eli.textContent =
+            `${e.arrivee ?? '—'} · ${e.mode} ${e.km} km · ${e.nom}` +
+            (e.tier ? ` (${e.tier})` : '') +
+            ` · ${Math.round((e.visite_min ?? 0) / 60 * 10) / 10} h` +
+            (e.usd ? ` · ${e.usd} $` : '');
+          ol.append(eli);
+        }
+        li.append(ol);
+      } else {
+        // ancien format : on affiche ce qu'on a sans prétendre mieux
+        detail.textContent += ' · étapes non détaillées';
+      }
       joursEl.append(li);
     }
   }

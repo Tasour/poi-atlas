@@ -19,7 +19,7 @@ const E = (nom, coord, trajetH = 0.5, visite = 90) => ({
 test('une journee se remplit jusqu au budget, pas au dela', () => {
   const etapes = Array.from({ length: 10 }, (_, i) => E(`t${i}`, [103.86 + i * 0.001, 13.41]));
   const { jours } = repartirEnJours(etapes, { heuresJour: 6, hubs: HUBS });
-  for (const j of jours) assert.ok(j.minutes <= 6 * 60 + 1, `${j.minutes} min pour 360`);
+  for (const j of jours) assert.ok(j.budget_min.total <= 6 * 60 + 1, `${j.budget_min.total} min pour 360`);
 });
 
 test('chaque journee porte un numero croissant et chaque etape son jour', () => {
@@ -52,13 +52,55 @@ test('un hub lointain ne sert pas de nuit', () => {
 test('les totaux par jour sont coherents avec les etapes', () => {
   const etapes = Array.from({ length: 6 }, (_, i) => E(`t${i}`, [103.86 + i * 0.01, 13.41], 0.4, 60));
   const { etapes: s, jours } = repartirEnJours(etapes, { heuresJour: 5, hubs: HUBS });
-  const totalKm = s.reduce((n, e) => n + e.trajet_km, 0);
-  assert.equal(jours.reduce((n, j) => n + j.km, 0), totalKm);
-  assert.equal(jours.reduce((n, j) => n + j.etapes, 0), s.length);
+  const totalKm = s.reduce((n, e) => n + (e.trajet_km ?? 0), 0);
+  // le total par jour est arrondi à l'unité : on compare à l'arrondi du total réel
+  assert.equal(jours.reduce((n, j) => n + j.totaux.km, 0), Math.round(totalKm));
+  assert.equal(jours.reduce((n, j) => n + j.totaux.etapes, 0), s.length);
+  // et chaque journée porte bien ses étapes, pas seulement leur nombre
+  for (const j of jours) assert.equal(j.etapes.length, j.totaux.etapes);
 });
 
 test('aucune etape perdue ni dupliquee', () => {
   const etapes = Array.from({ length: 12 }, (_, i) => E(`t${i}`, [103.8 + i * 0.02, 13.4]));
   const { etapes: s } = repartirEnJours(etapes, { heuresJour: 7, hubs: HUBS });
   assert.equal(new Set(s.map((x) => x.nom)).size, 12);
+});
+
+// ---------------------------------------------------------------- modèle v2 des journées
+
+test('v2 : chaque étape porte son mode, sa distance, sa durée et ses heures', () => {
+  const etapes = Array.from({ length: 4 }, (_, i) => E(`t${i}`, [103.86 + i * 0.01, 13.41], 0.4, 60));
+  const { jours } = repartirEnJours(etapes, { heuresJour: 8, hubs: HUBS });
+  for (const j of jours) {
+    assert.ok(j.etapes.length > 0);
+    for (const e of j.etapes) {
+      assert.equal(typeof e.mode, 'string');
+      assert.ok(e.min >= 0 && e.km >= 0 && e.visite_min > 0);
+      assert.match(e.arrivee, /^\d{2}:\d{2}$/);
+      assert.match(e.depart, /^\d{2}:\d{2}$/);
+    }
+    assert.equal(j.budget_min.visite, j.etapes.reduce((n, e) => n + e.visite_min, 0));
+    assert.equal(j.totaux.usd, j.etapes.reduce((n, e) => n + e.usd, 0));
+  }
+});
+
+test('v2 : la journée dit si elle est réalisable avant 19 h', () => {
+  const etapes = Array.from({ length: 6 }, (_, i) => E(`t${i}`, [103.86 + i * 0.04, 13.41], 1.5, 180));
+  const { jours } = repartirEnJours(etapes, { heuresJour: 9, hubs: HUBS });
+  for (const j of jours) {
+    assert.equal(typeof j.budget_min.realisable, 'boolean');
+    assert.match(j.budget_min.fin, /^\d{2}:\d{2}$/);
+  }
+  // avec 3 h de visite et 1 h 30 de trajet par étape, aucune journée ne peut être « courte »
+  assert.ok(jours.every((j) => j.budget_min.total > 0));
+});
+
+test('v2 : jours_resume reste lisible pour les anciens lecteurs', () => {
+  const etapes = Array.from({ length: 5 }, (_, i) => E(`t${i}`, [103.88 + i * 0.01, 13.42]));
+  const { jours, jours_resume } = repartirEnJours(etapes, { heuresJour: 5, hubs: HUBS });
+  assert.equal(jours_resume.length, jours.length);
+  for (const r of jours_resume) {
+    assert.equal(typeof r.etapes, 'number');
+    assert.equal(typeof r.minutes, 'number');
+  }
 });

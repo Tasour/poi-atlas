@@ -419,3 +419,10 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-422** Chaque diagnostic porte son chiffre et son action | Un taux rapporte aux pages reussies au lieu des tentatives affiche 635 % | `un run sans entites citees est signale comme non significatif`<br>`les diagnostics portent un chiffre et une action`<br>`le dashboard se charge sans erreur et sans onglet`<br>`les sept cartes sont presentes et titrees`<br>`chaque graphe dessine au moins une marque`<br>`les etages et compteurs affichent des nombres, pas des tirets`<br>`le flux liste des evenements recents`<br>`sans run, le dashboard le dit au lieu de rester muet`<br>`le dashboard est atteignable depuis la navigation`<br>`le selecteur de campagne liste les runs et navigue`<br>`l historique expose pages et tiers par run`<br>`le dashboard porte la meme barre de navigation que le reste de l app`<br>`les destinations de la navigation sont coherentes`<br>`le theme sombre ne casse pas les graphes` | ✓ |
 | ✓ | **FEAT-423** La sonde lexicale rend la courbe des pages utiles vivante pendant le crawl | Sans sonde, la courbe des pages utiles ne pourrait etre tracee qu apres l etage mentions | `utiles ne depasse jamais pages, et les series ont la meme longueur`<br>`la page tient dans 100dvh sans ascenseur global`<br>`le tableau miroir est present, masque, et rempli`<br>`le theme sombre ne casse pas les graphes`<br>`aucune couleur litterale dans les styles calcules du dashboard`<br>`le dashboard ne presente aucune violation d accessibilite serieuse`<br>`le bouton figer bascule son etat accessible` | ✓ |
 
+## P45 — 2/2 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-450** Une journee porte ses etapes : heure, mode, distance, cout | Un compte d etapes ne se suit pas sur le terrain et ne se verifie pas | `v2 : chaque étape porte son mode, sa distance, sa durée et ses heures`<br>`les totaux par jour sont coherents avec les etapes` | ✓ |
+| ✓ | **FEAT-451** Une journee dit si elle est realisable avant 19 h | Une journee de 11 h n est pas une journee, c est deux | `v2 : la journée dit si elle est réalisable avant 19 h` | ✓ |
+

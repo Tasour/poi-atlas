@@ -1,5 +1,5 @@
 {
-  "empreinte": "be4fc1137027",
+  "empreinte": "24e44f97ef36",
   "fichiers": [
     {
       "chemin": "app/basemap/cambodge-natural-earth.geojson",
@@ -38,8 +38,8 @@
     },
     {
       "chemin": "app/css/carte.css",
-      "octets": 22221,
-      "sha256": "9760c36bccbfb562"
+      "octets": 22601,
+      "sha256": "9a87e68d134ff414"
     },
     {
       "chemin": "app/css/dash.css",
@@ -113,8 +113,8 @@
     },
     {
       "chemin": "app/js/carte.js",
-      "octets": 49576,
-      "sha256": "ad6318df503c7810"
+      "octets": 50791,
+      "sha256": "b86aa877f4a3d68a"
     },
     {
       "chemin": "app/js/dash/index.mjs",
@@ -7047,6 +7047,6 @@
       "sha256": "2c42dde228cd1a77"
     }
   ],
-  "total_octets": 43004363,
+  "total_octets": 43005958,
   "version": "2026-12-11"
 }
