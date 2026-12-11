@@ -4,6 +4,28 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P48 — Fond mondial, contrôles de carte, photos géolocalisées (2026-12-12)
+
+- **Fond mondial** (`app/basemap/monde.geojson`, 177 pays, 171 Ko) : le fond local ne contenait
+  que quatre pays, donc la Malaisie n'avait **ni masque ni filtre frontières** — ses points
+  indonésiens étaient publiés. 446 points écartés après correction.
+- **Garde-fou** : polygone du pays introuvable ⇒ publication **refusée** (avant : un simple
+  avertissement). Coordonnées `[lat, lon]` réparées par la bbox puis le polygone (3 au
+  Cambodge, 4 au Laos) ; audit élargi à 40 km pour les archipels (1:110m).
+- **Contrôles de carte** : focus pays on/off, regroupement on/off (la source est recréée et
+  les couches remontées — sinon la carte se vidait), clic hors fenêtre qui ferme, minimap
+  140×100, dézoom qui montre le pays entier (`maxBounds` retiré : il relevait le `minZoom`).
+- **Recherche** : dans le panneau, sur le nom **le résumé et les alias** (`poi-full` chargé au
+  premier besoin), liste plafonnée à 60 lignes avec le reste annoncé.
+- **Photos** : Commons `geosearch` à 500 m avec vérification de licence et une requête /
+  400 ms (Commons répond « cirrussearch-too-busy »). Thaïlande 427 résumés (112 avant),
+  Malaisie 746 images (240 avant), Vietnam 317 (108), Cambodge 354 (114).
+- **Itinéraires** : recalculés en fin de campagne, et produits pour les **cinq pays** (8 plans
+  chacun, 4 au Laos) avec un KMZ par plan.
+- **Laos** : campagne d'expansion 1 500 pages → 102 entités A+B (10 avant).
+
+Tests : 401 unitaires et contrats, 178 navigateur, registre 224 fonctionnalités.
+
 ### P36b — Carte : plan partageable, frontières visibles, certificat par projet (2026-12-11)
 
 - **`#plan=aventure-27`** : le plan affiché entre dans l'URL et se restaure au rechargement.
@@ -606,3 +628,4 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 - Structure de dépôt et conventions de nommage.
 
 [v1.0.0]: à venir
+

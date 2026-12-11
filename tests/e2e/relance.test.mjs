@@ -44,6 +44,8 @@ test('le bouton de relance n apparait qu en mode local', async () => {
   try {
     await page.goto(`${url}/app/carte.html?d=cambodge&fond=schema`, { waitUntil: 'domcontentloaded' });
     await page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 30000 });
+    // le bouton est révélé après le chargement de l'itinéraire : on attend qu'il le soit
+    await page.waitForSelector('#relance:not([hidden])', { timeout: 15000 });
     assert.equal(await page.locator('#relance').isVisible(), true);
   } finally {
     await contexte.close();

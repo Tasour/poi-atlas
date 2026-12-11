@@ -23,6 +23,11 @@ async function ouvrir(url = carte) {
 
 /** Ouvre la fiche du lieu dont le nom contient `morceau`. */
 async function ouvrirFicheDe(morceau) {
+  // le panneau est replié sur mobile : sans l'ouvrir, aucune ligne n'est cliquable
+  if (!(await ctx.page.locator('#panneau.ouvert').count())) {
+    await ctx.page.click('#poignee');
+    await ctx.page.waitForSelector('#panneau.ouvert', { timeout: 10000 });
+  }
   const lignes = ctx.page.locator('.ligne');
   const n = await lignes.count();
   for (let i = 0; i < n; i++) {
@@ -92,6 +97,10 @@ test('une fiche sans resume est en apercu et le dit', async () => {
     await page.goto(carte, { waitUntil: 'domcontentloaded' });
     await page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 20000 });
     await page.waitForTimeout(500);
+    if (!(await page.locator('#panneau.ouvert').count())) {
+      await page.click('#poignee');
+      await page.waitForSelector('#panneau.ouvert', { timeout: 10000 });
+    }
     const lignes = page.locator('.ligne');
     await lignes.first().click();
     await page.waitForSelector('.fiche-titre');

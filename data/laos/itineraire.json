@@ -1,0 +1,647 @@
+{
+ "genere_le": "2026-12-11",
+ "slug": "laos",
+ "jours_retenus": 3,
+ "heures_par_jour": 9,
+ "profils": {
+  "economique": {
+   "courbe": [
+    {
+     "jours": 1,
+     "A": 0,
+     "B": 0,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 0,
+     "usd": 4,
+     "temps_h": 0
+    },
+    {
+     "jours": 2,
+     "A": 0,
+     "B": 0,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 1,
+     "usd": 4,
+     "temps_h": -0.2
+    },
+    {
+     "jours": 3,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 42.9,
+     "km": 1389,
+     "usd": 69,
+     "temps_h": 23.8
+    },
+    {
+     "jours": 4,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 42.9,
+     "km": 2277,
+     "usd": 115,
+     "temps_h": 34.4
+    },
+    {
+     "jours": 5,
+     "A": 0,
+     "B": 6,
+     "valeur": 24,
+     "couverture": 57.1,
+     "km": 2348,
+     "usd": 118,
+     "temps_h": 36.9
+    },
+    {
+     "jours": 6,
+     "A": 1,
+     "B": 8,
+     "valeur": 42,
+     "couverture": 100,
+     "km": 2761,
+     "usd": 138,
+     "temps_h": 49.9
+    },
+    {
+     "jours": 7,
+     "A": 1,
+     "B": 8,
+     "valeur": 42,
+     "couverture": 100,
+     "km": 2761,
+     "usd": 138,
+     "temps_h": 49.9
+    },
+    {
+     "jours": 8,
+     "A": 1,
+     "B": 8,
+     "valeur": 42,
+     "couverture": 100,
+     "km": 2761,
+     "usd": 138,
+     "temps_h": 49.9
+    },
+    {
+     "jours": 9,
+     "A": 1,
+     "B": 8,
+     "valeur": 42,
+     "couverture": 100,
+     "km": 2761,
+     "usd": 138,
+     "temps_h": 49.9
+    }
+   ],
+   "jours_plateau": 9,
+   "jours_A_complet": 3,
+   "jours_complet": 6
+  },
+  "rapide": {
+   "courbe": [
+    {
+     "jours": 1,
+     "A": 0,
+     "B": 0,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 0,
+     "usd": 4,
+     "temps_h": 0
+    },
+    {
+     "jours": 2,
+     "A": 0,
+     "B": 0,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 1,
+     "usd": 4,
+     "temps_h": -0.2
+    },
+    {
+     "jours": 3,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 42.9,
+     "km": 1389,
+     "usd": 69,
+     "temps_h": 23.8
+    },
+    {
+     "jours": 4,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 42.9,
+     "km": 2277,
+     "usd": 115,
+     "temps_h": 34.4
+    },
+    {
+     "jours": 5,
+     "A": 0,
+     "B": 6,
+     "valeur": 24,
+     "couverture": 57.1,
+     "km": 2348,
+     "usd": 118,
+     "temps_h": 36.9
+    },
+    {
+     "jours": 6,
+     "A": 1,
+     "B": 8,
+     "valeur": 42,
+     "couverture": 100,
+     "km": 2761,
+     "usd": 138,
+     "temps_h": 49.9
+    },
+    {
+     "jours": 7,
+     "A": 1,
+     "B": 8,
+     "valeur": 42,
+     "couverture": 100,
+     "km": 2761,
+     "usd": 138,
+     "temps_h": 49.9
+    },
+    {
+     "jours": 8,
+     "A": 1,
+     "B": 8,
+     "valeur": 42,
+     "couverture": 100,
+     "km": 2761,
+     "usd": 138,
+     "temps_h": 49.9
+    },
+    {
+     "jours": 9,
+     "A": 1,
+     "B": 8,
+     "valeur": 42,
+     "couverture": 100,
+     "km": 2761,
+     "usd": 138,
+     "temps_h": 49.9
+    }
+   ],
+   "jours_plateau": 9,
+   "jours_A_complet": 3,
+   "jours_complet": 6
+  },
+  "confort": {
+   "courbe": [
+    {
+     "jours": 1,
+     "A": 0,
+     "B": 0,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 0,
+     "usd": 4,
+     "temps_h": 0
+    },
+    {
+     "jours": 2,
+     "A": 0,
+     "B": 0,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 1,
+     "usd": 4,
+     "temps_h": -0.2
+    },
+    {
+     "jours": 3,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 42.9,
+     "km": 1389,
+     "usd": 69,
+     "temps_h": 23.8
+    },
+    {
+     "jours": 4,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 42.9,
+     "km": 2277,
+     "usd": 115,
+     "temps_h": 34.4
+    },
+    {
+     "jours": 5,
+     "A": 0,
+     "B": 6,
+     "valeur": 24,
+     "couverture": 57.1,
+     "km": 2348,
+     "usd": 118,
+     "temps_h": 36.9
+    },
+    {
+     "jours": 6,
+     "A": 1,
+     "B": 8,
+     "valeur": 42,
+     "couverture": 100,
+     "km": 2761,
+     "usd": 138,
+     "temps_h": 49.9
+    },
+    {
+     "jours": 7,
+     "A": 1,
+     "B": 8,
+     "valeur": 42,
+     "couverture": 100,
+     "km": 2761,
+     "usd": 138,
+     "temps_h": 49.9
+    },
+    {
+     "jours": 8,
+     "A": 1,
+     "B": 8,
+     "valeur": 42,
+     "couverture": 100,
+     "km": 2761,
+     "usd": 138,
+     "temps_h": 49.9
+    },
+    {
+     "jours": 9,
+     "A": 1,
+     "B": 8,
+     "valeur": 42,
+     "couverture": 100,
+     "km": 2761,
+     "usd": 138,
+     "temps_h": 49.9
+    }
+   ],
+   "jours_plateau": 9,
+   "jours_A_complet": 3,
+   "jours_complet": 6
+  },
+  "aventure": {
+   "courbe": [
+    {
+     "jours": 1,
+     "A": 0,
+     "B": 0,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 0,
+     "usd": 0,
+     "temps_h": 0
+    },
+    {
+     "jours": 2,
+     "A": 0,
+     "B": 0,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 0,
+     "usd": 0,
+     "temps_h": 0
+    },
+    {
+     "jours": 3,
+     "A": 0,
+     "B": 0,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 0,
+     "usd": 0,
+     "temps_h": 0
+    },
+    {
+     "jours": 4,
+     "A": 0,
+     "B": 0,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 0,
+     "usd": 0,
+     "temps_h": 0
+    }
+   ],
+   "jours_plateau": 4,
+   "jours_A_complet": null,
+   "jours_complet": null
+  }
+ },
+ "itineraire": {
+  "profil": "rapide",
+  "jours": [
+   {
+    "jour": 1,
+    "budget_min": {
+     "visite": 150,
+     "trajet": 742,
+     "total": 892,
+     "max": 540,
+     "fin": "21:22",
+     "realisable": false
+    },
+    "etapes": [
+     {
+      "rang": 1,
+      "id": "Q23513",
+      "nom": "parc national de Phong Nha-Kẻ Bàng",
+      "tier": "A",
+      "depuis": null,
+      "mode": "estimation",
+      "km": 680,
+      "min": 742,
+      "usd": 34,
+      "visite_min": 150,
+      "arrivee": "18:52",
+      "depart": "21:22",
+      "cat": "nature"
+     }
+    ],
+    "totaux": {
+     "km": 680,
+     "usd": 34,
+     "etapes": 1
+    }
+   },
+   {
+    "jour": 2,
+    "budget_min": {
+     "visite": 90,
+     "trajet": 26,
+     "total": 116,
+     "max": 540,
+     "fin": "08:26",
+     "realisable": true
+    },
+    "etapes": [
+     {
+      "rang": 1,
+      "id": "Q5765542",
+      "nom": "Hin Nam No National Protected Area",
+      "tier": "B",
+      "depuis": null,
+      "mode": "estimation",
+      "km": 24,
+      "min": 26,
+      "usd": 1,
+      "visite_min": 90,
+      "arrivee": "06:56",
+      "depart": "08:26",
+      "cat": "patrimoine"
+     }
+    ],
+    "totaux": {
+     "km": 24,
+     "usd": 1,
+     "etapes": 1
+    }
+   },
+   {
+    "jour": 3,
+    "budget_min": {
+     "visite": 90,
+     "trajet": 424,
+     "total": 514,
+     "max": 540,
+     "fin": "15:04",
+     "realisable": true
+    },
+    "etapes": [
+     {
+      "rang": 1,
+      "id": "Q38161",
+      "nom": "chutes de Khone",
+      "tier": "B",
+      "depuis": null,
+      "mode": "estimation",
+      "km": 389,
+      "min": 424,
+      "usd": 19,
+      "visite_min": 90,
+      "arrivee": "13:34",
+      "depart": "15:04",
+      "cat": "patrimoine"
+     }
+    ],
+    "totaux": {
+     "km": 389,
+     "usd": 19,
+     "etapes": 1
+    }
+   }
+  ],
+  "etapes": [
+   {
+    "id": "Q23513",
+    "nom": "parc national de Phong Nha-Kẻ Bàng",
+    "tier": "A",
+    "cat": "nature",
+    "coord": [
+     106.15,
+     17.5333
+    ],
+    "mode": "estimation",
+    "trajet_h": 12.37,
+    "trajet_km": 680,
+    "usd": 34,
+    "visite_min": 150,
+    "source": "à vol d’oiseau",
+    "cumul_h": 14.9,
+    "jour": 1
+   },
+   {
+    "id": "Q5765542",
+    "nom": "Hin Nam No National Protected Area",
+    "tier": "B",
+    "cat": "patrimoine",
+    "coord": [
+     105.9333,
+     17.4583
+    ],
+    "mode": "estimation",
+    "trajet_h": 0.44,
+    "trajet_km": 24,
+    "usd": 1,
+    "visite_min": 90,
+    "source": "à vol d’oiseau",
+    "cumul_h": 16.6,
+    "jour": 2
+   },
+   {
+    "id": "Q38161",
+    "nom": "chutes de Khone",
+    "tier": "B",
+    "cat": "patrimoine",
+    "coord": [
+     105.9867,
+     13.9597
+    ],
+    "mode": "estimation",
+    "trajet_h": 7.07,
+    "trajet_km": 389,
+    "usd": 19,
+    "visite_min": 90,
+    "source": "à vol d’oiseau",
+    "cumul_h": 18.4,
+    "jour": 3
+   }
+  ],
+  "non_visites": [
+   {
+    "id": "Q870258",
+    "nom": "Plaine des Jarres",
+    "tier": "B"
+   },
+   {
+    "id": "Q190165",
+    "nom": "Luang Prabang",
+    "tier": "B"
+   },
+   {
+    "id": "Q2584261",
+    "nom": "chutes de Kouang Si",
+    "tier": "B"
+   },
+   {
+    "id": "Q655853",
+    "nom": "parc du Bouddha",
+    "tier": "B"
+   },
+   {
+    "id": "Q2671098",
+    "nom": "grottes de Pak Ou",
+    "tier": "B"
+   },
+   {
+    "id": "Q27922296",
+    "nom": "grotte de Tam Pa Ling",
+    "tier": "B"
+   }
+  ],
+  "total": {
+   "etapes": 3,
+   "A": 1,
+   "B": 2,
+   "temps_h": 23.8,
+   "km": 1389,
+   "usd": 69,
+   "retour_h": 5.37,
+   "retour_mode": "estimation"
+  },
+  "candidats": [
+   {
+    "id": "economique-6",
+    "profil": "economique",
+    "jours": 6,
+    "couverture": 100,
+    "A": 1,
+    "B": 8,
+    "usd": 138,
+    "km": 2761,
+    "temps_h": 49.9,
+    "manquants": 0,
+    "complet": true
+   },
+   {
+    "id": "economique-5",
+    "profil": "economique",
+    "jours": 5,
+    "couverture": 57.1,
+    "A": 0,
+    "B": 6,
+    "usd": 118,
+    "km": 2348,
+    "temps_h": 36.9,
+    "manquants": 3,
+    "complet": false
+   },
+   {
+    "id": "economique-3",
+    "profil": "economique",
+    "jours": 3,
+    "couverture": 42.9,
+    "A": 1,
+    "B": 2,
+    "usd": 69,
+    "km": 1389,
+    "temps_h": 23.8,
+    "manquants": 6,
+    "complet": false
+   },
+   {
+    "id": "aventure-1",
+    "profil": "aventure",
+    "jours": 1,
+    "couverture": 0,
+    "A": 0,
+    "B": 0,
+    "usd": 0,
+    "km": 0,
+    "temps_h": 0,
+    "manquants": 9,
+    "complet": false
+   }
+  ],
+  "candidat_retenu": "economique-6",
+  "jours_retenus": 3,
+  "jours_du_benchmark": 3,
+  "borne_valeur": 42,
+  "valeur_collectee": 18,
+  "valeur_totale": 42,
+  "corridors": true,
+  "aeroports": [
+   {
+    "code": "PNH",
+    "nom": "Phnom Penh",
+    "coord": [
+     104.8439,
+     11.5464
+    ],
+    "international": true
+   },
+   {
+    "code": "SAI",
+    "nom": "Siem Reap–Angkor",
+    "coord": [
+     104.2231,
+     13.3692
+    ],
+    "international": true
+   },
+   {
+    "code": "KOS",
+    "nom": "Sihanoukville",
+    "coord": [
+     103.6369,
+     10.58
+    ],
+    "international": true
+   },
+   {
+    "code": "KTI",
+    "nom": "Techo (Phnom Penh)",
+    "coord": [
+     104.9166,
+     11.3629
+    ],
+    "international": true
+   }
+  ]
+ }
+}

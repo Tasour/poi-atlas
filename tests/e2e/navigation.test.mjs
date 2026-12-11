@@ -74,7 +74,9 @@ test('les parametres portent la navigation et marquent Parametres', async () => 
 
 
 test('la campagne porte la navigation et marque Campagnes', async () => {
-  await verifierPage('/app/console/index.html', 'Campagnes', false);
+  // le tableau de bord porte « Campagnes » ; cette page-ci est devenue « Détails »
+  // (tables d'inspection), et c'est elle que la navigation doit marquer active
+  await verifierPage('/app/console/index.html', 'Détails', false);
 });
 
 test('tous les liens de la navigation repondent 200', async () => {

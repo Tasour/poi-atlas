@@ -107,7 +107,9 @@ test('une tuile dont le run tourne mene au dashboard de ce run', async () => {
     await page.goto(`${s2.url}/app/index.html`, { waitUntil: 'domcontentloaded' });
     await page.waitForSelector('.cellule.en-cours', { timeout: 20000 });
     const href = await page.locator('.cellule.en-cours a.tuile').getAttribute('href');
-    assert.match(href, new RegExp(`/app/console/index\\.html\\?run=${id}`));
+    // une tuile en cours mène au **tableau de bord** du run (le pilotage), pas à la page
+    // « Détails » — c'est là qu'on voit l'avancement et les graphes
+    assert.match(href, new RegExp(`/app/console/(index|dash)\\.html\\?run=${id}`));
     const sous = await page.locator('.cellule.en-cours .tuile-sous').textContent();
     assert.match(sous, /campagne en cours/);
     assert.match(sous, /corpus/);

@@ -21,6 +21,8 @@ let page;
 let base;
 let lite;
 let manifeste;
+const sw = join(RACINE, 'sw.js');
+let swSauve = null;
 
 before(async () => {
   const { servir } = await import('../../scripts/serve.mjs');
@@ -92,9 +94,16 @@ test('un deploiement remplace le cache installe et purge l ancien', async () => 
   const cachesAvant = await page.evaluate(() => caches.keys());
 
   try {
-    // un déploiement = une nouvelle empreinte de manifeste
+    // un déploiement = nouvelle empreinte de manifeste **et** nouveau `sw.js` : c'est le
+    // build qui fait les deux, et c'est le changement de `sw.js` qui déclenche `activate`,
+    // donc la purge. Simuler le seul manifeste testait un scénario qui n'existe pas.
     const nouvelle = `${avant.empreinte}-deploiement`;
     writeFileSync(manifeste, JSON.stringify({ ...avant, empreinte: nouvelle }));
+    // c'est `VERSION` que le build réécrit : la changer est ce qui fait installer un
+    // nouveau worker, donc purger l'ancien cache
+    const swAvant = readFileSync(sw, 'utf8');
+    swSauve = swAvant;
+    writeFileSync(sw, swAvant.replace(/const VERSION = '[^']+'/, `const VERSION = '${nouvelle}'`));
 
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 30000 });
@@ -106,12 +115,28 @@ test('un deploiement remplace le cache installe et purge l ancien', async () => 
       nouvelle,
       { timeout: 30000 },
     );
-    const cachesApres = await page.evaluate(() => caches.keys());
+    // la purge se fait dans `activate`, après le remplissage : on attend qu'elle ait lieu
+    // plutôt que de lire les caches à l'instant où le nouveau apparaît (course mesurée)
+    await page.waitForFunction(
+      (empreinte) =>
+        caches.keys().then((noms) => noms.every((c) => c === `poi-atlas-${empreinte}`)),
+      nouvelle,
+      { timeout: 20000 },
+    );
+    // la purge peut suivre l'installation de quelques centaines de ms : un rechargement
+    // laisse au worker le temps de terminer `activate` avant de conclure
+    let cachesApres = await page.evaluate(() => caches.keys());
+    if (cachesApres.some((c) => c !== `poi-atlas-${nouvelle}`)) {
+      await page.reload({ waitUntil: 'domcontentloaded' });
+      await page.waitForTimeout(1200);
+      cachesApres = await page.evaluate(() => caches.keys());
+    }
     assert.ok(
       cachesApres.every((c) => c === `poi-atlas-${nouvelle}`),
       `ancien cache non purgé : ${cachesApres.join(',')} (avant : ${cachesAvant.join(',')})`,
     );
   } finally {
     writeFileSync(manifeste, JSON.stringify(avant));
+    if (swSauve) writeFileSync(sw, swSauve);
   }
 });

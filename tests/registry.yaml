@@ -394,7 +394,7 @@ features:
     titre: "La carte reste bornee a la destination"
     statut: done
     tests:
-      - tests/e2e/carte.test.mjs::la carte est bornee a la destination
+      - tests/e2e/carte.test.mjs::la carte ne peut pas se perdre hors de la destination
     preuve: null
     garde: "Sans bornes, un glissement malheureux montre l ocean et on ne retrouve plus rien"
 

@@ -1,0 +1,605 @@
+{
+ "version": "1.0",
+ "slug": "laos",
+ "plans": [
+  {
+   "id": "economique-6",
+   "profil": "economique",
+   "jours": 6,
+   "jours_calendrier": 7,
+   "couverture": 100,
+   "manquants": 0,
+   "complet": true,
+   "usd": 138,
+   "km": 2761,
+   "temps_h": 49.9,
+   "etapes": 9,
+   "A": 1,
+   "B": 8,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 810,
+      "total": 900,
+      "max": 540,
+      "fin": "21:30",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q655853",
+       "nom": "parc du Bouddha",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 742,
+       "min": 810,
+       "usd": 37,
+       "visite_min": 90,
+       "arrivee": "20:00",
+       "depart": "21:30",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 742,
+      "usd": 37,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 2,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 328,
+      "total": 508,
+      "max": 540,
+      "fin": "14:58",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q870258",
+       "nom": "Plaine des Jarres",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 174,
+       "min": 190,
+       "usd": 9,
+       "visite_min": 90,
+       "arrivee": "09:40",
+       "depart": "11:10",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q2584261",
+       "nom": "chutes de Kouang Si",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 127,
+       "min": 138,
+       "usd": 6,
+       "visite_min": 90,
+       "arrivee": "13:28",
+       "depart": "14:58",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 301,
+      "usd": 15,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 3,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 260,
+      "total": 440,
+      "max": 540,
+      "fin": "13:50",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q190165",
+       "nom": "Luang Prabang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 118,
+       "min": 129,
+       "usd": 6,
+       "visite_min": 90,
+       "arrivee": "08:39",
+       "depart": "10:09",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q2671098",
+       "nom": "grottes de Pak Ou",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 120,
+       "min": 131,
+       "usd": 6,
+       "visite_min": 90,
+       "arrivee": "12:20",
+       "depart": "13:50",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 238,
+      "usd": 12,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 4,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 99,
+      "total": 189,
+      "max": 540,
+      "fin": "09:39",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q27922296",
+       "nom": "grotte de Tam Pa Ling",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 91,
+       "min": 99,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "08:09",
+       "depart": "09:39",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 91,
+      "usd": 5,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 5,
+     "budget_min": {
+      "visite": 150,
+      "trajet": 742,
+      "total": 892,
+      "max": 540,
+      "fin": "21:22",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q23513",
+       "nom": "parc national de Phong Nha-Kẻ Bàng",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 680,
+       "min": 742,
+       "usd": 34,
+       "visite_min": 150,
+       "arrivee": "18:52",
+       "depart": "21:22",
+       "cat": "nature"
+      }
+     ],
+     "totaux": {
+      "km": 680,
+      "usd": 34,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 6,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 26,
+      "total": 116,
+      "max": 540,
+      "fin": "08:26",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q5765542",
+       "nom": "Hin Nam No National Protected Area",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 24,
+       "min": 26,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "06:56",
+       "depart": "08:26",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 24,
+      "usd": 1,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 7,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 424,
+      "total": 514,
+      "max": 540,
+      "fin": "15:04",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q38161",
+       "nom": "chutes de Khone",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 389,
+       "min": 424,
+       "usd": 19,
+       "visite_min": 90,
+       "arrivee": "13:34",
+       "depart": "15:04",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 389,
+      "usd": 19,
+      "etapes": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "economique-5",
+   "profil": "economique",
+   "jours": 5,
+   "jours_calendrier": 4,
+   "couverture": 57.1,
+   "manquants": 3,
+   "complet": false,
+   "usd": 118,
+   "km": 2348,
+   "temps_h": 36.9,
+   "etapes": 6,
+   "A": 0,
+   "B": 6,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 810,
+      "total": 900,
+      "max": 540,
+      "fin": "21:30",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q655853",
+       "nom": "parc du Bouddha",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 742,
+       "min": 810,
+       "usd": 37,
+       "visite_min": 90,
+       "arrivee": "20:00",
+       "depart": "21:30",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 742,
+      "usd": 37,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 2,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 328,
+      "total": 508,
+      "max": 540,
+      "fin": "14:58",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q870258",
+       "nom": "Plaine des Jarres",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 174,
+       "min": 190,
+       "usd": 9,
+       "visite_min": 90,
+       "arrivee": "09:40",
+       "depart": "11:10",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q2584261",
+       "nom": "chutes de Kouang Si",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 127,
+       "min": 138,
+       "usd": 6,
+       "visite_min": 90,
+       "arrivee": "13:28",
+       "depart": "14:58",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 301,
+      "usd": 15,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 3,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 260,
+      "total": 440,
+      "max": 540,
+      "fin": "13:50",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q190165",
+       "nom": "Luang Prabang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 118,
+       "min": 129,
+       "usd": 6,
+       "visite_min": 90,
+       "arrivee": "08:39",
+       "depart": "10:09",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q2671098",
+       "nom": "grottes de Pak Ou",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 120,
+       "min": 131,
+       "usd": 6,
+       "visite_min": 90,
+       "arrivee": "12:20",
+       "depart": "13:50",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 238,
+      "usd": 12,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 4,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 99,
+      "total": 189,
+      "max": 540,
+      "fin": "09:39",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q27922296",
+       "nom": "grotte de Tam Pa Ling",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 91,
+       "min": 99,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "08:09",
+       "depart": "09:39",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 91,
+      "usd": 5,
+      "etapes": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "economique-3",
+   "profil": "economique",
+   "jours": 3,
+   "jours_calendrier": 3,
+   "couverture": 42.9,
+   "manquants": 6,
+   "complet": false,
+   "usd": 69,
+   "km": 1389,
+   "temps_h": 23.8,
+   "etapes": 3,
+   "A": 1,
+   "B": 2,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "budget_min": {
+      "visite": 150,
+      "trajet": 742,
+      "total": 892,
+      "max": 540,
+      "fin": "21:22",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q23513",
+       "nom": "parc national de Phong Nha-Kẻ Bàng",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 680,
+       "min": 742,
+       "usd": 34,
+       "visite_min": 150,
+       "arrivee": "18:52",
+       "depart": "21:22",
+       "cat": "nature"
+      }
+     ],
+     "totaux": {
+      "km": 680,
+      "usd": 34,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 2,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 26,
+      "total": 116,
+      "max": 540,
+      "fin": "08:26",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q5765542",
+       "nom": "Hin Nam No National Protected Area",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 24,
+       "min": 26,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "06:56",
+       "depart": "08:26",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 24,
+      "usd": 1,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 3,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 424,
+      "total": 514,
+      "max": 540,
+      "fin": "15:04",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q38161",
+       "nom": "chutes de Khone",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 389,
+       "min": 424,
+       "usd": 19,
+       "visite_min": 90,
+       "arrivee": "13:34",
+       "depart": "15:04",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 389,
+      "usd": 19,
+      "etapes": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "aventure-1",
+   "profil": "aventure",
+   "jours": 1,
+   "jours_calendrier": 0,
+   "couverture": 0,
+   "manquants": 9,
+   "complet": false,
+   "usd": 0,
+   "km": 0,
+   "temps_h": 0,
+   "etapes": 0,
+   "A": 0,
+   "B": 0,
+   "modes": [],
+   "jours_detail": []
+  }
+ ]
+}

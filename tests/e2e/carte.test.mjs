@@ -87,7 +87,8 @@ test('le filtre de tier reduit la source et met a jour le hash', async () => {
   assert.equal(n, attendus, `${attendus} attendus, ${n} dans la source`);
   assert.match(await ctx.page.textContent('#compte'), new RegExp(`${attendus} sur ${total} lieux`));
   assert.equal(await ctx.page.evaluate(() => location.hash), '#t=ac');
-  assert.equal(await ctx.page.locator('.ligne').count(), attendus);
+  // la liste est plafonnée à 60 lignes pour rester fluide ; le compteur, lui, reste exact
+  assert.equal(await ctx.page.locator('.ligne').count(), Math.min(60, attendus));
 });
 
 test('le hash est restaure au rechargement', async () => {
@@ -136,9 +137,12 @@ test('le filtre de categorie se combine au tier', async () => {
 test('cliquer une ligne ouvre la fiche et recentre la carte', async () => {
   await ctx.page.goto(carte, { waitUntil: 'domcontentloaded' });
   await ctx.page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 20000 });
-  // panneau replié par défaut : la liste n'existe pas tant qu'on ne l'ouvre pas
-  await ctx.page.click('#poignee');
-  await ctx.page.waitForSelector('.ligne');
+  // le panneau est ouvert sur grand écran et replié sur mobile : on l'ouvre **si besoin**
+  // (le cliquer quand il est déjà ouvert le refermait, et le clic suivant expirait)
+  if (!(await ctx.page.locator('#panneau.ouvert').count())) {
+    await ctx.page.click('#poignee');
+  }
+  await ctx.page.waitForSelector('#panneau.ouvert');
   const avant = await ctx.page.evaluate(() => window.__carte.carte.getCenter().lng);
   const nomVise = await ctx.page.textContent('.ligne-nom');
   await ctx.page.locator('.ligne').first().click();
@@ -166,14 +170,21 @@ test('le style distant injoignable bascule sur le fond schematique', async () =>
   }
 });
 
-test('la carte est bornee a la destination', async () => {
+test('la carte ne peut pas se perdre hors de la destination', async () => {
   await ouvrir();
-  const bornes = await ctx.page.evaluate(() => {
-    const b = window.__carte.carte.getMaxBounds();
-    return [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()];
+  // `maxBounds` a été retiré : il relevait le zoom minimal et empêchait de voir le pays
+  // entier. La garde est désormais le `minZoom`, calcule depuis la bbox de la destination.
+  const vue = await ctx.page.evaluate(() => {
+    const c = window.__carte.carte;
+    c.setZoom(c.getMinZoom());
+    const b = c.getBounds();
+    return { min: c.getMinZoom(), ouest: b.getWest(), est: b.getEast(), bbox: window.__carte.meta().bbox };
   });
-  assert.ok(bornes[0] > 100 && bornes[2] < 111, `bornes horizontales : ${bornes}`);
-  assert.ok(bornes[1] > 8 && bornes[3] < 17, `bornes verticales : ${bornes}`);
+  assert.ok(vue.min >= 3, `zoom minimal trop bas : ${vue.min}`);
+  assert.ok(
+    vue.ouest <= vue.bbox[0] + 1 && vue.est >= vue.bbox[2] - 1,
+    `le pays n'est pas contenu : ${vue.ouest}–${vue.est} pour ${vue.bbox[0]}–${vue.bbox[2]}`,
+  );
 });
 
 test('aucune erreur console sur la carte', async () => {

@@ -50,6 +50,11 @@ async function ouvrirFiche(viewport) {
   await page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 20000 });
   await page.waitForTimeout(600);
 
+  // le panneau est replié sur mobile : sans l'ouvrir, aucune ligne n'est cliquable
+  if (!(await page.locator('#panneau.ouvert').count())) {
+    await page.click('#poignee');
+    await page.waitForSelector('#panneau.ouvert', { timeout: 10000 });
+  }
   const lignes = page.locator('.ligne');
   const n = await lignes.count();
   for (let i = 0; i < n; i++) {

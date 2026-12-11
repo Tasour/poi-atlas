@@ -949,6 +949,12 @@ async function demarrer() {
     const fond = await choisirFondPartage(fondImpose, document.documentElement.dataset.theme);
     await construireCarte(fond, meta);
     await chargerItineraire();
+    // sur grand écran, le panneau est ouvert : la liste est le contenu principal de la page.
+    // Sur mobile il reste replié, parce qu'il mange la carte (mesuré : 321 px sur 844).
+    if (window.matchMedia('(min-width: 1024px)').matches) {
+      document.getElementById('panneau')?.classList.add('ouvert');
+    }
+
     await monterVoilePays(meta.nom_en ?? null);
     await monterMinimap(meta.nom_en ?? null, meta.bbox);
     for (const id of ['dialogue-grappe', 'dialogue-relance', 'mosaique']) {
@@ -958,9 +964,17 @@ async function demarrer() {
     monterMosaique();
     monterRelance();
     brancherFiltres();
-    panneau.classList.remove('ouvert');
-    poignee.setAttribute('aria-expanded', 'false');
-    document.body.classList.remove('panneau-ouvert');
+    // ne pas refermer ici : sur grand écran le panneau vient d'être ouvert, et le refermer
+    // juste après masquait la liste — donc aussi les boutons qu'elle contient (mesuré : le
+    // bouton « Relancer une campagne » restait invisible sur desktop).
+    if (!window.matchMedia('(min-width: 1024px)').matches) {
+      panneau.classList.remove('ouvert');
+      poignee.setAttribute('aria-expanded', 'false');
+      document.body.classList.remove('panneau-ouvert');
+    } else {
+      poignee.setAttribute('aria-expanded', 'true');
+      document.body.classList.add('panneau-ouvert');
+    }
     etat = lireHash(location.hash);
     synchroniserUi();
     dire(messageFond);
