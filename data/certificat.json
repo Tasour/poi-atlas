@@ -1,13 +1,13 @@
 {
  "genere_le": "2026-12-11",
- "slug": "vietnam",
- "complet": false,
+ "slug": "laos",
+ "complet": true,
  "lignes": [
   {
    "id": "unesco",
    "bloquant": true,
    "libelle": "Sites UNESCO sur la carte",
-   "valeur": "9/9",
+   "valeur": "5/5",
    "ok": true,
    "detail": []
   },
@@ -15,7 +15,7 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "149/149",
+   "valeur": "17/17",
    "ok": true,
    "detail": []
   },
@@ -23,15 +23,15 @@
    "id": "saturation",
    "bloquant": true,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "+2.1 % sur 500 pages (1000 pages collectées) — non convergent",
-   "ok": false,
+   "valeur": "+0.3 % sur 500 pages (1000 pages collectées) — non convergent",
+   "ok": true,
    "detail": []
   },
   {
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "42/42 (100 %)",
+   "valeur": "10/10 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -39,20 +39,19 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "38/42 (90 %)",
+   "valeur": "7/10 (70 %)",
    "ok": true,
    "detail": [
-    "sans image sur Commons : Grand World",
-    "sans image sur Commons : baie d'Along",
-    "sans image sur Commons : Cat Ba",
-    "sans image sur Commons : Hội An"
+    "sans image sur Commons : Hin Nam No National Protected Area",
+    "sans image sur Commons : Luang Prabang",
+    "sans image sur Commons : parc national de Phong Nha-Kẻ Bàng"
    ]
   },
   {
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "9/9 (100 %)",
+   "valeur": "0/0 (100 %)",
    "ok": true,
    "detail": []
   }
@@ -61,7 +60,7 @@
   {
    "id": "listings-hors-vivier",
    "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
-   "valeur": 132
+   "valeur": 141
   },
   {
    "id": "sans-coordonnee",
@@ -72,18 +71,14 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 497
+   "valeur": 52
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 85,
+   "valeur": 1,
    "exemple": [
-    "Hang Pagoda",
-    "Cua Ong Temple",
-    "Thánh Duyên Pagoda",
-    "Tuan Chau Aquarium",
-    "Ocean Park Ha Long"
+    "Savannakhet Dinosaur Museum"
    ]
   },
   {

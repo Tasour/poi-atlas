@@ -1,7 +1,1876 @@
 {
  "version": "1.0",
- "domaines": {},
- "racines": {},
+ "domaines": {
+  "tourdumondiste.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "vietnamdecouverte.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "jeremybackpacker.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "lonelyplanet.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "generationvoyage.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 28,
+   "lieux": 0
+  },
+  "routard.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "rivagesdumonde.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "amoureux-du-monde.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "lestrekurieux.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyagetips.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "promovacances.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "fram.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyages.carrefour.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "partir.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "voyageursdumonde.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "evaneos.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "espritglobetrotteuse.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ohhmypassport.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "parents-voyageurs.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "visiter-laos.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 4,
+   "lieux": 0
+  },
+  "casslaroutine.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "noscoeursvoyageurs.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "travelofemotions.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ilsvoyagent.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "reporterontheroad.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ohmaroute.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "honeypackbags.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "instant-nomade.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "youtube.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 6,
+   "lieux": 0
+  },
+  "leslovetrotteurs.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "itinerairesdumonde.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ici-laos-cambodge.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "filovent.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "intrepidtravel.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "expat.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "forumvoyage.forumactif.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "geonautrices.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "novo-monde.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "routes-du-laos.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "lefigaro.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "unefilleenvadrouille.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "cercledesvoyages.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "parfumdautomne.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "laos-roads.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "asiakingtravel.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 4,
+   "lieux": 0
+  },
+  "pays6vallees.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "docteur-voyage.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "autourasia.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "yourtopia.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "agences-placevoyages.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tonkinvoyage.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "shantitravel.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "inspirationvoyage.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "peuplesdumekong.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "aufilduvietnam.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "aventure-vietnam.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "fairmoove.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "horsdessentiersbattus.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "maisonsduvoyage.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "histoiresdetongs.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "authentikvietnam.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "adelinebernard.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "viree-malin.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "amica-travel.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tourlane.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "asiasafari-laos.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "selectour.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "partirou.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "carnetsdasie.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "unpasseportencavale.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "globe-trotting.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "izitour.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "smilingandtraveling.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "typictravel.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lepoissonrougebidart.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "viedasie.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "maglobetrotteuse.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyageway.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "slowlifeandtravel.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lesapprentisvoyageurs.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "virtual-trip.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "jupetteetsalopette.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "nirvatravel.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "fr.wikivoyage.org": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "en.wikivoyage.org": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lesparesseuxcurieux.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "serialtravelers.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "travelglober.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "a-six-en-sac.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "diplomatie.gouv.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "milleetuneevasion.wordpress.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "salaween.blog": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "endlesstravel.world": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "whereistheworld.ca": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "discord.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "whatsapp.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "api.whatsapp.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "kampatour.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "kampatour.es": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "kampatour.it": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "groupe.vietnamdecouverte.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "laoevisa.gov.la": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "google.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 18,
+   "lieux": 0
+  },
+  "messenger.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "linkedin.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "online.gov.vn": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "dmca.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "t.me": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "academie.lesentrepreneursnomades.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 10,
+   "lieux": 0
+  },
+  "subscribepage.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "gobyava.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 4,
+   "lieux": 0
+  },
+  "clk.tradedoubler.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "adventurecouple.wordpress.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "priceoftravel.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "booking.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 8,
+   "lieux": 0
+  },
+  "discovercars.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "12go.asia": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "editions-larousse.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "agoda.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "form.typeform.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "partenaire.generationvoyage.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "exod.company": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "exod.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "bsky.app": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tiktok.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "streaming.lnk.to": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "smartlinks.audiomeans.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ulysse.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0
+  }
+ },
+ "racines": {
+  "tourdumondiste.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 40,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "vietnamdecouverte.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 40,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "jeremybackpacker.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 36,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "lonelyplanet.fr/article": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 7,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "generationvoyage.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 19,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "routard.com/fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 30,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "rivagesdumonde.fr/blog-rivages": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "amoureux-du-monde.com/destinations": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 15,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "lestrekurieux.fr/voyages-laos": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "voyagetips.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "promovacances.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "fram.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "voyages.carrefour.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "partir.com/Laos": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "voyageursdumonde.fr/voyage-sur-mesure": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "evaneos.fr/laos": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "espritglobetrotteuse.com/post": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "ohhmypassport.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "parents-voyageurs.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "visiter-laos.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "casslaroutine.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "noscoeursvoyageurs.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "travelofemotions.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "visiter-laos.fr/itineraires": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "ilsvoyagent.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "reporterontheroad.com/fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "routard.com/forums": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 7,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "ohmaroute.com/2018": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "honeypackbags.com/fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "instant-nomade.com/2017": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "youtube.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 4,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "leslovetrotteurs.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "itinerairesdumonde.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "ici-laos-cambodge.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "filovent.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "intrepidtravel.fr/blog": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "expat.com/fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "forumvoyage.forumactif.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "geonautrices.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "novo-monde.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "routes-du-laos.com/agence-locale": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "lefigaro.fr/voyages": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "unefilleenvadrouille.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "cercledesvoyages.com/voyage": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "parfumdautomne.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "laos-roads.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "asiakingtravel.fr/blog": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "pays6vallees.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "docteur-voyage.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "autourasia.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "yourtopia.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "agences-placevoyages.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "tonkinvoyage.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "shantitravel.com/fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "inspirationvoyage.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "peuplesdumekong.com/nos-voyage": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "routes-du-laos.com/envie": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "aufilduvietnam.com/circuits": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "cercledesvoyages.com/landing": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "aventure-vietnam.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "fairmoove.fr/voyage": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "horsdessentiersbattus.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "peuplesdumekong.com/blog": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "asiakingtravel.fr/theme-voyage": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "asiakingtravel.fr/tour": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "maisonsduvoyage.com/asie": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "histoiresdetongs.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "authentikvietnam.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "adelinebernard.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "viree-malin.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "amica-travel.com/laos": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "tourlane.fr/asie": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "visiter-laos.fr/pratique": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "asiasafari-laos.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "selectour.com/magazine": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "partirou.com/quand": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "carnetsdasie.com/bien-preparer-son-voyage-au-laos": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "unpasseportencavale.com/carnet-de-voyage": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "globe-trotting.com/post": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "visiter-laos.fr/decouverte": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "izitour.com/fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "smilingandtraveling.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "typictravel.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "lepoissonrougebidart.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "viedasie.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "maglobetrotteuse.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "voyageway.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "slowlifeandtravel.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "lesapprentisvoyageurs.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "virtual-trip.fr/asie": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "jupetteetsalopette.fr/globe-trotter": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "nirvatravel.com/destinations": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "fr.wikivoyage.org/wiki": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "en.wikivoyage.org/wiki": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "lesparesseuxcurieux.fr/destinations": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "ilsvoyagent.fr/2020": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "serialtravelers.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "travelglober.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "a-six-en-sac.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "diplomatie.gouv.fr/fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "milleetuneevasion.wordpress.com/2019": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "salaween.blog/2019": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "endlesstravel.world": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "whereistheworld.ca": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "discord.com/invite": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "whatsapp.com/channel": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "api.whatsapp.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "kampatour.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "kampatour.es": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "kampatour.it": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "groupe.vietnamdecouverte.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "laoevisa.gov.la": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "google.com/preferences": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "messenger.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "youtube.com/channel": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "linkedin.com/company": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "online.gov.vn/nen-tang": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "dmca.com/Protection": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "google.com/maps": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 17,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "t.me/joinchat": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "jeremybackpacker.com/pvt-australie": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "academie.lesentrepreneursnomades.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 10,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "jeremybackpacker.com/pvt-nouvelle-zelande": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "subscribepage.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "gobyava.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 4,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "clk.tradedoubler.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "adventurecouple.wordpress.com/2015": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "priceoftravel.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "t.me/share": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "booking.com/region": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "discovercars.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "12go.asia": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "editions-larousse.fr/livre": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "lonelyplanet.fr/magazine": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 12,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "lonelyplanet.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "lonelyplanet.fr/ou-partir": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 20,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "agoda.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "booking.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "generationvoyage.fr/activites": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 6,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "generationvoyage.fr/tourisme": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "generationvoyage.fr/author": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "form.typeform.com/to": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "partenaire.generationvoyage.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "exod.company": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "exod.com/app": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "routard.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "bsky.app/profile": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "tiktok.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "streaming.lnk.to": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "smartlinks.audiomeans.fr/l": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "rivagesdumonde.fr": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 8,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "rivagesdumonde.fr/destination": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 28,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "rivagesdumonde.fr/destinations": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "amoureux-du-monde.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "amoureux-du-monde.com/category": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 24,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "ulysse.com": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  },
+  "booking.com/hotel": {
+   "premiere": "2026-12-11T13:43:57.065Z",
+   "derniere": "2026-12-11T13:43:57.065Z",
+   "pages": 4,
+   "lieux": 0,
+   "run": "20261211T131344-laos"
+  }
+ },
  "requetes": [
   {
    "requete": "Laos ສະຖານທີ່ທ່ອງທ່ຽວ",

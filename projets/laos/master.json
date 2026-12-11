@@ -1,0 +1,1307 @@
+{
+ "version": "1.0",
+ "destination": {
+  "slug": "laos",
+  "nom": "Laos",
+  "bbox": [
+   100.1,
+   13.9,
+   107.7,
+   22.5
+  ],
+  "langues": [
+   "fr",
+   "en",
+   "lo"
+  ],
+  "pays_qid": "Q819"
+ },
+ "genere_le": "2026-12-11",
+ "source_run": "20261211T131344-laos",
+ "pois": [
+  {
+   "id": "Q870258",
+   "nom": "Plaine des Jarres",
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 10.36,
+   "coord": [
+    103.1525,
+    19.4311
+   ],
+   "media_src": {
+    "commons_fichier": "20171115 Plain of Jars Laos 2540 DxO.jpg",
+    "auteur": "Jakub Hałun",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20171115_Plain_of_Jars_Laos_2540_DxO.jpg"
+   },
+   "resume": "La plaine des Jarres ou plateau du Tran Ninh est une région montagneuse du nord du Laos située dans la province de Xieng Khouang, remarquable par la présence de champs d'imposantes jarres de pierre antiques, dont la signification et l'origine ne sont pas encore totalement élucidées. Elle s'étend sur une superficie d'environ 1 000 km2.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Plaine_des_Jarres",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 33,
+    "domaines": 18,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 48,
+    "pageviews_30j": 25905
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2671098",
+   "nom": "grottes de Pak Ou",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 9.46,
+   "coord": [
+    102.2105,
+    20.0487
+   ],
+   "media_src": {
+    "commons_fichier": "Pak ou caves.JPG",
+    "auteur": "Walter.jenner",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pak_ou_caves.JPG"
+   },
+   "resume": "Près de Pak Ou, Tham Ting et Tham Theung sont des grottes surplombant le fleuve Mékong au Laos et sont fréquemment visitées par les touristes..",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Grottes_de_Pak_Ou",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 41,
+    "domaines": 33,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 13,
+    "pageviews_30j": 717
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q38161",
+   "nom": "chutes de Khone",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 8.72,
+   "coord": [
+    105.9867,
+    13.9597
+   ],
+   "media_src": {
+    "commons_fichier": "Khone Phapheng Falls - 1.jpg",
+    "auteur": "Hiroo Yamagata",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Khone_Phapheng_Falls_-_1.jpg"
+   },
+   "resume": "Les chutes de Khone sont un ensemble de rapides sur le Mékong, dans la province de Champasak, près de la frontière du Laos avec le Cambodge. Elles séparent les deux principaux biefs du Mékong.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Chutes_de_Khone",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "très fréquenté",
+   "trace": {
+    "mentions": 14,
+    "domaines": 12,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 40,
+    "pageviews_30j": 2798
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q655853",
+   "nom": "parc du Bouddha",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 6.84,
+   "coord": [
+    102.7651,
+    17.9123
+   ],
+   "media_src": {
+    "commons_fichier": "Buddha Park.jpg",
+    "auteur": "Dezwitser",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Buddha_Park.jpg"
+   },
+   "resume": "Le Parc du Bouddha est un parc situé à 25 kilomètres à l'Est de Vientiane, au Laos. Il contient environ 200 statues bouddhistes et hindoues en béton.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Parc_du_Bouddha",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "fréquenté",
+   "geo": {
+    "statut": "limite",
+    "distance_km": 0.8
+   },
+   "trace": {
+    "mentions": 5,
+    "domaines": 5,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 23,
+    "pageviews_30j": 2068
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2584261",
+   "nom": "chutes de Kouang Si",
+   "cat": "patrimoine",
+   "tier": "B",
+   "score": 5.76,
+   "coord": [
+    101.9917,
+    19.7492
+   ],
+   "media_src": {
+    "commons_fichier": "Kuang Si Falls and a turquoise water pool in Luang Prabang province Laos.jpg",
+    "auteur": "Basile Morin",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuang_Si_Falls_and_a_turquoise_water_pool_in_Luang_Prabang_province_Laos.jpg"
+   },
+   "resume": "Les chutes de Kuang Si, également connues sous le nom de cascades de Tat Kuang Si, sont composées de cascades à trois niveaux menant à une chute. Elles sont situées à 30 kilomètres au sud de Luang Prabang.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Chutes_de_Kouang_Si",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "fréquenté",
+   "trace": {
+    "mentions": 2,
+    "domaines": 2,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 26,
+    "pageviews_30j": 2557
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7972957",
+   "nom": "Wat Sen",
+   "cat": "temple",
+   "tier": "B",
+   "score": 3.89,
+   "coord": [
+    102.142,
+    19.8956
+   ],
+   "media_src": {
+    "commons_fichier": "Luang Prabang-Wat Sene-02-Buddha-gje.jpg",
+    "auteur": "Gerd Eichmann",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luang_Prabang-Wat_Sene-02-Buddha-gje.jpg"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 10,
+    "pageviews_30j": 177
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q51670402",
+   "nom": "Wat That Luang",
+   "cat": "temple",
+   "tier": "B",
+   "score": 3.31,
+   "coord": [
+    102.1303,
+    19.8835
+   ],
+   "media_src": {
+    "commons_fichier": "Luang Prabang-Wat That Luang-14-Sim.jpg",
+    "auteur": "Gerd Eichmann",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luang_Prabang-Wat_That_Luang-14-Sim.jpg"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 3,
+    "domaines": 3,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q27922296",
+   "nom": "grotte de Tam Pa Ling",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 3.1,
+   "coord": [
+    103.4097,
+    20.2086
+   ],
+   "media_src": {
+    "commons_fichier": "Tam Pa Ling cave south entrance.jpg",
+    "auteur": "Demeter F, Shackelford L, Westaway K, Duringer P, Bacon A-M, et al.",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tam_Pa_Ling_cave_south_entrance.jpg"
+   },
+   "resume": "La grotte de Tam Pa Ling est une grotte située dans la cordillère annamitique au nord-est du Laos.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Grotte_de_Tam_Pa_Ling",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "modéré",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 14,
+    "pageviews_30j": 479
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q51665342",
+   "nom": "Wat Wisunarat",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.96,
+   "coord": [
+    102.1383,
+    19.887
+   ],
+   "media_src": {
+    "commons_fichier": "Luang Prabang-Wat Visounarath-06-Sim-gje.jpg",
+    "auteur": "Gerd Eichmann",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luang_Prabang-Wat_Visounarath-06-Sim-gje.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 2,
+    "domaines": 2,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2091650",
+   "nom": "grottes de Viangxai",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.78,
+   "coord": [
+    104.23,
+    20.4
+   ],
+   "media_src": {
+    "commons_fichier": "Grotte de spectacle.JPG",
+    "auteur": "GuillaumeG",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grotte_de_spectacle.JPG"
+   },
+   "resume": "Les grottes de Viengxay sont un ensemble d'environ 500 grottes reliées entre elles et situées dans le district de Viengxay. Les grottes ont été creusées dans la montagne calcaire.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Grottes_de_Viengxay",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 9,
+    "pageviews_30j": 356
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q25017398",
+   "nom": "cathédrale du Sacré-Cœur de Vientiane",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.55,
+   "coord": [
+    102.6148,
+    17.9615
+   ],
+   "media_src": {
+    "commons_fichier": "Laos1 556.jpg",
+    "auteur": "Torbenbrinker",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Laos1_556.jpg"
+   },
+   "resume": "La cathédrale du Sacré-Cœur est la cathédrale catholique du vicariat apostolique de Vientiane, sise à Vientiane au Laos. Elle se trouve rue de la Mission, à côté de l'ambassade de France. Elle est dédiée au Sacré-Cœur. Elle a été bâtie en 1928 à l'époque de l'Indochine française, et du temps des missionnaires français de la Société des missions étrangères de Paris, bientôt relayés par les oblats de Marie-Immaculée. Elle est de style architectural néo-roman. On remarque à l'intérieur des statues de Jeanne d'Arc ou de sainte Thérèse de l'Enfant-Jésus.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_du_Sacr%C3%A9-C%C5%93ur_de_Vientiane",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 8,
+    "pageviews_30j": 174
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q96385539",
+   "nom": "Kaysone Phomvihane Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 2.52,
+   "coord": [
+    102.6443,
+    18.0067
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7,
+    "pageviews_30j": 211
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q54468244",
+   "nom": "Wat Phol Phao",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.36,
+   "coord": [
+    102.1458,
+    19.8789
+   ],
+   "media_src": {
+    "commons_fichier": "Luang Prabang-Wat Phol Phao-Santi Chedi-02-gje.jpg",
+    "auteur": "Gerd Eichmann",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luang_Prabang-Wat_Phol_Phao-Santi_Chedi-02-gje.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 5,
+    "pageviews_30j": 246
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q4018500",
+   "nom": "Oum Moung",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 2.28,
+   "coord": [
+    105.9172,
+    14.8103
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 8,
+    "pageviews_30j": 48
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q6695002",
+   "nom": "Luang Namtha Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 2.26,
+   "coord": [
+    101.4082,
+    21.0058
+   ],
+   "media_src": {
+    "commons_fichier": "Luang Namtha Museum July 2021.jpg",
+    "auteur": "Siam2019",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luang_Namtha_Museum_July_2021.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 8,
+    "pageviews_30j": 44
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q51668648",
+   "nom": "Wat Mahathat",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.25,
+   "coord": [
+    102.1324,
+    19.8875
+   ],
+   "media_src": {
+    "commons_fichier": "Luang Prabang-Wat Mahathat-02-Sim-gje.jpg",
+    "auteur": "Gerd Eichmann",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luang_Prabang-Wat_Mahathat-02-Sim-gje.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 4
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q7687776",
+   "nom": "Tat Sae Waterfalls",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.87,
+   "coord": [
+    102.2205,
+    19.8438
+   ],
+   "media_src": {
+    "commons_fichier": "Tat sae.jpg",
+    "auteur": "Tisloafp",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tat_sae.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 2,
+    "pageviews_30j": 201
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q124465941",
+   "nom": "Wat Long Koon",
+   "cat": "temple",
+   "tier": "C",
+   "score": 1.66,
+   "coord": [
+    102.1398,
+    19.9014
+   ],
+   "media_src": {
+    "commons_fichier": "Vat Longkhoune.JPG",
+    "auteur": "Alcyon",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vat_Longkhoune.JPG"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q137660792",
+   "nom": "Tad Gneuang",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.66,
+   "coord": [
+    106.1385,
+    15.1804
+   ],
+   "media_src": {
+    "commons_fichier": "Tad Gneuang Waterfall 20251228.jpg",
+    "auteur": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tad_Gneuang_Waterfall_20251228.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 1,
+    "domaines": 1,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3888860",
+   "nom": "Champasak cultural landscape",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.27,
+   "coord": [
+    105.8,
+    14.8333
+   ],
+   "media_src": {
+    "commons_fichier": "WatPhouwholesite.jpg",
+    "auteur": "auteur inconnu",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:WatPhouwholesite.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 6
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q3135771",
+   "nom": "Hintang",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.01,
+   "coord": [
+    103.82,
+    20.28
+   ],
+   "resume": "Le Hintang est un site archéologique du nord-est du Laos, regroupant de nombreux mégalithes. Il est situé dans la province de Houaphan.",
+   "resume_src": {
+    "lang": "fr",
+    "url": "https://fr.wikipedia.org/wiki/Hintang",
+    "licence": "CC BY-SA 4.0"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1,
+    "pageviews_30j": 12
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q18416929",
+   "nom": "Cathedral of St Louis in Thakhek",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    104.8084,
+    17.3942
+   ],
+   "media_src": {
+    "commons_fichier": "4.9.1.43.ThaKirche1.jpg",
+    "auteur": "Torbenbrinker",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:4.9.1.43.ThaKirche1.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q51671196",
+   "nom": "Wat Phabat Tai",
+   "cat": "temple",
+   "tier": "C",
+   "score": 0.9,
+   "coord": [
+    102.1247,
+    19.8828
+   ],
+   "media_src": {
+    "commons_fichier": "Luang Prabang-Wat Phabat Tai-02-gje.jpg",
+    "auteur": "Gerd Eichmann",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luang_Prabang-Wat_Phabat_Tai-02-gje.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 3
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q66132610",
+   "nom": "Plain of Jars Site 21",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    103.0872,
+    19.4781
+   ],
+   "media_src": {
+    "commons_fichier": "Site 21, Plain of Jars, Laos SF0005.jpg",
+    "auteur": "Stefan Fussan",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Site_21,_Plain_of_Jars,_Laos_SF0005.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q66132611",
+   "nom": "Plain of Jars Site 23",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    103.695,
+    19.5453
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q66132609",
+   "nom": "Plain of Jars Site 12",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    103.4331,
+    19.4831
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q66132614",
+   "nom": "Plain of Jars Site 42",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    103.5681,
+    19.5892
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q66132615",
+   "nom": "Plain of Jars Site 52",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    103.4322,
+    19.495
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q124287691",
+   "nom": "Q124287691",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    103.4089,
+    20.2115
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q132576608",
+   "nom": "Vientiane Museum of Contemporary Arts",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    102.6512,
+    18.0281
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q137526153",
+   "nom": "Xieng Khouang Provincial Museum",
+   "cat": "musee",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    103.2104,
+    19.4447
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q137733883",
+   "nom": "MAG Visitor Centre",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    103.2202,
+    19.4502
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q124466019",
+   "nom": "Tad Fane Waterfall",
+   "cat": "nature",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.1298,
+    15.1811
+   ],
+   "media_src": {
+    "commons_fichier": "Tad Fane Waterfall 20251228.jpg",
+    "auteur": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tad_Fane_Waterfall_20251228.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q137654862",
+   "nom": "Tad Mouan",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    106.2908,
+    15.2619
+   ],
+   "media_src": {
+    "commons_fichier": "Tad Mouan Waterfall 20251218.jpg",
+    "auteur": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tad_Mouan_Waterfall_20251218.jpg"
+   },
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q27434852",
+   "nom": "Q27434852",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    102.3273,
+    21.509
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q27435944",
+   "nom": "Hat Kit",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    102.2795,
+    21.6166
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q27436031",
+   "nom": "Hat Kua",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    102.2821,
+    21.6167
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q27436107",
+   "nom": "Q27436107",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    102.2436,
+    21.6171
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q27436447",
+   "nom": "Q27436447",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    102.3347,
+    21.5695
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q27436565",
+   "nom": "Q27436565",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    102.3201,
+    21.5965
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q27437034",
+   "nom": "Q27437034",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    102.3483,
+    21.4292
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q27437035",
+   "nom": "Hat Kimpahan",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    102.3261,
+    21.4905
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q27437033",
+   "nom": "Q27437033",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    102.3443,
+    21.4114
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q27437038",
+   "nom": "Hat Pok",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    102.3446,
+    21.421
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q27437036",
+   "nom": "Hat Kipo",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    102.3264,
+    21.4989
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q27437037",
+   "nom": "Hat On",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    102.3447,
+    21.4545
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q27437040",
+   "nom": "Hat Song",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    102.3391,
+    21.4689
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q141120502",
+   "nom": "Cimetière Révolutionnaire Nationale",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 0.45,
+   "coord": [
+    102.7723,
+    18.0697
+   ],
+   "foule": "confidentiel",
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 1
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q5765542",
+   "nom": "Hin Nam No National Protected Area",
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 9.5,
+   "coord": [
+    17.4583,
+    105.9333
+   ],
+   "foule": "très fréquenté",
+   "unesco": true,
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q190165",
+   "nom": "Luang Prabang",
+   "cat": "patrimoine",
+   "tier": "A",
+   "score": 9.5,
+   "coord": [
+    19.89,
+    102.1347
+   ],
+   "foule": "très fréquenté",
+   "unesco": true,
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q23513",
+   "nom": "parc national de Phong Nha-Kẻ Bàng",
+   "cat": "nature",
+   "tier": "A",
+   "score": 9.5,
+   "coord": [
+    17.5333,
+    106.15
+   ],
+   "foule": "très fréquenté",
+   "unesco": true,
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q25041111",
+   "nom": "Cocathédrale Sainte-Thérèse de Savannakhet",
+   "cat": "patrimoine",
+   "tier": "C",
+   "score": 1.35,
+   "coord": [
+    104.7486,
+    16.557
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "large",
+    "distance_km": 50,
+    "raison": "hors polygone Natural Earth (île ou large)"
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 7
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q45949",
+   "nom": "Temple de Preah Vihear",
+   "cat": "temple",
+   "tier": "C",
+   "score": 2.6,
+   "coord": [
+    104.6803,
+    14.3906
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "large",
+    "distance_km": 50,
+    "raison": "hors polygone Natural Earth (île ou large)"
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 0,
+    "sitelinks": 53
+   },
+   "verifie": "2026-12-11"
+  }
+ ]
+}

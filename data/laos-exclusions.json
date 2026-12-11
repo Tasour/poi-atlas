@@ -1,0 +1,62 @@
+[
+ {
+  "id": "Q23513",
+  "nom": "parc national de Phong Nha-Kẻ Bàng",
+  "tier": "C",
+  "coord": [
+   106.15,
+   17.533333333
+  ],
+  "distance_km": 19.7
+ },
+ {
+  "id": "Q190165",
+  "nom": "Luang Prabang",
+  "tier": "C",
+  "coord": [
+   19.89,
+   102.134722222
+  ],
+  "distance_km": 12180.8
+ },
+ {
+  "id": "Q45949",
+  "nom": "Temple de Preah Vihear",
+  "tier": "C",
+  "coord": [
+   104.6803,
+   14.3906
+  ],
+  "distance_km": 54.4
+ },
+ {
+  "id": "Q5765542",
+  "nom": "Hin Nam No National Protected Area",
+  "tier": "C",
+  "coord": [
+   17.4583,
+   105.9333
+  ],
+  "distance_km": 12657.8
+ },
+ {
+  "id": "Q25041111",
+  "nom": "Cocathédrale Sainte-Thérèse de Savannakhet",
+  "tier": "C",
+  "coord": [
+   104.7486,
+   16.557
+  ],
+  "distance_km": 3.7
+ },
+ {
+  "id": "Q125956255",
+  "nom": "Savannakhet Dinosaur Museum",
+  "tier": "C",
+  "coord": [
+   104.745377634,
+   16.562624874
+  ],
+  "distance_km": 3.8
+ }
+]

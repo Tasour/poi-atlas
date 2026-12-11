@@ -1,0 +1,36 @@
+{
+ "verdict": "invalide",
+ "entites": 53,
+ "hors": 5,
+ "exemples": [
+  {
+   "id": "Q5765542",
+   "nom": "Hin Nam No National Protected Area",
+   "distance_km": 12657.8
+  },
+  {
+   "id": "Q190165",
+   "nom": "Luang Prabang",
+   "distance_km": 12180.8
+  },
+  {
+   "id": "Q23513",
+   "nom": "parc national de Phong Nha-Kẻ Bàng",
+   "distance_km": 12670
+  },
+  {
+   "id": "Q25041111",
+   "nom": "Cocathédrale Sainte-Thérèse de Savannakhet",
+   "distance_km": 3.7
+  },
+  {
+   "id": "Q45949",
+   "nom": "Temple de Preah Vihear",
+   "distance_km": 54.4
+  }
+ ],
+ "polygone": true,
+ "seuil": 0,
+ "marge_km": 3,
+ "genere_le": "2026-12-11"
+}

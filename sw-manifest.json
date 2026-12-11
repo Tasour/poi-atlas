@@ -1,5 +1,5 @@
 {
-  "empreinte": "e8d3d54194a8",
+  "empreinte": "b90269856a4b",
   "fichiers": [
     {
       "chemin": "app/basemap/cambodge-natural-earth.geojson",
@@ -113,8 +113,8 @@
     },
     {
       "chemin": "app/js/carte.js",
-      "octets": 47277,
-      "sha256": "ad92caf5378e695e"
+      "octets": 47820,
+      "sha256": "4754c0290790a6a5"
     },
     {
       "chemin": "app/js/dash/index.mjs",
@@ -133,8 +133,8 @@
     },
     {
       "chemin": "app/js/filtres.mjs",
-      "octets": 3711,
-      "sha256": "4e80ea4890e0114e"
+      "octets": 3895,
+      "sha256": "08dc3673400eafe3"
     },
     {
       "chemin": "app/js/fond.mjs",
@@ -1633,13 +1633,203 @@
     },
     {
       "chemin": "data/certificat.json",
-      "octets": 2470,
-      "sha256": "f983563ae152b145"
+      "octets": 2023,
+      "sha256": "883ca7de42df5c72"
     },
     {
       "chemin": "data/destinations.json",
-      "octets": 2536,
-      "sha256": "de9cb588578baf5b"
+      "octets": 3357,
+      "sha256": "957d42c1adb04957"
+    },
+    {
+      "chemin": "data/laos-exclusions.json",
+      "octets": 911,
+      "sha256": "daad0fa88888b15f"
+    },
+    {
+      "chemin": "data/laos/audit.json",
+      "octets": 636,
+      "sha256": "bab43cdd99ddf0ea"
+    },
+    {
+      "chemin": "data/laos/certificat.json",
+      "octets": 2023,
+      "sha256": "883ca7de42df5c72"
+    },
+    {
+      "chemin": "data/laos/img/q124465941-320.avif",
+      "octets": 8152,
+      "sha256": "4fbcc57f48fe576a"
+    },
+    {
+      "chemin": "data/laos/img/q124466019-320.avif",
+      "octets": 11285,
+      "sha256": "572cd58014b5bbf6"
+    },
+    {
+      "chemin": "data/laos/img/q137654862-320.avif",
+      "octets": 10925,
+      "sha256": "504762c6b7a89326"
+    },
+    {
+      "chemin": "data/laos/img/q137660792-320.avif",
+      "octets": 10913,
+      "sha256": "b5c6fa1a3a88fe8c"
+    },
+    {
+      "chemin": "data/laos/img/q18416929-320.avif",
+      "octets": 4731,
+      "sha256": "43ca0bfa53f260eb"
+    },
+    {
+      "chemin": "data/laos/img/q2091650-320.avif",
+      "octets": 7698,
+      "sha256": "3934ae76c3e65b51"
+    },
+    {
+      "chemin": "data/laos/img/q25017398-320.avif",
+      "octets": 8014,
+      "sha256": "f4deaa30462308fb"
+    },
+    {
+      "chemin": "data/laos/img/q2584261-320.avif",
+      "octets": 9027,
+      "sha256": "a73a41306a4474f9"
+    },
+    {
+      "chemin": "data/laos/img/q2584261-800.avif",
+      "octets": 43649,
+      "sha256": "e55de3e1eb174ce5"
+    },
+    {
+      "chemin": "data/laos/img/q2671098-320.avif",
+      "octets": 7664,
+      "sha256": "62029bf001aabac0"
+    },
+    {
+      "chemin": "data/laos/img/q2671098-800.avif",
+      "octets": 43255,
+      "sha256": "a45308c69f502017"
+    },
+    {
+      "chemin": "data/laos/img/q27922296-320.avif",
+      "octets": 9533,
+      "sha256": "43683ebee431ce0c"
+    },
+    {
+      "chemin": "data/laos/img/q38161-320.avif",
+      "octets": 8020,
+      "sha256": "b75ce3bfaa9f36bb"
+    },
+    {
+      "chemin": "data/laos/img/q38161-800.avif",
+      "octets": 51068,
+      "sha256": "b1e9dc49faa6efb2"
+    },
+    {
+      "chemin": "data/laos/img/q3888860-320.avif",
+      "octets": 5944,
+      "sha256": "4afca5df18f3cca7"
+    },
+    {
+      "chemin": "data/laos/img/q51665342-320.avif",
+      "octets": 6226,
+      "sha256": "0915e4eb23eb08e1"
+    },
+    {
+      "chemin": "data/laos/img/q51668648-320.avif",
+      "octets": 7511,
+      "sha256": "15e19f756254ff17"
+    },
+    {
+      "chemin": "data/laos/img/q51670402-320.avif",
+      "octets": 9289,
+      "sha256": "b9e9bf619561681d"
+    },
+    {
+      "chemin": "data/laos/img/q51670402-800.avif",
+      "octets": 52100,
+      "sha256": "2725bb87ece782bc"
+    },
+    {
+      "chemin": "data/laos/img/q51671196-320.avif",
+      "octets": 6759,
+      "sha256": "1a4dd74b84c948a7"
+    },
+    {
+      "chemin": "data/laos/img/q54468244-320.avif",
+      "octets": 10744,
+      "sha256": "f627945758878242"
+    },
+    {
+      "chemin": "data/laos/img/q655853-320.avif",
+      "octets": 9121,
+      "sha256": "53484a38a70e994c"
+    },
+    {
+      "chemin": "data/laos/img/q655853-800.avif",
+      "octets": 42075,
+      "sha256": "cea85d815fa3279b"
+    },
+    {
+      "chemin": "data/laos/img/q66132610-320.avif",
+      "octets": 11245,
+      "sha256": "e4fe4a2dc67fc0f8"
+    },
+    {
+      "chemin": "data/laos/img/q6695002-320.avif",
+      "octets": 10635,
+      "sha256": "59f7627e2797dd8a"
+    },
+    {
+      "chemin": "data/laos/img/q7687776-320.avif",
+      "octets": 7403,
+      "sha256": "5aae566a826a17bc"
+    },
+    {
+      "chemin": "data/laos/img/q7972957-320.avif",
+      "octets": 8933,
+      "sha256": "550ccdc0a555c73e"
+    },
+    {
+      "chemin": "data/laos/img/q7972957-800.avif",
+      "octets": 48914,
+      "sha256": "10ec0bc61cc1ceb6"
+    },
+    {
+      "chemin": "data/laos/img/q870258-1600.avif",
+      "octets": 171940,
+      "sha256": "bc05806ff27861f6"
+    },
+    {
+      "chemin": "data/laos/img/q870258-320.avif",
+      "octets": 7234,
+      "sha256": "e5c9858df0a6f433"
+    },
+    {
+      "chemin": "data/laos/img/q870258-800.avif",
+      "octets": 51731,
+      "sha256": "e49afb967c085b66"
+    },
+    {
+      "chemin": "data/laos/meta.json",
+      "octets": 642,
+      "sha256": "e5261e22a128af7e"
+    },
+    {
+      "chemin": "data/laos/offline-tiles.json",
+      "octets": 77204,
+      "sha256": "c92d6a97f1a98474"
+    },
+    {
+      "chemin": "data/laos/poi-full.json",
+      "octets": 34371,
+      "sha256": "983b27766b816d9d"
+    },
+    {
+      "chemin": "data/laos/poi-lite.json",
+      "octets": 10313,
+      "sha256": "fcf8a364cdbbf89c"
     },
     {
       "chemin": "data/thailande-exclusions.json",
@@ -6148,8 +6338,8 @@
     },
     {
       "chemin": "data/vietnam/certificat.json",
-      "octets": 3234,
-      "sha256": "b1ed625502080e12"
+      "octets": 2105,
+      "sha256": "122be95033e0ffce"
     },
     {
       "chemin": "data/vietnam/img/q1005868-320.avif",
@@ -6782,6 +6972,6 @@
       "sha256": "2c42dde228cd1a77"
     }
   ],
-  "total_octets": 40889154,
+  "total_octets": 41716964,
   "version": "2026-12-11"
 }

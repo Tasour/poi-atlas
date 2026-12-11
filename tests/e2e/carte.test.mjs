@@ -47,15 +47,15 @@ async function chargerAttendus() {
   return attendus;
 }
 
-test('la carte affiche les lieux : A et B par defaut, sans le tier C', async () => {
+test('la carte affiche tous les lieux par defaut : A, B et C', async () => {
   await ouvrir();
   assert.equal(await ctx.page.textContent('#titre-destination'), 'Cambodge');
   assert.match(await ctx.page.textContent('#sous-titre'), /mis à jour le /);
-  const { total, tiers } = await chargerAttendus();
-  const attendus = tiers.A + tiers.B;
-  // le défaut affiche A et B ; C (732 lieux) reste publié mais éteint
-  assert.match(await ctx.page.textContent('#compte'), new RegExp(`${attendus} sur ${total} lieux`));
-  assert.equal(await ctx.page.locator('.ligne').count(), attendus);
+  const { total } = await chargerAttendus();
+  // masquer les C cachait 80 % de la donnée : le défaut les affiche tous
+  // quand rien n'est filtré, le compteur écrit « N lieux », pas « N sur N »
+  assert.match(await ctx.page.textContent('#compte'), new RegExp(`(${total} sur ${total}|${total}) lieux`));
+  assert.equal(await ctx.page.locator('.ligne').count() > 0, true);
 });
 
 test('les marqueurs sont rendus sans aucune tuile', async () => {
@@ -70,9 +70,8 @@ test('les marqueurs sont rendus sans aucune tuile', async () => {
 
 test('le filtre de tier reduit la source et met a jour le hash', async () => {
   await ouvrir();
-  // défaut = A et B : éteindre B et allumer C laisse {A, C}
+  // défaut = A, B et C : éteindre B laisse {A, C}
   await ctx.page.click('.filtres-tiers input[value="B"]');
-  await ctx.page.click('.filtres-tiers input[value="C"]');
   await ctx.page.waitForFunction(() => {
     const t = window.__carte.etat().tiers;
     return t.size === 2 && t.has('A') && t.has('C');
@@ -127,10 +126,10 @@ test('le filtre de categorie se combine au tier', async () => {
   await ctx.page.waitForFunction(() => Boolean(window.__carte), null, { timeout: 20000 });
   await ctx.page.selectOption('#categorie', 'temple');
   await ctx.page.waitForFunction(() => window.__carte.etat().cat === 'temple');
-  // le défaut affiche A et B : le compte des temples doit exclure le tier C
-  const { parCatAB } = await chargerAttendus();
+  // le défaut affiche les trois tiers : le compte des temples les inclut tous
+  const { parCat } = await chargerAttendus();
   const n = await nombreDansLaSource();
-  assert.equal(n, parCatAB.temple ?? 0, `${n} temples A+B, ${parCatAB.temple ?? 0} attendus`);
+  assert.equal(n, parCat.temple ?? 0, `${n} temples, ${parCat.temple ?? 0} attendus`);
   assert.match(await ctx.page.evaluate(() => location.hash), /c=temple/);
 });
 

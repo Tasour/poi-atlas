@@ -41,6 +41,45 @@
     },
     {
       "bbox": [
+        100.1,
+        13.9,
+        107.7,
+        22.5
+      ],
+      "count": 53,
+      "cover": "img/q870258-800.avif",
+      "invalide": {
+        "entites": 53,
+        "exemples": [
+          {
+            "distance_km": 12657.8,
+            "id": "Q5765542",
+            "nom": "Hin Nam No National Protected Area"
+          },
+          {
+            "distance_km": 12180.8,
+            "id": "Q190165",
+            "nom": "Luang Prabang"
+          },
+          {
+            "distance_km": 12670,
+            "id": "Q23513",
+            "nom": "parc national de Phong Nha-Kẻ Bàng"
+          }
+        ],
+        "hors_pays": 5
+      },
+      "maj": "2026-12-11",
+      "nom": "Laos",
+      "slug": "laos",
+      "tiers": {
+        "A": 4,
+        "B": 6,
+        "C": 43
+      }
+    },
+    {
+      "bbox": [
         97.3,
         5.6,
         105.7,

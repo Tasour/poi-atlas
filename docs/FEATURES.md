@@ -63,7 +63,7 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
 | ✓ | **FEAT-050** Les filtres sont persistes dans le hash d URL et restaures au rechargement | Un lien partage qui perd ses filtres est un lien casse | `le filtre de tier reduit la source et met a jour le hash`<br>`le hash est restaure au rechargement`<br>`le hash fait un aller-retour sans perte`<br>`le hash ecrit ne garde que ce qui s ecarte du defaut` | ✓ |
-| ✓ | **FEAT-051** Les marqueurs sont rendus sans dependre des tuiles | Une carte qui attend ses tuiles pour montrer ses lieux est une carte vide | `les marqueurs sont rendus sans aucune tuile`<br>`la carte affiche les lieux : A et B par defaut, sans le tier C` | — |
+| ✓ | **FEAT-051** Les marqueurs sont rendus sans dependre des tuiles | Une carte qui attend ses tuiles pour montrer ses lieux est une carte vide | `les marqueurs sont rendus sans aucune tuile`<br>`la carte affiche tous les lieux par defaut : A, B et C` | — |
 | ✓ | **FEAT-052** Le style distant injoignable bascule sur le fond schematique embarque | Un fournisseur qui tombe ne doit pas emporter la carte avec lui | `le style distant injoignable bascule sur le fond schematique` | — |
 | ✓ | **FEAT-053** La carte reste bornee a la destination | Sans bornes, un glissement malheureux montre l ocean et on ne retrouve plus rien | `la carte est bornee a la destination` | — |
 | ✓ | **FEAT-054** Les filtres se combinent et la recherche ignore les accents | Personne ne tape les accents dans un champ de recherche | `filtrer applique les trois criteres ensemble`<br>`normaliser ignore accents casse et espaces`<br>`la recherche ignore les accents`<br>`le filtre de categorie se combine au tier` | — |
@@ -189,7 +189,7 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-170** Le score est monotone, borne et insensible aux valeurs absentes | Un NaN dans un seul champ rend tout le classement inutilisable | `le score est monotone : plus de signaux, jamais moins de score`<br>`le score reste borne et arrondi`<br>`les valeurs negatives ou absentes ne cassent pas le score`<br>`la frequentation suit le score et les mentions` | ✓ |
 | ✓ | **FEAT-171** Les vues Wikimedia sont un signal de notoriete, pas un doublon du SEO | Sans signal independant, le classement ne mesure que le referencement | `le score est monotone : plus de signaux, jamais moins de score` | ✓ |
 | ✓ | **FEAT-172** Le master produit ne contient que des donnees sourcees | Une image sans licence publiee est un manquement, pas un detail | `le meta compte les trous reels, sans les inventer`<br>`score hors bornes rejete` | ✓ |
-| ✓ | **FEAT-173** Les attendus des tests viennent des donnees publiees, pas d une fixture | Un test qui fige 15 POI casse a la premiere campagne reelle | `la tuile porte les trois tiers en chiffres, pas seulement en couleur`<br>`la carte affiche les lieux : A et B par defaut, sans le tier C`<br>`le filtre de tier reduit la source et met a jour le hash`<br>`une fiche sans image montre un aplat typographique` | — |
+| ✓ | **FEAT-173** Les attendus des tests viennent des donnees publiees, pas d une fixture | Un test qui fige 15 POI casse a la premiere campagne reelle | `la tuile porte les trois tiers en chiffres, pas seulement en couleur`<br>`la carte affiche tous les lieux par defaut : A, B et C`<br>`le filtre de tier reduit la source et met a jour le hash`<br>`une fiche sans image montre un aplat typographique` | — |
 
 ## P14 — 3/3 terminées
 
@@ -351,7 +351,7 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
-| ✓ | **FEAT-355** Les categories sont reclassees par le modele local, pas par des motifs | 608 lieux en patrimoine ne filtrent rien : la categorie devient inutile | `le hash vide donne le defaut : A et B, sans filtre de categorie`<br>`le filtre de categorie se combine au tier` | ✓ |
+| ✓ | **FEAT-355** Les categories sont reclassees par le modele local, pas par des motifs | 608 lieux en patrimoine ne filtrent rien : la categorie devient inutile | `le hash vide donne le defaut : A, B et C, sans filtre de categorie`<br>`le filtre de categorie se combine au tier` | ✓ |
 | ✓ | **FEAT-350** Survoler un point ou une grappe dit ce que c est | Une carte sans infobulle oblige a cliquer pour savoir ce qu on regarde | `survoler un point affiche une infobulle qui dit ce que c est`<br>`survoler une grappe annonce son contenu et invite au clic` | ✓ |
 | ✓ | **FEAT-351** Les noms des lieux A et B s affichent a cote des points | 732 libelles de tier C transforment la carte en bouillie | `la couche des noms existe et ne porte que A et B` | ✓ |
 | ✓ | **FEAT-352** Cliquer une grappe ouvre la mosaique de ses lieux, tries A puis B | Un clic qui zoome sans rien montrer ne dit pas ce qu il y avait dans la grappe | `cliquer une grappe ouvre la mosaique, triee A puis B`<br>`une vignette sans photo le dit, au lieu d afficher un cadre vide`<br>`la mosaique ne presente aucune violation serieuse` | ✓ |

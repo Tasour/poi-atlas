@@ -376,7 +376,7 @@ features:
     statut: done
     tests:
       - tests/e2e/carte.test.mjs::les marqueurs sont rendus sans aucune tuile
-      - "tests/e2e/carte.test.mjs::la carte affiche les lieux : A et B par defaut, sans le tier C"
+      - "tests/e2e/carte.test.mjs::la carte affiche tous les lieux par defaut : A, B et C"
     preuve: null
     garde: "Une carte qui attend ses tuiles pour montrer ses lieux est une carte vide"
 
@@ -1173,7 +1173,7 @@ features:
     titre: "Les categories sont reclassees par le modele local, pas par des motifs"
     statut: done
     tests:
-      - "tests/unit/filtres.test.mjs::le hash vide donne le defaut : A et B, sans filtre de categorie"
+      - "tests/unit/filtres.test.mjs::le hash vide donne le defaut : A, B et C, sans filtre de categorie"
       - tests/e2e/carte.test.mjs::le filtre de categorie se combine au tier
     preuve: docs/evidence/P35-carte-lisible.md
     garde: "608 lieux en patrimoine ne filtrent rien : la categorie devient inutile"
@@ -1886,7 +1886,7 @@ features:
     statut: done
     tests:
       - tests/e2e/catalogue.test.mjs::la tuile porte les trois tiers en chiffres, pas seulement en couleur
-      - "tests/e2e/carte.test.mjs::la carte affiche les lieux : A et B par defaut, sans le tier C"
+      - "tests/e2e/carte.test.mjs::la carte affiche tous les lieux par defaut : A, B et C"
       - tests/e2e/carte.test.mjs::le filtre de tier reduit la source et met a jour le hash
       - tests/e2e/fiche.test.mjs::une fiche sans image montre un aplat typographique
     preuve: null

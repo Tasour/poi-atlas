@@ -1,0 +1,90 @@
+{
+ "genere_le": "2026-12-11",
+ "slug": "laos",
+ "complet": true,
+ "lignes": [
+  {
+   "id": "unesco",
+   "bloquant": true,
+   "libelle": "Sites UNESCO sur la carte",
+   "valeur": "5/5",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "id": "notoriete",
+   "bloquant": true,
+   "libelle": "Entités notables du vivier publiées",
+   "valeur": "17/17",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "id": "saturation",
+   "bloquant": true,
+   "libelle": "Saturation du corpus (candidats notables)",
+   "valeur": "+0.3 % sur 500 pages (1000 pages collectées) — non convergent",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "id": "coordonnees",
+   "bloquant": true,
+   "libelle": "Fiches A+B géolocalisées",
+   "valeur": "10/10 (100 %)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "id": "images",
+   "bloquant": false,
+   "libelle": "Fiches A+B avec image attribuée",
+   "valeur": "7/10 (70 %)",
+   "ok": true,
+   "detail": [
+    "sans image sur Commons : Hin Nam No National Protected Area",
+    "sans image sur Commons : Luang Prabang",
+    "sans image sur Commons : parc national de Phong Nha-Kẻ Bàng"
+   ]
+  },
+  {
+   "id": "wikivoyage",
+   "bloquant": false,
+   "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
+   "valeur": "0/0 (100 %)",
+   "ok": true,
+   "detail": []
+  }
+ ],
+ "angles_morts": [
+  {
+   "id": "listings-hors-vivier",
+   "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
+   "valeur": 141
+  },
+  {
+   "id": "sans-coordonnee",
+   "libelle": "Entités du vivier sans coordonnée (non plaçables)",
+   "valeur": 0,
+   "exemple": []
+  },
+  {
+   "id": "source-unique",
+   "libelle": "Entités reconnues par une seule source",
+   "valeur": 52
+  },
+  {
+   "id": "hors-carte",
+   "libelle": "Entités admises mais non publiées",
+   "valeur": 1,
+   "exemple": [
+    "Savannakhet Dinosaur Museum"
+   ]
+  },
+  {
+   "id": "langues",
+   "libelle": "Corpus : français et anglais seulement — aucun article khmer collecté",
+   "valeur": null
+  }
+ ]
+}

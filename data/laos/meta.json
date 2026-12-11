@@ -1,0 +1,45 @@
+{
+  "bbox": [
+    100.1,
+    13.9,
+    107.7,
+    22.5
+  ],
+  "genere_le": "2026-12-11",
+  "nom": "Laos",
+  "packs": [
+    {
+      "count": 1599,
+      "id": "base-1",
+      "z_max": 11,
+      "z_min": 6
+    },
+    {
+      "count": 1599,
+      "id": "base-2",
+      "z_max": 11,
+      "z_min": 6
+    },
+    {
+      "count": 176,
+      "id": "zones",
+      "z_max": 14,
+      "z_min": 12
+    }
+  ],
+  "slug": "laos",
+  "stats": {
+    "sans_coord": 0,
+    "sans_media": 30,
+    "sans_resume": 44,
+    "tiers": {
+      "A": 4,
+      "B": 6,
+      "C": 43
+    },
+    "total": 53,
+    "unesco": 3
+  },
+  "tuiles_total": 3374,
+  "version": "1.0"
+}

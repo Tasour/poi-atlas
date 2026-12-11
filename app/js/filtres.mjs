@@ -12,7 +12,9 @@ export const TIERS = ['A', 'B', 'C'];
  * Le défaut affiche A et B. Le tier C (732 lieux sur 830) noie la carte : il reste publié,
  * mais il faut l'allumer. C'est un choix produit, pas un filtre technique.
  */
-export const TIERS_PAR_DEFAUT = ['A', 'B'];
+// Les trois tiers sont affichés par défaut : masquer les C cachait 80 % de la donnée
+// à l'ouverture, et un lieu écarté par défaut est un lieu qu'on ne découvre jamais.
+export const TIERS_PAR_DEFAUT = ['A', 'B', 'C'];
 
 export const CATEGORIES = [
   'temple',

@@ -28,7 +28,17 @@ const arg = (nom, defaut) => {
 const max = Number(arg('max', 45));
 const heuresJour = Number(arg('heures', 9));
 
-const master = JSON.parse(readFileSync(join(RACINE, 'src', 'master.json'), 'utf8'));
+// Le master du **pays demandé** : lire `src/master.json` faisait calculer l'itinéraire
+// cambodgien pour la Thaïlande, et écraser les plans existants.
+const argSlug = (() => {
+  const i = process.argv.indexOf('--slug');
+  return i === -1 ? null : process.argv[i + 1];
+})();
+const slugDemande = argSlug ?? 'cambodge';
+const cheminMaster = join(RACINE, 'projets', slugDemande, 'master.json');
+const master = JSON.parse(
+  readFileSync(existsSync(cheminMaster) ? cheminMaster : join(RACINE, 'src', 'master.json'), 'utf8'),
+);
 // l'indice dans `points` est indispensable : c'est la clé des matrices Valhalla
 const pois = master.pois
   .filter((p) => (p.tier === 'A' || p.tier === 'B') && p.coord)

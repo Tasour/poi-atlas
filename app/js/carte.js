@@ -1304,7 +1304,17 @@ function monterPlans(doc) {
   if (!cible) return;
 
   if (!candidats.length) {
-    if (note) note.textContent = 'Aucun plan : l’itinéraire n’a pas encore été calculé.';
+    // Un itinéraire absent n'est pas une panne : on dit combien de lieux sont disponibles
+    // et pourquoi il n'y a pas de plan, au lieu d'un « aucun plan » sec.
+    const ab = pois.filter((p) => p.tier === 'A' || p.tier === 'B').length;
+    if (note) {
+      note.textContent =
+        ab === 0
+          ? 'Aucun itinéraire : ce pays n’a pas encore de lieux A ou B.'
+          : `Itinéraire pas encore calculé pour ce pays — ${ab} lieux A+B disponibles. ` +
+            'Le calcul se lance en local (Valhalla) ; le site publié ne peut lire qu’un itinéraire déjà produit.';
+    }
+    if (detail) detail.textContent = '';
     rendreTableauPlans();
     return;
   }
