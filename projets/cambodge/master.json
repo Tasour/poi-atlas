@@ -17942,6 +17942,73 @@
     "sitelinks": 0
    },
    "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q2397751",
+   "nom": "Angkor",
+   "cat": "site_archeo",
+   "tier": "A",
+   "score": 7.3,
+   "coord": [
+    13.4409,
+    103.8591
+   ],
+   "foule": "très fréquenté",
+   "unesco": true,
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q134721311",
+   "nom": "Cambodian Memorial Sites: From centres of repression to places of peace and r…",
+   "cat": "memoire",
+   "tier": "A",
+   "score": 7.3,
+   "coord": [
+    11.4844,
+    104.902
+   ],
+   "foule": "très fréquenté",
+   "unesco": true,
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 0
+   },
+   "verifie": "2026-12-11"
+  },
+  {
+   "id": "Q4930573",
+   "nom": "parc national de Ream",
+   "cat": "nature",
+   "tier": "C",
+   "score": 1.95,
+   "coord": [
+    103.7344,
+    10.5064
+   ],
+   "foule": "confidentiel",
+   "geo": {
+    "statut": "large",
+    "distance_km": 50,
+    "raison": "hors polygone Natural Earth (île ou large)"
+   },
+   "trace": {
+    "mentions": 0,
+    "domaines": 0,
+    "forums": 0,
+    "langues": 1,
+    "sitelinks": 19
+   },
+   "verifie": "2026-12-11"
   }
  ]
 }

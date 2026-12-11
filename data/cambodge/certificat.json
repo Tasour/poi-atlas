@@ -7,35 +7,31 @@
    "id": "unesco",
    "bloquant": true,
    "libelle": "Sites UNESCO sur la carte",
-   "valeur": "4/5",
-   "ok": false,
-   "detail": [
-    "absent : Cambodian Memorial Sites: From centres of repression to places of peace and reflection"
-   ]
+   "valeur": "5/5",
+   "ok": true,
+   "detail": []
   },
   {
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "82/83",
-   "ok": false,
-   "detail": [
-    "absente : parc national de Ream"
-   ]
+   "valeur": "83/83",
+   "ok": true,
+   "detail": []
   },
   {
    "id": "saturation",
    "bloquant": true,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "+0.0 % sur 500 pages",
-   "ok": true,
+   "valeur": "+16.3 % sur 500 pages (1200 pages collectées) — non convergent",
+   "ok": false,
    "detail": []
   },
   {
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "101/101 (100 %)",
+   "valeur": "103/103 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -43,7 +39,7 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "74/101 (73 %)",
+   "valeur": "74/103 (72 %)",
    "ok": true,
    "detail": [
     "sans image sur Commons : Angkor Wat",
@@ -89,13 +85,13 @@
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 533,
+   "valeur": 532,
    "exemple": [
-    "parc national de Ream",
     "parc zoologique de Kaoh Kong",
     "Independence beach",
     "Hawaii beach",
-    "ปราสาทเมืองต่ำ"
+    "ปราสาทเมืองต่ำ",
+    "Bia ghi công Mặt trận Cầu Kiệu"
    ]
   },
   {

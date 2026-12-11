@@ -412,13 +412,18 @@
           "properties": {
             "statut": {
               "enum": [
-                "limite"
-              ]
+                "limite",
+                "large"
+              ],
+              "description": "limite = proche d'une frontière ; large = île ou large, hors du polygone Natural Earth"
             },
             "distance_km": {
               "type": "number",
-              "minimum": 0,
-              "maximum": 50
+              "minimum": 0
+            },
+            "raison": {
+              "type": "string",
+              "maxLength": 120
             }
           },
           "additionalProperties": false

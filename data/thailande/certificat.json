@@ -15,30 +15,17 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "252/269",
-   "ok": false,
-   "detail": [
-    "absente : Bank of Thailand Museum",
-    "absente : Chulalongkorn University Museum of Natural History",
-    "absente : Siriraj Medical Museum",
-    "absente : parc national de Mu Ko Ang Thong",
-    "absente : parc national de Mu Ko Phetra",
-    "absente : parc national de Hat Nopparatthara-Mu Ko Phi Phi",
-    "absente : Mu Ko Surin National Park",
-    "absente : Pak Ou Caves",
-    "absente : Kuang Si",
-    "absente : Wat Banan"
-   ]
+   "valeur": "269/269",
+   "ok": true,
+   "detail": []
   },
   {
    "id": "saturation",
    "bloquant": true,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "non mesurée",
+   "valeur": "+3.6 % sur 500 pages (626 pages collectées) — non convergent",
    "ok": false,
-   "detail": [
-    "le run ne porte pas de mesure de saturation (fenêtre plus longue que la collecte)"
-   ]
+   "detail": []
   },
   {
    "id": "coordonnees",
@@ -71,18 +58,10 @@
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "3/12 (25 %)",
+   "valeur": "11/12 (92 %)",
    "ok": false,
    "detail": [
-    "manquant : Angkor",
-    "manquant : Angkor Wat",
-    "manquant : Angkor Wat au lever du soleil.",
-    "manquant : Wat Phnom",
-    "manquant : Angkor National Museum",
-    "manquant : Angkor Botanical Garden",
-    "manquant : Angkor Eye",
-    "manquant : Angkor Pottery Center",
-    "manquant : Angkor Photography Festival: Photography for Change"
+    "manquant : Wat Phnom"
    ]
   }
  ],
@@ -106,13 +85,13 @@
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 786,
+   "valeur": 758,
    "exemple": [
     "Sala Dan Bureau of Monks",
     "USS LSM-333",
     "Chao Pho Khao Yai Shrine, Sichang",
-    "Bank of Thailand Museum",
-    "Thai Bank Museum"
+    "Thai Bank Museum",
+    "HTMS Chumphon"
    ]
   },
   {

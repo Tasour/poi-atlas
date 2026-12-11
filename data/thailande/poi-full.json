@@ -39235,6 +39235,387 @@
         "sitelinks": 0
       },
       "verifie": "2026-12-11"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.4994,
+        13.7683
+      ],
+      "foule": "confidentiel",
+      "id": "Q4856189",
+      "media": {
+        "alt": "Photographie de Bank of Thailand Museum",
+        "auteur": "Chainwit.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bank_of_Thailand_Museum_(2019)_09.jpg",
+        "thumb": "img/q4856189-320.avif"
+      },
+      "nom": "Bank of Thailand Museum",
+      "score": 1.27,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 0,
+        "sitelinks": 6
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.53,
+        13.7375
+      ],
+      "foule": "confidentiel",
+      "id": "Q13018177",
+      "media": {
+        "alt": "Photographie de Chulalongkorn University Museum of Natural History",
+        "auteur": "Paul_012",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chulalongkorn_University_Museum_of_Natural_History_main_room.JPG",
+        "thumb": "img/q13018177-320.avif"
+      },
+      "nom": "Chulalongkorn University Museum of Natural History",
+      "score": 1.17,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 0,
+        "sitelinks": 5
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.4858,
+        13.7579
+      ],
+      "foule": "confidentiel",
+      "id": "Q7530338",
+      "media": {
+        "alt": "Photographie de Siriraj Medical Museum",
+        "auteur": "Bobby from London, L'Angleterre",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Forensic_Science_Museum_in_Bangkok.jpg",
+        "thumb": "img/q7530338-320.avif"
+      },
+      "nom": "Siriraj Medical Museum",
+      "score": 1.17,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 0,
+        "sitelinks": 5
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.675,
+        9.6228
+      ],
+      "foule": "confidentiel",
+      "id": "Q1255783",
+      "nom": "parc national de Mu Ko Ang Thong",
+      "score": 1.95,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 0,
+        "sitelinks": 19
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.5333,
+        6.85
+      ],
+      "foule": "confidentiel",
+      "id": "Q1463394",
+      "nom": "parc national de Mu Ko Phetra",
+      "score": 1.35,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 0,
+        "sitelinks": 7
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.4169,
+        12.5908
+      ],
+      "foule": "confidentiel",
+      "id": "Q1551842",
+      "nom": "parc national de Khao Laem Ya - Mu Ko Samet",
+      "score": 1.43,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 0,
+        "sitelinks": 8
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.7657,
+        7.8934
+      ],
+      "foule": "confidentiel",
+      "id": "Q15707827",
+      "nom": "parc national de Hat Nopparatthara-Mu Ko Phi Phi",
+      "score": 1.43,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 0,
+        "sitelinks": 8
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        97.8667,
+        9.4167
+      ],
+      "foule": "confidentiel",
+      "id": "Q25046183",
+      "nom": "Mu Ko Surin National Park",
+      "score": 1.81,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 1,
+        "mentions": 0,
+        "sitelinks": 15
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.211,
+        20.0491
+      ],
+      "foule": "confidentiel",
+      "id": "Q2671098",
+      "nom": "Pak Ou Caves",
+      "score": 1.72,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "sitelinks": 13
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.9913,
+        19.7488
+      ],
+      "foule": "confidentiel",
+      "id": "Q2584261",
+      "nom": "Kuang Si",
+      "score": 2.15,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "sitelinks": 26
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.1398,
+        12.9511
+      ],
+      "foule": "confidentiel",
+      "id": "Q4018495",
+      "nom": "Wat Banan",
+      "score": 1.43,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "sitelinks": 8
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8796,
+        13.4462
+      ],
+      "foule": "confidentiel",
+      "id": "Q1092616",
+      "nom": "ស្ពានថ្ម",
+      "score": 1.67,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "sitelinks": 12
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1019,
+        13.5648
+      ],
+      "foule": "confidentiel",
+      "id": "Q1092603",
+      "nom": "ក្បាលស្ពាន",
+      "score": 1.72,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "sitelinks": 13
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        103.9458,
+        13.5396
+      ],
+      "foule": "confidentiel",
+      "id": "Q5025157",
+      "nom": "Landmine Museum",
+      "score": 1.17,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "sitelinks": 5
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        103.609,
+        10.675
+      ],
+      "foule": "confidentiel",
+      "id": "Q24745",
+      "nom": "Kbal Chhay Waterfall",
+      "score": 1.27,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "sitelinks": 6
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        97.6684,
+        16.8245
+      ],
+      "foule": "confidentiel",
+      "id": "Q27701173",
+      "nom": "ဇွဲကပင်​​တောင်​",
+      "score": 1.56,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "sitelinks": 10
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2636,
+        13.8679
+      ],
+      "foule": "confidentiel",
+      "id": "Q7711563",
+      "nom": "သရက်ချောင်း",
+      "score": 1.35,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "sitelinks": 7
+      },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "site_archeo",
+      "coord": [
+        103.8333,
+        13.4333
+      ],
+      "foule": "confidentiel",
+      "id": "Q163607",
+      "nom": "Angkor",
+      "score": 2.95,
+      "tier": "C",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "sitelinks": 91
+      },
+      "verifie": "2026-12-11"
     }
   ],
   "slug": "thailande",

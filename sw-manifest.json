@@ -1,5 +1,5 @@
 {
-  "empreinte": "1125255a355e",
+  "empreinte": "e8d3d54194a8",
   "fichiers": [
     {
       "chemin": "app/basemap/cambodge-natural-earth.geojson",
@@ -253,13 +253,13 @@
     },
     {
       "chemin": "data/cambodge-exclusions.json",
-      "octets": 82962,
-      "sha256": "29bd9fc5d25ae374"
+      "octets": 83314,
+      "sha256": "f759b96f7471a861"
     },
     {
       "chemin": "data/cambodge/audit.json",
-      "octets": 142,
-      "sha256": "cb890a1574fdf157"
+      "octets": 464,
+      "sha256": "3928d624383762f4"
     },
     {
       "chemin": "data/cambodge/categories.json",
@@ -268,8 +268,8 @@
     },
     {
       "chemin": "data/cambodge/certificat.json",
-      "octets": 2556,
-      "sha256": "38e1691440fbb771"
+      "octets": 2470,
+      "sha256": "f983563ae152b145"
     },
     {
       "chemin": "data/cambodge/img/q1015194-1600.avif",
@@ -1549,12 +1549,12 @@
     {
       "chemin": "data/cambodge/meta.json",
       "octets": 563,
-      "sha256": "bb06f691378c31c8"
+      "sha256": "1c5d7c49967a2e76"
     },
     {
       "chemin": "data/cambodge/offline-tiles.json",
-      "octets": 60234,
-      "sha256": "843af1d0d74e3159"
+      "octets": 60258,
+      "sha256": "c70ac9934ce23db8"
     },
     {
       "chemin": "data/cambodge/plans.json",
@@ -1623,23 +1623,23 @@
     },
     {
       "chemin": "data/cambodge/poi-full.json",
-      "octets": 412406,
-      "sha256": "2cf59001bc5234d5"
+      "octets": 413701,
+      "sha256": "6dfc1b9167067d2e"
     },
     {
       "chemin": "data/cambodge/poi-lite.json",
-      "octets": 160252,
-      "sha256": "a4b4e5a5242b905d"
+      "octets": 160831,
+      "sha256": "917c0a33140d0561"
     },
     {
       "chemin": "data/certificat.json",
-      "octets": 2556,
-      "sha256": "38e1691440fbb771"
+      "octets": 2470,
+      "sha256": "f983563ae152b145"
     },
     {
       "chemin": "data/destinations.json",
-      "octets": 972,
-      "sha256": "7d6ade9de539cb2d"
+      "octets": 2536,
+      "sha256": "de9cb588578baf5b"
     },
     {
       "chemin": "data/thailande-exclusions.json",
@@ -1648,13 +1648,13 @@
     },
     {
       "chemin": "data/thailande/audit.json",
-      "octets": 143,
-      "sha256": "db9defb8dc425143"
+      "octets": 895,
+      "sha256": "698c9dc3359cc5ae"
     },
     {
       "chemin": "data/thailande/certificat.json",
-      "octets": 3331,
-      "sha256": "0260b3c61d70b187"
+      "octets": 2656,
+      "sha256": "09a209d1febf9d12"
     },
     {
       "chemin": "data/thailande/img/q101529985-320.avif",
@@ -2180,6 +2180,11 @@
       "chemin": "data/thailande/img/q13018175-320.avif",
       "octets": 6413,
       "sha256": "1419b258b3e11314"
+    },
+    {
+      "chemin": "data/thailande/img/q13018177-320.avif",
+      "octets": 9133,
+      "sha256": "4728ddd2a4bae4a6"
     },
     {
       "chemin": "data/thailande/img/q13018179-320.avif",
@@ -4792,6 +4797,11 @@
       "sha256": "10ca8f7cc9042f70"
     },
     {
+      "chemin": "data/thailande/img/q4856189-320.avif",
+      "octets": 6917,
+      "sha256": "31927129623495a1"
+    },
+    {
       "chemin": "data/thailande/img/q4889510-320.avif",
       "octets": 10988,
       "sha256": "21aead2fb6c8387c"
@@ -5862,6 +5872,11 @@
       "sha256": "df6b3544c8c11339"
     },
     {
+      "chemin": "data/thailande/img/q7530338-320.avif",
+      "octets": 7758,
+      "sha256": "7a3c1d4ab32b3c32"
+    },
+    {
       "chemin": "data/thailande/img/q7594781-320.avif",
       "octets": 8765,
       "sha256": "2abbc1cb629fce27"
@@ -6104,37 +6119,77 @@
     {
       "chemin": "data/thailande/meta.json",
       "octets": 1039,
-      "sha256": "30a36d1af8ffd117"
+      "sha256": "8d1797cf79890c34"
     },
     {
       "chemin": "data/thailande/offline-tiles.json",
-      "octets": 239701,
-      "sha256": "76c4056c5d833881"
+      "octets": 241501,
+      "sha256": "83300506ab444872"
     },
     {
       "chemin": "data/thailande/poi-full.json",
-      "octets": 979741,
-      "sha256": "aabf5a39e60dd3cc"
+      "octets": 987947,
+      "sha256": "924483fd3c2f837e"
     },
     {
       "chemin": "data/thailande/poi-lite.json",
-      "octets": 338335,
-      "sha256": "d278931e822436eb"
+      "octets": 341732,
+      "sha256": "33d5b2bc4ba5e948"
     },
     {
       "chemin": "data/vietnam-exclusions.json",
-      "octets": 14206,
-      "sha256": "618fec77657ae39d"
+      "octets": 14741,
+      "sha256": "54b927f268850336"
     },
     {
       "chemin": "data/vietnam/audit.json",
-      "octets": 142,
-      "sha256": "cda2c3028bd1e0bd"
+      "octets": 814,
+      "sha256": "9545f991eb4f7a00"
     },
     {
       "chemin": "data/vietnam/certificat.json",
-      "octets": 3063,
-      "sha256": "04f93798bd36a25e"
+      "octets": 3234,
+      "sha256": "b1ed625502080e12"
+    },
+    {
+      "chemin": "data/vietnam/img/q1005868-320.avif",
+      "octets": 10560,
+      "sha256": "a0ee9f2b6c7bd934"
+    },
+    {
+      "chemin": "data/vietnam/img/q1048345-320.avif",
+      "octets": 4055,
+      "sha256": "d994cdf3285b9ca6"
+    },
+    {
+      "chemin": "data/vietnam/img/q1048785-320.avif",
+      "octets": 5902,
+      "sha256": "85c4e460d36f3d96"
+    },
+    {
+      "chemin": "data/vietnam/img/q1055897-320.avif",
+      "octets": 9737,
+      "sha256": "2b0e46491080e279"
+    },
+    {
+      "chemin": "data/vietnam/img/q1063916-320.avif",
+      "octets": 9395,
+      "sha256": "6a994ee7de83fbfa"
+    },
+    {
+      "chemin": "data/vietnam/img/q1063916-800.avif",
+      "octets": 54961,
+      "sha256": "d501fdb405905dfa"
+    },
+    {
+      "chemin": "data/vietnam/img/q1069757-320.avif",
+      "octets": 8832,
+      "sha256": "773edc5686b08eec"
+    },
+    {
+      "chemin": "data/vietnam/img/q10743287-320.avif",
+      "octets": 5590,
+      "sha256": "aa0f527cb9208119"
     },
     {
       "chemin": "data/vietnam/img/q10743440-320.avif",
@@ -6142,9 +6197,349 @@
       "sha256": "e1858bb062f7fbc6"
     },
     {
+      "chemin": "data/vietnam/img/q10748576-320.avif",
+      "octets": 9434,
+      "sha256": "863a135860c9205e"
+    },
+    {
+      "chemin": "data/vietnam/img/q10748576-800.avif",
+      "octets": 50232,
+      "sha256": "9c08766dfcfdec48"
+    },
+    {
+      "chemin": "data/vietnam/img/q10771972-320.avif",
+      "octets": 7921,
+      "sha256": "8d0e857f039c427f"
+    },
+    {
+      "chemin": "data/vietnam/img/q10771972-800.avif",
+      "octets": 44712,
+      "sha256": "7b38655f296d8bbb"
+    },
+    {
+      "chemin": "data/vietnam/img/q10796763-320.avif",
+      "octets": 10237,
+      "sha256": "bec02c9b445c00a1"
+    },
+    {
+      "chemin": "data/vietnam/img/q10800904-320.avif",
+      "octets": 9052,
+      "sha256": "56a5febb068aa716"
+    },
+    {
+      "chemin": "data/vietnam/img/q10810559-320.avif",
+      "octets": 4881,
+      "sha256": "283614c63ae35832"
+    },
+    {
+      "chemin": "data/vietnam/img/q10810559-800.avif",
+      "octets": 28021,
+      "sha256": "c858be20fd6badc1"
+    },
+    {
+      "chemin": "data/vietnam/img/q1088224-320.avif",
+      "octets": 9649,
+      "sha256": "9d659860caf81516"
+    },
+    {
+      "chemin": "data/vietnam/img/q1091048-320.avif",
+      "octets": 10696,
+      "sha256": "054fa2610268c6a2"
+    },
+    {
+      "chemin": "data/vietnam/img/q1091054-1600.avif",
+      "octets": 183329,
+      "sha256": "cf4067cca6168fb5"
+    },
+    {
+      "chemin": "data/vietnam/img/q1091054-320.avif",
+      "octets": 10593,
+      "sha256": "abddfc1f8e28db49"
+    },
+    {
+      "chemin": "data/vietnam/img/q1091054-800.avif",
+      "octets": 47804,
+      "sha256": "f5ef26a1c17f8285"
+    },
+    {
+      "chemin": "data/vietnam/img/q1134517-320.avif",
+      "octets": 4152,
+      "sha256": "9bf17fba59954102"
+    },
+    {
+      "chemin": "data/vietnam/img/q1137913-320.avif",
+      "octets": 6828,
+      "sha256": "fbbaa6ab3c5f8f88"
+    },
+    {
+      "chemin": "data/vietnam/img/q1186292-1600.avif",
+      "octets": 177925,
+      "sha256": "145e7e6399172837"
+    },
+    {
+      "chemin": "data/vietnam/img/q1186292-320.avif",
+      "octets": 8609,
+      "sha256": "613f6969cd0e7e52"
+    },
+    {
+      "chemin": "data/vietnam/img/q1186292-800.avif",
+      "octets": 40310,
+      "sha256": "75742255cf8299e7"
+    },
+    {
+      "chemin": "data/vietnam/img/q1202019-320.avif",
+      "octets": 11482,
+      "sha256": "c4b1bf7cd460843e"
+    },
+    {
+      "chemin": "data/vietnam/img/q1202019-800.avif",
+      "octets": 45271,
+      "sha256": "e4021db5f64375e8"
+    },
+    {
+      "chemin": "data/vietnam/img/q1258339-320.avif",
+      "octets": 5880,
+      "sha256": "b5698a137672d806"
+    },
+    {
+      "chemin": "data/vietnam/img/q1359941-1600.avif",
+      "octets": 147400,
+      "sha256": "355a57b788762c5e"
+    },
+    {
+      "chemin": "data/vietnam/img/q1359941-320.avif",
+      "octets": 10996,
+      "sha256": "0054b06f7cd48af2"
+    },
+    {
+      "chemin": "data/vietnam/img/q1359941-800.avif",
+      "octets": 45719,
+      "sha256": "b753503a3f0efddc"
+    },
+    {
+      "chemin": "data/vietnam/img/q1421202-320.avif",
+      "octets": 7195,
+      "sha256": "ff85424a0dbe54b0"
+    },
+    {
+      "chemin": "data/vietnam/img/q1421202-800.avif",
+      "octets": 50116,
+      "sha256": "8358d5be675f5c50"
+    },
+    {
+      "chemin": "data/vietnam/img/q1536917-320.avif",
+      "octets": 7280,
+      "sha256": "4e311adba8053518"
+    },
+    {
+      "chemin": "data/vietnam/img/q1537215-320.avif",
+      "octets": 9032,
+      "sha256": "f2348e16e94adf68"
+    },
+    {
+      "chemin": "data/vietnam/img/q1537215-800.avif",
+      "octets": 54278,
+      "sha256": "ccd0a6bf3d6e4b00"
+    },
+    {
+      "chemin": "data/vietnam/img/q1749057-320.avif",
+      "octets": 5768,
+      "sha256": "a207c2a07148f89d"
+    },
+    {
+      "chemin": "data/vietnam/img/q1749599-320.avif",
+      "octets": 3700,
+      "sha256": "a293108029e3118d"
+    },
+    {
+      "chemin": "data/vietnam/img/q1749599-800.avif",
+      "octets": 22464,
+      "sha256": "c1eb79e26d8111eb"
+    },
+    {
+      "chemin": "data/vietnam/img/q190060-320.avif",
+      "octets": 7603,
+      "sha256": "a0d6de6d5ba302fa"
+    },
+    {
+      "chemin": "data/vietnam/img/q190060-800.avif",
+      "octets": 49736,
+      "sha256": "cef983ce24aa69c3"
+    },
+    {
+      "chemin": "data/vietnam/img/q1923783-320.avif",
+      "octets": 10189,
+      "sha256": "1e03876cd1697deb"
+    },
+    {
+      "chemin": "data/vietnam/img/q1923783-800.avif",
+      "octets": 46147,
+      "sha256": "a6a8bb48f4cd33dd"
+    },
+    {
+      "chemin": "data/vietnam/img/q1968747-320.avif",
+      "octets": 4693,
+      "sha256": "a3edf53da80a3c93"
+    },
+    {
+      "chemin": "data/vietnam/img/q1968747-800.avif",
+      "octets": 20968,
+      "sha256": "4cf58aff4ef8cf8a"
+    },
+    {
+      "chemin": "data/vietnam/img/q206219-320.avif",
+      "octets": 4115,
+      "sha256": "9d49cbb21bf5b82e"
+    },
+    {
+      "chemin": "data/vietnam/img/q206219-800.avif",
+      "octets": 21719,
+      "sha256": "35a52ed0956ca574"
+    },
+    {
+      "chemin": "data/vietnam/img/q2344822-320.avif",
+      "octets": 11652,
+      "sha256": "57e65292447e06a6"
+    },
+    {
+      "chemin": "data/vietnam/img/q2344822-800.avif",
+      "octets": 53189,
+      "sha256": "9e06400da6cc8c9b"
+    },
+    {
+      "chemin": "data/vietnam/img/q23513-1600.avif",
+      "octets": 153194,
+      "sha256": "98c77379f35cc80c"
+    },
+    {
+      "chemin": "data/vietnam/img/q23513-320.avif",
+      "octets": 9866,
+      "sha256": "9070205835eab95e"
+    },
+    {
+      "chemin": "data/vietnam/img/q23513-800.avif",
+      "octets": 41320,
+      "sha256": "3cb2d4cc52f47412"
+    },
+    {
+      "chemin": "data/vietnam/img/q2421186-320.avif",
+      "octets": 6907,
+      "sha256": "12a61c11a36ef2c3"
+    },
+    {
+      "chemin": "data/vietnam/img/q2421186-800.avif",
+      "octets": 36284,
+      "sha256": "c57568f384eced50"
+    },
+    {
       "chemin": "data/vietnam/img/q2756351-320.avif",
       "octets": 9128,
       "sha256": "c7ccf0acf4a09d81"
+    },
+    {
+      "chemin": "data/vietnam/img/q277837-320.avif",
+      "octets": 7147,
+      "sha256": "b31491a300b129c2"
+    },
+    {
+      "chemin": "data/vietnam/img/q286546-320.avif",
+      "octets": 6577,
+      "sha256": "6f053b5caf7792c2"
+    },
+    {
+      "chemin": "data/vietnam/img/q286546-800.avif",
+      "octets": 52474,
+      "sha256": "a32b1c94c37004b0"
+    },
+    {
+      "chemin": "data/vietnam/img/q2930683-320.avif",
+      "octets": 8943,
+      "sha256": "5676a72a47d28540"
+    },
+    {
+      "chemin": "data/vietnam/img/q2942901-320.avif",
+      "octets": 6458,
+      "sha256": "afd7440111620869"
+    },
+    {
+      "chemin": "data/vietnam/img/q30744118-320.avif",
+      "octets": 4733,
+      "sha256": "94736823c762e219"
+    },
+    {
+      "chemin": "data/vietnam/img/q30744118-800.avif",
+      "octets": 18573,
+      "sha256": "d3a5311b619e8f1f"
+    },
+    {
+      "chemin": "data/vietnam/img/q3162430-320.avif",
+      "octets": 11874,
+      "sha256": "503cccd04a8d2a10"
+    },
+    {
+      "chemin": "data/vietnam/img/q3360457-320.avif",
+      "octets": 10370,
+      "sha256": "f041beaf5b7f08da"
+    },
+    {
+      "chemin": "data/vietnam/img/q3360457-800.avif",
+      "octets": 48538,
+      "sha256": "6402ccf142c1dbb4"
+    },
+    {
+      "chemin": "data/vietnam/img/q3360468-320.avif",
+      "octets": 8438,
+      "sha256": "6738db7fe64833cb"
+    },
+    {
+      "chemin": "data/vietnam/img/q3395915-320.avif",
+      "octets": 9809,
+      "sha256": "e3a5054a0c44d64d"
+    },
+    {
+      "chemin": "data/vietnam/img/q3395915-800.avif",
+      "octets": 44018,
+      "sha256": "e507b0477e54efa7"
+    },
+    {
+      "chemin": "data/vietnam/img/q3517494-320.avif",
+      "octets": 9764,
+      "sha256": "1491817c214d1f4d"
+    },
+    {
+      "chemin": "data/vietnam/img/q3517494-800.avif",
+      "octets": 40083,
+      "sha256": "7964aacadf238f57"
+    },
+    {
+      "chemin": "data/vietnam/img/q3654706-320.avif",
+      "octets": 6041,
+      "sha256": "900ad7ad545d62ca"
+    },
+    {
+      "chemin": "data/vietnam/img/q3798365-320.avif",
+      "octets": 8120,
+      "sha256": "bbe35ffc175a0b24"
+    },
+    {
+      "chemin": "data/vietnam/img/q3895701-320.avif",
+      "octets": 6282,
+      "sha256": "75d02ca98b3f989f"
+    },
+    {
+      "chemin": "data/vietnam/img/q391406-1600.avif",
+      "octets": 153959,
+      "sha256": "19128748acc9d55b"
+    },
+    {
+      "chemin": "data/vietnam/img/q391406-320.avif",
+      "octets": 9134,
+      "sha256": "4cc2e71f297cab4e"
+    },
+    {
+      "chemin": "data/vietnam/img/q391406-800.avif",
+      "octets": 44291,
+      "sha256": "716fa1a4a62ab299"
     },
     {
       "chemin": "data/vietnam/img/q428129-1600.avif",
@@ -6162,9 +6557,94 @@
       "sha256": "bed62e874cf48610"
     },
     {
+      "chemin": "data/vietnam/img/q43171-320.avif",
+      "octets": 8604,
+      "sha256": "ce5d5dc201987c9d"
+    },
+    {
+      "chemin": "data/vietnam/img/q43171-800.avif",
+      "octets": 42990,
+      "sha256": "72f05fb5e5da5d02"
+    },
+    {
+      "chemin": "data/vietnam/img/q4448947-320.avif",
+      "octets": 10340,
+      "sha256": "3ef99aa6f2525ab6"
+    },
+    {
+      "chemin": "data/vietnam/img/q44889-320.avif",
+      "octets": 7426,
+      "sha256": "a85d544772c5181b"
+    },
+    {
+      "chemin": "data/vietnam/img/q44889-800.avif",
+      "octets": 35561,
+      "sha256": "7ee39f7ec86e720e"
+    },
+    {
+      "chemin": "data/vietnam/img/q478280-320.avif",
+      "octets": 7254,
+      "sha256": "2222978a4858e38c"
+    },
+    {
+      "chemin": "data/vietnam/img/q478280-800.avif",
+      "octets": 49323,
+      "sha256": "8d4f6b0c4587b70d"
+    },
+    {
+      "chemin": "data/vietnam/img/q5370148-320.avif",
+      "octets": 9686,
+      "sha256": "080378754268fd9c"
+    },
+    {
+      "chemin": "data/vietnam/img/q5370414-320.avif",
+      "octets": 8502,
+      "sha256": "e58120c39e304b04"
+    },
+    {
+      "chemin": "data/vietnam/img/q600269-320.avif",
+      "octets": 11101,
+      "sha256": "30510852691c436c"
+    },
+    {
+      "chemin": "data/vietnam/img/q600269-800.avif",
+      "octets": 45711,
+      "sha256": "c5dc6e3ab9264f36"
+    },
+    {
+      "chemin": "data/vietnam/img/q6121304-320.avif",
+      "octets": 10275,
+      "sha256": "1e2914f426b7a456"
+    },
+    {
+      "chemin": "data/vietnam/img/q6121304-800.avif",
+      "octets": 48242,
+      "sha256": "865905bc91674129"
+    },
+    {
+      "chemin": "data/vietnam/img/q649680-320.avif",
+      "octets": 8842,
+      "sha256": "4b5ff6cb8ae82951"
+    },
+    {
+      "chemin": "data/vietnam/img/q649680-800.avif",
+      "octets": 44268,
+      "sha256": "e89c8a79423230e9"
+    },
+    {
+      "chemin": "data/vietnam/img/q6940790-320.avif",
+      "octets": 8796,
+      "sha256": "63a60099185f7523"
+    },
+    {
       "chemin": "data/vietnam/img/q6941045-320.avif",
       "octets": 7941,
       "sha256": "ace5a32f9a1d5657"
+    },
+    {
+      "chemin": "data/vietnam/img/q6983802-320.avif",
+      "octets": 7382,
+      "sha256": "d0942b6d279deaae"
     },
     {
       "chemin": "data/vietnam/img/q703871-320.avif",
@@ -6177,31 +6657,131 @@
       "sha256": "aa00ba9b20a8ff40"
     },
     {
+      "chemin": "data/vietnam/img/q7168306-320.avif",
+      "octets": 9316,
+      "sha256": "356ff8cef8ee0474"
+    },
+    {
+      "chemin": "data/vietnam/img/q7168306-800.avif",
+      "octets": 51090,
+      "sha256": "c2fcaa6344119e67"
+    },
+    {
+      "chemin": "data/vietnam/img/q7481070-320.avif",
+      "octets": 11808,
+      "sha256": "8e248fbee3dce384"
+    },
+    {
+      "chemin": "data/vietnam/img/q7481070-800.avif",
+      "octets": 47315,
+      "sha256": "adfad0e51b04d77a"
+    },
+    {
+      "chemin": "data/vietnam/img/q7481171-320.avif",
+      "octets": 10717,
+      "sha256": "07e5633e994c5a9c"
+    },
+    {
+      "chemin": "data/vietnam/img/q7682043-320.avif",
+      "octets": 10483,
+      "sha256": "5ef641360d96380d"
+    },
+    {
+      "chemin": "data/vietnam/img/q7818621-320.avif",
+      "octets": 8112,
+      "sha256": "6cf586c245cc9825"
+    },
+    {
+      "chemin": "data/vietnam/img/q782099-320.avif",
+      "octets": 9026,
+      "sha256": "d31ee03278bc180a"
+    },
+    {
+      "chemin": "data/vietnam/img/q782099-800.avif",
+      "octets": 48178,
+      "sha256": "2d7377308122ad51"
+    },
+    {
       "chemin": "data/vietnam/img/q7928536-320.avif",
       "octets": 9896,
       "sha256": "453a57233c08616d"
     },
     {
+      "chemin": "data/vietnam/img/q7932540-320.avif",
+      "octets": 6295,
+      "sha256": "82461450ca2f765b"
+    },
+    {
+      "chemin": "data/vietnam/img/q798059-320.avif",
+      "octets": 7908,
+      "sha256": "603fa72d1ba96757"
+    },
+    {
+      "chemin": "data/vietnam/img/q864767-320.avif",
+      "octets": 8385,
+      "sha256": "8de45377e3ce1488"
+    },
+    {
+      "chemin": "data/vietnam/img/q864770-320.avif",
+      "octets": 9803,
+      "sha256": "e8c91c3166bf6f70"
+    },
+    {
+      "chemin": "data/vietnam/img/q864770-800.avif",
+      "octets": 45873,
+      "sha256": "74d443552d38c9f6"
+    },
+    {
+      "chemin": "data/vietnam/img/q874234-1600.avif",
+      "octets": 131820,
+      "sha256": "37c88743bab29885"
+    },
+    {
+      "chemin": "data/vietnam/img/q874234-320.avif",
+      "octets": 6877,
+      "sha256": "8e9775bcc7676520"
+    },
+    {
+      "chemin": "data/vietnam/img/q874234-800.avif",
+      "octets": 35424,
+      "sha256": "f06c7698e05d1a5a"
+    },
+    {
+      "chemin": "data/vietnam/img/q975568-1600.avif",
+      "octets": 176418,
+      "sha256": "e607a34aabbf313b"
+    },
+    {
+      "chemin": "data/vietnam/img/q975568-320.avif",
+      "octets": 9323,
+      "sha256": "0736037a2540b872"
+    },
+    {
+      "chemin": "data/vietnam/img/q975568-800.avif",
+      "octets": 44810,
+      "sha256": "1b0db896afa0ad7b"
+    },
+    {
       "chemin": "data/vietnam/meta.json",
-      "octets": 839,
-      "sha256": "cfab6bdcd1909cd4"
+      "octets": 840,
+      "sha256": "fd50a22fcd81d24a"
     },
     {
       "chemin": "data/vietnam/offline-tiles.json",
-      "octets": 146811,
-      "sha256": "2a8f1be8e4b5960e"
+      "octets": 147363,
+      "sha256": "39e51fc32adcb8f0"
     },
     {
       "chemin": "data/vietnam/poi-full.json",
-      "octets": 168538,
-      "sha256": "2d2ed72d752965ec"
+      "octets": 220931,
+      "sha256": "da184e69d8ff82d7"
     },
     {
       "chemin": "data/vietnam/poi-lite.json",
-      "octets": 72407,
-      "sha256": "f4bae914973ce6fb"
+      "octets": 76562,
+      "sha256": "2c42dde228cd1a77"
     }
   ],
-  "total_octets": 37542933,
+  "total_octets": 40889154,
   "version": "2026-12-11"
 }

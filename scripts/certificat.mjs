@@ -98,7 +98,11 @@ export function calculerCertificat({ master, pool, listings = [], saturation = n
     libelle: 'Entités notables du vivier publiées',
     valeur: `${notablesPresents.length}/${notables.length}`,
     ok: notables.length > 0 && notablesPresents.length === notables.length,
-    detail: notables.filter((e) => !notablesPresents.includes(e)).slice(0, 10).map((e) => `absente : ${e.nom}`),
+    // une absence silencieuse est un défaut : chaque notable manquante porte son motif
+    detail: notables
+      .filter((e) => !notablesPresents.includes(e))
+      .slice(0, 20)
+      .map((e) => `absente : ${e.nom} (${e.id}, ${e.sitelinks ?? 0} éditions)`),
   });
 
   const gain = saturation?.gain ?? null;
@@ -106,7 +110,12 @@ export function calculerCertificat({ master, pool, listings = [], saturation = n
     id: 'saturation',
     bloquant: true,
     libelle: 'Saturation du corpus (candidats notables)',
-    valeur: gain === null ? 'non mesurée' : `+${gain.toFixed(1)} % sur ${saturation.fenetre} pages`,
+    valeur:
+      gain === null
+        ? 'non mesurée'
+        : `${gain >= 0 ? '+' : ''}${gain.toFixed(1)} % sur ${saturation.fenetre} pages` +
+          (saturation.pages ? ` (${saturation.pages} pages collectées)` : '') +
+          (saturation.converge ? ' — convergé' : ' — non convergent'),
     ok: gain !== null && gain < 2,
     detail:
       gain === null
@@ -224,8 +233,36 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   let khmer = null;
   if (dossier && existsSync(join(dossier, 'campagne.json'))) {
     const c = JSON.parse(readFileSync(join(dossier, 'campagne.json'), 'utf8'));
-    if (c.saturation) saturation = { gain: c.saturation.dernier_gain ?? null, fenetre: c.saturation.fenetre ?? 500 };
     if (c.khmer) khmer = c.khmer;
+  }
+
+  // La saturation se **mesure** sur le journal, pas seulement quand la campagne s'est
+  // arrêtée d'elle-même : le certificat thaïlandais affichait « non mesurée » sur un run de
+  // 626 pages. On reprend la même régression que le tableau de bord (fenêtre, R²).
+  if (dossier && existsSync(join(dossier, 'events.jsonl'))) {
+    try {
+      const { construireSeries } = await import('../tools/series.mjs');
+      const evenements = readFileSync(join(dossier, 'events.jsonl'), 'utf8')
+        .split('\n')
+        .filter(Boolean)
+        .map((l) => JSON.parse(l));
+      const doc = construireSeries(evenements, { budget: null });
+      const s2 = doc.saturation;
+      if (doc.total_pages > 0) {
+        saturation = {
+          gain: s2.pente === null ? null : Number((s2.pente * 100).toFixed(2)),
+          pente: s2.pente,
+          r2: s2.r2,
+          fenetre: s2.fenetre,
+          pages: doc.total_pages,
+          converge: s2.converge,
+          seuil: s2.seuil,
+          mesuree: s2.pente !== null,
+        };
+      }
+    } catch {
+      /* journal illisible : la ligne restera « non mesurée », ce qui est exact */
+    }
   }
 
   const { listings } = await listingsLieu({ cache: join(RACINE, '.cache', 'wikivoyage') });

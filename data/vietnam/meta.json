@@ -33,7 +33,7 @@
       "z_min": 6
     },
     {
-      "count": 1078,
+      "count": 1101,
       "id": "zones",
       "z_max": 14,
       "z_min": 12
@@ -42,16 +42,16 @@
   "slug": "vietnam",
   "stats": {
     "sans_coord": 0,
-    "sans_media": 392,
-    "sans_resume": 393,
+    "sans_media": 330,
+    "sans_resume": 343,
     "tiers": {
-      "A": 8,
+      "A": 11,
       "B": 31,
-      "C": 359
+      "C": 364
     },
-    "total": 398,
-    "unesco": 0
+    "total": 406,
+    "unesco": 3
   },
-  "tuiles_total": 6374,
+  "tuiles_total": 6397,
   "version": "1.0"
 }

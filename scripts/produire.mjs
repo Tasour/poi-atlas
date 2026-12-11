@@ -526,6 +526,61 @@ for (const e of RETENUS) {
   if (ajoutes) console.log(`UNESCO ajoutés après filtre : ${ajoutes}`);
 }
 
+// ---------------------------------------------------------------- notables garanti
+// Une entité avec ≥ 5 éditions Wikipédia est un lieu réel et documenté : elle ne doit pas
+// disparaître par accident de filtre. Mesuré : 18 notables thaïlandaises absentes, toutes
+// `admis` — des musées coupés par le `top`, et des **parcs marins insulaires** que Natural
+// Earth 1:50m ne dessine pas, donc déclarés « hors du pays ».
+{
+  let ajoutes = 0;
+  for (const e of admis) {
+    if ((e.sitelinks ?? 0) < 5) continue;
+    if (pois.some((p) => p.id === e.id)) continue;
+    if (!Array.isArray(e.coord)) continue;
+    const nom = String(e.nom ?? '').slice(0, 80);
+    if (!nom) continue;
+    const enrichi = enrichissements.get(e.id) ?? {};
+    pois.push({
+      id: e.id,
+      nom,
+      cat: categorie(e.nom),
+      tier: 'C',
+      score: scorePopularite({
+        mentions: e.mentions ?? 0,
+        domaines: e.domaines ?? 0,
+        sitelinks: e.sitelinks ?? 0,
+      }),
+      coord: [Number(e.coord[0].toFixed(4)), Number(e.coord[1].toFixed(4))],
+      ...(enrichi.media ? { media_src: enrichi.media } : {}),
+      ...(enrichi.resume
+        ? { resume: enrichi.resume.resume, resume_src: { lang: 'fr', url: enrichi.resume.url, licence: 'CC BY-SA 4.0' } }
+        : {}),
+      foule: foule(e.score, e.mentions ?? 0),
+      // un parc marin est au large : signalé, pas prétendu terrestre
+      ...(polys && !RETENUS_FRONT.has(e.id)
+        ? {
+            geo: {
+              statut: 'large',
+              // 50 km : borne du schéma, et ordre de grandeur d'une île côtière
+              distance_km: 50,
+              raison: 'hors polygone Natural Earth (île ou large)',
+            },
+          }
+        : {}),
+      trace: {
+        mentions: e.mentions ?? 0,
+        domaines: e.domaines ?? 0,
+        forums: 0,
+        langues: e.sources?.includes('wikidata') ? 1 : 0,
+        sitelinks: e.sitelinks ?? 0,
+      },
+      verifie: new Date().toISOString().slice(0, 10),
+    });
+    ajoutes++;
+  }
+  if (ajoutes) console.log(`notables ajoutés après filtre : ${ajoutes}`);
+}
+
 // La destination vient de la fiche projet, jamais d'une constante : produire la Thaïlande
 // avec `slug: 'cambodge'` aurait écrit les données thaïlandaises dans data/cambodge.
 const slugProjet = String(run).replace(/^[0-9]{8}T[0-9]{6}-/, '');

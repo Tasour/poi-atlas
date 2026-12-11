@@ -1,13 +1,13 @@
 {
  "genere_le": "2026-12-11",
- "slug": "thailande",
+ "slug": "vietnam",
  "complet": false,
  "lignes": [
   {
    "id": "unesco",
    "bloquant": true,
    "libelle": "Sites UNESCO sur la carte",
-   "valeur": "12/12",
+   "valeur": "9/9",
    "ok": true,
    "detail": []
   },
@@ -15,36 +15,23 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "252/269",
-   "ok": false,
-   "detail": [
-    "absente : Bank of Thailand Museum",
-    "absente : Chulalongkorn University Museum of Natural History",
-    "absente : Siriraj Medical Museum",
-    "absente : parc national de Mu Ko Ang Thong",
-    "absente : parc national de Mu Ko Phetra",
-    "absente : parc national de Hat Nopparatthara-Mu Ko Phi Phi",
-    "absente : Mu Ko Surin National Park",
-    "absente : Pak Ou Caves",
-    "absente : Kuang Si",
-    "absente : Wat Banan"
-   ]
+   "valeur": "149/149",
+   "ok": true,
+   "detail": []
   },
   {
    "id": "saturation",
    "bloquant": true,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "non mesurée",
+   "valeur": "+2.1 % sur 500 pages (1000 pages collectées) — non convergent",
    "ok": false,
-   "detail": [
-    "le run ne porte pas de mesure de saturation (fenêtre plus longue que la collecte)"
-   ]
+   "detail": []
   },
   {
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "388/388 (100 %)",
+   "valeur": "42/42 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -52,45 +39,29 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "297/388 (77 %)",
+   "valeur": "38/42 (90 %)",
    "ok": true,
    "detail": [
-    "sans image sur Commons : Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat",
-    "sans image sur Commons : Historic Town of Sukhothai and Associated Historic Towns",
-    "sans image sur Commons : complexe forestier de Dong Phayayen-Khao Yai",
-    "sans image sur Commons : complexe des forêts de Kaeng Krachan",
-    "sans image sur Commons : sanctuaires de faune de Thung Yai-Huai Kha Khaeng",
-    "sans image sur Commons : Happyland",
-    "sans image sur Commons : Spirit Cave, Thailand",
-    "sans image sur Commons : Prasat Ta krabey",
-    "sans image sur Commons : parc national de Doi Luang",
-    "sans image sur Commons : Khao Kho National Park"
+    "sans image sur Commons : Grand World",
+    "sans image sur Commons : baie d'Along",
+    "sans image sur Commons : Cat Ba",
+    "sans image sur Commons : Hội An"
    ]
   },
   {
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "3/12 (25 %)",
-   "ok": false,
-   "detail": [
-    "manquant : Angkor",
-    "manquant : Angkor Wat",
-    "manquant : Angkor Wat au lever du soleil.",
-    "manquant : Wat Phnom",
-    "manquant : Angkor National Museum",
-    "manquant : Angkor Botanical Garden",
-    "manquant : Angkor Eye",
-    "manquant : Angkor Pottery Center",
-    "manquant : Angkor Photography Festival: Photography for Change"
-   ]
+   "valeur": "9/9 (100 %)",
+   "ok": true,
+   "detail": []
   }
  ],
  "angles_morts": [
   {
    "id": "listings-hors-vivier",
    "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
-   "valeur": 129
+   "valeur": 132
   },
   {
    "id": "sans-coordonnee",
@@ -101,18 +72,18 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 2403
+   "valeur": 497
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 786,
+   "valeur": 85,
    "exemple": [
-    "Sala Dan Bureau of Monks",
-    "USS LSM-333",
-    "Chao Pho Khao Yai Shrine, Sichang",
-    "Bank of Thailand Museum",
-    "Thai Bank Museum"
+    "Hang Pagoda",
+    "Cua Ong Temple",
+    "Thánh Duyên Pagoda",
+    "Tuan Chau Aquarium",
+    "Ocean Park Ha Long"
    ]
   },
   {

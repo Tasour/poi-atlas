@@ -7,15 +7,36 @@
         107.6,
         14.7
       ],
-      "count": 804,
+      "count": 807,
       "cover": "img/q43473-800.avif",
+      "invalide": {
+        "entites": 807,
+        "exemples": [
+          {
+            "distance_km": 13840.7,
+            "id": "Q2397751",
+            "nom": "Angkor"
+          },
+          {
+            "distance_km": 14070.8,
+            "id": "Q134721311",
+            "nom": "Cambodian Memorial Sites: From centres of repression to places of peace and r…"
+          },
+          {
+            "distance_km": 3.2,
+            "id": "Q4930573",
+            "nom": "parc national de Ream"
+          }
+        ],
+        "hors_pays": 3
+      },
       "maj": "2026-12-11",
       "nom": "Cambodge",
       "slug": "cambodge",
       "tiers": {
-        "A": 24,
+        "A": 26,
         "B": 77,
-        "C": 703
+        "C": 704
       }
     },
     {
@@ -25,15 +46,36 @@
         105.7,
         20.5
       ],
-      "count": 1646,
+      "count": 1664,
       "cover": "img/q630024-800.avif",
+      "invalide": {
+        "entites": 1664,
+        "exemples": [
+          {
+            "distance_km": 29.9,
+            "id": "Q1255783",
+            "nom": "parc national de Mu Ko Ang Thong"
+          },
+          {
+            "distance_km": 18.2,
+            "id": "Q1463394",
+            "nom": "parc national de Mu Ko Phetra"
+          },
+          {
+            "distance_km": 3.6,
+            "id": "Q1551842",
+            "nom": "parc national de Khao Laem Ya - Mu Ko Samet"
+          }
+        ],
+        "hors_pays": 15
+      },
       "maj": "2026-12-11",
       "nom": "Thaïlande",
       "slug": "thailande",
       "tiers": {
         "A": 42,
         "B": 346,
-        "C": 1258
+        "C": 1276
       }
     },
     {
@@ -43,15 +85,36 @@
         109.5,
         23.4
       ],
-      "count": 398,
-      "cover": "img/q428129-800.avif",
+      "count": 406,
+      "cover": "img/q23513-800.avif",
+      "invalide": {
+        "entites": 406,
+        "exemples": [
+          {
+            "distance_km": 12541.3,
+            "id": "Q190128",
+            "nom": "baie d'Along"
+          },
+          {
+            "distance_km": 12531.7,
+            "id": "Q993402",
+            "nom": "Cat Ba"
+          },
+          {
+            "distance_km": 12982.2,
+            "id": "Q36160",
+            "nom": "Hội An"
+          }
+        ],
+        "hors_pays": 8
+      },
       "maj": "2026-12-11",
       "nom": "Viêt Nam",
       "slug": "vietnam",
       "tiers": {
-        "A": 8,
+        "A": 11,
         "B": 31,
-        "C": 359
+        "C": 364
       }
     }
   ],

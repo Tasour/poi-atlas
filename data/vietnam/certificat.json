@@ -7,7 +7,7 @@
    "id": "unesco",
    "bloquant": true,
    "libelle": "Sites UNESCO sur la carte",
-   "valeur": "0/0",
+   "valeur": "9/9",
    "ok": true,
    "detail": []
   },
@@ -15,31 +15,23 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "144/149",
-   "ok": false,
-   "detail": [
-    "absente : chutes de Ban Gioc",
-    "absente : parc national de Mũi Cà Mau",
-    "absente : parc national de Xuân Thủy",
-    "absente : Angkor",
-    "absente : Temple de Preah Vihear"
-   ]
+   "valeur": "149/149",
+   "ok": true,
+   "detail": []
   },
   {
    "id": "saturation",
    "bloquant": true,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "non mesurée",
+   "valeur": "+2.1 % sur 500 pages (1000 pages collectées) — non convergent",
    "ok": false,
-   "detail": [
-    "le run ne porte pas de mesure de saturation (fenêtre plus longue que la collecte)"
-   ]
+   "detail": []
   },
   {
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "39/39 (100 %)",
+   "valeur": "42/42 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -47,37 +39,22 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "2/39 (5 %)",
-   "ok": false,
+   "valeur": "38/42 (90 %)",
+   "ok": true,
    "detail": [
-    "sans image sur Commons : parc national de Phong Nha-Kẻ Bàng",
-    "sans image sur Commons : sanctuaire de Mỹ Sơn",
-    "sans image sur Commons : mausolée de Hô Chi Minh",
-    "sans image sur Commons : pont Japonais",
-    "sans image sur Commons : Pagode au pilier unique",
-    "sans image sur Commons : prison de Hỏa Lò",
-    "sans image sur Commons : pagode de la Dame céleste",
-    "sans image sur Commons : parc national de Ba Bể",
-    "sans image sur Commons : Pagode des Parfums",
-    "sans image sur Commons : parc national de Cuc Phuong"
+    "sans image sur Commons : Grand World",
+    "sans image sur Commons : baie d'Along",
+    "sans image sur Commons : Cat Ba",
+    "sans image sur Commons : Hội An"
    ]
   },
   {
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "1/9 (11 %)",
-   "ok": false,
-   "detail": [
-    "manquant : Angkor",
-    "manquant : Angkor Wat",
-    "manquant : Angkor Wat au lever du soleil.",
-    "manquant : Angkor National Museum",
-    "manquant : Angkor Botanical Garden",
-    "manquant : Angkor Eye",
-    "manquant : Angkor Pottery Center",
-    "manquant : Angkor Photography Festival: Photography for Change"
-   ]
+   "valeur": "9/9 (100 %)",
+   "ok": true,
+   "detail": []
   }
  ],
  "angles_morts": [
@@ -100,13 +77,13 @@
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 97,
+   "valeur": 85,
    "exemple": [
     "Hang Pagoda",
     "Cua Ong Temple",
     "Thánh Duyên Pagoda",
-    "Hội An wreck",
-    "chutes de Ban Gioc"
+    "Tuan Chau Aquarium",
+    "Ocean Park Ha Long"
    ]
   },
   {

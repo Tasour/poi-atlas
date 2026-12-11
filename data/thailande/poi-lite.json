@@ -17294,6 +17294,189 @@
       "id": "osm:node/4144201380",
       "nom": "Air Plane",
       "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.4994,
+        13.7683
+      ],
+      "id": "Q4856189",
+      "nom": "Bank of Thailand Museum",
+      "thumb": "img/q4856189-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.53,
+        13.7375
+      ],
+      "id": "Q13018177",
+      "nom": "Chulalongkorn University Museum of Natural History",
+      "thumb": "img/q13018177-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        100.4858,
+        13.7579
+      ],
+      "id": "Q7530338",
+      "nom": "Siriraj Medical Museum",
+      "thumb": "img/q7530338-320.avif",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.675,
+        9.6228
+      ],
+      "id": "Q1255783",
+      "nom": "parc national de Mu Ko Ang Thong",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        99.5333,
+        6.85
+      ],
+      "id": "Q1463394",
+      "nom": "parc national de Mu Ko Phetra",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        101.4169,
+        12.5908
+      ],
+      "id": "Q1551842",
+      "nom": "parc national de Khao Laem Ya - Mu Ko Samet",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        98.7657,
+        7.8934
+      ],
+      "id": "Q15707827",
+      "nom": "parc national de Hat Nopparatthara-Mu Ko Phi Phi",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        97.8667,
+        9.4167
+      ],
+      "id": "Q25046183",
+      "nom": "Mu Ko Surin National Park",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        102.211,
+        20.0491
+      ],
+      "id": "Q2671098",
+      "nom": "Pak Ou Caves",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        101.9913,
+        19.7488
+      ],
+      "id": "Q2584261",
+      "nom": "Kuang Si",
+      "tier": "C"
+    },
+    {
+      "cat": "temple",
+      "coord": [
+        103.1398,
+        12.9511
+      ],
+      "id": "Q4018495",
+      "nom": "Wat Banan",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        103.8796,
+        13.4462
+      ],
+      "id": "Q1092616",
+      "nom": "ស្ពានថ្ម",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        104.1019,
+        13.5648
+      ],
+      "id": "Q1092603",
+      "nom": "ក្បាលស្ពាន",
+      "tier": "C"
+    },
+    {
+      "cat": "musee",
+      "coord": [
+        103.9458,
+        13.5396
+      ],
+      "id": "Q5025157",
+      "nom": "Landmine Museum",
+      "tier": "C"
+    },
+    {
+      "cat": "nature",
+      "coord": [
+        103.609,
+        10.675
+      ],
+      "id": "Q24745",
+      "nom": "Kbal Chhay Waterfall",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        97.6684,
+        16.8245
+      ],
+      "id": "Q27701173",
+      "nom": "ဇွဲကပင်​​တောင်​",
+      "tier": "C"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        98.2636,
+        13.8679
+      ],
+      "id": "Q7711563",
+      "nom": "သရက်ချောင်း",
+      "tier": "C"
+    },
+    {
+      "cat": "site_archeo",
+      "coord": [
+        103.8333,
+        13.4333
+      ],
+      "id": "Q163607",
+      "nom": "Angkor",
+      "tier": "C"
     }
   ],
   "slug": "thailande",
