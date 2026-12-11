@@ -7,6 +7,7 @@
   ],
   "genere_le": "2026-12-11",
   "nom": "Laos",
+  "nom_en": "Laos",
   "packs": [
     {
       "count": 1599,
@@ -21,7 +22,7 @@
       "z_min": 6
     },
     {
-      "count": 176,
+      "count": 173,
       "id": "zones",
       "z_max": 14,
       "z_min": 12
@@ -30,16 +31,16 @@
   "slug": "laos",
   "stats": {
     "sans_coord": 0,
-    "sans_media": 30,
-    "sans_resume": 44,
+    "sans_media": 27,
+    "sans_resume": 34,
     "tiers": {
-      "A": 4,
-      "B": 6,
-      "C": 43
+      "A": 2,
+      "B": 8,
+      "C": 41
     },
-    "total": 53,
+    "total": 51,
     "unesco": 3
   },
-  "tuiles_total": 3374,
+  "tuiles_total": 3371,
   "version": "1.0"
 }

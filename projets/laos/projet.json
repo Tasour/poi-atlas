@@ -22,40 +22,40 @@
    "nom": "Champasak cultural landscape",
    "qid": "Q3888860",
    "coord": [
-    14.83333333,
-    105.8
+    105.8,
+    14.83333333
    ]
   },
   {
    "nom": "Hin Nam No National Protected Area",
    "qid": "Q5765542",
    "coord": [
-    17.4583,
-    105.9333
+    105.9333,
+    17.4583
    ]
   },
   {
    "nom": "Luang Prabang",
    "qid": "Q190165",
    "coord": [
-    19.89,
-    102.134722222
+    102.134722222,
+    19.89
    ]
   },
   {
    "nom": "parc national de Phong Nha-Kẻ Bàng",
    "qid": "Q23513",
    "coord": [
-    17.533333333,
-    106.15
+    106.15,
+    17.533333333
    ]
   },
   {
    "nom": "Plaine des Jarres",
    "qid": "Q870258",
    "coord": [
-    19.431111111,
-    103.1525
+    103.1525,
+    19.431111111
    ]
   }
  ],

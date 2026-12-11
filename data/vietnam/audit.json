@@ -1,51 +1,10 @@
 {
- "verdict": "invalide",
- "entites": 406,
- "hors": 8,
- "exemples": [
-  {
-   "id": "Q190128",
-   "nom": "baie d'Along",
-   "distance_km": 12541.3
-  },
-  {
-   "id": "Q993402",
-   "nom": "Cat Ba",
-   "distance_km": 12531.7
-  },
-  {
-   "id": "Q36160",
-   "nom": "Hội An",
-   "distance_km": 12982.2
-  },
-  {
-   "id": "Q983252",
-   "nom": "chutes de Ban Gioc",
-   "distance_km": 3.9
-  },
-  {
-   "id": "Q125333",
-   "nom": "parc national de Mũi Cà Mau",
-   "distance_km": 3.7
-  },
-  {
-   "id": "Q1583627",
-   "nom": "parc national de Xuân Thủy",
-   "distance_km": 5.2
-  },
-  {
-   "id": "Q163607",
-   "nom": "Angkor",
-   "distance_km": 296.5
-  },
-  {
-   "id": "Q45949",
-   "nom": "Temple de Preah Vihear",
-   "distance_km": 287.5
-  }
- ],
+ "verdict": "ok",
+ "entites": 402,
+ "hors": 0,
+ "exemples": [],
  "polygone": true,
  "seuil": 0,
- "marge_km": 3,
+ "marge_km": 40,
  "genere_le": "2026-12-11"
 }

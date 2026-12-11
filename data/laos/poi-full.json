@@ -177,6 +177,42 @@
       "verifie": "2026-12-11"
     },
     {
+      "cat": "patrimoine",
+      "coord": [
+        102.1347,
+        19.89
+      ],
+      "foule": "modéré",
+      "id": "Q190165",
+      "media": {
+        "alt": "Photographie de Luang Prabang",
+        "auteur": "Shelly Zohar",
+        "card": "img/q190165-800.avif",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Luang_Prabang,_Laos._III.jpg",
+        "thumb": "img/q190165-320.avif"
+      },
+      "nom": "Luang Prabang",
+      "resume": "Luang Prabang est une ville du Nord du Laos, actuelle capitale de la province de Luang Prabang. Elle fut la capitale royale du Lan Xang du XIVe siècle à 1946. La capitale effective fut Vientiane à partir de 1563, puis, après la séparation du royaume de Luang Prabang et du royaume de Vientiane en 1707, le titre de capitale du Lan Xang fut disputé entre les deux villes.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Luang_Prabang"
+      },
+      "score": 4.57,
+      "tier": "B",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "pageviews_30j": 19932,
+        "sitelinks": 40
+      },
+      "unesco": true,
+      "verifie": "2026-12-11"
+    },
+    {
       "cat": "temple",
       "coord": [
         102.142,
@@ -193,6 +229,12 @@
         "thumb": "img/q7972957-320.avif"
       },
       "nom": "Wat Sen",
+      "resume": "Wat Sen also known as Wat Sene Souk Haram (ວັດແສນສຸກຂາຣາມ) is a Buddhist temple (wat), located in Luang Phrabang, Laos. It is one of several dozen temples in the ancient capital.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Wat_Sen"
+      },
       "score": 3.89,
       "tier": "B",
       "trace": {
@@ -203,6 +245,34 @@
         "pageviews_30j": 177,
         "sitelinks": 10
       },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        105.9333,
+        17.4583
+      ],
+      "foule": "modéré",
+      "id": "Q5765542",
+      "nom": "Hin Nam No National Protected Area",
+      "resume": "Hin Namno National Park is in Boualapha District, Khammouane Province, Laos. The park borders Phong Nha-Kẻ Bàng National Park of Vietnam to the east and Nakai-Nam Theun National Park of Laos to the north. Hin Namno National Park was created by prime ministerial decree in January 2020. It is managed by the Ministry of Agriculture and Forestry (MAF).",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Hin_Namno_National_Park"
+      },
+      "score": 3.7,
+      "tier": "B",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "pageviews_30j": 366,
+        "sitelinks": 40
+      },
+      "unesco": true,
       "verifie": "2026-12-11"
     },
     {
@@ -371,6 +441,12 @@
       "foule": "confidentiel",
       "id": "Q96385539",
       "nom": "Kaysone Phomvihane Museum",
+      "resume": "Kaysone Phomvihane Museum is a memorial named after the first leader of the Lao People's Revolutionary Party. It opened on December 13, 1995, and is located in Vientiane.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Kaysone_Phomvihane_Museum"
+      },
       "score": 2.52,
       "tier": "C",
       "trace": {
@@ -399,6 +475,12 @@
         "thumb": "img/q54468244-320.avif"
       },
       "nom": "Wat Phol Phao",
+      "resume": "Wat Pa Phon Phao, also Wat Phon Phao, Wat Phonphao, or Wat Phol Phao, meaning \"Peacefulness Temple\", is a Buddhist temple situated on a hill in the southeast of Luang Prabang, Laos, across the Nam Khan River from Luang Prabang Airport. The temple, a golden stupa, is used as a forest meditation retreat, and was once headed by the abbot Ajahn Saisamut, a noted Lao Buddhist teacher. His funeral in 1992 was one of the largest funeral services Laos had ever seen. The temple has a fine collection of murals, some of them gruesome in nature.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Wat_Pa_Phon_Phao"
+      },
       "score": 2.36,
       "tier": "C",
       "trace": {
@@ -420,6 +502,12 @@
       "foule": "confidentiel",
       "id": "Q4018500",
       "nom": "Oum Moung",
+      "resume": "Vat Tomo, also known as Oum Moung, is an Angkorian temple in Laos, near Vat Phou.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Vat_Tomo"
+      },
       "score": 2.28,
       "tier": "C",
       "trace": {
@@ -448,6 +536,12 @@
         "thumb": "img/q6695002-320.avif"
       },
       "nom": "Luang Namtha Museum",
+      "resume": "Luang Namtha Museum, also Louang Namtha Provincial Museum, is a museum in Luang Namtha, Laos. Largely an anthropological museum, it contains numerous items related to local people such as ethnic clothing, Khamu bronze drums, textiles, ceramics, tools, household utensils, hand-crafted weapons, and Buddhism-related items.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Luang_Namtha_Museum"
+      },
       "score": 2.26,
       "tier": "C",
       "trace": {
@@ -503,6 +597,12 @@
         "thumb": "img/q7687776-320.avif"
       },
       "nom": "Tat Sae Waterfalls",
+      "resume": "The Tat Sae Waterfalls, also referred to as the Tad Sae Waterfalls are waterfalls located along a tributary of the Nam Khan River in Luang Prabang province, Laos. They are located about 18 kilometres (11 mi) southeast of Luang Prabang and about 2 kilometres (1.2 mi) from the village of Bak En. The falls flow over limestone formations amongst trees.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Tat_Sae_Waterfalls"
+      },
       "score": 1.87,
       "tier": "C",
       "trace": {
@@ -1199,52 +1299,10 @@
       "verifie": "2026-12-11"
     },
     {
-      "cat": "patrimoine",
-      "coord": [
-        17.4583,
-        105.9333
-      ],
-      "foule": "très fréquenté",
-      "id": "Q5765542",
-      "nom": "Hin Nam No National Protected Area",
-      "score": 9.5,
-      "tier": "A",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "unesco": true,
-      "verifie": "2026-12-11"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        19.89,
-        102.1347
-      ],
-      "foule": "très fréquenté",
-      "id": "Q190165",
-      "nom": "Luang Prabang",
-      "score": 9.5,
-      "tier": "A",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "unesco": true,
-      "verifie": "2026-12-11"
-    },
-    {
       "cat": "nature",
       "coord": [
-        17.5333,
-        106.15
+        106.15,
+        17.5333
       ],
       "foule": "très fréquenté",
       "id": "Q23513",
@@ -1259,46 +1317,6 @@
         "sitelinks": 0
       },
       "unesco": true,
-      "verifie": "2026-12-11"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        104.7486,
-        16.557
-      ],
-      "foule": "confidentiel",
-      "id": "Q25041111",
-      "nom": "Cocathédrale Sainte-Thérèse de Savannakhet",
-      "score": 1.35,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 0,
-        "sitelinks": 7
-      },
-      "verifie": "2026-12-11"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        104.6803,
-        14.3906
-      ],
-      "foule": "confidentiel",
-      "id": "Q45949",
-      "nom": "Temple de Preah Vihear",
-      "score": 2.6,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 0,
-        "sitelinks": 53
-      },
       "verifie": "2026-12-11"
     }
   ],

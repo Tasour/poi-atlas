@@ -41,9 +41,17 @@ export async function choisirFond(force = null, theme = document.documentElement
 
 /** Style schématique local : aucune tuile, aucun glyphe, donc lisible hors ligne. */
 export async function styleSchema(nomPays = null) {
-  const r = await fetch('basemap/cambodge-natural-earth.geojson');
-  if (!r.ok) throw new Error(`fond schématique indisponible (${r.status})`);
-  const data = await r.json();
+  // le fond local (50 m) porte les fleuves, lacs et le relief du pays ; le fond mondial
+  // (110 m) porte **tous** les pays, donc le masque fonctionne pour n'importe quelle
+  // destination — la Malaisie était absente du fichier local, d'où un masque inexistant.
+  const [rLocal, rMonde] = await Promise.all([
+    fetch('basemap/cambodge-natural-earth.geojson'),
+    fetch('basemap/monde.geojson').catch(() => null),
+  ]);
+  if (!rLocal.ok) throw new Error(`fond schématique indisponible (${rLocal.status})`);
+  const data = await rLocal.json();
+  const monde = rMonde && rMonde.ok ? await rMonde.json() : null;
+  if (monde) data.features.push(...monde.features.filter((f) => f.properties?.kind === 'pays'));
   return {
     version: 8,
     sources: { schema: { type: 'geojson', data } },

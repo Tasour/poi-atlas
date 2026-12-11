@@ -445,6 +445,12 @@
         "thumb": "img/q3395915-320.avif"
       },
       "nom": "grotte de Phong Nha",
+      "resume": "Phong Nha Cave is a cave in Phong Nha-Kẻ Bàng National Park, a UNESCO World Heritage Site in Quảng Trị Province, Vietnam. It is 7,729 meters long and contains 14 grottoes, as well as a 13,969 meter underground river. While scientists have surveyed 44.5 kilometers of passages, tourists are only allowed to explore the first 1500 meters.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Phong_Nha_Cave"
+      },
       "score": 6.29,
       "tier": "B",
       "trace": {
@@ -719,6 +725,12 @@
         "thumb": "img/q649680-320.avif"
       },
       "nom": "parc national de Bạch Mã",
+      "resume": "Bạch Mã National Park is a protected area in central Vietnam, near the cities of Huế and Danang. It covers 220 km2 and comprises three zones: a strictly protected core area, an administrative area and a buffer zone. The park can be accessed by foot, moped or with a park guide's car.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/B%E1%BA%A1ch_M%C3%A3_National_Park"
+      },
       "score": 5.56,
       "tier": "B",
       "trace": {
@@ -748,6 +760,12 @@
         "thumb": "img/q1749599-320.avif"
       },
       "nom": "parc national de Phú Quốc",
+      "resume": "Phú Quốc National Park is a national park on Phú Quốc Island, in the An Giang Province of Vietnam's Mekong Delta Region. The park covers approximately 70% of the island. This park includes land and sea area, protecting oceanic species such as dugong.\nThis park was established by the Decision 91/2001/QĐ-TTg dated 8 June 2001 signed by the Prime Minister of Vietnam on upgrading Northern Phú Quốc Islands Preservation Zone to Phu Quoc National Park.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Ph%C3%BA_Qu%E1%BB%91c_National_Park"
+      },
       "score": 5.42,
       "tier": "B",
       "trace": {
@@ -938,12 +956,54 @@
     {
       "cat": "patrimoine",
       "coord": [
+        108.3327,
+        15.8777
+      ],
+      "foule": "modéré",
+      "id": "Q36160",
+      "media": {
+        "alt": "Photographie de Hội An",
+        "auteur": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+        "card": "img/q36160-800.avif",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hoi_An_(I).jpg",
+        "thumb": "img/q36160-320.avif"
+      },
+      "nom": "Hội An",
+      "resume": "Hội An est une ville du Viêt Nam, située dans la province de Quảng Nam, à trente kilomètres au sud de Đà Nẵng, sur le fleuve Thu Bồn, quasiment à son embouchure. Elle compte environ 120 000 habitants. La vieille ville de Hội An a été inscrite au patrimoine mondial de l'UNESCO le 4 décembre 1999. Jadis, Hội An était appelée Faifo en français, nom d'usage officiel pendant la période coloniale. La vieille ville de Hội An demeure un exemple exceptionnellement bien préservé de port d’Extrême-Orient.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/H%E1%BB%99i_An"
+      },
+      "score": 4.52,
+      "tier": "B",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "pageviews_30j": 15934,
+        "sitelinks": 40
+      },
+      "unesco": true,
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
         103.8615,
         10.3291
       ],
       "foule": "modéré",
       "id": "Q123376181",
       "nom": "Grand World",
+      "resume": "The Grand World Phú Quốc is a theme park in Phú Quốc, Vietnam. Vingroup opened in northern Phú Quốc on April 21, 2021. There are gondolas along the riverbank in the 400m-long artificial canal.. A casino, resort, and night market are located together, and a water show is held every day.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Grand_World_Ph%C3%BA_Qu%E1%BB%91c"
+      },
       "score": 4.51,
       "tier": "B",
       "trace": {
@@ -954,6 +1014,42 @@
         "pageviews_30j": 400,
         "sitelinks": 4
       },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        106.9997,
+        20.8
+      ],
+      "foule": "modéré",
+      "id": "Q993402",
+      "media": {
+        "alt": "Photographie de Cat Ba",
+        "auteur": "Ian Byrne",
+        "card": "img/q993402-800.avif",
+        "licence": "CC BY-SA 2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Cat_Ba_Vietnam-Feb06.jpg",
+        "thumb": "img/q993402-320.avif"
+      },
+      "nom": "Cat Ba",
+      "resume": "Cat Ba est l'île la plus étendue de la baie d'Along au nord du Viêt Nam avec une superficie de 354 km2. Elle appartient depuis 1994 à une réserve de biosphère de l'Unesco et abrite le parc national de Cat Ba de 280 km2 qui réunit de nombreuses espèces endémiques végétales ou animales.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Cat_Ba"
+      },
+      "score": 4.27,
+      "tier": "B",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "pageviews_30j": 5050,
+        "sitelinks": 40
+      },
+      "unesco": true,
       "verifie": "2026-12-11"
     },
     {
@@ -1043,6 +1139,12 @@
         "thumb": "img/q286546-320.avif"
       },
       "nom": "parc national de Yok Đôn",
+      "resume": "Yok Don National Park is a national park located in Buôn Đôn commune, Đắk Lắk Province, South Central Coast and Central Highlands of Vietnam, 40 km west of Buôn Ma Thuột ward. The park was established in 1991 to protect 582 km² of a biological area of khộp lowland forest. The total area is 1,155.45 km². It borders Mondulkiri Protected Forest (Cambodia) to the west and is part of maybe the largest protected area complex in southeast Asia",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Yok_%C4%90%C3%B4n_National_Park"
+      },
       "score": 3.92,
       "tier": "B",
       "trace": {
@@ -1193,6 +1295,34 @@
         "pageviews_30j": 268,
         "sitelinks": 6
       },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "patrimoine",
+      "coord": [
+        108.3286,
+        15.8771
+      ],
+      "foule": "modéré",
+      "id": "Q5965459",
+      "nom": "Hoi An Ancient Town",
+      "resume": "Hoi An Ancient Town is a heritage site and ancient trading post located in Hoi An, which served as an important trading post for foreign traders to Vietnam from the 15th until the 19th century, the status of which is still partly maintained by the newer city today. The ancient town contains a network of buildings and structures, consisting of 1360 ancient and unique monuments & heritage sites, including 1068 preserved houses and the Japanese Bridge. This ancient town is currently listed as a UNESCO World Heritage Site, having been listed as one starting from December 12, 1999. It is Vietnam's most heavily visited site with about 4.4 millions visitors in 2024.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/H%E1%BB%99i_An_Ancient_Town"
+      },
+      "score": 3.69,
+      "tier": "B",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "pageviews_30j": 342,
+        "sitelinks": 40
+      },
+      "unesco": true,
       "verifie": "2026-12-11"
     },
     {
@@ -1486,6 +1616,12 @@
       "foule": "modéré",
       "id": "Q10748440",
       "nom": "pagode Keo",
+      "resume": "Keo Temple is a Buddhist temple in Vũ Thư District, Thái Bình Province, Vietnam. The temple was commenced in 1061 under the Lý dynasty near the Red River.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Keo_Temple"
+      },
       "score": 3.27,
       "tier": "C",
       "trace": {
@@ -1983,6 +2119,12 @@
         "thumb": "img/q1134517-320.avif"
       },
       "nom": "parc national de Ba Vì",
+      "resume": "Ba Vì National Park is a national park located 48 km (30 mi) west of Hanoi, Vietnam. The park is located in the Ba Vì mountain range.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Ba_V%C3%AC_National_Park"
+      },
       "score": 3.07,
       "tier": "C",
       "trace": {
@@ -2011,6 +2153,12 @@
         "thumb": "img/q1137913-320.avif"
       },
       "nom": "parc national de Hoàng Liên",
+      "resume": "Hoang Lien National Park is a national park within Hoang Lien Son Range, in the area of Sa Pa in Lào Cai Province, the area of Than Uyên and part of Phong Thổ area in Lai Châu Province in Northern Vietnam. Its area is 68,569 hectares (264.75 sq mi) with terrain mostly between 1,000 and 3,000 meters above sea level.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Ho%C3%A0ng_Li%C3%AAn_National_Park"
+      },
       "score": 3.04,
       "tier": "C",
       "trace": {
@@ -2413,6 +2561,12 @@
         "thumb": "img/q1536917-320.avif"
       },
       "nom": "parc national d'U Minh Thượng",
+      "resume": "U Minh Thượng National Park or National Park of Upper U Minh is a national park in the province of An Giang, Vietnam.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/U_Minh_Th%C6%B0%E1%BB%A3ng_National_Park"
+      },
       "score": 2.82,
       "tier": "C",
       "trace": {
@@ -2434,6 +2588,12 @@
       "foule": "confidentiel",
       "id": "Q11697940",
       "nom": "parc national de Vũ Quang",
+      "resume": "Vũ Quang National Park is a national park in Vũ Quang area, Hà Tĩnh Province, North Central Coast, Vietnam. This park contains biodiversity. Saola and giant muntjac are found in this park. Vũ Quang is a remote forested region of Vietnam, in which several new species of deer and antelope have been discovered since the 1990s. Some are so new that scientific description is still pending, although most have local names.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/V%C5%A9_Quang_National_Park"
+      },
       "score": 2.81,
       "tier": "C",
       "trace": {
@@ -2496,6 +2656,12 @@
         "thumb": "img/q1258339-320.avif"
       },
       "nom": "parc national de Con Dao",
+      "resume": "Le parc national de Côn Dao est une réserve naturelle située dans l'archipel de Côn Đảo, province de Bà Rịa-Vũng Tàu, Sud Viêt Nam. Le parc inclut une partie de l'île et de la mer environnante.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Con_Dao"
+      },
       "score": 2.76,
       "tier": "C",
       "trace": {
@@ -2524,6 +2690,12 @@
         "thumb": "img/q3895701-320.avif"
       },
       "nom": "parc national de Bidoup Núi Bà",
+      "resume": "Le parc national Bidoup – Núi Bà est un parc national situé au milieu du plateau de Lâm Viên, dans les communes de Lạc Dương, Đam Rông 4 et le quartier Lang Biang – Đà Lạt, à 50 km par la route provinciale 723 du quartier Xuân Hương – Đà Lạt. Il est parfois surnommé « le Toit des Hauts Plateaux du Centre ».",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Bidoup_%E2%80%93_N%C3%BAi_B%C3%A0"
+      },
       "score": 2.76,
       "tier": "C",
       "trace": {
@@ -2552,6 +2724,12 @@
         "thumb": "img/q1091048-320.avif"
       },
       "nom": "Bút Tháp Temple",
+      "resume": "Bút Tháp Temple is a Buddhist temple located near the dyke of the Đuống River, Thuận Thành District, Bắc Ninh Province, Vietnam. The temple is also popularly called Nhạn Tháp Temple. The temple was built in the 13th century. The temple houses the biggest Quan Âm statue with one thousand eyes and a thousand arms. Bút Tháp Temple is one of the most famous temples in Vietnam. Inside, there are various valuable ancient objects and statues, which are considered to be Vietnamese masterpieces of 17th-century wood carving. During the same time the temple had become famous for the venerable abbot and Zen master Chuyết Chuyết 1590 - 1644.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/B%C3%BAt_Th%C3%A1p_Temple"
+      },
       "score": 2.75,
       "tier": "C",
       "trace": {
@@ -2573,6 +2751,12 @@
       "foule": "confidentiel",
       "id": "Q2610809",
       "nom": "parc national de Pù Mát",
+      "resume": "Pù Mát National Park is a national park in Nghệ An Province, in Vietnam's North Central Coast region. It is part of the Western Nghệ An Biosphere Reserve.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/P%C3%B9_M%C3%A1t_National_Park"
+      },
       "score": 2.74,
       "tier": "C",
       "trace": {
@@ -2601,6 +2785,12 @@
         "thumb": "img/q7932540-320.avif"
       },
       "nom": "Vinh Trang Temple",
+      "resume": "Vĩnh Tràng Temple is a Buddhist temple near Mỹ Tho, Đồng Tháp in the Mekong Delta region of Southern Vietnam. It is one of the best-known temples in the region.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/V%C4%A9nh_Tr%C3%A0ng_Temple"
+      },
       "score": 2.73,
       "tier": "C",
       "trace": {
@@ -2621,7 +2811,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q1320113",
+      "media": {
+        "alt": "Photographie de parc national de Núi Chúa",
+        "auteur": "Suriya Vij",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Turtle_Nesting_Beach,_Nui_Chua_National_Park.jpg",
+        "thumb": "img/q1320113-320.avif"
+      },
       "nom": "parc national de Núi Chúa",
+      "resume": "Le parc national de Núi Chúa est un parc national de la province de Ninh Thuận, à la frontière avec la province de Khánh Hòa, dans la région Côte centrale du Sud, au Viêt Nam. Sa superficie est de 29 856 ha soit 298,56 km2.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Parc_national_de_N%C3%BAi_Ch%C3%BAa"
+      },
       "score": 2.72,
       "tier": "C",
       "trace": {
@@ -2642,7 +2845,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q5370392",
+      "media": {
+        "alt": "Photographie de Presidential Palace Historical Site",
+        "auteur": "joxeankoret",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_House_1463237026_5317a7aaed.jpg",
+        "thumb": "img/q5370392-320.avif"
+      },
       "nom": "Presidential Palace Historical Site",
+      "resume": "The Presidential Palace Historical Site, which is located in Hanoi, Vietnam, is the place where Ho Chi Minh lived and worked during most of his time as leader of North Vietnam, from December 19, 1954 until his death on September 2, 1969.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Presidential_Palace_Historical_Site"
+      },
       "score": 2.72,
       "tier": "C",
       "trace": {
@@ -2663,7 +2879,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q586985",
+      "media": {
+        "alt": "Photographie de parc national de Tràm Chim",
+        "auteur": "Quoilp at Vietnamese Wikipedia",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93ng_c%E1%BB%8F_v%C3%A0_chim_n%C6%B0%E1%BB%9Bc.jpg",
+        "thumb": "img/q586985-320.avif"
+      },
       "nom": "parc national de Tràm Chim",
+      "resume": "Tràm Chim National Park is a national park in the Plain of Reeds in the Mekong Delta region of Vietnam. The park was created to restore a degraded wetland, in order to protect several rare birds, especially the sarus crane —a species listed on the IUCN Red List. It is also a designated wetland of international importance under the Ramsar Convention.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A0m_Chim_National_Park"
+      },
       "score": 2.71,
       "tier": "C",
       "trace": {
@@ -2684,7 +2913,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q1835176",
+      "media": {
+        "alt": "Photographie de musée de Hanoï",
+        "auteur": "Grenouille vert",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hanoi_Museum.jpg",
+        "thumb": "img/q1835176-320.avif"
+      },
       "nom": "musée de Hanoï",
+      "resume": "Le Musée de Hanoï est un musée situé dans le district de Nam Từ Liêm à Hanoï, au Viêt Nam.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_Hano%C3%AF"
+      },
       "score": 2.7,
       "tier": "C",
       "trace": {
@@ -2705,7 +2947,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q2234243",
+      "media": {
+        "alt": "Photographie de Phú Xuân",
+        "auteur": "auteur inconnu",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Ngomon2.jpg",
+        "thumb": "img/q2234243-320.avif"
+      },
       "nom": "Phú Xuân",
+      "resume": "Phú Xuân (富春) was the historic capital of the Nguyễn lords, the Tây Sơn dynasty, and later became the Nguyễn dynasty's capital.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Ph%C3%BA_Xu%C3%A2n"
+      },
       "score": 2.7,
       "tier": "C",
       "trace": {
@@ -2726,7 +2981,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q135915695",
+      "media": {
+        "alt": "Photographie de Pagode Pho Lai",
+        "auteur": "Nguyenngocthanhtoan",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toan_canh_chua_pho_lai_2025.jpg",
+        "thumb": "img/q135915695-320.avif"
+      },
       "nom": "Pagode Pho Lai",
+      "resume": "La Pagode Phổ Lại est une pagode relevant de la Communauté bouddhiste du Viêt Nam située dans le quartier Phong Thái de la ville de Hué. La pagode organise des activités religieuses et communautaires ; elle met également en œuvre des programmes culturels et caritatifs dans la zone de moyenne région autour de Hué.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Pagode_Ph%E1%BB%95_L%E1%BA%A1i"
+      },
       "score": 2.63,
       "tier": "C",
       "trace": {
@@ -2747,7 +3015,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q28197251",
+      "media": {
+        "alt": "Photographie de Phủ Cam Cathedral",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_Ch%C3%A1nh_t%C3%B2a_Ph%E1%BB%A7_Camafa.png",
+        "thumb": "img/q28197251-320.avif"
+      },
       "nom": "Phủ Cam Cathedral",
+      "resume": "Phủ Cam Cathedral is a Latin Catholic cathedral in Huế, Vietnam, and seat of the Archdiocese of Huế. Built in almost 40 years (1963—2000) at the site where a Catholic church has existed since the 17th century, this church is one of the largest in Huế.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Ph%E1%BB%A7_Cam_Cathedral"
+      },
       "score": 2.63,
       "tier": "C",
       "trace": {
@@ -2769,6 +3050,12 @@
       "foule": "confidentiel",
       "id": "Q482355",
       "nom": "An Quang Pagoda",
+      "resume": "Ấn Quang Pagoda in Master Vạn Hạnh Street is a meeting place for Vietnamese Buddhist leaders in Ho Chi Minh City and is a site of the Institute for Dharma Propagation. It has been a focus of the development of modern Vietnamese Buddhism as the seat of the School of Buddhist Studies and the headquarters of the Unified Buddhist Church of Vietnam.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/%E1%BA%A4n_Quang_Pagoda"
+      },
       "score": 2.6,
       "tier": "C",
       "trace": {
@@ -2789,7 +3076,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10831162",
+      "media": {
+        "alt": "Photographie de Great Divine Temple",
+        "auteur": "Anthony Leekien",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:T%C3%B2a_Th%C3%A1nh_T%C3%A2y_Ninh_1214.JPG",
+        "thumb": "img/q10831162-320.avif"
+      },
       "nom": "Great Divine Temple",
+      "resume": "The Great Divine Temple, also known as the Cao Dai Cathedral or the Tay Ninh Holy See, is a religious building in the Cao Dai Holy See complex in Tây Ninh province, Southeast Vietnam. It is the first and most important temple of Caodaism in Vietnam.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Great_Divine_Temple"
+      },
       "score": 2.6,
       "tier": "C",
       "trace": {
@@ -2810,7 +3110,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q1932222",
+      "media": {
+        "alt": "Photographie de église Saint-Antoine-de-Padoue",
+        "auteur": "Newone (thảo luận)",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ham_Long_Church.png",
+        "thumb": "img/q1932222-320.avif"
+      },
       "nom": "église Saint-Antoine-de-Padoue",
+      "resume": "L'église Saint-Antoine-de-Padoue ou église Hàm Long est une église catholique de Hanoï, au Viêt Nam. C'est l'une des trois églises principales de la ville avec la cathédrale Saint-Joseph et l'église des Martyrs. Elle dépend de l'archidiocèse d'Hanoï.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Antoine-de-Padoue_(Hano%C3%AF)"
+      },
       "score": 2.59,
       "tier": "C",
       "trace": {
@@ -2831,7 +3144,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q7273080",
+      "media": {
+        "alt": "Photographie de Pagode des Ambassadeurs",
+        "auteur": "thalling55",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_ch%C3%B9a_Qu%C3%A1n_S%E1%BB%A9.jpg",
+        "thumb": "img/q7273080-320.avif"
+      },
       "nom": "Pagode des Ambassadeurs",
+      "resume": "La pagode des Ambassadeurs est une pagode bouddhiste située 73 rue Quán Sứ à Hanoï.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Pagode_des_Ambassadeurs"
+      },
       "score": 2.58,
       "tier": "C",
       "trace": {
@@ -2852,7 +3178,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10800882",
+      "media": {
+        "alt": "Photographie de domaine de Marie",
+        "auteur": "Diane Selwyn (talk)",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Domaine_de_Marie_00.JPG",
+        "thumb": "img/q10800882-320.avif"
+      },
       "nom": "domaine de Marie",
+      "resume": "Le Domaine de Marie est un couvent catholique situé à Dalat au Viêt Nam construit de 1930 à 1940 par la congrégation des Filles de la Charité de saint Vincent de Paul. Il se trouve en haut d'une colline, au no 1 de la rue Ngo Quyen, à un kilomètre au nord-est du centre-ville.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Domaine_de_Marie"
+      },
       "score": 2.58,
       "tier": "C",
       "trace": {
@@ -2874,6 +3213,12 @@
       "foule": "confidentiel",
       "id": "Q3895703",
       "nom": "parc national de Bù Gia Mập",
+      "resume": "Bù Gia Mập National Park is a national park in the centrally-governed city of Đồng Nai, Vietnam.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/B%C3%B9_Gia_M%E1%BA%ADp_National_Park"
+      },
       "score": 2.56,
       "tier": "C",
       "trace": {
@@ -2894,7 +3239,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q770339",
+      "media": {
+        "alt": "Photographie de parc national de Bến En",
+        "auteur": "Hannes Zimmer",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lake_Song_Muc.jpg",
+        "thumb": "img/q770339-320.avif"
+      },
       "nom": "parc national de Bến En",
+      "resume": "Le parc national de Bến En est un parc national de la province de Thanh Hóa au Viêtnam. Le parc national a été fondé par la décision 33 du 27 janvier 1992 par le premier ministre du Viêt Nam.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Parc_national_de_B%E1%BA%BFn_En"
+      },
       "score": 2.55,
       "tier": "C",
       "trace": {
@@ -2915,7 +3273,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q2056423",
+      "media": {
+        "alt": "Photographie de Dam Sen Cultural Park",
+        "auteur": "Prenn",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:T%C3%A0u_l%E1%BB%99n_v%C3%B2ng_si%C3%AAu_t%E1%BB%91c,_C%C3%B4ng_vi%C3%AAn_%C4%90%E1%BA%A7m_Sen.JPG",
+        "thumb": "img/q2056423-320.avif"
+      },
       "nom": "Dam Sen Cultural Park",
+      "resume": "Dam Sen Cultural Park is an amusement park located in Bình Thới ward, Ho Chi Minh City, Vietnam. The park has an area of 50 hectares, of which 20% comprises lakes and 60% trees and gardens.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/%C4%90%E1%BA%A7m_Sen_Park"
+      },
       "score": 2.55,
       "tier": "C",
       "trace": {
@@ -2936,7 +3307,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q2277986",
+      "media": {
+        "alt": "Photographie de Long Sơn Pagoda",
+        "auteur": "Jame Healy",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vietnam_2007_633.jpg",
+        "thumb": "img/q2277986-320.avif"
+      },
       "nom": "Long Sơn Pagoda",
+      "resume": "Long Sơn Temple is a Buddhist temple in the city of Nha Trang on South Central Coast of Vietnam. It is regarded as one of the main sites in the city, along with Hai Duc Temple.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Long_S%C6%A1n_Temple"
+      },
       "score": 2.54,
       "tier": "C",
       "trace": {
@@ -2957,7 +3341,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q15272244",
+      "media": {
+        "alt": "Photographie de basilique Notre-Dame de La Vang",
+        "auteur": "Sciacchitano",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Vang_Church_(Built_1928,_Destroyed_1972)_September,_1967.jpg",
+        "thumb": "img/q15272244-320.avif"
+      },
       "nom": "basilique Notre-Dame de La Vang",
+      "resume": "La basilique Notre-Dame de La Vang est un édifice religieux catholique sis à La Vang., un village au centre du Viêt Nam, dans le district de Hai Lang. Troisième édifice commémorant des apparitions mariales, l'église construite en 1921, et déclarée 'basilique' en 1962, fut détruite en 1972, durant la guerre du Vietnam par des bombardements américains. Le sanctuaire fut reconstruit en 2012.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Basilique_Notre-Dame_de_La_Vang"
+      },
       "score": 2.53,
       "tier": "C",
       "trace": {
@@ -2978,7 +3375,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10834009",
+      "media": {
+        "alt": "Photographie de basilique de l'Immaculée-Conception de Phu Nhai",
+        "auteur": "Hoangvantoanajc (shifted by Rabanus Flavus)",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Immaculate_Conception_church,_Nhai_Ph%C3%BA.jpg",
+        "thumb": "img/q10834009-320.avif"
+      },
       "nom": "basilique de l'Immaculée-Conception de Phu Nhai",
+      "resume": "La basilique de l'Immaculée-Conception est une basilique mineure du nord du Viêt Nam située dans la commune de Phú Nhai. Elle dépend du diocèse de Bùi Chu.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Basilique_de_l'Immacul%C3%A9e-Conception_de_Phu_Nhai"
+      },
       "score": 2.52,
       "tier": "C",
       "trace": {
@@ -2999,7 +3409,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10752053",
+      "media": {
+        "alt": "Photographie de parc Lénine",
+        "auteur": "собственная работа",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lenin_in_Hanoy.jpg",
+        "thumb": "img/q10752053-320.avif"
+      },
       "nom": "parc Lénine",
+      "resume": "Lenin Park, formerly known as Chi Lăng Flower Garden, is a park in Hanoi, Vietnam, named after Vladimir Lenin. It lies across from the Vietnam Military History Museum and is surrounded by the streets of Điện Biên Phủ, Trần Phú, and Hoàng Diệu. The park's shape is triangular and has a total area of 17,183 m², including the Lenin monumental complex.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Lenin_Park_(Hanoi)"
+      },
       "score": 2.51,
       "tier": "C",
       "trace": {
@@ -3021,6 +3444,12 @@
       "foule": "confidentiel",
       "id": "Q1934378",
       "nom": "parc national de Chư Mom Ray",
+      "resume": "Chư Mom Ray National Park is a national park of Vietnam in the province of Quảng Ngãi, South Central Coast and Central Highlands region.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Ch%C6%B0_Mom_Ray_National_Park"
+      },
       "score": 2.49,
       "tier": "C",
       "trace": {
@@ -3041,7 +3470,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10752055",
+      "media": {
+        "alt": "Photographie de parc Tao Đàn",
+        "auteur": "Vano111ru",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tao_Dan_Park.jpg",
+        "thumb": "img/q10752055-320.avif"
+      },
       "nom": "parc Tao Đàn",
+      "resume": "Le parc Tao Đàn est un espace vert situé dans le 1er arrondissement d'Hô Chi Minh-Ville au Viêt Nam.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Parc_Tao_%C4%90%C3%A0n"
+      },
       "score": 2.49,
       "tier": "C",
       "trace": {
@@ -3062,7 +3504,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q1749733",
+      "media": {
+        "alt": "Photographie de parc national de Xuân Sơn",
+        "auteur": "Viethavvh",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Xuan_Son_3.jpg",
+        "thumb": "img/q1749733-320.avif"
+      },
       "nom": "parc national de Xuân Sơn",
+      "resume": "Xuân Sơn National Park is a national park located in the communes of Xuân Đài and Lai Đồng, Phú Thọ Province, Vietnam. It was established on August 9, 1986 as a nature reserve, and it covers an area of 150.48 square kilometres.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Xu%C3%A2n_S%C6%A1n_National_Park"
+      },
       "score": 2.48,
       "tier": "C",
       "trace": {
@@ -3083,7 +3538,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q115525590",
+      "media": {
+        "alt": "Photographie de Hồ Thủy Tiên",
+        "auteur": "Sketyl none",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:S%C3%A2n_kh%E1%BA%A5u_c%C3%B4ng_vi%C3%AAn_h%E1%BB%93_Th%E1%BB%A7y_Ti%C3%AAn,_Hu%E1%BA%BF_(50800093051).jpg",
+        "thumb": "img/q115525590-320.avif"
+      },
       "nom": "Hồ Thủy Tiên",
+      "resume": "Hồ Thủy Tiên is a community park and former water park located on the outskirts of Huế, in Vietnam. Some time after its closure in 2004, the park gained notoriety for its dilapidated state, becoming a destination for urban explorers. The Huế city government said in 2022 that it would renovate the park and reopen it in March 2023, and though this did not happen, the park could still be visited despite being closed. The property was reclaimed by the municipal authorities, who conducted restoration work and reopened it as a community park in 2025.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/H%E1%BB%93_Th%E1%BB%A7y_Ti%C3%AAn"
+      },
       "score": 2.48,
       "tier": "C",
       "trace": {
@@ -3104,7 +3572,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q5370340",
+      "media": {
+        "alt": "Photographie de musée de la Révolution",
+        "auteur": "Rungbachduong",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Vietnam_Museum_of_Revolution.JPG",
+        "thumb": "img/q5370340-320.avif"
+      },
       "nom": "musée de la Révolution",
+      "resume": "Le Musée vietnamien de la Révolution était un musée situé à Hanoï, au Vietnam. Il fait désormais partie du Musée national d'Histoire du Vietnam.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_la_R%C3%A9volution_(Vietnam)"
+      },
       "score": 2.47,
       "tier": "C",
       "trace": {
@@ -3125,7 +3606,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q7799949",
+      "media": {
+        "alt": "Photographie de Pagode Thiên Phúc",
+        "auteur": "Bem photography:",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Th%E1%BA%A7y_(9411972929).jpg",
+        "thumb": "img/q7799949-320.avif"
+      },
       "nom": "Pagode Thiên Phúc",
+      "resume": "La pagode Thầy est un temple bouddhiste du district de Quốc Oai, anciennement la province de Hà Tây, qui fait maintenant partie de Hanoï. Le temple est également connu sous le nom de Thiên Phúc Tự. Le temple est bâti au XIe siècle sous le règne de l'empereur Nhân Tông de la dynastie Lý. Il est dédié au maître vietnamien Thiền Từ Đạo Hạnh (1072-1116). C'est l'un des plus anciens temples bouddhistes du Vietnam, il est entretenu par les moines.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Pagode_Th%E1%BA%A7y"
+      },
       "score": 2.47,
       "tier": "C",
       "trace": {
@@ -3146,7 +3640,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q6420770",
+      "media": {
+        "alt": "Photographie de Parc technologique de Saïgon",
+        "auteur": "Nguyễn Thanh Quang",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Saigon_Hi-Tech_Park.JPG",
+        "thumb": "img/q6420770-320.avif"
+      },
       "nom": "Parc technologique de Saïgon",
+      "resume": "Le parc de haute technologie de Saïgon est un parc technologique situé dans le 9e arrondissement à 15 kilomètres du centre-ville de Hô Chi Minh-Ville au Viêt Nam.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Parc_technologique_de_Sa%C3%AFgon"
+      },
       "score": 2.45,
       "tier": "C",
       "trace": {
@@ -3175,6 +3682,12 @@
         "thumb": "img/q7928536-320.avif"
       },
       "nom": "Vietnam People's Air Force Museum, Hanoi",
+      "resume": "The Vietnam People's Air Force Museum, Hanoi or Bảo Tàng Phòng Không - Không Quân is located on Truong Chinh Street in the Bach Mai District of Hanoi. The museum is on the edge of the disused Bach Mai Airfield.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Vietnam_People's_Air_Force_Museum%2C_Hanoi"
+      },
       "score": 2.45,
       "tier": "C",
       "trace": {
@@ -3195,7 +3708,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q5964889",
+      "media": {
+        "alt": "Photographie de Hùng Temple",
+        "auteur": "Viethavvh at vi.wikipedia",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Hung_King.JPG",
+        "thumb": "img/q5964889-320.avif"
+      },
       "nom": "Hùng Temple",
+      "resume": "Hùng Temple, centred at Nghĩa Lĩnh mountain in Phú Thọ province, is a temple complex in Vietnam.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/H%C3%B9ng_Temple"
+      },
       "score": 2.44,
       "tier": "C",
       "trace": {
@@ -3217,6 +3743,12 @@
       "foule": "confidentiel",
       "id": "Q7187240",
       "nom": "Phong Châu",
+      "resume": "Phong Châu was the capital city of Văn Lang for the most part of the Hồng Bàng period, from the Third dynasty to the eighteenth dynasty of Hùng kings.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Phong_Ch%C3%A2u"
+      },
       "score": 2.43,
       "tier": "C",
       "trace": {
@@ -3239,9 +3771,9 @@
       "id": "Q10743440",
       "media": {
         "alt": "Photographie de maison du Dragon",
-        "auteur": "trungydang",
-        "licence": "CC BY 3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Nha_Rong_-_quan_4,_duong_nguyen_tat_thanh,tpHcm,photo_by_Dyt_-_panoramio.jpg",
+        "auteur": "Gary Todd",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_Museum,_Saigon.jpg",
         "thumb": "img/q10743440-320.avif"
       },
       "nom": "maison du Dragon",
@@ -3271,7 +3803,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q3211275",
+      "media": {
+        "alt": "Photographie de Temple Thê",
+        "auteur": "Lưu Ly",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Th%E1%BA%BF_Mi%E1%BA%BFu_(Hu%E1%BA%BF).jpg",
+        "thumb": "img/q3211275-320.avif"
+      },
       "nom": "Temple Thê",
+      "resume": "Le temple Thê en vietnamien: Thế Tổ Miếu est un temple destiné au culte des ancêtres de la dynastie Nguyễn construit à la Cité impériale de Hué au centre du Viêt Nam.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Temple_Th%C3%AA"
+      },
       "score": 2.4,
       "tier": "C",
       "trace": {
@@ -3293,6 +3838,12 @@
       "foule": "confidentiel",
       "id": "Q18415661",
       "nom": "Kính Thiên Palace",
+      "resume": "The Kính Thiên hall was the throne hall built as the central structure of the imperial palace complex of the Later Lê dynasty, located in its capital Đông Kinh. The palace hall was renamed Long Thiên Palace in 1841 during the reign of Emperor Thiệu Trị of the Nguyễn dynasty.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/K%C3%ADnh_Thi%C3%AAn_Palace"
+      },
       "score": 2.39,
       "tier": "C",
       "trace": {
@@ -3313,7 +3864,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10800893",
+      "media": {
+        "alt": "Photographie de église de Mằng Lăng",
+        "auteur": "Đông Hồ",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_M%E1%BA%B1ng_L%C4%83ng_-_Ph%C3%BA_Y%C3%AAn.jpg",
+        "thumb": "img/q10800893-320.avif"
+      },
       "nom": "église de Mằng Lăng",
+      "resume": "L'église de Mằng Lăng est une église paroissiale catholique au Viêt Nam dépendant du diocèse de Quy Nhơn dans la province de Phú Yên. Elle se trouve dans le village de Hội Phú qui dépend du district rural de Tuy An entre la mer de Chine méridionale et la ville de Chí Thạnh. Tuy Hòa se trouve à 35 kilomètres.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89glise_de_M%E1%BA%B1ng_L%C4%83ng"
+      },
       "score": 2.38,
       "tier": "C",
       "trace": {
@@ -3334,7 +3898,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q7932538",
+      "media": {
+        "alt": "Photographie de Vinh Nghiem Pagoda",
+        "auteur": "trungydang",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chua_Vinh_nghiem,_tphcm_vietnam_-_panoramio_(1).jpg",
+        "thumb": "img/q7932538-320.avif"
+      },
       "nom": "Vinh Nghiem Pagoda",
+      "resume": "Vĩnh Nghiêm Pagoda is a pagoda in an area of 6,000 square metres (65,000 sq ft) at 339, Nam Kỳ Khởi Nghĩa street, Ward 7, District 3 Ho Chi Minh City. This is the first pagoda in Vietnam to be built in Vietnamese traditional architecture style but with concrete. The highest structure in this pagoda is the 7-story, 40-metre-high (130 ft) tower. This pagoda houses and worship of one buddha and two bodhisattvas: Gautama Buddha, Manjusri, Samantabhadra. The Peace Bell was donated by a monk of Entsuji Temple in Fukushima, Japan. The seven-storey tower was built with the assistance of the Japan-Vietnam Friendship Association.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/V%C4%A9nh_Nghi%C3%AAm_Pagoda%2C_Ho_Chi_Minh_City"
+      },
       "score": 2.38,
       "tier": "C",
       "trace": {
@@ -3355,7 +3932,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q1960947",
+      "media": {
+        "alt": "Photographie de plage de Nhât Lê",
+        "auteur": "Toanvungtau",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Nhat_Le_Beach.jpg",
+        "thumb": "img/q1960947-320.avif"
+      },
       "nom": "plage de Nhât Lê",
+      "resume": "La plage de Nhât Lê est une belle plage de Dong Hoi, chef-lieu de la province de Quảng Bình, Viêt Nam. Le sable y est très blanc et l'eau propre.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Plage_de_Nh%C3%A2t_L%C3%AA"
+      },
       "score": 2.36,
       "tier": "C",
       "trace": {
@@ -3376,7 +3966,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q20026052",
+      "media": {
+        "alt": "Photographie de cathédrale du Sacré-Cœur de Buôn Ma Thuột",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_Ban_Ma_Thu%E1%BB%99t.jpg",
+        "thumb": "img/q20026052-320.avif"
+      },
       "nom": "cathédrale du Sacré-Cœur de Buôn Ma Thuột",
+      "resume": "La cathédrale du Sacré-Cœur est la cathédrale catholique de Buôn Ma Thuột, au Viêt Nam, capitale de la province de Dak Lak et siège du diocèse de Ban Mê Thuôt, dans le centre-sud du pays et ses hauts plateaux.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_du_Sacr%C3%A9-C%C5%93ur_de_Bu%C3%B4n_Ma_Thu%E1%BB%99t"
+      },
       "score": 2.36,
       "tier": "C",
       "trace": {
@@ -3398,6 +4001,12 @@
       "foule": "confidentiel",
       "id": "Q1749839",
       "nom": "parc national de Kon Ka Kinh",
+      "resume": "Le parc national de Kon Ka Kinh est un parc national des provinces de Gia Lai et Kon Tum, Tây Nguyên, Viêtnam. Ce parc protège un espace naturel multiforme et aussi les amonts des fleuves de Ba et Pne, deux fleuves importants fournissant les eaux des plantations de café de la région de Tây Nguyên.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Kon_Ka_Kinh"
+      },
       "score": 2.36,
       "tier": "C",
       "trace": {
@@ -3418,7 +4027,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10833486",
+      "media": {
+        "alt": "Photographie de temple de Tran Bien",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_V%C4%83n_mi%E1%BA%BFu_Tr%E1%BA%A5n_Bi%C3%AAn.jpg",
+        "thumb": "img/q10833486-320.avif"
+      },
       "nom": "temple de Tran Bien",
+      "resume": "Le temple de Tran Bien est un temple confucéen du Viêt Nam situé à Biên Hòa dans la province de Đồng Nai.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Temple_de_Tran_Bien"
+      },
       "score": 2.36,
       "tier": "C",
       "trace": {
@@ -3440,6 +4062,12 @@
       "foule": "confidentiel",
       "id": "Q10788178",
       "nom": "Tomb of Dục Đức",
+      "resume": "The Tomb of Emperor Dục Đức, officially the An Mausoleum is a tomb complex in Huế, Vietnam, in which are buried Dục Đức and his wife, his son Thành Thái, his grandson the child-emperor Duy Tân, and several other members of Vietnam's last dynasty, the Nguyễn dynasty, such as the queen mother Nguyễn Thị Định.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Tomb_of_D%E1%BB%A5c_%C4%90%E1%BB%A9c"
+      },
       "score": 2.36,
       "tier": "C",
       "trace": {
@@ -3460,7 +4088,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q16480532",
+      "media": {
+        "alt": "Photographie de cathédrale Regina Pacis de Long Xuyên",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_Long_Xuy%C3%AAn.jpg",
+        "thumb": "img/q16480532-320.avif"
+      },
       "nom": "cathédrale Regina Pacis de Long Xuyên",
+      "resume": "La cathédrale Regina Pacis ou cathédrale Marie-Reine-de-la-Paix est la cathédrale catholique du diocèse de Long Xuyên, sise à Long Xuyên au Viêt Nam, dans la province d'An Giang au sud du pays et dans le delta du Mekong.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Regina_Pacis_de_Long_Xuy%C3%AAn"
+      },
       "score": 2.35,
       "tier": "C",
       "trace": {
@@ -3481,7 +4122,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q180566",
+      "media": {
+        "alt": "Photographie de Lý Bát Đế Shrine",
+        "auteur": "Truongson78",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_%C4%90%C3%B4_%C4%90%C3%ACnh_B%E1%BA%A3ng.jpeg",
+        "thumb": "img/q180566-320.avif"
+      },
       "nom": "Lý Bát Đế Shrine",
+      "resume": "The Lý Bát Đế Temple or Đô Temple, formal Buddhist name Cổ Pháp Điện, is a temple near Hanoi of which the central section was built in 1028 on the death of Lý Thái Tổ (李太祖), and the complex enlarged as seven of his descendant Lý dynasty emperors were also buried at the shrine – Lý Bát Đế means \"Eight Lý Emperors.\" Traditionally, the shrine serves for ancestor worship of the eight emperors. It is located in Đình Bảng Commune, Từ Sơn District, in the Red River Delta province of Bắc Ninh. Another national monument, Đình Bảng communal house, is adjacent.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/L%C3%BD_B%C3%A1t_%C4%90%E1%BA%BF_Temple"
+      },
       "score": 2.34,
       "tier": "C",
       "trace": {
@@ -3502,7 +4156,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10748461",
+      "media": {
+        "alt": "Photographie de Linh Phuoc Temple",
+        "auteur": "P. Hughes",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Da_Lat_-_Linh_Phuoc_Temple_03.jpg",
+        "thumb": "img/q10748461-320.avif"
+      },
       "nom": "Linh Phuoc Temple",
+      "resume": "Linh Phước Temple, also known as Ve Chai Temple, is located at No. 120 Tu Phuoc, Trai Mat District, Vietnam, 8 km from Da Lat city center, on Highway 20. The 49-meter-long dragon temple is made of 12,000 bottles; the dragon's head is 7 metres high. Linh Phuoc Pagoda is considered a special architectural mosaic of Da Lat city.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Linh_Ph%C6%B0%E1%BB%9Bc_Temple"
+      },
       "score": 2.34,
       "tier": "C",
       "trace": {
@@ -3523,7 +4190,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q7818615",
+      "media": {
+        "alt": "Photographie de tombeau royal de Gia Long",
+        "auteur": "BluesyPete",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tombe_de_Gia_Long.JPG",
+        "thumb": "img/q7818615-320.avif"
+      },
       "nom": "tombeau royal de Gia Long",
+      "resume": "Le tombeau de l'empereur Gia Long est situé au Sud de Hué au bord de la rivière des Parfums à 18 km par le fleuve ou à 16 km par la route avec traversée en bateau depuis l’embarcadère de Kim Ngoc.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Tombeau_de_Gia_Long"
+      },
       "score": 2.34,
       "tier": "C",
       "trace": {
@@ -3544,7 +4224,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10752046",
+      "media": {
+        "alt": "Photographie de parc du 23 septembre (Hô-Chi-Minh-Ville)",
+        "auteur": "Daderot",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:C%C3%B4ng_Vi%C3%AAn_23_Th%C3%A1ng_9_-_Ho_Chi_Minh_City,_Vietnam_-_DSC01084.JPG",
+        "thumb": "img/q10752046-320.avif"
+      },
       "nom": "parc du 23 septembre (Hô-Chi-Minh-Ville)",
+      "resume": "Le parc du 23 septembre est un espace vert situé dans le 1er arrondissement d'Hô Chi Minh-Ville au Viêt Nam.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Parc_du_23_septembre"
+      },
       "score": 2.34,
       "tier": "C",
       "trace": {
@@ -3565,7 +4258,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q1320437",
+      "media": {
+        "alt": "Photographie de parc national de Chư Yang Sin",
+        "auteur": "Dotuanhungdaklak",
+        "licence": "GFDL",
+        "source": "https://commons.wikimedia.org/wiki/File:Krongkma4.jpg",
+        "thumb": "img/q1320437-320.avif"
+      },
       "nom": "parc national de Chư Yang Sin",
+      "resume": "Chư Yang Sin National Park is a national park in the communes of: Yang Mao, Cư Pui, Hoà Sơn, Krông Bông, Liên Sơn Lắk, Krông Nô, Đắk Phơi in the province of Đắk Lắk, South Central Coast and Central Highlands, Vietnam.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Ch%C6%B0_Yang_Sin_National_Park"
+      },
       "score": 2.31,
       "tier": "C",
       "trace": {
@@ -3586,7 +4292,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q8052668",
+      "media": {
+        "alt": "Photographie de Yersin Museum",
+        "auteur": "Walej",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yersin_Museum_(Nha_Trang).jpg",
+        "thumb": "img/q8052668-320.avif"
+      },
       "nom": "Yersin Museum",
+      "resume": "The Alexandre Yersin Museum, or simply known as Yersin Museum, is a museum in Nha Trang, Vietnam. It is dedicated to Alexandre Yersin, the French-Swiss bacteriologist.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Yersin_Museum"
+      },
       "score": 2.3,
       "tier": "C",
       "trace": {
@@ -3607,7 +4326,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q3485391",
+      "media": {
+        "alt": "Photographie de site archéologique de Cat Tiên",
+        "auteur": "vi:user:Bình Giang edited from Image:LocationVietnamLamDong.png",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cat_Tien_sanctuary_location.png",
+        "thumb": "img/q3485391-320.avif"
+      },
       "nom": "site archéologique de Cat Tiên",
+      "resume": "Le site archéologique de Cat Tiên est un site archéologique découvert en 1985, situé dans une de zone de plusieurs centaines d’hectares sur une longueur de 15 kilomètres le long du fleuve Da Dong et du Dông Nai, au Viêt Nam, comprenant des collines et des terrains alluviaux, entourés par la chaîne des Annamites du sud. Cet emplacement est situé sur les communes de Quang Ngai et de Duc Pho, les objets façonnés principaux se concentrant à Quang Ngai, province de Lâm Đồng. Les scientifiques ont émis l’hypothèse que le site pourrait dater du IVe au VIIIe siècle. Cependant la question de savoir à quel royaume cette civilisation appartenait, reste encore un problème de controverse.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Site_arch%C3%A9ologique_de_Cat_Ti%C3%AAn"
+      },
       "score": 2.29,
       "tier": "C",
       "trace": {
@@ -3628,7 +4360,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10832864",
+      "media": {
+        "alt": "Photographie de Pagode Quốc Tự",
+        "auteur": "Nguyễn Thanh Quang",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vi%E1%BB%87t_Nam_Qu%E1%BB%91c_T%E1%BB%B1.JPG",
+        "thumb": "img/q10832864-320.avif"
+      },
       "nom": "Pagode Quốc Tự",
+      "resume": "La pagode Việt Nam Quốc Tự est une pagode bouddhiste du 10e arrondissement d'Hô Chi Minh-Ville au Viêt Nam.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Pagode_Qu%E1%BB%91c_T%E1%BB%B1"
+      },
       "score": 2.28,
       "tier": "C",
       "trace": {
@@ -3689,7 +4434,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q60853845",
+      "media": {
+        "alt": "Photographie de Quan Âm de Sơn Trà",
+        "auteur": "CEphoto, Uwe Aranas",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Son-Tra-Peninsula_Da-Nang_Vietnam_Statue-of-the-Bodhisattva-of-Mercy-01.jpg",
+        "thumb": "img/q60853845-320.avif"
+      },
       "nom": "Quan Âm de Sơn Trà",
+      "resume": "Quan Âm de Sơn Trà est une statue de 70 mètres de haut d'un Guanyin debout qui se trouve à Da Nang en Viêt Nam. La construction de la statue a été fini en 2010. Elle repose sur une base de 17 mètres de haut, conduisant à une hauteur totale de 87 mètres du monument. Elle est en 2019 la vingt et unième plus grande statue au monde.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Quan_%C3%82m_de_S%C6%A1n_Tr%C3%A0"
+      },
       "score": 2.27,
       "tier": "C",
       "trace": {
@@ -3710,7 +4468,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10748515",
+      "media": {
+        "alt": "Photographie de pagode de Pho Minh",
+        "auteur": "I Love Triệu Đà",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pho_Minh_Pagoda_during_festival_-_Th%C3%A1p_Ph%E1%BB%95_Minh_m%C3%B9a_l%E1%BB%85_h%E1%BB%99i_001.jpg",
+        "thumb": "img/q10748515-320.avif"
+      },
       "nom": "pagode de Pho Minh",
+      "resume": "La pagode de Pho Minh est une pagode bouddhiste fameuse du Viêt Nam. Sa tour illustre le billet de banque de 100 dongs.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Pagode_de_Pho_Minh"
+      },
       "score": 2.26,
       "tier": "C",
       "trace": {
@@ -3731,7 +4502,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q7847137",
+      "media": {
+        "alt": "Photographie de Truc Lam Temple",
+        "auteur": "Magicknight94",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_rotating_ball_at_at_Truc_Lam_Monastery,_Da_Lat,_Vietnam.jpg",
+        "thumb": "img/q7847137-320.avif"
+      },
       "nom": "Truc Lam Temple",
+      "resume": "Trúc Lâm Monastery of Da Lat is a Trúc Lâm Thiền Buddhist temple outside the resort town of Đà Lạt, in Vietnam.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%BAc_L%C3%A2m_Monastery_of_Da_Lat"
+      },
       "score": 2.26,
       "tier": "C",
       "trace": {
@@ -3752,7 +4536,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q2857598",
+      "media": {
+        "alt": "Photographie de Dâu pagoda",
+        "auteur": "Chitto",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dau_pagoda.jpg",
+        "thumb": "img/q2857598-320.avif"
+      },
       "nom": "Dâu pagoda",
+      "resume": "Dâu Temple, also known under formal names: Diên Ứng (延應寺), Pháp Vân (法雲寺), and Cổ Châu, is a major Buddhist temple in Thanh Khương commune, huyện Thuận Thành, Bắc Ninh Province. Located some 30 km east of Hanoi, the temple historically marks the ancient settlement of Luy Lâu, once an important center of Buddhism in Vietnam. 500m farther away lies the Temple of Sĩ Nhiếp, the remarkable Chinese Governor of Jiaozhi at that time.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/D%C3%A2u_Temple"
+      },
       "score": 2.26,
       "tier": "C",
       "trace": {
@@ -3773,6 +4570,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825862",
+      "media": {
+        "alt": "Photographie de Đồng Dương",
+        "auteur": "Charles Carpeaux",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93ng_D%C6%B0%C6%A1ng,_Court_I,_main_tower.jpg",
+        "thumb": "img/q10825862-320.avif"
+      },
       "nom": "Đồng Dương",
       "score": 2.25,
       "tier": "C",
@@ -3793,7 +4597,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q7400088",
+      "media": {
+        "alt": "Photographie de Saigon Water Park",
+        "auteur": "Hans Haase",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Saigon_Water_Park_509.jpg",
+        "thumb": "img/q7400088-320.avif"
+      },
       "nom": "Saigon Water Park",
+      "resume": "Saigon Water Park was a water park in Linh Đông, Thủ Đức District, Ho Chi Minh City. It was the first water park to be built in the city. The park was situated on Saigon River and Gò Dưa Canal, about 10 km to the northeast of city center. It existed from 1997 to 2006.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Saigon_Water_Park"
+      },
       "score": 2.25,
       "tier": "C",
       "trace": {
@@ -3814,7 +4631,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q7680488",
+      "media": {
+        "alt": "Photographie de Tam Toa Church",
+        "auteur": "Toanvungtau",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:TamToa.jpg",
+        "thumb": "img/q7680488-320.avif"
+      },
       "nom": "Tam Toa Church",
+      "resume": "Tam Tòa Church is a ruined Catholic church in Đồng Hới, central Vietnam. Built in the late 19th century, the church was destroyed by American bombing on February 11, 1965, during the Vietnam War. It has remained undisturbed a",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Tam_T%C3%B2a_Church"
+      },
       "score": 2.24,
       "tier": "C",
       "trace": {
@@ -3835,7 +4665,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q692472",
+      "media": {
+        "alt": "Photographie de parc national de Phước Bình",
+        "auteur": "Sv00",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Phuoc_Binh_from_National_Parks_office.jpg",
+        "thumb": "img/q692472-320.avif"
+      },
       "nom": "parc national de Phước Bình",
+      "resume": "Phước Bình National Park is a national park in the commune of Bác Ái Tây, Khánh Hòa Province. It is located 62 km north-west from Phan Rang ward, on the border with Lâm Đồng province. Phước Bình National Park was classified as a nature reserve by Decision 125/2002/QD dated 26 September 2002. On 8 June 2006 it was established as a national park under Decision number 822/QĐ-TTg dated 8 June 2006 by then Vice Prime Minister of Vietnam Nguyễn Tấn Dũng.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Ph%C6%B0%E1%BB%9Bc_B%C3%ACnh_National_Park"
+      },
       "score": 2.21,
       "tier": "C",
       "trace": {
@@ -3856,7 +4699,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q5877747",
+      "media": {
+        "alt": "Photographie de temple Hoi Khanh",
+        "auteur": "Gary Cycles",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Buddha_Statue_at_the_H%E1%BB%99i_Kh%C3%A1nh_Temple_in_B%C3%ACnh_D%C6%B0%C6%A1ng,_Vietnam.jpg",
+        "thumb": "img/q5877747-320.avif"
+      },
       "nom": "temple Hoi Khanh",
+      "resume": "Le temple Hoi Khanh est un temple bouddhiste du Viêt Nam fondé en 1741 et situé dans la ville de Thu Dau Mot au sud du pays, près d'Hô-Chi-Minh-Ville. C'était un foyer du nationalisme cochinchinois et de l'anticolonialisme français.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Temple_Hoi_Khanh"
+      },
       "score": 2.21,
       "tier": "C",
       "trace": {
@@ -3877,7 +4733,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q7698740",
+      "media": {
+        "alt": "Photographie de temple de la Littérature de Hung Yen",
+        "auteur": "Nguyễn Thanh Quang",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:V%C4%83n_mi%E1%BA%BFu_X%C3%ADch_%C4%90%E1%BA%B1ng_02.JPG",
+        "thumb": "img/q7698740-320.avif"
+      },
       "nom": "temple de la Littérature de Hung Yen",
+      "resume": "Le temple de la Littérature, ou temple Rouge, est un temple confucéen situé à Hung Yen dans la province de Hưng Yên. Il a été classé comme monument historique en 1992.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Temple_de_la_Litt%C3%A9rature_de_Hung_Yen"
+      },
       "score": 2.2,
       "tier": "C",
       "trace": {
@@ -3898,7 +4767,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q18164670",
+      "media": {
+        "alt": "Photographie de Zone 5 Military Museum",
+        "auteur": "Photographer: Mosbatho",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_T%C3%A0ng_Khu_5,_Zone_5_Military_Museum,_Da_Nang,_2016.jpg",
+        "thumb": "img/q18164670-320.avif"
+      },
       "nom": "Zone 5 Military Museum",
+      "resume": "The Zone 5 Military Museum is a military museum located at 3 Duy Tân, Da Nang, Vietnam. It covers all Vietnamese resistance to foreign occupation from the Chinese occupation, the First Indochina War with the French, the Vietnam War and the current standoff with China over the Spratly Islands and the Paracel Islands.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Zone_5_Military_Museum%2C_Danang"
+      },
       "score": 2.2,
       "tier": "C",
       "trace": {
@@ -3919,7 +4801,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10841729",
+      "media": {
+        "alt": "Photographie de temple du Souvenir",
+        "auteur": "Daderot",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:H%C3%B9ng_Kings_Temple,_Ho_Chi_Minh_City,_Vietnam_-_DSC06242.JPG",
+        "thumb": "img/q10841729-320.avif"
+      },
       "nom": "temple du Souvenir",
+      "resume": "Le temple du Souvenir est un édifice religieux de Saïgon au sud du Viêt Nam, construit du temps de l'Indochine française pour commémorer le souvenir des soldats indochinois morts pour la France pendant la Première Guerre mondiale.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Temple_du_roi_Hung_Vuong_(Jardin_Botanique_de_Sa%C3%AFgon)"
+      },
       "score": 2.18,
       "tier": "C",
       "trace": {
@@ -3940,7 +4835,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q944021",
+      "media": {
+        "alt": "Photographie de zoo de Hanoï",
+        "auteur": "Nguyễn Thanh Quang",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:C%C3%B4ng_vi%C3%AAn_Th%E1%BB%A7_L%E1%BB%87.JPG",
+        "thumb": "img/q944021-320.avif"
+      },
       "nom": "zoo de Hanoï",
+      "resume": "Le zoo de Hanoï aussi connu sous le nom de jardin zoologique de Hanoï est situé au coin des rues de Cau Giay et de Buoi à Hanoi, ou plus généralement dans l'ouest du centre-ville. Ce parc regroupe des centaines d'animaux dont le chat de Temminck.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Zoo_de_Hano%C3%AF"
+      },
       "score": 2.17,
       "tier": "C",
       "trace": {
@@ -3961,7 +4869,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q5929149",
+      "media": {
+        "alt": "Photographie de Hue Museum of Royal Fine Arts",
+        "auteur": "Gin The Wanderer",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_t%C3%A0ng_C%E1%BB%95_v%E1%BA%ADt_Cung_%C4%91%C3%ACnh_Hu%E1%BA%BF_(15245479432).jpg",
+        "thumb": "img/q5929149-320.avif"
+      },
       "nom": "Hue Museum of Royal Fine Arts",
+      "resume": "The Huế Museum of Royal Fine Arts is a museum dedicated to Vietnam's imperial past and arts of that era. It is located in the former imperial capital of Huế.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Hu%E1%BA%BF_Museum_of_Royal_Fine_Arts"
+      },
       "score": 2.17,
       "tier": "C",
       "trace": {
@@ -3983,6 +4904,12 @@
       "foule": "confidentiel",
       "id": "Q10841714",
       "nom": "Đinh Tiên Hoàng Temple",
+      "resume": "Đinh Tiên Hoàng Temple is a historic temple located in Tây Hoa Lư ward, Ninh Bình province, Vietnam. It is dedicated to Emperor Đinh Tiên Hoàng, the founder of the Đinh dynasty, along with his parents, sons, and key generals. The temple is part of the ancient capital of Hoa Lư and is included in the Tràng An Scenic Landscape Complex, a UNESCO World Heritage Site recognized in 2014.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/%C4%90inh_Ti%C3%AAn_Ho%C3%A0ng_Temple"
+      },
       "score": 2.17,
       "tier": "C",
       "trace": {
@@ -4004,6 +4931,12 @@
       "foule": "confidentiel",
       "id": "Q8079948",
       "nom": "Đại La",
+      "resume": "Đại La, means the Citadel of the Great Dike, or La Thành (羅城) was an ancient fortified city in present-day Hanoi during the third Chinese domination of the 7th and 8th centuries, and again in the 11th-century under Lý dynasty.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/%C4%90%E1%BA%A1i_La"
+      },
       "score": 2.17,
       "tier": "C",
       "trace": {
@@ -4024,7 +4957,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q66439765",
+      "media": {
+        "alt": "Photographie de Lê Thị Riêng Park",
+        "auteur": "Phương Huy",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:CV_L%C3%AA_Th%E1%BB%8B_Ri%C3%AAng_2022_(gi%E1%BA%A3_s%C6%A1n)_(4).jpg",
+        "thumb": "img/q66439765-320.avif"
+      },
       "nom": "Lê Thị Riêng Park",
+      "resume": "Lê Thị Riêng Cultural Park is a park located in Hòa Hưng, Ho Chi Minh City, Vietnam.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/L%C3%AA_Th%E1%BB%8B_Ri%C3%AAng_Cultural_Park"
+      },
       "score": 2.15,
       "tier": "C",
       "trace": {
@@ -4045,7 +4991,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q2817231",
+      "media": {
+        "alt": "Photographie de Hai Bà Trưng Temple",
+        "auteur": "Guerinf",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Temple_Hai_B%C3%A0_Tr%C6%B0ng_(2).jpg",
+        "thumb": "img/q2817231-320.avif"
+      },
       "nom": "Hai Bà Trưng Temple",
+      "resume": "The Hai Bà Trưng Temple is a place of worship in Hanoi near Hoàn Kiếm Lake. It is one of several temples to the two Trưng Sisters in Vietnam.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Hai_B%C3%A0_Tr%C6%B0ng_Temple_(%C4%90%E1%BB%93ng_Nh%C3%A2n)"
+      },
       "score": 2.14,
       "tier": "C",
       "trace": {
@@ -4066,7 +5025,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q6837230",
+      "media": {
+        "alt": "Photographie de église Saint-François-Xavier",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_Cha_Tam_(Ch%E1%BB%A3_L%E1%BB%9Bn).jpg",
+        "thumb": "img/q6837230-320.avif"
+      },
       "nom": "église Saint-François-Xavier",
+      "resume": "L'église Saint-François-Xavier ou église du Père Tam est un édifice religieux catholique du 5e arrondissement d'Hô Chi Minh-Ville dans la partie méridionale du Viêt Nam.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Fran%C3%A7ois-Xavier_(H%C3%B4_Chi_Minh-Ville)"
+      },
       "score": 2.13,
       "tier": "C",
       "trace": {
@@ -4088,6 +5060,12 @@
       "foule": "confidentiel",
       "id": "Q377998",
       "nom": "parc national de Lò Gò-Xa Mát",
+      "resume": "Lò Gò–Xa Mát National Park is a national park in the Southeast region of Vietnam, approximately 30 kilometres (19 mi) from the ward of Tân Ninh. It was established by upgrading the status of the former Lò Gò–Xa Mát Nature Reserve. After receiving national park status in 2002, the park was expanded in 2020 to cover an area of 30,022 hectares (115.92 sq mi).",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/L%C3%B2_G%C3%B2%E2%80%93Xa_M%C3%A1t_National_Park"
+      },
       "score": 2.12,
       "tier": "C",
       "trace": {
@@ -4108,7 +5086,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10743280",
+      "media": {
+        "alt": "Photographie de B-52 Victory Museum",
+        "auteur": "Mztourist",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:B-52_tail_section_and_museum_building.jpg",
+        "thumb": "img/q10743280-320.avif"
+      },
       "nom": "B-52 Victory Museum",
+      "resume": "The B-52 Victory Museum, Hanoi or Bảo Tàng Chiến Thắng B.52 is located at 157 Đội Cấn, Ba Đình district, Hanoi. The museum's name refers to the \"more than a dozen\" Boeing B-52 bombers shot down in December 1972 by North Vietnamese air defense crews.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/B-52_Victory_Museum%2C_Hanoi"
+      },
       "score": 2.12,
       "tier": "C",
       "trace": {
@@ -4129,6 +5120,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825842",
+      "media": {
+        "alt": "Photographie de Thap Hoa Lai",
+        "auteur": "Original uploader was Dongson*vmvn at vi.wikipedia",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A1p_H%C3%B2a_Lai,_Ninh_Thu%E1%BA%ADn.JPG",
+        "thumb": "img/q10825842-320.avif"
+      },
       "nom": "Thap Hoa Lai",
       "score": 2.11,
       "tier": "C",
@@ -4149,7 +5147,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q1320876",
+      "media": {
+        "alt": "Photographie de plage de Da Nhay",
+        "auteur": "Toanvungtau",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Da_Nhay_Beach.jpg",
+        "thumb": "img/q1320876-320.avif"
+      },
       "nom": "plage de Da Nhay",
+      "resume": "La plage de Da Nhay est une plage remarquable du littoral de la mer de Chine méridionale, au Viêtnam, situé à 40 kilomètres au nord de la ville de Dong Hoi.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Plage_de_Da_Nhay"
+      },
       "score": 2.11,
       "tier": "C",
       "trace": {
@@ -4170,7 +5181,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q7268821",
+      "media": {
+        "alt": "Photographie de Quan Am Temple",
+        "auteur": "DoktorMax",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Quan_%C3%82m_Pagoda_-_Front_entrance_edited.jpg",
+        "thumb": "img/q7268821-320.avif"
+      },
       "nom": "Quan Am Temple",
+      "resume": "The Ôn Lăng Assembly Hall, also known as the Quan Âm Temple (Chùa Quân Âm), is a Chinese-style Buddhist temple located on Lão Tử Street in Chợ Lớn ward, Ho Chi Minh City, Vietnam. Founded in the 19th century, it is dedicated to Guanyin, the Chinese goddess of mercy and the Chinese form of the Indian bodhisattva Avalokiteshvara.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/%C3%94n_L%C4%83ng_Assembly_Hall"
+      },
       "score": 2.11,
       "tier": "C",
       "trace": {
@@ -4191,7 +5215,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q6941034",
+      "media": {
+        "alt": "Photographie de Museum of Trade Ceramics",
+        "auteur": "Steffen Schmitz (more photos)",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Museum_of_Trade_Ceramics,_2020-01_CN-02.jpg",
+        "thumb": "img/q6941034-320.avif"
+      },
       "nom": "Museum of Trade Ceramics",
+      "resume": "The Museum of Trade Ceramics is located in Hoi An, central Vietnam. It is a museum showcasing the origins and history of the town and the region in the context of historic trade and relationships with foreign nations such as China, India, Japan, the Philippines and Thailand. The building housing the museum is itself an attractively restored traditional wooden house of Hoi An's old quarter, which, on account of design similarity and a historically significant local Japanese trading community, is likened to those of Kyoto.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Museum_of_Trade_Ceramics"
+      },
       "score": 2.1,
       "tier": "C",
       "trace": {
@@ -4212,7 +5249,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q9010921",
+      "media": {
+        "alt": "Photographie de jardin botanique de Hanoï",
+        "auteur": "Viethavvh",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Bachthaohn.jpg",
+        "thumb": "img/q9010921-320.avif"
+      },
       "nom": "jardin botanique de Hanoï",
+      "resume": "Le jardin botanique de Hanoï est situé dans la capitale vietnamienne, Hanoï, au nord du pays. Son code d'identification internationale est Hanoi. Il s'étend sur dix hectares et est le plus vieux parc de la ville.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_de_Hano%C3%AF"
+      },
       "score": 2.09,
       "tier": "C",
       "trace": {
@@ -4233,7 +5283,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q4885571",
+      "media": {
+        "alt": "Photographie de Ben Duoc Memorial Temple",
+        "auteur": "dronepicr",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ben_Duoc_Temple_Cu_Chi_tunnel_(39514032832).jpg",
+        "thumb": "img/q4885571-320.avif"
+      },
       "nom": "Ben Duoc Memorial Temple",
+      "resume": "The Bến Dược Memorial Temple is a cultural history project by the Communist Party Committee and people of Ho Chi Minh City, Vietnam. It was built to memorialize the significant contributions of the soldiers and people who were killed in the Saigon-Gia Định region during the anti-American and anti-French fighting. The temple is situated at the Bến Dược hamlet, Phú Mỹ Hưng commune, at the end of the Củ Chi tunnels. It is located on a 7-hectare plot in a historical heritage compound.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/B%E1%BA%BFn_D%C6%B0%E1%BB%A3c_Memorial_Temple"
+      },
       "score": 2.09,
       "tier": "C",
       "trace": {
@@ -4254,7 +5317,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10752054",
+      "media": {
+        "alt": "Photographie de Le Van Tam Park",
+        "auteur": "TrungLH",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Le_Van_Tam_park.JPG",
+        "thumb": "img/q10752054-320.avif"
+      },
       "nom": "Le Van Tam Park",
+      "resume": "Le Van Tam Park, previously known as Mạc Đĩnh Chi Cemetery, is a park in Downtown Ho Chi Minh City, Vietnam. It formerly was a large and prestigious French colonial cemetery.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/L%C3%AA_V%C4%83n_T%C3%A1m_Park"
+      },
       "score": 2.09,
       "tier": "C",
       "trace": {
@@ -4275,7 +5351,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q66585294",
+      "media": {
+        "alt": "Photographie de April 30 Park",
+        "auteur": "Kevin Rutherford from United States",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:April_30_Park_(52680487582).jpg",
+        "thumb": "img/q66585294-320.avif"
+      },
       "nom": "April 30 Park",
+      "resume": "April 30 Park is a park located in the center of Ho Chi Minh City, Vietnam, within District 1 facing Independence Palace and behind Notre-Dame Cathedral Basilica of Saigon.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/April_30_Park"
+      },
       "score": 2.09,
       "tier": "C",
       "trace": {
@@ -4296,7 +5385,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q5029086",
+      "media": {
+        "alt": "Photographie de Can Tho Museum",
+        "auteur": "Daaé",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Can_Tho_Museum.jpg",
+        "thumb": "img/q5029086-320.avif"
+      },
       "nom": "Can Tho Museum",
+      "resume": "Can Tho Museum is a museum in Cần Thơ, Vietnam. Situated on the corner of Hoa Binh and Tran Quoc Toan streets it was established in 1976 and has more than 5000 objects and historical relics. The museum acknowledges earlier settlement by the Khmer people as well as the contributions of the Chinese Ming refugees and later arrivals. The museum displays the Delta's watercraft by models and watercraft depictions.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/C%E1%BA%A7n_Th%C6%A1_Museum"
+      },
       "score": 2.07,
       "tier": "C",
       "trace": {
@@ -4317,7 +5419,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q3895714",
+      "media": {
+        "alt": "Photographie de parc national d'U Minh Hạ",
+        "auteur": "TuanUt",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chu%E1%BB%91i_t%E1%BA%A1i_r%E1%BB%ABng_U_Minh_h%E1%BA%A1.jpg",
+        "thumb": "img/q3895714-320.avif"
+      },
       "nom": "parc national d'U Minh Hạ",
+      "resume": "U Minh Hạ National Park or National Park of Lower U Minh is a national park of Vietnam. The park is located in Cà Mau province. The park has an area of 82.86 square kilometers and was established on 20 January 2006 to protect low wetland ecosystem in the region. Fauna and flora found here include mangrove, snake, turtle, bird, amphibian.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/U_Minh_H%E1%BA%A1_National_Park"
+      },
       "score": 2.07,
       "tier": "C",
       "trace": {
@@ -4338,7 +5453,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q6554125",
+      "media": {
+        "alt": "Photographie de Linh Son Pagoda",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Linh_S%C6%A1n_2.jpg",
+        "thumb": "img/q6554125-320.avif"
+      },
       "nom": "Linh Son Pagoda",
+      "resume": "Linh Sơn Temple is a notable Buddhist temple in the resort town of Đà Lạt, Vietnam.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Linh_S%C6%A1n_Temple"
+      },
       "score": 2.07,
       "tier": "C",
       "trace": {
@@ -4359,7 +5487,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q28197238",
+      "media": {
+        "alt": "Photographie de Tú Làn Caves System",
+        "auteur": "Bbbaongoc",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tu_Lan_Caves_System.jpg",
+        "thumb": "img/q28197238-320.avif"
+      },
       "nom": "Tú Làn Caves System",
+      "resume": "Tu Lan Cave System is located on Rao Nan in Tân Hóa Village, Minh Hoa District, Quang Binh, Vietnam. It is about 70 km North-West of Phong Nha - Ke Bang National Park.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/T%C3%BA_L%C3%A0n_Caves_System"
+      },
       "score": 2.06,
       "tier": "C",
       "trace": {
@@ -4381,6 +5522,12 @@
       "foule": "confidentiel",
       "id": "Q7928570",
       "nom": "Vietnam War Memorial, Hanoi",
+      "resume": "The War Memorial in Hanoi is located across the Ba Đình Square, across the Ho Chi Minh Mausoleum and close to Hanoi Citadel. Designed by architect Lê Hiệp and constructed in 1993 in a fusion of traditional Vietnamese and modernist architecture, the memorial commemorates men and women who sacrificed themselves during the Vietnam War. The war is known by many names, e.g. as the American War in Vietnam. The memorial is a focal point for state functions, commemorating the war dead.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Memorial_to_the_Revolutionary_Martyrs"
+      },
       "score": 2.03,
       "tier": "C",
       "trace": {
@@ -4401,7 +5548,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q114397271",
+      "media": {
+        "alt": "Photographie de Hoi An Museum",
+        "auteur": "Mztourist",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hoi_An_Museum_main_building.jpg",
+        "thumb": "img/q114397271-320.avif"
+      },
       "nom": "Hoi An Museum",
+      "resume": "The Hội An Museum, also known as the Hội An Museum of History and Culture, is a history museum located at 10B Trần Hưng Đạo, Hội An, Vietnam. It was founded in 1989.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/H%E1%BB%99i_An_Museum"
+      },
       "score": 2.02,
       "tier": "C",
       "trace": {
@@ -4422,7 +5582,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q1322460",
+      "media": {
+        "alt": "Photographie de plage de Sầm Sơn",
+        "auteur": "Nguyễn Thanh Quang",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%A3i_bi%E1%BB%83n_S%E1%BA%A7m_S%C6%A1n.JPG",
+        "thumb": "img/q1322460-320.avif"
+      },
       "nom": "plage de Sầm Sơn",
+      "resume": "Plage de Sam Son ( est une plage au Viêtnam. Il est situé dans la ville de Sầm Sơn, province de Thanh Hoa, région de Côte centrale du Nord, Viêtnam, 16 km à l'est de la ville de Thanh Hoa. La plage de Sầm Sơn devint une plage de villégiature en 1906, lorsque les colonisateurs français ont commencé à y construire des hôtels. La plage fait 6 km de long, de l'estuaire de Lach Hoi au pied de la montagne de Trường Lê. Il ne s'agit pas d'une plage de sable blanc, l'eau n'est pas limpide car Sam Son se situe à l'embouchure d'un fleuve. Portail du tourisme   Portail du Vietnam  ",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Plage_de_S%E1%BA%A7m_S%C6%A1n"
+      },
       "score": 2.02,
       "tier": "C",
       "trace": {
@@ -4444,6 +5617,12 @@
       "foule": "confidentiel",
       "id": "Q5004764",
       "nom": "Bà Chúa Kho",
+      "resume": "Bà Chúa Kho Temple is a historic temple located on the slopes of Núi Kho in Cổ Mễ village, Vũ Ninh ward, Bắc Ninh province, Vietnam. Dedicated to Bà Chúa Kho, a Vietnamese folk goddess associated with wealth, prosperity, and grain storage, the temple dates back to the Lý dynasty and is part of the Cổ Mễ historical complex, which includes a communal house (đình) and a pagoda (chùa). It is a popular pilgrimage site where devotees pray for business success and financial blessings, often engaging in the ritual of \"borrowing\" symbolic money from the goddess. The temple has been recognized as a national historical site by the Vietnamese government.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/B%C3%A0_Ch%C3%BAa_Kho"
+      },
       "score": 2.02,
       "tier": "C",
       "trace": {
@@ -4464,7 +5643,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q6941009",
+      "media": {
+        "alt": "Photographie de Museum of Sa Huynh Culture",
+        "auteur": "librarianidol",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sa_Huynh_Museum,_Hoi_An.jpg",
+        "thumb": "img/q6941009-320.avif"
+      },
       "nom": "Museum of Sa Huynh Culture",
+      "resume": "The Sa Huynh Culture Museum is located in Hội An, in the Quảng Nam Province of central Vietnam. It is a museum showcasing the pre-historic Sa Huỳnh culture, showcasing terracotta work that has been found in the area.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Museum_of_Sa_Hu%E1%BB%B3nh_Culture"
+      },
       "score": 2.01,
       "tier": "C",
       "trace": {
@@ -4485,7 +5677,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q7850514",
+      "media": {
+        "alt": "Photographie de Tu Dam Pagoda",
+        "auteur": "Chainwit.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Hu%E1%BA%BF_-_Tu_Dam_Temple_(Ch%C3%B9a_T%E1%BB%AB_%C4%90%C3%A0m)_-_img_09.jpg",
+        "thumb": "img/q7850514-320.avif"
+      },
       "nom": "Tu Dam Pagoda",
+      "resume": "Từ Đàm Temple is a Buddhist temple located on a street of the same name in the Trường An District of Huế.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/T%E1%BB%AB_%C4%90%C3%A0m_Temple"
+      },
       "score": 2.01,
       "tier": "C",
       "trace": {
@@ -4507,6 +5712,12 @@
       "foule": "confidentiel",
       "id": "Q5157981",
       "nom": "Con Moong Cave",
+      "resume": "The Con Moong cave is located in the Cúc Phương National Park, just south of Mọ village, in the Thanh Hóa Province, northern Vietnam. The Department of Culture has issued a certificate that declares Con Moong prehistoric site and its surroundings as National Relics and is managed by the Cúc Phương National Park administration, along with a refuge for rare animals. Among these locations, the archaeological site of Con Moong cave is of central importance for the study of the Mesolithic Hoabinhian culture. In April and May 1976, Vietnamese archaeologists excavated the site.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Con_Moong_Cave"
+      },
       "score": 2.01,
       "tier": "C",
       "trace": {
@@ -4527,7 +5738,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q4914339",
+      "media": {
+        "alt": "Photographie de Binh Quoi Tourist Village",
+        "auteur": "Christophe95",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Binh_Quoi_Tourist_Village_1.jpg",
+        "thumb": "img/q4914339-320.avif"
+      },
       "nom": "Binh Quoi Tourist Village",
+      "resume": "Bình Quới Tourist Village is a resort and tourist attraction in Bình Quới, Ho Chi Minh City.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/B%C3%ACnh_Qu%E1%BB%9Bi_Tourist_Village"
+      },
       "score": 2.01,
       "tier": "C",
       "trace": {
@@ -4549,6 +5773,12 @@
       "foule": "confidentiel",
       "id": "Q14489975",
       "nom": "Danang Hi-tech Park",
+      "resume": "Da Nang Hi-tech Park (DHTP) was established under the Decision No. 1979/QD-TTg dated on October 28, 2010, of the Vietnamese Prime Minister.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Da_Nang_Hi-Tech_Park"
+      },
       "score": 2,
       "tier": "C",
       "trace": {
@@ -4569,7 +5799,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q8079949",
+      "media": {
+        "alt": "Photographie de Đại Nam Văn Hiến",
+        "auteur": "Liftold (thảo luận)",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BA%A1i_Nam_V%C4%83n_Hi%E1%BA%BFn.jpg",
+        "thumb": "img/q8079949-320.avif"
+      },
       "nom": "Đại Nam Văn Hiến",
+      "resume": "Lạc Cảnh Đại Nam Văn Hiến is an amusement park, a large tourism and entertainment complex in Hiệp An, Thủ Dầu Một, Bình Dương province, Vietnam, approximately 40 kilometers north of Ho Chi Minh City. Opened on September 11, 2008, by entrepreneurs Huỳnh Uy Dũng and Nguyễn Phương Hằng, the complex spans 450 hectares and combines cultural, historical, religious, and recreational elements. It features Vietnam's first open safari zoo, the largest artificial sea in the country, temples, man-made mountains, amusement rides, hotels, and shopping areas. The site aims to preserve and promote Vietnamese cultural heritage, with an estimated construction cost of around 6,000 billion VND.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/%C4%90%E1%BA%A1i_Nam_V%C4%83n_Hi%E1%BA%BFn"
+      },
       "score": 2,
       "tier": "C",
       "trace": {
@@ -4591,6 +5834,12 @@
       "foule": "confidentiel",
       "id": "Q7189921",
       "nom": "Phật Tích Temple",
+      "resume": "Phật Tích Temple is a Buddhist temple located in the south of Phat Tich mountain, Tiên Du District, Bac Ninh Province, Vietnam.\nThis is an important listed cultural site of Vietnam. It was built in 1057 by king Lý Thánh Tông.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Ph%E1%BA%ADt_T%C3%ADch_Temple"
+      },
       "score": 1.98,
       "tier": "C",
       "trace": {
@@ -4611,7 +5860,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q6840705",
+      "media": {
+        "alt": "Photographie de Parc technologique de Hoa Lac",
+        "auteur": "Cancillería Ecuador from Ecuador",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vietnam,_Hoa_Lac_Hi-tech_Park_(9134601395).jpg",
+        "thumb": "img/q6840705-320.avif"
+      },
       "nom": "Parc technologique de Hoa Lac",
+      "resume": "Le parc de technolique de Hoa Lac est un parc scientifique situé dans le District de Thach That à Hanoï au Viêt Nam.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Parc_technologique_de_Hoa_Lac"
+      },
       "score": 1.97,
       "tier": "C",
       "trace": {
@@ -4632,7 +5894,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10834010",
+      "media": {
+        "alt": "Photographie de basilique de l'Immaculée-Conception de Kiện Khê",
+        "auteur": "Hoangvantoanajc",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_S%E1%BB%9F_Ki%E1%BB%87n,_H%C3%A0_Nam.jpg",
+        "thumb": "img/q10834010-320.avif"
+      },
       "nom": "basilique de l'Immaculée-Conception de Kiện Khê",
+      "resume": "La basilique de l’Immaculée-Conception de Kiện Khê ou basilique Sở Kiện est une cathédrale de l’Église catholique construite à Kiện Khê, capitale du district rural de Thanh Liêm, province de Hà Nam, dans le delta du Fleuve Rouge, au nord du Viêt Nam, dans l’ancien Tonkin.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Basilique_de_l'Immacul%C3%A9e-Conception_de_Ki%E1%BB%87n_Kh%C3%AA"
+      },
       "score": 1.95,
       "tier": "C",
       "trace": {
@@ -4653,7 +5928,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q18460002",
+      "media": {
+        "alt": "Photographie de cathédrale Saint-Joseph de Lang Son",
+        "auteur": "Maynardnguyen",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_Ch%C3%ADnh_t%C3%B2a_Gi%C3%A1o_ph%E1%BA%ADn_L%E1%BA%A1ng_S%C6%A1n_v%C3%A0_Cao_B%E1%BA%B1ng.jpg",
+        "thumb": "img/q18460002-320.avif"
+      },
       "nom": "cathédrale Saint-Joseph de Lang Son",
+      "resume": "La cathédrale Saint-Joseph est une cathédrale catholique qui se trouve à Lạng Sơn dans le Viêt Nam du Nord et la province du même nom. Elle est dédiée à saint Joseph. C'est le siège du diocèse de Lang Son et Cao Bang, suffragant de l'archidiocèse d'Hanoï.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Joseph_de_Lang_Son"
+      },
       "score": 1.95,
       "tier": "C",
       "trace": {
@@ -4674,7 +5962,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10752058",
+      "media": {
+        "alt": "Photographie de Parc Thống Nhất",
+        "auteur": "fr:Utilisateur:Chuoibk",
+        "licence": "CC BY 1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:C%E1%BA%A9m_T%C3%BA_Palace_inside_Th%E1%BB%91ng_Nh%E1%BA%A5t_Park_07-05-2007.jpg",
+        "thumb": "img/q10752058-320.avif"
+      },
       "nom": "Parc Thống Nhất",
+      "resume": "Le parc Thống Nhất ou parc de la réunification est un parc situé dans le district de Hai Ba Trung à Hanoï au Viêt Nam.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Parc_Th%E1%BB%91ng_Nh%E1%BA%A5t"
+      },
       "score": 1.94,
       "tier": "C",
       "trace": {
@@ -4695,6 +5996,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q138466306",
+      "media": {
+        "alt": "Photographie de Đình thần Thắng Tam",
+        "auteur": "trungydang",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dinh_Thang_Tam,_Hoang_Hoa_Tham_,_Vung_tau_Vietnam_-_panoramio_(cropped).jpg",
+        "thumb": "img/q138466306-320.avif"
+      },
       "nom": "Đình thần Thắng Tam",
       "score": 1.92,
       "tier": "C",
@@ -4715,6 +6023,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10841667",
+      "media": {
+        "alt": "Photographie de Bach Ma temple",
+        "auteur": "Viethavvh at vi.wikipedia",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Den_Bach_Ma.jpg",
+        "thumb": "img/q10841667-320.avif"
+      },
       "nom": "Bach Ma temple",
       "score": 1.92,
       "tier": "C",
@@ -4735,6 +6050,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q24957573",
+      "media": {
+        "alt": "Photographie de Đền Cấm",
+        "auteur": "源義信",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2025-02-09_C%E1%BA%A5m_Temple_(%C4%90%E1%BB%81n_C%E1%BA%A5m),_L%C3%A0o_Cai_City,_Vietnam_%E8%80%81%E8%A1%97%E7%A6%81%E7%A5%A0_20.jpg",
+        "thumb": "img/q24957573-320.avif"
+      },
       "nom": "Đền Cấm",
       "score": 1.92,
       "tier": "C",
@@ -4775,7 +6097,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10800896",
+      "media": {
+        "alt": "Photographie de église Sainte-Jeanne-d'Arc de Saïgon",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_Cha_Tam.jpg",
+        "thumb": "img/q10800896-320.avif"
+      },
       "nom": "église Sainte-Jeanne-d'Arc de Saïgon",
+      "resume": "L'église Sainte-Jeanne-d'Arc est une église catholique dépendant de l'archidiocèse d'Hô Chi Minh-Ville qui se trouve à Cholon, quartier commerçant chinois de Saïgon.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Sainte-Jeanne-d'Arc_de_Sa%C3%AFgon"
+      },
       "score": 1.91,
       "tier": "C",
       "trace": {
@@ -4796,7 +6131,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q1532226",
+      "media": {
+        "alt": "Photographie de temple de la Littérature de Mao Điền",
+        "auteur": "Viethavvh at Vietnamese Wikipedia",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:V%C4%83n_mi%E1%BA%BFu_Mao_%C4%90i%E1%BB%81n.jpg",
+        "thumb": "img/q1532226-320.avif"
+      },
       "nom": "temple de la Littérature de Mao Điền",
+      "resume": "Le temple de la Littérature de Mao Diên est un temple confucéen situé dans la province de Hải Dương à une quinzaine de kilomètres de la ville de Hải Dương qui se trouve dans le delta du fleuve Rouge au nord du Viêt Nam. Le temple est construit dans la commune rurale de Cam Djien sur la route de Hanoï à Haïphong. Il a été fondé au milieu du XVe siècle et plusieurs fois reconstruit. Le temple outre sa fonction religieuse avait pour but de former les futurs mandarins.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Temple_de_la_Litt%C3%A9rature_de_Mao_%C4%90i%E1%BB%81n"
+      },
       "score": 1.9,
       "tier": "C",
       "trace": {
@@ -4817,7 +6165,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10833485",
+      "media": {
+        "alt": "Photographie de temple de la Littérature de Hué",
+        "auteur": "Lưu Ly",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Temple_Main_gate.jpg",
+        "thumb": "img/q10833485-320.avif"
+      },
       "nom": "temple de la Littérature de Hué",
+      "resume": "Le temple de la Littérature est un temple confucéen du Viêt Nam, situé sur la rive gauche de la rivière des Parfums à un kilomètre de la pagode de la Dame céleste à l'ouest de la ville de Hué.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Temple_de_la_Litt%C3%A9rature_de_Hu%C3%A9"
+      },
       "score": 1.89,
       "tier": "C",
       "trace": {
@@ -4839,6 +6200,12 @@
       "foule": "confidentiel",
       "id": "Q10743286",
       "nom": "Southern Women's Museum",
+      "resume": "The Southern Women's Museum is a history museum in Ho Chi Minh City, Vietnam, dedicated to the contributions of women in southern Vietnam to national building, defense, and cultural preservation. Established in 1985, it houses over 31,000 artifacts, focusing on revolutionary struggles, traditional crafts, and ethnographic elements. Recognized as a Class I museum by the Ministry of Culture, Sports and Tourism in 2024, it serves as a key educational and touristic site.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Southern_Women's_Museum"
+      },
       "score": 1.88,
       "tier": "C",
       "trace": {
@@ -4859,7 +6226,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q18207723",
+      "media": {
+        "alt": "Photographie de Southeastern Armed Forces Museum Military Zone 7",
+        "auteur": "Tucker Smallwood",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vietnam-021-3rd-Field-front.jpg",
+        "thumb": "img/q18207723-320.avif"
+      },
       "nom": "Southeastern Armed Forces Museum Military Zone 7",
+      "resume": "The Southeastern Armed Forces Museum Military Zone 7 is a military museum located at 247 Hoàng Văn Thụ Street, Tân Sơn Hòa, Ho Chi Minh City, Vietnam. It covers all Vietnamese resistance to foreign occupation from the Chinese occupation, the First Indochina War and the Vietnam War and the Cambodian–Vietnamese War.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Southeastern_Armed_Forces_Museum_Military_Zone_7"
+      },
       "score": 1.85,
       "tier": "C",
       "trace": {
@@ -4881,6 +6261,12 @@
       "foule": "confidentiel",
       "id": "Q4356187",
       "nom": "Hoằng Pháp Temple",
+      "resume": "Hoằng Pháp Temple is a temple in Hóc Môn, a suburb of Ho Chi Minh City.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Ho%E1%BA%B1ng_Ph%C3%A1p_Temple"
+      },
       "score": 1.84,
       "tier": "C",
       "trace": {
@@ -4902,6 +6288,12 @@
       "foule": "confidentiel",
       "id": "Q3360470",
       "nom": "pagode de Chuông",
+      "resume": "La pagode de Chuông (vietnamien : Chùa Chuông, Kim Chung Tự est un temple bouddhiste situé au Viêt Nam, dans le village de Nhân Dục, dépendant du quartier de Hiến Nam administré par la ville de Hưng Yên.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Pagode_de_Chu%C3%B4ng"
+      },
       "score": 1.83,
       "tier": "C",
       "trace": {
@@ -4922,7 +6314,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10800884",
+      "media": {
+        "alt": "Photographie de église Chợ Quán",
+        "auteur": "Fayhoo",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_Th%C3%A1nh_T%C3%A2m_Ch%C3%BAa_Gi%C3%AAsu,_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh.jpg",
+        "thumb": "img/q10800884-320.avif"
+      },
       "nom": "église Chợ Quán",
+      "resume": "L'église Chợ Quán ou église du Sacré Cœur de Jésus est une église paroissiale catholique, dépendant de l'archidiocèse d'Hô Chi Minh-Ville située dans le 5e arrondissement à Hô Chi Minh-Ville au Viêt Nam.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Ch%E1%BB%A3_Qu%C3%A1n"
+      },
       "score": 1.82,
       "tier": "C",
       "trace": {
@@ -4943,7 +6348,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q2791723",
+      "media": {
+        "alt": "Photographie de temple de Bà Triệu",
+        "auteur": "Gió Đông at vi.wikipedia",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ba_Trieu_temple.jpg",
+        "thumb": "img/q2791723-320.avif"
+      },
       "nom": "temple de Bà Triệu",
+      "resume": "Le temple de Bà Triệu, ou temple de Dame Triệu, est un temple célèbre du Viêt Nam qui est situé à la limite sud de l'ancien Tonkin et maintenant dans la province de Thanh Hóa, dans la région de la côte centrale du Nord et le district rural de Hậu Lộc, à 137 km au sud d'Hanoï. Le temple s'ouvre par une triple porte, qui donne accès à plusieurs bâtiments à flanc de coteau adossés à une montagne se trouvant dans le village de Phú Điền.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Temple_de_B%C3%A0_Tri%E1%BB%87u"
+      },
       "score": 1.82,
       "tier": "C",
       "trace": {
@@ -4964,7 +6382,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10800886",
+      "media": {
+        "alt": "Photographie de église Saint-Philippe",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_huy%E1%BB%87n_S%E1%BB%B9_%E1%BB%9F_HCM.jpg",
+        "thumb": "img/q10800886-320.avif"
+      },
       "nom": "église Saint-Philippe",
+      "resume": "L'église Saint-Philippe est une église paroissiale catholique dépendant de l'archidiocèse d'Hô Chi Minh-Ville située dans le quartier de Huyen Sy, dans le 1er arrondissement d'Hô Chi Minh-Ville.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Philippe_(H%C3%B4_Chi_Minh-Ville)"
+      },
       "score": 1.81,
       "tier": "C",
       "trace": {
@@ -4985,7 +6416,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q8079932",
+      "media": {
+        "alt": "Photographie de Đình Bảng Communal House",
+        "auteur": "Bình Giang",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_B%E1%BA%A3ng_communal_house.JPG",
+        "thumb": "img/q8079932-320.avif"
+      },
       "nom": "Đình Bảng Communal House",
+      "resume": "Đình Bảng Communal Hall is one of the largest village communal houses in Vietnam. It is located in Đình Bảng village, Từ Sơn district, in Bắc Ninh Province of the Red River Delta, 17 km from the nation's capital, Hanoi.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/%C4%90%C3%ACnh_B%E1%BA%A3ng_Communal_House"
+      },
       "score": 1.81,
       "tier": "C",
       "trace": {
@@ -5007,6 +6451,12 @@
       "foule": "confidentiel",
       "id": "Q6409093",
       "nom": "Kim Liên museum",
+      "resume": "The Kim Liên Museum is a museum that was the childhood home of Ho Chi Minh in Làng Sen, Kim Liên village, Nam Đàn district, Nghệ An Province, Vietnam.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Kim_Li%C3%AAn_Museum"
+      },
       "score": 1.81,
       "tier": "C",
       "trace": {
@@ -5027,7 +6477,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q98137184",
+      "media": {
+        "alt": "Photographie de Museum of Quang Trung",
+        "auteur": "Original uploader was Liftold at vi.wikipedia",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_T%C3%A0ng_Quang_Trung.JPG",
+        "thumb": "img/q98137184-320.avif"
+      },
       "nom": "Museum of Quang Trung",
+      "resume": "The Quang Trung Museum is a history museum in Gia Lai Province, Vietnam, dedicated to commemorating Emperor Quang Trung and the Tây Sơn dynasty. Located on the site of the former family home of the Tây Sơn brothers the museum preserves artifacts from the Tây Sơn uprising and serves as a key cultural and historical site. It encompasses the Tây Sơn Tam Kiệt Temple and covers an area of 150,000 square meters. Established in 1979, it was designated a special national monument in 2014.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Quang_Trung_Museum"
+      },
       "score": 1.8,
       "tier": "C",
       "trace": {
@@ -5049,6 +6512,12 @@
       "foule": "confidentiel",
       "id": "Q117835609",
       "nom": "Tà Đùng National Park",
+      "resume": "Tà Đùng National Park is located in Lâm Đồng province, Vietnam. With an area of about 20,938 hectares, the national park was established on 8 February 2018, having been upgraded from the former Tà Đùng nature reserve. The National Park has 3 functional subdivisions including: [i] strict protection zone, [ii] ecological restoration zones and [iii] the service - administration subdivision.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/T%C3%A0_%C4%90%C3%B9ng_National_Park"
+      },
       "score": 1.79,
       "tier": "C",
       "trace": {
@@ -5069,7 +6538,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10763516",
+      "media": {
+        "alt": "Photographie de Đống Đa Mound",
+        "auteur": "The original uploader was Bình Giang at Vietnamese Wikipedia.",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Go_Dong_Da_3.JPG",
+        "thumb": "img/q10763516-320.avif"
+      },
       "nom": "Đống Đa Mound",
+      "resume": "Đống Đa Mound or Đống Đa Hill is a historic tumulus-like mound in the Đống Đa Park, in the Đống Đa District, Hanoi, Vietnam.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/%C4%90%E1%BB%91ng_%C4%90a_Mound"
+      },
       "score": 1.79,
       "tier": "C",
       "trace": {
@@ -5090,7 +6572,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10833431",
+      "media": {
+        "alt": "Photographie de temple de la Littérature de Cao Lãnh",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:V%C4%83n_mi%E1%BA%BFu_Cao_L%C3%A3nh.jpg",
+        "thumb": "img/q10833431-320.avif"
+      },
       "nom": "temple de la Littérature de Cao Lãnh",
+      "resume": "Le temple de la Littérature de Cao Lãnh est un temple confucéen situé à Cao Lãnh au Viêt Nam, dans la province de Đồng Tháp. Il a été fondé en 1857 et construit à son emplacement actuel en 1878. Il a été restauré en 1940.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Temple_de_la_Litt%C3%A9rature_de_Cao_L%C3%A3nh"
+      },
       "score": 1.77,
       "tier": "C",
       "trace": {
@@ -5112,6 +6607,12 @@
       "foule": "confidentiel",
       "id": "Q11839840",
       "nom": "Kh'Leang Temple",
+      "resume": "Khleang Temple is a notable Theravada Buddhist temple in Sóc Trăng, a city in the Mekong Delta region of southern Vietnam known for its large Khmer Krom population.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Khleang_Temple"
+      },
       "score": 1.77,
       "tier": "C",
       "trace": {
@@ -5132,7 +6633,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q66423823",
+      "media": {
+        "alt": "Photographie de Bách Tùng Diệp Park",
+        "auteur": "Vano111ru",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1ch_T%C3%B9ng_Di%E1%BB%87p_Park.jpg",
+        "thumb": "img/q66423823-320.avif"
+      },
       "nom": "Bách Tùng Diệp Park",
+      "resume": "Bách Tùng Diệp Park is a park situated in the heart of Ho Chi Minh City (Saigon), Vietnam, within District 1. It is surrounded by streets of Lý Tự Trọng, Nam Kỳ Khởi Nghĩa, and Pasteur. It is opposite the City Museum and covering an area of approximately 5,000 square metres,",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/B%C3%A1ch_T%C3%B9ng_Di%E1%BB%87p_Park"
+      },
       "score": 1.77,
       "tier": "C",
       "trace": {
@@ -5153,7 +6667,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q16511573",
+      "media": {
+        "alt": "Photographie de tombeau de Thiệu Trị",
+        "auteur": "Lưu Ly",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_ThieuTri.jpg",
+        "thumb": "img/q16511573-320.avif"
+      },
       "nom": "tombeau de Thiệu Trị",
+      "resume": "Le tombeau de Thiệu Trị est situé sur le territoire du village de Cu Chanh, commune Thuy Bang, sous-préfecture de Huong Thuy, à environ 8 km de Hué.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Tombeau_de_Thi%E1%BB%87u_Tr%E1%BB%8B"
+      },
       "score": 1.76,
       "tier": "C",
       "trace": {
@@ -5174,7 +6701,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q66439466",
+      "media": {
+        "alt": "Photographie de Chi Lăng Park",
+        "auteur": "xiquinhosilva",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chi_Lang_Park.jpg",
+        "thumb": "img/q66439466-320.avif"
+      },
       "nom": "Chi Lăng Park",
+      "resume": "Chi Lăng Park is a park located in the heart of Ho Chi Minh City, Vietnam, within the jurisdiction of District 1. It was named after the Battle of Chi Lăng in Lạng Sơn province.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Chi_L%C4%83ng_Park"
+      },
       "score": 1.76,
       "tier": "C",
       "trace": {
@@ -5195,7 +6735,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10799456",
+      "media": {
+        "alt": "Photographie de mausolée de Nguyễn Sinh Sắc",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:M%E1%BB%99_Nguy%E1%BB%85n_Sinh_S%E1%BA%AFc_%E1%BB%9F_Cao_L%C3%A3nh.jpg",
+        "thumb": "img/q10799456-320.avif"
+      },
       "nom": "mausolée de Nguyễn Sinh Sắc",
+      "resume": "Le mausolée de Nguyễn Sinh Sắc est le mausolée de Nguyễn Sinh Sắc (1862-1929), père d'Hô-Chi-Minh. Il se trouve au sud du pays, dans la ville de Cao Lãnh. C'est un monument inscrit au patrimoine national depuis 1992.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Mausol%C3%A9e_de_Nguy%E1%BB%85n_Sinh_S%E1%BA%AFc"
+      },
       "score": 1.75,
       "tier": "C",
       "trace": {
@@ -5216,7 +6769,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10788196",
+      "media": {
+        "alt": "Photographie de tombeau de Đồng Khánh",
+        "auteur": "Chainwit.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Emperor_Dong_Khanh_(Hue)_-_L%C4%83ng_%C4%90%E1%BB%93ng_Kh%C3%A1nh_(2024_July)_-_img_20.jpg",
+        "thumb": "img/q10788196-320.avif"
+      },
       "nom": "tombeau de Đồng Khánh",
+      "resume": "Le tombeau de Đồng Khánh est bâti sur le territoire du village de Cu Si, aujourd'hui devenu le hameau de Thuong Hai, village de Thuy Xuan.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Tombeau_de_%C4%90%E1%BB%93ng_Kh%C3%A1nh"
+      },
       "score": 1.74,
       "tier": "C",
       "trace": {
@@ -5237,7 +6803,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10748567",
+      "media": {
+        "alt": "Photographie de Pagode Tây Phương",
+        "auteur": "Original uploader was Liftold at vi.wikipedia",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_T%C3%A2y_Ph%C6%B0%C6%A1ng_2.JPG",
+        "thumb": "img/q10748567-320.avif"
+      },
       "nom": "Pagode Tây Phương",
+      "resume": "La pagode Tây Phương est une pagode bouddhiste située dans le district de Thach That, près d'Hanoï au Vietnam. Elle a été construite à la fin du XVIIIe siècle en haut d'une colline. En raison de sa collection exceptionnelle de statues en bois laqué, la pagode appartient à la liste du patrimoine national spécial établie par le gouvernement vietnamien.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Pagode_T%C3%A2y_Ph%C6%B0%C6%A1ng"
+      },
       "score": 1.73,
       "tier": "C",
       "trace": {
@@ -5259,6 +6838,12 @@
       "foule": "confidentiel",
       "id": "Q10748598",
       "nom": "Tà Cú Pagoda",
+      "resume": "Mount Tà Cú Pagoda is a temple on Tà Cú mountain, Hàm Thuận Nam District, Bình Thuận Province, Vietnam.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/T%C3%A0_C%C3%BA_Pagoda"
+      },
       "score": 1.7,
       "tier": "C",
       "trace": {
@@ -5279,7 +6864,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q7849235",
+      "media": {
+        "alt": "Photographie de Trường Sơn Cemetery",
+        "auteur": "Liftold (thảo luận)",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ngh%C4%A9a_trang_li%E1%BB%87t_s%C4%A9_Tr%C6%B0%E1%BB%9Dng_S%C6%A1n.JPG",
+        "thumb": "img/q7849235-320.avif"
+      },
       "nom": "Trường Sơn Cemetery",
+      "resume": "The Trường Sơn Martyrs' Cemetery is a military cemetery in Vietnam. It is located on Highway 15 near the village of Ben Tat, northwest of Dong Ha. It contains the graves of PAVN soldiers killed on the 17th parallel north DMZ and on the Trường Sơn \"Long Mountain\" Annamite Range Trail.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_S%C6%A1n_Cemetery"
+      },
       "score": 1.7,
       "tier": "C",
       "trace": {
@@ -5300,7 +6898,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q4857424",
+      "media": {
+        "alt": "Photographie de Báo Quốc Pagoda",
+        "auteur": "Chainwit.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hu%E1%BA%BF_2024_July_-_Bao_Quoc_Temple_(Ch%C3%B9a_B%C3%A1o_Qu%E1%BB%91c)_-_img_05.jpg",
+        "thumb": "img/q4857424-320.avif"
+      },
       "nom": "Báo Quốc Pagoda",
+      "resume": "Báo Quốc Temple is a Buddhist temple in the historic city of Huế in central Vietnam. It was one of the three national temples of the city during the time of the Nguyễn dynasty.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/B%C3%A1o_Qu%E1%BB%91c_Temple"
+      },
       "score": 1.67,
       "tier": "C",
       "trace": {
@@ -5421,7 +7032,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q56320631",
+      "media": {
+        "alt": "Photographie de temple de Quan Cong",
+        "auteur": "P. Hughes",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hoi_An_-_Quan_Cong_Temple_2.jpg",
+        "thumb": "img/q56320631-320.avif"
+      },
       "nom": "temple de Quan Cong",
+      "resume": "Le temple de Quan Cong est un temple situé dans la ville d'Hội An, au Vietnam. Il doit son nom à Quan Cong, un ancien général chinois de la dynastie Han ayant remporté de nombreuses victoires militaires.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Temple_de_Quan_Cong"
+      },
       "score": 1.64,
       "tier": "C",
       "trace": {
@@ -5442,7 +7066,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10748470",
+      "media": {
+        "alt": "Photographie de Doi Son pagoda",
+        "auteur": "Daderot",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Female_dancer_decorated_brick,_Long_Doi_pagoda,_Duy_Tien,_Ha_Nam,_1118-1121_AD,_terracotta_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC04768.JPG",
+        "thumb": "img/q10748470-320.avif"
+      },
       "nom": "Doi Son pagoda",
+      "resume": "Đọi Sơn Pagoda is located on the top of Mt. Doi which is a unique mouth in the field of Đọi Sơn village, in Duy Tiên District, Hà Nam province, Vietnam. It was built at the beginning of the 12th century on the order of Emperor Lý Nhân Tông. The architecture consists of many houses for worshiping Buddha, for monks, nuns, novices, and for kitchen. The most remarkable is the tower named Sùng Thiện Diên Linh.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/%C4%90%E1%BB%8Di_S%C6%A1n_Pagoda"
+      },
       "score": 1.62,
       "tier": "C",
       "trace": {
@@ -5464,6 +7101,12 @@
       "foule": "confidentiel",
       "id": "Q7928535",
       "nom": "Vietnam People's Air Force Museum, Ho Chi Minh City",
+      "resume": "The Vietnam People's Air Force Museum, Saigon is located on the intersection of Phan Thúc Duyện–Thăng Long Street in Ward 4 of District Tân Bình, Ho Chi Minh City. The museum is next to the off-airport cargo terminal of Tan Son Nhat International Airport and adjacent to the \"Phi Long\" gate of the former Tan Son Nhut Air Base, which is now Cộng Hòa Street.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Vietnam_People's_Air_Force_Museum%2C_Ho_Chi_Minh_City"
+      },
       "score": 1.61,
       "tier": "C",
       "trace": {
@@ -5485,6 +7128,12 @@
       "foule": "confidentiel",
       "id": "Q10743290",
       "nom": "Nghe An – Soviet Nghe Tinh Museum",
+      "resume": "The Nghe An – Soviet Nghe Tinh Museum is a history museum in Thành Vinh Ward, Nghệ An Province, Vietnam. It is dedicated to the Nghe-Tinh Soviets revolutionary movement of 1930–1931 against French colonial rule. The museum serves as a memorial to nearly 2,000 martyrs from Nghệ An and Hà Tĩnh who participated in the uprising.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Nghe_An_%E2%80%93_Soviet_Nghe_Tinh_Museum"
+      },
       "score": 1.6,
       "tier": "C",
       "trace": {
@@ -5505,7 +7154,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10800888",
+      "media": {
+        "alt": "Photographie de église Saint-Joseph",
+        "auteur": "trungydang",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_h%E1%BA%A1nh_th%C3%B4ng_t%C3%A2y,_%C4%91%C6%B0%E1%BB%9Dng_quang_trung,_G%C3%B2_v%E1%BA%A5p_tp_Hcm_vn_-_panoramio.jpg",
+        "thumb": "img/q10800888-320.avif"
+      },
       "nom": "église Saint-Joseph",
+      "resume": "L'église Saint-Joseph est une église paroissiale catholique, dépendant de l'archidiocèse d'Hô Chi Minh-Ville située dans le district de Go Vap à Hô Chi Minh-Ville au sud du Viêt Nam.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Joseph_(H%C3%B4_Chi_Minh-Ville)"
+      },
       "score": 1.59,
       "tier": "C",
       "trace": {
@@ -5526,7 +7188,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825837",
+      "media": {
+        "alt": "Photographie de Tháp Cánh Tiên",
+        "auteur": "Ms Sarah Welch",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:0040423_Thap_Canh_Tien_Cham_Hindu_temple,_Binh_Dinh_Vietnam_021.jpg",
+        "thumb": "img/q10825837-320.avif"
+      },
       "nom": "Tháp Cánh Tiên",
+      "resume": "Tháp Cánh Tiên, dite aussi tháp Đồng, est une tour située au milieu de l'ancienne citadelle de Đồ Bàn, dans la commune de Nhơn Hậu, dans la province de Binh Dinh.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Th%C3%A1p_C%C3%A1nh_Ti%C3%AAn"
+      },
       "score": 1.59,
       "tier": "C",
       "trace": {
@@ -5548,6 +7223,12 @@
       "foule": "confidentiel",
       "id": "Q109536619",
       "nom": "Nam Định Textile Museum",
+      "resume": "The Nam Định Textile Museum is built on the site of the former Nam Định Textile Factory, once the largest factory in Indochina.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Nam_%C4%90%E1%BB%8Bnh_Textile_Museum"
+      },
       "score": 1.57,
       "tier": "C",
       "trace": {
@@ -5569,6 +7250,12 @@
       "foule": "confidentiel",
       "id": "Q5003209",
       "nom": "Buu Phong Temple",
+      "resume": "Bửu Phong Temple is a historic 17th century Buddhist temple in Đồng Nai Province in southern Vietnam, north of Ho Chi Minh City.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/B%E1%BB%ADu_Phong_Temple"
+      },
       "score": 1.56,
       "tier": "C",
       "trace": {
@@ -5590,6 +7277,12 @@
       "foule": "confidentiel",
       "id": "Q10748538",
       "nom": "Tam Bảo Temple",
+      "resume": "Tam Bảo Temple, also known as Sắc Tứ Tam Bảo or Chùa Ông Đồng, is a historic Buddhist temple located in Rạch Giá, Kiên Giang Province, Vietnam. Established in the late 18th century, it played a pivotal role in the revival of Vietnamese Buddhism during the 1930s and 1940s, serving as a center for charitable activities, educational initiatives, and covert revolutionary operations against French colonial rule. Recognized as a national historical and cultural relic in 1988, the temple occupies nearly 10,000 square meters and continues to function as the office for the Kiên Giang Provincial Buddhist Association.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Tam_B%E1%BA%A3o_Temple"
+      },
       "score": 1.55,
       "tier": "C",
       "trace": {
@@ -5611,6 +7304,12 @@
       "foule": "confidentiel",
       "id": "Q66424095",
       "nom": "Hoàng Văn Thụ Park",
+      "resume": "Hoàng Văn Thụ Park is a park located in Ho Chi Minh City, Vietnam, to the south of Tan Son Nhat International Airport.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Ho%C3%A0ng_V%C4%83n_Th%E1%BB%A5_Park"
+      },
       "score": 1.55,
       "tier": "C",
       "trace": {
@@ -5631,7 +7330,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q65171300",
+      "media": {
+        "alt": "Photographie de église Bác Trạch",
+        "auteur": "Dasherbui",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nha_tho_bac_trach_9.jpg",
+        "thumb": "img/q65171300-320.avif"
+      },
       "nom": "église Bác Trạch",
+      "resume": "L'église Bác Trạch, officiellement Sanctuaire de la Divine Miséricorde Bac Trach également connue sous le nom de sanctuaire de Notre-Dame du Rosaire, est une église de la province de Hưng Yên.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89glise_B%C3%A1c_Tr%E1%BA%A1ch"
+      },
       "score": 1.53,
       "tier": "C",
       "trace": {
@@ -5653,6 +7365,12 @@
       "foule": "confidentiel",
       "id": "Q5275217",
       "nom": "Dieu De Pagoda",
+      "resume": "Diệu Đế Temple is a Buddhist temple in the central city of Huế in Vietnam. It is named for the Four Noble Truths of Buddhism, which are called Tứ Diệu Đế in Vietnamese. During the 19th century Nguyễn dynasty, Emperor Thiệu Trị declared it to be one of the national pagodas of Vietnam. Outside of Vietnam, the temple is best known as a site of activism during the 1960s, as well as against the Vietnam War. On the night of 21 August 1963, it was the site of a bloody battle between the government forces of President Ngô Đình Diệm and rioting pro-Buddhist civilians who were attempting to stop the troops from raiding the pagoda to arrest dissident monks who were calling for religious equality during the Buddhist crisis.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Di%E1%BB%87u_%C4%90%E1%BA%BF_Temple"
+      },
       "score": 1.52,
       "tier": "C",
       "trace": {
@@ -5674,6 +7392,12 @@
       "foule": "confidentiel",
       "id": "Q7272817",
       "nom": "Quoc An Temple",
+      "resume": "Quốc Ân Temple is a Buddhist temple in the city of Huế, central Vietnam.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Qu%E1%BB%91c_%C3%82n_Temple"
+      },
       "score": 1.48,
       "tier": "C",
       "trace": {
@@ -5694,7 +7418,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q5965378",
+      "media": {
+        "alt": "Photographie de Hải Hòa Beach",
+        "auteur": "Bùi Thế Tâm",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:HaiHa_BanCa.JPG",
+        "thumb": "img/q5965378-320.avif"
+      },
       "nom": "Hải Hòa Beach",
+      "resume": "Hải Hòa Beach is a well-known beach in Vietnam. It is at Hai Hoa Commune, Tinh Gia District, Thanh Hoa Province, around 200 km from Hanoi.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/H%E1%BA%A3i_H%C3%B2a_Beach"
+      },
       "score": 1.48,
       "tier": "C",
       "trace": {
@@ -5715,7 +7452,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q16480582",
+      "media": {
+        "alt": "Photographie de pagode Minh Thành",
+        "auteur": "Genghiskhan",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Minh_Thanh_Temple_in_Pleiku.jpg",
+        "thumb": "img/q16480582-320.avif"
+      },
       "nom": "pagode Minh Thành",
+      "resume": "La pagode Minh Thành est située dans le quartier de Hoi Phu, sur une colline en pente douce, à environ 2 km du centre-ville de Pleiku, dans le Tay Nguyen, au Viêt Nam.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Pagode_Minh_Th%C3%A0nh"
+      },
       "score": 1.41,
       "tier": "C",
       "trace": {
@@ -5737,6 +7487,12 @@
       "foule": "confidentiel",
       "id": "Q141254344",
       "nom": "No. 1 Lý Thái Tổ Park",
+      "resume": "No. 1 Lý Thái Tổ Park is a public park and memorial space in Vườn Lài ward, Ho Chi Minh City, Vietnam. The park occupies a 4.3 ha triangular site bounded by Lý Thái Tổ Street, Hùng Vương Street and Trần Bình Trọng Street, facing the Cong Hoa six-way intersection.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/No._1_L%C3%BD_Th%C3%A1i_T%E1%BB%95_Park"
+      },
       "score": 1.38,
       "tier": "C",
       "trace": {
@@ -5758,6 +7514,12 @@
       "foule": "confidentiel",
       "id": "Q7361018",
       "nom": "Roller Coaster",
+      "resume": "Suối Tiên Theme Park is an amusement park in Tăng Nhơn Phú, Ho Chi Minh City, Vietnam. The park includes several entertainment areas. The landscaping and attractions in the park illustrate Vietnam's history and legends, such as Âu Cơ and Lạc Long Quân as well as the Battle of Son Tinh and Thuy Tinh. An artificial seawater pool is located in the park for sea-bathers. There is also a dinosaur garden and a roller coaster called \"Roller Coaster\".",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Su%E1%BB%91i_Ti%C3%AAn_Theme_Park"
+      },
       "score": 1.3,
       "tier": "C",
       "trace": {
@@ -5778,6 +7540,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q16480521",
+      "media": {
+        "alt": "Photographie de Hai Phòng Cathedral",
+        "auteur": "Qjafcc",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hai_Phong_Cathedral_(2007).jpg",
+        "thumb": "img/q16480521-320.avif"
+      },
       "nom": "Hai Phòng Cathedral",
       "score": 1.27,
       "tier": "C",
@@ -5798,7 +7567,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q1813105",
+      "media": {
+        "alt": "Photographie de plage de Bảo Ninh",
+        "auteur": "Nguyên Lê",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bao_Ninh_Beach.jpg",
+        "thumb": "img/q1813105-320.avif"
+      },
       "nom": "plage de Bảo Ninh",
+      "resume": "La plage de Bảo Ninh est une belle plage de Dong Hoi, chef-lieu de la province de Quảng Bình, Viêt Nam. Le sable y est très blanc et l'eau propre.\nLa plage est située à l'embouchure du Nhât Lê dans la Mer de Chine méridionale. Il y a une villégiature de 3 étoiles pour servir les touristes à côte de la plage. Portail du Vietnam   Portail du tourisme   Portail de l’océan Pacifique  ",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Plage_de_B%E1%BA%A3o_Ninh"
+      },
       "score": 1.19,
       "tier": "C",
       "trace": {
@@ -5819,6 +7601,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10800905",
+      "media": {
+        "alt": "Photographie de Da Nang Cathedral",
+        "auteur": "Dragfyre",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nha_Tho_Con_Ga_Da_Nang.JPG",
+        "thumb": "img/q10800905-320.avif"
+      },
       "nom": "Da Nang Cathedral",
       "score": 1.17,
       "tier": "C",
@@ -5839,6 +7628,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10800901",
+      "media": {
+        "alt": "Photographie de Kontum Cathedral",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_g%E1%BB%97_Kon_Tum.jpg",
+        "thumb": "img/q10800901-320.avif"
+      },
       "nom": "Kontum Cathedral",
       "score": 1.17,
       "tier": "C",
@@ -5859,7 +7655,20 @@
       ],
       "foule": "confidentiel",
       "id": "Q65174837",
+      "media": {
+        "alt": "Photographie de temple de Hoi Phuoc",
+        "auteur": "Duong Dang Khoi",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hoi_Phuoc_Temple.jpg",
+        "thumb": "img/q65174837-320.avif"
+      },
       "nom": "temple de Hoi Phuoc",
+      "resume": "La temple de Hội Phước ou Association Hội Phước Tự est un temple antique situé dans la commune de Lai Vung, province de Đồng Tháp. Construit en 1841 sous le règle du roi Thieu Tri, peint par le vénérable Thích Hòang Ân.",
+      "resume_src": {
+        "lang": "fr",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://fr.wikipedia.org/wiki/Temple_de_Hoi_Phuoc"
+      },
       "score": 1.14,
       "tier": "C",
       "trace": {
@@ -5881,6 +7690,12 @@
       "foule": "confidentiel",
       "id": "Q10840594",
       "nom": "Lạc Giao Communal House",
+      "resume": "Lạc Giao Communal House is a traditional Vietnamese communal house located at 67 Phan Bội Châu Street, Thống Nhất Ward, in the center of Buôn Ma Thuột city, Đắk Lắk Province, Vietnam. It is recognized as the first communal house built by the Kinh people in the Central Highlands region and serves as a place of worship for the city god Đào Duy Từ, the village founder Phan Hộ, and the Hùng Kings. The site was designated a national historical relic in 1990 and holds significance for its role in local history, culture, and revolutionary events.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/L%E1%BA%A1c_Giao_Communal_House"
+      },
       "score": 1.1,
       "tier": "C",
       "trace": {
@@ -5901,6 +7716,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10748377",
+      "media": {
+        "alt": "Photographie de Bich Dong Pagoda",
+        "auteur": "Tango7174",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bich_Dong1_tango7174.JPG",
+        "thumb": "img/q10748377-320.avif"
+      },
       "nom": "Bich Dong Pagoda",
       "score": 1.05,
       "tier": "C",
@@ -5921,6 +7743,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q16480501",
+      "media": {
+        "alt": "Photographie de Cathedral of Sts. James and Philip",
+        "auteur": "Không rõ",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_B%C3%A0_R%E1%BB%8Ba.jpg",
+        "thumb": "img/q16480501-320.avif"
+      },
       "nom": "Cathedral of Sts. James and Philip",
       "score": 1.05,
       "tier": "C",
@@ -5941,6 +7770,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q16480514",
+      "media": {
+        "alt": "Photographie de Cần Thơ Cathedral",
+        "auteur": "Hoangvantoanajc",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cathedrale_C%E1%BA%A7n_Th%C6%A1_2.jpg",
+        "thumb": "img/q16480514-320.avif"
+      },
       "nom": "Cần Thơ Cathedral",
       "score": 1.05,
       "tier": "C",
@@ -5961,6 +7797,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10800900",
+      "media": {
+        "alt": "Photographie de Cathedral of the Queen of the Rosary, Xuân Trường",
+        "auteur": "Hoangvantoanajc",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cathedrale_Bui_Chu,_Nam_Dinh.jpg",
+        "thumb": "img/q10800900-320.avif"
+      },
       "nom": "Cathedral of the Queen of the Rosary, Xuân Trường",
       "score": 1.05,
       "tier": "C",
@@ -5981,6 +7824,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q16480508",
+      "media": {
+        "alt": "Photographie de Queen of the Rosary Cathedral",
+        "auteur": "vi:Bùi Thế Tâm",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_Th%E1%BB%9D_Ch%C3%ADnh_T%C3%B2a_B%E1%BA%AFc_Ninh.jpg",
+        "thumb": "img/q16480508-320.avif"
+      },
       "nom": "Queen of the Rosary Cathedral",
       "score": 1.05,
       "tier": "C",
@@ -6001,6 +7851,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q16480539",
+      "media": {
+        "alt": "Photographie de Sacred Heart Cathedral",
+        "auteur": "Maynardnguyen",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_Gi%C3%A1o_ph%E1%BA%ADn_Phan_Thi%E1%BA%BFt.jpg",
+        "thumb": "img/q16480539-320.avif"
+      },
       "nom": "Sacred Heart Cathedral",
       "score": 1.05,
       "tier": "C",
@@ -6021,6 +7878,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q16480544",
+      "media": {
+        "alt": "Photographie de Quy Nhơn Cathedral",
+        "auteur": "Leemyongpak",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_Ch%C3%ADnh_t%C3%B2a_Qui_Nh%C6%A1n_-_n%C4%83m_2021.jpg",
+        "thumb": "img/q16480544-320.avif"
+      },
       "nom": "Quy Nhơn Cathedral",
       "score": 1.05,
       "tier": "C",
@@ -6041,6 +7905,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q16480550",
+      "media": {
+        "alt": "Photographie de cathédrale du Sacré-Cœur de Thái Bình",
+        "auteur": "Daaé",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Nha_tho_chinh_toa_Thai_Binh.jpg",
+        "thumb": "img/q16480550-320.avif"
+      },
       "nom": "cathédrale du Sacré-Cœur de Thái Bình",
       "score": 1.05,
       "tier": "C",
@@ -6061,6 +7932,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q16480554",
+      "media": {
+        "alt": "Photographie de Immaculate Conception Cathedral",
+        "auteur": "Maynardnguyen",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_Ch%C3%ADnh_t%C3%B2a_Gi%C3%A1o_ph%E1%BA%ADn_Thanh_H%C3%B3a.jpg",
+        "thumb": "img/q16480554-320.avif"
+      },
       "nom": "Immaculate Conception Cathedral",
       "score": 1.05,
       "tier": "C",
@@ -6081,6 +7959,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q16481386",
+      "media": {
+        "alt": "Photographie de Sơn Lộc Cathedral",
+        "auteur": "Hoangvantoanajc",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Son_Tay_Church_2.jpg",
+        "thumb": "img/q16481386-320.avif"
+      },
       "nom": "Sơn Lộc Cathedral",
       "score": 1.05,
       "tier": "C",
@@ -6101,6 +7986,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q18460004",
+      "media": {
+        "alt": "Photographie de Mỹ Tho Cathedral",
+        "auteur": "Hoangvantoanajc",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cathedral_My_Tho.jpg",
+        "thumb": "img/q18460004-320.avif"
+      },
       "nom": "Mỹ Tho Cathedral",
       "score": 1.05,
       "tier": "C",
@@ -6121,6 +8013,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q18460005",
+      "media": {
+        "alt": "Photographie de Assumption Cathedral, Xã Đoài",
+        "auteur": "Maynardnguyen",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_Ch%C3%ADnh_t%C3%B2a_X%C3%A3_%C4%90o%C3%A0i_-_Gi%C3%A1o_ph%E1%BA%ADn_Vinh.jpg",
+        "thumb": "img/q18460005-320.avif"
+      },
       "nom": "Assumption Cathedral, Xã Đoài",
       "score": 1.05,
       "tier": "C",
@@ -6141,6 +8040,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q25418303",
+      "media": {
+        "alt": "Photographie de Vĩnh Long cathedral",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_V%C4%A9nh_Long.jpg",
+        "thumb": "img/q25418303-320.avif"
+      },
       "nom": "Vĩnh Long cathedral",
       "score": 1.05,
       "tier": "C",
@@ -6161,6 +8067,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q86010735",
+      "media": {
+        "alt": "Photographie de Sacred Heart Cathedral, Thu Dau Mot",
+        "auteur": "trungydang",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nha_tho_Chanh_toa_Phu_cuong-_binh_duong-Ph%C3%BA_C%C6%B0%E1%BB%9Dng,_tp._Th%E1%BB%A7_D%E1%BA%A7u_M%E1%BB%99t,_B%C3%ACnh_D%C6%B0%C6%A1ng,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+        "thumb": "img/q86010735-320.avif"
+      },
       "nom": "Sacred Heart Cathedral, Thu Dau Mot",
       "score": 1.05,
       "tier": "C",
@@ -6181,6 +8094,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q86010738",
+      "media": {
+        "alt": "Photographie de Christ the King Cathedral",
+        "auteur": "Maynardnguyen",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_Ch%C3%ADnh_t%C3%B2a_Gi%C3%A1o_ph%E1%BA%ADn_Xu%C3%A2n_L%E1%BB%99c.jpg",
+        "thumb": "img/q86010738-320.avif"
+      },
       "nom": "Christ the King Cathedral",
       "score": 1.05,
       "tier": "C",
@@ -6201,6 +8121,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825838",
+      "media": {
+        "alt": "Photographie de Duong Long Cham Towers",
+        "auteur": "Ms Sarah Welch",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:0040423_Thap_Duong_Long_Cham_tower_temples,_Hindu_trinity,_Binh_Dinh_Vietnam_003.jpg",
+        "thumb": "img/q10825838-320.avif"
+      },
       "nom": "Duong Long Cham Towers",
       "score": 1.05,
       "tier": "C",
@@ -6221,6 +8148,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10784247",
+      "media": {
+        "alt": "Photographie de Lam Kinh",
+        "auteur": "Bùi Lê Việt Cường",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lam_Kinh.jpg",
+        "thumb": "img/q10784247-320.avif"
+      },
       "nom": "Lam Kinh",
       "score": 1.05,
       "tier": "C",
@@ -6241,6 +8175,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q16480647",
+      "media": {
+        "alt": "Photographie de Văn Thánh Park",
+        "auteur": "Cenyic",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Van_Thanh_Park,_Saigon_-_panoramio.jpg",
+        "thumb": "img/q16480647-320.avif"
+      },
       "nom": "Văn Thánh Park",
       "score": 1.05,
       "tier": "C",
@@ -6281,6 +8222,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10748429",
+      "media": {
+        "alt": "Photographie de Hòe Nhai Pagoda",
+        "auteur": "Viethavvh at vi.wikipedia",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Hoe_Nhai_pagoda.jpg",
+        "thumb": "img/q10748429-320.avif"
+      },
       "nom": "Hòe Nhai Pagoda",
       "score": 0.9,
       "tier": "C",
@@ -6321,6 +8269,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q61133365",
+      "media": {
+        "alt": "Photographie de Văn Hạnh Cathedral",
+        "auteur": "AnthonyLTT-HT",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:VanHanh.jpg",
+        "thumb": "img/q61133365-320.avif"
+      },
       "nom": "Văn Hạnh Cathedral",
       "score": 0.9,
       "tier": "C",
@@ -6341,6 +8296,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10800887",
+      "media": {
+        "alt": "Photographie de Hòn Gai Church",
+        "auteur": "Northern Vietnam",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:M%E1%BA%B7t_ti%E1%BB%81n_v%C3%A0_h%C3%B4ng_nh%C3%A0_th%E1%BB%9D_H%C3%B2n_Gai.jpg",
+        "thumb": "img/q10800887-320.avif"
+      },
       "nom": "Hòn Gai Church",
       "score": 0.9,
       "tier": "C",
@@ -6361,6 +8323,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10800885",
+      "media": {
+        "alt": "Photographie de Redemptorist Church",
+        "auteur": "Lưu Ly",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_D%C3%B2ng_Ch%C3%BAa_C%E1%BB%A9u_Th%E1%BA%BF,_Hu%E1%BA%BF1.jpg",
+        "thumb": "img/q10800885-320.avif"
+      },
       "nom": "Redemptorist Church",
       "score": 0.9,
       "tier": "C",
@@ -6381,6 +8350,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10800894",
+      "media": {
+        "alt": "Photographie de Phương Chính Church",
+        "auteur": "Tran The Vinh",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phuong_Chinh_Church.jpg",
+        "thumb": "img/q10800894-320.avif"
+      },
       "nom": "Phương Chính Church",
       "score": 0.9,
       "tier": "C",
@@ -6401,6 +8377,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10800898",
+      "media": {
+        "alt": "Photographie de Trung Lao Church",
+        "auteur": "Vukhucgiacluong",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_trung_lao_(%E1%BA%A3nh_n%C4%83m_2012).jpg",
+        "thumb": "img/q10800898-320.avif"
+      },
       "nom": "Trung Lao Church",
       "score": 0.9,
       "tier": "C",
@@ -6421,6 +8404,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825819",
+      "media": {
+        "alt": "Photographie de Thánh thất Đa Phước",
+        "auteur": "Diane Selwyn",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Thanh_that_Da_Phuoc_02.JPG",
+        "thumb": "img/q10825819-320.avif"
+      },
       "nom": "Thánh thất Đa Phước",
       "score": 0.9,
       "tier": "C",
@@ -6441,6 +8431,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825817",
+      "media": {
+        "alt": "Photographie de Cao Dai Temple of Saigon",
+        "auteur": "Anthony Leekien",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A1nh_th%E1%BA%A5t_S%C3%A0i_G%C3%B2n_0714.JPG",
+        "thumb": "img/q10825817-320.avif"
+      },
       "nom": "Cao Dai Temple of Saigon",
       "score": 0.9,
       "tier": "C",
@@ -6481,6 +8478,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10841709",
+      "media": {
+        "alt": "Photographie de Voi Phục Temple",
+        "auteur": "Phan Minh Tuấn",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_ch%C3%ADnh_%C4%91%E1%BB%81n_Voi_Ph%E1%BB%A5c,_H%C3%A0_N%E1%BB%99i_004.JPG",
+        "thumb": "img/q10841709-320.avif"
+      },
       "nom": "Voi Phục Temple",
       "score": 0.9,
       "tier": "C",
@@ -6501,6 +8505,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q31666335",
+      "media": {
+        "alt": "Photographie de Bao Ha Temple",
+        "auteur": "User:Vmenkov",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bao_Ha_Temple_-_P1380679.JPG",
+        "thumb": "img/q31666335-320.avif"
+      },
       "nom": "Bao Ha Temple",
       "score": 0.9,
       "tier": "C",
@@ -6521,6 +8532,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825825",
+      "media": {
+        "alt": "Photographie de Banh It Cham Towers",
+        "auteur": "Ms Sarah Welch",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:0040323_Thap_Banh_It_complex,_Nhon_Hoa,_Binh_Dinh_Vietnam_001.jpg",
+        "thumb": "img/q10825825-320.avif"
+      },
       "nom": "Banh It Cham Towers",
       "score": 0.9,
       "tier": "C",
@@ -6541,6 +8559,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825853",
+      "media": {
+        "alt": "Photographie de Thap Po Sah Inu temple",
+        "auteur": "Dongson*vmvn at Vietnamese Wikipedia",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A1p_Po_Sah_Inu,_Phan_Thi%E1%BA%BFt,_B%C3%ACnh_Thu%E1%BA%ADn.JPG",
+        "thumb": "img/q10825853-320.avif"
+      },
       "nom": "Thap Po Sah Inu temple",
       "score": 0.9,
       "tier": "C",
@@ -6561,6 +8586,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825860",
+      "media": {
+        "alt": "Photographie de Doi Cham Towers",
+        "auteur": "Minh Khiem",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A1p_%C4%90%C3%B4i,_Quy_Nh%C6%A1n_-_43083336701.jpg",
+        "thumb": "img/q10825860-320.avif"
+      },
       "nom": "Doi Cham Towers",
       "score": 0.9,
       "tier": "C",
@@ -6581,6 +8613,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825849",
+      "media": {
+        "alt": "Photographie de Thap Phu Dien",
+        "auteur": "Chainwit.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_-_Phu_Dien_Tower_(Th%C3%A1p_Ph%C3%BA_Di%C3%AAn)_-_img_16.jpg",
+        "thumb": "img/q10825849-320.avif"
+      },
       "nom": "Thap Phu Dien",
       "score": 0.9,
       "tier": "C",
@@ -6601,6 +8640,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q61127244",
+      "media": {
+        "alt": "Photographie de Điện Phụng Tiên",
+        "auteur": "Chainwit.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90i%E1%BB%87n_Ph%E1%BB%A5ng_Ti%C3%AAn_(2024)_02.jpg",
+        "thumb": "img/q61127244-320.avif"
+      },
       "nom": "Điện Phụng Tiên",
       "score": 0.9,
       "tier": "C",
@@ -6641,6 +8687,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10812144",
+      "media": {
+        "alt": "Photographie de Sa Huỳnh",
+        "auteur": "Hưng Hồ Bá",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sa_Hu%E1%BB%B3nh_-_Qu%E1%BA%A3ng_Ng%C3%A3i.jpg",
+        "thumb": "img/q10812144-320.avif"
+      },
       "nom": "Sa Huỳnh",
       "score": 0.9,
       "tier": "C",
@@ -6661,6 +8714,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10739843",
+      "media": {
+        "alt": "Photographie de Vinh Lang stele",
+        "auteur": "Đặng Thái Hoàng",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bia_vinh_lang.JPG",
+        "thumb": "img/q10739843-320.avif"
+      },
       "nom": "Vinh Lang stele",
       "score": 0.9,
       "tier": "C",
@@ -6701,6 +8761,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10748412",
+      "media": {
+        "alt": "Photographie de Giác Viên Pagoda",
+        "auteur": "Gary Todd from Xinzheng, China",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Giac_Vien_Pagoda_(10017928684).jpg",
+        "thumb": "img/q10748412-320.avif"
+      },
       "nom": "Giác Viên Pagoda",
       "score": 0.72,
       "tier": "C",
@@ -6801,6 +8868,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10748407",
+      "media": {
+        "alt": "Photographie de Thần-quang Pagoda",
+        "auteur": "Hoangvantoanajc",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_D%E1%BA%A1m1.JPG",
+        "thumb": "img/q10748407-320.avif"
+      },
       "nom": "Thần-quang Pagoda",
       "score": 0.72,
       "tier": "C",
@@ -6861,6 +8935,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10840582",
+      "media": {
+        "alt": "Photographie de Đình Chí Hòa",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_Ch%C3%AD_H%C3%B2a.jpg",
+        "thumb": "img/q10840582-320.avif"
+      },
       "nom": "Đình Chí Hòa",
       "score": 0.72,
       "tier": "C",
@@ -6881,6 +8962,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10840581",
+      "media": {
+        "alt": "Photographie de Salle communale Thụy Phương",
+        "auteur": "NKSTTSSHNVN",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_Ch%C3%A8m_2_-_NKS.jpg",
+        "thumb": "img/q10840581-320.avif"
+      },
       "nom": "Salle communale Thụy Phương",
       "score": 0.72,
       "tier": "C",
@@ -6901,6 +8989,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q16481088",
+      "media": {
+        "alt": "Photographie de Đình Bình Hòa",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_B%C3%ACnh_H%C3%B2a.jpg",
+        "thumb": "img/q16481088-320.avif"
+      },
       "nom": "Đình Bình Hòa",
       "score": 0.72,
       "tier": "C",
@@ -6921,6 +9016,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q16481110",
+      "media": {
+        "alt": "Photographie de Phu Cuong Communal House",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_Ph%C3%BA_C%C6%B0%E1%BB%9Dng.jpg",
+        "thumb": "img/q16481110-320.avif"
+      },
       "nom": "Phu Cuong Communal House",
       "score": 0.72,
       "tier": "C",
@@ -6941,6 +9043,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q18461586",
+      "media": {
+        "alt": "Photographie de Tan An Communal House",
+        "auteur": "ToanPhong",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Den_Tan_An_02.jpg",
+        "thumb": "img/q18461586-320.avif"
+      },
       "nom": "Tan An Communal House",
       "score": 0.72,
       "tier": "C",
@@ -6981,6 +9090,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q49055776",
+      "media": {
+        "alt": "Photographie de Đình Bình Đông",
+        "auteur": "Phương Huy",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_B%C3%ACnh_%C4%90%C3%B4ng_(ho%C3%A0nh_phi)_(1).jpg",
+        "thumb": "img/q49055776-320.avif"
+      },
       "nom": "Đình Bình Đông",
       "score": 0.72,
       "tier": "C",
@@ -7001,6 +9117,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q66092478",
+      "media": {
+        "alt": "Photographie de Ham Long Buddhist temple",
+        "auteur": "David Tráng",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:B%E1%BA%B1ng_c%C3%B4ng_nh%E1%BA%ADn_Di_t%C3%ADch_ch%C3%B9a_H%C3%A0m_Long.jpg",
+        "thumb": "img/q66092478-320.avif"
+      },
       "nom": "Ham Long Buddhist temple",
       "score": 0.72,
       "tier": "C",
@@ -7021,6 +9144,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10800878",
+      "media": {
+        "alt": "Photographie de Cam Ly Church",
+        "auteur": "Diane Selwyn",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Cam_Ly_church_02.jpg",
+        "thumb": "img/q10800878-320.avif"
+      },
       "nom": "Cam Ly Church",
       "score": 0.72,
       "tier": "C",
@@ -7061,6 +9191,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10841726",
+      "media": {
+        "alt": "Photographie de Tran Hung Dao Temple",
+        "auteur": "Gary Todd from Xinzheng, China",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tran_Hung_Dao_Temple_(9982025783).jpg",
+        "thumb": "img/q10841726-320.avif"
+      },
       "nom": "Tran Hung Dao Temple",
       "score": 0.72,
       "tier": "C",
@@ -7081,6 +9218,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10841733",
+      "media": {
+        "alt": "Photographie de Doan Temple",
+        "auteur": "Adwin 508 (thảo luận)",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cong_den_quan_de_ngu.jpeg",
+        "thumb": "img/q10841733-320.avif"
+      },
       "nom": "Doan Temple",
       "score": 0.72,
       "tier": "C",
@@ -7101,6 +9245,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q16481270",
+      "media": {
+        "alt": "Photographie de Thanh Mai pagoda",
+        "auteur": "Đặng Thái Hoàng",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chua_Thanh_Mai_1.jpg",
+        "thumb": "img/q16481270-320.avif"
+      },
       "nom": "Thanh Mai pagoda",
       "score": 0.72,
       "tier": "C",
@@ -7121,6 +9272,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q16481388",
+      "media": {
+        "alt": "Photographie de Năng Gù Church",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_N%C4%83ng_G%C3%B9.jpg",
+        "thumb": "img/q16481388-320.avif"
+      },
       "nom": "Năng Gù Church",
       "score": 0.72,
       "tier": "C",
@@ -7141,6 +9299,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q49054330",
+      "media": {
+        "alt": "Photographie de Noi temple",
+        "auteur": "Lengoctho2207",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_N%E1%BB%99i_B%C3%ACnh_%C4%90%C3%A0,.jpg",
+        "thumb": "img/q49054330-320.avif"
+      },
       "nom": "Noi temple",
       "score": 0.72,
       "tier": "C",
@@ -7161,6 +9326,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825827",
+      "media": {
+        "alt": "Photographie de Binh Lam Cham Tower",
+        "auteur": "Ms Sarah Welch",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:0040423_Thap_Binh_Lam_Cham_Hindu_temple,_Phuoc_Hoa,_Binh_Dinh_Vietnam_016.jpg",
+        "thumb": "img/q10825827-320.avif"
+      },
       "nom": "Binh Lam Cham Tower",
       "score": 0.72,
       "tier": "C",
@@ -7181,6 +9353,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825850",
+      "media": {
+        "alt": "Photographie de Tháp Nhạn",
+        "auteur": "Ms Sarah Welch",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Thap_Nhan_Hindu_temple,_Tuy_Hoa,_Phu_Yen_province,_Vietnam_15.jpg",
+        "thumb": "img/q10825850-320.avif"
+      },
       "nom": "Tháp Nhạn",
       "score": 0.72,
       "tier": "C",
@@ -7201,6 +9380,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825851",
+      "media": {
+        "alt": "Photographie de Phu Loc Cham Tower",
+        "auteur": "Ms Sarah Welch",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:0040423_Thap_Phu_Loc,_Cham_Hindu_temple,_Nhon_Thanh_Vietnam_019.jpg",
+        "thumb": "img/q10825851-320.avif"
+      },
       "nom": "Phu Loc Cham Tower",
       "score": 0.72,
       "tier": "C",
@@ -7241,6 +9427,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825852",
+      "media": {
+        "alt": "Photographie de Tháp Po Dam",
+        "auteur": "Titô",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Podom04.JPG",
+        "thumb": "img/q10825852-320.avif"
+      },
       "nom": "Tháp Po Dam",
       "score": 0.72,
       "tier": "C",
@@ -7261,6 +9454,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10763514",
+      "media": {
+        "alt": "Photographie de Gò Tháp",
+        "auteur": "trungydang",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cong_vao_khu_di_tich_go_thap.xa_My_hoa,_huyen_Th%C3%A1p_M%C6%B0%E1%BB%9Di,_%C4%90%E1%BB%93ng_Th%C3%A1p,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+        "thumb": "img/q10763514-320.avif"
+      },
       "nom": "Gò Tháp",
       "score": 0.72,
       "tier": "C",
@@ -7281,6 +9481,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q109438230",
+      "media": {
+        "alt": "Photographie de Vinh Hung tower",
+        "auteur": "Nguyễn Hoàng Nhật Thiên Nam (talk · contribs)",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vinh_Hung_tower,_Vinh_Loi,_Bac_Lieu.jpg",
+        "thumb": "img/q109438230-320.avif"
+      },
       "nom": "Vinh Hung tower",
       "score": 0.72,
       "tier": "C",
@@ -7301,6 +9508,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q112182634",
+      "media": {
+        "alt": "Photographie de Quang Ninh Museum",
+        "auteur": "Hoangkid",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Quang_Ninh_Museum_facade_1.jpg",
+        "thumb": "img/q112182634-320.avif"
+      },
       "nom": "Quang Ninh Museum",
       "score": 0.72,
       "tier": "C",
@@ -7321,6 +9535,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q112648602",
+      "media": {
+        "alt": "Photographie de Dong Nai Museum",
+        "auteur": "Hoangkid",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dong_Nai_Museum_facade.jpg",
+        "thumb": "img/q112648602-320.avif"
+      },
       "nom": "Dong Nai Museum",
       "score": 0.72,
       "tier": "C",
@@ -7341,6 +9562,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q61133370",
+      "media": {
+        "alt": "Photographie de Du Già National Park",
+        "auteur": "Jaybeelarsay",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Le_col_de_Ma_Pi_Leng_(Dong_Van-Meo_Vac).jpg",
+        "thumb": "img/q61133370-320.avif"
+      },
       "nom": "Du Già National Park",
       "score": 0.72,
       "tier": "C",
@@ -7381,6 +9609,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q3917231",
+      "media": {
+        "alt": "Photographie de Dien Hai Citadel",
+        "auteur": "Botminh24",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_South_Gate.jpg",
+        "thumb": "img/q3917231-320.avif"
+      },
       "nom": "Dien Hai Citadel",
       "score": 0.72,
       "tier": "C",
@@ -7401,6 +9636,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825861",
+      "media": {
+        "alt": "Photographie de Phan Thiet water tower",
+        "auteur": "Gurval Le Bouter",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A1p_n%C6%B0%E1%BB%9Bc_Phan_Thi%E1%BA%BFt.jpg",
+        "thumb": "img/q10825861-320.avif"
+      },
       "nom": "Phan Thiet water tower",
       "score": 0.72,
       "tier": "C",
@@ -7421,6 +9663,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10840415",
+      "media": {
+        "alt": "Photographie de Monument for Fallen Soldiers",
+        "auteur": "Chainwit.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bia_Qu%E1%BB%91c_H%E1%BB%8Dc,_Hu%E1%BA%BF_(2024)_07.jpg",
+        "thumb": "img/q10840415-320.avif"
+      },
       "nom": "Monument for Fallen Soldiers",
       "score": 0.72,
       "tier": "C",
@@ -7441,6 +9690,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q32178090",
+      "media": {
+        "alt": "Photographie de Tomb of Nguyen Dinh Chieu",
+        "auteur": "Bùi Thụy Đào Nguyên",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_Nguy%E1%BB%85n_%C4%90%C3%ACnh_Chi%E1%BB%83u.jpg",
+        "thumb": "img/q32178090-320.avif"
+      },
       "nom": "Tomb of Nguyen Dinh Chieu",
       "score": 0.72,
       "tier": "C",
@@ -7481,6 +9737,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10752047",
+      "media": {
+        "alt": "Photographie de Gia Dinh Park",
+        "auteur": "Karel Bilek",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gia_Dinh_park_-_1.jpg",
+        "thumb": "img/q10752047-320.avif"
+      },
       "nom": "Gia Dinh Park",
       "score": 0.72,
       "tier": "C",
@@ -7501,6 +9764,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10752061",
+      "media": {
+        "alt": "Photographie de Đà Lạt flower park",
+        "auteur": "Prenn",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:C%C3%B4ng_vi%C3%AAn_hoa_%C4%90%C3%A0_L%E1%BA%A1t.JPG",
+        "thumb": "img/q10752061-320.avif"
+      },
       "nom": "Đà Lạt flower park",
       "score": 0.72,
       "tier": "C",
@@ -7521,6 +9791,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q25418011",
+      "media": {
+        "alt": "Photographie de Parc Chí Linh",
+        "auteur": "ASM~viwiki",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bi%E1%BB%83u_t%C3%ACnh_ph%E1%BA%A3n_%C4%91%E1%BB%91i_Trung_Qu%E1%BB%91c_t%E1%BA%A1i_H%C3%A0_N%E1%BB%99i_s%C3%A1ng_8.7.2012.JPG",
+        "thumb": "img/q25418011-320.avif"
+      },
       "nom": "Parc Chí Linh",
       "score": 0.72,
       "tier": "C",
@@ -7641,6 +9918,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10748439",
+      "media": {
+        "alt": "Photographie de Chùa Keo temple",
+        "auteur": "Chitto",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Phap_Van_statue.jpg",
+        "thumb": "img/q10748439-320.avif"
+      },
       "nom": "Chùa Keo temple",
       "score": 0.45,
       "tier": "C",
@@ -7701,6 +9985,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10748490",
+      "media": {
+        "alt": "Photographie de Nhat Tru pagoda",
+        "auteur": "Kien1980v at Vietnamese Wikipedia",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Chuanhattru239.jpg",
+        "thumb": "img/q10748490-320.avif"
+      },
       "nom": "Nhat Tru pagoda",
       "score": 0.45,
       "tier": "C",
@@ -7821,6 +10112,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10748589",
+      "media": {
+        "alt": "Photographie de Chùa Vĩnh Nghiêm",
+        "auteur": "ngocchat1014",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_V%C4%A9nh_Nghi%C3%AAm_-_Y%C3%AAn_D%C5%A9ng_-_B%E1%BA%AFc_Giang_-_panoramio_(24).jpg",
+        "thumb": "img/q10748589-320.avif"
+      },
       "nom": "Chùa Vĩnh Nghiêm",
       "score": 0.45,
       "tier": "C",
@@ -7861,6 +10159,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10825152",
+      "media": {
+        "alt": "Photographie de Thiên Vương Cổ Sát",
+        "auteur": "Diane Selwyn",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Chua_Thien_Vuong_Co_Sat_01.jpg",
+        "thumb": "img/q10825152-320.avif"
+      },
       "nom": "Thiên Vương Cổ Sát",
       "score": 0.45,
       "tier": "C",
@@ -7961,6 +10266,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q32255007",
+      "media": {
+        "alt": "Photographie de Đình Bình Thới",
+        "auteur": "Phương Huy",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_B%C3%ACnh_Th%E1%BB%9Bi,_Qu%E1%BA%ADn_11,_n%C4%83m_2022_(C%E1%BB%95ng_%C4%91%C3%ACnh_ch%C3%ADnh_di%E1%BB%87n)_(6).jpg",
+        "thumb": "img/q32255007-320.avif"
+      },
       "nom": "Đình Bình Thới",
       "score": 0.45,
       "tier": "C",
@@ -7981,6 +10293,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q32297446",
+      "media": {
+        "alt": "Photographie de Đình Phú Thạnh",
+        "auteur": "源義信",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2023-12-10_Ph%C3%BA_Th%E1%BA%A1nh_Communal_House_(%C4%90%C3%ACnh_Ph%C3%BA_Th%E1%BA%A1nh)_09.jpg",
+        "thumb": "img/q32297446-320.avif"
+      },
       "nom": "Đình Phú Thạnh",
       "score": 0.45,
       "tier": "C",
@@ -8001,6 +10320,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q65427837",
+      "media": {
+        "alt": "Photographie de Đình Xuân Hòa",
+        "auteur": "Phương Huy",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_Xu%C3%A2n_H%C3%B2a_n2022_(c%E1%BB%95ng_%C4%91%C3%ACnh,_nh%C3%ACn_th%E1%BA%B3ng_ch%C3%ADnh_di%E1%BB%87n)_(1).jpg",
+        "thumb": "img/q65427837-320.avif"
+      },
       "nom": "Đình Xuân Hòa",
       "score": 0.45,
       "tier": "C",
@@ -8121,6 +10447,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q61133576",
+      "media": {
+        "alt": "Photographie de Guandi Temple",
+        "auteur": "Prince Roy",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_qu%C3%A1n_Ngh%C4%A9a_Nhu%E1%BA%ADn.jpg",
+        "thumb": "img/q61133576-320.avif"
+      },
       "nom": "Guandi Temple",
       "score": 0.45,
       "tier": "C",
@@ -8141,6 +10474,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q89576998",
+      "media": {
+        "alt": "Photographie de Evangelical Church of Hội An",
+        "auteur": "Steffen Schmitz (more photos)",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Evangelical_Church,_2020-01_CN-03.jpg",
+        "thumb": "img/q89576998-320.avif"
+      },
       "nom": "Evangelical Church of Hội An",
       "score": 0.45,
       "tier": "C",
@@ -8161,6 +10501,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q124131180",
+      "media": {
+        "alt": "Photographie de Giáo Phòng Church",
+        "auteur": "Qhs113",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Giaophong.jpg",
+        "thumb": "img/q124131180-320.avif"
+      },
       "nom": "Giáo Phòng Church",
       "score": 0.45,
       "tier": "C",
@@ -8181,6 +10528,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q124155903",
+      "media": {
+        "alt": "Photographie de Du Sinh Church",
+        "auteur": "Schwede66",
+        "licence": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dalat_Du_Sinh_Church_1299.JPG",
+        "thumb": "img/q124155903-320.avif"
+      },
       "nom": "Du Sinh Church",
       "score": 0.45,
       "tier": "C",
@@ -8201,6 +10555,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q124156643",
+      "media": {
+        "alt": "Photographie de Sa Pa Church",
+        "auteur": "trungydang",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nha_tho_Da_,_Sapa_vietnam_-_panoramio.jpg",
+        "thumb": "img/q124156643-320.avif"
+      },
       "nom": "Sa Pa Church",
       "score": 0.45,
       "tier": "C",
@@ -8241,6 +10602,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q85597599",
+      "media": {
+        "alt": "Photographie de Subramaniam Swamy Temple",
+        "auteur": "RG72",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Templo_Subramaniam_Swamy_(Ho-%C4%88i-Min-urbo).jpg",
+        "thumb": "img/q85597599-320.avif"
+      },
       "nom": "Subramaniam Swamy Temple",
       "score": 0.45,
       "tier": "C",
@@ -8281,6 +10649,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q111578514",
+      "media": {
+        "alt": "Photographie de Sri Thenday Yutthapani Temple",
+        "auteur": "Sarah Baker",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sri_Thendayyuttha_Pani_Hindu_Temple.jpg",
+        "thumb": "img/q111578514-320.avif"
+      },
       "nom": "Sri Thenday Yutthapani Temple",
       "score": 0.45,
       "tier": "C",
@@ -8301,6 +10676,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q132483343",
+      "media": {
+        "alt": "Photographie de Minh Huong Temple of Literature, Hoi An",
+        "auteur": "Chainwit.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:V%C4%83n_ch%E1%BB%89_Minh_H%C6%B0%C6%A1ng_(H%E1%BB%99i_An)_2024_-_img_01.jpg",
+        "thumb": "img/q132483343-320.avif"
+      },
       "nom": "Minh Huong Temple of Literature, Hoi An",
       "score": 0.45,
       "tier": "C",
@@ -8321,6 +10703,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q130218117",
+      "media": {
+        "alt": "Photographie de Mỹ Sơn Group A",
+        "auteur": "Ms Sarah Welch",
+        "licence": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:0040223_My_Son_Group_A,_Cham_Hindu_temples_complex,_Vietnam_007.jpg",
+        "thumb": "img/q130218117-320.avif"
+      },
       "nom": "Mỹ Sơn Group A",
       "score": 0.45,
       "tier": "C",
@@ -8341,6 +10730,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q132456930",
+      "media": {
+        "alt": "Photographie de Mỹ Sơn Group G",
+        "auteur": "Chainwit.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_-_M%E1%BB%B9_S%C6%A1n_Group_G_-_img_01.jpg",
+        "thumb": "img/q132456930-320.avif"
+      },
       "nom": "Mỹ Sơn Group G",
       "score": 0.45,
       "tier": "C",
@@ -8361,6 +10757,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q132456931",
+      "media": {
+        "alt": "Photographie de Mỹ Sơn Groups E and F",
+        "auteur": "Chainwit.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_-_M%E1%BB%B9_S%C6%A1n_Group_E_%26_F_-_img_18.jpg",
+        "thumb": "img/q132456931-320.avif"
+      },
       "nom": "Mỹ Sơn Groups E and F",
       "score": 0.45,
       "tier": "C",
@@ -8381,6 +10784,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q132456943",
+      "media": {
+        "alt": "Photographie de Mỹ Sơn Groups B, C and D",
+        "auteur": "Chainwit.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_-_M%E1%BB%B9_S%C6%A1n_Group_B,_C_and_D_-_img_16.jpg",
+        "thumb": "img/q132456943-320.avif"
+      },
       "nom": "Mỹ Sơn Groups B, C and D",
       "score": 0.45,
       "tier": "C",
@@ -8441,6 +10851,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q140915999",
+      "media": {
+        "alt": "Photographie de Tan Ky Old House",
+        "auteur": "P. Hughes",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hoi_An_-_Tan_Ky_Old_House.jpg",
+        "thumb": "img/q140915999-320.avif"
+      },
       "nom": "Tan Ky Old House",
       "score": 0.45,
       "tier": "C",
@@ -8561,6 +10978,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q32173987",
+      "media": {
+        "alt": "Photographie de Bãi Cửa Cạn",
+        "auteur": "dronepicr",
+        "licence": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Amazing_beach_on_Phu_Quoc_island_Vietnam_(38647607275).jpg",
+        "thumb": "img/q32173987-320.avif"
+      },
       "nom": "Bãi Cửa Cạn",
       "score": 0.45,
       "tier": "C",
@@ -8801,6 +11225,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q10788174",
+      "media": {
+        "alt": "Photographie de Tombeau de l'Evêque d'Adran",
+        "auteur": "Francis Alexandre Decoly",
+        "licence": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Environs_de_Saigon_-_Le_Tombeau_de_l%27%C3%89v%C3%AAque_d%27Adran.jpg",
+        "thumb": "img/q10788174-320.avif"
+      },
       "nom": "Tombeau de l'Evêque d'Adran",
       "score": 0.45,
       "tier": "C",
@@ -8841,6 +11272,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q18737219",
+      "media": {
+        "alt": "Photographie de Emperor Lê Thái Tổ Monument",
+        "auteur": "Cookie Nguyen",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Monument_of_King_L%C3%AA_Th%C3%A1i_T%E1%BB%95_in_2016_(2).jpg",
+        "thumb": "img/q18737219-320.avif"
+      },
       "nom": "Emperor Lê Thái Tổ Monument",
       "score": 0.45,
       "tier": "C",
@@ -8901,6 +11339,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q110923596",
+      "media": {
+        "alt": "Photographie de Well of Heavenly Clarity",
+        "auteur": "Jordan Wooley from Seoul, South Korea",
+        "licence": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Van_Mieu_Hanoi_2803349078_17fded93b5_t.jpg",
+        "thumb": "img/q110923596-320.avif"
+      },
       "nom": "Well of Heavenly Clarity",
       "score": 0.45,
       "tier": "C",
@@ -8921,6 +11366,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q119404409",
+      "media": {
+        "alt": "Photographie de Thich Quang Duc Monument",
+        "auteur": "Ngô Trung",
+        "licence": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Th%C3%ADch_Qu%E1%BA%A3ng_%C4%90%E1%BB%A9c.JPG",
+        "thumb": "img/q119404409-320.avif"
+      },
       "nom": "Thich Quang Duc Monument",
       "score": 0.45,
       "tier": "C",
@@ -8941,6 +11393,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q132524026",
+      "media": {
+        "alt": "Photographie de Bửu Thành, Tomb of Emperor Minh Mạng",
+        "auteur": "Chainwit.",
+        "licence": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_Minh_M%E1%BA%A1ng_-_B%E1%BB%ADu_th%C3%A0nh_(2024)_-_img_09.jpg",
+        "thumb": "img/q132524026-320.avif"
+      },
       "nom": "Bửu Thành, Tomb of Emperor Minh Mạng",
       "score": 0.45,
       "tier": "C",
@@ -9101,6 +11560,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q113003348",
+      "media": {
+        "alt": "Photographie de Hoi An Park",
+        "auteur": "Vano111ru",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hoi_An_Park.jpg",
+        "thumb": "img/q113003348-320.avif"
+      },
       "nom": "Hoi An Park",
       "score": 0.45,
       "tier": "C",
@@ -9121,6 +11587,13 @@
       ],
       "foule": "confidentiel",
       "id": "Q138841481",
+      "media": {
+        "alt": "Photographie de Yen Binh Industrial Park",
+        "auteur": "Leanhpt",
+        "licence": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Khu_c%C3%B4ng_nghi%E1%BB%87p_Y%C3%AAn_B%C3%ACnh.jpg",
+        "thumb": "img/q138841481-320.avif"
+      },
       "nom": "Yen Binh Industrial Park",
       "score": 0.45,
       "tier": "C",
@@ -9136,8 +11609,8 @@
     {
       "cat": "patrimoine",
       "coord": [
-        20.9,
-        107.2
+        107.2,
+        20.9
       ],
       "foule": "fréquenté",
       "id": "Q190128",
@@ -9152,148 +11625,6 @@
         "sitelinks": 0
       },
       "unesco": true,
-      "verifie": "2026-12-11"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        20.8,
-        106.9997
-      ],
-      "foule": "fréquenté",
-      "id": "Q993402",
-      "nom": "Cat Ba",
-      "score": 6.9,
-      "tier": "A",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "unesco": true,
-      "verifie": "2026-12-11"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        15.8777,
-        108.3327
-      ],
-      "foule": "fréquenté",
-      "id": "Q36160",
-      "nom": "Hội An",
-      "score": 6.9,
-      "tier": "A",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "unesco": true,
-      "verifie": "2026-12-11"
-    },
-    {
-      "cat": "patrimoine",
-      "coord": [
-        106.7219,
-        22.8564
-      ],
-      "foule": "confidentiel",
-      "id": "Q983252",
-      "nom": "chutes de Ban Gioc",
-      "score": 2.24,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 0,
-        "sitelinks": 30
-      },
-      "verifie": "2026-12-11"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        104.7917,
-        8.675
-      ],
-      "foule": "confidentiel",
-      "id": "Q125333",
-      "nom": "parc national de Mũi Cà Mau",
-      "score": 1.62,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 0,
-        "sitelinks": 11
-      },
-      "verifie": "2026-12-11"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        106.517,
-        20.23
-      ],
-      "foule": "confidentiel",
-      "id": "Q1583627",
-      "nom": "parc national de Xuân Thủy",
-      "score": 1.62,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 0,
-        "sitelinks": 11
-      },
-      "verifie": "2026-12-11"
-    },
-    {
-      "cat": "site_archeo",
-      "coord": [
-        103.8333,
-        13.4333
-      ],
-      "foule": "confidentiel",
-      "id": "Q163607",
-      "nom": "Angkor",
-      "score": 2.95,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 0,
-        "sitelinks": 91
-      },
-      "verifie": "2026-12-11"
-    },
-    {
-      "cat": "temple",
-      "coord": [
-        104.6803,
-        14.3906
-      ],
-      "foule": "confidentiel",
-      "id": "Q45949",
-      "nom": "Temple de Preah Vihear",
-      "score": 2.6,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 0,
-        "mentions": 0,
-        "sitelinks": 53
-      },
       "verifie": "2026-12-11"
     }
   ],

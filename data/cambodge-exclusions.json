@@ -50,16 +50,6 @@
   "distance_km": 9.7
  },
  {
-  "id": "Q134721311",
-  "nom": "Cambodian Memorial Sites: From centres of repression to places of peace and reflection",
-  "tier": "C",
-  "coord": [
-   11.484388888,
-   104.901969444
-  ],
-  "distance_km": 14070.8
- },
- {
   "id": "osm:node/6252541229",
   "nom": "Ship",
   "tier": "C",
@@ -78,16 +68,6 @@
    10.7717801
   ],
   "distance_km": 59.4
- },
- {
-  "id": "Q2397751",
-  "nom": "Angkor",
-  "tier": "C",
-  "coord": [
-   13.440881,
-   103.859081
-  ],
-  "distance_km": 13840.7
  },
  {
   "id": "Q64019727",

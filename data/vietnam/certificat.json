@@ -1,23 +1,31 @@
 {
  "genere_le": "2026-12-11",
  "slug": "vietnam",
- "complet": true,
+ "complet": false,
  "lignes": [
   {
    "id": "unesco",
    "bloquant": true,
    "libelle": "Sites UNESCO sur la carte",
-   "valeur": "9/9",
-   "ok": true,
-   "detail": []
+   "valeur": "8/9",
+   "ok": false,
+   "detail": [
+    "absent : baie d'Along"
+   ]
   },
   {
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "149/149",
-   "ok": true,
-   "detail": []
+   "valeur": "144/149",
+   "ok": false,
+   "detail": [
+    "absente : chutes de Ban Gioc (Q983252, 30 éditions)",
+    "absente : parc national de Mũi Cà Mau (Q125333, 11 éditions)",
+    "absente : parc national de Xuân Thủy (Q1583627, 11 éditions)",
+    "absente : Angkor (Q163607, 91 éditions)",
+    "absente : Temple de Preah Vihear (Q45949, 53 éditions)"
+   ]
   },
   {
    "id": "saturation",
@@ -39,22 +47,29 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "38/42 (90 %)",
+   "valeur": "40/42 (95 %)",
    "ok": true,
    "detail": [
     "sans image sur Commons : Grand World",
-    "sans image sur Commons : baie d'Along",
-    "sans image sur Commons : Cat Ba",
-    "sans image sur Commons : Hội An"
+    "sans image sur Commons : Hoi An Ancient Town"
    ]
   },
   {
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "9/9 (100 %)",
-   "ok": true,
-   "detail": []
+   "valeur": "1/9 (11 %)",
+   "ok": false,
+   "detail": [
+    "manquant : Angkor",
+    "manquant : Angkor Wat",
+    "manquant : Angkor Wat au lever du soleil.",
+    "manquant : Angkor National Museum",
+    "manquant : Angkor Botanical Garden",
+    "manquant : Angkor Eye",
+    "manquant : Angkor Pottery Center",
+    "manquant : Angkor Photography Festival: Photography for Change"
+   ]
   }
  ],
  "angles_morts": [
@@ -77,13 +92,13 @@
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 85,
+   "valeur": 96,
    "exemple": [
     "Hang Pagoda",
     "Cua Ong Temple",
     "Thánh Duyên Pagoda",
-    "Tuan Chau Aquarium",
-    "Ocean Park Ha Long"
+    "chutes de Ban Gioc",
+    "Tuan Chau Aquarium"
    ]
   },
   {

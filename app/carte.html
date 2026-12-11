@@ -35,6 +35,12 @@
     <a class="saut" href="#panneau">Aller à la liste des lieux</a>
 
     <div id="carte" class="carte"></div>
+    <figure id="minimap" class="minimap" aria-label="Position de la vue dans le pays">
+      <svg viewBox="0 0 140 100" role="img" aria-label="Silhouette du pays et cadre de la vue">
+        <path id="minimap-pays" fill="currentColor" opacity="0.18"></path>
+        <rect id="minimap-vue" fill="none" stroke="currentColor" stroke-width="1.5" rx="1"></rect>
+      </svg>
+    </figure>
     <div id="infobulle" class="infobulle" hidden></div>
     <div id="calques" class="calques" role="group" aria-label="Calques de la carte"></div>
 

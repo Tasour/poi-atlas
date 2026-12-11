@@ -1,7 +1,7 @@
 {
  "genere_le": "2026-12-11",
  "slug": "laos",
- "complet": true,
+ "complet": false,
  "lignes": [
   {
    "id": "unesco",
@@ -15,9 +15,12 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "17/17",
-   "ok": true,
-   "detail": []
+   "valeur": "15/17",
+   "ok": false,
+   "detail": [
+    "absente : Cocathédrale Sainte-Thérèse de Savannakhet (Q25041111, 7 éditions)",
+    "absente : Temple de Preah Vihear (Q45949, 53 éditions)"
+   ]
   },
   {
    "id": "saturation",
@@ -39,11 +42,10 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "7/10 (70 %)",
+   "valeur": "8/10 (80 %)",
    "ok": true,
    "detail": [
     "sans image sur Commons : Hin Nam No National Protected Area",
-    "sans image sur Commons : Luang Prabang",
     "sans image sur Commons : parc national de Phong Nha-Kẻ Bàng"
    ]
   },
@@ -76,9 +78,11 @@
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 1,
+   "valeur": 3,
    "exemple": [
-    "Savannakhet Dinosaur Museum"
+    "Cocathédrale Sainte-Thérèse de Savannakhet",
+    "Savannakhet Dinosaur Museum",
+    "Temple de Preah Vihear"
    ]
   },
   {

@@ -1,0 +1,4452 @@
+[
+ {
+  "id": "osm:node/5657856844",
+  "nom": "Beach",
+  "tier": "C",
+  "coord": [
+   99.8189695,
+   6.278025
+  ],
+  "distance_km": 35.9
+ },
+ {
+  "id": "osm:node/4784426521",
+  "nom": "Bridge",
+  "tier": "C",
+  "coord": [
+   100.1912215,
+   7.773349
+  ],
+  "distance_km": 125.5
+ },
+ {
+  "id": "Q7446891",
+  "nom": "Tanjung Rhu",
+  "tier": "C",
+  "coord": [
+   99.82444,
+   6.45747
+  ],
+  "distance_km": 29.4
+ },
+ {
+  "id": "Q33328531",
+  "nom": "Pantai Tengah",
+  "tier": "C",
+  "coord": [
+   99.728888888,
+   6.2825
+  ],
+  "distance_km": 44.5
+ },
+ {
+  "id": "Q7683445",
+  "nom": "Tanjung Tuan",
+  "tier": "C",
+  "coord": [
+   101.8523154,
+   2.4080797
+  ],
+  "distance_km": 3.9
+ },
+ {
+  "id": "osm:node/6583214186",
+  "nom": "Tanjung Rhu",
+  "tier": "C",
+  "coord": [
+   110.4625704,
+   1.73778
+  ],
+  "distance_km": 6.7
+ },
+ {
+  "id": "osm:node/1805070902",
+  "nom": "Waterfall",
+  "tier": "C",
+  "coord": [
+   109.7496921,
+   1.1236284
+  ],
+  "distance_km": 24.1
+ },
+ {
+  "id": "osm:node/1805070905",
+  "nom": "Waterfall",
+  "tier": "C",
+  "coord": [
+   109.7448856,
+   1.1275534
+  ],
+  "distance_km": 24.1
+ },
+ {
+  "id": "osm:node/2657441037",
+  "nom": "Waterfall",
+  "tier": "C",
+  "coord": [
+   100.0517178,
+   6.9354797
+  ],
+  "distance_km": 40
+ },
+ {
+  "id": "osm:node/5301483421",
+  "nom": "Fish",
+  "tier": "C",
+  "coord": [
+   100.0693655,
+   6.5338779
+  ],
+  "distance_km": 7.3
+ },
+ {
+  "id": "Q33328262",
+  "nom": "Pantai Kok",
+  "tier": "C",
+  "coord": [
+   99.677777777,
+   6.366388888
+  ],
+  "distance_km": 46.7
+ },
+ {
+  "id": "Q2392815",
+  "nom": "Tanjung Simpang Mengayau",
+  "tier": "C",
+  "coord": [
+   116.742222222,
+   7.037222222
+  ],
+  "distance_km": 12.9
+ },
+ {
+  "id": "Q33329204",
+  "nom": "Pasir Panjang",
+  "tier": "C",
+  "coord": [
+   99.843055555,
+   6.469444444
+  ],
+  "distance_km": 27.3
+ },
+ {
+  "id": "Q33329220",
+  "nom": "Pasir Panjang",
+  "tier": "C",
+  "coord": [
+   104.104444444,
+   2.907222222
+  ],
+  "distance_km": 51.2
+ },
+ {
+  "id": "Q33329238",
+  "nom": "Pasir Panjang",
+  "tier": "C",
+  "coord": [
+   100.578055555,
+   4.357777777
+  ],
+  "distance_km": 5.6
+ },
+ {
+  "id": "Q370159",
+  "nom": "Taman Negara Bako",
+  "tier": "C",
+  "coord": [
+   110.466667,
+   1.716667
+  ],
+  "distance_km": 4.3
+ },
+ {
+  "id": "Q33329286",
+  "nom": "Pasir Panjang",
+  "tier": "C",
+  "coord": [
+   103.4475,
+   4.664166666
+  ],
+  "distance_km": 5.6
+ },
+ {
+  "id": "Q33329302",
+  "nom": "Pasir Panjang",
+  "tier": "C",
+  "coord": [
+   103.263611111,
+   5.2275
+  ],
+  "distance_km": 11
+ },
+ {
+  "id": "Q33329319",
+  "nom": "Pasir Panjang",
+  "tier": "C",
+  "coord": [
+   103.033333333,
+   5.783333333
+  ],
+  "distance_km": 26.1
+ },
+ {
+  "id": "Q2780219",
+  "nom": "Taman Laut Pulau Penyu",
+  "tier": "C",
+  "coord": [
+   118.054,
+   6.14944
+  ],
+  "distance_km": 32
+ },
+ {
+  "id": "Q33329351",
+  "nom": "Romantic Beach",
+  "tier": "C",
+  "coord": [
+   102.717179,
+   5.92308
+  ],
+  "distance_km": 11.7
+ },
+ {
+  "id": "osm:node/250270162",
+  "nom": "Pulau Langkawi",
+  "tier": "C",
+  "coord": [
+   99.7943776,
+   6.3761081
+  ],
+  "distance_km": 34
+ },
+ {
+  "id": "Q2799368",
+  "nom": "Taman Peringatan Sandakan",
+  "tier": "C",
+  "coord": [
+   118.047183,
+   5.88854
+  ],
+  "distance_km": 5.1
+ },
+ {
+  "id": "Q33326145",
+  "nom": "Damai Beach",
+  "tier": "C",
+  "coord": [
+   110.3127,
+   1.74955
+  ],
+  "distance_km": 4.8
+ },
+ {
+  "id": "Q7259254",
+  "nom": "Pulau Tiga National Park",
+  "tier": "C",
+  "coord": [
+   115.65,
+   5.716666666
+  ],
+  "distance_km": 7.2
+ },
+ {
+  "id": "Q44640888",
+  "nom": "Turtle Islands",
+  "tier": "C",
+  "coord": [
+   118.3125242,
+   6.0731488
+  ],
+  "distance_km": 35.4
+ },
+ {
+  "id": "Q14912503",
+  "nom": "St. Michael's and All Angels Church, Sandakan",
+  "tier": "C",
+  "coord": [
+   118.112917,
+   5.840606
+  ],
+  "distance_km": 3.1
+ },
+ {
+  "id": "Q6467670",
+  "nom": "Tanah Perkuburan Perang Labuan",
+  "tier": "C",
+  "coord": [
+   115.262,
+   5.287
+  ],
+  "distance_km": 19.3
+ },
+ {
+  "id": "Q13024284",
+  "nom": "อ่าวมาหยา",
+  "tier": "C",
+  "coord": [
+   98.7661169,
+   7.6766252
+  ],
+  "distance_km": 198.8
+ },
+ {
+  "id": "Q2755110",
+  "nom": "Muzium Teknologi Melayu",
+  "tier": "C",
+  "coord": [
+   114.9698005,
+   4.8832503
+  ],
+  "distance_km": 47.8
+ },
+ {
+  "id": "Q7446382",
+  "nom": "Taman Negara Similajau",
+  "tier": "C",
+  "coord": [
+   113.233,
+   3.424
+  ],
+  "distance_km": 4.8
+ },
+ {
+  "id": "Q64615217",
+  "nom": "Rumah Agnes Keith",
+  "tier": "C",
+  "coord": [
+   118.116338888,
+   5.842713888
+  ],
+  "distance_km": 3.4
+ },
+ {
+  "id": "Q7511905",
+  "nom": "Patung Sigale Gale",
+  "tier": "C",
+  "coord": [
+   98.8608994,
+   2.6518535
+  ],
+  "distance_km": 248.9
+ },
+ {
+  "id": "Q33329365",
+  "nom": "Adam and Eve Beach",
+  "tier": "C",
+  "coord": [
+   102.718646,
+   5.934327
+  ],
+  "distance_km": 12.7
+ },
+ {
+  "id": "Q4912008",
+  "nom": "Billionth Barrel Monument",
+  "tier": "C",
+  "coord": [
+   114.3171615,
+   4.616748
+  ],
+  "distance_km": 16.1
+ },
+ {
+  "id": "Q27648891",
+  "nom": "Muzium Chimney",
+  "tier": "C",
+  "coord": [
+   115.248888888,
+   5.380555555
+  ],
+  "distance_km": 21.6
+ },
+ {
+  "id": "Q25227131",
+  "nom": "Bumbungan Dua Belas",
+  "tier": "C",
+  "coord": [
+   114.9516371,
+   4.8774517
+  ],
+  "distance_km": 49.8
+ },
+ {
+  "id": "Q65084144",
+  "nom": "Tokong Tian Hou Gong",
+  "tier": "C",
+  "coord": [
+   103.132669166,
+   5.330186111
+  ],
+  "distance_km": 4.8
+ },
+ {
+  "id": "Q14912624",
+  "nom": "Tokong Sam Sing Kung",
+  "tier": "C",
+  "coord": [
+   118.1143,
+   5.840823
+  ],
+  "distance_km": 3.1
+ },
+ {
+  "id": "Q27657338",
+  "nom": "Muzium Petroleum",
+  "tier": "C",
+  "coord": [
+   113.99491667,
+   4.38941667
+  ],
+  "distance_km": 8.6
+ },
+ {
+  "id": "Q2220387",
+  "nom": "Sandakan Massacre Memorial",
+  "tier": "C",
+  "coord": [
+   118.120413,
+   5.843333
+  ],
+  "distance_km": 3.7
+ },
+ {
+  "id": "Q25480154",
+  "nom": "Muzium Labuan",
+  "tier": "C",
+  "coord": [
+   115.245277777,
+   5.276944444
+  ],
+  "distance_km": 21.1
+ },
+ {
+  "id": "Q61824595",
+  "nom": "Tokong San Ching Tian",
+  "tier": "C",
+  "coord": [
+   114.00300778,
+   4.42284972
+  ],
+  "distance_km": 10.1
+ },
+ {
+  "id": "Q24929048",
+  "nom": "Museum Huta Bolon Simanindo",
+  "tier": "C",
+  "coord": [
+   98.7441232,
+   2.7523751
+  ],
+  "distance_km": 253.7
+ },
+ {
+  "id": "Q64827151",
+  "nom": "Muzium Warisan Sandakan",
+  "tier": "C",
+  "coord": [
+   118.116111111,
+   5.839722222
+  ],
+  "distance_km": 3.1
+ },
+ {
+  "id": "Q27649782",
+  "nom": "Langkawi Legend Park",
+  "tier": "C",
+  "coord": [
+   99.85366667,
+   6.31236111
+  ],
+  "distance_km": 30.7
+ },
+ {
+  "id": "Q48769612",
+  "nom": "Underwater World Langkawi",
+  "tier": "C",
+  "coord": [
+   99.728591,
+   6.287717
+  ],
+  "distance_km": 44.3
+ },
+ {
+  "id": "Q7402693",
+  "nom": "Pantai Pasir Hitam",
+  "tier": "C",
+  "coord": [
+   99.79493,
+   6.42775
+  ],
+  "distance_km": 32.8
+ },
+ {
+  "id": "Q17053782",
+  "nom": "Miri-Sibuti Coral Reef National Park",
+  "tier": "C",
+  "coord": [
+   113.85,
+   4.31667
+  ],
+  "distance_km": 16.4
+ },
+ {
+  "id": "osm:node/315732778",
+  "nom": "Clock Tower",
+  "tier": "C",
+  "coord": [
+   115.2548312,
+   5.2757129
+  ],
+  "distance_km": 20
+ },
+ {
+  "id": "osm:node/1804682413",
+  "nom": "Proboscis Monkeys",
+  "tier": "C",
+  "coord": [
+   109.370226,
+   1.8297333
+  ],
+  "distance_km": 36.2
+ },
+ {
+  "id": "osm:node/2126201827",
+  "nom": "Durian Perangin",
+  "tier": "C",
+  "coord": [
+   99.8209626,
+   6.4016085
+  ],
+  "distance_km": 30.4
+ },
+ {
+  "id": "osm:node/4826561127",
+  "nom": "Lighthouse",
+  "tier": "C",
+  "coord": [
+   99.0456175,
+   7.6451874
+  ],
+  "distance_km": 174
+ },
+ {
+  "id": "osm:node/6807253985",
+  "nom": "Viewpoint",
+  "tier": "C",
+  "coord": [
+   114.955722,
+   4.9045958
+  ],
+  "distance_km": 49.6
+ },
+ {
+  "id": "Q6467667",
+  "nom": "Muzium Marin Labuan",
+  "tier": "C",
+  "coord": [
+   115.255,
+   5.2741
+  ],
+  "distance_km": 20
+ },
+ {
+  "id": "Q24910082",
+  "nom": "Tun Mustapha Marine Park",
+  "tier": "C",
+  "coord": [
+   117.16666667,
+   7.25
+  ],
+  "distance_km": 35.6
+ },
+ {
+  "id": "Q4812643",
+  "nom": "Atago Maru",
+  "tier": "C",
+  "coord": [
+   114,
+   4.48333333
+  ],
+  "distance_km": 14.5
+ },
+ {
+  "id": "Q65069661",
+  "nom": "Tokong Tam Kung, Malaysia",
+  "tier": "C",
+  "coord": [
+   118.111878611,
+   5.858225
+  ],
+  "distance_km": 4.8
+ },
+ {
+  "id": "Q14912620",
+  "nom": "Sandakan War Monument",
+  "tier": "C",
+  "coord": [
+   118.116438,
+   5.840526
+  ],
+  "distance_km": 3.2
+ },
+ {
+  "id": "Q1801159",
+  "nom": "William Pryer Monument",
+  "tier": "C",
+  "coord": [
+   118.116438,
+   5.840526
+  ],
+  "distance_km": 3.2
+ },
+ {
+  "id": "Q1067824",
+  "nom": "Chartered Company Monument",
+  "tier": "C",
+  "coord": [
+   118.116304,
+   5.840537
+  ],
+  "distance_km": 3.2
+ },
+ {
+  "id": "Q7683409",
+  "nom": "Tanjung Datu National Park",
+  "tier": "C",
+  "coord": [
+   109.641444444,
+   2.058083333
+  ],
+  "distance_km": 5.7
+ },
+ {
+  "id": "Q33328084",
+  "nom": "Pantai Beringin",
+  "tier": "C",
+  "coord": [
+   99.861666666,
+   6.295833333
+  ],
+  "distance_km": 30.8
+ },
+ {
+  "id": "Q33328138",
+  "nom": "Pantai Datok Syed Omar",
+  "tier": "C",
+  "coord": [
+   99.856388888,
+   6.298333333
+  ],
+  "distance_km": 31.2
+ },
+ {
+  "id": "Q33328247",
+  "nom": "Pantai Kerachut",
+  "tier": "C",
+  "coord": [
+   100.1825,
+   5.449722222
+  ],
+  "distance_km": 4.2
+ },
+ {
+  "id": "Q33328371",
+  "nom": "Pantai Pasir Tengkorak",
+  "tier": "C",
+  "coord": [
+   99.726111111,
+   6.430833333
+  ],
+  "distance_km": 40.4
+ },
+ {
+  "id": "Q33328709",
+  "nom": "Pasir Buaya",
+  "tier": "C",
+  "coord": [
+   100.179444444,
+   5.436944444
+  ],
+  "distance_km": 4.3
+ },
+ {
+  "id": "Q131286400",
+  "nom": "Labuan Clock Tower",
+  "tier": "C",
+  "coord": [
+   115.25226,
+   5.275705
+  ],
+  "distance_km": 20.3
+ },
+ {
+  "id": "osm:node/317159844",
+  "nom": "The Chimney",
+  "tier": "C",
+  "coord": [
+   115.2488915,
+   5.3806645
+  ],
+  "distance_km": 21.6
+ },
+ {
+  "id": "osm:node/2463501832",
+  "nom": "Hin Muang",
+  "tier": "C",
+  "coord": [
+   98.8700202,
+   7.367387
+  ],
+  "distance_km": 168.1
+ },
+ {
+  "id": "osm:node/3454996363",
+  "nom": "Bat Cave",
+  "tier": "C",
+  "coord": [
+   99.8592586,
+   6.4018462
+  ],
+  "distance_km": 26.3
+ },
+ {
+  "id": "osm:node/5301483284",
+  "nom": "Crab",
+  "tier": "C",
+  "coord": [
+   100.0696706,
+   6.5332075
+  ],
+  "distance_km": 7.2
+ },
+ {
+  "id": "Q13024492",
+  "nom": "ถ้ำเขาขนาบน้ำ",
+  "tier": "C",
+  "coord": [
+   98.9210931,
+   8.078329
+  ],
+  "distance_km": 217.3
+ },
+ {
+  "id": "Q106699241",
+  "nom": "Galeria Perdana",
+  "tier": "C",
+  "coord": [
+   99.853915,
+   6.403183
+  ],
+  "distance_km": 26.9
+ },
+ {
+  "id": "Q33328099",
+  "nom": "Pantai Chenang",
+  "tier": "C",
+  "coord": [
+   99.72239,
+   6.29576
+  ],
+  "distance_km": 44.5
+ },
+ {
+  "id": "Q12687127",
+  "nom": "Gua Kelam",
+  "tier": "C",
+  "coord": [
+   100.2026603,
+   6.6442672
+  ],
+  "distance_km": 4.9
+ },
+ {
+  "id": "Q120737233",
+  "nom": "Katedral St Joseph Miri",
+  "tier": "C",
+  "coord": [
+   113.98845,
+   4.3921
+  ],
+  "distance_km": 9.3
+ },
+ {
+  "id": "Q12682209",
+  "nom": "Air Terjun Telaga Tujuh",
+  "tier": "C",
+  "coord": [
+   99.8,
+   6.35
+  ],
+  "distance_km": 34.3
+ },
+ {
+  "id": "Q7382696",
+  "nom": "Makam Mahsuri",
+  "tier": "C",
+  "coord": [
+   99.783994894,
+   6.338739507
+  ],
+  "distance_km": 36.4
+ },
+ {
+  "id": "Q49568992",
+  "nom": "Taman Berjaya",
+  "tier": "C",
+  "coord": [
+   99.819722222,
+   6.33
+  ],
+  "distance_km": 33.2
+ },
+ {
+  "id": "Q13018170",
+  "nom": "พิพิธภัณฑสถานแห่งชาติ สงขลา",
+  "tier": "C",
+  "coord": [
+   100.5889444,
+   7.2023972
+  ],
+  "distance_km": 72
+ },
+ {
+  "id": "Q136439312",
+  "nom": "สุสานหอย",
+  "tier": "C",
+  "coord": [
+   98.8852468,
+   8.0226464
+  ],
+  "distance_km": 215.6
+ },
+ {
+  "id": "Q65203990",
+  "nom": "Simalungun",
+  "tier": "C",
+  "coord": [
+   99.0610684,
+   2.9545411
+  ],
+  "distance_km": 212.1
+ },
+ {
+  "id": "Q138866687",
+  "nom": "Lin Je Kong Temple",
+  "tier": "C",
+  "coord": [
+   100.5444235,
+   4.2392552
+  ],
+  "distance_km": 11.5
+ },
+ {
+  "id": "Q136394543",
+  "nom": "Blessed Sacrament Church",
+  "tier": "C",
+  "coord": [
+   115.253947866,
+   5.286520253
+  ],
+  "distance_km": 20.2
+ },
+ {
+  "id": "Q138866900",
+  "nom": "Sri Pathirakaliamman Temple",
+  "tier": "C",
+  "coord": [
+   100.575214,
+   4.222324
+  ],
+  "distance_km": 8.4
+ },
+ {
+  "id": "Q7393331",
+  "nom": "Muzium Daerah Dungun",
+  "tier": "C",
+  "coord": [
+   103.421042753,
+   4.768066061
+  ],
+  "distance_km": 3.6
+ },
+ {
+  "id": "Q7393675",
+  "nom": "Muzium Wilayah Limbang",
+  "tier": "C",
+  "coord": [
+   115.00659655,
+   4.748125905
+  ],
+  "distance_km": 42.4
+ },
+ {
+  "id": "Q31186219",
+  "nom": "Kampung Budaya Sarawak",
+  "tier": "C",
+  "coord": [
+   110.315977981,
+   1.750237404
+  ],
+  "distance_km": 5.1
+ },
+ {
+  "id": "Q115325901",
+  "nom": "Muzium Laman Padi",
+  "tier": "C",
+  "coord": [
+   99.722621,
+   6.298208
+  ],
+  "distance_km": 44.4
+ },
+ {
+  "id": "Q115396068",
+  "nom": "Kompleks Kraf Langkawi",
+  "tier": "C",
+  "coord": [
+   99.780361,
+   6.420382
+  ],
+  "distance_km": 34.5
+ },
+ {
+  "id": "Q34832048",
+  "nom": "Air Terjun Temurun",
+  "tier": "C",
+  "coord": [
+   99.707222222,
+   6.434722222
+  ],
+  "distance_km": 42.4
+ },
+ {
+  "id": "Q20462635",
+  "nom": "Pantai Kemasik",
+  "tier": "C",
+  "coord": [
+   103.442749,
+   4.457031
+  ],
+  "distance_km": 3
+ },
+ {
+  "id": "Q33325703",
+  "nom": "Caggar Hutan",
+  "tier": "C",
+  "coord": [
+   103.471388888,
+   4.537777777
+  ],
+  "distance_km": 7
+ },
+ {
+  "id": "Q33327454",
+  "nom": "Mak Simpan",
+  "tier": "C",
+  "coord": [
+   103,
+   5.783333333
+  ],
+  "distance_km": 23.4
+ },
+ {
+  "id": "Q33328057",
+  "nom": "Pantai Acheh",
+  "tier": "C",
+  "coord": [
+   101.283333333,
+   2.883333333
+  ],
+  "distance_km": 8.4
+ },
+ {
+  "id": "Q33328113",
+  "nom": "Pantai Chinta Berahi",
+  "tier": "C",
+  "coord": [
+   102.283333333,
+   6.2
+  ],
+  "distance_km": 3.7
+ },
+ {
+  "id": "Q33328125",
+  "nom": "Pantai Dalit Beach",
+  "tier": "C",
+  "coord": [
+   116.15096,
+   6.15868
+  ],
+  "distance_km": 6.6
+ },
+ {
+  "id": "Q33328152",
+  "nom": "Pantai Dedap",
+  "tier": "C",
+  "coord": [
+   103.261111111,
+   5.223611111
+  ],
+  "distance_km": 10.5
+ },
+ {
+  "id": "Q33328190",
+  "nom": "Pantai Emas",
+  "tier": "C",
+  "coord": [
+   100.587777777,
+   4.394722222
+  ],
+  "distance_km": 3.9
+ },
+ {
+  "id": "Q33328275",
+  "nom": "Pantai Kundor",
+  "tier": "C",
+  "coord": [
+   102.266666666,
+   6.2
+  ],
+  "distance_km": 3
+ },
+ {
+  "id": "Q33328302",
+  "nom": "Pantai Lagun Biru",
+  "tier": "C",
+  "coord": [
+   101.854722222,
+   2.416111111
+  ],
+  "distance_km": 3
+ },
+ {
+  "id": "Q33328330",
+  "nom": "Pantai Mas",
+  "tier": "C",
+  "coord": [
+   100.189166666,
+   5.428888888
+  ],
+  "distance_km": 3.1
+ },
+ {
+  "id": "Q33328343",
+  "nom": "Pantai Mek Mas",
+  "tier": "C",
+  "coord": [
+   102.243333333,
+   6.212777777
+  ],
+  "distance_km": 3.4
+ },
+ {
+  "id": "Q33328429",
+  "nom": "Pantai Puteri Dewi",
+  "tier": "C",
+  "coord": [
+   100.545833333,
+   4.250833333
+  ],
+  "distance_km": 11.1
+ },
+ {
+  "id": "Q33328478",
+  "nom": "Pantai Tanjong Rhu",
+  "tier": "C",
+  "coord": [
+   99.825555555,
+   6.457222222
+  ],
+  "distance_km": 29.2
+ },
+ {
+  "id": "Q33328506",
+  "nom": "Pantai Telok Nibong",
+  "tier": "C",
+  "coord": [
+   99.701111111,
+   6.360555555
+  ],
+  "distance_km": 44.4
+ },
+ {
+  "id": "Q33328517",
+  "nom": "Pantai Teluk Batek",
+  "tier": "C",
+  "coord": [
+   100.6075,
+   4.1875
+  ],
+  "distance_km": 5.6
+ },
+ {
+  "id": "Q33328588",
+  "nom": "Pasir Akar",
+  "tier": "C",
+  "coord": [
+   103,
+   5.75
+  ],
+  "distance_km": 20.9
+ },
+ {
+  "id": "Q33328613",
+  "nom": "Pasir Ayer",
+  "tier": "C",
+  "coord": [
+   102.9,
+   5.8
+  ],
+  "distance_km": 16.8
+ },
+ {
+  "id": "Q33328628",
+  "nom": "Pasir Batang Ayer Raja",
+  "tier": "C",
+  "coord": [
+   103,
+   5.75
+  ],
+  "distance_km": 20.9
+ },
+ {
+  "id": "Q33328640",
+  "nom": "Pasir Belakang",
+  "tier": "C",
+  "coord": [
+   104.075833333,
+   2.215277777
+  ],
+  "distance_km": 9
+ },
+ {
+  "id": "Q33328668",
+  "nom": "Pasir Besar",
+  "tier": "C",
+  "coord": [
+   102.893611111,
+   5.800555555
+  ],
+  "distance_km": 16.3
+ },
+ {
+  "id": "Q33328696",
+  "nom": "Pasir Bogak",
+  "tier": "C",
+  "coord": [
+   100.558055555,
+   4.209444444
+  ],
+  "distance_km": 10.6
+ },
+ {
+  "id": "Q33328725",
+  "nom": "Pasir Bujang",
+  "tier": "C",
+  "coord": [
+   102.991666666,
+   5.795277777
+  ],
+  "distance_km": 23.7
+ },
+ {
+  "id": "Q33328753",
+  "nom": "Pasir Bulan",
+  "tier": "C",
+  "coord": [
+   100.183333333,
+   5.283333333
+  ],
+  "distance_km": 3.2
+ },
+ {
+  "id": "Q33328796",
+  "nom": "Pasir Chagar Hutang",
+  "tier": "C",
+  "coord": [
+   103,
+   5.816666666
+  ],
+  "distance_km": 26
+ },
+ {
+  "id": "Q33328810",
+  "nom": "Pasir Cina",
+  "tier": "C",
+  "coord": [
+   103.0575,
+   5.620833333
+  ],
+  "distance_km": 15.5
+ },
+ {
+  "id": "Q33328867",
+  "nom": "Pasir Gerenggan",
+  "tier": "C",
+  "coord": [
+   104.1725,
+   2.718055555
+  ],
+  "distance_km": 42
+ },
+ {
+  "id": "Q33328899",
+  "nom": "Pasir Jong",
+  "tier": "C",
+  "coord": [
+   102.75,
+   5.883333333
+  ],
+  "distance_km": 11.2
+ },
+ {
+  "id": "Q33328915",
+  "nom": "Pasir Juara",
+  "tier": "C",
+  "coord": [
+   104.204722222,
+   2.795277777
+  ],
+  "distance_km": 49.8
+ },
+ {
+  "id": "Q33328930",
+  "nom": "Pasir Kambau Besar",
+  "tier": "C",
+  "coord": [
+   104.066111111,
+   2.226944444
+  ],
+  "distance_km": 8.6
+ },
+ {
+  "id": "Q33328944",
+  "nom": "Pasir Kambau Kechil",
+  "tier": "C",
+  "coord": [
+   104.070833333,
+   2.220555555
+  ],
+  "distance_km": 8.7
+ },
+ {
+  "id": "Q33328959",
+  "nom": "Pasir Karang",
+  "tier": "C",
+  "coord": [
+   102.716666666,
+   5.9
+  ],
+  "distance_km": 9.9
+ },
+ {
+  "id": "Q33328974",
+  "nom": "Pasir Kechil",
+  "tier": "C",
+  "coord": [
+   103,
+   5.766666666
+  ],
+  "distance_km": 22.2
+ },
+ {
+  "id": "Q33328988",
+  "nom": "Pasir Kelupak",
+  "tier": "C",
+  "coord": [
+   104.176388888,
+   2.718888888
+  ],
+  "distance_km": 42.4
+ },
+ {
+  "id": "Q33329003",
+  "nom": "Pasir Keranji",
+  "tier": "C",
+  "coord": [
+   102.716666666,
+   5.9
+  ],
+  "distance_km": 9.9
+ },
+ {
+  "id": "Q33329016",
+  "nom": "Pasir Ketapang",
+  "tier": "C",
+  "coord": [
+   100.544444444,
+   4.220277777
+  ],
+  "distance_km": 11.9
+ },
+ {
+  "id": "Q33329030",
+  "nom": "Pasir Lambing",
+  "tier": "C",
+  "coord": [
+   104.533333333,
+   2.433333333
+  ],
+  "distance_km": 65.3
+ },
+ {
+  "id": "Q33329071",
+  "nom": "Pasir Macam Ayam",
+  "tier": "C",
+  "coord": [
+   102.991944444,
+   5.771944444
+  ],
+  "distance_km": 21.9
+ },
+ {
+  "id": "Q33329085",
+  "nom": "Pasir Mak Kepit",
+  "tier": "C",
+  "coord": [
+   102.989722222,
+   5.803611111
+  ],
+  "distance_km": 24.2
+ },
+ {
+  "id": "Q33329099",
+  "nom": "Pasir Mat Bau",
+  "tier": "C",
+  "coord": [
+   103.483333333,
+   4.533333333
+  ],
+  "distance_km": 8.2
+ },
+ {
+  "id": "Q33329112",
+  "nom": "Pasir Mentawak",
+  "tier": "C",
+  "coord": [
+   104.204166666,
+   2.785
+  ],
+  "distance_km": 49.1
+ },
+ {
+  "id": "Q33329128",
+  "nom": "Pasir Munjur",
+  "tier": "C",
+  "coord": [
+   104.2175,
+   2.751666666
+  ],
+  "distance_km": 48.2
+ },
+ {
+  "id": "Q33329156",
+  "nom": "Pasir Pandak",
+  "tier": "C",
+  "coord": [
+   100.181111111,
+   5.274444444
+  ],
+  "distance_km": 3.9
+ },
+ {
+  "id": "Q33329187",
+  "nom": "Pasir Pandak",
+  "tier": "C",
+  "coord": [
+   102.8925,
+   5.791666666
+  ],
+  "distance_km": 15.5
+ },
+ {
+  "id": "Q33329334",
+  "nom": "Pasir Pendek",
+  "tier": "C",
+  "coord": [
+   100.587222222,
+   4.387222222
+  ],
+  "distance_km": 4.1
+ },
+ {
+  "id": "Q33329382",
+  "nom": "Pasir Penut",
+  "tier": "C",
+  "coord": [
+   104.219722222,
+   2.760555555
+  ],
+  "distance_km": 49
+ },
+ {
+  "id": "Q33329398",
+  "nom": "Pasir Pepari",
+  "tier": "C",
+  "coord": [
+   103.016666666,
+   5.75
+  ],
+  "distance_km": 22.2
+ },
+ {
+  "id": "Q33329429",
+  "nom": "Pasir Sarang Burung",
+  "tier": "C",
+  "coord": [
+   104.155,
+   2.719166666
+  ],
+  "distance_km": 40.4
+ },
+ {
+  "id": "Q33329446",
+  "nom": "Pasir Selaba",
+  "tier": "C",
+  "coord": [
+   104.142222222,
+   2.300277777
+  ],
+  "distance_km": 19.6
+ },
+ {
+  "id": "Q33329479",
+  "nom": "Pasir Sempit",
+  "tier": "C",
+  "coord": [
+   104.316666666,
+   2.583333333
+  ],
+  "distance_km": 50.2
+ },
+ {
+  "id": "Q33329505",
+  "nom": "Pasir Seriah",
+  "tier": "C",
+  "coord": [
+   104.135277777,
+   2.735833333
+  ],
+  "distance_km": 39.7
+ },
+ {
+  "id": "Q33329536",
+  "nom": "Pasir Sigung",
+  "tier": "C",
+  "coord": [
+   104.196111111,
+   2.720833333
+  ],
+  "distance_km": 44.4
+ },
+ {
+  "id": "Q33329570",
+  "nom": "Coral Bay Beach",
+  "tier": "C",
+  "coord": [
+   102.717029,
+   5.913539
+  ],
+  "distance_km": 11
+ },
+ {
+  "id": "Q33329587",
+  "nom": "Pasir Telok Kalong Kechil",
+  "tier": "C",
+  "coord": [
+   103.033333333,
+   5.766666666
+  ],
+  "distance_km": 24.8
+ },
+ {
+  "id": "Q33329604",
+  "nom": "Pasir Telok Kerma",
+  "tier": "C",
+  "coord": [
+   102.726388888,
+   5.935277777
+  ],
+  "distance_km": 13.4
+ },
+ {
+  "id": "Q33329624",
+  "nom": "Pasir Telor",
+  "tier": "C",
+  "coord": [
+   100.543055555,
+   4.200833333
+  ],
+  "distance_km": 12.4
+ },
+ {
+  "id": "Q33329640",
+  "nom": "Pasir Teluk Belanga",
+  "tier": "C",
+  "coord": [
+   103.066388888,
+   5.611944444
+  ],
+  "distance_km": 15.6
+ },
+ {
+  "id": "Q33329657",
+  "nom": "Pasir Teluk Penepat",
+  "tier": "C",
+  "coord": [
+   104.072777777,
+   2.214722222
+  ],
+  "distance_km": 8.7
+ },
+ {
+  "id": "Q33329673",
+  "nom": "Pasir Teluran",
+  "tier": "C",
+  "coord": [
+   104.533333333,
+   2.466666666
+  ],
+  "distance_km": 66.8
+ },
+ {
+  "id": "Q33329689",
+  "nom": "Pasir Temenggong",
+  "tier": "C",
+  "coord": [
+   103.765,
+   2.633888888
+  ],
+  "distance_km": 4.2
+ },
+ {
+  "id": "Q33329703",
+  "nom": "Pasir Tenggara",
+  "tier": "C",
+  "coord": [
+   103.061111111,
+   5.611944444
+  ],
+  "distance_km": 15.1
+ },
+ {
+  "id": "Q33329719",
+  "nom": "Pasir Tenggara",
+  "tier": "C",
+  "coord": [
+   103,
+   5.733333333
+  ],
+  "distance_km": 19.6
+ },
+ {
+  "id": "Q33329734",
+  "nom": "Pasir Terup",
+  "tier": "C",
+  "coord": [
+   104.2,
+   2.716666666
+  ],
+  "distance_km": 44.6
+ },
+ {
+  "id": "Q33329767",
+  "nom": "Pasir Tiga Ruang",
+  "tier": "C",
+  "coord": [
+   102.75,
+   5.916666666
+  ],
+  "distance_km": 13.8
+ },
+ {
+  "id": "Q96225896",
+  "nom": "Pantai Penyabung",
+  "tier": "C",
+  "coord": [
+   103.752277777,
+   2.647861111
+  ],
+  "distance_km": 4.6
+ },
+ {
+  "id": "Q34890351",
+  "nom": "Andoman Recre-Park",
+  "tier": "C",
+  "coord": [
+   99.676111111,
+   6.429166666
+  ],
+  "distance_km": 45.9
+ },
+ {
+  "id": "Q49481966",
+  "nom": "Q49481966",
+  "tier": "C",
+  "coord": [
+   99.668055555,
+   6.425
+  ],
+  "distance_km": 46.8
+ },
+ {
+  "id": "Q49568970",
+  "nom": "Q49568970",
+  "tier": "C",
+  "coord": [
+   99.713055555,
+   6.399722222
+  ],
+  "distance_km": 42.2
+ },
+ {
+  "id": "Q49568975",
+  "nom": "Q49568975",
+  "tier": "C",
+  "coord": [
+   99.7575,
+   6.345
+  ],
+  "distance_km": 38.9
+ },
+ {
+  "id": "Q49568982",
+  "nom": "Q49568982",
+  "tier": "C",
+  "coord": [
+   99.827777777,
+   6.3325
+  ],
+  "distance_km": 32.2
+ },
+ {
+  "id": "Q49568986",
+  "nom": "Q49568986",
+  "tier": "C",
+  "coord": [
+   99.814722222,
+   6.333611111
+  ],
+  "distance_km": 33.5
+ },
+ {
+  "id": "Q49568988",
+  "nom": "Q49568988",
+  "tier": "C",
+  "coord": [
+   99.853888888,
+   6.312777777
+  ],
+  "distance_km": 30.7
+ },
+ {
+  "id": "Q49568996",
+  "nom": "Q49568996",
+  "tier": "C",
+  "coord": [
+   116.023888888,
+   6.019444444
+  ],
+  "distance_km": 4.5
+ },
+ {
+  "id": "Q49569002",
+  "nom": "Q49569002",
+  "tier": "C",
+  "coord": [
+   99.767777777,
+   6.373611111
+  ],
+  "distance_km": 36.9
+ },
+ {
+  "id": "Q49569012",
+  "nom": "Q49569012",
+  "tier": "C",
+  "coord": [
+   103.176111111,
+   5.283333333
+  ],
+  "distance_km": 6.1
+ },
+ {
+  "id": "Q49569018",
+  "nom": "Q49569018",
+  "tier": "C",
+  "coord": [
+   99.8125,
+   6.335277777
+  ],
+  "distance_km": 33.6
+ },
+ {
+  "id": "Q49569020",
+  "nom": "Q49569020",
+  "tier": "C",
+  "coord": [
+   99.821388888,
+   6.325833333
+  ],
+  "distance_km": 33.2
+ },
+ {
+  "id": "Q138922748",
+  "nom": "Labuan Square",
+  "tier": "C",
+  "coord": [
+   115.244724162,
+   5.276028873
+  ],
+  "distance_km": 21.1
+ },
+ {
+  "id": "Q34845640",
+  "nom": "น้ำ ตก อ่างทอง",
+  "tier": "C",
+  "coord": [
+   99.4131271,
+   7.5527566
+  ],
+  "distance_km": 137.7
+ },
+ {
+  "id": "Q34677014",
+  "nom": "น้ำตกโตนงาช้าง",
+  "tier": "C",
+  "coord": [
+   100.2319315,
+   6.9466358
+  ],
+  "distance_km": 34
+ },
+ {
+  "id": "Q138876191",
+  "nom": "Brunei Clock Tower",
+  "tier": "C",
+  "coord": [
+   114.9424571,
+   4.8903343
+  ],
+  "distance_km": 50.9
+ },
+ {
+  "id": "Q16305489",
+  "nom": "ถ้ำเลเขากอบ",
+  "tier": "C",
+  "coord": [
+   99.5723245,
+   7.7936869
+  ],
+  "distance_km": 148.5
+ },
+ {
+  "id": "Q54870606",
+  "nom": "Kromluang Chumphon Khetudomsak Shrine",
+  "tier": "C",
+  "coord": [
+   99.0943041,
+   7.5310678
+  ],
+  "distance_km": 161.4
+ },
+ {
+  "id": "Q67187631",
+  "nom": "พิพิธภัณฑสถานแห่งชาติสตูล (คฤหาสน์กูเด็น)",
+  "tier": "C",
+  "coord": [
+   100.0661803,
+   6.6175651
+  ],
+  "distance_km": 13.9
+ },
+ {
+  "id": "Q137802807",
+  "nom": "น้ำตกห้วยโต้",
+  "tier": "C",
+  "coord": [
+   98.919633,
+   8.2379224
+  ],
+  "distance_km": 230.6
+ },
+ {
+  "id": "Q138348423",
+  "nom": "Tham Sra Yuan Thong",
+  "tier": "C",
+  "coord": [
+   98.7460356,
+   8.3624055
+  ],
+  "distance_km": 253.6
+ },
+ {
+  "id": "Q136768099",
+  "nom": "Tham Klang",
+  "tier": "C",
+  "coord": [
+   98.7455986,
+   8.3379285
+  ],
+  "distance_km": 251.6
+ },
+ {
+  "id": "Q55594208",
+  "nom": "น้ำตกคลองจาก",
+  "tier": "C",
+  "coord": [
+   99.0937994,
+   7.4999084
+  ],
+  "distance_km": 159
+ },
+ {
+  "id": "osm:node/315729961",
+  "nom": "War Memorial",
+  "tier": "C",
+  "coord": [
+   115.2618738,
+   5.2870301
+  ],
+  "distance_km": 19.3
+ },
+ {
+  "id": "osm:node/317339126",
+  "nom": "Surrender Point",
+  "tier": "C",
+  "coord": [
+   115.1928419,
+   5.3324183
+  ],
+  "distance_km": 27.4
+ },
+ {
+  "id": "osm:node/317858496",
+  "nom": "Chimney Museum",
+  "tier": "C",
+  "coord": [
+   115.2486157,
+   5.3811663
+  ],
+  "distance_km": 21.6
+ },
+ {
+  "id": "osm:node/330086745",
+  "nom": "Tugu Peringatan 13 Desember 1945, Tebing Tinggi",
+  "tier": "C",
+  "coord": [
+   99.1623117,
+   3.3275084
+  ],
+  "distance_km": 183.6
+ },
+ {
+  "id": "osm:node/567935939",
+  "nom": "Viewpoint 3",
+  "tier": "C",
+  "coord": [
+   98.7793422,
+   7.7492104
+  ],
+  "distance_km": 203.3
+ },
+ {
+  "id": "osm:node/608676875",
+  "nom": "Viewpoint 1",
+  "tier": "C",
+  "coord": [
+   98.7773263,
+   7.7424056
+  ],
+  "distance_km": 202.9
+ },
+ {
+  "id": "osm:node/624941334",
+  "nom": "Delima Seafood Restaurant",
+  "tier": "C",
+  "coord": [
+   103.9300801,
+   1.0776664
+  ],
+  "distance_km": 20.6
+ },
+ {
+  "id": "osm:node/624970178",
+  "nom": "Snow City",
+  "tier": "C",
+  "coord": [
+   103.9343653,
+   1.0776082
+  ],
+  "distance_km": 20.6
+ },
+ {
+  "id": "osm:node/671502673",
+  "nom": "Binangalom",
+  "tier": "C",
+  "coord": [
+   99.0079597,
+   2.5373545
+  ],
+  "distance_km": 243.6
+ },
+ {
+  "id": "osm:node/702339776",
+  "nom": "Statue (Music Tradisional) S.Harapan",
+  "tier": "C",
+  "coord": [
+   103.95558,
+   1.10565
+  ],
+  "distance_km": 17.8
+ },
+ {
+  "id": "osm:node/703856231",
+  "nom": "Ocarina",
+  "tier": "C",
+  "coord": [
+   104.05471,
+   1.15196
+  ],
+  "distance_km": 13.6
+ },
+ {
+  "id": "osm:node/703864436",
+  "nom": "Lake/Junggle Jembatan Sei.Ladi (Nice View)",
+  "tier": "C",
+  "coord": [
+   104.01027,
+   1.11076
+  ],
+  "distance_km": 17.7
+ },
+ {
+  "id": "osm:node/707544025",
+  "nom": "Air Terjun Tiban",
+  "tier": "C",
+  "coord": [
+   103.98847,
+   1.1026
+  ],
+  "distance_km": 18.4
+ },
+ {
+  "id": "osm:node/713937284",
+  "nom": "จุดชมวิว เกาะยอ",
+  "tier": "C",
+  "coord": [
+   100.5246979,
+   7.150589
+  ],
+  "distance_km": 63.6
+ },
+ {
+  "id": "osm:node/760475061",
+  "nom": "Statue (Music Tradisional)",
+  "tier": "C",
+  "coord": [
+   104.07793,
+   1.1005
+  ],
+  "distance_km": 19.5
+ },
+ {
+  "id": "osm:node/760486360",
+  "nom": "Statue (Music Tradisional)",
+  "tier": "C",
+  "coord": [
+   104.10136,
+   1.12088
+  ],
+  "distance_km": 17.4
+ },
+ {
+  "id": "osm:node/760540845",
+  "nom": "Nongsa Point Marina",
+  "tier": "C",
+  "coord": [
+   104.09806,
+   1.19616
+  ],
+  "distance_km": 9.1
+ },
+ {
+  "id": "osm:node/767329184",
+  "nom": "ลานพระบิดา",
+  "tier": "C",
+  "coord": [
+   100.496954,
+   7.009286
+  ],
+  "distance_km": 48.4
+ },
+ {
+  "id": "osm:node/856985541",
+  "nom": "Ka'Bah Manasik Haji",
+  "tier": "C",
+  "coord": [
+   104.0561315,
+   1.1245257
+  ],
+  "distance_km": 16.6
+ },
+ {
+  "id": "osm:node/1116453651",
+  "nom": "น้ำตกโตนหญ้าปล้อง",
+  "tier": "C",
+  "coord": [
+   100.5244167,
+   7.0330278
+  ],
+  "distance_km": 52.1
+ },
+ {
+  "id": "osm:node/1180214643",
+  "nom": "Ya Roi Waterfall",
+  "tier": "C",
+  "coord": [
+   100.169861,
+   6.7092337
+  ],
+  "distance_km": 12.5
+ },
+ {
+  "id": "osm:node/1188082768",
+  "nom": "Si Po waterfall",
+  "tier": "C",
+  "coord": [
+   101.6400976,
+   6.2715179
+  ],
+  "distance_km": 46.7
+ },
+ {
+  "id": "osm:node/1192029661",
+  "nom": "Museum of CPM History",
+  "tier": "C",
+  "coord": [
+   101.2356489,
+   5.8562002
+  ],
+  "distance_km": 11.9
+ },
+ {
+  "id": "osm:node/1193778532",
+  "nom": "Communist memorial",
+  "tier": "C",
+  "coord": [
+   101.4002889,
+   6.0592115
+  ],
+  "distance_km": 33
+ },
+ {
+  "id": "osm:node/1226088772",
+  "nom": "Ali's Waterfall",
+  "tier": "C",
+  "coord": [
+   104.1866847,
+   2.8053869
+  ],
+  "distance_km": 49
+ },
+ {
+  "id": "osm:node/1250725716",
+  "nom": "แหลมปันหยัง",
+  "tier": "C",
+  "coord": [
+   99.3913171,
+   7.2104344
+  ],
+  "distance_km": 113.1
+ },
+ {
+  "id": "osm:node/1250725720",
+  "nom": "เขาบาตูปูเต๊ะ",
+  "tier": "C",
+  "coord": [
+   99.3940263,
+   7.217372
+  ],
+  "distance_km": 113.5
+ },
+ {
+  "id": "osm:node/1250725734",
+  "nom": "อ่างเก็บน้ำเกาะลิบง",
+  "tier": "C",
+  "coord": [
+   99.3839841,
+   7.2328691
+  ],
+  "distance_km": 115.4
+ },
+ {
+  "id": "osm:node/1250725744",
+  "nom": "จุดชมวิว",
+  "tier": "C",
+  "coord": [
+   99.3806367,
+   7.2739085
+  ],
+  "distance_km": 118.8
+ },
+ {
+  "id": "osm:node/1250725755",
+  "nom": "แหลมโต๊ะชัย",
+  "tier": "C",
+  "coord": [
+   99.3871107,
+   7.2773534
+  ],
+  "distance_km": 118.6
+ },
+ {
+  "id": "osm:node/1250725757",
+  "nom": "หน่วยพิทักษ์ป่าหลังเขา",
+  "tier": "C",
+  "coord": [
+   99.3742874,
+   7.2663714
+  ],
+  "distance_km": 118.8
+ },
+ {
+  "id": "osm:node/1250732258",
+  "nom": "หาดทุ่งหญ้าคา",
+  "tier": "C",
+  "coord": [
+   99.3702576,
+   7.2501859
+  ],
+  "distance_km": 117.9
+ },
+ {
+  "id": "osm:node/1283627110",
+  "nom": "Makam Purba",
+  "tier": "C",
+  "coord": [
+   99.7664591,
+   6.3487978
+  ],
+  "distance_km": 37.8
+ },
+ {
+  "id": "osm:node/1297531633",
+  "nom": "น้ำตกร้อนคลองท่อม",
+  "tier": "C",
+  "coord": [
+   99.2046146,
+   7.9312477
+  ],
+  "distance_km": 184.4
+ },
+ {
+  "id": "osm:node/1384060917",
+  "nom": "Laman Padi Langkawi",
+  "tier": "C",
+  "coord": [
+   99.7223875,
+   6.2985829
+  ],
+  "distance_km": 44.4
+ },
+ {
+  "id": "osm:node/1420370098",
+  "nom": "น้ำตกโตนราชวัง",
+  "tier": "C",
+  "coord": [
+   100.5682985,
+   6.5241481
+  ],
+  "distance_km": 4.8
+ },
+ {
+  "id": "osm:node/1441079263",
+  "nom": "Taman Makam Pahlawan Manalo Maro Juang",
+  "tier": "C",
+  "coord": [
+   112.9250142,
+   0.8851391
+  ],
+  "distance_km": 63.2
+ },
+ {
+  "id": "osm:node/1555914858",
+  "nom": "Tajor Waterfall",
+  "tier": "C",
+  "coord": [
+   110.4708122,
+   1.7227872
+  ],
+  "distance_km": 4.9
+ },
+ {
+  "id": "osm:node/1585768023",
+  "nom": "Air Terjun Sui Sedik",
+  "tier": "C",
+  "coord": [
+   112.252364,
+   1.0654334
+  ],
+  "distance_km": 19.3
+ },
+ {
+  "id": "osm:node/1585768091",
+  "nom": "Rumah Betang Bekas Ukit-Ukit",
+  "tier": "C",
+  "coord": [
+   112.2852937,
+   1.1015185
+  ],
+  "distance_km": 18.8
+ },
+ {
+  "id": "osm:node/1586071721",
+  "nom": "ถ้ำ แก้ว สุรกานต์",
+  "tier": "C",
+  "coord": [
+   99.7850332,
+   8.3613623
+  ],
+  "distance_km": 197.4
+ },
+ {
+  "id": "osm:node/1604803616",
+  "nom": "Mud Volcano",
+  "tier": "C",
+  "coord": [
+   115.6539877,
+   5.7283052
+  ],
+  "distance_km": 7.9
+ },
+ {
+  "id": "osm:node/1668829996",
+  "nom": "น้ำตกโตนปลิว",
+  "tier": "C",
+  "coord": [
+   100.2314265,
+   6.9964767
+  ],
+  "distance_km": 39.5
+ },
+ {
+  "id": "osm:node/1804697961",
+  "nom": "Where Borneo Begins",
+  "tier": "C",
+  "coord": [
+   109.6459562,
+   2.0787787
+  ],
+  "distance_km": 7.8
+ },
+ {
+  "id": "osm:node/1804705737",
+  "nom": "Temajuk fishing boat harbor",
+  "tier": "C",
+  "coord": [
+   109.599187,
+   2.0054436
+  ],
+  "distance_km": 6.8
+ },
+ {
+  "id": "osm:node/1806815419",
+  "nom": "Proboscis and crocodile spotting",
+  "tier": "C",
+  "coord": [
+   109.4282439,
+   1.7883976
+  ],
+  "distance_km": 31
+ },
+ {
+  "id": "osm:node/2064154295",
+  "nom": "Telok Pandan Besar Viewpoint",
+  "tier": "C",
+  "coord": [
+   110.4576157,
+   1.7275571
+  ],
+  "distance_km": 5.7
+ },
+ {
+  "id": "osm:node/2077177501",
+  "nom": "Glass-enclosed Viewing Tower",
+  "tier": "C",
+  "coord": [
+   114.9443257,
+   4.88426
+  ],
+  "distance_km": 50.7
+ },
+ {
+  "id": "osm:node/2077185464",
+  "nom": "Viewpoint 2",
+  "tier": "C",
+  "coord": [
+   98.7780264,
+   7.7458651
+  ],
+  "distance_km": 203.1
+ },
+ {
+  "id": "Q51885698",
+  "nom": "Khao Mai Kaew Cave",
+  "tier": "C",
+  "coord": [
+   99.0709556,
+   7.5334949
+  ],
+  "distance_km": 163.4
+ },
+ {
+  "id": "osm:node/2122311802",
+  "nom": "Rotary Observation Pavilion",
+  "tier": "C",
+  "coord": [
+   118.116427,
+   5.841888
+  ],
+  "distance_km": 3.3
+ },
+ {
+  "id": "osm:node/2122515522",
+  "nom": "Air Terjun Telaga Tujuh",
+  "tier": "C",
+  "coord": [
+   99.672878,
+   6.3817717
+  ],
+  "distance_km": 46.9
+ },
+ {
+  "id": "osm:node/2122554935",
+  "nom": "Faizy Crystal Glass Blowing",
+  "tier": "C",
+  "coord": [
+   99.7803027,
+   6.4203345
+  ],
+  "distance_km": 34.5
+ },
+ {
+  "id": "osm:node/2412879994",
+  "nom": "พิพิธภัณฑ์จังหวัดนราธิวาส",
+  "tier": "C",
+  "coord": [
+   101.8235606,
+   6.4281559
+  ],
+  "distance_km": 41.7
+ },
+ {
+  "id": "osm:node/2429906228",
+  "nom": "View Point 1",
+  "tier": "C",
+  "coord": [
+   110.3246743,
+   1.7300644
+  ],
+  "distance_km": 3.4
+ },
+ {
+  "id": "osm:node/2431409668",
+  "nom": "Taman Makam Pahlawan",
+  "tier": "C",
+  "coord": [
+   100.8034173,
+   2.1612435
+  ],
+  "distance_km": 92.9
+ },
+ {
+  "id": "osm:node/2463491455",
+  "nom": "หินบิดา",
+  "tier": "C",
+  "coord": [
+   98.8208221,
+   7.636639
+  ],
+  "distance_km": 191.4
+ },
+ {
+  "id": "osm:node/2510318350",
+  "nom": "Asah Waterfalls",
+  "tier": "C",
+  "coord": [
+   104.1921794,
+   2.7254478
+  ],
+  "distance_km": 44.3
+ },
+ {
+  "id": "osm:node/2534273752",
+  "nom": "Viewpoint Hill",
+  "tier": "C",
+  "coord": [
+   99.0666223,
+   7.5616746
+  ],
+  "distance_km": 165.9
+ },
+ {
+  "id": "osm:node/2653537260",
+  "nom": "View Point 1",
+  "tier": "C",
+  "coord": [
+   98.7643703,
+   8.0940188
+  ],
+  "distance_km": 230.7
+ },
+ {
+  "id": "osm:node/2653537261",
+  "nom": "View Point 2",
+  "tier": "C",
+  "coord": [
+   98.7652018,
+   8.0939515
+  ],
+  "distance_km": 230.6
+ },
+ {
+  "id": "osm:node/2661220032",
+  "nom": "Budda",
+  "tier": "C",
+  "coord": [
+   100.556547,
+   7.1584975
+  ],
+  "distance_km": 66
+ },
+ {
+  "id": "osm:node/2681623364",
+  "nom": "Oil Well No.1 (Grand Old Lady)",
+  "tier": "C",
+  "coord": [
+   113.9950938,
+   4.3888285
+  ],
+  "distance_km": 8.5
+ },
+ {
+  "id": "osm:node/2737029407",
+  "nom": "Mes Fall",
+  "tier": "C",
+  "coord": [
+   101.4123333,
+   5.802
+  ],
+  "distance_km": 7
+ },
+ {
+  "id": "osm:node/2760165016",
+  "nom": "อนุสาวรีย์พระยารัษฎานุประดิษฐมหิศรภักดี",
+  "tier": "C",
+  "coord": [
+   99.62281,
+   7.5650943
+  ],
+  "distance_km": 124.2
+ },
+ {
+  "id": "osm:node/2814747825",
+  "nom": "ศาลหลักเมืองยะลา",
+  "tier": "C",
+  "coord": [
+   101.280404,
+   6.5411746
+  ],
+  "distance_km": 43.8
+ },
+ {
+  "id": "osm:node/2893236816",
+  "nom": "Kota Mahsuri, Mausoleum",
+  "tier": "C",
+  "coord": [
+   99.7841479,
+   6.3388131
+  ],
+  "distance_km": 36.4
+ },
+ {
+  "id": "osm:node/2967116943",
+  "nom": "Batu Enam",
+  "tier": "C",
+  "coord": [
+   100.815029,
+   2.0995912
+  ],
+  "distance_km": 97
+ },
+ {
+  "id": "osm:node/3048977993",
+  "nom": "รูปปั้นพระบิดา",
+  "tier": "C",
+  "coord": [
+   101.2363018,
+   6.8778164
+  ],
+  "distance_km": 74.2
+ },
+ {
+  "id": "osm:node/3119943106",
+  "nom": "Museum Batak",
+  "tier": "C",
+  "coord": [
+   98.86019,
+   2.6507906
+  ],
+  "distance_km": 249
+ },
+ {
+  "id": "osm:node/3174030885",
+  "nom": "Tugu Bawang",
+  "tier": "C",
+  "coord": [
+   102.089593,
+   1.4914304
+  ],
+  "distance_km": 73.7
+ },
+ {
+  "id": "osm:node/3237879509",
+  "nom": "Tugu Perbatasan",
+  "tier": "C",
+  "coord": [
+   102.0323603,
+   0.9171137
+  ],
+  "distance_km": 128.7
+ },
+ {
+  "id": "osm:node/3242999261",
+  "nom": "Tugu Perbatasan Siak - Bengkalis",
+  "tier": "C",
+  "coord": [
+   102.1317716,
+   1.1769143
+  ],
+  "distance_km": 99.2
+ },
+ {
+  "id": "osm:node/3263820895",
+  "nom": "Tugu Batas Bantan",
+  "tier": "C",
+  "coord": [
+   102.142475,
+   1.4949532
+  ],
+  "distance_km": 70.1
+ },
+ {
+  "id": "osm:node/3263862880",
+  "nom": "Gerbang Pantai Selat Baru",
+  "tier": "C",
+  "coord": [
+   102.2441755,
+   1.5597339
+  ],
+  "distance_km": 57.8
+ },
+ {
+  "id": "osm:node/3307520007",
+  "nom": "จุดชมวิวเขาล้อน",
+  "tier": "C",
+  "coord": [
+   100.8488987,
+   6.962068
+  ],
+  "distance_km": 62.2
+ },
+ {
+  "id": "osm:node/3656214518",
+  "nom": "Tanjung Lobang World War 2 Victims Memorial",
+  "tier": "C",
+  "coord": [
+   113.9625955,
+   4.3615768
+  ],
+  "distance_km": 9.5
+ },
+ {
+  "id": "osm:node/3741552119",
+  "nom": "Simangade",
+  "tier": "C",
+  "coord": [
+   98.8382546,
+   2.6523385
+  ],
+  "distance_km": 250.9
+ },
+ {
+  "id": "osm:node/4016487455",
+  "nom": "Goa Maria",
+  "tier": "C",
+  "coord": [
+   98.808504,
+   2.4921819
+  ],
+  "distance_km": 264
+ },
+ {
+  "id": "osm:node/4079640918",
+  "nom": "Pongkar Waterfall",
+  "tier": "C",
+  "coord": [
+   103.3644661,
+   1.1031424
+  ],
+  "distance_km": 21.7
+ },
+ {
+  "id": "osm:node/4144305391",
+  "nom": "Barelang Bridge Viewpoint",
+  "tier": "C",
+  "coord": [
+   104.0409095,
+   0.9833355
+  ],
+  "distance_km": 32
+ },
+ {
+  "id": "osm:node/4187279580",
+  "nom": "Nan Sato Waterfall",
+  "tier": "C",
+  "coord": [
+   99.8557698,
+   7.3257886
+  ],
+  "distance_km": 88
+ },
+ {
+  "id": "osm:node/4210179406",
+  "nom": "Pantaran Air Terjun",
+  "tier": "C",
+  "coord": [
+   114.9447129,
+   4.9031877
+  ],
+  "distance_km": 50.8
+ },
+ {
+  "id": "osm:node/4268028524",
+  "nom": "น้ำตกลูดู",
+  "tier": "C",
+  "coord": [
+   99.6323686,
+   6.6443013
+  ],
+  "distance_km": 54.6
+ },
+ {
+  "id": "osm:node/4272278589",
+  "nom": "Lapangan Tugu",
+  "tier": "C",
+  "coord": [
+   102.1095083,
+   1.467673
+  ],
+  "distance_km": 74.6
+ },
+ {
+  "id": "osm:node/4279073389",
+  "nom": "masjid Amanatul Haq",
+  "tier": "C",
+  "coord": [
+   103.9855289,
+   1.1091562
+  ],
+  "distance_km": 17.6
+ },
+ {
+  "id": "osm:node/4297922789",
+  "nom": "Malang Rock",
+  "tier": "C",
+  "coord": [
+   104.1043968,
+   2.9034899
+  ],
+  "distance_km": 50.9
+ },
+ {
+  "id": "osm:node/4320585692",
+  "nom": "Kg Bukit Sawat",
+  "tier": "C",
+  "coord": [
+   114.5541934,
+   4.5251337
+  ],
+  "distance_km": 29
+ },
+ {
+  "id": "osm:node/4320588790",
+  "nom": "Sungai Panchor",
+  "tier": "C",
+  "coord": [
+   114.6717457,
+   4.8032668
+  ],
+  "distance_km": 54.7
+ },
+ {
+  "id": "osm:node/4320633490",
+  "nom": "Sungai Birau",
+  "tier": "C",
+  "coord": [
+   114.67179,
+   4.8016001
+  ],
+  "distance_km": 54.6
+ },
+ {
+  "id": "osm:node/4320633491",
+  "nom": "Kg Sungai Mau",
+  "tier": "C",
+  "coord": [
+   114.4872219,
+   4.550096
+  ],
+  "distance_km": 25.3
+ },
+ {
+  "id": "osm:node/4320636189",
+  "nom": "Sungai Bakiau",
+  "tier": "C",
+  "coord": [
+   114.6641322,
+   4.7980928
+  ],
+  "distance_km": 54.6
+ },
+ {
+  "id": "osm:node/4320636389",
+  "nom": "Lurah Saban",
+  "tier": "C",
+  "coord": [
+   114.6685558,
+   4.7995252
+  ],
+  "distance_km": 54.5
+ },
+ {
+  "id": "osm:node/4320636489",
+  "nom": "Kg Kuala Balai",
+  "tier": "C",
+  "coord": [
+   114.3208777,
+   4.4551268
+  ],
+  "distance_km": 4.5
+ },
+ {
+  "id": "osm:node/4320636490",
+  "nom": "Kg Bukit Puan",
+  "tier": "C",
+  "coord": [
+   114.4677469,
+   4.5379421
+  ],
+  "distance_km": 22.8
+ },
+ {
+  "id": "osm:node/4320638389",
+  "nom": "Pulau Bakuku",
+  "tier": "C",
+  "coord": [
+   114.626401,
+   4.7871119
+  ],
+  "distance_km": 54.3
+ },
+ {
+  "id": "osm:node/4321142009",
+  "nom": "Kg Merugi Bungkok",
+  "tier": "C",
+  "coord": [
+   114.5543313,
+   4.5177674
+  ],
+  "distance_km": 28.5
+ },
+ {
+  "id": "osm:node/4321190798",
+  "nom": "Kg Ubok-Ubok",
+  "tier": "C",
+  "coord": [
+   114.5642291,
+   4.5082277
+  ],
+  "distance_km": 28.6
+ },
+ {
+  "id": "osm:node/4360165791",
+  "nom": "Kota Batu Archaeological Park",
+  "tier": "C",
+  "coord": [
+   114.9645839,
+   4.8821488
+  ],
+  "distance_km": 48.4
+ },
+ {
+  "id": "osm:node/4378853191",
+  "nom": "2 giant monkeys",
+  "tier": "C",
+  "coord": [
+   104.3621079,
+   1.1433397
+  ],
+  "distance_km": 21.9
+ },
+ {
+  "id": "osm:node/4400605989",
+  "nom": "Bukit Singa",
+  "tier": "C",
+  "coord": [
+   103.2676139,
+   5.2309163
+  ],
+  "distance_km": 11.6
+ },
+ {
+  "id": "osm:node/4445752190",
+  "nom": "to GKOE",
+  "tier": "C",
+  "coord": [
+   117.1686671,
+   0.8744807
+  ],
+  "distance_km": 287.3
+ },
+ {
+  "id": "osm:node/4445761790",
+  "nom": "to GKAE",
+  "tier": "C",
+  "coord": [
+   117.1662892,
+   0.8742912
+  ],
+  "distance_km": 287
+ },
+ {
+  "id": "osm:node/4487688693",
+  "nom": "to GKNA",
+  "tier": "C",
+  "coord": [
+   117.1247762,
+   0.8763351
+  ],
+  "distance_km": 282.6
+ },
+ {
+  "id": "osm:node/4505704896",
+  "nom": "Mount Santubong Summit",
+  "tier": "C",
+  "coord": [
+   110.3319007,
+   1.7316173
+  ],
+  "distance_km": 3.9
+ },
+ {
+  "id": "osm:node/4586248191",
+  "nom": "น้ำตกกะช่อง",
+  "tier": "C",
+  "coord": [
+   99.7842826,
+   7.5492199
+  ],
+  "distance_km": 113.5
+ },
+ {
+  "id": "osm:node/4591792692",
+  "nom": "View Point 3",
+  "tier": "C",
+  "coord": [
+   99.3120276,
+   6.514337
+  ],
+  "distance_km": 86.2
+ },
+ {
+  "id": "osm:node/4591821691",
+  "nom": "View Point 1",
+  "tier": "C",
+  "coord": [
+   99.3149891,
+   6.5137197
+  ],
+  "distance_km": 85.9
+ },
+ {
+  "id": "osm:node/4591842890",
+  "nom": "View Point 2",
+  "tier": "C",
+  "coord": [
+   99.3137213,
+   6.5142038
+  ],
+  "distance_km": 86.1
+ },
+ {
+  "id": "osm:node/4636850859",
+  "nom": "Sandakan Memorial",
+  "tier": "C",
+  "coord": [
+   118.0475838,
+   5.8892695
+  ],
+  "distance_km": 5.2
+ },
+ {
+  "id": "osm:node/4643851505",
+  "nom": "น้ำตกโจรสลัด",
+  "tier": "C",
+  "coord": [
+   99.3000248,
+   6.5132518
+  ],
+  "distance_km": 87.6
+ },
+ {
+  "id": "osm:node/4650920459",
+  "nom": "พิพิธภัณฑ์เรือหลวงลันตา",
+  "tier": "C",
+  "coord": [
+   98.9075496,
+   8.0468662
+  ],
+  "distance_km": 215.8
+ },
+ {
+  "id": "osm:node/4701122490",
+  "nom": "ถ้ำจระเข้",
+  "tier": "C",
+  "coord": [
+   99.6506943,
+   6.6963761
+  ],
+  "distance_km": 55.2
+ },
+ {
+  "id": "osm:node/4712892490",
+  "nom": "PARIT3",
+  "tier": "C",
+  "coord": [
+   102.4735503,
+   1.4979374
+  ],
+  "distance_km": 47.8
+ },
+ {
+  "id": "osm:node/4720133193",
+  "nom": "Stones",
+  "tier": "C",
+  "coord": [
+   99.78691,
+   6.42296
+  ],
+  "distance_km": 33.8
+ },
+ {
+  "id": "osm:node/4750058924",
+  "nom": "ทะเลหมอกอัยเยอร์เวง",
+  "tier": "C",
+  "coord": [
+   101.1822355,
+   5.9773153
+  ],
+  "distance_km": 7.9
+ },
+ {
+  "id": "osm:node/4762360845",
+  "nom": "Tugu Simpang Beo",
+  "tier": "C",
+  "coord": [
+   99.1669097,
+   3.3519131
+  ],
+  "distance_km": 182.2
+ },
+ {
+  "id": "osm:node/4763103621",
+  "nom": "to Baturedi",
+  "tier": "C",
+  "coord": [
+   117.0009252,
+   0.9181143
+  ],
+  "distance_km": 268.1
+ },
+ {
+  "id": "osm:node/4763141121",
+  "nom": "Penyebrangan Long Wehea",
+  "tier": "C",
+  "coord": [
+   116.8530915,
+   1.0346651
+  ],
+  "distance_km": 248.2
+ },
+ {
+  "id": "osm:node/4771982721",
+  "nom": "Longhouse MJIE",
+  "tier": "C",
+  "coord": [
+   116.9268561,
+   1.314345
+  ],
+  "distance_km": 245.2
+ },
+ {
+  "id": "osm:node/4776019824",
+  "nom": "Sungai Lesan Bridge",
+  "tier": "C",
+  "coord": [
+   117.1986477,
+   1.4818314
+  ],
+  "distance_km": 263.8
+ },
+ {
+  "id": "osm:node/4776161527",
+  "nom": "Sungai Kelay Bridge",
+  "tier": "C",
+  "coord": [
+   117.0793893,
+   1.6976349
+  ],
+  "distance_km": 237.7
+ },
+ {
+  "id": "osm:node/4776476221",
+  "nom": "Kantor Perwakilan Berau",
+  "tier": "C",
+  "coord": [
+   117.4495042,
+   2.1648694
+  ],
+  "distance_km": 223.5
+ },
+ {
+  "id": "osm:node/4777870522",
+  "nom": "Sungai Segah Bridge",
+  "tier": "C",
+  "coord": [
+   117.4653753,
+   2.1714141
+  ],
+  "distance_km": 222.5
+ },
+ {
+  "id": "osm:node/4788891821",
+  "nom": "Believe 5D Art Museum",
+  "tier": "C",
+  "coord": [
+   99.8561662,
+   6.3113443
+  ],
+  "distance_km": 30.5
+ },
+ {
+  "id": "osm:node/4790211939",
+  "nom": "แหลมโตนด",
+  "tier": "C",
+  "coord": [
+   99.0984024,
+   7.4679386
+  ],
+  "distance_km": 156.3
+ },
+ {
+  "id": "osm:node/4803940568",
+  "nom": "Puncak 701",
+  "tier": "C",
+  "coord": [
+   99.6713919,
+   6.3998954
+  ],
+  "distance_km": 46.8
+ },
+ {
+  "id": "osm:node/4816206265",
+  "nom": "Menara Cendera Kenangan",
+  "tier": "C",
+  "coord": [
+   114.1965338,
+   4.5774237
+  ],
+  "distance_km": 5.3
+ },
+ {
+  "id": "osm:node/4817868122",
+  "nom": "Canopy Viewing Tower",
+  "tier": "C",
+  "coord": [
+   115.1597578,
+   4.552092
+  ],
+  "distance_km": 23.4
+ },
+ {
+  "id": "osm:node/4833021823",
+  "nom": "Sultan's Palace",
+  "tier": "C",
+  "coord": [
+   114.9322901,
+   4.8750023
+  ],
+  "distance_km": 51.9
+ },
+ {
+  "id": "osm:node/4867273821",
+  "nom": "Crocodile Point",
+  "tier": "C",
+  "coord": [
+   118.0471259,
+   5.8805666
+  ],
+  "distance_km": 4.3
+ },
+ {
+  "id": "osm:node/4908577561",
+  "nom": "Tugu Aritonang",
+  "tier": "C",
+  "coord": [
+   98.941992,
+   2.3394306
+  ],
+  "distance_km": 263.4
+ },
+ {
+  "id": "osm:node/4951969440",
+  "nom": "Replica of the Grand Old Lady Oil Well",
+  "tier": "C",
+  "coord": [
+   113.9798945,
+   4.3671097
+  ],
+  "distance_km": 8.4
+ },
+ {
+  "id": "osm:node/4971585796",
+  "nom": "Luagan Lalak North Viewpoint",
+  "tier": "C",
+  "coord": [
+   114.475427,
+   4.5157561
+  ],
+  "distance_km": 21.8
+ },
+ {
+  "id": "osm:node/4971585800",
+  "nom": "Luagan Lalak South Viewpoint",
+  "tier": "C",
+  "coord": [
+   114.4749371,
+   4.5149324
+  ],
+  "distance_km": 21.7
+ },
+ {
+  "id": "osm:node/4971585804",
+  "nom": "Luagan Lalak Main Viewpoint",
+  "tier": "C",
+  "coord": [
+   114.4752795,
+   4.5153275
+  ],
+  "distance_km": 21.8
+ },
+ {
+  "id": "osm:node/4982226324",
+  "nom": "Makam DiRaja Bukit Keledang (Makam Sultan Zainal Abidin I)",
+  "tier": "C",
+  "coord": [
+   103.1333837,
+   5.3302317
+  ],
+  "distance_km": 4.9
+ },
+ {
+  "id": "osm:node/5020565424",
+  "nom": "Sleeping Little Whale",
+  "tier": "C",
+  "coord": [
+   99.7875432,
+   6.4231463
+  ],
+  "distance_km": 33.7
+ },
+ {
+  "id": "osm:node/5036890422",
+  "nom": "Point E",
+  "tier": "C",
+  "coord": [
+   116.0049659,
+   6.0070347
+  ],
+  "distance_km": 4.9
+ },
+ {
+  "id": "osm:node/5063378724",
+  "nom": "วัดวิทลคุณากร",
+  "tier": "C",
+  "coord": [
+   100.4679508,
+   6.9008986
+  ],
+  "distance_km": 36.3
+ },
+ {
+  "id": "osm:node/5106735921",
+  "nom": "Bulatan Batu Bersurat Terengganu",
+  "tier": "C",
+  "coord": [
+   103.146049,
+   5.3288014
+  ],
+  "distance_km": 6
+ },
+ {
+  "id": "osm:node/5147923423",
+  "nom": "Tanjung Kubur, Pangkalan Kubor",
+  "tier": "C",
+  "coord": [
+   102.0895473,
+   6.231736
+  ],
+  "distance_km": 5.2
+ },
+ {
+  "id": "osm:node/5162658423",
+  "nom": "Masjid Baburrohman",
+  "tier": "C",
+  "coord": [
+   99.3951245,
+   1.4272746
+  ],
+  "distance_km": 266.3
+ },
+ {
+  "id": "osm:node/5267704421",
+  "nom": "หอนาฬิกาตรัง",
+  "tier": "C",
+  "coord": [
+   99.6098906,
+   7.5567651
+  ],
+  "distance_km": 124.3
+ },
+ {
+  "id": "osm:node/5271236640",
+  "nom": "Tugu Ratik Togak",
+  "tier": "C",
+  "coord": [
+   100.3110556,
+   0.894887
+  ],
+  "distance_km": 238.2
+ },
+ {
+  "id": "osm:node/5310005023",
+  "nom": "Nurul Iman Mosque",
+  "tier": "C",
+  "coord": [
+   99.9518992,
+   6.6156373
+  ],
+  "distance_km": 22.9
+ },
+ {
+  "id": "osm:node/5320149923",
+  "nom": "Mini fish spa",
+  "tier": "C",
+  "coord": [
+   115.1531172,
+   4.5616887
+  ],
+  "distance_km": 24.3
+ },
+ {
+  "id": "osm:node/5330086024",
+  "nom": "บ้านกำปงปาเระ",
+  "tier": "C",
+  "coord": [
+   101.648931,
+   6.3299945
+  ],
+  "distance_km": 50
+ },
+ {
+  "id": "osm:node/5356421924",
+  "nom": "หาดบางศิลา",
+  "tier": "C",
+  "coord": [
+   99.781196,
+   6.8367236
+  ],
+  "distance_km": 53.4
+ },
+ {
+  "id": "osm:node/5356469822",
+  "nom": "ลาน18ล้าน ตลาดนัด จุดพักผ่อน",
+  "tier": "C",
+  "coord": [
+   99.7372268,
+   6.8484742
+  ],
+  "distance_km": 57.9
+ },
+ {
+  "id": "osm:node/5356471022",
+  "nom": "อุทยานแห่งชาติ  หมู่เกาะเภตรา",
+  "tier": "C",
+  "coord": [
+   99.7550438,
+   6.835012
+  ],
+  "distance_km": 55.4
+ },
+ {
+  "id": "osm:node/5408638860",
+  "nom": "พิพิธภัณฑ์ชุมชนเกาะลันตา",
+  "tier": "C",
+  "coord": [
+   99.093747,
+   7.5306137
+  ],
+  "distance_km": 161.4
+ },
+ {
+  "id": "osm:node/5450843487",
+  "nom": "Small Waterfall",
+  "tier": "C",
+  "coord": [
+   98.8887889,
+   2.5659547
+  ],
+  "distance_km": 252
+ },
+ {
+  "id": "osm:node/5488925021",
+  "nom": "Khlong Khong Beach",
+  "tier": "C",
+  "coord": [
+   99.0367056,
+   7.5620924
+  ],
+  "distance_km": 168.4
+ },
+ {
+  "id": "osm:node/5504489915",
+  "nom": "Taman Seri Warisan Emas",
+  "tier": "C",
+  "coord": [
+   114.6612371,
+   4.815146
+  ],
+  "distance_km": 56.4
+ },
+ {
+  "id": "osm:node/5515894834",
+  "nom": "Photogenic House",
+  "tier": "C",
+  "coord": [
+   118.5628445,
+   4.3400401
+  ],
+  "distance_km": 11.4
+ },
+ {
+  "id": "osm:node/5526812884",
+  "nom": "Welcome to Batam",
+  "tier": "C",
+  "coord": [
+   104.0543378,
+   1.122156
+  ],
+  "distance_km": 16.9
+ },
+ {
+  "id": "osm:node/5529221520",
+  "nom": "Gunung Gajah Mountain Viewpoint",
+  "tier": "C",
+  "coord": [
+   108.9745627,
+   1.1592319
+  ],
+  "distance_km": 97.2
+ },
+ {
+  "id": "osm:node/5533268521",
+  "nom": "Teapot",
+  "tier": "C",
+  "coord": [
+   114.2198115,
+   4.5799818
+  ],
+  "distance_km": 5.9
+ },
+ {
+  "id": "osm:node/5561025022",
+  "nom": "Nice view",
+  "tier": "C",
+  "coord": [
+   98.8500719,
+   2.6691144
+  ],
+  "distance_km": 248.8
+ },
+ {
+  "id": "osm:node/5585508789",
+  "nom": "Tugu Kepri",
+  "tier": "C",
+  "coord": [
+   104.0530595,
+   1.1300506
+  ],
+  "distance_km": 16
+ },
+ {
+  "id": "osm:node/5595198914",
+  "nom": "รูปปั้นรัชกาลที่ 5",
+  "tier": "C",
+  "coord": [
+   101.810121,
+   6.4203202
+  ],
+  "distance_km": 42.3
+ },
+ {
+  "id": "osm:node/5599814522",
+  "nom": "Bukit Puteri",
+  "tier": "C",
+  "coord": [
+   103.137226,
+   5.3366111
+  ],
+  "distance_km": 5.7
+ },
+ {
+  "id": "osm:node/5650626721",
+  "nom": "ตรัง อันดามัน เกตเวย์",
+  "tier": "C",
+  "coord": [
+   99.7876992,
+   7.579344
+  ],
+  "distance_km": 116.3
+ },
+ {
+  "id": "osm:node/5657856845",
+  "nom": "Jetty Point",
+  "tier": "C",
+  "coord": [
+   99.8468036,
+   6.2679772
+  ],
+  "distance_km": 33.7
+ },
+ {
+  "id": "osm:node/5658005721",
+  "nom": "Jetty Point",
+  "tier": "C",
+  "coord": [
+   99.82622,
+   6.2488306
+  ],
+  "distance_km": 36.7
+ },
+ {
+  "id": "osm:node/5658005722",
+  "nom": "Local Fisherman Boat Point",
+  "tier": "C",
+  "coord": [
+   99.82573,
+   6.2470345
+  ],
+  "distance_km": 36.8
+ },
+ {
+  "id": "osm:node/5658322221",
+  "nom": "Jetti Point",
+  "tier": "C",
+  "coord": [
+   99.8254752,
+   6.2558388
+  ],
+  "distance_km": 36.4
+ },
+ {
+  "id": "osm:node/5672756621",
+  "nom": "น้ำตกปลิว",
+  "tier": "C",
+  "coord": [
+   99.7619539,
+   8.1632741
+  ],
+  "distance_km": 177.2
+ },
+ {
+  "id": "osm:node/5672756721",
+  "nom": "น้ำตกโยง",
+  "tier": "C",
+  "coord": [
+   99.744681,
+   8.1731429
+  ],
+  "distance_km": 178.8
+ },
+ {
+  "id": "osm:node/5679298621",
+  "nom": "Air Terjun Linggahara",
+  "tier": "C",
+  "coord": [
+   99.8224115,
+   2.0399555
+  ],
+  "distance_km": 191.6
+ },
+ {
+  "id": "osm:node/5719339823",
+  "nom": "Tsunami Building",
+  "tier": "C",
+  "coord": [
+   98.7745448,
+   7.743057
+  ],
+  "distance_km": 203.2
+ },
+ {
+  "id": "osm:node/5720724886",
+  "nom": "Park Tribute",
+  "tier": "C",
+  "coord": [
+   114.4387388,
+   4.661432
+  ],
+  "distance_km": 29.5
+ },
+ {
+  "id": "osm:node/5727500744",
+  "nom": "Air Terjun Harimo / Sampuran Harimo",
+  "tier": "C",
+  "coord": [
+   99.3058839,
+   2.5507103
+  ],
+  "distance_km": 217.5
+ },
+ {
+  "id": "osm:node/5727527157",
+  "nom": "Airterjun Sigura-Gura",
+  "tier": "C",
+  "coord": [
+   99.2816904,
+   2.5221801
+  ],
+  "distance_km": 221.6
+ },
+ {
+  "id": "osm:node/5740114423",
+  "nom": "I Nyoman Sukanita",
+  "tier": "C",
+  "coord": [
+   117.7865911,
+   1.0784089
+  ],
+  "distance_km": 338.7
+ },
+ {
+  "id": "osm:node/5783629555",
+  "nom": "car cable view",
+  "tier": "C",
+  "coord": [
+   99.6732647,
+   6.3801178
+  ],
+  "distance_km": 46.9
+ },
+ {
+  "id": "osm:node/5783703856",
+  "nom": "North point beach",
+  "tier": "C",
+  "coord": [
+   99.3057637,
+   6.4954952
+  ],
+  "distance_km": 86.8
+ },
+ {
+  "id": "osm:node/5853354252",
+  "nom": "Tugu Peringatan Korban Perang",
+  "tier": "C",
+  "coord": [
+   108.9695026,
+   1.1799145
+  ],
+  "distance_km": 97.2
+ },
+ {
+  "id": "osm:node/5964182520",
+  "nom": "Air Terjun Gunung Rian",
+  "tier": "C",
+  "coord": [
+   116.8329209,
+   3.5053199
+  ],
+  "distance_km": 89
+ },
+ {
+  "id": "osm:node/5968328479",
+  "nom": "Tugu Telur Pecah Lemlai Suri",
+  "tier": "C",
+  "coord": [
+   117.388401,
+   2.838296
+  ],
+  "distance_km": 151.8
+ },
+ {
+  "id": "osm:node/5968329201",
+  "nom": "Tugu Cinta Damai",
+  "tier": "C",
+  "coord": [
+   117.3633277,
+   2.8559633
+  ],
+  "distance_km": 150.4
+ },
+ {
+  "id": "osm:node/5983724704",
+  "nom": "Tugu Nelayan Kp. Melayu",
+  "tier": "C",
+  "coord": [
+   104.1402871,
+   1.1395823
+  ],
+  "distance_km": 15.7
+ },
+ {
+  "id": "osm:node/5983724734",
+  "nom": "Rumah Adat Limas Potong",
+  "tier": "C",
+  "coord": [
+   104.1425879,
+   1.1422833
+  ],
+  "distance_km": 15.5
+ },
+ {
+  "id": "osm:node/5999547598",
+  "nom": "::#::",
+  "tier": "C",
+  "coord": [
+   103.4222396,
+   4.7532215
+  ],
+  "distance_km": 3.6
+ },
+ {
+  "id": "osm:node/6086944085",
+  "nom": "The Commonwealth War Grave",
+  "tier": "C",
+  "coord": [
+   115.2522912,
+   5.291246
+  ],
+  "distance_km": 20.4
+ },
+ {
+  "id": "osm:node/6137078018",
+  "nom": "Tombstone viewpoint",
+  "tier": "C",
+  "coord": [
+   98.8550956,
+   2.6684631
+  ],
+  "distance_km": 248.4
+ },
+ {
+  "id": "osm:node/6139904985",
+  "nom": "Footbridge Across Canal",
+  "tier": "C",
+  "coord": [
+   114.9279373,
+   4.9051191
+  ],
+  "distance_km": 52.7
+ },
+ {
+  "id": "osm:node/6157715728",
+  "nom": "Roundbout Kuda",
+  "tier": "C",
+  "coord": [
+   116.1984791,
+   6.1741466
+  ],
+  "distance_km": 4.1
+ },
+ {
+  "id": "osm:node/6194386785",
+  "nom": "Airplane",
+  "tier": "C",
+  "coord": [
+   99.7177917,
+   6.3141841
+  ],
+  "distance_km": 44.2
+ },
+ {
+  "id": "osm:node/6198709485",
+  "nom": "Isla Bobby",
+  "tier": "C",
+  "coord": [
+   117.2829081,
+   8.1839424
+  ],
+  "distance_km": 139.7
+ },
+ {
+  "id": "osm:node/6200723916",
+  "nom": "จุดชมวิวเขาทอง(บนเขา)",
+  "tier": "C",
+  "coord": [
+   98.7521078,
+   8.1776898
+  ],
+  "distance_km": 238.2
+ },
+ {
+  "id": "osm:node/6207142142",
+  "nom": "Former prison",
+  "tier": "C",
+  "coord": [
+   99.6797277,
+   6.6187504
+  ],
+  "distance_km": 48.7
+ },
+ {
+  "id": "osm:node/6207142143",
+  "nom": "Prison memorial",
+  "tier": "C",
+  "coord": [
+   99.679797,
+   6.620582
+  ],
+  "distance_km": 48.7
+ },
+ {
+  "id": "Q137802878",
+  "nom": "Huai Sakae Waterfall",
+  "tier": "C",
+  "coord": [
+   98.9172864,
+   8.2434844
+  ],
+  "distance_km": 231.3
+ },
+ {
+  "id": "osm:node/6263242985",
+  "nom": "Pantai Teluk Lipat",
+  "tier": "C",
+  "coord": [
+   103.4222671,
+   4.7679931
+  ],
+  "distance_km": 3.8
+ },
+ {
+  "id": "osm:node/6297008387",
+  "nom": "Beautiful View",
+  "tier": "C",
+  "coord": [
+   98.7389235,
+   2.6000959
+  ],
+  "distance_km": 263.3
+ },
+ {
+  "id": "osm:node/6349191830",
+  "nom": "Situs Peningki Lama",
+  "tier": "C",
+  "coord": [
+   117.6170379,
+   3.2661848
+  ],
+  "distance_km": 100.4
+ },
+ {
+  "id": "osm:node/6361899633",
+  "nom": "Tugu Dwikora",
+  "tier": "C",
+  "coord": [
+   117.6508431,
+   4.1408956
+  ],
+  "distance_km": 4.8
+ },
+ {
+  "id": "osm:node/6418981385",
+  "nom": "Air Terjun Ponot",
+  "tier": "C",
+  "coord": [
+   99.3035915,
+   2.5544321
+  ],
+  "distance_km": 217.5
+ },
+ {
+  "id": "osm:node/6470182174",
+  "nom": "Fish spa",
+  "tier": "C",
+  "coord": [
+   115.149884,
+   4.560531
+  ],
+  "distance_km": 24.6
+ },
+ {
+  "id": "osm:node/6470416338",
+  "nom": "Baki waterfall",
+  "tier": "C",
+  "coord": [
+   115.1657307,
+   4.5587267
+  ],
+  "distance_km": 22.8
+ },
+ {
+  "id": "osm:node/6483795402",
+  "nom": "Jangkar Falls",
+  "tier": "C",
+  "coord": [
+   109.6949834,
+   1.6652456
+  ],
+  "distance_km": 5.7
+ },
+ {
+  "id": "osm:node/6533649920",
+  "nom": "พิพิธภัณฑ์​ บ้านจุฬาภรณ์​พัฒนา​ 12",
+  "tier": "C",
+  "coord": [
+   101.6421232,
+   5.9226056
+  ],
+  "distance_km": 15.6
+ },
+ {
+  "id": "osm:node/6541474893",
+  "nom": "พิพิธภัณฑ์​ประวัติศาสตร์​",
+  "tier": "C",
+  "coord": [
+   101.4003379,
+   6.0601808
+  ],
+  "distance_km": 33
+ },
+ {
+  "id": "osm:node/6585559486",
+  "nom": "Ulu Assam",
+  "tier": "C",
+  "coord": [
+   110.4477469,
+   1.7124248
+  ],
+  "distance_km": 4.4
+ },
+ {
+  "id": "osm:node/6690514254",
+  "nom": "Tugu Raja Mataniari Tambun",
+  "tier": "C",
+  "coord": [
+   99.1258373,
+   2.5175939
+  ],
+  "distance_km": 235.1
+ },
+ {
+  "id": "osm:node/6705007385",
+  "nom": "View on the lake",
+  "tier": "C",
+  "coord": [
+   98.7784859,
+   2.8159758
+  ],
+  "distance_km": 246.9
+ },
+ {
+  "id": "osm:node/6829494411",
+  "nom": "Town Viewpoint",
+  "tier": "C",
+  "coord": [
+   114.9449414,
+   4.8963567
+  ],
+  "distance_km": 50.7
+ },
+ {
+  "id": "osm:node/6911927885",
+  "nom": "Tusan Cliff",
+  "tier": "C",
+  "coord": [
+   113.817887,
+   4.1205188
+  ],
+  "distance_km": 6
+ },
+ {
+  "id": "osm:node/6984039057",
+  "nom": "Kilim Geoforest Park Sign",
+  "tier": "C",
+  "coord": [
+   99.8675315,
+   6.4281072
+  ],
+  "distance_km": 24.9
+ },
+ {
+  "id": "osm:node/7053989612",
+  "nom": "Air Terjun Langkawi",
+  "tier": "C",
+  "coord": [
+   99.7074498,
+   6.4346921
+  ],
+  "distance_km": 42.4
+ },
+ {
+  "id": "osm:node/7090593186",
+  "nom": "Air Terjun Siboruon Balige",
+  "tier": "C",
+  "coord": [
+   99.0812512,
+   2.2895131
+  ],
+  "distance_km": 255.3
+ },
+ {
+  "id": "osm:node/7090599785",
+  "nom": "Sampuranga Waterfall",
+  "tier": "C",
+  "coord": [
+   99.0495201,
+   2.2800344
+  ],
+  "distance_km": 258.6
+ },
+ {
+  "id": "osm:node/7092886585",
+  "nom": "น้ำตกยาโรย",
+  "tier": "C",
+  "coord": [
+   100.1586401,
+   6.7606355
+  ],
+  "distance_km": 17.4
+ },
+ {
+  "id": "osm:node/7104147185",
+  "nom": "TB SILALAHI Center",
+  "tier": "C",
+  "coord": [
+   99.0443655,
+   2.3307312
+  ],
+  "distance_km": 255.4
+ },
+ {
+  "id": "osm:node/7106119185",
+  "nom": "SAMPURAGAFÄLLE",
+  "tier": "C",
+  "coord": [
+   99.0493812,
+   2.2804859
+  ],
+  "distance_km": 258.6
+ },
+ {
+  "id": "osm:node/7142050320",
+  "nom": "Thon Libong viewpoint",
+  "tier": "C",
+  "coord": [
+   99.1199729,
+   7.6187852
+  ],
+  "distance_km": 166
+ },
+ {
+  "id": "osm:node/7167187259",
+  "nom": "น้ำตกหนานสวรรค์",
+  "tier": "C",
+  "coord": [
+   99.7892904,
+   7.8909817
+  ],
+  "distance_km": 147.8
+ },
+ {
+  "id": "osm:node/7187473386",
+  "nom": "น้ำตกโตนตก",
+  "tier": "C",
+  "coord": [
+   99.8832379,
+   7.2805835
+  ],
+  "distance_km": 82.2
+ },
+ {
+  "id": "osm:node/7210950285",
+  "nom": "Sina's Beach",
+  "tier": "C",
+  "coord": [
+   99.6854808,
+   6.3592087
+  ],
+  "distance_km": 46.1
+ },
+ {
+  "id": "osm:node/7216243384",
+  "nom": "น้ำตกแม่เศรษฐี",
+  "tier": "C",
+  "coord": [
+   99.8196799,
+   8.1638301
+  ],
+  "distance_km": 175.4
+ },
+ {
+  "id": "osm:node/7260675646",
+  "nom": "Pakrang Waterfall",
+  "tier": "C",
+  "coord": [
+   99.9165881,
+   7.4451402
+  ],
+  "distance_km": 96.8
+ },
+ {
+  "id": "osm:node/7282369948",
+  "nom": "น้ำตกลาดเตย",
+  "tier": "C",
+  "coord": [
+   100.0472814,
+   7.2268399
+  ],
+  "distance_km": 69
+ },
+ {
+  "id": "osm:node/7308678786",
+  "nom": "Air Terjun Sialogo",
+  "tier": "C",
+  "coord": [
+   99.3151461,
+   2.5498045
+  ],
+  "distance_km": 216.8
+ },
+ {
+  "id": "osm:node/7335813018",
+  "nom": "น้ำตกลำปลอก",
+  "tier": "C",
+  "coord": [
+   99.8264406,
+   7.3721442
+  ],
+  "distance_km": 94.1
+ },
+ {
+  "id": "osm:node/7347209021",
+  "nom": "น้ำตกไพรสวรรค์",
+  "tier": "C",
+  "coord": [
+   99.8291749,
+   7.4118283
+  ],
+  "distance_km": 97.7
+ },
+ {
+  "id": "osm:node/7557821970",
+  "nom": "The Chair",
+  "tier": "C",
+  "coord": [
+   99.6116162,
+   7.5435106
+  ],
+  "distance_km": 123
+ },
+ {
+  "id": "osm:node/7709968641",
+  "nom": "Sipinsur",
+  "tier": "C",
+  "coord": [
+   98.8810381,
+   2.3296835
+  ],
+  "distance_km": 269.2
+ },
+ {
+  "id": "osm:node/7741137987",
+  "nom": "Wonderful a view around Toba lake",
+  "tier": "C",
+  "coord": [
+   98.7627476,
+   2.8315304
+  ],
+  "distance_km": 247.5
+ },
+ {
+  "id": "osm:node/8040794896",
+  "nom": "Yong Waterfall",
+  "tier": "C",
+  "coord": [
+   99.6444404,
+   8.2708266
+  ],
+  "distance_km": 192.7
+ },
+ {
+  "id": "osm:node/8231034217",
+  "nom": "สะพานข้ามเขื่อนบางลาง",
+  "tier": "C",
+  "coord": [
+   101.1980613,
+   6.0494534
+  ],
+  "distance_km": 10.7
+ },
+ {
+  "id": "osm:node/8440928117",
+  "nom": "Air Terjun Janji",
+  "tier": "C",
+  "coord": [
+   98.8146701,
+   2.3393986
+  ],
+  "distance_km": 274.1
+ },
+ {
+  "id": "osm:node/8478512017",
+  "nom": "Air Terjun Pandumaan",
+  "tier": "C",
+  "coord": [
+   99.1436196,
+   2.2758328
+  ],
+  "distance_km": 251
+ },
+ {
+  "id": "osm:node/8629137122",
+  "nom": "น้ำตกโตนเต๊ะ",
+  "tier": "C",
+  "coord": [
+   99.8853403,
+   7.2983619
+  ],
+  "distance_km": 83.8
+ },
+ {
+  "id": "osm:node/8669219775",
+  "nom": "Air Terjun Sigota gota",
+  "tier": "C",
+  "coord": [
+   98.8057834,
+   2.3555388
+  ],
+  "distance_km": 273.7
+ },
+ {
+  "id": "osm:node/8949312633",
+  "nom": "Provinsi Kepulauan Riau",
+  "tier": "C",
+  "coord": [
+   104.4570958,
+   0.8793158
+  ],
+  "distance_km": 52
+ },
+ {
+  "id": "osm:node/9031025233",
+  "nom": "รัชกาลที่ 5",
+  "tier": "C",
+  "coord": [
+   99.9380099,
+   8.3464705
+  ],
+  "distance_km": 192
+ },
+ {
+  "id": "osm:node/9323466207",
+  "nom": "Mercu Tanda Kenangan",
+  "tier": "C",
+  "coord": [
+   114.6592405,
+   4.8072121
+  ],
+  "distance_km": 55.7
+ },
+ {
+  "id": "osm:node/9327437756",
+  "nom": "\"Bukit Bendera\" Sign",
+  "tier": "C",
+  "coord": [
+   114.6607606,
+   4.8074601
+  ],
+  "distance_km": 55.7
+ },
+ {
+  "id": "osm:node/9327437757",
+  "nom": "\"Sungai Tutong\" Sign",
+  "tier": "C",
+  "coord": [
+   114.6574561,
+   4.8035084
+  ],
+  "distance_km": 55.4
+ },
+ {
+  "id": "osm:node/9327437758",
+  "nom": "\"Pekan Tutong\" Sign",
+  "tier": "C",
+  "coord": [
+   114.6578477,
+   4.8056199
+  ],
+  "distance_km": 55.6
+ },
+ {
+  "id": "osm:node/9346376539",
+  "nom": "\"Tutong\" Sign",
+  "tier": "C",
+  "coord": [
+   114.6679735,
+   4.8191676
+  ],
+  "distance_km": 56.5
+ },
+ {
+  "id": "Q110070179",
+  "nom": "Dulo ng Palawan",
+  "tier": "C",
+  "coord": [
+   117.2019996,
+   8.3329976
+  ],
+  "distance_km": 155.3
+ },
+ {
+  "id": "Q110217330",
+  "nom": "Balabac",
+  "tier": "C",
+  "coord": [
+   117.0740884,
+   7.9920331
+  ],
+  "distance_km": 117.5
+ },
+ {
+  "id": "osm:node/9455370921",
+  "nom": "Langkawi Geopark Discovery Centre",
+  "tier": "C",
+  "coord": [
+   99.8576696,
+   6.4048356
+  ],
+  "distance_km": 26.4
+ },
+ {
+  "id": "osm:node/9524986928",
+  "nom": "น้ำตกวังสายทอง",
+  "tier": "C",
+  "coord": [
+   99.9090618,
+   7.0903844
+  ],
+  "distance_km": 63.1
+ },
+ {
+  "id": "osm:node/9535077211",
+  "nom": "Sai Chai Waterfall",
+  "tier": "C",
+  "coord": [
+   100.0391972,
+   6.9631698
+  ],
+  "distance_km": 43.3
+ },
+ {
+  "id": "osm:node/9578170167",
+  "nom": "น้ำตกเหรียงทอง",
+  "tier": "C",
+  "coord": [
+   99.81016,
+   7.7036634
+  ],
+  "distance_km": 127.7
+ },
+ {
+  "id": "osm:node/9582397944",
+  "nom": "Tugu Simpang Kawat",
+  "tier": "C",
+  "coord": [
+   99.7137814,
+   2.9212351
+  ],
+  "distance_km": 156.5
+ },
+ {
+  "id": "osm:node/9622892026",
+  "nom": "Tugu Tata Nugraha",
+  "tier": "C",
+  "coord": [
+   99.0748203,
+   2.9625646
+  ],
+  "distance_km": 210.3
+ },
+ {
+  "id": "osm:node/9622965365",
+  "nom": "Tugu Adipura Tanjungbalai",
+  "tier": "C",
+  "coord": [
+   99.7999812,
+   2.9588838
+  ],
+  "distance_km": 146.5
+ },
+ {
+  "id": "osm:node/9622965398",
+  "nom": "Tugu Simpang Enam",
+  "tier": "C",
+  "coord": [
+   99.8252599,
+   2.1026783
+  ],
+  "distance_km": 188.5
+ },
+ {
+  "id": "osm:node/9622972463",
+  "nom": "Tugu Simpang Kotapinang",
+  "tier": "C",
+  "coord": [
+   100.0837037,
+   1.8947358
+  ],
+  "distance_km": 173.9
+ },
+ {
+  "id": "osm:node/9623972826",
+  "nom": "Tugu Timbangan",
+  "tier": "C",
+  "coord": [
+   98.8796163,
+   3.5544662
+  ],
+  "distance_km": 206.5
+ },
+ {
+  "id": "osm:node/9642568706",
+  "nom": "Eks. Tugu Adipura Kisaran",
+  "tier": "C",
+  "coord": [
+   99.6121611,
+   2.9872259
+  ],
+  "distance_km": 160.2
+ },
+ {
+  "id": "osm:node/9737952430",
+  "nom": "Pulau Intan",
+  "tier": "C",
+  "coord": [
+   101.8537014,
+   2.4031188
+  ],
+  "distance_km": 4.3
+ },
+ {
+  "id": "osm:node/9806434251",
+  "nom": "TUGU TANGAN BATU 12",
+  "tier": "C",
+  "coord": [
+   104.5106297,
+   0.9377314
+  ],
+  "distance_km": 49.9
+ },
+ {
+  "id": "osm:node/9806799328",
+  "nom": "Tugu Tanjung Uban",
+  "tier": "C",
+  "coord": [
+   104.2211071,
+   1.0642541
+  ],
+  "distance_km": 24.8
+ },
+ {
+  "id": "osm:node/9914374031",
+  "nom": "Sandakan Liberation Monument",
+  "tier": "C",
+  "coord": [
+   118.1162527,
+   5.8405517
+  ],
+  "distance_km": 3.2
+ },
+ {
+  "id": "osm:node/9914374033",
+  "nom": "Second World War Memorial",
+  "tier": "C",
+  "coord": [
+   118.1164781,
+   5.8404943
+  ],
+  "distance_km": 3.2
+ },
+ {
+  "id": "osm:node/9914971664",
+  "nom": "Monumen Sabah Seratus Tahun",
+  "tier": "C",
+  "coord": [
+   118.1142547,
+   5.840142
+  ],
+  "distance_km": 3.1
+ },
+ {
+  "id": "osm:node/9935735303",
+  "nom": "Remains of Old Staircase",
+  "tier": "C",
+  "coord": [
+   118.110332,
+   5.8442851
+  ],
+  "distance_km": 3.3
+ },
+ {
+  "id": "osm:node/9945088394",
+  "nom": "เขาคูหา",
+  "tier": "C",
+  "coord": [
+   100.2667574,
+   7.1592254
+  ],
+  "distance_km": 57.4
+ },
+ {
+  "id": "osm:node/9954447376",
+  "nom": "Taman Makam Pahlawan Pusara Bhakti",
+  "tier": "C",
+  "coord": [
+   104.4679476,
+   0.917765
+  ],
+  "distance_km": 48.9
+ }
+]

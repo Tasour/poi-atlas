@@ -93,11 +93,39 @@ const tete = () => {
   return ['case', ['==', ['get', 'tier'], 'A'], c.A, ['==', ['get', 'tier'], 'B'], c.B, c.C];
 };
 
+let regroupementActif = true;
+
+/**
+ * Recrée la source `pois` avec ou sans regroupement.
+ * MapLibre ne sait pas basculer `cluster` à chaud : il faut retirer la source — donc les
+ * couches qui la lisent — et les remonter dans le même ordre. Le piège est là : sans
+ * réapplication des couches, la carte devient vide (même défaut qu'au changement de thème).
+ */
+async function basculerRegroupement(actif) {
+  regroupementActif = actif;
+  const source = carte.getSource('pois');
+  const donnees = source?._data ?? { type: 'FeatureCollection', features: [] };
+  for (const id of ['points-noms', 'grappes-nombre', 'grappes', 'points']) {
+    if (carte.getLayer(id)) carte.removeLayer(id);
+  }
+  if (carte.getSource('pois')) carte.removeSource('pois');
+  ajouterCouches();
+  carte.getSource('pois')?.setData(donnees);
+  appliquerFiltre();
+  const bouton = document.getElementById('btn-regroupement');
+  if (bouton) {
+    bouton.setAttribute('aria-pressed', String(actif));
+    const etat = bouton.querySelector('.calque-etat');
+    if (etat) etat.textContent = actif ? 'activé' : 'désactivé';
+  }
+}
+
 function ajouterCouches() {
-  carte.addSource('pois', {
+  const dejaPois = Boolean(carte.getSource('pois'));
+  if (!dejaPois) carte.addSource('pois', {
     type: 'geojson',
     data: { type: 'FeatureCollection', features: [] },
-    cluster: true,
+    cluster: regroupementActif,
     clusterRadius: 48,
     clusterMaxZoom: 12,
     promoteId: 'id',
@@ -112,12 +140,14 @@ function ajouterCouches() {
   // le calque de l'itinéraire : source vide au départ, remplie dès que la géométrie arrive.
   // Il est ajouté AVANT les grappes dans le code, mais l'ordre visuel est fixé plus bas par
   // moveLayer : une ligne doit passer sous les points, pas les masquer.
-  carte.addSource('iti', {
-    type: 'geojson',
-    data: { type: 'FeatureCollection', features: [] },
-  });
+  if (!carte.getSource('iti')) {
+    carte.addSource('iti', {
+      type: 'geojson',
+      data: { type: 'FeatureCollection', features: [] },
+    });
+  }
 
-  carte.addLayer({
+  if (!carte.getLayer('iti-fond')) carte.addLayer({
     id: 'iti-fond',
     type: 'line',
     source: 'iti',
@@ -129,7 +159,7 @@ function ajouterCouches() {
     },
   });
 
-  carte.addLayer({
+  if (!carte.getLayer('iti-trace')) carte.addLayer({
     id: 'iti-trace',
     type: 'line',
     source: 'iti',
@@ -242,6 +272,107 @@ function ajouterCouches() {
         COULEURS().halo,
       ],
     },
+  });
+}
+
+/**
+ * Voile « hors pays » pour le fond distant : les tuiles OpenFreeMap ne connaissent pas la
+ * notion de focus. On pose les polygones des pays voisins au-dessus du fond, sous nos
+ * couches — sans masquer la mer, qui n'est pas un polygone.
+ */
+async function monterVoilePays(nomPays) {
+  if (!nomPays || carte.getSource('voile-pays')) return;
+  try {
+    const r = await fetch('basemap/monde.geojson');
+    if (!r.ok) return;
+    const monde = await r.json();
+    const voisins = {
+      type: 'FeatureCollection',
+      features: monde.features.filter(
+        (f) => f.properties?.kind === 'pays' && f.properties.nom !== nomPays,
+      ),
+    };
+    carte.addSource('voile-pays', { type: 'geojson', data: voisins });
+    // au-dessus du fond, **sous** nos couches : inséré avant le premier calque qui nous
+    // appartient, sinon il passe sous le fond et devient invisible (mesuré à la capture).
+    const aNous = ['iti-fond', 'iti-trace', 'points', 'grappes', 'points-noms'].find((id) =>
+      carte.getLayer(id),
+    );
+    carte.addLayer(
+      {
+        id: 'voile-hors-pays',
+        type: 'fill',
+        source: 'voile-pays',
+        paint: { 'fill-color': token('--carte-hors'), 'fill-opacity': 0.94 },
+      },
+      aNous,
+    );
+  } catch {
+    /* pas de voile : la carte reste utilisable */
+  }
+}
+
+/**
+ * T9 — minimap : silhouette du pays (Natural Earth, déjà embarquée) + rectangle de la vue.
+ * Pas de seconde instance MapLibre : 1 600 points et un moteur WebGL, c'est trop pour 140 px.
+ */
+async function monterMinimap(nomPays, bbox) {
+  const chemin = document.getElementById('minimap-pays');
+  const rect = document.getElementById('minimap-vue');
+  if (!chemin || !rect || !nomPays) return;
+  let anneau = null;
+  try {
+    const r = await fetch('basemap/monde.geojson');
+    if (r.ok) {
+      const monde = await r.json();
+      const f = monde.features.find(
+        (x) => x.properties?.kind === 'pays' && x.properties.nom === nomPays,
+      );
+      if (f) {
+        // le plus grand anneau : la silhouette principale, sans les îlots
+        const polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
+        let meilleur = null;
+        let aire = 0;
+        for (const p of polys) {
+          const a = p[0];
+          const x = Math.abs(a.reduce((s, pt, i) => s + (i ? pt[0] * a[i - 1][1] - a[i - 1][0] * pt[1] : 0), 0)) / 2;
+          if (x > aire) {
+            aire = x;
+            meilleur = a;
+          }
+        }
+        anneau = meilleur;
+      }
+    }
+  } catch {
+    /* pas de silhouette : le rectangle seul suffit */
+  }
+
+  const [o, s, e, n] = bbox;
+  const L = 140;
+  const H = 100;
+  const proj = ([lon, lat]) => [((lon - o) / (e - o)) * L, H - ((lat - s) / (n - s)) * H];
+
+  if (anneau) {
+    chemin.setAttribute('d', anneau.map((pt) => proj(pt).join(',')).join(' L').replace(/^/, 'M'));
+  }
+
+  const majVue = () => {
+    const b = carte.getBounds();
+    const [x1, y1] = proj([b.getWest(), b.getNorth()]);
+    const [x2, y2] = proj([b.getEast(), b.getSouth()]);
+    rect.setAttribute('x', String(Math.max(0, Math.min(L, x1))));
+    rect.setAttribute('y', String(Math.max(0, Math.min(H, y1))));
+    rect.setAttribute('width', String(Math.max(2, Math.min(L, x2) - Math.max(0, x1))));
+    rect.setAttribute('height', String(Math.max(2, Math.min(H, y2) - Math.max(0, y1))));
+  };
+  majVue();
+  let dernier = 0;
+  carte.on('move', () => {
+    const t = performance.now();
+    if (t - dernier < 100) return; // 10 Hz suffit pour un aperçu
+    dernier = t;
+    majVue();
   });
 }
 
@@ -678,7 +809,9 @@ async function construireCarte(fond, meta) {
 
   // marge volontairement large : on doit pouvoir reculer pour lire la silhouette
   // du pays, sans pour autant se perdre jusqu'à Bangkok
-  const marge = 1;
+  // 2° de marge : avec 1°, un pays allongé (Malaisie : Bornéo + péninsule) ne tenait pas
+  // entier à l'écran, même dézoomé au maximum.
+  const marge = 2;
   carte.setMaxBounds([
     [meta.bbox[0] - marge, meta.bbox[1] - marge],
     [meta.bbox[2] + marge, meta.bbox[3] + marge],
@@ -711,6 +844,14 @@ async function construireCarte(fond, meta) {
     });
     // un filet d'air lisible, sans perdre le pays : 0,15 niveau suffit
     carte.setZoom(carte.getZoom() - 0.15);
+    // le zoom minimal laisse voir **tout** le pays : on le déduit de la vue qui contient la
+    // bbox, moins un cran, plutôt que de laisser MapLibre choisir une limite arbitraire
+    try {
+      const cam = carte.cameraForBounds(coins, { padding: 24 });
+      if (cam?.zoom) carte.setMinZoom(Math.max(0, cam.zoom - 0.6));
+    } catch {
+      /* pas de borne : le zoom par défaut reste */
+    }
     // ordre visuel explicite : grappes et points au-dessus, tracé en dessous
     for (const id of ['points-noms', 'grappes', 'grappes-nombre', 'points']) {
       if (carte.getLayer(id)) carte.moveLayer(id);
@@ -775,6 +916,11 @@ async function demarrer() {
     const fond = await choisirFondPartage(fondImpose, document.documentElement.dataset.theme);
     await construireCarte(fond, meta);
     await chargerItineraire();
+    await monterVoilePays(meta.nom_en ?? null);
+    await monterMinimap(meta.nom_en ?? null, meta.bbox);
+    for (const id of ['dialogue-grappe', 'dialogue-relance', 'mosaique']) {
+      fermerAuClicExterieur(document.getElementById(id));
+    }
     monterInfobulle();
     monterMosaique();
     monterRelance();
@@ -969,6 +1115,19 @@ function monterInfobulle() {
  * Clic sur une grappe : la mosaïque des lieux qu'elle contient, triés A → B → C puis par
  * score. Le zoom reste disponible via « Agrandir la zone ».
  */
+/**
+ * T8 — clic sur le fond d'une fenêtre = fermeture.
+ * `<dialog>` ne ferme pas au clic extérieur : le clic tombe sur l'élément `dialog` lui-même
+ * (le backdrop n'est pas un nœud du DOM), d'où le test sur `event.target === dialog`.
+ */
+function fermerAuClicExterieur(dialogue) {
+  if (!dialogue || dialogue.dataset.fermeturePrete) return;
+  dialogue.dataset.fermeturePrete = '1';
+  dialogue.addEventListener('click', (e) => {
+    if (e.target === dialogue) dialogue.close();
+  });
+}
+
 function monterMosaique() {
   const dialogue = $('#dialogue-grappe');
   if (!dialogue) return;
@@ -1076,7 +1235,51 @@ function appliquerPadding() {
 function monterCalques() {
   const zone = $('#calques');
   if (!zone) return;
+
   zone.replaceChildren();
+  // T6 — focus pays : masque ou révèle les pays voisins, sans recharger la carte
+  if (carte.getLayer('voile-hors-pays') || carte.getLayer('schema-hors-pays')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'calque';
+    b.id = 'btn-focus-pays';
+    const actif = document.body.dataset.focusPays !== 'non';
+    b.setAttribute('aria-pressed', String(actif));
+    b.append(document.createTextNode('Focus pays'))
+    const e = document.createElement('span');
+    e.className = 'calque-etat';
+    e.textContent = actif ? 'activé' : 'désactivé';
+    b.append(e);
+    b.addEventListener('click', () => {
+      const maintenant = document.body.dataset.focusPays === 'non';
+      document.body.dataset.focusPays = maintenant ? 'oui' : 'non';
+      const vis = maintenant ? 'visible' : 'none';
+      for (const id of ['voile-hors-pays', 'schema-hors-pays']) {
+        if (carte.getLayer(id)) carte.setLayoutProperty(id, 'visibility', vis);
+      }
+      b.setAttribute('aria-pressed', String(maintenant));
+      e.textContent = maintenant ? 'activé' : 'désactivé';
+    });
+    zone.append(b);
+  }
+
+  // le regroupement n'est pas un calque de données : il change le rendu de la source
+  {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.id = 'btn-regroupement';
+    b.className = 'calque';
+    b.setAttribute('aria-pressed', String(regroupementActif));
+    b.innerHTML = '';
+    b.append(document.createTextNode('Regroupement '));
+    const etat = document.createElement('span');
+    etat.className = 'calque-etat';
+    etat.textContent = regroupementActif ? 'activé' : 'désactivé';
+    b.append(etat);
+    b.addEventListener('click', () => basculerRegroupement(!regroupementActif));
+    zone.append(b);
+  }
+
   for (const calque of calques) {
     const bouton = document.createElement('button');
     bouton.type = 'button';

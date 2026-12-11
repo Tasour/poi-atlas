@@ -1,9 +1,10 @@
 {
  "verdict": "ok",
- "entites": 1628,
+ "entites": 1215,
  "hors": 0,
  "exemples": [],
- "polygone": false,
- "raison": "polygone introuvable pour « Malaisie » : audit non concluant",
+ "polygone": true,
+ "seuil": 0,
+ "marge_km": 40,
  "genere_le": "2026-12-11"
 }

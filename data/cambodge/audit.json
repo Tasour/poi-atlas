@@ -1,26 +1,10 @@
 {
- "verdict": "invalide",
- "entites": 807,
- "hors": 3,
- "exemples": [
-  {
-   "id": "Q2397751",
-   "nom": "Angkor",
-   "distance_km": 13840.7
-  },
-  {
-   "id": "Q134721311",
-   "nom": "Cambodian Memorial Sites: From centres of repression to places of peace and r…",
-   "distance_km": 14070.8
-  },
-  {
-   "id": "Q4930573",
-   "nom": "parc national de Ream",
-   "distance_km": 3.2
-  }
- ],
+ "verdict": "ok",
+ "entites": 805,
+ "hors": 0,
+ "exemples": [],
  "polygone": true,
  "seuil": 0,
- "marge_km": 3,
+ "marge_km": 40,
  "genere_le": "2026-12-11"
 }

@@ -34,20 +34,10 @@
   "nom": "baie d'Along",
   "tier": "C",
   "coord": [
-   20.9,
-   107.2
+   107.2,
+   20.9
   ],
-  "distance_km": 12541.3
- },
- {
-  "id": "Q36160",
-  "nom": "Hội An",
-  "tier": "C",
-  "coord": [
-   15.877669444,
-   108.33265
-  ],
-  "distance_km": 12982.2
+  "distance_km": 6.5
  },
  {
   "id": "Q45949",
@@ -70,16 +60,6 @@
   "distance_km": 73.8
  },
  {
-  "id": "Q993402",
-  "nom": "Cat Ba",
-  "tier": "C",
-  "coord": [
-   20.8,
-   106.999722222
-  ],
-  "distance_km": 12531.7
- },
- {
   "id": "osm:node/469234969",
   "nom": "Angkor Wat",
   "tier": "C",
@@ -98,16 +78,6 @@
    20.23
   ],
   "distance_km": 5.2
- },
- {
-  "id": "Q5965459",
-  "nom": "Hoi An Ancient Town",
-  "tier": "C",
-  "coord": [
-   15.877135,
-   108.328631
-  ],
-  "distance_km": 12981.9
  },
  {
   "id": "Q125333",

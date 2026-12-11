@@ -18,7 +18,10 @@ import { existsSync, readFileSync } from 'node:fs';
 import { polygonPays, statutPoint } from './frontieres.mjs';
 
 const SEUIL_DEFAUT = 0;
-const MARGE_KM = 3;
+// 40 km : le fond mondial est en 1:110m, donc les archipels (Labuan, îles aux Tortues)
+// tombent hors d'un trait de côte volontairement grossier. L'audit cherche un point d'un
+// **autre pays**, pas une précision kilométrique — le filtre de publication, lui, garde 3 km.
+const MARGE_KM = 40;
 
 /**
  * @param {object} master
@@ -46,6 +49,14 @@ export function auditerPays(master, racine, { seuil = SEUIL_DEFAUT } = {}) {
   }
 
   const collection = JSON.parse(readFileSync(fichierFond, 'utf8'));
+  // le fond local ne contient que quatre pays : sans le mondial, tout pays absent est
+  // déclaré « polygone introuvable » et l'audit ne conclut rien
+  try {
+    const monde = JSON.parse(readFileSync(join(racine, 'app', 'basemap', 'monde.geojson'), 'utf8'));
+    collection.features.push(...monde.features.filter((f) => f.properties?.kind === 'pays'));
+  } catch {
+    /* pas de fond mondial : le local suffit pour les quatre pays qu'il contient */
+  }
   const nom = projet.nom_en ?? projet.nom;
   const polys = polygonPays(collection, nom);
 

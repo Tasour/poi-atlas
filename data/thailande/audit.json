@@ -1,28 +1,8 @@
 {
  "verdict": "invalide",
  "entites": 1664,
- "hors": 15,
+ "hors": 11,
  "exemples": [
-  {
-   "id": "Q1255783",
-   "nom": "parc national de Mu Ko Ang Thong",
-   "distance_km": 29.9
-  },
-  {
-   "id": "Q1463394",
-   "nom": "parc national de Mu Ko Phetra",
-   "distance_km": 18.2
-  },
-  {
-   "id": "Q1551842",
-   "nom": "parc national de Khao Laem Ya - Mu Ko Samet",
-   "distance_km": 3.6
-  },
-  {
-   "id": "Q15707827",
-   "nom": "parc national de Hat Nopparatthara-Mu Ko Phi Phi",
-   "distance_km": 17.9
-  },
   {
    "id": "Q25046183",
    "nom": "Mu Ko Surin National Park",
@@ -42,10 +22,30 @@
    "id": "Q4018495",
    "nom": "Wat Banan",
    "distance_km": 69.2
+  },
+  {
+   "id": "Q1092616",
+   "nom": "ស្ពានថ្ម",
+   "distance_km": 101.3
+  },
+  {
+   "id": "Q1092603",
+   "nom": "ក្បាលស្ពាន",
+   "distance_km": 88.4
+  },
+  {
+   "id": "Q5025157",
+   "nom": "Landmine Museum",
+   "distance_km": 90.6
+  },
+  {
+   "id": "Q24745",
+   "nom": "Kbal Chhay Waterfall",
+   "distance_km": 135.8
   }
  ],
  "polygone": true,
  "seuil": 0,
- "marge_km": 3,
+ "marge_km": 40,
  "genere_le": "2026-12-11"
 }

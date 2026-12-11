@@ -1,5 +1,5 @@
 {
-  "empreinte": "55658641e46e",
+  "empreinte": "733e48ca8871",
   "fichiers": [
     {
       "chemin": "app/basemap/cambodge-natural-earth.geojson",
@@ -7,9 +7,14 @@
       "sha256": "30d0b4c72d895713"
     },
     {
+      "chemin": "app/basemap/monde.geojson",
+      "octets": 174752,
+      "sha256": "2718f1ead5887c07"
+    },
+    {
       "chemin": "app/carte.html",
-      "octets": 7509,
-      "sha256": "9ed553be007f0c86"
+      "octets": 7893,
+      "sha256": "4ce8a77cfce9a99b"
     },
     {
       "chemin": "app/console/console.css",
@@ -38,8 +43,8 @@
     },
     {
       "chemin": "app/css/carte.css",
-      "octets": 22601,
-      "sha256": "9a87e68d134ff414"
+      "octets": 23110,
+      "sha256": "c27abe06d12a711d"
     },
     {
       "chemin": "app/css/dash.css",
@@ -113,8 +118,8 @@
     },
     {
       "chemin": "app/js/carte.js",
-      "octets": 50791,
-      "sha256": "b86aa877f4a3d68a"
+      "octets": 58748,
+      "sha256": "85934fe4d54be661"
     },
     {
       "chemin": "app/js/dash/index.mjs",
@@ -138,8 +143,8 @@
     },
     {
       "chemin": "app/js/fond.mjs",
-      "octets": 4086,
-      "sha256": "b97d770ecdfede43"
+      "octets": 4626,
+      "sha256": "b2796e0c86c7c95a"
     },
     {
       "chemin": "app/js/hors-ligne-page.mjs",
@@ -253,13 +258,13 @@
     },
     {
       "chemin": "data/cambodge-exclusions.json",
-      "octets": 83314,
-      "sha256": "f759b96f7471a861"
+      "octets": 82962,
+      "sha256": "29bd9fc5d25ae374"
     },
     {
       "chemin": "data/cambodge/audit.json",
-      "octets": 464,
-      "sha256": "3928d624383762f4"
+      "octets": 143,
+      "sha256": "e20695be21e42998"
     },
     {
       "chemin": "data/cambodge/categories.json",
@@ -268,8 +273,8 @@
     },
     {
       "chemin": "data/cambodge/certificat.json",
-      "octets": 2486,
-      "sha256": "cef8b2a6efe0309b"
+      "octets": 2220,
+      "sha256": "3fb3059fbe92aaf3"
     },
     {
       "chemin": "data/cambodge/img/q1015194-1600.avif",
@@ -1549,12 +1554,12 @@
     {
       "chemin": "data/cambodge/meta.json",
       "octets": 587,
-      "sha256": "9e3c09c036c2b496"
+      "sha256": "f96d4dcc832a7089"
     },
     {
       "chemin": "data/cambodge/offline-tiles.json",
-      "octets": 60258,
-      "sha256": "c70ac9934ce23db8"
+      "octets": 60234,
+      "sha256": "843af1d0d74e3159"
     },
     {
       "chemin": "data/cambodge/plans.json",
@@ -1623,38 +1628,38 @@
     },
     {
       "chemin": "data/cambodge/poi-full.json",
-      "octets": 413701,
-      "sha256": "6dfc1b9167067d2e"
+      "octets": 436006,
+      "sha256": "70a91823fedef69a"
     },
     {
       "chemin": "data/cambodge/poi-lite.json",
-      "octets": 160831,
-      "sha256": "917c0a33140d0561"
+      "octets": 160489,
+      "sha256": "11618c545eeb33c7"
     },
     {
       "chemin": "data/certificat.json",
-      "octets": 2440,
-      "sha256": "8d937968da80523f"
+      "octets": 3315,
+      "sha256": "22821c47063c9467"
     },
     {
       "chemin": "data/destinations.json",
-      "octets": 3691,
-      "sha256": "7f6beb551e921a89"
+      "octets": 2086,
+      "sha256": "859df1f2ef3c1cda"
     },
     {
       "chemin": "data/laos-exclusions.json",
-      "octets": 911,
-      "sha256": "daad0fa88888b15f"
+      "octets": 618,
+      "sha256": "10cf6795469170c3"
     },
     {
       "chemin": "data/laos/audit.json",
-      "octets": 636,
-      "sha256": "bab43cdd99ddf0ea"
+      "octets": 142,
+      "sha256": "a4dea4ac91af627e"
     },
     {
       "chemin": "data/laos/certificat.json",
-      "octets": 2040,
-      "sha256": "ea798890e53a9d5f"
+      "octets": 2233,
+      "sha256": "f746756db847fd4e"
     },
     {
       "chemin": "data/laos/img/q124465941-320.avif",
@@ -1680,6 +1685,16 @@
       "chemin": "data/laos/img/q18416929-320.avif",
       "octets": 4731,
       "sha256": "43ca0bfa53f260eb"
+    },
+    {
+      "chemin": "data/laos/img/q190165-320.avif",
+      "octets": 8353,
+      "sha256": "c324ce9ef2fb96d2"
+    },
+    {
+      "chemin": "data/laos/img/q190165-800.avif",
+      "octets": 52938,
+      "sha256": "d9688172291153f5"
     },
     {
       "chemin": "data/laos/img/q2091650-320.avif",
@@ -1813,33 +1828,68 @@
     },
     {
       "chemin": "data/laos/meta.json",
-      "octets": 642,
-      "sha256": "e5261e22a128af7e"
+      "octets": 662,
+      "sha256": "1f02dda6b1e6f6c4"
     },
     {
       "chemin": "data/laos/offline-tiles.json",
-      "octets": 77204,
-      "sha256": "c92d6a97f1a98474"
+      "octets": 77138,
+      "sha256": "e20c7f45f9f7cd12"
     },
     {
       "chemin": "data/laos/poi-full.json",
-      "octets": 34371,
-      "sha256": "983b27766b816d9d"
+      "octets": 37688,
+      "sha256": "107fe36e7a542686"
     },
     {
       "chemin": "data/laos/poi-lite.json",
-      "octets": 10313,
-      "sha256": "fcf8a364cdbbf89c"
+      "octets": 9973,
+      "sha256": "5a88311597bdd1c6"
+    },
+    {
+      "chemin": "data/malaisie-exclusions.json",
+      "octets": 67505,
+      "sha256": "e6751af53027c582"
     },
     {
       "chemin": "data/malaisie/audit.json",
-      "octets": 192,
-      "sha256": "71397e8032685a67"
+      "octets": 144,
+      "sha256": "6fa4e2a72c0ea2de"
     },
     {
       "chemin": "data/malaisie/certificat.json",
-      "octets": 2440,
-      "sha256": "8d937968da80523f"
+      "octets": 3315,
+      "sha256": "22821c47063c9467"
+    },
+    {
+      "chemin": "data/malaisie/img/q100147510-320.avif",
+      "octets": 5861,
+      "sha256": "d538a79ebd724a34"
+    },
+    {
+      "chemin": "data/malaisie/img/q100332228-320.avif",
+      "octets": 9514,
+      "sha256": "952f96f2cd31b0a0"
+    },
+    {
+      "chemin": "data/malaisie/img/q100332240-320.avif",
+      "octets": 6195,
+      "sha256": "0da35083a0d5e96c"
+    },
+    {
+      "chemin": "data/malaisie/img/q101786935-320.avif",
+      "octets": 10795,
+      "sha256": "f8547f19f81f2644"
+    },
+    {
+      "chemin": "data/malaisie/img/q101923028-320.avif",
+      "octets": 9014,
+      "sha256": "60cdd7145ebc90ef"
+    },
+    {
+      "chemin": "data/malaisie/img/q104217147-320.avif",
+      "octets": 5920,
+      "sha256": "464e76410cbc7e0c"
     },
     {
       "chemin": "data/malaisie/img/q104844957-320.avif",
@@ -1852,6 +1902,51 @@
       "sha256": "06aee7388026fe72"
     },
     {
+      "chemin": "data/malaisie/img/q105197399-320.avif",
+      "octets": 6502,
+      "sha256": "357c8452eefd266d"
+    },
+    {
+      "chemin": "data/malaisie/img/q106179173-320.avif",
+      "octets": 9232,
+      "sha256": "184124473790752e"
+    },
+    {
+      "chemin": "data/malaisie/img/q106179173-800.avif",
+      "octets": 52698,
+      "sha256": "cc6bd14b6cd708c8"
+    },
+    {
+      "chemin": "data/malaisie/img/q107380071-320.avif",
+      "octets": 8242,
+      "sha256": "d56c0d574cf566fc"
+    },
+    {
+      "chemin": "data/malaisie/img/q107522716-320.avif",
+      "octets": 4123,
+      "sha256": "1fa010f522ed4913"
+    },
+    {
+      "chemin": "data/malaisie/img/q1075516-320.avif",
+      "octets": 11840,
+      "sha256": "9d87599a75f5d663"
+    },
+    {
+      "chemin": "data/malaisie/img/q108525746-320.avif",
+      "octets": 11056,
+      "sha256": "29a46cfd99c37c2c"
+    },
+    {
+      "chemin": "data/malaisie/img/q108803598-320.avif",
+      "octets": 10372,
+      "sha256": "b925ca5d3f08d163"
+    },
+    {
+      "chemin": "data/malaisie/img/q108914773-320.avif",
+      "octets": 8239,
+      "sha256": "a55290877ffb641e"
+    },
+    {
       "chemin": "data/malaisie/img/q1097024-320.avif",
       "octets": 2222,
       "sha256": "0f8e9d2b0ef7c2db"
@@ -1862,6 +1957,36 @@
       "sha256": "3f8c84c30f2349fd"
     },
     {
+      "chemin": "data/malaisie/img/q109974288-320.avif",
+      "octets": 6535,
+      "sha256": "6e563d057d14653c"
+    },
+    {
+      "chemin": "data/malaisie/img/q110132640-320.avif",
+      "octets": 6890,
+      "sha256": "bc9f72dcdef51fe9"
+    },
+    {
+      "chemin": "data/malaisie/img/q110832805-320.avif",
+      "octets": 9166,
+      "sha256": "04fe2e6e3421733c"
+    },
+    {
+      "chemin": "data/malaisie/img/q110876745-320.avif",
+      "octets": 9402,
+      "sha256": "822e16aaf91eb99b"
+    },
+    {
+      "chemin": "data/malaisie/img/q110916772-320.avif",
+      "octets": 7904,
+      "sha256": "4bff5f61093c1c16"
+    },
+    {
+      "chemin": "data/malaisie/img/q111521688-320.avif",
+      "octets": 12073,
+      "sha256": "3dfd64c598124cf8"
+    },
+    {
       "chemin": "data/malaisie/img/q111536310-320.avif",
       "octets": 7116,
       "sha256": "6e4b8713acedea1d"
@@ -1870,6 +1995,11 @@
       "chemin": "data/malaisie/img/q111536310-800.avif",
       "octets": 35066,
       "sha256": "e42a29d6e81f7a3d"
+    },
+    {
+      "chemin": "data/malaisie/img/q111961812-320.avif",
+      "octets": 10636,
+      "sha256": "687f34d9862398c5"
     },
     {
       "chemin": "data/malaisie/img/q1142942-320.avif",
@@ -1897,6 +2027,36 @@
       "sha256": "d4cd552e790abb3b"
     },
     {
+      "chemin": "data/malaisie/img/q114774857-320.avif",
+      "octets": 8897,
+      "sha256": "e7db50783a1514a7"
+    },
+    {
+      "chemin": "data/malaisie/img/q114810178-320.avif",
+      "octets": 10754,
+      "sha256": "90c8bf41f4777d35"
+    },
+    {
+      "chemin": "data/malaisie/img/q114953809-320.avif",
+      "octets": 8458,
+      "sha256": "c2877b51b527ab72"
+    },
+    {
+      "chemin": "data/malaisie/img/q115224240-320.avif",
+      "octets": 9344,
+      "sha256": "f2d4a499cb3c67c3"
+    },
+    {
+      "chemin": "data/malaisie/img/q116608941-320.avif",
+      "octets": 8630,
+      "sha256": "6949e04c03f3a871"
+    },
+    {
+      "chemin": "data/malaisie/img/q118453620-320.avif",
+      "octets": 7322,
+      "sha256": "e95ad532cb2b925c"
+    },
+    {
       "chemin": "data/malaisie/img/q12061078-320.avif",
       "octets": 9085,
       "sha256": "707f615a9e58ae00"
@@ -1905,6 +2065,56 @@
       "chemin": "data/malaisie/img/q12061078-800.avif",
       "octets": 44747,
       "sha256": "64ffef2675ca0cef"
+    },
+    {
+      "chemin": "data/malaisie/img/q122146152-320.avif",
+      "octets": 6636,
+      "sha256": "64e16273d3a84905"
+    },
+    {
+      "chemin": "data/malaisie/img/q123236152-320.avif",
+      "octets": 7307,
+      "sha256": "c0e9d9501a2501c9"
+    },
+    {
+      "chemin": "data/malaisie/img/q123451916-320.avif",
+      "octets": 9445,
+      "sha256": "ebae6034f58ae352"
+    },
+    {
+      "chemin": "data/malaisie/img/q123604498-320.avif",
+      "octets": 5184,
+      "sha256": "ca35c86a07573129"
+    },
+    {
+      "chemin": "data/malaisie/img/q123609393-320.avif",
+      "octets": 12124,
+      "sha256": "620cb64b664aab5b"
+    },
+    {
+      "chemin": "data/malaisie/img/q123964982-320.avif",
+      "octets": 11308,
+      "sha256": "5c50143ec11f01c2"
+    },
+    {
+      "chemin": "data/malaisie/img/q124055029-320.avif",
+      "octets": 7884,
+      "sha256": "8020f95200c3405c"
+    },
+    {
+      "chemin": "data/malaisie/img/q124338443-320.avif",
+      "octets": 6023,
+      "sha256": "54e167579bf503b8"
+    },
+    {
+      "chemin": "data/malaisie/img/q124376865-320.avif",
+      "octets": 12051,
+      "sha256": "3e739c5d5c9b3f66"
+    },
+    {
+      "chemin": "data/malaisie/img/q125034968-320.avif",
+      "octets": 11350,
+      "sha256": "1fbf9e318b6e4f2d"
     },
     {
       "chemin": "data/malaisie/img/q125457863-320.avif",
@@ -1917,6 +2127,11 @@
       "sha256": "cc8e4507dd238638"
     },
     {
+      "chemin": "data/malaisie/img/q125891430-320.avif",
+      "octets": 8456,
+      "sha256": "37a0b5d3491e3f75"
+    },
+    {
       "chemin": "data/malaisie/img/q12687182-320.avif",
       "octets": 4523,
       "sha256": "3c24fe887df5853e"
@@ -1927,6 +2142,51 @@
       "sha256": "22b3f6b655f86fd9"
     },
     {
+      "chemin": "data/malaisie/img/q12696656-320.avif",
+      "octets": 10353,
+      "sha256": "1db4c189a242dfb3"
+    },
+    {
+      "chemin": "data/malaisie/img/q12697599-320.avif",
+      "octets": 6802,
+      "sha256": "96f67ba26fdfd7d1"
+    },
+    {
+      "chemin": "data/malaisie/img/q12697599-800.avif",
+      "octets": 47283,
+      "sha256": "8cc4fb140749cad4"
+    },
+    {
+      "chemin": "data/malaisie/img/q12697616-320.avif",
+      "octets": 8010,
+      "sha256": "cff4019f476b652d"
+    },
+    {
+      "chemin": "data/malaisie/img/q12697616-800.avif",
+      "octets": 41000,
+      "sha256": "5b71b6fc0b711998"
+    },
+    {
+      "chemin": "data/malaisie/img/q12698630-320.avif",
+      "octets": 6120,
+      "sha256": "6207203fafcc9809"
+    },
+    {
+      "chemin": "data/malaisie/img/q12698632-320.avif",
+      "octets": 7628,
+      "sha256": "eeccf234e7e124e8"
+    },
+    {
+      "chemin": "data/malaisie/img/q12699534-320.avif",
+      "octets": 4557,
+      "sha256": "3ec4f76a775ea2dd"
+    },
+    {
+      "chemin": "data/malaisie/img/q12699535-320.avif",
+      "octets": 6885,
+      "sha256": "0b72fd83483ff716"
+    },
+    {
       "chemin": "data/malaisie/img/q128034309-320.avif",
       "octets": 6325,
       "sha256": "009e7c35826ff1cc"
@@ -1935,6 +2195,21 @@
       "chemin": "data/malaisie/img/q128034309-800.avif",
       "octets": 29855,
       "sha256": "e6f375de14454885"
+    },
+    {
+      "chemin": "data/malaisie/img/q128181255-320.avif",
+      "octets": 11469,
+      "sha256": "4eb909a0e3ccfbb1"
+    },
+    {
+      "chemin": "data/malaisie/img/q129677105-320.avif",
+      "octets": 9780,
+      "sha256": "69da3cf67871ff82"
+    },
+    {
+      "chemin": "data/malaisie/img/q129811356-320.avif",
+      "octets": 6899,
+      "sha256": "acb84a7fbdadfa0d"
     },
     {
       "chemin": "data/malaisie/img/q13018170-320.avif",
@@ -1955,6 +2230,16 @@
       "chemin": "data/malaisie/img/q13024492-320.avif",
       "octets": 3305,
       "sha256": "83f22e04feec2611"
+    },
+    {
+      "chemin": "data/malaisie/img/q130391377-320.avif",
+      "octets": 6804,
+      "sha256": "3a9dc9c489bfc20d"
+    },
+    {
+      "chemin": "data/malaisie/img/q131366757-320.avif",
+      "octets": 12035,
+      "sha256": "846318e3c503ebaa"
     },
     {
       "chemin": "data/malaisie/img/q13161247-320.avif",
@@ -1982,6 +2267,141 @@
       "sha256": "be15c2e5a727906a"
     },
     {
+      "chemin": "data/malaisie/img/q132676646-320.avif",
+      "octets": 9290,
+      "sha256": "3298155dded96fe1"
+    },
+    {
+      "chemin": "data/malaisie/img/q133091321-320.avif",
+      "octets": 5237,
+      "sha256": "88914fb001a59867"
+    },
+    {
+      "chemin": "data/malaisie/img/q133256901-320.avif",
+      "octets": 6077,
+      "sha256": "782d29bf45dfc5be"
+    },
+    {
+      "chemin": "data/malaisie/img/q133831730-320.avif",
+      "octets": 6124,
+      "sha256": "735c3bda57307b47"
+    },
+    {
+      "chemin": "data/malaisie/img/q134625305-320.avif",
+      "octets": 8440,
+      "sha256": "e46cf93555473700"
+    },
+    {
+      "chemin": "data/malaisie/img/q134766132-320.avif",
+      "octets": 9177,
+      "sha256": "dd812cee22c56739"
+    },
+    {
+      "chemin": "data/malaisie/img/q134972341-320.avif",
+      "octets": 9293,
+      "sha256": "a5e07bd18add8617"
+    },
+    {
+      "chemin": "data/malaisie/img/q135218169-320.avif",
+      "octets": 9902,
+      "sha256": "25f541133b4c4c1e"
+    },
+    {
+      "chemin": "data/malaisie/img/q135273028-320.avif",
+      "octets": 10628,
+      "sha256": "065415b61078d719"
+    },
+    {
+      "chemin": "data/malaisie/img/q13528917-320.avif",
+      "octets": 9215,
+      "sha256": "1999a278ba45b69e"
+    },
+    {
+      "chemin": "data/malaisie/img/q135394814-320.avif",
+      "octets": 4624,
+      "sha256": "e87a74c33ff1d278"
+    },
+    {
+      "chemin": "data/malaisie/img/q135551543-320.avif",
+      "octets": 9249,
+      "sha256": "9a4646c051fa2760"
+    },
+    {
+      "chemin": "data/malaisie/img/q135617535-320.avif",
+      "octets": 5152,
+      "sha256": "e8943f3a733a4b7b"
+    },
+    {
+      "chemin": "data/malaisie/img/q135659341-320.avif",
+      "octets": 9758,
+      "sha256": "108b4d61fc8682e6"
+    },
+    {
+      "chemin": "data/malaisie/img/q136030263-320.avif",
+      "octets": 6601,
+      "sha256": "e374818148bc76a0"
+    },
+    {
+      "chemin": "data/malaisie/img/q136135760-320.avif",
+      "octets": 4499,
+      "sha256": "f6f63fc606690429"
+    },
+    {
+      "chemin": "data/malaisie/img/q136310456-320.avif",
+      "octets": 10044,
+      "sha256": "21cd85135e987879"
+    },
+    {
+      "chemin": "data/malaisie/img/q136326639-320.avif",
+      "octets": 9917,
+      "sha256": "87c965f00dbab4d7"
+    },
+    {
+      "chemin": "data/malaisie/img/q136326747-320.avif",
+      "octets": 5209,
+      "sha256": "fd9135b2d42c5dff"
+    },
+    {
+      "chemin": "data/malaisie/img/q136392261-320.avif",
+      "octets": 7614,
+      "sha256": "60dfa29455dbb2a1"
+    },
+    {
+      "chemin": "data/malaisie/img/q136392832-320.avif",
+      "octets": 6733,
+      "sha256": "eda593259f09baa6"
+    },
+    {
+      "chemin": "data/malaisie/img/q136392833-320.avif",
+      "octets": 7529,
+      "sha256": "5d7dcf2db2a428f4"
+    },
+    {
+      "chemin": "data/malaisie/img/q136394445-320.avif",
+      "octets": 9068,
+      "sha256": "0bb76ee77bd31668"
+    },
+    {
+      "chemin": "data/malaisie/img/q136394448-320.avif",
+      "octets": 5981,
+      "sha256": "a07104026aa5aea5"
+    },
+    {
+      "chemin": "data/malaisie/img/q136394465-320.avif",
+      "octets": 5435,
+      "sha256": "51ba429c91881cb9"
+    },
+    {
+      "chemin": "data/malaisie/img/q136394466-320.avif",
+      "octets": 6503,
+      "sha256": "27af2b814ad30b7f"
+    },
+    {
+      "chemin": "data/malaisie/img/q136394469-320.avif",
+      "octets": 6964,
+      "sha256": "223fb8da77efb283"
+    },
+    {
       "chemin": "data/malaisie/img/q136439312-320.avif",
       "octets": 7249,
       "sha256": "f04dc59b584f3acc"
@@ -1990,6 +2410,71 @@
       "chemin": "data/malaisie/img/q137802807-320.avif",
       "octets": 11207,
       "sha256": "bcfa18fcc7631e50"
+    },
+    {
+      "chemin": "data/malaisie/img/q137938768-320.avif",
+      "octets": 9361,
+      "sha256": "bce552521caf9956"
+    },
+    {
+      "chemin": "data/malaisie/img/q137939749-320.avif",
+      "octets": 7460,
+      "sha256": "388288b949d06ddc"
+    },
+    {
+      "chemin": "data/malaisie/img/q138814603-320.avif",
+      "octets": 9564,
+      "sha256": "32158f5adb7a488e"
+    },
+    {
+      "chemin": "data/malaisie/img/q139081047-320.avif",
+      "octets": 9947,
+      "sha256": "1b438812ca7bbe18"
+    },
+    {
+      "chemin": "data/malaisie/img/q139354937-320.avif",
+      "octets": 11980,
+      "sha256": "9a292c861719d036"
+    },
+    {
+      "chemin": "data/malaisie/img/q140456246-320.avif",
+      "octets": 9319,
+      "sha256": "618a267bd9145c47"
+    },
+    {
+      "chemin": "data/malaisie/img/q140673711-320.avif",
+      "octets": 10852,
+      "sha256": "91bbb50ab0c1a4d3"
+    },
+    {
+      "chemin": "data/malaisie/img/q141147272-320.avif",
+      "octets": 5130,
+      "sha256": "172d052d81125db1"
+    },
+    {
+      "chemin": "data/malaisie/img/q141147413-320.avif",
+      "octets": 7105,
+      "sha256": "c942d39f621dc308"
+    },
+    {
+      "chemin": "data/malaisie/img/q141147421-320.avif",
+      "octets": 6875,
+      "sha256": "cdeb28f95d44fedd"
+    },
+    {
+      "chemin": "data/malaisie/img/q141149779-320.avif",
+      "octets": 10561,
+      "sha256": "e2c4f6780507127b"
+    },
+    {
+      "chemin": "data/malaisie/img/q141163942-320.avif",
+      "octets": 10164,
+      "sha256": "31212a31b1672d2b"
+    },
+    {
+      "chemin": "data/malaisie/img/q141578645-320.avif",
+      "octets": 6674,
+      "sha256": "a11ecf0e844644df"
     },
     {
       "chemin": "data/malaisie/img/q14206230-320.avif",
@@ -2002,6 +2487,41 @@
       "sha256": "5be07d534c935b5b"
     },
     {
+      "chemin": "data/malaisie/img/q14545056-320.avif",
+      "octets": 10775,
+      "sha256": "b0d4bf75b3df00f2"
+    },
+    {
+      "chemin": "data/malaisie/img/q14545681-320.avif",
+      "octets": 7972,
+      "sha256": "db0a2e1288650efa"
+    },
+    {
+      "chemin": "data/malaisie/img/q1464088-320.avif",
+      "octets": 8813,
+      "sha256": "6706c10fe98ca4d7"
+    },
+    {
+      "chemin": "data/malaisie/img/q1464088-800.avif",
+      "octets": 49716,
+      "sha256": "ad240b975de611a2"
+    },
+    {
+      "chemin": "data/malaisie/img/q14906542-320.avif",
+      "octets": 11216,
+      "sha256": "7641c56c0f9467d0"
+    },
+    {
+      "chemin": "data/malaisie/img/q14912451-320.avif",
+      "octets": 6626,
+      "sha256": "deaf6a71e3cd5f63"
+    },
+    {
+      "chemin": "data/malaisie/img/q14912451-800.avif",
+      "octets": 34169,
+      "sha256": "8a15d684dd998c89"
+    },
+    {
       "chemin": "data/malaisie/img/q14912503-320.avif",
       "octets": 8548,
       "sha256": "b563c32bd50b10fa"
@@ -2010,6 +2530,11 @@
       "chemin": "data/malaisie/img/q14912503-800.avif",
       "octets": 49514,
       "sha256": "eebcb3be032aa411"
+    },
+    {
+      "chemin": "data/malaisie/img/q15179429-320.avif",
+      "octets": 8771,
+      "sha256": "f5a3fba8fe5d0567"
     },
     {
       "chemin": "data/malaisie/img/q15222307-320.avif",
@@ -2052,6 +2577,31 @@
       "sha256": "0c40ba897f7d1b12"
     },
     {
+      "chemin": "data/malaisie/img/q15893855-320.avif",
+      "octets": 9588,
+      "sha256": "ef1ad5233ce11844"
+    },
+    {
+      "chemin": "data/malaisie/img/q16334460-320.avif",
+      "octets": 10288,
+      "sha256": "c3f3e2c55135402f"
+    },
+    {
+      "chemin": "data/malaisie/img/q16334460-800.avif",
+      "octets": 46742,
+      "sha256": "aea36fa886fae3f5"
+    },
+    {
+      "chemin": "data/malaisie/img/q16838642-320.avif",
+      "octets": 12079,
+      "sha256": "0a6c47c8aada4938"
+    },
+    {
+      "chemin": "data/malaisie/img/q16851050-320.avif",
+      "octets": 10060,
+      "sha256": "3317bddaaa5f7de4"
+    },
+    {
       "chemin": "data/malaisie/img/q16900890-320.avif",
       "octets": 11321,
       "sha256": "7120a3df29100598"
@@ -2082,6 +2632,16 @@
       "sha256": "82f17bac07ba04ca"
     },
     {
+      "chemin": "data/malaisie/img/q1741685-320.avif",
+      "octets": 9033,
+      "sha256": "b0a93591c0557a86"
+    },
+    {
+      "chemin": "data/malaisie/img/q1741685-800.avif",
+      "octets": 44833,
+      "sha256": "c9dacb74c4852b99"
+    },
+    {
       "chemin": "data/malaisie/img/q1786431-320.avif",
       "octets": 9586,
       "sha256": "f470161a4197ebe0"
@@ -2090,6 +2650,16 @@
       "chemin": "data/malaisie/img/q1786431-800.avif",
       "octets": 45894,
       "sha256": "cd1375fc8b480583"
+    },
+    {
+      "chemin": "data/malaisie/img/q1792061-320.avif",
+      "octets": 10503,
+      "sha256": "09a7c9a4e0138d9c"
+    },
+    {
+      "chemin": "data/malaisie/img/q1806715-320.avif",
+      "octets": 8908,
+      "sha256": "4f3611d4e08ff6e7"
     },
     {
       "chemin": "data/malaisie/img/q18109816-320.avif",
@@ -2112,6 +2682,11 @@
       "sha256": "dc5040c431967095"
     },
     {
+      "chemin": "data/malaisie/img/q18394769-320.avif",
+      "octets": 6778,
+      "sha256": "721a047a0d1372b0"
+    },
+    {
       "chemin": "data/malaisie/img/q19117247-320.avif",
       "octets": 8076,
       "sha256": "2852edba31fe838d"
@@ -2132,9 +2707,64 @@
       "sha256": "336f6ba77377c23c"
     },
     {
+      "chemin": "data/malaisie/img/q19458283-320.avif",
+      "octets": 9624,
+      "sha256": "06e46666dc76f0c4"
+    },
+    {
+      "chemin": "data/malaisie/img/q19459542-320.avif",
+      "octets": 10661,
+      "sha256": "9c54ff275a6d069f"
+    },
+    {
+      "chemin": "data/malaisie/img/q19572830-320.avif",
+      "octets": 5514,
+      "sha256": "3f699d26d914ab9c"
+    },
+    {
+      "chemin": "data/malaisie/img/q19572835-320.avif",
+      "octets": 6914,
+      "sha256": "bcf25138e7c8e796"
+    },
+    {
+      "chemin": "data/malaisie/img/q19572840-320.avif",
+      "octets": 8821,
+      "sha256": "bf981291fc209135"
+    },
+    {
+      "chemin": "data/malaisie/img/q19595617-320.avif",
+      "octets": 9241,
+      "sha256": "56ae9d328ca5162f"
+    },
+    {
+      "chemin": "data/malaisie/img/q19595617-800.avif",
+      "octets": 42587,
+      "sha256": "1ee5d89325fc5cb1"
+    },
+    {
+      "chemin": "data/malaisie/img/q19646221-320.avif",
+      "octets": 8310,
+      "sha256": "93db3fbe6b0e45af"
+    },
+    {
       "chemin": "data/malaisie/img/q19646340-320.avif",
       "octets": 11737,
       "sha256": "11d089cd50fb895d"
+    },
+    {
+      "chemin": "data/malaisie/img/q19646417-320.avif",
+      "octets": 5888,
+      "sha256": "f6a1e8e10364578e"
+    },
+    {
+      "chemin": "data/malaisie/img/q19646423-320.avif",
+      "octets": 6729,
+      "sha256": "b7b3441380555337"
+    },
+    {
+      "chemin": "data/malaisie/img/q19646453-320.avif",
+      "octets": 8370,
+      "sha256": "f1f4ce3de0d66372"
     },
     {
       "chemin": "data/malaisie/img/q19819549-320.avif",
@@ -2177,6 +2807,66 @@
       "sha256": "3d3a8f81512d2b9d"
     },
     {
+      "chemin": "data/malaisie/img/q20452389-320.avif",
+      "octets": 12024,
+      "sha256": "735bef752c9fad07"
+    },
+    {
+      "chemin": "data/malaisie/img/q20453578-320.avif",
+      "octets": 7082,
+      "sha256": "ca7304d9c45890e4"
+    },
+    {
+      "chemin": "data/malaisie/img/q20454718-320.avif",
+      "octets": 7173,
+      "sha256": "44aba80c3526f1fa"
+    },
+    {
+      "chemin": "data/malaisie/img/q20454727-320.avif",
+      "octets": 6864,
+      "sha256": "08b6bbf323fbe084"
+    },
+    {
+      "chemin": "data/malaisie/img/q20454728-320.avif",
+      "octets": 5517,
+      "sha256": "04c89eec8e7afb74"
+    },
+    {
+      "chemin": "data/malaisie/img/q20454754-320.avif",
+      "octets": 4516,
+      "sha256": "a1078c56e8d36c40"
+    },
+    {
+      "chemin": "data/malaisie/img/q20455522-320.avif",
+      "octets": 11816,
+      "sha256": "54313e6879b89a9a"
+    },
+    {
+      "chemin": "data/malaisie/img/q20455546-320.avif",
+      "octets": 4284,
+      "sha256": "4021a8b908cbb708"
+    },
+    {
+      "chemin": "data/malaisie/img/q20457989-320.avif",
+      "octets": 6084,
+      "sha256": "b7aa972d4d5f2d45"
+    },
+    {
+      "chemin": "data/malaisie/img/q20461454-320.avif",
+      "octets": 5855,
+      "sha256": "c2ee5beb30139dff"
+    },
+    {
+      "chemin": "data/malaisie/img/q20639331-320.avif",
+      "octets": 3817,
+      "sha256": "01d64e8d09b8762b"
+    },
+    {
+      "chemin": "data/malaisie/img/q20697260-320.avif",
+      "octets": 10998,
+      "sha256": "2c23e6415764a635"
+    },
+    {
       "chemin": "data/malaisie/img/q2070096-320.avif",
       "octets": 6809,
       "sha256": "e2ef97bd57b0cca0"
@@ -2185,6 +2875,11 @@
       "chemin": "data/malaisie/img/q2070096-800.avif",
       "octets": 38021,
       "sha256": "5568061eed9f6b45"
+    },
+    {
+      "chemin": "data/malaisie/img/q20715995-320.avif",
+      "octets": 5924,
+      "sha256": "acc33531e12f2d2d"
     },
     {
       "chemin": "data/malaisie/img/q20716035-320.avif",
@@ -2197,6 +2892,11 @@
       "sha256": "ff90513ae2175ec1"
     },
     {
+      "chemin": "data/malaisie/img/q20716859-320.avif",
+      "octets": 8389,
+      "sha256": "3a8dcdc6f0ca45eb"
+    },
+    {
       "chemin": "data/malaisie/img/q2117455-320.avif",
       "octets": 10937,
       "sha256": "4073f27084f9d5c7"
@@ -2205,6 +2905,11 @@
       "chemin": "data/malaisie/img/q2117455-800.avif",
       "octets": 43122,
       "sha256": "132ae6a02142b5cb"
+    },
+    {
+      "chemin": "data/malaisie/img/q2121994-320.avif",
+      "octets": 9339,
+      "sha256": "736e66b96c53809b"
     },
     {
       "chemin": "data/malaisie/img/q21523055-320.avif",
@@ -2242,6 +2947,16 @@
       "sha256": "0d2ffa882d5acdbc"
     },
     {
+      "chemin": "data/malaisie/img/q2188389-320.avif",
+      "octets": 10242,
+      "sha256": "1635360c4b874adf"
+    },
+    {
+      "chemin": "data/malaisie/img/q22079917-320.avif",
+      "octets": 8450,
+      "sha256": "73aea57e3c1f5b32"
+    },
+    {
       "chemin": "data/malaisie/img/q2209383-320.avif",
       "octets": 8077,
       "sha256": "92439ebfb810ab23"
@@ -2252,6 +2967,11 @@
       "sha256": "3fc479b63cd95229"
     },
     {
+      "chemin": "data/malaisie/img/q22644578-320.avif",
+      "octets": 5935,
+      "sha256": "9efe363778dc653a"
+    },
+    {
       "chemin": "data/malaisie/img/q2269147-320.avif",
       "octets": 6465,
       "sha256": "1791dc15ca93119e"
@@ -2260,6 +2980,16 @@
       "chemin": "data/malaisie/img/q2269147-800.avif",
       "octets": 31233,
       "sha256": "1a23f69bbc4dda6c"
+    },
+    {
+      "chemin": "data/malaisie/img/q23073292-320.avif",
+      "octets": 10279,
+      "sha256": "6454fbe05494c93b"
+    },
+    {
+      "chemin": "data/malaisie/img/q2332610-320.avif",
+      "octets": 11554,
+      "sha256": "db10abc5dbb2f316"
     },
     {
       "chemin": "data/malaisie/img/q2392815-320.avif",
@@ -2282,6 +3012,26 @@
       "sha256": "0f92a83666a35b5d"
     },
     {
+      "chemin": "data/malaisie/img/q2459331-320.avif",
+      "octets": 10272,
+      "sha256": "f10a3af0af6ed4c0"
+    },
+    {
+      "chemin": "data/malaisie/img/q24943576-320.avif",
+      "octets": 9282,
+      "sha256": "8ea869a1b65e5c1d"
+    },
+    {
+      "chemin": "data/malaisie/img/q24946344-320.avif",
+      "octets": 5056,
+      "sha256": "4137315106e6a861"
+    },
+    {
+      "chemin": "data/malaisie/img/q24946636-320.avif",
+      "octets": 8790,
+      "sha256": "64a38b348811ebc6"
+    },
+    {
       "chemin": "data/malaisie/img/q24946645-320.avif",
       "octets": 8454,
       "sha256": "097b0e74948621cd"
@@ -2292,6 +3042,16 @@
       "sha256": "b1a383b3affa514e"
     },
     {
+      "chemin": "data/malaisie/img/q24947474-320.avif",
+      "octets": 6401,
+      "sha256": "44946256d124e2ee"
+    },
+    {
+      "chemin": "data/malaisie/img/q24947474-800.avif",
+      "octets": 28058,
+      "sha256": "7d6827df6a45a7c5"
+    },
+    {
       "chemin": "data/malaisie/img/q2494864-320.avif",
       "octets": 10074,
       "sha256": "9497c2d791204598"
@@ -2300,6 +3060,11 @@
       "chemin": "data/malaisie/img/q2494864-800.avif",
       "octets": 42966,
       "sha256": "c86274464e3ae59a"
+    },
+    {
+      "chemin": "data/malaisie/img/q25491675-320.avif",
+      "octets": 4445,
+      "sha256": "e5aa5b7cdba7e3ed"
     },
     {
       "chemin": "data/malaisie/img/q2639733-320.avif",
@@ -2322,6 +3087,51 @@
       "sha256": "17fe548bcca43537"
     },
     {
+      "chemin": "data/malaisie/img/q27473082-320.avif",
+      "octets": 8751,
+      "sha256": "be21aaec673dcd1c"
+    },
+    {
+      "chemin": "data/malaisie/img/q27473210-320.avif",
+      "octets": 5074,
+      "sha256": "d30309f68aa43cc0"
+    },
+    {
+      "chemin": "data/malaisie/img/q2754389-320.avif",
+      "octets": 6540,
+      "sha256": "6f4fd0bfdc0f79bf"
+    },
+    {
+      "chemin": "data/malaisie/img/q2754389-800.avif",
+      "octets": 36783,
+      "sha256": "9ddc8762efbdae9e"
+    },
+    {
+      "chemin": "data/malaisie/img/q2755110-320.avif",
+      "octets": 6125,
+      "sha256": "57402f29bae21293"
+    },
+    {
+      "chemin": "data/malaisie/img/q2755110-800.avif",
+      "octets": 37123,
+      "sha256": "fc2b5b01712813d9"
+    },
+    {
+      "chemin": "data/malaisie/img/q27557342-320.avif",
+      "octets": 11246,
+      "sha256": "2d2b2838c099ad49"
+    },
+    {
+      "chemin": "data/malaisie/img/q27558470-320.avif",
+      "octets": 8462,
+      "sha256": "6a52ca636215c0a4"
+    },
+    {
+      "chemin": "data/malaisie/img/q27639188-320.avif",
+      "octets": 5406,
+      "sha256": "9c222f2823611b84"
+    },
+    {
       "chemin": "data/malaisie/img/q2780219-320.avif",
       "octets": 10163,
       "sha256": "5e3a4e5bd57d622d"
@@ -2330,6 +3140,16 @@
       "chemin": "data/malaisie/img/q2780219-800.avif",
       "octets": 18574,
       "sha256": "d0f454517796bc20"
+    },
+    {
+      "chemin": "data/malaisie/img/q27966944-320.avif",
+      "octets": 7675,
+      "sha256": "bb13778801158ba9"
+    },
+    {
+      "chemin": "data/malaisie/img/q27966949-320.avif",
+      "octets": 5981,
+      "sha256": "d672a259f7a84f35"
     },
     {
       "chemin": "data/malaisie/img/q2799368-320.avif",
@@ -2352,6 +3172,26 @@
       "sha256": "d52a91508e0d2356"
     },
     {
+      "chemin": "data/malaisie/img/q28043528-320.avif",
+      "octets": 7525,
+      "sha256": "08b7e1b91f0a5568"
+    },
+    {
+      "chemin": "data/malaisie/img/q28109773-320.avif",
+      "octets": 9884,
+      "sha256": "0994dab35e96f7cd"
+    },
+    {
+      "chemin": "data/malaisie/img/q28187444-320.avif",
+      "octets": 9915,
+      "sha256": "64c669fcea838f8f"
+    },
+    {
+      "chemin": "data/malaisie/img/q28219582-320.avif",
+      "octets": 11517,
+      "sha256": "e8ebac78d2898e3c"
+    },
+    {
       "chemin": "data/malaisie/img/q28219616-320.avif",
       "octets": 7346,
       "sha256": "b00b264a2b5db7d1"
@@ -2360,6 +3200,16 @@
       "chemin": "data/malaisie/img/q28219616-800.avif",
       "octets": 39487,
       "sha256": "c8b01959d8991a69"
+    },
+    {
+      "chemin": "data/malaisie/img/q28219618-320.avif",
+      "octets": 10603,
+      "sha256": "2a298f2a2e3ce867"
+    },
+    {
+      "chemin": "data/malaisie/img/q28219680-320.avif",
+      "octets": 6567,
+      "sha256": "afff102710961da0"
     },
     {
       "chemin": "data/malaisie/img/q2896743-320.avif",
@@ -2387,6 +3237,16 @@
       "sha256": "f8d0087a921acae9"
     },
     {
+      "chemin": "data/malaisie/img/q29208-320.avif",
+      "octets": 5534,
+      "sha256": "94180503e2234a64"
+    },
+    {
+      "chemin": "data/malaisie/img/q29341922-320.avif",
+      "octets": 7626,
+      "sha256": "a7065ffaa20c214a"
+    },
+    {
       "chemin": "data/malaisie/img/q2998295-320.avif",
       "octets": 10703,
       "sha256": "6e13b455e75aed3f"
@@ -2407,6 +3267,11 @@
       "sha256": "80b0ad203f1617b1"
     },
     {
+      "chemin": "data/malaisie/img/q30595870-320.avif",
+      "octets": 6651,
+      "sha256": "e0095b90b518d258"
+    },
+    {
       "chemin": "data/malaisie/img/q3181128-320.avif",
       "octets": 12034,
       "sha256": "a975b041c671ab10"
@@ -2415,6 +3280,11 @@
       "chemin": "data/malaisie/img/q3181128-800.avif",
       "octets": 51703,
       "sha256": "c4cbb5d24c936d49"
+    },
+    {
+      "chemin": "data/malaisie/img/q32112314-320.avif",
+      "octets": 6682,
+      "sha256": "8e3018542f36042c"
     },
     {
       "chemin": "data/malaisie/img/q3229105-1600.avif",
@@ -2430,6 +3300,11 @@
       "chemin": "data/malaisie/img/q3229105-800.avif",
       "octets": 25333,
       "sha256": "fe2a573a6adf626f"
+    },
+    {
+      "chemin": "data/malaisie/img/q3259820-320.avif",
+      "octets": 8488,
+      "sha256": "f88917603c9e4dfb"
     },
     {
       "chemin": "data/malaisie/img/q3281008-320.avif",
@@ -2492,6 +3367,21 @@
       "sha256": "8eec79ce55d736a0"
     },
     {
+      "chemin": "data/malaisie/img/q33329365-320.avif",
+      "octets": 7159,
+      "sha256": "dff7a5abd09346e4"
+    },
+    {
+      "chemin": "data/malaisie/img/q3370009-320.avif",
+      "octets": 3893,
+      "sha256": "41992d5f671c54da"
+    },
+    {
+      "chemin": "data/malaisie/img/q3370009-800.avif",
+      "octets": 13166,
+      "sha256": "f9c86bbcab6e9e62"
+    },
+    {
       "chemin": "data/malaisie/img/q3503999-1600.avif",
       "octets": 142021,
       "sha256": "401f550ca46b13ae"
@@ -2527,6 +3417,16 @@
       "sha256": "b612d557755ec47b"
     },
     {
+      "chemin": "data/malaisie/img/q395334-320.avif",
+      "octets": 9132,
+      "sha256": "9e4b5151c2e2a726"
+    },
+    {
+      "chemin": "data/malaisie/img/q42302454-320.avif",
+      "octets": 5021,
+      "sha256": "c443e4ac12b0a8fb"
+    },
+    {
       "chemin": "data/malaisie/img/q4281727-320.avif",
       "octets": 11709,
       "sha256": "b89fde6a05c48796"
@@ -2550,6 +3450,21 @@
       "chemin": "data/malaisie/img/q4654181-320.avif",
       "octets": 7425,
       "sha256": "fde0b5d7fcbc1191"
+    },
+    {
+      "chemin": "data/malaisie/img/q4729353-320.avif",
+      "octets": 6686,
+      "sha256": "be35152dfef8064f"
+    },
+    {
+      "chemin": "data/malaisie/img/q4802040-320.avif",
+      "octets": 6837,
+      "sha256": "e705e0212fcad359"
+    },
+    {
+      "chemin": "data/malaisie/img/q4802041-320.avif",
+      "octets": 7558,
+      "sha256": "70d3088405c5cd18"
     },
     {
       "chemin": "data/malaisie/img/q4802043-320.avif",
@@ -2592,6 +3507,11 @@
       "sha256": "5ffeee8ae8414245"
     },
     {
+      "chemin": "data/malaisie/img/q48731273-320.avif",
+      "octets": 11502,
+      "sha256": "cd3fee008e86cbe1"
+    },
+    {
       "chemin": "data/malaisie/img/q4873309-1600.avif",
       "octets": 115955,
       "sha256": "d01453adb978b203"
@@ -2607,6 +3527,21 @@
       "sha256": "7393dc969aa02972"
     },
     {
+      "chemin": "data/malaisie/img/q4873312-320.avif",
+      "octets": 6073,
+      "sha256": "03e194e627c5218a"
+    },
+    {
+      "chemin": "data/malaisie/img/q4912008-320.avif",
+      "octets": 5263,
+      "sha256": "0f5023eec4fbc0ee"
+    },
+    {
+      "chemin": "data/malaisie/img/q4986868-320.avif",
+      "octets": 8585,
+      "sha256": "d1e795b0b188dab4"
+    },
+    {
       "chemin": "data/malaisie/img/q4986877-320.avif",
       "octets": 4809,
       "sha256": "876267ceff575ec4"
@@ -2615,6 +3550,21 @@
       "chemin": "data/malaisie/img/q4986877-800.avif",
       "octets": 5942,
       "sha256": "bc3481aecf43d492"
+    },
+    {
+      "chemin": "data/malaisie/img/q5052471-320.avif",
+      "octets": 9263,
+      "sha256": "40fe23d36ccab701"
+    },
+    {
+      "chemin": "data/malaisie/img/q5052471-800.avif",
+      "octets": 55756,
+      "sha256": "43c260164903455e"
+    },
+    {
+      "chemin": "data/malaisie/img/q5098960-320.avif",
+      "octets": 9643,
+      "sha256": "91949a0e48d43ec4"
     },
     {
       "chemin": "data/malaisie/img/q5108702-320.avif",
@@ -2627,6 +3577,11 @@
       "sha256": "41fba1fe940a6741"
     },
     {
+      "chemin": "data/malaisie/img/q5116975-320.avif",
+      "octets": 6480,
+      "sha256": "f21d305311f1c926"
+    },
+    {
       "chemin": "data/malaisie/img/q5117810-320.avif",
       "octets": 10831,
       "sha256": "83b1cc33b9fe005e"
@@ -2635,6 +3590,16 @@
       "chemin": "data/malaisie/img/q5117810-800.avif",
       "octets": 42135,
       "sha256": "2f750eef806c858c"
+    },
+    {
+      "chemin": "data/malaisie/img/q5117954-320.avif",
+      "octets": 5673,
+      "sha256": "627080c60a7ef922"
+    },
+    {
+      "chemin": "data/malaisie/img/q5210876-320.avif",
+      "octets": 10098,
+      "sha256": "90eb0e285b64f142"
     },
     {
       "chemin": "data/malaisie/img/q5268861-320.avif",
@@ -2647,9 +3612,24 @@
       "sha256": "8b445b9b77703e1b"
     },
     {
+      "chemin": "data/malaisie/img/q54321624-320.avif",
+      "octets": 10637,
+      "sha256": "3d12f7049a5a1cc1"
+    },
+    {
+      "chemin": "data/malaisie/img/q5470092-320.avif",
+      "octets": 7839,
+      "sha256": "a7e47c3f972d4885"
+    },
+    {
       "chemin": "data/malaisie/img/q54870606-320.avif",
       "octets": 6849,
       "sha256": "83fb73e141cb1123"
+    },
+    {
+      "chemin": "data/malaisie/img/q5515249-320.avif",
+      "octets": 10168,
+      "sha256": "83dd20566a141f83"
     },
     {
       "chemin": "data/malaisie/img/q5552448-320.avif",
@@ -2662,6 +3642,11 @@
       "sha256": "c7737b7d64f3c314"
     },
     {
+      "chemin": "data/malaisie/img/q5788609-320.avif",
+      "octets": 11391,
+      "sha256": "e23af3aff3113739"
+    },
+    {
       "chemin": "data/malaisie/img/q5886222-320.avif",
       "octets": 7735,
       "sha256": "531905c9e89d39e5"
@@ -2670,6 +3655,11 @@
       "chemin": "data/malaisie/img/q5886222-800.avif",
       "octets": 46750,
       "sha256": "5440cad2f50a341d"
+    },
+    {
+      "chemin": "data/malaisie/img/q5926987-320.avif",
+      "octets": 10684,
+      "sha256": "742ddf527b3b5719"
     },
     {
       "chemin": "data/malaisie/img/q5967609-320.avif",
@@ -2682,6 +3672,31 @@
       "sha256": "28d6f42abf9f2f83"
     },
     {
+      "chemin": "data/malaisie/img/q5974788-320.avif",
+      "octets": 6786,
+      "sha256": "3405eb57219b0c6b"
+    },
+    {
+      "chemin": "data/malaisie/img/q6082489-320.avif",
+      "octets": 7291,
+      "sha256": "b6f237db6e0c3f08"
+    },
+    {
+      "chemin": "data/malaisie/img/q61366790-320.avif",
+      "octets": 8090,
+      "sha256": "69606737af89a983"
+    },
+    {
+      "chemin": "data/malaisie/img/q61366967-320.avif",
+      "octets": 5946,
+      "sha256": "c1b525549048354c"
+    },
+    {
+      "chemin": "data/malaisie/img/q61367011-320.avif",
+      "octets": 5172,
+      "sha256": "b85a0075f5d34b41"
+    },
+    {
       "chemin": "data/malaisie/img/q61535-320.avif",
       "octets": 2937,
       "sha256": "4c9e9c85fe9eee99"
@@ -2692,6 +3707,16 @@
       "sha256": "57019925bbe3753d"
     },
     {
+      "chemin": "data/malaisie/img/q61784822-320.avif",
+      "octets": 7058,
+      "sha256": "d3c5f64c4506219b"
+    },
+    {
+      "chemin": "data/malaisie/img/q62005015-320.avif",
+      "octets": 11548,
+      "sha256": "f9f03dd2e32eaaf1"
+    },
+    {
       "chemin": "data/malaisie/img/q6332465-320.avif",
       "octets": 6939,
       "sha256": "61aeb012cb844310"
@@ -2700,6 +3725,11 @@
       "chemin": "data/malaisie/img/q6332465-800.avif",
       "octets": 41978,
       "sha256": "58dde24c5a1f933c"
+    },
+    {
+      "chemin": "data/malaisie/img/q6345044-320.avif",
+      "octets": 6590,
+      "sha256": "f1e6f74c4969cd61"
     },
     {
       "chemin": "data/malaisie/img/q6402268-1600.avif",
@@ -2725,6 +3755,16 @@
       "chemin": "data/malaisie/img/q6429126-800.avif",
       "octets": 40404,
       "sha256": "fa1ea5e0b1399ede"
+    },
+    {
+      "chemin": "data/malaisie/img/q6433807-320.avif",
+      "octets": 6920,
+      "sha256": "50b0e2f32a21bb73"
+    },
+    {
+      "chemin": "data/malaisie/img/q6433829-320.avif",
+      "octets": 11105,
+      "sha256": "853af3d182c2d3e2"
     },
     {
       "chemin": "data/malaisie/img/q6440990-320.avif",
@@ -2757,6 +3797,26 @@
       "sha256": "3a66f7bcd9630842"
     },
     {
+      "chemin": "data/malaisie/img/q6441519-320.avif",
+      "octets": 7278,
+      "sha256": "20b50c0370bee301"
+    },
+    {
+      "chemin": "data/malaisie/img/q6441519-800.avif",
+      "octets": 44792,
+      "sha256": "3403a77c7edd573e"
+    },
+    {
+      "chemin": "data/malaisie/img/q64615217-320.avif",
+      "octets": 11087,
+      "sha256": "a8565c14838764cc"
+    },
+    {
+      "chemin": "data/malaisie/img/q64615217-800.avif",
+      "octets": 55303,
+      "sha256": "416266e7fd06af34"
+    },
+    {
       "chemin": "data/malaisie/img/q6467670-320.avif",
       "octets": 8000,
       "sha256": "c5c597450c161c1a"
@@ -2777,6 +3837,41 @@
       "sha256": "ecf90eaef0a1b45d"
     },
     {
+      "chemin": "data/malaisie/img/q64819591-320.avif",
+      "octets": 9790,
+      "sha256": "5581098e4727cd08"
+    },
+    {
+      "chemin": "data/malaisie/img/q64826877-320.avif",
+      "octets": 7215,
+      "sha256": "40451ed6be138426"
+    },
+    {
+      "chemin": "data/malaisie/img/q64827925-320.avif",
+      "octets": 7516,
+      "sha256": "fc168c6c02a50e95"
+    },
+    {
+      "chemin": "data/malaisie/img/q65071172-320.avif",
+      "octets": 11794,
+      "sha256": "db1e7d22035a512e"
+    },
+    {
+      "chemin": "data/malaisie/img/q65074670-320.avif",
+      "octets": 9513,
+      "sha256": "9ff049ab772274e4"
+    },
+    {
+      "chemin": "data/malaisie/img/q65078317-320.avif",
+      "octets": 9361,
+      "sha256": "5439d103a98fbf9e"
+    },
+    {
+      "chemin": "data/malaisie/img/q65080760-320.avif",
+      "octets": 11982,
+      "sha256": "768c5f42bd2957e8"
+    },
+    {
       "chemin": "data/malaisie/img/q6509813-320.avif",
       "octets": 10213,
       "sha256": "1f38980fd44a91d0"
@@ -2785,6 +3880,16 @@
       "chemin": "data/malaisie/img/q6509813-800.avif",
       "octets": 51925,
       "sha256": "349c9bbf2822b296"
+    },
+    {
+      "chemin": "data/malaisie/img/q65219528-320.avif",
+      "octets": 6599,
+      "sha256": "78e684a910aadc87"
+    },
+    {
+      "chemin": "data/malaisie/img/q65219529-320.avif",
+      "octets": 9173,
+      "sha256": "e1167a91bdbce3ae"
     },
     {
       "chemin": "data/malaisie/img/q66041057-320.avif",
@@ -2812,6 +3917,21 @@
       "sha256": "0099e353a0f2d1d4"
     },
     {
+      "chemin": "data/malaisie/img/q6738659-320.avif",
+      "octets": 4995,
+      "sha256": "5316aa3bd6b24142"
+    },
+    {
+      "chemin": "data/malaisie/img/q6844676-320.avif",
+      "octets": 7397,
+      "sha256": "af804d296efa9306"
+    },
+    {
+      "chemin": "data/malaisie/img/q6858902-320.avif",
+      "octets": 8299,
+      "sha256": "de0ec4b49b2a8e89"
+    },
+    {
       "chemin": "data/malaisie/img/q687629-1600.avif",
       "octets": 139874,
       "sha256": "56c87567dce3326d"
@@ -2837,6 +3957,26 @@
       "sha256": "59a9e47124bc99a5"
     },
     {
+      "chemin": "data/malaisie/img/q6973386-320.avif",
+      "octets": 7869,
+      "sha256": "813620309fb8e89f"
+    },
+    {
+      "chemin": "data/malaisie/img/q7075069-320.avif",
+      "octets": 6517,
+      "sha256": "75b09c9d4773d5f8"
+    },
+    {
+      "chemin": "data/malaisie/img/q7099463-320.avif",
+      "octets": 6277,
+      "sha256": "2f67780a3e9ea9b8"
+    },
+    {
+      "chemin": "data/malaisie/img/q71576011-320.avif",
+      "octets": 8822,
+      "sha256": "3dfbcf8e149d2d1b"
+    },
+    {
       "chemin": "data/malaisie/img/q7162208-320.avif",
       "octets": 8893,
       "sha256": "4980a919eafbc7f5"
@@ -2845,6 +3985,11 @@
       "chemin": "data/malaisie/img/q7162208-800.avif",
       "octets": 45382,
       "sha256": "b6a5d053a7993d52"
+    },
+    {
+      "chemin": "data/malaisie/img/q7162230-320.avif",
+      "octets": 6342,
+      "sha256": "5fe19faf4151faef"
     },
     {
       "chemin": "data/malaisie/img/q7162231-320.avif",
@@ -2857,6 +4002,31 @@
       "sha256": "763fa3784f834f8e"
     },
     {
+      "chemin": "data/malaisie/img/q7162729-320.avif",
+      "octets": 8494,
+      "sha256": "3d62ee1d1aaf3477"
+    },
+    {
+      "chemin": "data/malaisie/img/q7166877-320.avif",
+      "octets": 5244,
+      "sha256": "b6313197e77c5f25"
+    },
+    {
+      "chemin": "data/malaisie/img/q7166877-800.avif",
+      "octets": 27267,
+      "sha256": "35c60d789f52c988"
+    },
+    {
+      "chemin": "data/malaisie/img/q7167667-320.avif",
+      "octets": 5831,
+      "sha256": "50753398755eba7e"
+    },
+    {
+      "chemin": "data/malaisie/img/q7167667-800.avif",
+      "octets": 37451,
+      "sha256": "144c7c157b3cf166"
+    },
+    {
       "chemin": "data/malaisie/img/q724745-320.avif",
       "octets": 5794,
       "sha256": "de214b1acb9a354f"
@@ -2867,6 +4037,11 @@
       "sha256": "24f5ed3482d253fa"
     },
     {
+      "chemin": "data/malaisie/img/q7259564-320.avif",
+      "octets": 1658,
+      "sha256": "559fd48ce95333eb"
+    },
+    {
       "chemin": "data/malaisie/img/q7261706-320.avif",
       "octets": 5922,
       "sha256": "98882d2d628699e9"
@@ -2875,6 +4050,36 @@
       "chemin": "data/malaisie/img/q7261706-800.avif",
       "octets": 32049,
       "sha256": "363e10537f3fb56b"
+    },
+    {
+      "chemin": "data/malaisie/img/q7262410-320.avif",
+      "octets": 6429,
+      "sha256": "f84c951a3f250c50"
+    },
+    {
+      "chemin": "data/malaisie/img/q7282563-320.avif",
+      "octets": 12042,
+      "sha256": "ca84cafd34d9de2d"
+    },
+    {
+      "chemin": "data/malaisie/img/q7282563-800.avif",
+      "octets": 46140,
+      "sha256": "cfe1d71f4099afd3"
+    },
+    {
+      "chemin": "data/malaisie/img/q7307287-320.avif",
+      "octets": 9093,
+      "sha256": "0190871a0de63240"
+    },
+    {
+      "chemin": "data/malaisie/img/q7334402-320.avif",
+      "octets": 9494,
+      "sha256": "1058133bdd35fdd5"
+    },
+    {
+      "chemin": "data/malaisie/img/q7336631-320.avif",
+      "octets": 8248,
+      "sha256": "6bd0b5a6d71f56af"
     },
     {
       "chemin": "data/malaisie/img/q7338517-320.avif",
@@ -2927,6 +4132,11 @@
       "sha256": "b8159e6ebe263d03"
     },
     {
+      "chemin": "data/malaisie/img/q7382682-320.avif",
+      "octets": 7649,
+      "sha256": "4d31786daccf4913"
+    },
+    {
       "chemin": "data/malaisie/img/q7382689-320.avif",
       "octets": 7421,
       "sha256": "620ed150b3698d13"
@@ -2935,6 +4145,106 @@
       "chemin": "data/malaisie/img/q7382689-800.avif",
       "octets": 45799,
       "sha256": "bd77a3eab194e245"
+    },
+    {
+      "chemin": "data/malaisie/img/q7386272-320.avif",
+      "octets": 8712,
+      "sha256": "c5d20a263af429b0"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393287-320.avif",
+      "octets": 8114,
+      "sha256": "923b20d6640435bd"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393320-320.avif",
+      "octets": 6737,
+      "sha256": "fe2dd10125eed23c"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393325-320.avif",
+      "octets": 6638,
+      "sha256": "c4afa418831de5ae"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393337-320.avif",
+      "octets": 9681,
+      "sha256": "e233f31c5e0872c8"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393342-320.avif",
+      "octets": 11590,
+      "sha256": "1e29c6da6b753aee"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393361-320.avif",
+      "octets": 9477,
+      "sha256": "020127c43067866f"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393361-800.avif",
+      "octets": 55299,
+      "sha256": "f453ed07a9ff3303"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393370-320.avif",
+      "octets": 6888,
+      "sha256": "2f575b5b1980381a"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393382-320.avif",
+      "octets": 8248,
+      "sha256": "6bd0b5a6d71f56af"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393385-320.avif",
+      "octets": 9450,
+      "sha256": "3f4c044b5b169795"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393392-320.avif",
+      "octets": 6796,
+      "sha256": "bf19f1892c304e13"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393420-320.avif",
+      "octets": 9083,
+      "sha256": "d79acc2a85efbbb3"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393430-320.avif",
+      "octets": 8034,
+      "sha256": "d550866776eed7b5"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393435-320.avif",
+      "octets": 6237,
+      "sha256": "9fd1eaf2059ad7b8"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393461-320.avif",
+      "octets": 8460,
+      "sha256": "37cb07eb5954b244"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393480-320.avif",
+      "octets": 9365,
+      "sha256": "e82e8638aa05c489"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393495-320.avif",
+      "octets": 6700,
+      "sha256": "7614b37eebb273aa"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393518-320.avif",
+      "octets": 8350,
+      "sha256": "4d5c834b934eb264"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393518-800.avif",
+      "octets": 41737,
+      "sha256": "ace8e62d175180fa"
     },
     {
       "chemin": "data/malaisie/img/q7393527-320.avif",
@@ -2947,9 +4257,44 @@
       "sha256": "bcfe0181e57cb989"
     },
     {
+      "chemin": "data/malaisie/img/q7393548-320.avif",
+      "octets": 5941,
+      "sha256": "2a057c2eda1cc0fa"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393548-800.avif",
+      "octets": 37439,
+      "sha256": "79086924d531a1a6"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393554-320.avif",
+      "octets": 6235,
+      "sha256": "0dfc9987b60c6606"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393564-320.avif",
+      "octets": 7824,
+      "sha256": "f651e700862dc7f9"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393569-320.avif",
+      "octets": 6798,
+      "sha256": "2ed56fd6639d508d"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393576-320.avif",
+      "octets": 6951,
+      "sha256": "e314dd17eeb715af"
+    },
+    {
       "chemin": "data/malaisie/img/q7393595-320.avif",
       "octets": 7425,
       "sha256": "fde0b5d7fcbc1191"
+    },
+    {
+      "chemin": "data/malaisie/img/q7393606-320.avif",
+      "octets": 10398,
+      "sha256": "9223452aa62529d7"
     },
     {
       "chemin": "data/malaisie/img/q7393613-320.avif",
@@ -2982,6 +4327,11 @@
       "sha256": "dac35fbd1652856e"
     },
     {
+      "chemin": "data/malaisie/img/q7445905-320.avif",
+      "octets": 9678,
+      "sha256": "3c5d8bcf7bc3464f"
+    },
+    {
       "chemin": "data/malaisie/img/q7446891-1600.avif",
       "octets": 125202,
       "sha256": "5e3ee0d024ac5eaf"
@@ -3012,6 +4362,16 @@
       "sha256": "45ab56a887176699"
     },
     {
+      "chemin": "data/malaisie/img/q7454634-320.avif",
+      "octets": 9558,
+      "sha256": "ea861590c299b03c"
+    },
+    {
+      "chemin": "data/malaisie/img/q7511905-320.avif",
+      "octets": 8550,
+      "sha256": "17da88ca06ac6757"
+    },
+    {
       "chemin": "data/malaisie/img/q7586151-320.avif",
       "octets": 9270,
       "sha256": "fa5ea1e3447e7a9d"
@@ -3030,6 +4390,21 @@
       "chemin": "data/malaisie/img/q7586152-800.avif",
       "octets": 51730,
       "sha256": "42fde08132d58674"
+    },
+    {
+      "chemin": "data/malaisie/img/q7586292-320.avif",
+      "octets": 7076,
+      "sha256": "45aa8f8c04b24929"
+    },
+    {
+      "chemin": "data/malaisie/img/q7586292-800.avif",
+      "octets": 38834,
+      "sha256": "5eddebd1b2f88f1e"
+    },
+    {
+      "chemin": "data/malaisie/img/q7588006-320.avif",
+      "octets": 11481,
+      "sha256": "9360f2f3fb4f5931"
     },
     {
       "chemin": "data/malaisie/img/q7591055-320.avif",
@@ -3092,6 +4467,46 @@
       "sha256": "e1714b9155b8a1e7"
     },
     {
+      "chemin": "data/malaisie/img/q7715823-320.avif",
+      "octets": 8749,
+      "sha256": "e8f1a219e15f37f2"
+    },
+    {
+      "chemin": "data/malaisie/img/q7805179-320.avif",
+      "octets": 11252,
+      "sha256": "22e1ee4e62677261"
+    },
+    {
+      "chemin": "data/malaisie/img/q7805179-800.avif",
+      "octets": 54111,
+      "sha256": "1a8c755b476264dd"
+    },
+    {
+      "chemin": "data/malaisie/img/q7846138-320.avif",
+      "octets": 6222,
+      "sha256": "b0ade2d4b876b047"
+    },
+    {
+      "chemin": "data/malaisie/img/q7972928-320.avif",
+      "octets": 11685,
+      "sha256": "344d2c1f6e049be5"
+    },
+    {
+      "chemin": "data/malaisie/img/q7972928-800.avif",
+      "octets": 22348,
+      "sha256": "6489b0fc90fbc20d"
+    },
+    {
+      "chemin": "data/malaisie/img/q7972952-320.avif",
+      "octets": 11648,
+      "sha256": "ad821d6748414489"
+    },
+    {
+      "chemin": "data/malaisie/img/q811041-320.avif",
+      "octets": 10830,
+      "sha256": "988eb62952877dd0"
+    },
+    {
       "chemin": "data/malaisie/img/q822518-1600.avif",
       "octets": 164872,
       "sha256": "f05ab5801e32cd58"
@@ -3132,6 +4547,11 @@
       "sha256": "05afc84f4a114003"
     },
     {
+      "chemin": "data/malaisie/img/q877363-320.avif",
+      "octets": 3459,
+      "sha256": "f4b7e0d63f28d1eb"
+    },
+    {
       "chemin": "data/malaisie/img/q917630-320.avif",
       "octets": 5816,
       "sha256": "5425083ee57b9160"
@@ -3152,24 +4572,159 @@
       "sha256": "1c5f9b3ff4d5a0bd"
     },
     {
+      "chemin": "data/malaisie/img/q94671198-320.avif",
+      "octets": 6448,
+      "sha256": "30f63dd6aa434f31"
+    },
+    {
+      "chemin": "data/malaisie/img/q95686496-320.avif",
+      "octets": 8748,
+      "sha256": "0ed664f8bf1816fe"
+    },
+    {
+      "chemin": "data/malaisie/img/q95705767-320.avif",
+      "octets": 9296,
+      "sha256": "b7ccf9b0e5f33643"
+    },
+    {
+      "chemin": "data/malaisie/img/q95706346-320.avif",
+      "octets": 11923,
+      "sha256": "b154c29839d8a8b8"
+    },
+    {
+      "chemin": "data/malaisie/img/q95709237-320.avif",
+      "octets": 9053,
+      "sha256": "d940e902598e252e"
+    },
+    {
+      "chemin": "data/malaisie/img/q95709592-320.avif",
+      "octets": 7486,
+      "sha256": "2f9cd9ddf86631d4"
+    },
+    {
+      "chemin": "data/malaisie/img/q95716251-320.avif",
+      "octets": 5077,
+      "sha256": "56e0183862978b74"
+    },
+    {
+      "chemin": "data/malaisie/img/q95969873-320.avif",
+      "octets": 3685,
+      "sha256": "cf0965a65fe74f88"
+    },
+    {
+      "chemin": "data/malaisie/img/q95974748-320.avif",
+      "octets": 8306,
+      "sha256": "99e8ef52cb80e61e"
+    },
+    {
+      "chemin": "data/malaisie/img/q95975840-320.avif",
+      "octets": 10077,
+      "sha256": "a429462ce6103fcd"
+    },
+    {
+      "chemin": "data/malaisie/img/q95993213-320.avif",
+      "octets": 2946,
+      "sha256": "7f3a8e2de62e2f77"
+    },
+    {
+      "chemin": "data/malaisie/img/q96021869-320.avif",
+      "octets": 7924,
+      "sha256": "185c7b9a571e4b9f"
+    },
+    {
+      "chemin": "data/malaisie/img/q96021888-320.avif",
+      "octets": 8181,
+      "sha256": "aae5d2fc0b4d2cff"
+    },
+    {
+      "chemin": "data/malaisie/img/q96096567-320.avif",
+      "octets": 11287,
+      "sha256": "ef8595dd284afea5"
+    },
+    {
+      "chemin": "data/malaisie/img/q96097223-320.avif",
+      "octets": 7983,
+      "sha256": "afad2622480245ba"
+    },
+    {
+      "chemin": "data/malaisie/img/q96144657-320.avif",
+      "octets": 9857,
+      "sha256": "34debcab5badd622"
+    },
+    {
+      "chemin": "data/malaisie/img/q96211506-320.avif",
+      "octets": 8587,
+      "sha256": "d5d8a51eac47ac9f"
+    },
+    {
+      "chemin": "data/malaisie/img/q96227137-320.avif",
+      "octets": 4969,
+      "sha256": "90ad26978b14b523"
+    },
+    {
+      "chemin": "data/malaisie/img/q96227694-320.avif",
+      "octets": 3308,
+      "sha256": "41d7fd144a69b389"
+    },
+    {
+      "chemin": "data/malaisie/img/q96318793-320.avif",
+      "octets": 11729,
+      "sha256": "7e0a972d022a3b1d"
+    },
+    {
+      "chemin": "data/malaisie/img/q96591930-320.avif",
+      "octets": 6565,
+      "sha256": "1c18ae5fe4385815"
+    },
+    {
+      "chemin": "data/malaisie/img/q96651626-320.avif",
+      "octets": 5161,
+      "sha256": "45c15dca8aa229ea"
+    },
+    {
+      "chemin": "data/malaisie/img/q96743108-320.avif",
+      "octets": 5466,
+      "sha256": "a0cb35f89f630e47"
+    },
+    {
+      "chemin": "data/malaisie/img/q96754846-320.avif",
+      "octets": 8994,
+      "sha256": "8fc89475f65f967a"
+    },
+    {
+      "chemin": "data/malaisie/img/q98194848-320.avif",
+      "octets": 5524,
+      "sha256": "236f128915dd23d4"
+    },
+    {
+      "chemin": "data/malaisie/img/q99442496-320.avif",
+      "octets": 8919,
+      "sha256": "5a69edc296f76c41"
+    },
+    {
+      "chemin": "data/malaisie/img/q99562300-320.avif",
+      "octets": 6880,
+      "sha256": "e5a752e3fd6ff7ac"
+    },
+    {
       "chemin": "data/malaisie/meta.json",
-      "octets": 1080,
-      "sha256": "ea741bca3edf3e32"
+      "octets": 1077,
+      "sha256": "6ef3562ba7300511"
     },
     {
       "chemin": "data/malaisie/offline-tiles.json",
-      "octets": 240188,
-      "sha256": "8ae01ff937c9d14c"
+      "octets": 214358,
+      "sha256": "18d98f9c008b4f09"
     },
     {
       "chemin": "data/malaisie/poi-full.json",
-      "octets": 665739,
-      "sha256": "e43a1dc4ade4765c"
+      "octets": 781015,
+      "sha256": "e9a02c92206b2a2d"
     },
     {
       "chemin": "data/malaisie/poi-lite.json",
-      "octets": 299833,
-      "sha256": "3bed2cecd5266173"
+      "octets": 241688,
+      "sha256": "d7716688b9d388a2"
     },
     {
       "chemin": "data/thailande-exclusions.json",
@@ -3178,8 +4733,8 @@
     },
     {
       "chemin": "data/thailande/audit.json",
-      "octets": 895,
-      "sha256": "698c9dc3359cc5ae"
+      "octets": 833,
+      "sha256": "0ca33e6dff3f2965"
     },
     {
       "chemin": "data/thailande/certificat.json",
@@ -7654,7 +9209,7 @@
     {
       "chemin": "data/thailande/meta.json",
       "octets": 1063,
-      "sha256": "28f4d21dd73d16dc"
+      "sha256": "0400bfcef02e0bd0"
     },
     {
       "chemin": "data/thailande/offline-tiles.json",
@@ -7708,8 +9263,8 @@
     },
     {
       "chemin": "data/thailande/poi-full.json",
-      "octets": 987947,
-      "sha256": "924483fd3c2f837e"
+      "octets": 1106533,
+      "sha256": "6b0fd7a2d9449b52"
     },
     {
       "chemin": "data/thailande/poi-lite.json",
@@ -7718,18 +9273,18 @@
     },
     {
       "chemin": "data/vietnam-exclusions.json",
-      "octets": 14741,
-      "sha256": "54b927f268850336"
+      "octets": 14329,
+      "sha256": "9bf8d98c497e4269"
     },
     {
       "chemin": "data/vietnam/audit.json",
-      "octets": 814,
-      "sha256": "9545f991eb4f7a00"
+      "octets": 143,
+      "sha256": "c7a1b7afdb8a5ae3"
     },
     {
       "chemin": "data/vietnam/certificat.json",
-      "octets": 2121,
-      "sha256": "87f2bb38fe350858"
+      "octets": 2728,
+      "sha256": "43f4e8f2df862776"
     },
     {
       "chemin": "data/vietnam/img/q1005868-320.avif",
@@ -7767,6 +9322,16 @@
       "sha256": "773edc5686b08eec"
     },
     {
+      "chemin": "data/vietnam/img/q10739843-320.avif",
+      "octets": 7557,
+      "sha256": "6936c15542f4c2c9"
+    },
+    {
+      "chemin": "data/vietnam/img/q10743280-320.avif",
+      "octets": 8532,
+      "sha256": "2aefd9e219a1e0fd"
+    },
+    {
       "chemin": "data/vietnam/img/q10743287-320.avif",
       "octets": 5590,
       "sha256": "aa0f527cb9208119"
@@ -7775,6 +9340,56 @@
       "chemin": "data/vietnam/img/q10743440-320.avif",
       "octets": 5393,
       "sha256": "e1858bb062f7fbc6"
+    },
+    {
+      "chemin": "data/vietnam/img/q10748377-320.avif",
+      "octets": 8391,
+      "sha256": "796f04b82bce1a3d"
+    },
+    {
+      "chemin": "data/vietnam/img/q10748407-320.avif",
+      "octets": 9511,
+      "sha256": "367cbd7c2be9e394"
+    },
+    {
+      "chemin": "data/vietnam/img/q10748412-320.avif",
+      "octets": 10194,
+      "sha256": "27dae7b1a1176131"
+    },
+    {
+      "chemin": "data/vietnam/img/q10748429-320.avif",
+      "octets": 11947,
+      "sha256": "e8f04039cd9de346"
+    },
+    {
+      "chemin": "data/vietnam/img/q10748439-320.avif",
+      "octets": 9546,
+      "sha256": "f2c13ce56671d600"
+    },
+    {
+      "chemin": "data/vietnam/img/q10748461-320.avif",
+      "octets": 11419,
+      "sha256": "babdc610a0228451"
+    },
+    {
+      "chemin": "data/vietnam/img/q10748470-320.avif",
+      "octets": 8781,
+      "sha256": "29849524bac78a5d"
+    },
+    {
+      "chemin": "data/vietnam/img/q10748490-320.avif",
+      "octets": 9123,
+      "sha256": "a60c280d1178bc69"
+    },
+    {
+      "chemin": "data/vietnam/img/q10748515-320.avif",
+      "octets": 10399,
+      "sha256": "a4cda7fa755f8d0c"
+    },
+    {
+      "chemin": "data/vietnam/img/q10748567-320.avif",
+      "octets": 11739,
+      "sha256": "6570ae5654256de2"
     },
     {
       "chemin": "data/vietnam/img/q10748576-320.avif",
@@ -7787,6 +9402,56 @@
       "sha256": "9c08766dfcfdec48"
     },
     {
+      "chemin": "data/vietnam/img/q10748589-320.avif",
+      "octets": 7988,
+      "sha256": "15bd48f5854dd092"
+    },
+    {
+      "chemin": "data/vietnam/img/q10752046-320.avif",
+      "octets": 11771,
+      "sha256": "d8192096cdd17e8e"
+    },
+    {
+      "chemin": "data/vietnam/img/q10752047-320.avif",
+      "octets": 9512,
+      "sha256": "6068039512291cd3"
+    },
+    {
+      "chemin": "data/vietnam/img/q10752053-320.avif",
+      "octets": 9813,
+      "sha256": "e91c20f4597a2865"
+    },
+    {
+      "chemin": "data/vietnam/img/q10752054-320.avif",
+      "octets": 7142,
+      "sha256": "93635a4071e2b800"
+    },
+    {
+      "chemin": "data/vietnam/img/q10752055-320.avif",
+      "octets": 11020,
+      "sha256": "328209d5ed58866d"
+    },
+    {
+      "chemin": "data/vietnam/img/q10752058-320.avif",
+      "octets": 6680,
+      "sha256": "3105cd72d4738ff1"
+    },
+    {
+      "chemin": "data/vietnam/img/q10752061-320.avif",
+      "octets": 6332,
+      "sha256": "b038743ebdeddf94"
+    },
+    {
+      "chemin": "data/vietnam/img/q10763514-320.avif",
+      "octets": 10452,
+      "sha256": "8521f37e933e19df"
+    },
+    {
+      "chemin": "data/vietnam/img/q10763516-320.avif",
+      "octets": 4956,
+      "sha256": "dd38fec2cd33a1d8"
+    },
+    {
       "chemin": "data/vietnam/img/q10771972-320.avif",
       "octets": 7921,
       "sha256": "8d0e857f039c427f"
@@ -7797,14 +9462,104 @@
       "sha256": "7b38655f296d8bbb"
     },
     {
+      "chemin": "data/vietnam/img/q10784247-320.avif",
+      "octets": 5563,
+      "sha256": "4be3ab64b0070f75"
+    },
+    {
+      "chemin": "data/vietnam/img/q10788174-320.avif",
+      "octets": 7264,
+      "sha256": "6b4ffcda72ca3d1b"
+    },
+    {
+      "chemin": "data/vietnam/img/q10788196-320.avif",
+      "octets": 9595,
+      "sha256": "8814a4666c176c78"
+    },
+    {
       "chemin": "data/vietnam/img/q10796763-320.avif",
       "octets": 10237,
       "sha256": "bec02c9b445c00a1"
     },
     {
+      "chemin": "data/vietnam/img/q10799456-320.avif",
+      "octets": 6104,
+      "sha256": "ed271403a53f2493"
+    },
+    {
+      "chemin": "data/vietnam/img/q10800878-320.avif",
+      "octets": 9185,
+      "sha256": "fbdb8298882cd403"
+    },
+    {
+      "chemin": "data/vietnam/img/q10800882-320.avif",
+      "octets": 7471,
+      "sha256": "e0f7c7a7eb871dc1"
+    },
+    {
+      "chemin": "data/vietnam/img/q10800884-320.avif",
+      "octets": 11796,
+      "sha256": "ace44275f8820562"
+    },
+    {
+      "chemin": "data/vietnam/img/q10800885-320.avif",
+      "octets": 11199,
+      "sha256": "0316e35eb28c484d"
+    },
+    {
+      "chemin": "data/vietnam/img/q10800886-320.avif",
+      "octets": 10675,
+      "sha256": "440784a66bd555ca"
+    },
+    {
+      "chemin": "data/vietnam/img/q10800887-320.avif",
+      "octets": 6164,
+      "sha256": "485cd464e4bf3503"
+    },
+    {
+      "chemin": "data/vietnam/img/q10800888-320.avif",
+      "octets": 10837,
+      "sha256": "b591c9e6203d1c29"
+    },
+    {
+      "chemin": "data/vietnam/img/q10800893-320.avif",
+      "octets": 8829,
+      "sha256": "13f10da5aa2eba04"
+    },
+    {
+      "chemin": "data/vietnam/img/q10800894-320.avif",
+      "octets": 10503,
+      "sha256": "91b7e1d052fee11e"
+    },
+    {
+      "chemin": "data/vietnam/img/q10800896-320.avif",
+      "octets": 12186,
+      "sha256": "6b0a483837198e0c"
+    },
+    {
+      "chemin": "data/vietnam/img/q10800898-320.avif",
+      "octets": 8398,
+      "sha256": "211888a5acf16ad1"
+    },
+    {
+      "chemin": "data/vietnam/img/q10800900-320.avif",
+      "octets": 7033,
+      "sha256": "3d3126f5dff15789"
+    },
+    {
+      "chemin": "data/vietnam/img/q10800901-320.avif",
+      "octets": 8446,
+      "sha256": "fdafdd7936a865a3"
+    },
+    {
       "chemin": "data/vietnam/img/q10800904-320.avif",
       "octets": 9052,
       "sha256": "56a5febb068aa716"
+    },
+    {
+      "chemin": "data/vietnam/img/q10800905-320.avif",
+      "octets": 8215,
+      "sha256": "93cbee87c899b769"
     },
     {
       "chemin": "data/vietnam/img/q10810559-320.avif",
@@ -7815,6 +9570,166 @@
       "chemin": "data/vietnam/img/q10810559-800.avif",
       "octets": 28021,
       "sha256": "c858be20fd6badc1"
+    },
+    {
+      "chemin": "data/vietnam/img/q10812144-320.avif",
+      "octets": 4419,
+      "sha256": "74f544e5ddb5357b"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825152-320.avif",
+      "octets": 8976,
+      "sha256": "542cc313c864410a"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825817-320.avif",
+      "octets": 11235,
+      "sha256": "1cc2d2f166b80c92"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825819-320.avif",
+      "octets": 10162,
+      "sha256": "97be20270e1da171"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825825-320.avif",
+      "octets": 11716,
+      "sha256": "250362f8dace88ca"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825827-320.avif",
+      "octets": 10562,
+      "sha256": "ab86fe0f998da316"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825837-320.avif",
+      "octets": 9165,
+      "sha256": "2fdb0d72075e7c73"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825838-320.avif",
+      "octets": 10734,
+      "sha256": "418bb2bba1782b53"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825842-320.avif",
+      "octets": 7083,
+      "sha256": "058168f668765bae"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825849-320.avif",
+      "octets": 9773,
+      "sha256": "b36d6742dbb556e3"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825850-320.avif",
+      "octets": 9558,
+      "sha256": "d08adc7e7c0e82d5"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825851-320.avif",
+      "octets": 10766,
+      "sha256": "876f590ff2c76847"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825852-320.avif",
+      "octets": 7596,
+      "sha256": "6a58d89afad5ae57"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825853-320.avif",
+      "octets": 7513,
+      "sha256": "e76131695640cd60"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825860-320.avif",
+      "octets": 11062,
+      "sha256": "d91d5fbd784997ae"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825861-320.avif",
+      "octets": 10096,
+      "sha256": "e7ba83f53644d6c6"
+    },
+    {
+      "chemin": "data/vietnam/img/q10825862-320.avif",
+      "octets": 10281,
+      "sha256": "684eb2881c8fe64f"
+    },
+    {
+      "chemin": "data/vietnam/img/q10831162-320.avif",
+      "octets": 6528,
+      "sha256": "1465d3259f3c85db"
+    },
+    {
+      "chemin": "data/vietnam/img/q10832864-320.avif",
+      "octets": 9678,
+      "sha256": "c59afe57ef0c4102"
+    },
+    {
+      "chemin": "data/vietnam/img/q10833431-320.avif",
+      "octets": 8307,
+      "sha256": "4b0ed089ca5490d8"
+    },
+    {
+      "chemin": "data/vietnam/img/q10833485-320.avif",
+      "octets": 8452,
+      "sha256": "fc5b6e3107786734"
+    },
+    {
+      "chemin": "data/vietnam/img/q10833486-320.avif",
+      "octets": 8043,
+      "sha256": "dc219864c9b287d9"
+    },
+    {
+      "chemin": "data/vietnam/img/q10834009-320.avif",
+      "octets": 4984,
+      "sha256": "32be5e33c6afa4f6"
+    },
+    {
+      "chemin": "data/vietnam/img/q10834010-320.avif",
+      "octets": 10281,
+      "sha256": "03f5fdfd86cfaab6"
+    },
+    {
+      "chemin": "data/vietnam/img/q10840415-320.avif",
+      "octets": 5954,
+      "sha256": "a7e963fec84066e3"
+    },
+    {
+      "chemin": "data/vietnam/img/q10840581-320.avif",
+      "octets": 6698,
+      "sha256": "9b20900589513c05"
+    },
+    {
+      "chemin": "data/vietnam/img/q10840582-320.avif",
+      "octets": 7207,
+      "sha256": "5d7992af04b2d878"
+    },
+    {
+      "chemin": "data/vietnam/img/q10841667-320.avif",
+      "octets": 11268,
+      "sha256": "7fdd6db4b09569d8"
+    },
+    {
+      "chemin": "data/vietnam/img/q10841709-320.avif",
+      "octets": 12129,
+      "sha256": "89029833b561deb6"
+    },
+    {
+      "chemin": "data/vietnam/img/q10841726-320.avif",
+      "octets": 9372,
+      "sha256": "ed11b930b8db6ea5"
+    },
+    {
+      "chemin": "data/vietnam/img/q10841729-320.avif",
+      "octets": 10061,
+      "sha256": "6c24203d99649852"
+    },
+    {
+      "chemin": "data/vietnam/img/q10841733-320.avif",
+      "octets": 9374,
+      "sha256": "10e7d412ab504a26"
     },
     {
       "chemin": "data/vietnam/img/q1088224-320.avif",
@@ -7842,6 +9757,36 @@
       "sha256": "f5ef26a1c17f8285"
     },
     {
+      "chemin": "data/vietnam/img/q109438230-320.avif",
+      "octets": 11342,
+      "sha256": "281d7a8179c1c6f3"
+    },
+    {
+      "chemin": "data/vietnam/img/q110923596-320.avif",
+      "octets": 7946,
+      "sha256": "6c97d2bac5a5a356"
+    },
+    {
+      "chemin": "data/vietnam/img/q111578514-320.avif",
+      "octets": 11528,
+      "sha256": "82fe64b30b9d98b1"
+    },
+    {
+      "chemin": "data/vietnam/img/q112182634-320.avif",
+      "octets": 4254,
+      "sha256": "2063f734c31bbbb0"
+    },
+    {
+      "chemin": "data/vietnam/img/q112648602-320.avif",
+      "octets": 5887,
+      "sha256": "ac5545d5b9821bcd"
+    },
+    {
+      "chemin": "data/vietnam/img/q113003348-320.avif",
+      "octets": 7342,
+      "sha256": "6953aafc931d0678"
+    },
+    {
       "chemin": "data/vietnam/img/q1134517-320.avif",
       "octets": 4152,
       "sha256": "9bf17fba59954102"
@@ -7850,6 +9795,16 @@
       "chemin": "data/vietnam/img/q1137913-320.avif",
       "octets": 6828,
       "sha256": "fbbaa6ab3c5f8f88"
+    },
+    {
+      "chemin": "data/vietnam/img/q114397271-320.avif",
+      "octets": 11541,
+      "sha256": "5e5ebfc8b378d718"
+    },
+    {
+      "chemin": "data/vietnam/img/q115525590-320.avif",
+      "octets": 4908,
+      "sha256": "4bc27902bfa93a2d"
     },
     {
       "chemin": "data/vietnam/img/q1186292-1600.avif",
@@ -7867,6 +9822,11 @@
       "sha256": "75742255cf8299e7"
     },
     {
+      "chemin": "data/vietnam/img/q119404409-320.avif",
+      "octets": 8989,
+      "sha256": "73c0546f380fbd48"
+    },
+    {
       "chemin": "data/vietnam/img/q1202019-320.avif",
       "octets": 11482,
       "sha256": "c4b1bf7cd460843e"
@@ -7877,9 +9837,79 @@
       "sha256": "e4021db5f64375e8"
     },
     {
+      "chemin": "data/vietnam/img/q124131180-320.avif",
+      "octets": 7149,
+      "sha256": "166f31ecae1ea2f4"
+    },
+    {
+      "chemin": "data/vietnam/img/q124155903-320.avif",
+      "octets": 8117,
+      "sha256": "dbb0ce1676874d40"
+    },
+    {
+      "chemin": "data/vietnam/img/q124156643-320.avif",
+      "octets": 10056,
+      "sha256": "b01e04cc60a26f3d"
+    },
+    {
       "chemin": "data/vietnam/img/q1258339-320.avif",
       "octets": 5880,
       "sha256": "b5698a137672d806"
+    },
+    {
+      "chemin": "data/vietnam/img/q130218117-320.avif",
+      "octets": 9687,
+      "sha256": "20d9426c7623c734"
+    },
+    {
+      "chemin": "data/vietnam/img/q1320113-320.avif",
+      "octets": 5351,
+      "sha256": "2915e3c5fc98c45a"
+    },
+    {
+      "chemin": "data/vietnam/img/q1320437-320.avif",
+      "octets": 7126,
+      "sha256": "e5f79e31054fda89"
+    },
+    {
+      "chemin": "data/vietnam/img/q1320876-320.avif",
+      "octets": 6590,
+      "sha256": "42ae97db96163cf3"
+    },
+    {
+      "chemin": "data/vietnam/img/q1322460-320.avif",
+      "octets": 6009,
+      "sha256": "a46de81cb6c61dc6"
+    },
+    {
+      "chemin": "data/vietnam/img/q132456930-320.avif",
+      "octets": 9306,
+      "sha256": "a7958dfa8d79ccac"
+    },
+    {
+      "chemin": "data/vietnam/img/q132456931-320.avif",
+      "octets": 9955,
+      "sha256": "6b3b86fc5142953b"
+    },
+    {
+      "chemin": "data/vietnam/img/q132456943-320.avif",
+      "octets": 9955,
+      "sha256": "2caa1b36d99846b6"
+    },
+    {
+      "chemin": "data/vietnam/img/q132483343-320.avif",
+      "octets": 10650,
+      "sha256": "2897c4d65b79374c"
+    },
+    {
+      "chemin": "data/vietnam/img/q132524026-320.avif",
+      "octets": 8901,
+      "sha256": "a28b8c26cd8c1e45"
+    },
+    {
+      "chemin": "data/vietnam/img/q135915695-320.avif",
+      "octets": 7363,
+      "sha256": "87f9e0f1a9352159"
     },
     {
       "chemin": "data/vietnam/img/q1359941-1600.avif",
@@ -7897,6 +9927,21 @@
       "sha256": "b753503a3f0efddc"
     },
     {
+      "chemin": "data/vietnam/img/q138466306-320.avif",
+      "octets": 6765,
+      "sha256": "d68a819bbfa7e878"
+    },
+    {
+      "chemin": "data/vietnam/img/q138841481-320.avif",
+      "octets": 4414,
+      "sha256": "826bfecf4cde2fbc"
+    },
+    {
+      "chemin": "data/vietnam/img/q140915999-320.avif",
+      "octets": 6627,
+      "sha256": "1257503029c3a9b2"
+    },
+    {
       "chemin": "data/vietnam/img/q1421202-320.avif",
       "octets": 7195,
       "sha256": "ff85424a0dbe54b0"
@@ -7905,6 +9950,16 @@
       "chemin": "data/vietnam/img/q1421202-800.avif",
       "octets": 50116,
       "sha256": "8358d5be675f5c50"
+    },
+    {
+      "chemin": "data/vietnam/img/q15272244-320.avif",
+      "octets": 9956,
+      "sha256": "79ba43e627a94bf0"
+    },
+    {
+      "chemin": "data/vietnam/img/q1532226-320.avif",
+      "octets": 7842,
+      "sha256": "203414b92cc4552f"
     },
     {
       "chemin": "data/vietnam/img/q1536917-320.avif",
@@ -7922,6 +9977,91 @@
       "sha256": "ccd0a6bf3d6e4b00"
     },
     {
+      "chemin": "data/vietnam/img/q16480501-320.avif",
+      "octets": 6399,
+      "sha256": "ecdc013a6f2dbb05"
+    },
+    {
+      "chemin": "data/vietnam/img/q16480508-320.avif",
+      "octets": 9428,
+      "sha256": "9482f5a6d9df1f2a"
+    },
+    {
+      "chemin": "data/vietnam/img/q16480514-320.avif",
+      "octets": 6217,
+      "sha256": "93fb244ea06c059b"
+    },
+    {
+      "chemin": "data/vietnam/img/q16480521-320.avif",
+      "octets": 6397,
+      "sha256": "9572410954bfbdc7"
+    },
+    {
+      "chemin": "data/vietnam/img/q16480532-320.avif",
+      "octets": 4806,
+      "sha256": "90ad8c5740c6c49e"
+    },
+    {
+      "chemin": "data/vietnam/img/q16480539-320.avif",
+      "octets": 6586,
+      "sha256": "c29463d96ccf037a"
+    },
+    {
+      "chemin": "data/vietnam/img/q16480544-320.avif",
+      "octets": 8633,
+      "sha256": "b6ae92bff27b7f49"
+    },
+    {
+      "chemin": "data/vietnam/img/q16480550-320.avif",
+      "octets": 6026,
+      "sha256": "f0ccd5219453b29f"
+    },
+    {
+      "chemin": "data/vietnam/img/q16480554-320.avif",
+      "octets": 6628,
+      "sha256": "88905c445fdb61cf"
+    },
+    {
+      "chemin": "data/vietnam/img/q16480582-320.avif",
+      "octets": 8919,
+      "sha256": "8829f638cfe5ea52"
+    },
+    {
+      "chemin": "data/vietnam/img/q16480647-320.avif",
+      "octets": 4476,
+      "sha256": "e26c4aeefa285fdf"
+    },
+    {
+      "chemin": "data/vietnam/img/q16481088-320.avif",
+      "octets": 9238,
+      "sha256": "46ed7e5cc99b60e3"
+    },
+    {
+      "chemin": "data/vietnam/img/q16481110-320.avif",
+      "octets": 10962,
+      "sha256": "59c2909afafc6d97"
+    },
+    {
+      "chemin": "data/vietnam/img/q16481270-320.avif",
+      "octets": 5986,
+      "sha256": "458314571b4ad0b2"
+    },
+    {
+      "chemin": "data/vietnam/img/q16481386-320.avif",
+      "octets": 6019,
+      "sha256": "7da5a30f1cf24ed7"
+    },
+    {
+      "chemin": "data/vietnam/img/q16481388-320.avif",
+      "octets": 11645,
+      "sha256": "cfa978cd26c74997"
+    },
+    {
+      "chemin": "data/vietnam/img/q16511573-320.avif",
+      "octets": 5611,
+      "sha256": "e2a798b3ea5c4031"
+    },
+    {
       "chemin": "data/vietnam/img/q1749057-320.avif",
       "octets": 5768,
       "sha256": "a207c2a07148f89d"
@@ -7935,6 +10075,61 @@
       "chemin": "data/vietnam/img/q1749599-800.avif",
       "octets": 22464,
       "sha256": "c1eb79e26d8111eb"
+    },
+    {
+      "chemin": "data/vietnam/img/q1749733-320.avif",
+      "octets": 4657,
+      "sha256": "60d0e49f17be5ea1"
+    },
+    {
+      "chemin": "data/vietnam/img/q180566-320.avif",
+      "octets": 8678,
+      "sha256": "070c90f6a6e5b522"
+    },
+    {
+      "chemin": "data/vietnam/img/q1813105-320.avif",
+      "octets": 6785,
+      "sha256": "bf8b32559011d27d"
+    },
+    {
+      "chemin": "data/vietnam/img/q18164670-320.avif",
+      "octets": 8741,
+      "sha256": "7cd66eecd4377b13"
+    },
+    {
+      "chemin": "data/vietnam/img/q18207723-320.avif",
+      "octets": 5968,
+      "sha256": "c74dd65273853c58"
+    },
+    {
+      "chemin": "data/vietnam/img/q1835176-320.avif",
+      "octets": 4778,
+      "sha256": "02c2f460674ff029"
+    },
+    {
+      "chemin": "data/vietnam/img/q18460002-320.avif",
+      "octets": 8669,
+      "sha256": "25ff617ff2339e81"
+    },
+    {
+      "chemin": "data/vietnam/img/q18460004-320.avif",
+      "octets": 9282,
+      "sha256": "394ce34c3468f836"
+    },
+    {
+      "chemin": "data/vietnam/img/q18460005-320.avif",
+      "octets": 6807,
+      "sha256": "5879f3ffa91d650a"
+    },
+    {
+      "chemin": "data/vietnam/img/q18461586-320.avif",
+      "octets": 9357,
+      "sha256": "10ff8e1d2c979e73"
+    },
+    {
+      "chemin": "data/vietnam/img/q18737219-320.avif",
+      "octets": 8567,
+      "sha256": "8b26feaa41a772b3"
     },
     {
       "chemin": "data/vietnam/img/q190060-320.avif",
@@ -7957,6 +10152,16 @@
       "sha256": "a6a8bb48f4cd33dd"
     },
     {
+      "chemin": "data/vietnam/img/q1932222-320.avif",
+      "octets": 9912,
+      "sha256": "4e2588f8ff31f853"
+    },
+    {
+      "chemin": "data/vietnam/img/q1960947-320.avif",
+      "octets": 3548,
+      "sha256": "8f407b5de196a8f4"
+    },
+    {
       "chemin": "data/vietnam/img/q1968747-320.avif",
       "octets": 4693,
       "sha256": "a3edf53da80a3c93"
@@ -7967,6 +10172,16 @@
       "sha256": "4cf58aff4ef8cf8a"
     },
     {
+      "chemin": "data/vietnam/img/q20026052-320.avif",
+      "octets": 9730,
+      "sha256": "6af07dbbaf1fd096"
+    },
+    {
+      "chemin": "data/vietnam/img/q2056423-320.avif",
+      "octets": 10301,
+      "sha256": "2726b483014e6cea"
+    },
+    {
       "chemin": "data/vietnam/img/q206219-320.avif",
       "octets": 4115,
       "sha256": "9d49cbb21bf5b82e"
@@ -7975,6 +10190,16 @@
       "chemin": "data/vietnam/img/q206219-800.avif",
       "octets": 21719,
       "sha256": "35a52ed0956ca574"
+    },
+    {
+      "chemin": "data/vietnam/img/q2234243-320.avif",
+      "octets": 8747,
+      "sha256": "e0e4931ed1e32a2c"
+    },
+    {
+      "chemin": "data/vietnam/img/q2277986-320.avif",
+      "octets": 10357,
+      "sha256": "06fcf98d9f1ccc30"
     },
     {
       "chemin": "data/vietnam/img/q2344822-320.avif",
@@ -8012,6 +10237,21 @@
       "sha256": "c57568f384eced50"
     },
     {
+      "chemin": "data/vietnam/img/q24957573-320.avif",
+      "octets": 11740,
+      "sha256": "f36ac9025bce2d43"
+    },
+    {
+      "chemin": "data/vietnam/img/q25418011-320.avif",
+      "octets": 11257,
+      "sha256": "a6bb1c5ba8f73d0b"
+    },
+    {
+      "chemin": "data/vietnam/img/q25418303-320.avif",
+      "octets": 10253,
+      "sha256": "3fd6c7077ee68bc7"
+    },
+    {
       "chemin": "data/vietnam/img/q2756351-320.avif",
       "octets": 9128,
       "sha256": "c7ccf0acf4a09d81"
@@ -8020,6 +10260,31 @@
       "chemin": "data/vietnam/img/q277837-320.avif",
       "octets": 7147,
       "sha256": "b31491a300b129c2"
+    },
+    {
+      "chemin": "data/vietnam/img/q2791723-320.avif",
+      "octets": 12260,
+      "sha256": "7f3ced9d676de650"
+    },
+    {
+      "chemin": "data/vietnam/img/q2817231-320.avif",
+      "octets": 10913,
+      "sha256": "978ee4e5c8f21789"
+    },
+    {
+      "chemin": "data/vietnam/img/q28197238-320.avif",
+      "octets": 7948,
+      "sha256": "70734cc7ceac40cc"
+    },
+    {
+      "chemin": "data/vietnam/img/q28197251-320.avif",
+      "octets": 7691,
+      "sha256": "6a44d686e5b790b4"
+    },
+    {
+      "chemin": "data/vietnam/img/q2857598-320.avif",
+      "octets": 3638,
+      "sha256": "7ed06b943b2c89f5"
     },
     {
       "chemin": "data/vietnam/img/q286546-320.avif",
@@ -8057,6 +10322,36 @@
       "sha256": "503cccd04a8d2a10"
     },
     {
+      "chemin": "data/vietnam/img/q31666335-320.avif",
+      "octets": 11290,
+      "sha256": "472267bdb3a3cf1d"
+    },
+    {
+      "chemin": "data/vietnam/img/q3211275-320.avif",
+      "octets": 7643,
+      "sha256": "37461c0339333bed"
+    },
+    {
+      "chemin": "data/vietnam/img/q32173987-320.avif",
+      "octets": 5177,
+      "sha256": "645075d502cbdcdd"
+    },
+    {
+      "chemin": "data/vietnam/img/q32178090-320.avif",
+      "octets": 8232,
+      "sha256": "1aa6f466756fecac"
+    },
+    {
+      "chemin": "data/vietnam/img/q32255007-320.avif",
+      "octets": 11095,
+      "sha256": "9a1c2c0e6f783e2c"
+    },
+    {
+      "chemin": "data/vietnam/img/q32297446-320.avif",
+      "octets": 8839,
+      "sha256": "b7fe384499a80b5e"
+    },
+    {
       "chemin": "data/vietnam/img/q3360457-320.avif",
       "octets": 10370,
       "sha256": "f041beaf5b7f08da"
@@ -8082,6 +10377,11 @@
       "sha256": "e507b0477e54efa7"
     },
     {
+      "chemin": "data/vietnam/img/q3485391-320.avif",
+      "octets": 4234,
+      "sha256": "b77908d6e65180bd"
+    },
+    {
       "chemin": "data/vietnam/img/q3517494-320.avif",
       "octets": 9764,
       "sha256": "1491817c214d1f4d"
@@ -8090,6 +10390,16 @@
       "chemin": "data/vietnam/img/q3517494-800.avif",
       "octets": 40083,
       "sha256": "7964aacadf238f57"
+    },
+    {
+      "chemin": "data/vietnam/img/q36160-320.avif",
+      "octets": 8285,
+      "sha256": "c1cf2b3745f8e390"
+    },
+    {
+      "chemin": "data/vietnam/img/q36160-800.avif",
+      "octets": 48395,
+      "sha256": "a7d1c859718186c1"
     },
     {
       "chemin": "data/vietnam/img/q3654706-320.avif",
@@ -8107,6 +10417,11 @@
       "sha256": "75d02ca98b3f989f"
     },
     {
+      "chemin": "data/vietnam/img/q3895714-320.avif",
+      "octets": 11224,
+      "sha256": "cfaaad0c99d2bba3"
+    },
+    {
       "chemin": "data/vietnam/img/q391406-1600.avif",
       "octets": 153959,
       "sha256": "19128748acc9d55b"
@@ -8120,6 +10435,11 @@
       "chemin": "data/vietnam/img/q391406-800.avif",
       "octets": 44291,
       "sha256": "716fa1a4a62ab299"
+    },
+    {
+      "chemin": "data/vietnam/img/q3917231-320.avif",
+      "octets": 10974,
+      "sha256": "ba5ac533bbdc5421"
     },
     {
       "chemin": "data/vietnam/img/q428129-1600.avif",
@@ -8172,14 +10492,84 @@
       "sha256": "8d4f6b0c4587b70d"
     },
     {
+      "chemin": "data/vietnam/img/q4857424-320.avif",
+      "octets": 8856,
+      "sha256": "ed4f366b82b3062d"
+    },
+    {
+      "chemin": "data/vietnam/img/q4885571-320.avif",
+      "octets": 6030,
+      "sha256": "b2db23d651bdd9c6"
+    },
+    {
+      "chemin": "data/vietnam/img/q49054330-320.avif",
+      "octets": 8603,
+      "sha256": "3477fb0c2e598623"
+    },
+    {
+      "chemin": "data/vietnam/img/q49055776-320.avif",
+      "octets": 10958,
+      "sha256": "811251e09242b9b7"
+    },
+    {
+      "chemin": "data/vietnam/img/q4914339-320.avif",
+      "octets": 10150,
+      "sha256": "e99b5d99edf5308b"
+    },
+    {
+      "chemin": "data/vietnam/img/q5029086-320.avif",
+      "octets": 6828,
+      "sha256": "39d79bade983ba5e"
+    },
+    {
       "chemin": "data/vietnam/img/q5370148-320.avif",
       "octets": 9686,
       "sha256": "080378754268fd9c"
     },
     {
+      "chemin": "data/vietnam/img/q5370340-320.avif",
+      "octets": 9282,
+      "sha256": "81c7e51a3590a20f"
+    },
+    {
+      "chemin": "data/vietnam/img/q5370392-320.avif",
+      "octets": 8761,
+      "sha256": "758ccc8ffa232bf2"
+    },
+    {
       "chemin": "data/vietnam/img/q5370414-320.avif",
       "octets": 8502,
       "sha256": "e58120c39e304b04"
+    },
+    {
+      "chemin": "data/vietnam/img/q56320631-320.avif",
+      "octets": 9772,
+      "sha256": "db45ca23bd35b7b7"
+    },
+    {
+      "chemin": "data/vietnam/img/q586985-320.avif",
+      "octets": 4965,
+      "sha256": "e45370cfd36ce102"
+    },
+    {
+      "chemin": "data/vietnam/img/q5877747-320.avif",
+      "octets": 4353,
+      "sha256": "5de1f1635fc95a15"
+    },
+    {
+      "chemin": "data/vietnam/img/q5929149-320.avif",
+      "octets": 8420,
+      "sha256": "dc39b80e088a9a1f"
+    },
+    {
+      "chemin": "data/vietnam/img/q5964889-320.avif",
+      "octets": 10410,
+      "sha256": "f46e57aed4f98459"
+    },
+    {
+      "chemin": "data/vietnam/img/q5965378-320.avif",
+      "octets": 4491,
+      "sha256": "058b9a3585445cef"
     },
     {
       "chemin": "data/vietnam/img/q600269-320.avif",
@@ -8192,6 +10582,31 @@
       "sha256": "c5dc6e3ab9264f36"
     },
     {
+      "chemin": "data/vietnam/img/q60853845-320.avif",
+      "octets": 11751,
+      "sha256": "775d39e77ad52008"
+    },
+    {
+      "chemin": "data/vietnam/img/q61127244-320.avif",
+      "octets": 9815,
+      "sha256": "aab01a4791309e37"
+    },
+    {
+      "chemin": "data/vietnam/img/q61133365-320.avif",
+      "octets": 6007,
+      "sha256": "da26e57ba950801e"
+    },
+    {
+      "chemin": "data/vietnam/img/q61133370-320.avif",
+      "octets": 8640,
+      "sha256": "ab3a9cfbeb4cdd99"
+    },
+    {
+      "chemin": "data/vietnam/img/q61133576-320.avif",
+      "octets": 9176,
+      "sha256": "86b466936e88addc"
+    },
+    {
       "chemin": "data/vietnam/img/q6121304-320.avif",
       "octets": 10275,
       "sha256": "1e2914f426b7a456"
@@ -8200,6 +10615,11 @@
       "chemin": "data/vietnam/img/q6121304-800.avif",
       "octets": 48242,
       "sha256": "865905bc91674129"
+    },
+    {
+      "chemin": "data/vietnam/img/q6420770-320.avif",
+      "octets": 5921,
+      "sha256": "19d5f140b72a37ff"
     },
     {
       "chemin": "data/vietnam/img/q649680-320.avif",
@@ -8212,9 +10632,79 @@
       "sha256": "e89c8a79423230e9"
     },
     {
+      "chemin": "data/vietnam/img/q65171300-320.avif",
+      "octets": 7221,
+      "sha256": "d5f929a3c1c0e431"
+    },
+    {
+      "chemin": "data/vietnam/img/q65174837-320.avif",
+      "octets": 9155,
+      "sha256": "b71962836531b7d5"
+    },
+    {
+      "chemin": "data/vietnam/img/q65427837-320.avif",
+      "octets": 10616,
+      "sha256": "31f7b774ad076a0f"
+    },
+    {
+      "chemin": "data/vietnam/img/q6554125-320.avif",
+      "octets": 9273,
+      "sha256": "c1bb7475ce2b3136"
+    },
+    {
+      "chemin": "data/vietnam/img/q66092478-320.avif",
+      "octets": 4593,
+      "sha256": "78de0fc8e2f383c7"
+    },
+    {
+      "chemin": "data/vietnam/img/q66423823-320.avif",
+      "octets": 9842,
+      "sha256": "6104d5cdc05ffb44"
+    },
+    {
+      "chemin": "data/vietnam/img/q66439466-320.avif",
+      "octets": 12018,
+      "sha256": "01497bb9dd7bf068"
+    },
+    {
+      "chemin": "data/vietnam/img/q66439765-320.avif",
+      "octets": 9863,
+      "sha256": "f85c6e3c03ef81c3"
+    },
+    {
+      "chemin": "data/vietnam/img/q66585294-320.avif",
+      "octets": 9854,
+      "sha256": "1d8a8e398fadd5c2"
+    },
+    {
+      "chemin": "data/vietnam/img/q6837230-320.avif",
+      "octets": 11375,
+      "sha256": "8fac8d19d7a16426"
+    },
+    {
+      "chemin": "data/vietnam/img/q6840705-320.avif",
+      "octets": 6881,
+      "sha256": "1a2d654396a2ec5d"
+    },
+    {
+      "chemin": "data/vietnam/img/q692472-320.avif",
+      "octets": 7545,
+      "sha256": "af0c5d09cf778052"
+    },
+    {
       "chemin": "data/vietnam/img/q6940790-320.avif",
       "octets": 8796,
       "sha256": "63a60099185f7523"
+    },
+    {
+      "chemin": "data/vietnam/img/q6941009-320.avif",
+      "octets": 5263,
+      "sha256": "6fe45e5c11b6432b"
+    },
+    {
+      "chemin": "data/vietnam/img/q6941034-320.avif",
+      "octets": 10527,
+      "sha256": "eb6f780dbd989f94"
     },
     {
       "chemin": "data/vietnam/img/q6941045-320.avif",
@@ -8247,6 +10737,21 @@
       "sha256": "c2fcaa6344119e67"
     },
     {
+      "chemin": "data/vietnam/img/q7268821-320.avif",
+      "octets": 9001,
+      "sha256": "c53f945fd7a2a6ab"
+    },
+    {
+      "chemin": "data/vietnam/img/q7273080-320.avif",
+      "octets": 11287,
+      "sha256": "7d7e5bb271a20445"
+    },
+    {
+      "chemin": "data/vietnam/img/q7400088-320.avif",
+      "octets": 8552,
+      "sha256": "d6742f888a5eb3f1"
+    },
+    {
       "chemin": "data/vietnam/img/q7481070-320.avif",
       "octets": 11808,
       "sha256": "8e248fbee3dce384"
@@ -8262,9 +10767,34 @@
       "sha256": "07e5633e994c5a9c"
     },
     {
+      "chemin": "data/vietnam/img/q7680488-320.avif",
+      "octets": 7230,
+      "sha256": "a371b232dac6efd3"
+    },
+    {
       "chemin": "data/vietnam/img/q7682043-320.avif",
       "octets": 10483,
       "sha256": "5ef641360d96380d"
+    },
+    {
+      "chemin": "data/vietnam/img/q7698740-320.avif",
+      "octets": 8779,
+      "sha256": "786dcb54314ba90e"
+    },
+    {
+      "chemin": "data/vietnam/img/q770339-320.avif",
+      "octets": 4982,
+      "sha256": "72c3cd5f653c8780"
+    },
+    {
+      "chemin": "data/vietnam/img/q7799949-320.avif",
+      "octets": 9551,
+      "sha256": "fe625e470f629768"
+    },
+    {
+      "chemin": "data/vietnam/img/q7818615-320.avif",
+      "octets": 9238,
+      "sha256": "7c5f7a75bdd77ead"
     },
     {
       "chemin": "data/vietnam/img/q7818621-320.avif",
@@ -8282,9 +10812,29 @@
       "sha256": "2d7377308122ad51"
     },
     {
+      "chemin": "data/vietnam/img/q7847137-320.avif",
+      "octets": 8562,
+      "sha256": "044334135a5c630c"
+    },
+    {
+      "chemin": "data/vietnam/img/q7849235-320.avif",
+      "octets": 11771,
+      "sha256": "810adffd5ef90609"
+    },
+    {
+      "chemin": "data/vietnam/img/q7850514-320.avif",
+      "octets": 7400,
+      "sha256": "c9624cee4eb4b5e2"
+    },
+    {
       "chemin": "data/vietnam/img/q7928536-320.avif",
       "octets": 9896,
       "sha256": "453a57233c08616d"
+    },
+    {
+      "chemin": "data/vietnam/img/q7932538-320.avif",
+      "octets": 11351,
+      "sha256": "d3e5b929f1142443"
     },
     {
       "chemin": "data/vietnam/img/q7932540-320.avif",
@@ -8295,6 +10845,36 @@
       "chemin": "data/vietnam/img/q798059-320.avif",
       "octets": 7908,
       "sha256": "603fa72d1ba96757"
+    },
+    {
+      "chemin": "data/vietnam/img/q8052668-320.avif",
+      "octets": 6148,
+      "sha256": "5b5b90fff3030252"
+    },
+    {
+      "chemin": "data/vietnam/img/q8079932-320.avif",
+      "octets": 6087,
+      "sha256": "6190e79128e2aa03"
+    },
+    {
+      "chemin": "data/vietnam/img/q8079949-320.avif",
+      "octets": 7206,
+      "sha256": "4e1280063d3e762e"
+    },
+    {
+      "chemin": "data/vietnam/img/q85597599-320.avif",
+      "octets": 10534,
+      "sha256": "08afe1f004820854"
+    },
+    {
+      "chemin": "data/vietnam/img/q86010735-320.avif",
+      "octets": 5263,
+      "sha256": "9c89ce31008bb4e4"
+    },
+    {
+      "chemin": "data/vietnam/img/q86010738-320.avif",
+      "octets": 10530,
+      "sha256": "b661dba5d9e558b8"
     },
     {
       "chemin": "data/vietnam/img/q864767-320.avif",
@@ -8327,6 +10907,21 @@
       "sha256": "f06c7698e05d1a5a"
     },
     {
+      "chemin": "data/vietnam/img/q89576998-320.avif",
+      "octets": 6385,
+      "sha256": "867a42e9b0b0f888"
+    },
+    {
+      "chemin": "data/vietnam/img/q9010921-320.avif",
+      "octets": 8443,
+      "sha256": "8adeaa2addbadd2f"
+    },
+    {
+      "chemin": "data/vietnam/img/q944021-320.avif",
+      "octets": 7696,
+      "sha256": "ecd3aa8eaa51edd9"
+    },
+    {
       "chemin": "data/vietnam/img/q975568-1600.avif",
       "octets": 176418,
       "sha256": "e607a34aabbf313b"
@@ -8342,26 +10937,41 @@
       "sha256": "1b0db896afa0ad7b"
     },
     {
+      "chemin": "data/vietnam/img/q98137184-320.avif",
+      "octets": 5670,
+      "sha256": "e885fda35e38dbd1"
+    },
+    {
+      "chemin": "data/vietnam/img/q993402-320.avif",
+      "octets": 4742,
+      "sha256": "967e2c603ed29744"
+    },
+    {
+      "chemin": "data/vietnam/img/q993402-800.avif",
+      "octets": 8192,
+      "sha256": "487b8497edef28f1"
+    },
+    {
       "chemin": "data/vietnam/meta.json",
-      "octets": 840,
-      "sha256": "fd50a22fcd81d24a"
+      "octets": 862,
+      "sha256": "a1430a4e72501e18"
     },
     {
       "chemin": "data/vietnam/offline-tiles.json",
-      "octets": 147363,
-      "sha256": "39e51fc32adcb8f0"
+      "octets": 147033,
+      "sha256": "7b05384bf4c4bfcb"
     },
     {
       "chemin": "data/vietnam/poi-full.json",
-      "octets": 220931,
-      "sha256": "da184e69d8ff82d7"
+      "octets": 357502,
+      "sha256": "487ccb1b14cac5d9"
     },
     {
       "chemin": "data/vietnam/poi-lite.json",
-      "octets": 76562,
-      "sha256": "2c42dde228cd1a77"
+      "octets": 84387,
+      "sha256": "04712117ea723702"
     }
   ],
-  "total_octets": 50866961,
+  "total_octets": 56616798,
   "version": "2026-12-11"
 }

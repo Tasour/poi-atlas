@@ -1192,3 +1192,31 @@ body.avec-nav-flottante .filtres {
   color: var(--accent);
   cursor: pointer;
 }
+
+/* Minimap : situer la vue dans le pays, sans seconde instance de carte. */
+.minimap {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  z-index: 2;
+  width: 140px;
+  height: 100px;
+  margin: 0;
+  padding: 6px;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  border: 1px solid var(--bord);
+  border-radius: var(--r2);
+  color: var(--encre);
+  pointer-events: none;
+}
+
+.minimap svg {
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 767px) {
+  .minimap {
+    display: none;
+  }
+}

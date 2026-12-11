@@ -775,6 +775,16 @@
       "tier": "B"
     },
     {
+      "cat": "memoire",
+      "coord": [
+        104.902,
+        11.4844
+      ],
+      "id": "Q134721311",
+      "nom": "Cambodian Memorial Sites: From centres of repression to places of peace and r…",
+      "tier": "B"
+    },
+    {
       "cat": "patrimoine",
       "coord": [
         103.1001,
@@ -8229,36 +8239,6 @@
       ],
       "id": "osm:node/2523368438",
       "nom": "Soksabike Tours",
-      "tier": "C"
-    },
-    {
-      "cat": "site_archeo",
-      "coord": [
-        13.4409,
-        103.8591
-      ],
-      "id": "Q2397751",
-      "nom": "Angkor",
-      "tier": "A"
-    },
-    {
-      "cat": "memoire",
-      "coord": [
-        11.4844,
-        104.902
-      ],
-      "id": "Q134721311",
-      "nom": "Cambodian Memorial Sites: From centres of repression to places of peace and r…",
-      "tier": "A"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        103.7344,
-        10.5064
-      ],
-      "id": "Q4930573",
-      "nom": "parc national de Ream",
       "tier": "C"
     }
   ],

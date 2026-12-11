@@ -1,7 +1,7 @@
 {
  "genere_le": "2026-12-11",
  "slug": "malaisie",
- "complet": true,
+ "complet": false,
  "lignes": [
   {
    "id": "unesco",
@@ -15,9 +15,23 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "201/201",
-   "ok": true,
-   "detail": []
+   "valeur": "188/201",
+   "ok": false,
+   "detail": [
+    "absente : Tokong Sam Sing Kung (Q14912624, 5 éditions)",
+    "absente : St. Michael's and All Angels Church, Sandakan (Q14912503, 6 éditions)",
+    "absente : Muzium Labuan (Q25480154, 5 éditions)",
+    "absente : Muzium Chimney (Q27648891, 5 éditions)",
+    "absente : Taman Negara Bako (Q370159, 19 éditions)",
+    "absente : Taman Laut Pulau Penyu (Q2780219, 14 éditions)",
+    "absente : Pulau Tiga National Park (Q7259254, 8 éditions)",
+    "absente : Taman Negara Similajau (Q7446382, 6 éditions)",
+    "absente : Taman Peringatan Sandakan (Q2799368, 7 éditions)",
+    "absente : Tanah Perkuburan Perang Labuan (Q6467670, 6 éditions)",
+    "absente : Museum Huta Bolon Simanindo (Q24929048, 6 éditions)",
+    "absente : Muzium Teknologi Melayu (Q2755110, 8 éditions)",
+    "absente : Patung Sigale Gale (Q7511905, 5 éditions)"
+   ]
   },
   {
    "id": "saturation",
@@ -31,7 +45,7 @@
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "172/172 (100 %)",
+   "valeur": "152/152 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -39,19 +53,19 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "144/172 (84 %)",
+   "valeur": "131/152 (86 %)",
    "ok": true,
    "detail": [
     "sans image sur Commons : Station",
     "sans image sur Commons : parc national de Batang Ai",
     "sans image sur Commons : Pantai Morib",
     "sans image sur Commons : Sunset",
-    "sans image sur Commons : Fish",
     "sans image sur Commons : Globe",
     "sans image sur Commons : Bukit Kutu",
     "sans image sur Commons : Air Terjun Kanching",
     "sans image sur Commons : Lata Berkoh",
-    "sans image sur Commons : Zoo Taiping"
+    "sans image sur Commons : Zoo Taiping",
+    "sans image sur Commons : Pasir Panjang"
    ]
   },
   {
@@ -83,13 +97,13 @@
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 40,
+   "valeur": 462,
    "exemple": [
-    "A' Famosa Resort",
-    "Muzium Numismatik Maybank",
-    "Muzium Matawang Bank Negara",
-    "Muzium Petroleum",
-    "Muzium Memorial Hospital Lau King Howe"
+    "Tokong Sam Sing Kung",
+    "Katedral St Joseph Miri",
+    "Lin Je Kong Temple",
+    "St. Michael's and All Angels Church, Sandakan",
+    "Blessed Sacrament Church"
    ]
   },
   {

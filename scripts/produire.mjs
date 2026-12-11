@@ -18,7 +18,7 @@ import { scorePopularite, foule, vuesEntite } from '../tools/pageviews.mjs';
 import { categorie, nomExploitable } from '../tools/categories.mjs';
 import { editeurDe } from '../tools/crawler.mjs';
 import { validateWith } from './validate.mjs';
-import { polygonPays, filtrerParFrontieres } from '../tools/frontieres.mjs';
+import { polygonPays, filtrerParFrontieres, statutPoint } from '../tools/frontieres.mjs';
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -386,20 +386,50 @@ console.log(`seuils A ≥ ${seuils.A} · B ≥ ${seuils.B}`);
 const RETENUS = Number.isFinite(top) ? avecVues.slice(0, top) : avecVues;
 
 // ---------------------------------------------------------------- frontières
+
+let coordsReparees = 0;
 // Un rectangle ne distingue pas un temple à 2 km en Thaïlande d'un temple cambodgien.
 // Trois statuts, et les exclus sont listés avec leur distance — contestables.
+// Le fond local ne contient que quatre pays : on y ajoute le fond mondial, sinon le filtre
+// frontières tombe en mode « pas de polygone, je laisse tout passer » — mesuré sur la
+// Malaisie, dont les points indonésiens étaient publiés.
 const basemap = JSON.parse(
   readFileSync(join(RACINE, 'app', 'basemap', 'cambodge-natural-earth.geojson'), 'utf8'),
 );
+try {
+  const monde = JSON.parse(readFileSync(join(RACINE, 'app', 'basemap', 'monde.geojson'), 'utf8'));
+  basemap.features.push(...monde.features.filter((f) => f.properties?.kind === 'pays'));
+} catch {
+  console.warn('⚠ fond mondial absent : seuls les pays voisins seront filtrés');
+}
 const nomPays = masterPaysNom(run);
 const polys = polygonPays(basemap, nomPays);
+// Une coordonnée [lat, lon] passe parfois la bbox (lat et lon tombent tous deux dans
+// l'intervalle) mais place le lieu à 15 000 km : c'est le polygone qui tranche.
+// On essaie l'inversion avant de déclarer le point hors du pays.
+const retenusRepares = RETENUS.map((e) => {
+  if (!Array.isArray(e.coord) || !polys?.length) return e;
+  const st = statutPoint(e.coord, polys, { margeExterieureKm: 3 });
+  if (st.statut !== 'hors') return e;
+  const inverse = [e.coord[1], e.coord[0]];
+  const st2 = statutPoint(inverse, polys, { margeExterieureKm: 3 });
+  if (st2.statut === 'hors') return e;
+  coordsReparees += 1;
+  return { ...e, coord: inverse };
+});
+
 const frontiere = filtrerParFrontieres(
-  RETENUS.map((e) => ({ ...e, tier: 'C' })),
+  retenusRepares.map((e) => ({ ...e, tier: 'C' })),
   polys,
   { margeKm: 2 },
 );
 if (!polys) {
-  console.warn(`⚠ polygone de « ${nomPays} » absent du fond : filtre frontières inactif`);
+  // publier sans filtre, c'est publier des points d'un autre pays en silence
+  console.error(
+    `✗ polygone de « ${nomPays} » introuvable : publication refusée. ` +
+      'Ajoute le pays au fond (tools/basemap-monde.mjs) puis relance.',
+  );
+  process.exit(1);
 } else {
   console.log(
     `frontières : ${frontiere.compteurs.gardes} dans le pays · ` +
@@ -418,6 +448,21 @@ const RETENUS_FRONT = new Set(frontiere.gardes.map((e) => e.id));
 
 const pois = [];
 const vus = new Set();
+
+/** Une coordonnée [lat, lon] est une erreur fréquente des sources ; la bbox la révèle. */
+function reparerCoord(c) {
+  if (!Array.isArray(c) || c.length !== 2) return c;
+  const [a, b] = c;
+  const bbox = pool.bbox ?? null;
+  const dansBbox = (x, y) => !bbox || (x >= bbox[0] && x <= bbox[2] && y >= bbox[1] && y <= bbox[3]);
+  if (dansBbox(a, b)) return c;
+  // on essaie l'inversion : si elle tombe dans le pays et l'original non, c'est une inversion
+  if (dansBbox(b, a)) {
+    coordsReparees += 1;
+    return [b, a];
+  }
+  return c;
+}
 let ecartes = 0;
 let horsFrontieres = 0;
 
@@ -491,7 +536,14 @@ for (const e of RETENUS) {
     cat: categorie(e.nom),
     tier,
     score: e.score,
-    ...(e.coord ? { coord: [Number(e.coord[0].toFixed(4)), Number(e.coord[1].toFixed(4))] } : {}),
+    ...(e.coord
+      ? {
+          coord: (() => {
+            const c = reparerCoord(e.coord);
+            return [Number(c[0].toFixed(4)), Number(c[1].toFixed(4))];
+          })(),
+        }
+      : {}),
     ...(media ? { media_src: media } : {}),
     ...(resume
       ? { resume: resume.resume, resume_src: { lang: resume.lang ?? 'fr', url: resume.url, licence: 'CC BY-SA 4.0' } }
@@ -513,6 +565,27 @@ for (const e of RETENUS) {
     verifie: new Date().toISOString().slice(0, 10),
   });
 }
+
+/**
+ * Un site UNESCO est dans son pays par définition : on le teste sur la **bbox**, pas sur le
+ * polygone 1:110m, qui ne couvre pas les baies ni les îles (mesuré : la baie d'Along était
+ * écartée comme « hors pays »).
+ */
+const dansBboxPays = (coord) => {
+  if (!Array.isArray(coord)) return true;
+  if (!polys?.length) return true;
+  // 60 km de tolérance : une baie ou un site insulaire est légitimement « au large » du
+  // trait de côte 1:110m, alors qu'un site d'un autre pays est à des centaines de km.
+  const st = statutPoint(coord, polys, { margeExterieureKm: 60 });
+  return st.statut !== 'hors';
+};
+
+/** Un point est-il dans le pays ? Sert aux entités ajoutées après le filtre. */
+const dansPays = (coord) => {
+  if (!Array.isArray(coord)) return true;
+  if (!polys?.length) return true;
+  return statutPoint(coord, polys, { margeExterieureKm: 3 }).statut !== 'hors';
+};
 
 // ---------------------------------------------------------------- UNESCO garanti
 // Mesuré : sur douze sites thaïlandais, deux seulement étaient publiés — les entités
@@ -539,6 +612,12 @@ for (const e of RETENUS) {
   let ajoutes = 0;
   for (const u of fiche?.unesco ?? []) {
     if (!Array.isArray(u.coord) || couvert(u)) continue;
+    if (!dansBboxPays(u.coord) && !dansBboxPays([u.coord[1], u.coord[0]])) {
+      console.warn(`  UNESCO écarté (hors bbox du pays) : ${u.nom}`);
+      continue;
+    }
+    // coordonnée inversée à la source : on la remet d'aplomb plutôt que de la publier fausse
+    if (!dansBboxPays(u.coord)) u.coord = [u.coord[1], u.coord[0]];
     const nom = u.nom.length > 80 ? `${u.nom.slice(0, 77).trimEnd()}…` : u.nom;
     const enrichi = enrichissements.get(u.qid ?? u.id) ?? {};
     pois.push({
@@ -571,6 +650,7 @@ for (const e of RETENUS) {
   let ajoutes = 0;
   for (const e of admis) {
     if ((e.sitelinks ?? 0) < 5) continue;
+    if (Array.isArray(e.coord) && !dansPays(e.coord)) continue;
     if (pois.some((p) => p.id === e.id)) continue;
     if (!Array.isArray(e.coord)) continue;
     const nom = String(e.nom ?? '').slice(0, 80);
@@ -657,6 +737,7 @@ if (errors.length) {
 
 const parTier = (t) => pois.filter((p) => p.tier === t).length;
 console.log(`✓ ${fichierMaster} — ${pois.length} POI`);
+if (coordsReparees) console.log(`coordonnées inversées réparées : ${coordsReparees}`);
 console.log(`master : ${pois.length} POI (${parTier('A')} A, ${parTier('B')} B, ${parTier('C')} C)`);
 if (ecartes) console.log(`écartés (nom générique, identifiant ou doublon) : ${ecartes}`);
 if (horsFrontieres) console.log(`écartés (hors frontières) : ${horsFrontieres}`);

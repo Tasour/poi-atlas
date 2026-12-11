@@ -7,36 +7,15 @@
         107.6,
         14.7
       ],
-      "count": 807,
+      "count": 805,
       "cover": "img/q43473-800.avif",
-      "invalide": {
-        "entites": 807,
-        "exemples": [
-          {
-            "distance_km": 13840.7,
-            "id": "Q2397751",
-            "nom": "Angkor"
-          },
-          {
-            "distance_km": 14070.8,
-            "id": "Q134721311",
-            "nom": "Cambodian Memorial Sites: From centres of repression to places of peace and r…"
-          },
-          {
-            "distance_km": 3.2,
-            "id": "Q4930573",
-            "nom": "parc national de Ream"
-          }
-        ],
-        "hors_pays": 3
-      },
       "maj": "2026-12-11",
       "nom": "Cambodge",
       "slug": "cambodge",
       "tiers": {
-        "A": 26,
-        "B": 77,
-        "C": 704
+        "A": 24,
+        "B": 78,
+        "C": 703
       }
     },
     {
@@ -46,36 +25,15 @@
         107.7,
         22.5
       ],
-      "count": 53,
+      "count": 51,
       "cover": "img/q870258-800.avif",
-      "invalide": {
-        "entites": 53,
-        "exemples": [
-          {
-            "distance_km": 12657.8,
-            "id": "Q5765542",
-            "nom": "Hin Nam No National Protected Area"
-          },
-          {
-            "distance_km": 12180.8,
-            "id": "Q190165",
-            "nom": "Luang Prabang"
-          },
-          {
-            "distance_km": 12670,
-            "id": "Q23513",
-            "nom": "parc national de Phong Nha-Kẻ Bàng"
-          }
-        ],
-        "hors_pays": 5
-      },
       "maj": "2026-12-11",
       "nom": "Laos",
       "slug": "laos",
       "tiers": {
-        "A": 4,
-        "B": 6,
-        "C": 43
+        "A": 2,
+        "B": 8,
+        "C": 41
       }
     },
     {
@@ -85,15 +43,15 @@
         119.4699634,
         8.3801468
       ],
-      "count": 1628,
-      "cover": "img/q19646340-800.avif",
+      "count": 1215,
+      "cover": "img/q687629-800.avif",
       "maj": "2026-12-11",
       "nom": "Malaisie",
       "slug": "malaisie",
       "tiers": {
-        "A": 14,
-        "B": 135,
-        "C": 1479
+        "A": 13,
+        "B": 139,
+        "C": 1063
       }
     },
     {
@@ -109,22 +67,22 @@
         "entites": 1664,
         "exemples": [
           {
-            "distance_km": 29.9,
-            "id": "Q1255783",
-            "nom": "parc national de Mu Ko Ang Thong"
+            "distance_km": 54.9,
+            "id": "Q25046183",
+            "nom": "Mu Ko Surin National Park"
           },
           {
-            "distance_km": 18.2,
-            "id": "Q1463394",
-            "nom": "parc national de Mu Ko Phetra"
+            "distance_km": 118.5,
+            "id": "Q2671098",
+            "nom": "Pak Ou Caves"
           },
           {
-            "distance_km": 3.6,
-            "id": "Q1551842",
-            "nom": "parc national de Khao Laem Ya - Mu Ko Samet"
+            "distance_km": 84.7,
+            "id": "Q2584261",
+            "nom": "Kuang Si"
           }
         ],
-        "hors_pays": 15
+        "hors_pays": 11
       },
       "maj": "2026-12-11",
       "nom": "Thaïlande",
@@ -142,36 +100,15 @@
         109.5,
         23.4
       ],
-      "count": 406,
+      "count": 402,
       "cover": "img/q23513-800.avif",
-      "invalide": {
-        "entites": 406,
-        "exemples": [
-          {
-            "distance_km": 12541.3,
-            "id": "Q190128",
-            "nom": "baie d'Along"
-          },
-          {
-            "distance_km": 12531.7,
-            "id": "Q993402",
-            "nom": "Cat Ba"
-          },
-          {
-            "distance_km": 12982.2,
-            "id": "Q36160",
-            "nom": "Hội An"
-          }
-        ],
-        "hors_pays": 8
-      },
       "maj": "2026-12-11",
       "nom": "Viêt Nam",
       "slug": "vietnam",
       "tiers": {
-        "A": 11,
-        "B": 31,
-        "C": 364
+        "A": 9,
+        "B": 34,
+        "C": 359
       }
     }
   ],

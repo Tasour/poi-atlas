@@ -1032,6 +1032,12 @@
         "thumb": "img/q1015194-320.avif"
       },
       "nom": "Roluos",
+      "resume": "Roluos is a Cambodian archeological site The consisting a group of early Khmer Hindu temples located near Siem Reap, Cambodia. Dating mainly from the 9th century, they formed part of Hariharalaya, an early capital of the Khmer Empire under the reigns of Jayavarman II and Indravarman I. The complex includes Bakong, Preah Ko and Lolei.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Roluos_(temples)"
+      },
       "score": 7.16,
       "tier": "B",
       "trace": {
@@ -1908,6 +1914,12 @@
         "thumb": "img/q1628273-320.avif"
       },
       "nom": "Phnom Chisor",
+      "resume": "Phnom Chisor is a mountain that stands at 133-metres tall within Dok Por village, of Rovieng commune, Samraŏng District, Takéo Province, Cambodia. It lies about 42 km south of Phnom Penh and 27 km north of The town of Takeo or lesser known as Doun Kaev. The Ministry of Culture and Fine Art are preparing documents to nominate the site in the list of UNESCO world heritage, yet currently is not on the list as of now.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Phnom_Chisor"
+      },
       "score": 5.02,
       "tier": "B",
       "trace": {
@@ -2039,6 +2051,12 @@
       "foule": "modéré",
       "id": "Q7186565",
       "nom": "Phnom Chhnork",
+      "resume": "Phnom Chhnork is a Hindu cave temple in Kampot Province, southern Cambodia, located about 5 miles (8.0 km) north-east of Kampot. The temple was built in the 7th century from Funan brick and is dedicated to Shiva. It is accessed via stone steps.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Phnom_Chhnork"
+      },
       "score": 4.89,
       "tier": "B",
       "trace": {
@@ -2319,6 +2337,12 @@
         "thumb": "img/q15530942-320.avif"
       },
       "nom": "Ta Prohm Kel",
+      "resume": "Ta Prohm Kel or Prohm Kel is a small ruined sandstone monument in Angkor archaeological park, Siem Reap province, Cambodia.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Ta_Prohm_Kel"
+      },
       "score": 4.2,
       "tier": "B",
       "trace": {
@@ -2354,6 +2378,12 @@
         "thumb": "img/q4930565-320.avif"
       },
       "nom": "Bou Sra Waterfall",
+      "resume": "Bou Sra Waterfall, also referred to as Bousra, Bu Sra, Busra or Boo Sra Waterfall, is a scenic waterfall now located in Bousra Eco Park, Pech Chreada District, Mondulkiri Province, Cambodia, about 43 kilometers from the provincial town of Sen Monorom and just 15 kilometers from the Vietnamese border. Considered one of Cambodia's most famous tourist attractions, Bou Sra is popular due to its triple-tier drop. Previously, Bou Sra could only be viewed on ground level. However, with recent additions of platforms, guests can now see the waterfall from higher elevations for a better view.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Bou_Sra_Waterfall"
+      },
       "score": 4.18,
       "tier": "B",
       "trace": {
@@ -2514,6 +2544,34 @@
         "pageviews_30j": 79,
         "sitelinks": 4
       },
+      "verifie": "2026-12-11"
+    },
+    {
+      "cat": "memoire",
+      "coord": [
+        104.902,
+        11.4844
+      ],
+      "foule": "modéré",
+      "id": "Q134721311",
+      "nom": "Cambodian Memorial Sites: From centres of repression to places of peace and r…",
+      "resume": "The Cambodian Memorial Sites: From centres of repression to places of peace and reflection is a UNESCO World Heritage Site which consists of the former M-13 prison, the Tuol Sleng Genocide Museum and the Choeung Ek Genocidal Center. These sites have been preserved and memorialized since the fall of the Khmer Rouge regime. They stand as testimony to the horrors carried out by the communist Khmer Rouge from 1975 to 1979. Formerly sites of mass detention, torture, and execution, these locations have been transformed into profound spaces of remembrance and learning. Today, they serve as solemn memorials to one of the 20th century’s most tragic genocides and offer opportunities for reflection, healing, and the pursuit of peace.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Cambodian_Memorial_Sites"
+      },
+      "score": 3.88,
+      "tier": "B",
+      "trace": {
+        "domaines": 0,
+        "forums": 0,
+        "langues": 0,
+        "mentions": 0,
+        "pageviews_30j": 820,
+        "sitelinks": 40
+      },
+      "unesco": true,
       "verifie": "2026-12-11"
     },
     {
@@ -2809,6 +2867,12 @@
         "thumb": "img/q5025146-320.avif"
       },
       "nom": "village culturel Cambodgien",
+      "resume": "Cambodian Cultural Village was a theme park and cultural museum in Siem Reap, Cambodia. It was located on road no. 6, three kilometres (1.9 mi) from the airport, six kilometres (3.7 mi) from the town and five kilometres (3.1 mi) from the famous Angkor Wat temple complex.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Cambodian_Cultural_Village"
+      },
       "score": 3.35,
       "tier": "B",
       "trace": {
@@ -2841,6 +2905,12 @@
         "thumb": "img/q1108673-320.avif"
       },
       "nom": "Monument de l'indépendance, Phnom Penh",
+      "resume": "The Independence Monument in Phnom Penh, capital of Cambodia, was built in 1958 to memorialise Cambodia's independence from France in 1953. It stands on a roundabout in the intersection of Norodom Boulevard and Sihanouk Boulevard in the centre of the city. It is in the form of a lotus-shaped stupa, of the style seen at the temple at Banteay Srei and other Khmer historical sites. The Independence Monument was designed by the Cambodian architect Vann Molyvann, who was “personally selected and instructed” by Prince Norodom Sihanouk on how it should look like, combining “the religious and the secular.” It stands 37 metres tall.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Independence_Monument_(Cambodia)"
+      },
       "score": 3.25,
       "tier": "B",
       "trace": {
@@ -2920,6 +2990,12 @@
       "foule": "modéré",
       "id": "Q78150582",
       "nom": "Prasat Prei Monti",
+      "resume": "Prasat Prei Monti is an early Angkorian site in the Roluos group of monuments near Siem Reap, Cambodia. Archaeological evidence identifies it as the royal palace precinct of Hariharālaya, the first Angkorian capital under King Indravarman I. The site consists of a large moated enclosure with three brick towers on a sandstone platform and traces of wooden structures. Excavations have also uncovered some of the earliest imported ceramics in Angkor, indicating Cambodia’s integration into long-distance trade networks during the ninth century. Remote sensing has shown that Prei Monti was part of Hariharālaya’s water-management system, linking it to the Indratataka reservoir and the wider hydraulic city.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Prasat_Prei_Monti"
+      },
       "score": 3.15,
       "tier": "B",
       "trace": {
@@ -2952,6 +3028,12 @@
         "thumb": "img/q986338-320.avif"
       },
       "nom": "Angkor Borei and Phnom Da",
+      "resume": "The ancient Funan sites of Angkor Borei and Phnom Da are located in the Angkor Borei District, Takéo Province, of southern Cambodia. They are both in the southern part of Cambodia, about 10 kilometres (6.2 mi) from the western split of Mekong river delta, 150 kilometres (93 mi) from the seacoast, near the Vietnam border and the Óc Eo site. The Angkor Borei site was likely an early capital and a region where southeast Asian culture and arts fused in the ancient times. Archaeological excavations have yielded items that are carbon dated to roughly 1523 BC and thereafter, many related to early Buddhism and Hinduism, confirming a continuous human settlement at least for some 500 years. They contain the earliest known dated Khmer inscriptions as well as what may be the earliest tradition of Khmer sculpture.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Angkor_Borei_and_Phnom_Da"
+      },
       "score": 3.12,
       "tier": "B",
       "trace": {
@@ -3009,6 +3091,12 @@
         "thumb": "img/q28146533-320.avif"
       },
       "nom": "Banteay Srey Butterfly Centre",
+      "resume": "Banteay Srey Butterfly Centre is a butterfly zoo near Siem Reap, Cambodia. Founded in 2009, it is the largest enclosed butterfly centre in Southeast Asia. The centre is sometimes referred to as the Angkor Butterfly Center.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Banteay_Srey_Butterfly_Centre"
+      },
       "score": 3.03,
       "tier": "B",
       "trace": {
@@ -3186,6 +3274,12 @@
       "foule": "confidentiel",
       "id": "Q107584119",
       "nom": "Angkor Borei Museum",
+      "resume": "The Angkor Borei Museum is a museum located in Angkor Borei, Cambodia. The museum is dedicated to preserving historical artifacts of Cambodian civilization.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Angkor_Borei_Museum"
+      },
       "score": 2.82,
       "tier": "B",
       "trace": {
@@ -3647,6 +3741,12 @@
         "thumb": "img/q85802366-320.avif"
       },
       "nom": "Southern Cardamom National Park",
+      "resume": "Southern Cardamom National Park is a national park in Cambodia. The protection was established on 9 May 2016 and covers 4,104 km2 (1,585 sq mi) in the southern parts of the Cardamom Mountains. The national park is administratively divided into three sectors; Western Sector, Central Sector and Eastern Sector.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Southern_Cardamom_National_Park"
+      },
       "score": 2.4,
       "tier": "C",
       "trace": {
@@ -3715,6 +3815,12 @@
       "foule": "confidentiel",
       "id": "Q111170133",
       "nom": "Angkor Panorama Museum",
+      "resume": "The Angkor Panorama Museum is a museum in Siem Reap, Cambodia. The museum is dedicated to show the history of ancient temples in Cambodia.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Angkor_Panorama_Museum"
+      },
       "score": 2.27,
       "tier": "C",
       "trace": {
@@ -3746,6 +3852,12 @@
         "thumb": "img/q5025211-320.avif"
       },
       "nom": "Monument de l'amitié khméro-vietnamienne",
+      "resume": "The Cambodia–Vietnam Friendship Monument in Phnom Penh, capital of Cambodia, is a large concrete monument commemorating the former alliance between Vietnam and Cambodia. It was built in 1979 by the communist regime that took power after the Cambodian-Vietnamese War, which overthrew the Khmer Rouge regime.\nThe monument is located at the Botum Park near the centre of Phnom Penh not far from the Royal Palace. It features heroic statues of Vietnamese and Cambodian soldiers in the \"Socialist realist\" style developed in the Soviet Union in the 1930s, together with images of a woman and baby representing Cambodian civilians. The monument is in a popular park in the middle of the city.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Cambodia%E2%80%93Vietnam_Friendship_Monument"
+      },
       "score": 2.26,
       "tier": "C",
       "trace": {
@@ -3804,6 +3916,12 @@
         "thumb": "img/q24745-320.avif"
       },
       "nom": "Kbal Chhay Waterfall",
+      "resume": "Kbal Chhay Waterfall is a waterfall approximately 7 km from the city of Sihanoukville in south-west Cambodia and then a further 9 km along a red dust track.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Kbal_Chhay_Waterfall"
+      },
       "score": 2.17,
       "tier": "C",
       "trace": {
@@ -3832,6 +3950,12 @@
         "thumb": "img/q21575029-320.avif"
       },
       "nom": "War Museum Cambodia",
+      "resume": "The War Museum Cambodia is located at Siem Reap in Cambodia, near National Highway No. 6 between the city of Siem Reap and the International Airport. \nThe purpose of this museum is to keep the memory of the civil war in the history of Cambodia alive and to preserve the unique collection for posterity.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/War_Museum_Cambodia"
+      },
       "score": 2.15,
       "tier": "C",
       "trace": {
@@ -3894,6 +4018,12 @@
         "thumb": "img/q7186581-320.avif"
       },
       "nom": "Phnom Sorsia",
+      "resume": "Phnom Sorsia is a Buddhist hill complex in Kampot Province, southern Cambodia. It contains Buddhist cultural features approached by a staircase and a complex of karst caves. One cave, Rung Damrey Saa, has a stalagmite resembling the head of an elephant; another has a bat colony. The gateway to the caves is marked by a pagoda, approximately 1 kilometre (0.6 mi) from the main road.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Phnom_Sorsia"
+      },
       "score": 2.08,
       "tier": "C",
       "trace": {
@@ -3922,6 +4052,12 @@
         "thumb": "img/q11335399-320.avif"
       },
       "nom": "Prasat Bei",
+      "resume": "Prasat Bei is a temple with three brick towers in a north-south row, facing to the east, and standing on a laterite platform. The central tower contained a linga; the flanking towers reach no higher than the doorways. Only the lintels of the central and south towers were carved, both showing Indra on the elephant Airavata.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Prasat_Bei"
+      },
       "score": 2.07,
       "tier": "C",
       "trace": {
@@ -3953,6 +4089,12 @@
         "thumb": "img/q2107828-320.avif"
       },
       "nom": "Prasat Chrung",
+      "resume": "Prasat Chrung are temples that located at each corner of the Angkor Thom, on the earth embankment that reaches almost to the top of the walls, is a small temple known as Prasat Chrung in modern Khmer. These four sandstone temples, in the style of Bayon, were Buddhist and dedicated to the Bodhisatta Lokesvara, as was the Bayon and the city. Cross-shaped in plan and facing to the east side. The sanctuary surrounded by a tower and originally steles with a poem praising the king were housed in small adjacent structures. Each stele has four different authors. Today these are housed in the Conservation office. \nSome of the originally Buddhist pediments were defaced in the late 13th century during the reign of king Jayavarman VIII and the figure of the Buddha was transformed into a linga.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Prasat_Chrung"
+      },
       "score": 2.06,
       "tier": "C",
       "trace": {
@@ -3981,6 +4123,12 @@
         "thumb": "img/q7238482-320.avif"
       },
       "nom": "Prasat Kuh Nokor",
+      "resume": "Prasat Kuh Nokor or KuhNoKor Temple is a Buddhist temple in the village of Trodoc Poung, Pong Ror commune, in Baray District, in Kampong Thom Province, Cambodia. It was built in 10th -11th century by the king Suryavarman I (1002-1050). It is part of the pagoda Wat Kuh Nokor.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Prasat_Kuh_Nokor"
+      },
       "score": 1.99,
       "tier": "C",
       "trace": {
@@ -4263,6 +4411,12 @@
         "thumb": "img/q1794663-320.avif"
       },
       "nom": "Kutisvara",
+      "resume": "Kutisvara or Kdei So is a small brick temple consisting of three towers in ruined condition. It is the site of Kuti, mentioned in the stele of Sdok Kok Thom in connection with the 9th century of Jayavarman II. Besides, an inscription found on a stone reused for the building of Banteay Kdei next door mentions dedication to Shiva and the erection of two statues of Vishnu and Brahma by Shivacarya, one of Rajendravarman's priests in the 10th century.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Kutisvara"
+      },
       "score": 1.9,
       "tier": "C",
       "trace": {
@@ -4287,6 +4441,12 @@
       "foule": "confidentiel",
       "id": "Q17063809",
       "nom": "parc zoologique de Kampot",
+      "resume": "Kampot Zoo (Teuk Chhou Waterfall Crop Garden and Zoo) is about 10 km from the provincial town of Kampot, Cambodia. The Zoo was established in 1999, and opened in 2000 by senator Nhim Vanda, who as of 2014 owned it and Bayap Zoo in Prey Veng Province’s Kamchay Mear District.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Kampot_Zoo"
+      },
       "score": 1.88,
       "tier": "C",
       "trace": {
@@ -4308,6 +4468,12 @@
       "foule": "confidentiel",
       "id": "Q22159266",
       "nom": "Wat Kampong Tralach Leu",
+      "resume": "Wat Puthi Rokha Ram, also known as Wat Kampong Tralach Leu, is a historic Buddhist temple located in the village of Kampong Tralach district, Kampong Chhnang Province, Cambodia. Renowned as one of the oldest pagodas in the province, the temple is celebrated for its deep historical roots and its culturally significant 17th-century murals, which reflect Cambodia’s rich artistic heritage.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Wat_Kampong_Tralach_Leu"
+      },
       "score": 1.88,
       "tier": "C",
       "trace": {
@@ -4336,6 +4502,12 @@
         "thumb": "img/q16891436-320.avif"
       },
       "nom": "Freedom Park",
+      "resume": "Freedom Park, also known as Democracy Square, was a 8,000-square-kilometre (3,100 sq mi) plaza in downtown Phnom Penh, Cambodia. It was the site of a number of protests from the 1990s until the 2010s.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Freedom_Park_(Cambodia)"
+      },
       "score": 1.86,
       "tier": "C",
       "trace": {
@@ -4364,6 +4536,12 @@
         "thumb": "img/q40889217-320.avif"
       },
       "nom": "palais royal d'Angkor Thom",
+      "resume": "The Royal Palace was first built by king Suryavarman I and used continuously from the 11th to the late 16th century AD. During that period, the area was transformed and restored several times. Recent excavations have revealed many remains, such as a 10th-century temple which was built by a minister to Yasovarman I, was probably considered to be this minister's residence.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/The_Royal_Palace%2C_Angkor_Thom"
+      },
       "score": 1.86,
       "tier": "C",
       "trace": {
@@ -4392,6 +4570,12 @@
         "thumb": "img/q108032769-320.avif"
       },
       "nom": "Wat Vihear Suor",
+      "resume": "Wat Vihear Suor is a Theravada Buddhist temple located in Kandal Province, Cambodia. It was built on an older pre-Buddhist cult site belonging to the Angkor era.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Wat_Vihear_Suor"
+      },
       "score": 1.86,
       "tier": "C",
       "trace": {
@@ -4413,6 +4597,12 @@
       "foule": "confidentiel",
       "id": "Q107571076",
       "nom": "Preah Norodom Sihanouk-Angkor Museum",
+      "resume": "The Preah Norodom Sihanouk-Angkor Museum is a museum located in Siem Reap, Cambodia. The museum is dedicated to displaying exhibits on the history of Cambodia's civilization through various cultural and archaeological artifacts.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Preah_Norodom_Sihanouk-Angkor_Museum"
+      },
       "score": 1.83,
       "tier": "C",
       "trace": {
@@ -4454,6 +4644,12 @@
       "foule": "confidentiel",
       "id": "Q7410304",
       "nom": "Samrong Sen",
+      "resume": "Samrong Sen on the east bank of the Stueng Chinit River is a prehistoric archaeological site in the Kampong Chhnang Province, Cambodia. Consisting of a very large fluviatile shell midden, it flourished in particular from 1500 BC to 500 BC.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Samrong_Sen"
+      },
       "score": 1.8,
       "tier": "C",
       "trace": {
@@ -4475,6 +4671,12 @@
       "foule": "confidentiel",
       "id": "Q16253871",
       "nom": "Zoo de Bayap",
+      "resume": "Bayap Zoo is a zoo located in the Kamchay Mear District of Prey Veng Province, in Cambodia.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Bayap_Zoo"
+      },
       "score": 1.79,
       "tier": "C",
       "trace": {
@@ -4496,6 +4698,12 @@
       "foule": "confidentiel",
       "id": "Q126960054",
       "nom": "Koh Rong Marine National Park",
+      "resume": "Koh Rong Marine National Park is a national park in Preah Sihanouk province, Cambodia. Established in February 2018, it is the country's first marine national park. It covers 524 km2 of land and water within it, and encompasses the seven islands of the Koh Rong Archipelago; Koh Rong, Koh Rong Sanloem, Koh Oun, Koh Song Saa, Koh Tatiem, Koh Touch, Koh Manoa Krav and Koh Manoa Knong. The Ministry of Environment is the responsible governing agency.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Koh_Rong_Marine_National_Park"
+      },
       "score": 1.77,
       "tier": "C",
       "trace": {
@@ -4612,6 +4820,12 @@
       "foule": "confidentiel",
       "id": "Q136746706",
       "nom": "Preah Srey Içanavarman Museum of Economy and Money",
+      "resume": "Preah Srey Isanavarman Museum of Economy and Money, commonly known as the SOSORO Museum, is a museum in Phnom Penh, Cambodia, dedicated to the country's economic, monetary, and trade history. Owned, funded, and managed by the National Bank of Cambodia, it explores nearly 2,000 years of Cambodian history through the lens of economics and currency, highlighting interconnections between political, social, and geopolitical changes and monetary evolution. The museum's name honors King Isanavarman I, a 7th-century ruler of the Chenla kingdom, whose rare gold coin serves as a centerpiece exhibit.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Preah_Srey_Isanavarman_Museum_of_Economy_and_Money"
+      },
       "score": 1.64,
       "tier": "C",
       "trace": {
@@ -4633,6 +4847,12 @@
       "foule": "confidentiel",
       "id": "Q25679553",
       "nom": "Wat Svay Pope",
+      "resume": "Wat Svay Pope is a Theravada Buddhist temple located in Phnom Penh, Cambodia, and built in 1929.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Wat_Svay_Pope"
+      },
       "score": 1.59,
       "tier": "C",
       "trace": {
@@ -4734,6 +4954,12 @@
       "foule": "confidentiel",
       "id": "Q137756657",
       "nom": "O'Yadav National Park",
+      "resume": "O'Yadav National Park is a national park in northeastern Cambodia, in Ratanakiri province. It was established in 2016, and its boundaries were revised in 2023; the park covers 105,019 ha (1,050.19 km2).",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/O'Yadav_National_Park"
+      },
       "score": 1.55,
       "tier": "C",
       "trace": {
@@ -4755,6 +4981,12 @@
       "foule": "confidentiel",
       "id": "Q111950806",
       "nom": "Prohear, Cambodia",
+      "resume": "Prohear is an archaeological site from the Early Iron Age located in the Prey Veng province of Cambodia between the capital city of Phnom Penh and the border with Vietnam. By the time the site became known to archaeologists in 2007, it had been heavily looted and few archaeological materials remained. Prohear is known for its burials and uniquely rich array of grave goods including numerous precious metal artifacts. A number of the artifacts excavated at the site have contributed to the study of trade routes that connected Prohear to the rest of Southeast Asia.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Prohear%2C_Cambodia"
+      },
       "score": 1.5,
       "tier": "C",
       "trace": {
@@ -4776,6 +5008,12 @@
       "foule": "confidentiel",
       "id": "Q113317765",
       "nom": "Angkor Ceramic Museum at Tani",
+      "resume": "The Angkor Ceramic Museum at Tani is a museum located in Tani Village, Siem Reap, Cambodia. In 1990s, researchers have discovered some locations of Khmer ancient kiln in Angkor area. Excavation on the furnace structure, the process of ancient kiln and Khmer ceramics in Tani village began in 1996.\nAngkor Ceramic Museum at Tani is the first museum in Cambodia to be built on an archaeological site and opened in 2009. This museum provides important information about the daily life, trade, development of handicrafts and Khmer ceramics of ancestors during the Angkor period.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Angkor_Ceramic_Museum_at_Tani"
+      },
       "score": 1.47,
       "tier": "C",
       "trace": {
@@ -4797,6 +5035,12 @@
       "foule": "confidentiel",
       "id": "Q104870409",
       "nom": "Win-Win Memorial",
+      "resume": "The Win-Win Memorial, sometimes referred to as the Victory Monument, is a monument that marks the end of civil wars in Cambodia and through then Prime Minister Hun Sen's Win-Win policy. It was also inaugurated on 29 December 2018 by Sen to mark the end of the civil war 20 years ago. The monument stands on a 8 hectare plaza with eight pools, various sculptures, and the base is 117 meters, featuring bas-reliefs depicting the journey to peace. It cost $12 million and was designed in a modernist Khmer style architecture.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Win-Win_Memorial"
+      },
       "score": 1.47,
       "tier": "C",
       "trace": {
@@ -4818,6 +5062,12 @@
       "foule": "confidentiel",
       "id": "Q18388389",
       "nom": "Phum Snay",
+      "resume": "Phum Snay is an Iron Age archaeological site discovered in May 2000 in Preah Neat Prey District, Banteay Meanchey Province, Northwest Cambodia, around 80 km (50 mi) from the temple ruins of Angkor. The site was excavated between 2001 and 2003 by primary excavators Dougald O’Reilly of the Australian National University, Pheng Sitha and Thuy Chanthourn. The excavation was intended to discover more about Iron Age life in Cambodia.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Phum_Snay"
+      },
       "score": 1.38,
       "tier": "C",
       "trace": {
@@ -4839,6 +5089,12 @@
       "foule": "confidentiel",
       "id": "Q78717829",
       "nom": "Trapeang Phong Temple",
+      "resume": "The Trapeang Phong temple is an early Hindu temple that was built by King Jayavarman III in the middle of the 9th century. The temple, is made of a singular brick, is 7x7 meters in size and 16 meters in height.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Trapeang_Phong"
+      },
       "score": 1.38,
       "tier": "C",
       "trace": {
@@ -4894,6 +5150,12 @@
       "foule": "confidentiel",
       "id": "Q111953700",
       "nom": "Lovea",
+      "resume": "Lovea is a modern village and archaeological site located in the Puok district of Siem Reap province, Cambodia. Lovea's circular mound measures 210 metres (690 ft) north–south, and 312 metres (1,024 ft) east-west, and is notable for its two circular embankments or moats that surround the mound, an unusual habitation pattern in this part of Cambodia. The site was first identified and described by French archaeologist Louis Malleret in the 1950s. More recent archaeological excavations have identified burials and residential occupation. The site dates from the second century BCE through the Angkor period to the present day.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Lovea"
+      },
       "score": 1.37,
       "tier": "C",
       "trace": {
@@ -4942,6 +5204,12 @@
       "foule": "confidentiel",
       "id": "Q137654693",
       "nom": "Veun Sai-Siem Pang National Park",
+      "resume": "Veun Sai–Siem Pang National Park is a national park in northeastern Cambodia, in Ratanakiri province and Stung Treng province. It was established in 2016 and covers 57,469 ha (574.69 km2).",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Veun_Sai-Siem_Pang_National_Park"
+      },
       "score": 1.35,
       "tier": "C",
       "trace": {
@@ -5785,6 +6053,12 @@
       "foule": "confidentiel",
       "id": "Q107610480",
       "nom": "សារមន្ទីរ ខេត្តកំពង់ធំ",
+      "resume": "The Kampong Thom Museum is a museum located in Kampong Thom City, Cambodia. The museum is dedicated to displaying artifacts from the Kampong Thom Province.",
+      "resume_src": {
+        "lang": "en",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wikipedia.org/wiki/Kampong_Thom_Museum"
+      },
       "score": 0.78,
       "tier": "C",
       "trace": {
@@ -17817,68 +18091,6 @@
         "langues": 0,
         "mentions": 0,
         "sitelinks": 0
-      },
-      "verifie": "2026-12-11"
-    },
-    {
-      "cat": "site_archeo",
-      "coord": [
-        13.4409,
-        103.8591
-      ],
-      "foule": "très fréquenté",
-      "id": "Q2397751",
-      "nom": "Angkor",
-      "score": 7.3,
-      "tier": "A",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "unesco": true,
-      "verifie": "2026-12-11"
-    },
-    {
-      "cat": "memoire",
-      "coord": [
-        11.4844,
-        104.902
-      ],
-      "foule": "très fréquenté",
-      "id": "Q134721311",
-      "nom": "Cambodian Memorial Sites: From centres of repression to places of peace and r…",
-      "score": 7.3,
-      "tier": "A",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 0,
-        "sitelinks": 0
-      },
-      "unesco": true,
-      "verifie": "2026-12-11"
-    },
-    {
-      "cat": "nature",
-      "coord": [
-        103.7344,
-        10.5064
-      ],
-      "foule": "confidentiel",
-      "id": "Q4930573",
-      "nom": "parc national de Ream",
-      "score": 1.95,
-      "tier": "C",
-      "trace": {
-        "domaines": 0,
-        "forums": 0,
-        "langues": 1,
-        "mentions": 0,
-        "sitelinks": 19
       },
       "verifie": "2026-12-11"
     }

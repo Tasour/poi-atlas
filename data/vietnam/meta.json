@@ -7,6 +7,7 @@
   ],
   "genere_le": "2026-12-11",
   "nom": "Viêt Nam",
+  "nom_en": "Vietnam",
   "packs": [
     {
       "count": 1324,
@@ -33,7 +34,7 @@
       "z_min": 6
     },
     {
-      "count": 1101,
+      "count": 1087,
       "id": "zones",
       "z_max": 14,
       "z_min": 12
@@ -42,16 +43,16 @@
   "slug": "vietnam",
   "stats": {
     "sans_coord": 0,
-    "sans_media": 330,
-    "sans_resume": 343,
+    "sans_media": 117,
+    "sans_resume": 182,
     "tiers": {
-      "A": 11,
-      "B": 31,
-      "C": 364
+      "A": 9,
+      "B": 34,
+      "C": 359
     },
-    "total": 406,
-    "unesco": 3
+    "total": 402,
+    "unesco": 4
   },
-  "tuiles_total": 6397,
+  "tuiles_total": 6383,
   "version": "1.0"
 }

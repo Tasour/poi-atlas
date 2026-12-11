@@ -38,11 +38,12 @@ async function ouvrir(fond = 'schema') {
 test('les deux calques sont actifs par défaut et portent leur compte', async () => {
   const { contexte, page } = await ouvrir();
   try {
-    const libelles = await page.locator('.calque').allTextContents();
+    // les boutons de rendu (focus pays, regroupement) ne sont pas des calques de données
+    const libelles = await page.locator('.calque[data-calque]').allTextContents();
     assert.equal(libelles.length, 2);
     assert.match(libelles[0], /^Lieux \d/);
     assert.match(libelles[1], /^Itinéraire \d+/);
-    assert.equal(await page.locator('.calque[aria-pressed="true"]').count(), 2);
+    assert.equal(await page.locator('.calque[data-calque][aria-pressed="true"]').count(), 2);
   } finally {
     await contexte.close();
   }

@@ -15,7 +15,7 @@
    "id": "notoriete",
    "bloquant": true,
    "libelle": "Entités notables du vivier publiées",
-   "valeur": "83/83",
+   "valeur": "99/99",
    "ok": true,
    "detail": []
   },
@@ -23,15 +23,17 @@
    "id": "saturation",
    "bloquant": false,
    "libelle": "Saturation du corpus (candidats notables)",
-   "valeur": "+16.3 lieux / 100 pages sur 500 pages (1200 pages collectées) — non convergent",
+   "valeur": "non mesurée",
    "ok": false,
-   "detail": []
+   "detail": [
+    "le run ne porte pas de mesure de saturation (fenêtre plus longue que la collecte)"
+   ]
   },
   {
    "id": "coordonnees",
    "bloquant": true,
    "libelle": "Fiches A+B géolocalisées",
-   "valeur": "103/103 (100 %)",
+   "valeur": "55/55 (100 %)",
    "ok": true,
    "detail": []
   },
@@ -39,26 +41,18 @@
    "id": "images",
    "bloquant": false,
    "libelle": "Fiches A+B avec image attribuée",
-   "valeur": "74/103 (72 %)",
+   "valeur": "53/55 (96 %)",
    "ok": true,
    "detail": [
-    "sans image sur Commons : Angkor Wat",
-    "sans image sur Commons : Palais Royal",
-    "sans image sur Commons : killing fields",
-    "sans image sur Commons : Pub Street",
-    "sans image sur Commons : Musée National",
-    "sans image sur Commons : Bamboo Train",
-    "sans image sur Commons : Wat Phnom",
-    "sans image sur Commons : Fish",
-    "sans image sur Commons : Phnom Chhnork",
-    "sans image sur Commons : Banteay Chhmar"
+    "sans image sur Commons : Cambodian Memorial Sites: From centres of repression to places of peace and r…",
+    "sans image sur Commons : Angkor"
    ]
   },
   {
    "id": "wikivoyage",
    "bloquant": false,
    "libelle": "Listings Wikivoyage présents dans le vivier, et publiés",
-   "valeur": "23/24 (96 %)",
+   "valeur": "19/20 (95 %)",
    "ok": true,
    "detail": [
     "manquant : Galaxy Web"
@@ -69,7 +63,7 @@
   {
    "id": "listings-hors-vivier",
    "libelle": "Listings Wikivoyage sans entrée dans le vivier (restaurants, galeries, boutiques)",
-   "valeur": 117
+   "valeur": 121
   },
   {
    "id": "sans-coordonnee",
@@ -80,12 +74,12 @@
   {
    "id": "source-unique",
    "libelle": "Entités reconnues par une seule source",
-   "valeur": 1286
+   "valeur": 974
   },
   {
    "id": "hors-carte",
    "libelle": "Entités admises mais non publiées",
-   "valeur": 532,
+   "valeur": 382,
    "exemple": [
     "parc zoologique de Kaoh Kong",
     "Independence beach",
@@ -96,8 +90,8 @@
   },
   {
    "id": "langues",
-   "libelle": "Corpus : français, anglais et khmer (89 articles Wikipédia en khmer)",
-   "valeur": 89
+   "libelle": "Corpus : français et anglais seulement — aucun article khmer collecté",
+   "valeur": null
   }
  ]
 }
