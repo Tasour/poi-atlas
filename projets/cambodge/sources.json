@@ -51,8 +51,8 @@
   },
   "prochain-arret.com": {
    "premiere": "2026-12-11T07:47:51.420Z",
-   "derniere": "2026-12-11T07:47:51.420Z",
-   "pages": 1,
+   "derniere": "2026-12-11T08:37:03.511Z",
+   "pages": 2,
    "lieux": 0
   },
   "routard.com": {
@@ -81,8 +81,8 @@
   },
   "filovent.com": {
    "premiere": "2026-12-11T07:48:04.380Z",
-   "derniere": "2026-12-11T08:20:55.210Z",
-   "pages": 9,
+   "derniere": "2026-12-11T08:41:25.744Z",
+   "pages": 12,
    "lieux": 0
   },
   "okvoyage.com": {
@@ -288,6 +288,84 @@
    "derniere": "2026-12-11T08:20:55.210Z",
    "pages": 1,
    "lieux": 0
+  },
+  "objectifcambodge.com": {
+   "premiere": "2026-12-11T08:33:06.976Z",
+   "derniere": "2026-12-11T08:33:06.976Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "hostelgeeks.com": {
+   "premiere": "2026-12-11T08:33:06.976Z",
+   "derniere": "2026-12-11T08:33:06.976Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "alovelyplanet.com": {
+   "premiere": "2026-12-11T08:33:06.976Z",
+   "derniere": "2026-12-11T08:33:06.976Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tripwis.com": {
+   "premiere": "2026-12-11T08:33:06.976Z",
+   "derniere": "2026-12-11T08:33:06.976Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lustinherworld.com": {
+   "premiere": "2026-12-11T08:33:06.976Z",
+   "derniere": "2026-12-11T08:33:06.976Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "amoureux-du-monde.com": {
+   "premiere": "2026-12-11T08:37:03.511Z",
+   "derniere": "2026-12-11T08:41:25.744Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "indietraveller.co": {
+   "premiere": "2026-12-11T08:37:03.511Z",
+   "derniere": "2026-12-11T08:37:03.511Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "travelinsighter.com": {
+   "premiere": "2026-12-11T08:37:03.511Z",
+   "derniere": "2026-12-11T08:37:03.511Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "earths-corner.com": {
+   "premiere": "2026-12-11T08:37:03.511Z",
+   "derniere": "2026-12-11T08:37:03.511Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tourradar.com": {
+   "premiere": "2026-12-11T08:41:25.744Z",
+   "derniere": "2026-12-11T08:41:25.744Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "emmasdaydream.com": {
+   "premiere": "2026-12-11T08:41:25.744Z",
+   "derniere": "2026-12-11T08:41:25.744Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "roughguides.com": {
+   "premiere": "2026-12-11T08:41:25.744Z",
+   "derniere": "2026-12-11T08:41:25.744Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "maptrotting.com": {
+   "premiere": "2026-12-11T08:41:25.744Z",
+   "derniere": "2026-12-11T08:41:25.744Z",
+   "pages": 1,
+   "lieux": 0
   }
  },
  "racines": {
@@ -384,10 +462,10 @@
   },
   "filovent.com": {
    "premiere": "2026-12-11T07:48:04.380Z",
-   "derniere": "2026-12-11T08:20:55.210Z",
-   "pages": 9,
+   "derniere": "2026-12-11T08:41:25.744Z",
+   "pages": 12,
    "lieux": 0,
-   "run": "20261211T082009-cambodge"
+   "run": "20261211T084040-cambodge"
   },
   "okvoyage.com/post": {
    "premiere": "2026-12-11T07:55:34.227Z",
@@ -668,6 +746,111 @@
    "pages": 1,
    "lieux": 0,
    "run": "20261211T082009-cambodge"
+  },
+  "objectifcambodge.com": {
+   "premiere": "2026-12-11T08:33:06.976Z",
+   "derniere": "2026-12-11T08:33:06.976Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T083221-cambodge"
+  },
+  "hostelgeeks.com": {
+   "premiere": "2026-12-11T08:33:06.976Z",
+   "derniere": "2026-12-11T08:33:06.976Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T083221-cambodge"
+  },
+  "alovelyplanet.com": {
+   "premiere": "2026-12-11T08:33:06.976Z",
+   "derniere": "2026-12-11T08:33:06.976Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T083221-cambodge"
+  },
+  "tripwis.com": {
+   "premiere": "2026-12-11T08:33:06.976Z",
+   "derniere": "2026-12-11T08:33:06.976Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T083221-cambodge"
+  },
+  "lustinherworld.com/blog": {
+   "premiere": "2026-12-11T08:33:06.976Z",
+   "derniere": "2026-12-11T08:33:06.976Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T083221-cambodge"
+  },
+  "amoureux-du-monde.com/en": {
+   "premiere": "2026-12-11T08:37:03.511Z",
+   "derniere": "2026-12-11T08:37:03.511Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T083618-cambodge"
+  },
+  "indietraveller.co": {
+   "premiere": "2026-12-11T08:37:03.511Z",
+   "derniere": "2026-12-11T08:37:03.511Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T083618-cambodge"
+  },
+  "travelinsighter.com": {
+   "premiere": "2026-12-11T08:37:03.511Z",
+   "derniere": "2026-12-11T08:37:03.511Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T083618-cambodge"
+  },
+  "earths-corner.com": {
+   "premiere": "2026-12-11T08:37:03.511Z",
+   "derniere": "2026-12-11T08:37:03.511Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T083618-cambodge"
+  },
+  "prochain-arret.com/en": {
+   "premiere": "2026-12-11T08:37:03.511Z",
+   "derniere": "2026-12-11T08:37:03.511Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T083618-cambodge"
+  },
+  "amoureux-du-monde.com/destinations": {
+   "premiere": "2026-12-11T08:41:25.744Z",
+   "derniere": "2026-12-11T08:41:25.744Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T084040-cambodge"
+  },
+  "tourradar.com/n": {
+   "premiere": "2026-12-11T08:41:25.744Z",
+   "derniere": "2026-12-11T08:41:25.744Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T084040-cambodge"
+  },
+  "emmasdaydream.com/blog": {
+   "premiere": "2026-12-11T08:41:25.744Z",
+   "derniere": "2026-12-11T08:41:25.744Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T084040-cambodge"
+  },
+  "roughguides.com/cambodia": {
+   "premiere": "2026-12-11T08:41:25.744Z",
+   "derniere": "2026-12-11T08:41:25.744Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T084040-cambodge"
+  },
+  "maptrotting.com": {
+   "premiere": "2026-12-11T08:41:25.744Z",
+   "derniere": "2026-12-11T08:41:25.744Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261211T084040-cambodge"
   }
  }
 }

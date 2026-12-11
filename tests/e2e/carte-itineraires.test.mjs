@@ -164,3 +164,35 @@ test('le plan choisi entre dans l URL et se restaure au rechargement', async () 
     await contexte.close();
   }
 });
+
+test('chaque plan annonce son propre KMZ', async () => {
+  const { contexte, page } = await ouvrir();
+  try {
+    await page.click('#onglet-itineraire');
+    await page.waitForSelector('.iti-plan');
+    await page.click('.iti-plan:nth-child(2)');
+    await page.waitForTimeout(800);
+    const id = await page.evaluate(
+      () => document.querySelector('.iti-plan[aria-selected="true"]')?.dataset.plan,
+    );
+    const href = await page.getAttribute('#iti-kmz', 'href');
+    assert.match(href, new RegExp(`itineraire-cambodge-${id}\\.kmz$`), href);
+
+    // et le fichier existe réellement
+    const r = await page.request.get(`${serveur.url}/kml/itineraire-cambodge-${id}.kmz`);
+    assert.equal(r.status(), 200);
+    assert.ok((await r.body()).length > 1000, 'KMZ vide');
+  } finally {
+    await contexte.close();
+  }
+});
+
+test('la carte porte une echelle', async () => {
+  const { contexte, page } = await ouvrir();
+  try {
+    await page.waitForSelector('.maplibregl-ctrl-scale', { timeout: 15000 });
+    assert.match(await page.textContent('.maplibregl-ctrl-scale'), /\d+\s*(m|km)/);
+  } finally {
+    await contexte.close();
+  }
+});

@@ -294,14 +294,33 @@ writeFileSync(
   JSON.stringify({ version: '1.0', slug: master.destination.slug, plans }, null, 1),
 );
 
+mkdirSync(join(RACINE, 'kml'), { recursive: true });
+const dossierKml = join(RACINE, 'kml');
+
+// ---- un KMZ par plan : choisir « aventure · 32 j » doit donner son propre tracé à emporter
+for (const plan of plans) {
+  const geo = JSON.parse(
+    readFileSync(join(RACINE, 'data', master.destination.slug, 'plans', `${plan.id}.geojson`), 'utf8'),
+  );
+  const itPlan = {
+    etapes: itineraire.etapes,
+    jours: plan.jours_detail,
+    total: itineraire.total,
+  };
+  const entrees = entreesKmzItineraire(itPlan, geo.features);
+  writeFileSync(
+    join(dossierKml, `itineraire-${master.destination.slug}-${plan.id}.kmz`),
+    zip(entrees, { epoch: 0 }),
+  );
+}
+console.log(`  KMZ par plan : ${plans.length}`);
+
 // ---- KMZ de l'itinéraire : une liste par jour, pour Organic Maps
 const traceJours = segments.map((seg, i) => ({
   ...seg,
   properties: { ...seg.properties, jour: itineraire.etapes[i]?.jour ?? 1 },
 }));
 const entreesItineraire = entreesKmzItineraire(itineraire, traceJours);
-const dossierKml = join(RACINE, 'kml');
-mkdirSync(dossierKml, { recursive: true });
 writeFileSync(join(dossierKml, `itineraire-${master.destination.slug}.kmz`), zip(entreesItineraire, { epoch: 0 }));
 console.log(`  KMZ itinéraire : ${entreesItineraire.length} jour(s)`);
 

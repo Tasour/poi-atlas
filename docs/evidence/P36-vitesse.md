@@ -81,3 +81,20 @@ maintenant l'**effet** (`queryRenderedFeatures` vide), pas la propriété — et
 
 C'est la bonne façon de tester une carte : elle est asynchrone par nature, donc on attend un
 résultat observable, jamais une intention.
+
+## Un KMZ par plan, et une échelle
+
+- **`kml/itineraire-<slug>-<plan>.kmz`** : 8 fichiers, un par plan non dominé. Choisir
+  « aventure · 32 j » dans le panneau pointe vers **son** tracé, pas vers celui du plan retenu.
+- **`ScaleControl`** : sans échelle, les 79 points « limite » (exprimés en kilomètres) obligeaient
+  à deviner.
+
+### Le bug que ça a révélé
+
+Mon remplacement de texte a touché la **première** occurrence de `$('#iti-kmz')` — celle de
+`poserItineraire`, où la variable `plan` n'existe pas. Résultat : `ReferenceError` levée dans
+`chargerItineraire`, donc **toute la suite de l'initialisation était abandonnée** : les plans ne
+s'affichaient plus (0 ligne), sans aucune erreur visible à l'écran.
+
+C'est le troisième bug de cette famille (couper au premier motif textuel dans un fichier de
+1 400 lignes). La leçon est déjà écrite dans `AGENTS.md` ; elle s'applique aussi à mes scripts.

@@ -942,6 +942,16 @@ features:
     garde: "Un itineraire sans borne affichee est une affirmation"
 
   # ---- P36 · sources, publication, tuiles, calibrage -------------------------
+  - id: FEAT-367
+    phase: P36
+    titre: "Chaque plan d itineraire porte son propre KMZ et la carte affiche une echelle"
+    statut: done
+    tests:
+      - tests/e2e/carte-itineraires.test.mjs::chaque plan annonce son propre KMZ
+      - tests/e2e/carte-itineraires.test.mjs::la carte porte une echelle
+    preuve: docs/evidence/P36-vitesse.md
+    garde: "Emporter un plan et recevoir le trace d un autre est pire que pas d export"
+
   - id: FEAT-364
     phase: P36
     titre: "Le plan d itineraire affiche fait partie de l URL et se restaure"

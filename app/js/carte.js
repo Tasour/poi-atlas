@@ -8,6 +8,7 @@
 import {
   Map as CarteMapLibre,
   NavigationControl,
+  ScaleControl,
   Popup,
   setWorkerUrl,
 } from '../vendor/maplibre/maplibre-gl.mjs';
@@ -645,6 +646,12 @@ async function construireCarte(fond, meta) {
     attributionControl: { compact: true },
   });
   carte.addControl(new NavigationControl({ showCompass: false }), 'bottom-right');
+  // une carte sans échelle oblige à deviner les distances ; les 79 points « limite » se
+  // lisent justement en kilomètres
+  carte.addControl(
+    new ScaleControl({ maxWidth: 110, unit: 'metric' }),
+    'bottom-right',
+  );
 
   // marge volontairement large : on doit pouvoir reculer pour lire la silhouette
   // du pays, sans pour autant se perdre jusqu'à Bangkok
@@ -1102,10 +1109,13 @@ async function poserItineraire(doc, geometrie) {
     joursEl.append(li);
   }
 
-  const lien = $('#iti-kmz');
-  if (lien) {
-    lien.href = `../kml/itineraire-${slug}.kmz`;
-    lien.hidden = false;
+  // le KMZ par défaut : celui du plan retenu. `choisirPlan` le remplace par celui du plan
+  // sélectionné — ici, `plan` n'existe pas, et le lire faisait échouer toute la pose.
+  const lienRetenu = $('#iti-kmz');
+  if (lienRetenu) {
+    lienRetenu.href = `../kml/itineraire-${slug}.kmz`;
+    lienRetenu.setAttribute('download', `itineraire-${slug}.kmz`);
+    lienRetenu.hidden = false;
   }
 }
 
@@ -1254,7 +1264,9 @@ async function choisirPlan(id) {
 
   const lien = $('#iti-kmz');
   if (lien) {
-    lien.href = `../kml/itineraire-${slug}.kmz`;
+    // un KMZ par plan : emporter « aventure · 32 j » ne doit pas donner le tracé d'un autre
+    lien.href = `../kml/itineraire-${slug}-${plan.id}.kmz`;
+    lien.setAttribute('download', `itineraire-${slug}-${plan.id}.kmz`);
     lien.hidden = false;
   }
 

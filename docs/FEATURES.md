@@ -358,10 +358,11 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-353** Le flux et le journal partagent une ligne, avec une ligne d etat vivante | Deux tuiles empilees ne se lisent jamais ensemble, donc on ne sait pas ou on en est | `flux et journal sont cote a cote sur grand ecran`<br>`sur mobile, les deux tuiles sont empilees`<br>`le flux porte une ligne d etat qui dit ou on en est` | ✓ |
 | ✓ | **FEAT-354** Un seul champ suffit : pays, frontieres et langues sont deduits | Demander une bbox a la main, c est demander au voyageur de faire notre travail | `un nom de pays donne un QID, une bbox dans l ordre ouest-sud-est-nord`<br>`la langue locale deduite est celle du pays, pas une langue par defaut`<br>`le slug est lisible : le nom du pays, pas le code ISO`<br>`un nom trop court ne declenche aucune requete`<br>`une resolution impossible rend une raison, elle ne jette pas` | ✓ |
 
-## P36 — 7/7 terminées
+## P36 — 8/8 terminées
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
+| ✓ | **FEAT-367** Chaque plan d itineraire porte son propre KMZ et la carte affiche une echelle | Emporter un plan et recevoir le trace d un autre est pire que pas d export | `chaque plan annonce son propre KMZ`<br>`la carte porte une echelle` | ✓ |
 | ✓ | **FEAT-364** Le plan d itineraire affiche fait partie de l URL et se restaure | Un itineraire qu on ne peut ni recharger ni partager n existe pas vraiment | `le plan choisi entre dans l URL et se restaure au rechargement` | ✓ |
 | ✓ | **FEAT-365** Un lieu proche d une frontiere porte un anneau d alerte et le dit | La carte en savait moins que la donnee : 79 points limites affiches comme les autres | `un lieu proche d une frontiere est signale sur la carte et dans l infobulle` | ✓ |
 | ✓ | **FEAT-366** Chaque destination porte son propre certificat de completude | Une tuile sans certificat affiche un nombre de lieux sans dire s il est complet | `chaque destination publiee porte son propre certificat` | ✓ |
