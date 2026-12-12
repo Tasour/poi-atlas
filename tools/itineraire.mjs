@@ -91,6 +91,19 @@ export function trajet(a, b, { profil = 'rapide', matrices = {}, hubs = null } =
   const vol = distanceKm(a.coord, b.coord);
   const options = [];
 
+  // Deux points dans des composantes routières différentes ne sont pas reliés par la route :
+  // Bornéo et la péninsule malaise, par exemple. On propose alors le vol — c'est ce qui se
+  // fait réellement, et c'est la seule liaison mesurable.
+  if (a.comp !== undefined && b.comp !== undefined && a.comp !== b.comp) {
+    options.push({
+      mode: 'avion',
+      km: vol,
+      h: 2.5 + vol / 700,
+      usd: 45 + vol * 0.09,
+      source: 'vol domestique — zones non reliées par la route',
+    });
+  }
+
   for (const mode of p.modes) {
     if (!modeViable(mode, vol)) continue;
     const m = matrices[mode];

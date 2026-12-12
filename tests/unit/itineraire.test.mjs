@@ -207,3 +207,14 @@ test('un trajet court reste faisable a pied, un trajet long en avion', () => {
   const long = trajet({ coord: [104.9, 11.5] }, { coord: [100.5, 13.7] }, { profil: 'rapide' });
   assert.equal(long.mode, 'non_routable', 'sans matrice ni corridor, aucun mode ne s’invente');
 });
+
+test('deux zones non reliees par la route proposent un vol, pas une droite en voiture', () => {
+  // Bornéo et la péninsule malaise : aucune route entre elles. Sans composantes, le solveur
+  // produisait un segment non routable ; avec, il propose le vol qui existe réellement.
+  const borneo = { coord: [116.0735, 5.9804], comp: 7 };
+  const peninsule = { coord: [101.6869, 3.139], comp: 3 };
+  const t = trajet(borneo, peninsule, { profil: 'rapide' });
+  assert.equal(t.mode, 'avion');
+  assert.match(t.source, /non reliées par la route/);
+  assert.ok(t.h > 2 && t.h < 12, `durée de vol plausible : ${t.h}`);
+});

@@ -13,7 +13,7 @@ import { join, dirname } from 'node:path';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { matrice, disponible, trace } from '../tools/routage.mjs';
-import { AEROPORTS, HUBS, hubLePlusProche, corridor } from '../tools/transport.mjs';
+import { transportPour, hubLePlusProche } from '../tools/transport.mjs';
 import { balayer, construireItineraire, borneSuperieure, valeurTotale, frontierePareto, PROFILS } from '../tools/itineraire.mjs';
 import { repartirEnJours } from '../build/jours.mjs';
 import { entreesKmzItineraire } from '../build/kmz-itineraire.mjs';
@@ -39,6 +39,15 @@ const cheminMaster = join(RACINE, 'projets', slugDemande, 'master.json');
 const master = JSON.parse(
   readFileSync(existsSync(cheminMaster) ? cheminMaster : join(RACINE, 'src', 'master.json'), 'utf8'),
 );
+// Le transport dépend du pays : une campagne thaïlandaise partait de Phnom Penh (mesuré).
+const { AEROPORTS, HUBS, CORRIDORS } = transportPour(master.destination?.slug ?? slug);
+const corridor = (de, vers, mode) =>
+  CORRIDORS.find(
+    (c) =>
+      ((c.de === de && c.vers === vers) || (c.de === vers && c.vers === de)) &&
+      (!mode || c.mode === mode),
+  ) ?? null;
+
 // l'indice dans `points` est indispensable : c'est la clé des matrices Valhalla
 const pois = master.pois
   .filter((p) => (p.tier === 'A' || p.tier === 'B') && p.coord)
@@ -85,8 +94,34 @@ for (const profil of ['auto', 'bicycle', 'pedestrian']) {
 // « taxi » n'a pas de matrice propre : c'est l'auto, avec un coût de chauffeur
 matrices.taxi = matrices.auto;
 
+/**
+ * Composantes routières : union-find sur les paires que la matrice sait relier. Deux points
+ * sans chemin routier entre eux (Bornéo ↔ péninsule malaise) ne peuvent pas être enchaînés
+ * en voiture ; le solveur doit alors proposer un vol, pas une ligne droite déguisée.
+ */
+function composantes(n, matriceAuto) {
+  const parent = Array.from({ length: n }, (_, i) => i);
+  const trouver = (x) => (parent[x] === x ? x : (parent[x] = trouver(parent[x])));
+  for (let i = 0; i < n; i++) {
+    for (let j = i + 1; j < n; j++) {
+      if (matriceAuto?.[i]?.[j]) {
+        const a = trouver(i);
+        const b = trouver(j);
+        if (a !== b) parent[b] = a;
+      }
+    }
+  }
+  return parent.map((_, i) => trouver(i));
+}
+
+const compIndex = composantes(points.length, matrices.auto);
+for (const p of pois) p.comp = compIndex[p.i];
+for (const [k, a] of AEROPORTS.entries()) a.comp = compIndex[decalageAero + k];
+
 const hubs = (coord) => hubLePlusProche(coord);
 hubs.corridor = corridor;
+
+// composantes routières : Bornéo et la péninsule malaise ne sont pas reliées par la route
 
 const entrees = AEROPORTS.map((a, k) => ({
   id: a.code,

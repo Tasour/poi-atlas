@@ -121,3 +121,118 @@ export function corridor(deHub, versHub, mode = null) {
 }
 
 export const milieu = ([a, b]) => Number(((a + b) / 2).toFixed(2));
+
+/**
+ * Aéroports et hubs par pays. Le Cambodge était le seul décrit : une campagne thaïlandaise
+ * partait donc de l'aéroport de Phnom Penh, et ses hubs de bus étaient cambodgiens.
+ * Coordonnées IATA relevées (Wikidata P238 → coordonnées), décembre 2026.
+ */
+export const TRANSPORT = {
+  thailande: {
+    aeroports: [
+      { code: 'BKK', nom: 'Bangkok Suvarnabhumi', coord: [100.7501, 13.69], international: true },
+      { code: 'DMK', nom: 'Bangkok Don Mueang', coord: [100.6075, 13.9126], international: true },
+      { code: 'CNX', nom: 'Chiang Mai', coord: [98.9626, 18.7712], international: true },
+      { code: 'HKT', nom: 'Phuket', coord: [98.3169, 8.1132], international: true },
+      { code: 'HDY', nom: 'Hat Yai', coord: [100.3929, 6.9332], international: true },
+      { code: 'CEI', nom: 'Chiang Rai', coord: [99.8821, 19.9523], international: false },
+      { code: 'UTH', nom: 'Udon Thani', coord: [102.7883, 17.3864], international: false },
+    ],
+    hubs: [
+      { id: 'bangkok', nom: 'Bangkok', coord: [100.5018, 13.7563] },
+      { id: 'chiang-mai', nom: 'Chiang Mai', coord: [98.9853, 18.7883] },
+      { id: 'chiang-rai', nom: 'Chiang Rai', coord: [99.8325, 19.9072] },
+      { id: 'sukhothai', nom: 'Sukhothai', coord: [99.8237, 17.0078] },
+      { id: 'ayutthaya', nom: 'Ayutthaya', coord: [100.5689, 14.3532] },
+      { id: 'kanchanaburi', nom: 'Kanchanaburi', coord: [99.5314, 14.0228] },
+      { id: 'phuket', nom: 'Phuket', coord: [98.3923, 7.8804] },
+      { id: 'krabi', nom: 'Krabi', coord: [98.9063, 8.0863] },
+      { id: 'hat-yai', nom: 'Hat Yai', coord: [100.4747, 7.0084] },
+      { id: 'khon-kaen', nom: 'Khon Kaen', coord: [102.8350, 16.4322] },
+      { id: 'ubon', nom: 'Ubon Ratchathani', coord: [104.8561, 15.2448] },
+      { id: 'nakhon-si', nom: 'Nakhon Si Thammarat', coord: [99.9631, 8.4304] },
+    ],
+  },
+  vietnam: {
+    aeroports: [
+      { code: 'HAN', nom: 'Hanoi Noi Bai', coord: [105.8042, 21.2212], international: true },
+      { code: 'SGN', nom: 'Hô Chi Minh-Ville Tan Son Nhat', coord: [106.6617, 10.8188], international: true },
+      { code: 'DAD', nom: 'Da Nang', coord: [108.199, 16.0439], international: true },
+      { code: 'CXR', nom: 'Cam Ranh (Nha Trang)', coord: [109.2194, 11.9982], international: true },
+      { code: 'HUI', nom: 'Hué Phu Bai', coord: [107.7033, 16.4015], international: false },
+      { code: 'PQC', nom: 'Phu Quoc', coord: [103.9633, 10.1697], international: true },
+      { code: 'DLI', nom: 'Da Lat Lien Khuong', coord: [108.3669, 11.7503], international: false },
+    ],
+    hubs: [
+      { id: 'hanoi', nom: 'Hanoi', coord: [105.8342, 21.0278] },
+      { id: 'hue', nom: 'Hué', coord: [107.5905, 16.4637] },
+      { id: 'hoi-an', nom: 'Hoi An', coord: [108.3380, 15.8801] },
+      { id: 'da-nang', nom: 'Da Nang', coord: [108.2208, 16.0544] },
+      { id: 'nha-trang', nom: 'Nha Trang', coord: [109.1967, 12.2388] },
+      { id: 'da-lat', nom: 'Da Lat', coord: [108.4419, 11.9404] },
+      { id: 'ho-chi-minh', nom: 'Hô Chi Minh-Ville', coord: [106.6297, 10.8231] },
+      { id: 'can-tho', nom: 'Can Tho', coord: [105.7469, 10.0452] },
+      { id: 'sapa', nom: 'Sapa', coord: [103.8440, 22.3364] },
+      { id: 'ha-giang', nom: 'Ha Giang', coord: [104.9784, 22.8233] },
+      { id: 'phong-nha', nom: 'Phong Nha', coord: [106.2833, 17.5333] },
+      { id: 'quy-nhon', nom: 'Quy Nhon', coord: [109.2167, 13.7833] },
+    ],
+  },
+  laos: {
+    aeroports: [
+      { code: 'VTE', nom: 'Vientiane Wattay', coord: [102.5634, 17.9883], international: true },
+      { code: 'LPQ', nom: 'Luang Prabang', coord: [102.1614, 19.8975], international: true },
+      { code: 'PKZ', nom: 'Pakse', coord: [105.7806, 15.1339], international: true },
+      { code: 'XKH', nom: 'Xieng Khouang', coord: [103.1572, 19.45], international: false },
+      { code: 'ODY', nom: 'Oudomxay', coord: [101.9944, 20.6828], international: false },
+      { code: 'ZVK', nom: 'Savannakhet', coord: [105.0, 16.55], international: false },
+    ],
+    hubs: [
+      { id: 'vientiane', nom: 'Vientiane', coord: [102.6, 17.9667] },
+      { id: 'luang-prabang', nom: 'Luang Prabang', coord: [102.135, 19.8856] },
+      { id: 'vang-vieng', nom: 'Vang Vieng', coord: [102.4478, 18.9236] },
+      { id: 'pakse', nom: 'Pakse', coord: [105.7986, 15.1203] },
+      { id: 'savannakhet', nom: 'Savannakhet', coord: [104.75, 16.55] },
+      { id: 'luang-namtha', nom: 'Luang Namtha', coord: [101.4, 20.95] },
+      { id: 'phonsavan', nom: 'Phonsavan', coord: [103.1833, 19.45] },
+      { id: 'thakhek', nom: 'Thakhek', coord: [104.8333, 17.4] },
+      { id: 'champasak', nom: 'Champasak', coord: [105.8667, 14.8833] },
+      { id: 'nong-khiaw', nom: 'Nong Khiaw', coord: [102.5667, 20.5667] },
+    ],
+  },
+  malaisie: {
+    aeroports: [
+      { code: 'KUL', nom: 'Kuala Lumpur', coord: [101.6869, 2.7456], international: true },
+      { code: 'PEN', nom: 'Penang', coord: [100.2772, 5.2972], international: true },
+      { code: 'LGK', nom: 'Langkawi', coord: [99.7286, 6.3297], international: true },
+      { code: 'JHB', nom: 'Johor Bahru Senai', coord: [103.6694, 1.6411], international: true },
+      { code: 'BKI', nom: 'Kota Kinabalu', coord: [116.0511, 5.9372], international: true },
+      { code: 'KCH', nom: 'Kuching', coord: [110.3467, 1.4847], international: true },
+      { code: 'SDK', nom: 'Sandakan', coord: [118.0594, 5.9009], international: false },
+      { code: 'TWU', nom: 'Tawau', coord: [118.1278, 4.3136], international: false },
+      { code: 'IPH', nom: 'Ipoh', coord: [101.0922, 4.5679], international: false },
+    ],
+    hubs: [
+      { id: 'kuala-lumpur', nom: 'Kuala Lumpur', coord: [101.6869, 3.139] },
+      { id: 'penang', nom: 'Penang', coord: [100.3288, 5.4141] },
+      { id: 'langkawi', nom: 'Langkawi', coord: [99.85, 6.35] },
+      { id: 'malacca', nom: 'Malacca', coord: [102.2405, 2.1896] },
+      { id: 'johor-bahru', nom: 'Johor Bahru', coord: [103.7618, 1.4927] },
+      { id: 'ipoh', nom: 'Ipoh', coord: [101.0901, 4.5975] },
+      { id: 'cameron', nom: 'Cameron Highlands', coord: [101.3833, 4.4667] },
+      { id: 'kuantan', nom: 'Kuantan', coord: [103.3260, 3.8077] },
+      { id: 'kota-bharu', nom: 'Kota Bharu', coord: [102.2386, 6.1254] },
+      { id: 'kuching', nom: 'Kuching', coord: [110.3427, 1.5533] },
+      { id: 'kota-kinabalu', nom: 'Kota Kinabalu', coord: [116.0735, 5.9804] },
+      { id: 'sandakan', nom: 'Sandakan', coord: [118.1172, 5.8394] },
+      { id: 'miri', nom: 'Miri', coord: [113.9914, 4.3995] },
+    ],
+  },
+};
+
+/** Transport d'un pays : la table locale, sinon la table cambodgienne par défaut. */
+export function transportPour(slug) {
+  const local = TRANSPORT[slug];
+  if (!local) return { AEROPORTS, HUBS, CORRIDORS };
+  return { AEROPORTS: local.aeroports, HUBS: local.hubs, CORRIDORS };
+}

@@ -2485,3 +2485,20 @@ features:
       - "tests/unit/itineraire.test.mjs::un trajet court reste faisable a pied, un trajet long en avion"
     preuve: null
     garde: "Un plan a 0 etape avec 0 % de couverture n est pas un plan"
+  - id: FEAT-493
+    phase: P54
+    titre: "Deux zones non reliees par la route proposent un vol, jamais une droite en voiture"
+    statut: done
+    tests:
+      - "tests/unit/itineraire.test.mjs::deux zones non reliees par la route proposent un vol, pas une droite en voiture"
+    preuve: null
+    garde: "Borneo et la peninsule malaise ne sont pas reliees : le trajet passe par un vol ou un bateau"
+
+  - id: FEAT-494
+    phase: P54
+    titre: "Chaque pays a ses propres aeroports et hubs"
+    statut: done
+    tests:
+      - "tests/unit/itineraire.test.mjs::les corridors sont declares avec leur source et leur confiance"
+    preuve: null
+    garde: "Une campagne thailandaise partait de l aeroport de Phnom Penh"
