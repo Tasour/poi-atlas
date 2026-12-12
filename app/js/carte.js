@@ -221,7 +221,10 @@ function ajouterCouches() {
     },
   });
 
-  carte.addLayer({
+  // sans regroupement, ces deux couches n'ont aucun objet à dessiner (aucune propriété
+  // `point_count`) : les ajouter quand même laisserait une couche fantôme, et un test
+  // vérifie qu'elle disparaît vraiment (mesuré : elle restait)
+  if (regroupementActif) carte.addLayer({
     id: 'grappes',
     type: 'circle',
     source: 'pois',
@@ -242,7 +245,7 @@ function ajouterCouches() {
     },
   });
 
-  carte.addLayer({
+  if (regroupementActif) carte.addLayer({
     id: 'grappes-nombre',
     type: 'symbol',
     source: 'pois',

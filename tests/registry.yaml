@@ -2502,3 +2502,11 @@ features:
       - "tests/unit/itineraire.test.mjs::les corridors sont declares avec leur source et leur confiance"
     preuve: null
     garde: "Une campagne thailandaise partait de l aeroport de Phnom Penh"
+  - id: FEAT-495
+    phase: P55
+    titre: "Le regroupement des points se desactive a chaud, sans perdre un lieu"
+    statut: done
+    tests:
+      - "tests/e2e/carte-grappes.test.mjs::le regroupement se desactive et les points restent affiches"
+    preuve: null
+    garde: "Recréer la source efface les couches : sans reapplication, la carte devient vide"

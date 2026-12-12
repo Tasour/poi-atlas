@@ -222,3 +222,35 @@ test('un lieu proche d une frontiere est signale sur la carte et dans l infobull
     await contexte.close();
   }
 });
+
+test('le regroupement se desactive et les points restent affiches', async () => {
+  const { contexte, page } = await ouvrir();
+  const avant = await page.evaluate(() => ({
+    cluster: Boolean(window.__carte.carte.getSource('pois')._options?.cluster),
+    grappes: Boolean(window.__carte.carte.getLayer('grappes')),
+  }));
+  assert.equal(avant.cluster, true, 'les grappes sont actives par défaut');
+  assert.equal(avant.grappes, true);
+
+  await page.click('#btn-regroupement');
+  await page.waitForFunction(
+    () => window.__carte.carte.getSource('pois')._options?.cluster === false,
+    null,
+    { timeout: 5000 },
+  );
+
+  const apres = await page.evaluate(() => ({
+    grappes: Boolean(window.__carte.carte.getLayer('grappes')),
+    points: Boolean(window.__carte.carte.getLayer('points')),
+    noms: Boolean(window.__carte.carte.getLayer('points-noms')),
+    // les lieux sont toujours là : on a changé le rendu, pas la donnée
+    total: window.__carte.pois.length,
+    pressed: document.querySelector('#btn-regroupement').getAttribute('aria-pressed'),
+  }));
+  assert.equal(apres.grappes, false, 'la couche de grappes doit disparaître');
+  assert.equal(apres.points, true, 'les points individuels doivent être dessinés');
+  assert.equal(apres.noms, true, 'les libellés restent');
+  assert.ok(apres.total > 0, 'aucun lieu ne doit être perdu');
+  assert.equal(apres.pressed, 'false');
+  await contexte.close();
+});

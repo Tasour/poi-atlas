@@ -493,3 +493,9 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-493** Deux zones non reliees par la route proposent un vol, jamais une droite en voiture | Borneo et la peninsule malaise ne sont pas reliees : le trajet passe par un vol ou un bateau | `deux zones non reliees par la route proposent un vol, pas une droite en voiture` | — |
 | ✓ | **FEAT-494** Chaque pays a ses propres aeroports et hubs | Une campagne thailandaise partait de l aeroport de Phnom Penh | `les corridors sont declares avec leur source et leur confiance` | — |
 
+## P55 — 1/1 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-495** Le regroupement des points se desactive a chaud, sans perdre un lieu | Recréer la source efface les couches : sans reapplication, la carte devient vide | `le regroupement se desactive et les points restent affiches` | — |
+
