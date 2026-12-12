@@ -2400,3 +2400,20 @@ features:
       - tests/e2e/dash.test.mjs::le tableau de bord porte les trois panneaux, et le journal s ouvre
     preuve: docs/evidence/P49-dash-journal.png
     garde: "Un poste de pilotage sans bouton de lancement n est qu un observateur"
+  - id: FEAT-483
+    phase: P49
+    titre: "Le crawler lit plusieurs pages en parallele"
+    statut: done
+    tests:
+      - "tests/unit/crawl-parallele.test.mjs::le crawler lit plusieurs pages en parallele"
+    preuve: null
+    garde: "Un crawl sequentiel laisse le reseau en attente 95 % du temps"
+
+  - id: FEAT-484
+    phase: P49
+    titre: "Une page deja vue est revalidee, pas retelechargee"
+    statut: done
+    tests:
+      - "tests/unit/http-revalidation.test.mjs::une reponse 304 reutilise le corps en cache sans le retelecharger"
+    preuve: null
+    garde: "Une expansion qui retelecharge tout coute le prix d une campagne complete"

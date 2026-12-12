@@ -190,6 +190,16 @@ export function creerClient({
     const cible = new URL(url);
     const origine = cible.origin;
 
+    // `revalider` : on garde le cache mais on demande au serveur s'il a changé (304 = rien à
+    // télécharger). C'est ce qui évite de re-télécharger 3 000 pages lors d'une expansion.
+    const cacheExistant = lireCache(url);
+    const entetesConditionnels = {};
+    if (cacheExistant && ignorerCache) {
+      const e = cacheExistant.entetes ?? {};
+      if (e.etag) entetesConditionnels['if-none-match'] = e.etag;
+      if (e['last-modified']) entetesConditionnels['if-modified-since'] = e['last-modified'];
+    }
+
     if (!ignorerCache) {
       const cache = lireCache(url);
       if (cache) {
@@ -230,11 +240,30 @@ export function creerClient({
       await patienter(origine);
       try {
         const reponse = await fetch(url, {
-          headers: { 'user-agent': AGENT, 'accept-language': 'fr,en;q=0.8' },
+          headers: {
+            'user-agent': AGENT,
+            'accept-language': 'fr,en;q=0.8',
+            ...entetesConditionnels,
+          },
           redirect: 'follow',
           signal: AbortSignal.timeout(timeoutMs),
         });
         stats.requetes++;
+
+        if (reponse.status === 304 && cacheExistant) {
+          stats.revalidations = (stats.revalidations ?? 0) + 1;
+          return {
+            ok: true,
+            statut: 200,
+            corps: cacheExistant.corps,
+            entetes: cacheExistant.entetes ?? {},
+            ms: Date.now() - debut,
+            depuisCache: true,
+            revalide: true,
+            redirections: 0,
+            urlFinale: cacheExistant.urlFinale ?? url,
+          };
+        }
 
         const type = reponse.headers.get('content-type') ?? '';
         const texte = type.includes('text') || type.includes('json') || type.includes('xml')
@@ -243,7 +272,14 @@ export function creerClient({
 
         const entree = {
           statut: reponse.status,
-          entetes: { 'content-type': type },
+          entetes: {
+            'content-type': type,
+            // conservation des validateurs : c'est ce qui permet une revalidation à coût nul
+            ...(reponse.headers.get('etag') ? { etag: reponse.headers.get('etag') } : {}),
+            ...(reponse.headers.get('last-modified')
+              ? { 'last-modified': reponse.headers.get('last-modified') }
+              : {}),
+          },
           corps: texte,
           redirections: reponse.redirected ? 1 : 0,
         };

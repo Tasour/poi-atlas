@@ -448,11 +448,13 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-477** Une photo Commons geolocalisee comble les fiches sans image | Une photo sans licence exploitable ne vaut pas mieux que pas de photo | `le meta compte les trous reels, sans les inventer` | — |
 | ✓ | **FEAT-478** L itineraire est recalcule apres une campagne qui apporte du neuf | Publier une carte dont l onglet Itineraire dit « pas calcule » est un demi-livrable | `v2 : chaque étape porte son mode, sa distance, sa durée et ses heures` | — |
 
-## P49 — 3/3 terminées
+## P49 — 5/5 terminées
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
 | ✓ | **FEAT-480** Deux campagnes successives ne posent pas les memes requetes | Un pool de requetes fini ramene les memes domaines, et le registre les ecarte tous | `deux campagnes successives ne posent pas les mêmes requêtes, même après épuisement du pool` | — |
 | ✓ | **FEAT-481** Un domaine deja connu laisse passer quelques pages, pas tout le site | 157 racines connues au Laos bloquaient toute nouvelle page | `un domaine deja vu ne bloque pas ses autres dossiers` | — |
 | ✓ | **FEAT-482** Le tableau de bord porte les panneaux Lancer, Publier et Journal | Un poste de pilotage sans bouton de lancement n est qu un observateur | `le tableau de bord porte les trois panneaux, et le journal s ouvre` | ✓ |
+| ✓ | **FEAT-483** Le crawler lit plusieurs pages en parallele | Un crawl sequentiel laisse le reseau en attente 95 % du temps | `le crawler lit plusieurs pages en parallele` | — |
+| ✓ | **FEAT-484** Une page deja vue est revalidee, pas retelechargee | Une expansion qui retelecharge tout coute le prix d une campagne complete | `une reponse 304 reutilise le corps en cache sans le retelecharger` | — |
 
