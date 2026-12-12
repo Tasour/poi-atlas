@@ -2510,3 +2510,11 @@ features:
       - "tests/e2e/carte-grappes.test.mjs::le regroupement se desactive et les points restent affiches"
     preuve: null
     garde: "Recréer la source efface les couches : sans reapplication, la carte devient vide"
+  - id: FEAT-496
+    phase: P55
+    titre: "Le rayon des points suit le zoom, pour rester lisible sans regroupement"
+    statut: done
+    tests:
+      - "tests/e2e/carte-grappes.test.mjs::le rayon des points croit avec le zoom"
+    preuve: null
+    garde: "Mille points de 8 px au zoom pays ne se lisent pas : c est une bouillie"

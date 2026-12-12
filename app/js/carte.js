@@ -267,8 +267,31 @@ function ajouterCouches() {
       'circle-color': tete(),
       // un point « limite » (à moins de 2 km d'une frontière) porte un anneau d'alerte :
       // la donnée existait, la carte l'ignorait
-      'circle-radius': ['case', ['has', 'limite'], 9, 8],
-      'circle-stroke-width': ['case', ['has', 'limite'], 3, 2],
+      // Sans regroupement, 1 000 points de 8 px se chevauchent au zoom pays. Le rayon suit
+      // le zoom : 2,6 px au niveau pays, 5 px en ville. Un point « limite » garde 1,5 px
+      // de plus, pour que l'anneau d'alerte reste visible à toutes les échelles.
+      'circle-radius': [
+        'interpolate',
+        ['linear'],
+        ['zoom'],
+        4,
+        ['case', ['has', 'limite'], 4, 2.6],
+        8,
+        ['case', ['has', 'limite'], 6.5, 4],
+        12,
+        ['case', ['has', 'limite'], 9.5, 6.5],
+        16,
+        ['case', ['has', 'limite'], 12, 9],
+      ],
+      'circle-stroke-width': [
+        'interpolate',
+        ['linear'],
+        ['zoom'],
+        4,
+        ['case', ['has', 'limite'], 2, 1],
+        10,
+        ['case', ['has', 'limite'], 3, 1.6],
+      ],
       'circle-stroke-color': [
         'case',
         ['has', 'limite'],

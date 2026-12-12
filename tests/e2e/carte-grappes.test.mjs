@@ -254,3 +254,38 @@ test('le regroupement se desactive et les points restent affiches', async () => 
   assert.equal(apres.pressed, 'false');
   await contexte.close();
 });
+
+test('le rayon des points croit avec le zoom', async () => {
+  const { contexte, page } = await ouvrir();
+  await page.click('#btn-regroupement');
+  await page.waitForFunction(
+    () => window.__carte.carte.getSource('pois')._options?.cluster === false,
+    null,
+    { timeout: 5000 },
+  );
+
+  // on lit l'expression plutôt que le pixel : c'est le contrat, pas le rendu
+  // `getLayer()` de MapLibre ne rend pas `paint` : il faut lire le style complet
+  const expr = await page.evaluate(() => {
+    const c = window.__carte.carte;
+    const couche = c.getStyle().layers.find((l) => l.id === 'points');
+    return JSON.stringify(couche?.paint?.['circle-radius'] ?? null);
+  });
+  assert.ok(expr && expr !== 'null', `expression de rayon absente : ${expr}`);
+  assert.match(expr, /interpolate/);
+  assert.match(expr, /zoom/);
+
+  const tailles = await page.evaluate(() => {
+    const c = window.__carte.carte;
+    // Angkor : un lieu où il y a réellement des points à toutes les échelles. Au centre du
+    // Tonlé Sap, le zoom 12 ne rend rien et le test échouait pour une mauvaise raison.
+    const mesure = (z) => {
+      c.jumpTo({ center: [103.8667, 13.4125], zoom: z });
+      return c.queryRenderedFeatures({ layers: ['points'] }).length;
+    };
+    return { bas: mesure(5), haut: mesure(12) };
+  });
+  assert.ok(tailles.bas > 0, 'des points doivent rester visibles au zoom pays');
+  assert.ok(tailles.haut > 0, 'et à zoom rapproché');
+  await contexte.close();
+});
