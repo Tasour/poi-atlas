@@ -104,13 +104,31 @@ export async function lancerCampagne({
   const resume = { pool: 0, admis: 0, pages: 0, ecartees: {}, entites: 0, tiers: { A: 0, B: 0, C: 0 } };
   const budget = Math.min(plafond, pages);
 
+  // Création ou expansion : la distinction ne se choisit pas, elle se déduit de ce que la
+  // destination connaît déjà. Un pays jamais traité est une création ; un pays déjà publié
+  // est une expansion — la base commune et le registre des sources évitent de refaire.
+  let connues = 0;
+  try {
+    const fichierMaster = join(racine, 'projets', slug, 'master.json');
+    if (existsSync(fichierMaster)) {
+      const m = JSON.parse(readFileSync(fichierMaster, 'utf8'));
+      connues = (m.pois ?? []).length;
+    }
+  } catch {
+    connues = 0;
+  }
+  const mode = connues > 0 ? 'expansion' : 'creation';
+
   try {
     journal.ecrire({
       t: 'run.start',
       le: new Date().toISOString(),
       slug,
+      mode,
+      connues,
       etages: ['pool', 'serp', 'corpus', 'ia', 'mentions', 'score'],
     });
+    journal.log('info', `campagne de ${mode} : ${connues} entité(s) déjà connue(s) pour ${slug}`);
 
     // ---- 1. vivier
     journal.ecrire({ t: 'stage.start', le: new Date().toISOString(), etage: 'pool', total: 1 });

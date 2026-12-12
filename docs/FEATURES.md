@@ -458,3 +458,10 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-483** Le crawler lit plusieurs pages en parallele | Un crawl sequentiel laisse le reseau en attente 95 % du temps | `le crawler lit plusieurs pages en parallele` | — |
 | ✓ | **FEAT-484** Une page deja vue est revalidee, pas retelechargee | Une expansion qui retelecharge tout coute le prix d une campagne complete | `une reponse 304 reutilise le corps en cache sans le retelecharger` | — |
 
+## P50 — 2/2 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-485** Une entite vue par deux pays reste une seule ligne de la base commune | Sans base commune, un meme temple est compte deux fois et rien ne dit qu il est connu | `une entité vue par deux pays reste une seule ligne` | — |
+| ✓ | **FEAT-486** Le mode de campagne se deduit de ce que la destination connait deja | Choisir creation/expansion a la main revient a redecouvrir ce qui existe | `une entité vue par deux pays reste une seule ligne` | — |
+

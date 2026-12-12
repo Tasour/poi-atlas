@@ -4,6 +4,24 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P49-P50 — Expansion, vitesse, base commune (2026-12-12)
+
+- **Rotation des requêtes** : le pool de modèles était fini, donc la 3ᵉ campagne reposait les
+  mêmes requêtes et le registre écartait tous les domaines. Chaque modèle reçoit maintenant un
+  qualificatif qui tourne (année, budget, famille, hors saison, nature).
+- **Un domaine connu ne bloque plus tout le site** : 157 racines de domaine au Laos empêchaient
+  toute nouvelle page. Trois pages par domaine connu sont autorisées ; un dossier connu reste
+  fermé. **Laos : 51 → 247 POI** (7 A, 19 B).
+- **Graines en langue locale** : `km.wikipedia.org` recevait des titres **lao** → 404 en série ;
+  le domaine suit désormais la langue demandée.
+- **Collecte parallèle** : 8 pages lues en avance (2 par hôte). Mesuré : 22,7 → **41,5 pages/s**
+  sur un site à 40 ms de latence, l'écart grandissant avec la latence réelle.
+- **Revalidation conditionnelle** : `If-None-Match` / `If-Modified-Since`, corps réutilisé sur
+  304 — une expansion ne retélécharge plus des milliers de pages inchangées.
+- **Base commune** `atlas/atlas.db` (non publiée) : 4 294 entités, 24 partagées entre pays ;
+  `--importer`, `--stats`, `--mode <slug>` (création/expansion déduite), `--a-enrichir`.
+- **Tableau de bord** : trois panneaux — Lancer, Publier, Journal — en `<dialog>` natif.
+
 ### P48 — Fond mondial, contrôles de carte, photos géolocalisées (2026-12-12)
 
 - **Fond mondial** (`app/basemap/monde.geojson`, 177 pays, 171 Ko) : le fond local ne contenait

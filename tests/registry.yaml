@@ -2417,3 +2417,20 @@ features:
       - "tests/unit/http-revalidation.test.mjs::une reponse 304 reutilise le corps en cache sans le retelecharger"
     preuve: null
     garde: "Une expansion qui retelecharge tout coute le prix d une campagne complete"
+  - id: FEAT-485
+    phase: P50
+    titre: "Une entite vue par deux pays reste une seule ligne de la base commune"
+    statut: done
+    tests:
+      - "tests/unit/atlas-db.test.mjs::une entité vue par deux pays reste une seule ligne"
+    preuve: null
+    garde: "Sans base commune, un meme temple est compte deux fois et rien ne dit qu il est connu"
+
+  - id: FEAT-486
+    phase: P50
+    titre: "Le mode de campagne se deduit de ce que la destination connait deja"
+    statut: done
+    tests:
+      - "tests/unit/atlas-db.test.mjs::une entité vue par deux pays reste une seule ligne"
+    preuve: null
+    garde: "Choisir creation/expansion a la main revient a redecouvrir ce qui existe"

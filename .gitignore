@@ -19,3 +19,4 @@ fixtures/runs/
 *.swp
 .idea/
 .vscode/
+atlas/
