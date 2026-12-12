@@ -1,7 +1,7 @@
 {
  "genere_le": "2026-12-12",
  "slug": "malaisie",
- "jours_retenus": 39,
+ "jours_retenus": 4,
  "heures_par_jour": 9,
  "profils": {
   "economique": {
@@ -13,7 +13,7 @@
      "valeur": 0,
      "couverture": 0,
      "km": 0,
-     "usd": 4,
+     "usd": 0,
      "temps_h": 0
     },
     {
@@ -23,7 +23,7 @@
      "valeur": 0,
      "couverture": 0,
      "km": 0,
-     "usd": 4,
+     "usd": 0,
      "temps_h": 0
     },
     {
@@ -33,403 +33,23 @@
      "valeur": 0,
      "couverture": 0,
      "km": 0,
-     "usd": 4,
+     "usd": 0,
      "temps_h": 0
     },
     {
      "jours": 4,
-     "A": 3,
+     "A": 0,
      "B": 0,
-     "valeur": 30,
-     "couverture": 4.4,
-     "km": 1703,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 0,
      "usd": 0,
-     "temps_h": 35.5
-    },
-    {
-     "jours": 5,
-     "A": 3,
-     "B": 1,
-     "valeur": 34,
-     "couverture": 5,
-     "km": 1859,
-     "usd": 0,
-     "temps_h": 37.1
-    },
-    {
-     "jours": 6,
-     "A": 5,
-     "B": 5,
-     "valeur": 70,
-     "couverture": 10.2,
-     "km": 3290,
-     "usd": 0,
-     "temps_h": 52.7
-    },
-    {
-     "jours": 7,
-     "A": 7,
-     "B": 10,
-     "valeur": 110,
-     "couverture": 16,
-     "km": 3389,
-     "usd": 0,
-     "temps_h": 63
-    },
-    {
-     "jours": 8,
-     "A": 9,
-     "B": 13,
-     "valeur": 142,
-     "couverture": 20.7,
-     "km": 4304,
-     "usd": 0,
-     "temps_h": 70.5
-    },
-    {
-     "jours": 9,
-     "A": 12,
-     "B": 4,
-     "valeur": 136,
-     "couverture": 19.8,
-     "km": 3689,
-     "usd": 0,
-     "temps_h": 71.4
-    },
-    {
-     "jours": 10,
-     "A": 12,
-     "B": 10,
-     "valeur": 160,
-     "couverture": 23.3,
-     "km": 5557,
-     "usd": 0,
-     "temps_h": 84.6
-    },
-    {
-     "jours": 11,
-     "A": 12,
-     "B": 16,
-     "valeur": 184,
-     "couverture": 26.8,
-     "km": 6533,
-     "usd": 0,
-     "temps_h": 93.8
-    },
-    {
-     "jours": 12,
-     "A": 12,
-     "B": 22,
-     "valeur": 208,
-     "couverture": 30.3,
-     "km": 6574,
-     "usd": 0,
-     "temps_h": 103
-    },
-    {
-     "jours": 13,
-     "A": 12,
-     "B": 28,
-     "valeur": 232,
-     "couverture": 33.8,
-     "km": 6640,
-     "usd": 0,
-     "temps_h": 112.3
-    },
-    {
-     "jours": 14,
-     "A": 12,
-     "B": 34,
-     "valeur": 256,
-     "couverture": 37.3,
-     "km": 6641,
-     "usd": 0,
-     "temps_h": 121.4
-    },
-    {
-     "jours": 15,
-     "A": 12,
-     "B": 40,
-     "valeur": 280,
-     "couverture": 40.8,
-     "km": 6651,
-     "usd": 0,
-     "temps_h": 130.8
-    },
-    {
-     "jours": 16,
-     "A": 12,
-     "B": 46,
-     "valeur": 304,
-     "couverture": 44.3,
-     "km": 8127,
-     "usd": 0,
-     "temps_h": 140.1
-    },
-    {
-     "jours": 17,
-     "A": 12,
-     "B": 51,
-     "valeur": 324,
-     "couverture": 47.2,
-     "km": 8200,
-     "usd": 0,
-     "temps_h": 148
-    },
-    {
-     "jours": 18,
-     "A": 12,
-     "B": 57,
-     "valeur": 348,
-     "couverture": 50.7,
-     "km": 9088,
-     "usd": 0,
-     "temps_h": 157.6
-    },
-    {
-     "jours": 19,
-     "A": 12,
-     "B": 62,
-     "valeur": 368,
-     "couverture": 53.6,
-     "km": 9105,
-     "usd": 0,
-     "temps_h": 165.5
-    },
-    {
-     "jours": 20,
-     "A": 12,
-     "B": 68,
-     "valeur": 392,
-     "couverture": 57.1,
-     "km": 9153,
-     "usd": 0,
-     "temps_h": 175
-    },
-    {
-     "jours": 21,
-     "A": 12,
-     "B": 74,
-     "valeur": 416,
-     "couverture": 60.6,
-     "km": 9180,
-     "usd": 0,
-     "temps_h": 184.7
-    },
-    {
-     "jours": 22,
-     "A": 12,
-     "B": 79,
-     "valeur": 436,
-     "couverture": 63.6,
-     "km": 9198,
-     "usd": 0,
-     "temps_h": 192.7
-    },
-    {
-     "jours": 23,
-     "A": 12,
-     "B": 85,
-     "valeur": 460,
-     "couverture": 67.1,
-     "km": 9993,
-     "usd": 0,
-     "temps_h": 202.6
-    },
-    {
-     "jours": 24,
-     "A": 12,
-     "B": 90,
-     "valeur": 480,
-     "couverture": 70,
-     "km": 10031,
-     "usd": 0,
-     "temps_h": 211
-    },
-    {
-     "jours": 25,
-     "A": 12,
-     "B": 95,
-     "valeur": 500,
-     "couverture": 72.9,
-     "km": 11508,
-     "usd": 0,
-     "temps_h": 219.6
-    },
-    {
-     "jours": 26,
-     "A": 12,
-     "B": 100,
-     "valeur": 520,
-     "couverture": 75.8,
-     "km": 11577,
-     "usd": 0,
-     "temps_h": 228.2
-    },
-    {
-     "jours": 27,
-     "A": 12,
-     "B": 105,
-     "valeur": 540,
-     "couverture": 78.7,
-     "km": 11688,
-     "usd": 0,
-     "temps_h": 237.2
-    },
-    {
-     "jours": 28,
-     "A": 12,
-     "B": 111,
-     "valeur": 564,
-     "couverture": 82.2,
-     "km": 14342,
-     "usd": 0,
-     "temps_h": 247.8
-    },
-    {
-     "jours": 29,
-     "A": 12,
-     "B": 115,
-     "valeur": 580,
-     "couverture": 84.5,
-     "km": 14573,
-     "usd": 0,
-     "temps_h": 255.6
-    },
-    {
-     "jours": 30,
-     "A": 12,
-     "B": 120,
-     "valeur": 600,
-     "couverture": 87.5,
-     "km": 16919,
-     "usd": 0,
-     "temps_h": 264.4
-    },
-    {
-     "jours": 31,
-     "A": 12,
-     "B": 125,
-     "valeur": 620,
-     "couverture": 90.4,
-     "km": 17108,
-     "usd": 0,
-     "temps_h": 273.8
-    },
-    {
-     "jours": 32,
-     "A": 12,
-     "B": 129,
-     "valeur": 636,
-     "couverture": 92.7,
-     "km": 17289,
-     "usd": 0,
-     "temps_h": 282.5
-    },
-    {
-     "jours": 33,
-     "A": 12,
-     "B": 133,
-     "valeur": 652,
-     "couverture": 95,
-     "km": 17672,
-     "usd": 0,
-     "temps_h": 292.3
-    },
-    {
-     "jours": 34,
-     "A": 12,
-     "B": 135,
-     "valeur": 660,
-     "couverture": 96.2,
-     "km": 18608,
-     "usd": 0,
-     "temps_h": 300.5
-    },
-    {
-     "jours": 35,
-     "A": 12,
-     "B": 136,
-     "valeur": 664,
-     "couverture": 96.8,
-     "km": 18766,
-     "usd": 0,
-     "temps_h": 305.4
-    },
-    {
-     "jours": 36,
-     "A": 12,
-     "B": 139,
-     "valeur": 676,
-     "couverture": 98.5,
-     "km": 19376,
-     "usd": 0,
-     "temps_h": 317.2
-    },
-    {
-     "jours": 37,
-     "A": 12,
-     "B": 139,
-     "valeur": 676,
-     "couverture": 98.5,
-     "km": 19376,
-     "usd": 0,
-     "temps_h": 317.2
-    },
-    {
-     "jours": 38,
-     "A": 12,
-     "B": 139,
-     "valeur": 676,
-     "couverture": 98.5,
-     "km": 19376,
-     "usd": 0,
-     "temps_h": 317.2
-    },
-    {
-     "jours": 39,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
-    },
-    {
-     "jours": 40,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
-    },
-    {
-     "jours": 41,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
-    },
-    {
-     "jours": 42,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
+     "temps_h": 0
     }
    ],
-   "jours_plateau": 42,
-   "jours_A_complet": 39,
-   "jours_complet": 39
+   "jours_plateau": 4,
+   "jours_A_complet": null,
+   "jours_complet": null
   },
   "rapide": {
    "courbe": [
@@ -440,7 +60,7 @@
      "valeur": 0,
      "couverture": 0,
      "km": 0,
-     "usd": 4,
+     "usd": 0,
      "temps_h": 0
     },
     {
@@ -450,7 +70,7 @@
      "valeur": 0,
      "couverture": 0,
      "km": 0,
-     "usd": 4,
+     "usd": 0,
      "temps_h": 0
     },
     {
@@ -460,403 +80,23 @@
      "valeur": 0,
      "couverture": 0,
      "km": 0,
-     "usd": 4,
+     "usd": 0,
      "temps_h": 0
     },
     {
      "jours": 4,
-     "A": 3,
+     "A": 0,
      "B": 0,
-     "valeur": 30,
-     "couverture": 4.4,
-     "km": 1703,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 0,
      "usd": 0,
-     "temps_h": 35.5
-    },
-    {
-     "jours": 5,
-     "A": 3,
-     "B": 1,
-     "valeur": 34,
-     "couverture": 5,
-     "km": 1859,
-     "usd": 0,
-     "temps_h": 37.1
-    },
-    {
-     "jours": 6,
-     "A": 5,
-     "B": 5,
-     "valeur": 70,
-     "couverture": 10.2,
-     "km": 3290,
-     "usd": 0,
-     "temps_h": 52.7
-    },
-    {
-     "jours": 7,
-     "A": 7,
-     "B": 10,
-     "valeur": 110,
-     "couverture": 16,
-     "km": 3389,
-     "usd": 0,
-     "temps_h": 63
-    },
-    {
-     "jours": 8,
-     "A": 9,
-     "B": 13,
-     "valeur": 142,
-     "couverture": 20.7,
-     "km": 4304,
-     "usd": 0,
-     "temps_h": 70.5
-    },
-    {
-     "jours": 9,
-     "A": 12,
-     "B": 4,
-     "valeur": 136,
-     "couverture": 19.8,
-     "km": 3689,
-     "usd": 0,
-     "temps_h": 71.4
-    },
-    {
-     "jours": 10,
-     "A": 12,
-     "B": 10,
-     "valeur": 160,
-     "couverture": 23.3,
-     "km": 5557,
-     "usd": 0,
-     "temps_h": 84.6
-    },
-    {
-     "jours": 11,
-     "A": 12,
-     "B": 16,
-     "valeur": 184,
-     "couverture": 26.8,
-     "km": 6533,
-     "usd": 0,
-     "temps_h": 93.8
-    },
-    {
-     "jours": 12,
-     "A": 12,
-     "B": 22,
-     "valeur": 208,
-     "couverture": 30.3,
-     "km": 6574,
-     "usd": 0,
-     "temps_h": 103
-    },
-    {
-     "jours": 13,
-     "A": 12,
-     "B": 28,
-     "valeur": 232,
-     "couverture": 33.8,
-     "km": 6640,
-     "usd": 0,
-     "temps_h": 112.3
-    },
-    {
-     "jours": 14,
-     "A": 12,
-     "B": 34,
-     "valeur": 256,
-     "couverture": 37.3,
-     "km": 6641,
-     "usd": 0,
-     "temps_h": 121.4
-    },
-    {
-     "jours": 15,
-     "A": 12,
-     "B": 40,
-     "valeur": 280,
-     "couverture": 40.8,
-     "km": 6651,
-     "usd": 0,
-     "temps_h": 130.8
-    },
-    {
-     "jours": 16,
-     "A": 12,
-     "B": 46,
-     "valeur": 304,
-     "couverture": 44.3,
-     "km": 8127,
-     "usd": 0,
-     "temps_h": 140.1
-    },
-    {
-     "jours": 17,
-     "A": 12,
-     "B": 51,
-     "valeur": 324,
-     "couverture": 47.2,
-     "km": 8200,
-     "usd": 0,
-     "temps_h": 148
-    },
-    {
-     "jours": 18,
-     "A": 12,
-     "B": 57,
-     "valeur": 348,
-     "couverture": 50.7,
-     "km": 9088,
-     "usd": 0,
-     "temps_h": 157.6
-    },
-    {
-     "jours": 19,
-     "A": 12,
-     "B": 62,
-     "valeur": 368,
-     "couverture": 53.6,
-     "km": 9105,
-     "usd": 0,
-     "temps_h": 165.5
-    },
-    {
-     "jours": 20,
-     "A": 12,
-     "B": 68,
-     "valeur": 392,
-     "couverture": 57.1,
-     "km": 9153,
-     "usd": 0,
-     "temps_h": 175
-    },
-    {
-     "jours": 21,
-     "A": 12,
-     "B": 74,
-     "valeur": 416,
-     "couverture": 60.6,
-     "km": 9180,
-     "usd": 0,
-     "temps_h": 184.7
-    },
-    {
-     "jours": 22,
-     "A": 12,
-     "B": 79,
-     "valeur": 436,
-     "couverture": 63.6,
-     "km": 9198,
-     "usd": 0,
-     "temps_h": 192.7
-    },
-    {
-     "jours": 23,
-     "A": 12,
-     "B": 85,
-     "valeur": 460,
-     "couverture": 67.1,
-     "km": 9993,
-     "usd": 0,
-     "temps_h": 202.6
-    },
-    {
-     "jours": 24,
-     "A": 12,
-     "B": 90,
-     "valeur": 480,
-     "couverture": 70,
-     "km": 10031,
-     "usd": 0,
-     "temps_h": 211
-    },
-    {
-     "jours": 25,
-     "A": 12,
-     "B": 95,
-     "valeur": 500,
-     "couverture": 72.9,
-     "km": 11508,
-     "usd": 0,
-     "temps_h": 219.6
-    },
-    {
-     "jours": 26,
-     "A": 12,
-     "B": 100,
-     "valeur": 520,
-     "couverture": 75.8,
-     "km": 11577,
-     "usd": 0,
-     "temps_h": 228.2
-    },
-    {
-     "jours": 27,
-     "A": 12,
-     "B": 105,
-     "valeur": 540,
-     "couverture": 78.7,
-     "km": 11688,
-     "usd": 0,
-     "temps_h": 237.2
-    },
-    {
-     "jours": 28,
-     "A": 12,
-     "B": 111,
-     "valeur": 564,
-     "couverture": 82.2,
-     "km": 14342,
-     "usd": 0,
-     "temps_h": 247.8
-    },
-    {
-     "jours": 29,
-     "A": 12,
-     "B": 115,
-     "valeur": 580,
-     "couverture": 84.5,
-     "km": 14573,
-     "usd": 0,
-     "temps_h": 255.6
-    },
-    {
-     "jours": 30,
-     "A": 12,
-     "B": 120,
-     "valeur": 600,
-     "couverture": 87.5,
-     "km": 16919,
-     "usd": 0,
-     "temps_h": 264.4
-    },
-    {
-     "jours": 31,
-     "A": 12,
-     "B": 125,
-     "valeur": 620,
-     "couverture": 90.4,
-     "km": 17108,
-     "usd": 0,
-     "temps_h": 273.8
-    },
-    {
-     "jours": 32,
-     "A": 12,
-     "B": 129,
-     "valeur": 636,
-     "couverture": 92.7,
-     "km": 17289,
-     "usd": 0,
-     "temps_h": 282.5
-    },
-    {
-     "jours": 33,
-     "A": 12,
-     "B": 133,
-     "valeur": 652,
-     "couverture": 95,
-     "km": 17672,
-     "usd": 0,
-     "temps_h": 292.3
-    },
-    {
-     "jours": 34,
-     "A": 12,
-     "B": 135,
-     "valeur": 660,
-     "couverture": 96.2,
-     "km": 18608,
-     "usd": 0,
-     "temps_h": 300.5
-    },
-    {
-     "jours": 35,
-     "A": 12,
-     "B": 136,
-     "valeur": 664,
-     "couverture": 96.8,
-     "km": 18766,
-     "usd": 0,
-     "temps_h": 305.4
-    },
-    {
-     "jours": 36,
-     "A": 12,
-     "B": 139,
-     "valeur": 676,
-     "couverture": 98.5,
-     "km": 19376,
-     "usd": 0,
-     "temps_h": 317.2
-    },
-    {
-     "jours": 37,
-     "A": 12,
-     "B": 139,
-     "valeur": 676,
-     "couverture": 98.5,
-     "km": 19376,
-     "usd": 0,
-     "temps_h": 317.2
-    },
-    {
-     "jours": 38,
-     "A": 12,
-     "B": 139,
-     "valeur": 676,
-     "couverture": 98.5,
-     "km": 19376,
-     "usd": 0,
-     "temps_h": 317.2
-    },
-    {
-     "jours": 39,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
-    },
-    {
-     "jours": 40,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
-    },
-    {
-     "jours": 41,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
-    },
-    {
-     "jours": 42,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
+     "temps_h": 0
     }
    ],
-   "jours_plateau": 42,
-   "jours_A_complet": 39,
-   "jours_complet": 39
+   "jours_plateau": 4,
+   "jours_A_complet": null,
+   "jours_complet": null
   },
   "confort": {
    "courbe": [
@@ -867,7 +107,7 @@
      "valeur": 0,
      "couverture": 0,
      "km": 0,
-     "usd": 4,
+     "usd": 0,
      "temps_h": 0
     },
     {
@@ -877,7 +117,7 @@
      "valeur": 0,
      "couverture": 0,
      "km": 0,
-     "usd": 4,
+     "usd": 0,
      "temps_h": 0
     },
     {
@@ -887,403 +127,23 @@
      "valeur": 0,
      "couverture": 0,
      "km": 0,
-     "usd": 4,
+     "usd": 0,
      "temps_h": 0
     },
     {
      "jours": 4,
-     "A": 3,
+     "A": 0,
      "B": 0,
-     "valeur": 30,
-     "couverture": 4.4,
-     "km": 1703,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 0,
      "usd": 0,
-     "temps_h": 35.5
-    },
-    {
-     "jours": 5,
-     "A": 3,
-     "B": 1,
-     "valeur": 34,
-     "couverture": 5,
-     "km": 1859,
-     "usd": 0,
-     "temps_h": 37.1
-    },
-    {
-     "jours": 6,
-     "A": 5,
-     "B": 5,
-     "valeur": 70,
-     "couverture": 10.2,
-     "km": 3290,
-     "usd": 0,
-     "temps_h": 52.7
-    },
-    {
-     "jours": 7,
-     "A": 7,
-     "B": 10,
-     "valeur": 110,
-     "couverture": 16,
-     "km": 3389,
-     "usd": 0,
-     "temps_h": 63
-    },
-    {
-     "jours": 8,
-     "A": 9,
-     "B": 13,
-     "valeur": 142,
-     "couverture": 20.7,
-     "km": 4304,
-     "usd": 0,
-     "temps_h": 70.5
-    },
-    {
-     "jours": 9,
-     "A": 12,
-     "B": 4,
-     "valeur": 136,
-     "couverture": 19.8,
-     "km": 3689,
-     "usd": 0,
-     "temps_h": 71.4
-    },
-    {
-     "jours": 10,
-     "A": 12,
-     "B": 10,
-     "valeur": 160,
-     "couverture": 23.3,
-     "km": 5557,
-     "usd": 0,
-     "temps_h": 84.6
-    },
-    {
-     "jours": 11,
-     "A": 12,
-     "B": 16,
-     "valeur": 184,
-     "couverture": 26.8,
-     "km": 6533,
-     "usd": 0,
-     "temps_h": 93.8
-    },
-    {
-     "jours": 12,
-     "A": 12,
-     "B": 22,
-     "valeur": 208,
-     "couverture": 30.3,
-     "km": 6574,
-     "usd": 0,
-     "temps_h": 103
-    },
-    {
-     "jours": 13,
-     "A": 12,
-     "B": 28,
-     "valeur": 232,
-     "couverture": 33.8,
-     "km": 6640,
-     "usd": 0,
-     "temps_h": 112.3
-    },
-    {
-     "jours": 14,
-     "A": 12,
-     "B": 34,
-     "valeur": 256,
-     "couverture": 37.3,
-     "km": 6641,
-     "usd": 0,
-     "temps_h": 121.4
-    },
-    {
-     "jours": 15,
-     "A": 12,
-     "B": 40,
-     "valeur": 280,
-     "couverture": 40.8,
-     "km": 6651,
-     "usd": 0,
-     "temps_h": 130.8
-    },
-    {
-     "jours": 16,
-     "A": 12,
-     "B": 46,
-     "valeur": 304,
-     "couverture": 44.3,
-     "km": 8127,
-     "usd": 0,
-     "temps_h": 140.1
-    },
-    {
-     "jours": 17,
-     "A": 12,
-     "B": 51,
-     "valeur": 324,
-     "couverture": 47.2,
-     "km": 8200,
-     "usd": 0,
-     "temps_h": 148
-    },
-    {
-     "jours": 18,
-     "A": 12,
-     "B": 57,
-     "valeur": 348,
-     "couverture": 50.7,
-     "km": 9088,
-     "usd": 0,
-     "temps_h": 157.6
-    },
-    {
-     "jours": 19,
-     "A": 12,
-     "B": 62,
-     "valeur": 368,
-     "couverture": 53.6,
-     "km": 9105,
-     "usd": 0,
-     "temps_h": 165.5
-    },
-    {
-     "jours": 20,
-     "A": 12,
-     "B": 68,
-     "valeur": 392,
-     "couverture": 57.1,
-     "km": 9153,
-     "usd": 0,
-     "temps_h": 175
-    },
-    {
-     "jours": 21,
-     "A": 12,
-     "B": 74,
-     "valeur": 416,
-     "couverture": 60.6,
-     "km": 9180,
-     "usd": 0,
-     "temps_h": 184.7
-    },
-    {
-     "jours": 22,
-     "A": 12,
-     "B": 79,
-     "valeur": 436,
-     "couverture": 63.6,
-     "km": 9198,
-     "usd": 0,
-     "temps_h": 192.7
-    },
-    {
-     "jours": 23,
-     "A": 12,
-     "B": 85,
-     "valeur": 460,
-     "couverture": 67.1,
-     "km": 9993,
-     "usd": 0,
-     "temps_h": 202.6
-    },
-    {
-     "jours": 24,
-     "A": 12,
-     "B": 90,
-     "valeur": 480,
-     "couverture": 70,
-     "km": 10031,
-     "usd": 0,
-     "temps_h": 211
-    },
-    {
-     "jours": 25,
-     "A": 12,
-     "B": 95,
-     "valeur": 500,
-     "couverture": 72.9,
-     "km": 11508,
-     "usd": 0,
-     "temps_h": 219.6
-    },
-    {
-     "jours": 26,
-     "A": 12,
-     "B": 100,
-     "valeur": 520,
-     "couverture": 75.8,
-     "km": 11577,
-     "usd": 0,
-     "temps_h": 228.2
-    },
-    {
-     "jours": 27,
-     "A": 12,
-     "B": 105,
-     "valeur": 540,
-     "couverture": 78.7,
-     "km": 11688,
-     "usd": 0,
-     "temps_h": 237.2
-    },
-    {
-     "jours": 28,
-     "A": 12,
-     "B": 111,
-     "valeur": 564,
-     "couverture": 82.2,
-     "km": 14342,
-     "usd": 0,
-     "temps_h": 247.8
-    },
-    {
-     "jours": 29,
-     "A": 12,
-     "B": 115,
-     "valeur": 580,
-     "couverture": 84.5,
-     "km": 14573,
-     "usd": 0,
-     "temps_h": 255.6
-    },
-    {
-     "jours": 30,
-     "A": 12,
-     "B": 120,
-     "valeur": 600,
-     "couverture": 87.5,
-     "km": 16919,
-     "usd": 0,
-     "temps_h": 264.4
-    },
-    {
-     "jours": 31,
-     "A": 12,
-     "B": 125,
-     "valeur": 620,
-     "couverture": 90.4,
-     "km": 17108,
-     "usd": 0,
-     "temps_h": 273.8
-    },
-    {
-     "jours": 32,
-     "A": 12,
-     "B": 129,
-     "valeur": 636,
-     "couverture": 92.7,
-     "km": 17289,
-     "usd": 0,
-     "temps_h": 282.5
-    },
-    {
-     "jours": 33,
-     "A": 12,
-     "B": 133,
-     "valeur": 652,
-     "couverture": 95,
-     "km": 17672,
-     "usd": 0,
-     "temps_h": 292.3
-    },
-    {
-     "jours": 34,
-     "A": 12,
-     "B": 135,
-     "valeur": 660,
-     "couverture": 96.2,
-     "km": 18608,
-     "usd": 0,
-     "temps_h": 300.5
-    },
-    {
-     "jours": 35,
-     "A": 12,
-     "B": 136,
-     "valeur": 664,
-     "couverture": 96.8,
-     "km": 18766,
-     "usd": 0,
-     "temps_h": 305.4
-    },
-    {
-     "jours": 36,
-     "A": 12,
-     "B": 139,
-     "valeur": 676,
-     "couverture": 98.5,
-     "km": 19376,
-     "usd": 0,
-     "temps_h": 317.2
-    },
-    {
-     "jours": 37,
-     "A": 12,
-     "B": 139,
-     "valeur": 676,
-     "couverture": 98.5,
-     "km": 19376,
-     "usd": 0,
-     "temps_h": 317.2
-    },
-    {
-     "jours": 38,
-     "A": 12,
-     "B": 139,
-     "valeur": 676,
-     "couverture": 98.5,
-     "km": 19376,
-     "usd": 0,
-     "temps_h": 317.2
-    },
-    {
-     "jours": 39,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
-    },
-    {
-     "jours": 40,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
-    },
-    {
-     "jours": 41,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
-    },
-    {
-     "jours": 42,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
+     "temps_h": 0
     }
    ],
-   "jours_plateau": 42,
-   "jours_A_complet": 39,
-   "jours_complet": 39
+   "jours_plateau": 4,
+   "jours_A_complet": null,
+   "jours_complet": null
   },
   "aventure": {
    "courbe": [
@@ -1319,6628 +179,815 @@
     },
     {
      "jours": 4,
-     "A": 3,
+     "A": 0,
      "B": 0,
-     "valeur": 30,
-     "couverture": 4.4,
-     "km": 1703,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 0,
      "usd": 0,
-     "temps_h": 35.5
-    },
-    {
-     "jours": 5,
-     "A": 3,
-     "B": 1,
-     "valeur": 34,
-     "couverture": 5,
-     "km": 1859,
-     "usd": 0,
-     "temps_h": 37.1
-    },
-    {
-     "jours": 6,
-     "A": 5,
-     "B": 5,
-     "valeur": 70,
-     "couverture": 10.2,
-     "km": 3290,
-     "usd": 0,
-     "temps_h": 52.7
-    },
-    {
-     "jours": 7,
-     "A": 7,
-     "B": 10,
-     "valeur": 110,
-     "couverture": 16,
-     "km": 3389,
-     "usd": 0,
-     "temps_h": 63
-    },
-    {
-     "jours": 8,
-     "A": 9,
-     "B": 13,
-     "valeur": 142,
-     "couverture": 20.7,
-     "km": 4304,
-     "usd": 0,
-     "temps_h": 70.5
-    },
-    {
-     "jours": 9,
-     "A": 12,
-     "B": 4,
-     "valeur": 136,
-     "couverture": 19.8,
-     "km": 3689,
-     "usd": 0,
-     "temps_h": 71.4
-    },
-    {
-     "jours": 10,
-     "A": 12,
-     "B": 10,
-     "valeur": 160,
-     "couverture": 23.3,
-     "km": 5557,
-     "usd": 0,
-     "temps_h": 84.6
-    },
-    {
-     "jours": 11,
-     "A": 12,
-     "B": 16,
-     "valeur": 184,
-     "couverture": 26.8,
-     "km": 6533,
-     "usd": 0,
-     "temps_h": 93.8
-    },
-    {
-     "jours": 12,
-     "A": 12,
-     "B": 22,
-     "valeur": 208,
-     "couverture": 30.3,
-     "km": 6574,
-     "usd": 0,
-     "temps_h": 103
-    },
-    {
-     "jours": 13,
-     "A": 12,
-     "B": 28,
-     "valeur": 232,
-     "couverture": 33.8,
-     "km": 6640,
-     "usd": 0,
-     "temps_h": 112.3
-    },
-    {
-     "jours": 14,
-     "A": 12,
-     "B": 34,
-     "valeur": 256,
-     "couverture": 37.3,
-     "km": 6641,
-     "usd": 0,
-     "temps_h": 121.4
-    },
-    {
-     "jours": 15,
-     "A": 12,
-     "B": 40,
-     "valeur": 280,
-     "couverture": 40.8,
-     "km": 6651,
-     "usd": 0,
-     "temps_h": 130.8
-    },
-    {
-     "jours": 16,
-     "A": 12,
-     "B": 46,
-     "valeur": 304,
-     "couverture": 44.3,
-     "km": 8127,
-     "usd": 0,
-     "temps_h": 140.1
-    },
-    {
-     "jours": 17,
-     "A": 12,
-     "B": 51,
-     "valeur": 324,
-     "couverture": 47.2,
-     "km": 8200,
-     "usd": 0,
-     "temps_h": 148
-    },
-    {
-     "jours": 18,
-     "A": 12,
-     "B": 57,
-     "valeur": 348,
-     "couverture": 50.7,
-     "km": 9088,
-     "usd": 0,
-     "temps_h": 157.6
-    },
-    {
-     "jours": 19,
-     "A": 12,
-     "B": 62,
-     "valeur": 368,
-     "couverture": 53.6,
-     "km": 9105,
-     "usd": 0,
-     "temps_h": 165.5
-    },
-    {
-     "jours": 20,
-     "A": 12,
-     "B": 68,
-     "valeur": 392,
-     "couverture": 57.1,
-     "km": 9153,
-     "usd": 0,
-     "temps_h": 175
-    },
-    {
-     "jours": 21,
-     "A": 12,
-     "B": 74,
-     "valeur": 416,
-     "couverture": 60.6,
-     "km": 9180,
-     "usd": 0,
-     "temps_h": 184.7
-    },
-    {
-     "jours": 22,
-     "A": 12,
-     "B": 79,
-     "valeur": 436,
-     "couverture": 63.6,
-     "km": 9198,
-     "usd": 0,
-     "temps_h": 192.7
-    },
-    {
-     "jours": 23,
-     "A": 12,
-     "B": 85,
-     "valeur": 460,
-     "couverture": 67.1,
-     "km": 9993,
-     "usd": 0,
-     "temps_h": 202.6
-    },
-    {
-     "jours": 24,
-     "A": 12,
-     "B": 90,
-     "valeur": 480,
-     "couverture": 70,
-     "km": 10031,
-     "usd": 0,
-     "temps_h": 211
-    },
-    {
-     "jours": 25,
-     "A": 12,
-     "B": 95,
-     "valeur": 500,
-     "couverture": 72.9,
-     "km": 11508,
-     "usd": 0,
-     "temps_h": 219.6
-    },
-    {
-     "jours": 26,
-     "A": 12,
-     "B": 100,
-     "valeur": 520,
-     "couverture": 75.8,
-     "km": 11577,
-     "usd": 0,
-     "temps_h": 228.2
-    },
-    {
-     "jours": 27,
-     "A": 12,
-     "B": 105,
-     "valeur": 540,
-     "couverture": 78.7,
-     "km": 11688,
-     "usd": 0,
-     "temps_h": 237.2
-    },
-    {
-     "jours": 28,
-     "A": 12,
-     "B": 111,
-     "valeur": 564,
-     "couverture": 82.2,
-     "km": 14342,
-     "usd": 0,
-     "temps_h": 247.8
-    },
-    {
-     "jours": 29,
-     "A": 12,
-     "B": 115,
-     "valeur": 580,
-     "couverture": 84.5,
-     "km": 14573,
-     "usd": 0,
-     "temps_h": 255.6
-    },
-    {
-     "jours": 30,
-     "A": 12,
-     "B": 120,
-     "valeur": 600,
-     "couverture": 87.5,
-     "km": 16919,
-     "usd": 0,
-     "temps_h": 264.4
-    },
-    {
-     "jours": 31,
-     "A": 12,
-     "B": 125,
-     "valeur": 620,
-     "couverture": 90.4,
-     "km": 17108,
-     "usd": 0,
-     "temps_h": 273.8
-    },
-    {
-     "jours": 32,
-     "A": 12,
-     "B": 129,
-     "valeur": 636,
-     "couverture": 92.7,
-     "km": 17289,
-     "usd": 0,
-     "temps_h": 282.5
-    },
-    {
-     "jours": 33,
-     "A": 12,
-     "B": 133,
-     "valeur": 652,
-     "couverture": 95,
-     "km": 17672,
-     "usd": 0,
-     "temps_h": 292.3
-    },
-    {
-     "jours": 34,
-     "A": 12,
-     "B": 135,
-     "valeur": 660,
-     "couverture": 96.2,
-     "km": 18608,
-     "usd": 0,
-     "temps_h": 300.5
-    },
-    {
-     "jours": 35,
-     "A": 12,
-     "B": 136,
-     "valeur": 664,
-     "couverture": 96.8,
-     "km": 18766,
-     "usd": 0,
-     "temps_h": 305.4
-    },
-    {
-     "jours": 36,
-     "A": 12,
-     "B": 139,
-     "valeur": 676,
-     "couverture": 98.5,
-     "km": 19376,
-     "usd": 0,
-     "temps_h": 317.2
-    },
-    {
-     "jours": 37,
-     "A": 12,
-     "B": 139,
-     "valeur": 676,
-     "couverture": 98.5,
-     "km": 19376,
-     "usd": 0,
-     "temps_h": 317.2
-    },
-    {
-     "jours": 38,
-     "A": 12,
-     "B": 139,
-     "valeur": 676,
-     "couverture": 98.5,
-     "km": 19376,
-     "usd": 0,
-     "temps_h": 317.2
-    },
-    {
-     "jours": 39,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
-    },
-    {
-     "jours": 40,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
-    },
-    {
-     "jours": 41,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
-    },
-    {
-     "jours": 42,
-     "A": 13,
-     "B": 139,
-     "valeur": 686,
-     "couverture": 100,
-     "km": 20945,
-     "usd": 0,
-     "temps_h": 347.2
+     "temps_h": 0
     }
    ],
-   "jours_plateau": 42,
-   "jours_A_complet": 39,
-   "jours_complet": 39
+   "jours_plateau": 4,
+   "jours_A_complet": null,
+   "jours_complet": null
   }
  },
  "itineraire": {
   "profil": "rapide",
-  "jours": [
-   {
-    "jour": 1,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 825,
-     "total": 915,
-     "max": 540,
-     "fin": "21:45",
-     "realisable": false
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q14206230",
-      "nom": "Hutan Belum",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 756,
-      "min": 825,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "20:15",
-      "depart": "21:45",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 756,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 2,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 842,
-     "total": 932,
-     "max": 540,
-     "fin": "22:02",
-     "realisable": false
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q6382509",
-      "nom": "Makam Diraja Langgar",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 771,
-      "min": 842,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "20:32",
-      "depart": "22:02",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 771,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 3,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 883,
-     "total": 973,
-     "max": 540,
-     "fin": "22:43",
-     "realisable": false
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q3181128",
-      "nom": "Lembah Bujang",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 809,
-      "min": 883,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "21:13",
-      "depart": "22:43",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 809,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 4,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 884,
-     "total": 974,
-     "max": 540,
-     "fin": "22:44",
-     "realisable": false
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q104844957",
-      "nom": "Sungai Batu",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 810,
-      "min": 884,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "21:14",
-      "depart": "22:44",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 810,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 5,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 37,
-     "total": 127,
-     "max": 540,
-     "fin": "08:37",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q18109816",
-      "nom": "Kuil Balathandayuthapani",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 34,
-      "min": 37,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "07:07",
-      "depart": "08:37",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 34,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 6,
-    "budget_min": {
-     "visite": 60,
-     "trajet": 919,
-     "total": 979,
-     "max": 540,
-     "fin": "22:49",
-     "realisable": false
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q2896743",
-      "nom": "The Cenotaph War Memorial",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 842,
-      "min": 919,
-      "usd": 0,
-      "visite_min": 60,
-      "arrivee": "21:49",
-      "depart": "22:49",
-      "cat": "memoire"
-     }
-    ],
-    "totaux": {
-     "km": 842,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 7,
-    "budget_min": {
-     "visite": 180,
-     "trajet": 13,
-     "total": 193,
-     "max": 540,
-     "fin": "09:43",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q5886222",
-      "nom": "Katedral Roh Kudus, Pulau Pinang",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 5,
-      "min": 6,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:36",
-      "depart": "08:06",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q7162208",
-      "nom": "Taman Botani Pulau Pinang",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 6,
-      "min": 7,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:13",
-      "depart": "09:43",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 11,
-     "usd": 0,
-     "etapes": 2
-    }
-   },
-   {
-    "jour": 8,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 920,
-     "total": 1010,
-     "max": 540,
-     "fin": "23:20",
-     "realisable": false
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q4873309",
-      "nom": "Batu Ferringhi",
-      "tier": "A",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 844,
-      "min": 920,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "21:50",
-      "depart": "23:20",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 844,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 9,
-    "budget_min": {
-     "visite": 450,
-     "trajet": 61,
-     "total": 511,
-     "max": 540,
-     "fin": "15:01",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q24946645",
-      "nom": "Teluk Gurney",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 8,
-      "min": 9,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:39",
-      "depart": "08:09",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q7162231",
-      "nom": "Taman Negara Pulau Pinang",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 12,
-      "min": 13,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:22",
-      "depart": "09:52",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q5268861",
-      "nom": "Kuil Burma Dhammikarama",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 1,
-      "min": 13,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "10:05",
-      "depart": "11:35",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q822518",
-      "nom": "Kuil Kek Lok Si",
-      "tier": "A",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 9,
-      "min": 10,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:45",
-      "depart": "13:15",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 5,
-      "id": "Q33329254",
-      "nom": "Pasir Panjang",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 15,
-      "min": 16,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:31",
-      "depart": "15:01",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 45,
-     "usd": 0,
-     "etapes": 5
-    }
-   },
-   {
-    "jour": 10,
-    "budget_min": {
-     "visite": 450,
-     "trajet": 38,
-     "total": 490,
-     "max": 540,
-     "fin": "14:38",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q182774",
-      "nom": "Tokong Ular",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 9,
-      "min": 10,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:40",
-      "depart": "08:10",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q5117810",
-      "nom": "Gereja Assumption (Pulau Pinang)",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 8,
-      "min": 8,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:18",
-      "depart": "09:48",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q3281008",
-      "nom": "St. George's Church, Pulau Pinang",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 8,
-      "min": 8,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "09:56",
-      "depart": "11:26",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q28034427",
-      "nom": "Rumah Agam Peranakan Pulau Pinang",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 4,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:30",
-      "depart": "13:00",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 5,
-      "id": "Q6429126",
-      "nom": "Kuil Dewi Rahmat",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 8,
-      "min": 8,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:08",
-      "depart": "14:38",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 33,
-     "usd": 0,
-     "etapes": 5
-    }
-   },
-   {
-    "jour": 11,
-    "budget_min": {
-     "visite": 450,
-     "trajet": 51,
-     "total": 500,
-     "max": 540,
-     "fin": "14:51",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q7586151",
-      "nom": "Kuil Sri Mariamman, Pulau Pinang",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 8,
-      "min": 8,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:38",
-      "depart": "08:08",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q16900890",
-      "nom": "Muzium Sun Yat-sen Pulau Pinang",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 7,
-      "min": 8,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:16",
-      "depart": "09:46",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q7393361",
-      "nom": "Muzium Islam, Pulau Pinang",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 7,
-      "min": 8,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "09:54",
-      "depart": "11:24",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q6402268",
-      "nom": "Khoo Kongsi",
-      "tier": "A",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 7,
-      "min": 8,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:32",
-      "depart": "13:02",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 5,
-      "id": "Q4309474",
-      "nom": "St.Anne Bukit Mertajam",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 17,
-      "min": 19,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:21",
-      "depart": "14:51",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 46,
-     "usd": 0,
-     "etapes": 5
-    }
-   },
-   {
-    "jour": 12,
-    "budget_min": {
-     "visite": 270,
-     "trajet": 137,
-     "total": 407,
-     "max": 540,
-     "fin": "13:17",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q3370009",
-      "nom": "Lembah Lenggong",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 63,
-      "min": 69,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "07:39",
-      "depart": "09:09",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q8074067",
-      "nom": "Zoo Taiping",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 62,
-      "min": 68,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "10:17",
-      "depart": "11:47",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q7676335",
-      "nom": "Taman Tasik Taiping",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 0,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:47",
-      "depart": "13:17",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 125,
-     "usd": 0,
-     "etapes": 3
-    }
-   },
-   {
-    "jour": 13,
-    "budget_min": {
-     "visite": 270,
-     "trajet": 202,
-     "total": 471,
-     "max": 540,
-     "fin": "14:22",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q7166877",
-      "nom": "Muzium Perak",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 62,
-      "min": 68,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "07:38",
-      "depart": "09:08",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q7676344",
-      "nom": "Taiping War Cemetery",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 77,
-      "min": 85,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "10:33",
-      "depart": "12:03",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q2070096",
-      "nom": "Perak Tong",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 45,
-      "min": 49,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "12:52",
-      "depart": "14:22",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 184,
-     "usd": 0,
-     "etapes": 3
-    }
-   },
-   {
-    "jour": 14,
-    "budget_min": {
-     "visite": 330,
-     "trajet": 155,
-     "total": 485,
-     "max": 540,
-     "fin": "14:35",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q1552550",
-      "nom": "Gua Tambun",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 6,
-      "min": 6,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:36",
-      "depart": "08:06",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q21523055",
-      "nom": "Birch Memorial Clock Tower",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 122,
-      "min": 133,
-      "usd": 0,
-      "visite_min": 60,
-      "arrivee": "10:19",
-      "depart": "11:19",
-      "cat": "memoire"
-     },
-     {
-      "rang": 3,
-      "id": "Q21634292",
-      "nom": "Lost World of Tambun",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 9,
-      "min": 10,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:29",
-      "depart": "12:59",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q19595617",
-      "nom": "Tokong Sam Poh Tong",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 6,
-      "min": 6,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:05",
-      "depart": "14:35",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 143,
-     "usd": 0,
-     "etapes": 4
-    }
-   },
-   {
-    "jour": 15,
-    "budget_min": {
-     "visite": 360,
-     "trajet": 97,
-     "total": 458,
-     "max": 540,
-     "fin": "14:07",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q17052246",
-      "nom": "Istana Kellie",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 10,
-      "min": 11,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:41",
-      "depart": "08:11",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q6921428",
-      "nom": "Gunung Irau",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 31,
-      "min": 34,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:45",
-      "depart": "10:15",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q2407453",
-      "nom": "Gua Tempurung",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 24,
-      "min": 26,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "10:41",
-      "depart": "12:11",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q7805179",
-      "nom": "Muzium Time Tunnel",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 24,
-      "min": 26,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "12:37",
-      "depart": "14:07",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 89,
-     "usd": 0,
-     "etapes": 4
-    }
-   },
-   {
-    "jour": 16,
-    "budget_min": {
-     "visite": 270,
-     "trajet": 247,
-     "total": 517,
-     "max": 540,
-     "fin": "15:07",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q7375999",
-      "nom": "Lata Iskandar",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 19,
-      "min": 21,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:51",
-      "depart": "08:21",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q6509813",
-      "nom": "Menara Condong Teluk Intan",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 48,
-      "min": 53,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "09:14",
-      "depart": "10:44",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "osm:node/1637936320",
-      "nom": "Lata Berkoh",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 158,
-      "min": 173,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:37",
-      "depart": "15:07",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 225,
-     "usd": 0,
-     "etapes": 3
-    }
-   },
-   {
-    "jour": 17,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 149,
-     "total": 239,
-     "max": 540,
-     "fin": "10:29",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q20468030",
-      "nom": "Bukit Kutu",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 137,
-      "min": 149,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:59",
-      "depart": "10:29",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 137,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 18,
-    "budget_min": {
-     "visite": 180,
-     "trajet": 303,
-     "total": 482,
-     "max": 540,
-     "fin": "14:33",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q1144734",
-      "nom": "Genting Highlands",
-      "tier": "A",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 274,
-      "min": 299,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:29",
-      "depart": "12:59",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q17058506",
-      "nom": "Genting SkyWorlds",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 4,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:03",
-      "depart": "14:33",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 274,
-     "usd": 0,
-     "etapes": 2
-    }
-   },
-   {
-    "jour": 19,
-    "budget_min": {
-     "visite": 450,
-     "trajet": 70,
-     "total": 520,
-     "max": 540,
-     "fin": "15:10",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q2269147",
-      "nom": "Kuil Gua Chin Swee",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 1,
-      "min": 17,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:47",
-      "depart": "08:17",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q6861971",
-      "nom": "Mimaland",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 17,
-      "min": 19,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:36",
-      "depart": "10:06",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q1142942",
-      "nom": "Zoo Negara",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 9,
-      "min": 10,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "10:16",
-      "depart": "11:46",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q13161247",
-      "nom": "Kuil Sri Kandaswamy",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 11,
-      "min": 12,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:58",
-      "depart": "13:28",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 5,
-      "id": "Q917630",
-      "nom": "Muzium Negara",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 11,
-      "min": 12,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:40",
-      "depart": "15:10",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 49,
-     "usd": 0,
-     "etapes": 5
-    }
-   },
-   {
-    "jour": 20,
-    "budget_min": {
-     "visite": 450,
-     "trajet": 68,
-     "total": 518,
-     "max": 540,
-     "fin": "15:08",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q924297",
-      "nom": "Planetarium Negara",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 11,
-      "min": 12,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:42",
-      "depart": "08:12",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q6738654",
-      "nom": "Makam Pahlawan",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 16,
-      "min": 18,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:30",
-      "depart": "10:00",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q3330187",
-      "nom": "Muzium Kesenian Islam",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 16,
-      "min": 18,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "10:18",
-      "depart": "11:48",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q2660049",
-      "nom": "Taman Burung Kuala Lumpur",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 16,
-      "min": 18,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "12:06",
-      "depart": "13:36",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 5,
-      "id": "Q3015254",
-      "nom": "Muzium Polis Diraja Malaysia",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 2,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:38",
-      "depart": "15:08",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 59,
-     "usd": 0,
-     "etapes": 5
-    }
-   },
-   {
-    "jour": 21,
-    "budget_min": {
-     "visite": 420,
-     "trajet": 61,
-     "total": 481,
-     "max": 540,
-     "fin": "14:31",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q12697599",
-      "nom": "Memorial Tun Abdul Razak",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 33,
-      "min": 37,
-      "usd": 0,
-      "visite_min": 60,
-      "arrivee": "07:07",
-      "depart": "08:07",
-      "cat": "memoire"
-     },
-     {
-      "rang": 2,
-      "id": "Q12061078",
-      "nom": "Taman Botani Perdana",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 2,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:09",
-      "depart": "09:39",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q724745",
-      "nom": "Tugu Negara",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 1,
-      "min": 9,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "09:48",
-      "depart": "11:18",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q125457863",
-      "nom": "Taman Tugu",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 6,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:24",
-      "depart": "12:54",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 5,
-      "id": "Q6440990",
-      "nom": "Taman Rama-Rama Kuala Lumpur",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 1,
-      "min": 7,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:01",
-      "depart": "14:31",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 35,
-     "usd": 0,
-     "etapes": 5
-    }
-   },
-   {
-    "jour": 22,
-    "budget_min": {
-     "visite": 450,
-     "trajet": 24,
-     "total": 473,
-     "max": 540,
-     "fin": "14:24",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q4845058",
-      "nom": "Katedral St. Mary, Kuala Lumpur",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 1,
-      "min": 10,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:40",
-      "depart": "08:10",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q66041057",
-      "nom": "Galeri Kuala Lumpur",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 1,
-      "min": 7,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:17",
-      "depart": "09:47",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q19117247",
-      "nom": "Muzium Tekstil Negara",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 1,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "09:48",
-      "depart": "11:18",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q2494864",
-      "nom": "Tokong Sin Sze Si Ya",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 4,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:22",
-      "depart": "12:52",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 5,
-      "id": "Q106179173",
-      "nom": "Tokong Guandi Kuala Lumpur",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 2,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "12:54",
-      "depart": "14:24",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 2,
-     "usd": 0,
-     "etapes": 5
-    }
-   },
-   {
-    "jour": 23,
-    "budget_min": {
-     "visite": 450,
-     "trajet": 60,
-     "total": 511,
-     "max": 540,
-     "fin": "15:00",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q7586152",
-      "nom": "Kuil Sri Maha Mariamman, Kuala Lumpur",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 2,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:32",
-      "depart": "08:02",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q135315506",
-      "nom": "Forest Research Institute Malaysia Forest Park Selangor",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 12,
-      "min": 13,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:15",
-      "depart": "09:45",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q6361061",
-      "nom": "Air Terjun Kanching",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 8,
-      "min": 8,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "09:53",
-      "depart": "11:23",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q6679799",
-      "nom": "Tugu Dewa Muruggan",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 11,
-      "min": 11,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:34",
-      "depart": "13:04",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 5,
-      "id": "Q687629",
-      "nom": "Batu Caves",
-      "tier": "A",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 24,
-      "min": 26,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:30",
-      "depart": "15:00",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 55,
-     "usd": 0,
-     "etapes": 5
-    }
-   },
-   {
-    "jour": 24,
-    "budget_min": {
-     "visite": 450,
-     "trajet": 35,
-     "total": 485,
-     "max": 540,
-     "fin": "14:35",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q745016",
-      "nom": "Menara Kuala Lumpur",
-      "tier": "A",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 10,
-      "min": 11,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:41",
-      "depart": "08:11",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q5552448",
-      "nom": "Katedral St. John, Kuala Lumpur",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 1,
-      "min": 8,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:19",
-      "depart": "09:49",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q7393613",
-      "nom": "Muzium Telekom",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 1,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "09:50",
-      "depart": "11:20",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q7261706",
-      "nom": "Pusat Sains Negara",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 7,
-      "min": 7,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:27",
-      "depart": "12:57",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 5,
-      "id": "Q3294835",
-      "nom": "Balai Seni Visual Negara",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 7,
-      "min": 8,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:05",
-      "depart": "14:35",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 25,
-     "usd": 0,
-     "etapes": 5
-    }
-   },
-   {
-    "jour": 25,
-    "budget_min": {
-     "visite": 360,
-     "trajet": 92,
-     "total": 452,
-     "max": 540,
-     "fin": "14:02",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q2639733",
-      "nom": "Tokong Thean Hou",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 6,
-      "min": 6,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:36",
-      "depart": "08:06",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "osm:node/9924537174",
-      "nom": "Globe",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 7,
-      "min": 8,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:14",
-      "depart": "09:44",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q6912158",
-      "nom": "Pantai Morib",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 43,
-      "min": 47,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "10:31",
-      "depart": "12:01",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q7586292",
-      "nom": "Kuil Sri Sundaraja Perumal, Klang",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 28,
-      "min": 31,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "12:32",
-      "depart": "14:02",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 84,
-     "usd": 0,
-     "etapes": 4
-    }
-   },
-   {
-    "jour": 26,
-    "budget_min": {
-     "visite": 480,
-     "trajet": 54,
-     "total": 533,
-     "max": 540,
-     "fin": "15:24",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q5967609",
-      "nom": "I-City",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 6,
-      "min": 7,
-      "usd": 0,
-      "visite_min": 120,
-      "arrivee": "06:37",
-      "depart": "08:37",
-      "cat": "ville"
-     },
-     {
-      "rang": 2,
-      "id": "Q3503999",
-      "nom": "Sunway Lagoon",
-      "tier": "A",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 14,
-      "min": 16,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:53",
-      "depart": "10:23",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q7972928",
-      "nom": "Wat Chetawan",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 6,
-      "min": 7,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "10:30",
-      "depart": "12:00",
-      "cat": "temple"
-     },
-     {
-      "rang": 4,
-      "id": "Q2998295",
-      "nom": "Berjaya Times Square Theme Park",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 8,
-      "min": 8,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "12:08",
-      "depart": "13:38",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 5,
-      "id": "Q29168",
-      "nom": "Aquaria KLCC",
-      "tier": "A",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 15,
-      "min": 16,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:54",
-      "depart": "15:24",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 49,
-     "usd": 0,
-     "etapes": 5
-    }
-   },
-   {
-    "jour": 27,
-    "budget_min": {
-     "visite": 360,
-     "trajet": 44,
-     "total": 404,
-     "max": 540,
-     "fin": "13:14",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q6332465",
-      "nom": "Taman KLCC",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 4,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:34",
-      "depart": "08:04",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q7408028",
-      "nom": "Petrosains",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 5,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:09",
-      "depart": "09:39",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "osm:node/3865639637",
-      "nom": "Station",
-      "tier": "A",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 9,
-      "min": 10,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "09:49",
-      "depart": "11:19",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q7167667",
-      "nom": "Yayasan Kepimpinan Perdana",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 23,
-      "min": 25,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:44",
-      "depart": "13:14",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 32,
-     "usd": 0,
-     "etapes": 4
-    }
-   },
-   {
-    "jour": 28,
-    "budget_min": {
-     "visite": 270,
-     "trajet": 181,
-     "total": 452,
-     "max": 540,
-     "fin": "14:01",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q12687182",
-      "nom": "Gunung Angsi",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 53,
-      "min": 58,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "07:28",
-      "depart": "08:58",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q7368081",
-      "nom": "Kuil Sri Poyyatha Vinayagar Moorthi",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 59,
-      "min": 64,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "10:02",
-      "depart": "11:32",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q4802284",
-      "nom": "Zoo Melaka dan Taman Burung",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 55,
-      "min": 59,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "12:31",
-      "depart": "14:01",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 167,
-     "usd": 0,
-     "etapes": 3
-    }
-   },
-   {
-    "jour": 29,
-    "budget_min": {
-     "visite": 360,
-     "trajet": 140,
-     "total": 500,
-     "max": 540,
-     "fin": "14:50",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q7338528",
-      "nom": "Gereja St. Peter",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 10,
-      "min": 11,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:41",
-      "depart": "08:11",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q2178942",
-      "nom": "Cheng Hoon Teng",
-      "tier": "A",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 113,
-      "min": 123,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "10:14",
-      "depart": "11:44",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q4837359",
-      "nom": "Muzium Warisan Baba Nyonya",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 3,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:47",
-      "depart": "13:17",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q19457660",
-      "nom": "Muzium Budaya Cheng Ho",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 3,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:20",
-      "depart": "14:50",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 123,
-     "usd": 0,
-     "etapes": 4
-    }
-   },
-   {
-    "jour": 30,
-    "budget_min": {
-     "visite": 450,
-     "trajet": 6,
-     "total": 457,
-     "max": 540,
-     "fin": "14:06",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "osm:node/7057503886",
-      "nom": "Quay",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 1,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:31",
-      "depart": "08:01",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q7338517",
-      "nom": "Gereja St. Francis Xavier",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 2,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:03",
-      "depart": "09:33",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q5108702",
-      "nom": "Gereja Christ, Melaka",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 1,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "09:34",
-      "depart": "11:04",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q7393548",
-      "nom": "Muzium Sastera Melaka",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 1,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:05",
-      "depart": "12:35",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 5,
-      "id": "Q7353928",
-      "nom": "Muzium Istana Kesultanan Melaka",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 1,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "12:36",
-      "depart": "14:06",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 0,
-     "usd": 0,
-     "etapes": 5
-    }
-   },
-   {
-    "jour": 31,
-    "budget_min": {
-     "visite": 450,
-     "trajet": 34,
-     "total": 484,
-     "max": 540,
-     "fin": "14:34",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q7591055",
-      "nom": "Gereja St. Paul",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 2,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:32",
-      "depart": "08:02",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q7393518",
-      "nom": "Muzium Rakyat",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 2,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:04",
-      "depart": "09:34",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q12697616",
-      "nom": "Menara Taming Sari",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 3,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "09:37",
-      "depart": "11:07",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q7393527",
-      "nom": "Muzium Samudera",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 2,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:09",
-      "depart": "12:39",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 5,
-      "id": "Q20716035",
-      "nom": "Muzium Penjara Malaysia",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 2,
-      "min": 25,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:04",
-      "depart": "14:34",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 2,
-     "usd": 0,
-     "etapes": 5
-    }
-   },
-   {
-    "jour": 32,
-    "budget_min": {
-     "visite": 180,
-     "trajet": 260,
-     "total": 440,
-     "max": 540,
-     "fin": "13:50",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q3663554",
-      "nom": "Taman Negara Endau-Rompin",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 116,
-      "min": 126,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:36",
-      "depart": "10:06",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q15222307",
-      "nom": "Gunung Lambak (Utara)",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 123,
-      "min": 134,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "12:20",
-      "depart": "13:50",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 239,
-     "usd": 0,
-     "etapes": 2
-    }
-   },
-   {
-    "jour": 33,
-    "budget_min": {
-     "visite": 180,
-     "trajet": 274,
-     "total": 454,
-     "max": 540,
-     "fin": "14:04",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q5052471",
-      "nom": "Katedral Hati Kudus Yesus",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 76,
-      "min": 82,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "07:52",
-      "depart": "09:22",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q3229105",
-      "nom": "Legoland Malaysia",
-      "tier": "A",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 176,
-      "min": 192,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "12:34",
-      "depart": "14:04",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 252,
-     "usd": 0,
-     "etapes": 2
-    }
-   },
-   {
-    "jour": 34,
-    "budget_min": {
-     "visite": 450,
-     "trajet": 69,
-     "total": 518,
-     "max": 540,
-     "fin": "15:09",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q7382689",
-      "nom": "Makam Diraja Mahmoodiah",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 14,
-      "min": 16,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:46",
-      "depart": "08:16",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q28219616",
-      "nom": "Zoo Johor",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 14,
-      "min": 16,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:32",
-      "depart": "10:02",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q2117455",
-      "nom": "Kuil Cina Lama Johor Bahru",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 1,
-      "min": 17,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "10:19",
-      "depart": "11:49",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q24947474",
-      "nom": "Gereja Kandungan Suci, Johor Bharu",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 1,
-      "min": 15,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "12:04",
-      "depart": "13:34",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 5,
-      "id": "Q4802043",
-      "nom": "Kuil Kaca Arulmigu Sri Rajakaliamman",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 5,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:39",
-      "depart": "15:09",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 30,
-     "usd": 0,
-     "etapes": 5
-    }
-   },
-   {
-    "jour": 35,
-    "budget_min": {
-     "visite": 435,
-     "trajet": 45,
-     "total": 481,
-     "max": 540,
-     "fin": "14:30",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q19840336",
-      "nom": "Lee Kong Chian Natural History Museum",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 21,
-      "min": 23,
-      "usd": 0,
-      "visite_min": 75,
-      "arrivee": "06:53",
-      "depart": "08:08",
-      "cat": "musee"
-     },
-     {
-      "rang": 2,
-      "id": "Q573956",
-      "nom": "Dragon's Teeth Gate",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 6,
-      "min": 6,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:14",
-      "depart": "09:44",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q7282563",
-      "nom": "Raffles' Landing Site",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 6,
-      "min": 6,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "09:50",
-      "depart": "11:20",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q6970475",
-      "nom": "National Gallery Singapore",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 4,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:24",
-      "depart": "12:54",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 5,
-      "id": "Q19840386",
-      "nom": "Madame Tussauds Singapore",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 5,
-      "min": 6,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:00",
-      "depart": "14:30",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 38,
-     "usd": 0,
-     "etapes": 5
-    }
-   },
-   {
-    "jour": 36,
-    "budget_min": {
-     "visite": 480,
-     "trajet": 55,
-     "total": 536,
-     "max": 540,
-     "fin": "15:25",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "osm:node/512071256",
-      "nom": "Esplanade",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 5,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:35",
-      "depart": "08:05",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q7662965",
-      "nom": "Syonan Jinja",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 7,
-      "min": 7,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:12",
-      "depart": "09:42",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q16334460",
-      "nom": "Singapore City Gallery",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 8,
-      "min": 9,
-      "usd": 0,
-      "visite_min": 120,
-      "arrivee": "09:51",
-      "depart": "11:51",
-      "cat": "ville"
-     },
-     {
-      "rang": 4,
-      "id": "Q1318670",
-      "nom": "Chinatown",
-      "tier": "A",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 29,
-      "min": 32,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "12:23",
-      "depart": "13:53",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 5,
-      "id": "Q839965",
-      "nom": "新加坡佛牙寺龙华院",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 0,
-      "min": 2,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:55",
-      "depart": "15:25",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 44,
-     "usd": 0,
-     "etapes": 5
-    }
-   },
-   {
-    "jour": 37,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 771,
-     "total": 861,
-     "max": 540,
-     "fin": "20:51",
-     "realisable": false
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q6441143",
-      "nom": "Kubah National Park",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 707,
-      "min": 771,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "19:21",
-      "depart": "20:51",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 707,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 38,
-    "budget_min": {
-     "visite": 360,
-     "trajet": 82,
-     "total": 440,
-     "max": 540,
-     "fin": "13:52",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q19819549",
-      "nom": "Katedral St. Joseph, Kuching",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 17,
-      "min": 19,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:49",
-      "depart": "08:19",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q3329752",
-      "nom": "Sarawak Muzium",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 17,
-      "min": 19,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:38",
-      "depart": "10:08",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q111536310",
-      "nom": "Muzium Budaya Borneo",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 17,
-      "min": 19,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "10:27",
-      "depart": "11:57",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q128034309",
-      "nom": "Gereja Katolik Santo Peter, Kuching",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 2,
-      "min": 25,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "12:22",
-      "depart": "13:52",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 53,
-     "usd": 0,
-     "etapes": 4
-    }
-   },
-   {
-    "jour": 39,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 778,
-     "total": 868,
-     "max": 540,
-     "fin": "20:58",
-     "realisable": false
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q6441519",
-      "nom": "Taman Negara Tanah Lembap Kuching",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 713,
-      "min": 778,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "19:28",
-      "depart": "20:58",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 713,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 40,
-    "budget_min": {
-     "visite": 240,
-     "trajet": 212,
-     "total": 451,
-     "max": 540,
-     "fin": "14:02",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q6441508",
-      "nom": "Muzium Kucing Kuching",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 14,
-      "min": 16,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:46",
-      "depart": "08:16",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q4868577",
-      "nom": "parc national de Batang Ai",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 179,
-      "min": 196,
-      "usd": 0,
-      "visite_min": 150,
-      "arrivee": "11:32",
-      "depart": "14:02",
-      "cat": "nature"
-     }
-    ],
-    "totaux": {
-     "km": 193,
-     "usd": 0,
-     "etapes": 2
-    }
-   },
-   {
-    "jour": 41,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 976,
-     "total": 1066,
-     "max": 540,
-     "fin": "24:16",
-     "realisable": false
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q7397109",
-      "nom": "Katedral Hati Suci, Sibu",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 895,
-      "min": 976,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "22:46",
-      "depart": "00:16",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 895,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 42,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 1243,
-     "total": 1333,
-     "max": 540,
-     "fin": "28:43",
-     "realisable": false
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q1984562",
-      "nom": "Taman Negara Niah",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 1139,
-      "min": 1243,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "03:13",
-      "depart": "04:43",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 1139,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 43,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 1284,
-     "total": 1374,
-     "max": 540,
-     "fin": "29:24",
-     "realisable": false
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q6481482",
-      "nom": "Taman Negara Bukit Lambir",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 1177,
-      "min": 1284,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "03:54",
-      "depart": "05:24",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 1177,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 44,
-    "budget_min": {
-     "visite": 180,
-     "trajet": 170,
-     "total": 350,
-     "max": 540,
-     "fin": "12:20",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q61535",
-      "nom": "Taman Negara Mulu",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 89,
-      "min": 97,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:07",
-      "depart": "09:37",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q4986877",
-      "nom": "Bukit Batu Lawi",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 67,
-      "min": 73,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "10:50",
-      "depart": "12:20",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 156,
-     "usd": 0,
-     "etapes": 2
-    }
-   },
-   {
-    "jour": 45,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 311,
-     "total": 401,
-     "max": 540,
-     "fin": "13:11",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q7689242",
-      "nom": "Tawau Hills National Park",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 285,
-      "min": 311,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:41",
-      "depart": "13:11",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 285,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 46,
-    "budget_min": {
-     "visite": 180,
-     "trajet": 354,
-     "total": 534,
-     "max": 540,
-     "fin": "15:24",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q14912451",
-      "nom": "St. Mary's Cathedral, Sandakan",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 162,
-      "min": 176,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "09:26",
-      "depart": "10:56",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q1584292",
-      "nom": "Sepilok Orangutan Rehabilitation Centre",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 163,
-      "min": 178,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:54",
-      "depart": "15:24",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 325,
-     "usd": 0,
-     "etapes": 2
-    }
-   },
-   {
-    "jour": 47,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 245,
-     "total": 335,
-     "max": 540,
-     "fin": "12:05",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q1099076",
-      "nom": "Mount Trus Madi",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 225,
-      "min": 245,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "10:35",
-      "depart": "12:05",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 225,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 48,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 299,
-     "total": 389,
-     "max": 540,
-     "fin": "12:59",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q1974550",
-      "nom": "Taman Negara Banjaran Crocker",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 274,
-      "min": 299,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:29",
-      "depart": "12:59",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 274,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 49,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 1571,
-     "total": 1661,
-     "max": 540,
-     "fin": "34:11",
-     "realisable": false
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q1741685",
-      "nom": "Rumah Besar Kinarut",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 1440,
-      "min": 1571,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:41",
-      "depart": "10:11",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 1440,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 50,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 1577,
-     "total": 1667,
-     "max": 540,
-     "fin": "34:17",
-     "realisable": false
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q1097024",
-      "nom": "Taman Negara Tunku Abdul Rahman",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 1446,
-      "min": 1577,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:47",
-      "depart": "10:17",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 1446,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 51,
-    "budget_min": {
-     "visite": 360,
-     "trajet": 32,
-     "total": 393,
-     "max": 540,
-     "fin": "13:02",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q2754389",
-      "nom": "Tugu Peringatan Double Six",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 7,
-      "min": 7,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:37",
-      "depart": "08:07",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q2209383",
-      "nom": "Muzium Sabah",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 8,
-      "min": 8,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:15",
-      "depart": "09:45",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "Q6902629",
-      "nom": "Monsopiad",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 8,
-      "min": 9,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "09:54",
-      "depart": "11:24",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q15274240",
-      "nom": "Katedral Hati Suci, Kota Kinabalu",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 8,
-      "min": 8,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "11:32",
-      "depart": "13:02",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 31,
-     "usd": 0,
-     "etapes": 4
-    }
-   },
-   {
-    "jour": 52,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 1582,
-     "total": 1672,
-     "max": 540,
-     "fin": "34:22",
-     "realisable": false
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q1786431",
-      "nom": "tugu peringatan petagas",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 1450,
-      "min": 1582,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:52",
-      "depart": "10:22",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 1450,
-     "usd": 0,
-     "etapes": 1
-    }
-   },
-   {
-    "jour": 53,
-    "budget_min": {
-     "visite": 270,
-     "trajet": 26,
-     "total": 295,
-     "max": 540,
-     "fin": "11:26",
-     "realisable": true
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q1464088",
-      "nom": "Gereja St. Michael, Penampang",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 6,
-      "min": 7,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:37",
-      "depart": "08:07",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 2,
-      "id": "Q4281727",
-      "nom": "Menara Jam Atkinson",
-      "tier": "B",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 9,
-      "min": 10,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:17",
-      "depart": "09:47",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 3,
-      "id": "osm:node/5505189926",
-      "nom": "Sunset",
-      "tier": "B",
-      "depuis": null,
-      "mode": "pedestrian",
-      "km": 1,
-      "min": 9,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "09:56",
-      "depart": "11:26",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 16,
-     "usd": 0,
-     "etapes": 3
-    }
-   },
-   {
-    "jour": 54,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 1658,
-     "total": 1748,
-     "max": 540,
-     "fin": "35:38",
-     "realisable": false
-    },
-    "etapes": [
-     {
-      "rang": 1,
-      "id": "Q834893",
-      "nom": "Taman Kinabalu",
-      "tier": "A",
-      "depuis": null,
-      "mode": "non_routable",
-      "km": 1520,
-      "min": 1658,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "10:08",
-      "depart": "11:38",
-      "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 1520,
-     "usd": 0,
-     "etapes": 1
-    }
-   }
-  ],
-  "etapes": [
-   {
-    "id": "Q14206230",
-    "nom": "Hutan Belum",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.38,
-     5.67
-    ],
-    "mode": "non_routable",
-    "trajet_h": 13.75,
-    "trajet_km": 756,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 299.8,
-    "jour": 1
-   },
-   {
-    "id": "Q6382509",
-    "nom": "Makam Diraja Langgar",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.4307,
-     6.1488
-    ],
-    "mode": "non_routable",
-    "trajet_h": 14.03,
-    "trajet_km": 771,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 198.3,
-    "jour": 2
-   },
-   {
-    "id": "Q3181128",
-    "nom": "Lembah Bujang",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.4143,
-     5.7373
-    ],
-    "mode": "non_routable",
-    "trajet_h": 14.71,
-    "trajet_km": 809,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 156.7,
-    "jour": 3
-   },
-   {
-    "id": "Q104844957",
-    "nom": "Sungai Batu",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.4541,
-     5.6953
-    ],
-    "mode": "non_routable",
-    "trajet_h": 14.73,
-    "trajet_km": 810,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 96.2,
-    "jour": 4
-   },
-   {
-    "id": "Q18109816",
-    "nom": "Kuil Balathandayuthapani",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.2958,
-     5.4341
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.62,
-    "trajet_km": 34,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 175.7,
-    "jour": 5
-   },
-   {
-    "id": "Q2896743",
-    "nom": "The Cenotaph War Memorial",
-    "tier": "B",
-    "cat": "memoire",
-    "coord": [
-     100.3418,
-     5.4224
-    ],
-    "mode": "non_routable",
-    "trajet_h": 15.31,
-    "trajet_km": 842,
-    "usd": 0,
-    "visite_min": 60,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 77,
-    "jour": 6
-   },
-   {
-    "id": "Q5886222",
-    "nom": "Katedral Roh Kudus, Pulau Pinang",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.3021,
-     5.3939
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.1,
-    "trajet_km": 5,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 148.7,
-    "jour": 7
-   },
-   {
-    "id": "Q7162208",
-    "nom": "Taman Botani Pulau Pinang",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.2883,
-     5.44
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.11,
-    "trajet_km": 6,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 88.7,
-    "jour": 7
-   },
-   {
-    "id": "Q4873309",
-    "nom": "Batu Ferringhi",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     100.2453,
-     5.4708
-    ],
-    "mode": "non_routable",
-    "trajet_h": 15.34,
-    "trajet_km": 844,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 16.8,
-    "jour": 8
-   },
-   {
-    "id": "Q24946645",
-    "nom": "Teluk Gurney",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.3125,
-     5.44
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.15,
-    "trajet_km": 8,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 163.1,
-    "jour": 9
-   },
-   {
-    "id": "Q7162231",
-    "nom": "Taman Negara Pulau Pinang",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.2039,
-     5.4607
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.22,
-    "trajet_km": 12,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 221.9,
-    "jour": 9
-   },
-   {
-    "id": "Q5268861",
-    "nom": "Kuil Burma Dhammikarama",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.3139,
-     5.4312
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.22,
-    "trajet_km": 1,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 215,
-    "jour": 9
-   },
+  "jours": [],
+  "etapes": [],
+  "non_visites": [
    {
     "id": "Q822518",
     "nom": "Kuil Kek Lok Si",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     100.2731,
-     5.3983
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.16,
-    "trajet_km": 9,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 18.5,
-    "jour": 9
-   },
-   {
-    "id": "Q33329254",
-    "nom": "Pasir Panjang",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.1833,
-     5.3
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.27,
-    "trajet_km": 15,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 239.4,
-    "jour": 9
-   },
-   {
-    "id": "Q182774",
-    "nom": "Tokong Ular",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.2852,
-     5.3139
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.17,
-    "trajet_km": 9,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 235.8,
-    "jour": 10
-   },
-   {
-    "id": "Q5117810",
-    "nom": "Gereja Assumption (Pulau Pinang)",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.3378,
-     5.4208
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.14,
-    "trajet_km": 8,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 142.4,
-    "jour": 10
-   },
-   {
-    "id": "Q3281008",
-    "nom": "St. George's Church, Pulau Pinang",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.3391,
-     5.4197
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.14,
-    "trajet_km": 8,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 140.9,
-    "jour": 10
-   },
-   {
-    "id": "Q28034427",
-    "nom": "Rumah Agam Peranakan Pulau Pinang",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.3412,
-     5.418
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.07,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 155.1,
-    "jour": 10
-   },
-   {
-    "id": "Q6429126",
-    "nom": "Kuil Dewi Rahmat",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.3388,
-     5.4184
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.14,
-    "trajet_km": 8,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 139.3,
-    "jour": 10
-   },
-   {
-    "id": "Q7586151",
-    "nom": "Kuil Sri Mariamman, Pulau Pinang",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.3383,
-     5.4173
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.14,
-    "trajet_km": 8,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 137.8,
-    "jour": 11
-   },
-   {
-    "id": "Q16900890",
-    "nom": "Muzium Sun Yat-sen Pulau Pinang",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.336,
-     5.4158
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.13,
-    "trajet_km": 7,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 103.9,
-    "jour": 11
-   },
-   {
-    "id": "Q7393361",
-    "nom": "Muzium Islam, Pulau Pinang",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.336,
-     5.4157
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.13,
-    "trajet_km": 7,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 102.4,
-    "jour": 11
+    "tier": "A"
    },
    {
     "id": "Q6402268",
     "nom": "Khoo Kongsi",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     100.337,
-     5.4144
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.13,
-    "trajet_km": 7,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 20.1,
-    "jour": 11
-   },
-   {
-    "id": "Q4309474",
-    "nom": "St.Anne Bukit Mertajam",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.4773,
-     5.3525
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.31,
-    "trajet_km": 17,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 114.6,
-    "jour": 11
-   },
-   {
-    "id": "Q3370009",
-    "nom": "Lembah Lenggong",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.972,
-     5.0679
-    ],
-    "mode": "non_routable",
-    "trajet_h": 1.15,
-    "trajet_km": 63,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 275.7,
-    "jour": 12
-   },
-   {
-    "id": "Q8074067",
-    "nom": "Zoo Taiping",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.733,
-     4.8539
-    ],
-    "mode": "non_routable",
-    "trajet_h": 1.13,
-    "trajet_km": 62,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 248.5,
-    "jour": 12
-   },
-   {
-    "id": "Q7676335",
-    "nom": "Taman Tasik Taiping",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.733,
-     4.8539
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 250,
-    "jour": 12
-   },
-   {
-    "id": "Q7166877",
-    "nom": "Muzium Perak",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.745,
-     4.8606
-    ],
-    "mode": "non_routable",
-    "trajet_h": 1.13,
-    "trajet_km": 62,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 237.6,
-    "jour": 13
-   },
-   {
-    "id": "Q7676344",
-    "nom": "Taiping War Cemetery",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     100.7575,
-     4.8586
-    ],
-    "mode": "non_routable",
-    "trajet_h": 1.41,
-    "trajet_km": 77,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 94.7,
-    "jour": 13
-   },
-   {
-    "id": "Q2070096",
-    "nom": "Perak Tong",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.0992,
-     4.6442
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.81,
-    "trajet_km": 45,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 150.3,
-    "jour": 13
-   },
-   {
-    "id": "Q1552550",
-    "nom": "Gua Tambun",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.13,
-     4.6031
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.1,
-    "trajet_km": 6,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 161.5,
-    "jour": 14
-   },
-   {
-    "id": "Q21523055",
-    "nom": "Birch Memorial Clock Tower",
-    "tier": "B",
-    "cat": "memoire",
-    "coord": [
-     101.0762,
-     4.5968
-    ],
-    "mode": "non_routable",
-    "trajet_h": 2.22,
-    "trajet_km": 122,
-    "usd": 0,
-    "visite_min": 60,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 75.9,
-    "jour": 14
-   },
-   {
-    "id": "Q21634292",
-    "nom": "Lost World of Tambun",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.1552,
-     4.6258
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.17,
-    "trajet_km": 9,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 216.8,
-    "jour": 14
-   },
-   {
-    "id": "Q19595617",
-    "nom": "Tokong Sam Poh Tong",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.1154,
-     4.5637
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.1,
-    "trajet_km": 6,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 91.7,
-    "jour": 14
-   },
-   {
-    "id": "Q17052246",
-    "nom": "Istana Kellie",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.0878,
-     4.4744
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.19,
-    "trajet_km": 10,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 153.5,
-    "jour": 15
-   },
-   {
-    "id": "Q6921428",
-    "nom": "Gunung Irau",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.3652,
-     4.529
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.57,
-    "trajet_km": 31,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 286.6,
-    "jour": 15
-   },
-   {
-    "id": "Q2407453",
-    "nom": "Gua Tempurung",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.1879,
-     4.4169
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.43,
-    "trajet_km": 24,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 84.2,
-    "jour": 15
-   },
-   {
-    "id": "Q7805179",
-    "nom": "Muzium Time Tunnel",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.3922,
-     4.4947
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.44,
-    "trajet_km": 24,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 257.6,
-    "jour": 15
-   },
-   {
-    "id": "Q7375999",
-    "nom": "Lata Iskandar",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.3333,
-     4.3253
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.35,
-    "trajet_km": 19,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 106.9,
-    "jour": 16
-   },
-   {
-    "id": "Q6509813",
-    "nom": "Menara Condong Teluk Intan",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.0193,
-     4.0252
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.88,
-    "trajet_km": 48,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 288.9,
-    "jour": 16
-   },
-   {
-    "id": "osm:node/1637936320",
-    "nom": "Lata Berkoh",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.3849,
-     4.4433
-    ],
-    "mode": "non_routable",
-    "trajet_h": 2.88,
-    "trajet_km": 158,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 309.4,
-    "jour": 16
-   },
-   {
-    "id": "Q20468030",
-    "nom": "Bukit Kutu",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.7199,
-     3.5432
-    ],
-    "mode": "non_routable",
-    "trajet_h": 2.49,
-    "trajet_km": 137,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 82.7,
-    "jour": 17
+    "tier": "A"
    },
    {
     "id": "Q1144734",
     "nom": "Genting Highlands",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     101.7934,
-     3.4237
-    ],
-    "mode": "non_routable",
-    "trajet_h": 4.98,
-    "trajet_km": 274,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 26.6,
-    "jour": 18
-   },
-   {
-    "id": "Q17058506",
-    "nom": "Genting SkyWorlds",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.7957,
-     3.4226
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.06,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 131.5,
-    "jour": 18
-   },
-   {
-    "id": "Q2269147",
-    "nom": "Kuil Gua Chin Swee",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.7884,
-     3.4132
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.29,
-    "trajet_km": 1,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 234,
-    "jour": 19
-   },
-   {
-    "id": "Q6861971",
-    "nom": "Mimaland",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.7228,
-     3.285
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.31,
-    "trajet_km": 17,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 90.2,
-    "jour": 19
-   },
-   {
-    "id": "Q1142942",
-    "nom": "Zoo Negara",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.7578,
-     3.2097
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.17,
-    "trajet_km": 9,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 133.1,
-    "jour": 19
-   },
-   {
-    "id": "Q13161247",
-    "nom": "Kuil Sri Kandaswamy",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6934,
-     3.134
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.2,
-    "trajet_km": 11,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 199.9,
-    "jour": 19
-   },
-   {
-    "id": "Q917630",
-    "nom": "Muzium Negara",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6874,
-     3.1376
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.2,
-    "trajet_km": 11,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 147.1,
-    "jour": 19
-   },
-   {
-    "id": "Q924297",
-    "nom": "Planetarium Negara",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6893,
-     3.1395
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.2,
-    "trajet_km": 11,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 145.6,
-    "jour": 20
-   },
-   {
-    "id": "Q6738654",
-    "nom": "Makam Pahlawan",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6907,
-     3.142
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.3,
-    "trajet_km": 16,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 113.1,
-    "jour": 20
-   },
-   {
-    "id": "Q3330187",
-    "nom": "Muzium Kesenian Islam",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.689,
-     3.1429
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.3,
-    "trajet_km": 16,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 110,
-    "jour": 20
-   },
-   {
-    "id": "Q2660049",
-    "nom": "Taman Burung Kuala Lumpur",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6885,
-     3.1424
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.3,
-    "trajet_km": 16,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 108.5,
-    "jour": 20
-   },
-   {
-    "id": "Q3015254",
-    "nom": "Muzium Polis Diraja Malaysia",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6886,
-     3.1411
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.03,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 111.6,
-    "jour": 20
-   },
-   {
-    "id": "Q12697599",
-    "nom": "Memorial Tun Abdul Razak",
-    "tier": "B",
-    "cat": "memoire",
-    "coord": [
-     101.6866,
-     3.1424
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.61,
-    "trajet_km": 33,
-    "usd": 0,
-    "visite_min": 60,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 79.7,
-    "jour": 21
-   },
-   {
-    "id": "Q12061078",
-    "nom": "Taman Botani Perdana",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.685,
-     3.143
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.04,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 105.4,
-    "jour": 21
-   },
-   {
-    "id": "Q724745",
-    "nom": "Tugu Negara",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6838,
-     3.1489
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.15,
-    "trajet_km": 1,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 206.6,
-    "jour": 21
-   },
-   {
-    "id": "Q125457863",
-    "nom": "Taman Tugu",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6844,
-     3.1531
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.1,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 208.3,
-    "jour": 21
-   },
-   {
-    "id": "Q6440990",
-    "nom": "Taman Rama-Rama Kuala Lumpur",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.689,
-     3.1457
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.12,
-    "trajet_km": 1,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 166.3,
-    "jour": 21
-   },
-   {
-    "id": "Q4845058",
-    "nom": "Katedral St. Mary, Kuala Lumpur",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6933,
-     3.1504
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.16,
-    "trajet_km": 1,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 183.7,
-    "jour": 22
-   },
-   {
-    "id": "Q66041057",
-    "nom": "Galeri Kuala Lumpur",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6933,
-     3.1472
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.11,
-    "trajet_km": 1,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 167.9,
-    "jour": 22
-   },
-   {
-    "id": "Q19117247",
-    "nom": "Muzium Tekstil Negara",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.694,
-     3.1467
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.02,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 169.5,
-    "jour": 22
-   },
-   {
-    "id": "Q2494864",
-    "nom": "Tokong Sin Sze Si Ya",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6963,
-     3.1455
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.06,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 171,
-    "jour": 22
-   },
-   {
-    "id": "Q106179173",
-    "nom": "Tokong Guandi Kuala Lumpur",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6969,
-     3.144
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.04,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 172.6,
-    "jour": 22
-   },
-   {
-    "id": "Q7586152",
-    "nom": "Kuil Sri Maha Mariamman, Kuala Lumpur",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.696,
-     3.1433
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.03,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 174.1,
-    "jour": 23
-   },
-   {
-    "id": "Q135315506",
-    "nom": "Forest Research Institute Malaysia Forest Park Selangor",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6333,
-     3.2333
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.22,
-    "trajet_km": 12,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 187,
-    "jour": 23
-   },
-   {
-    "id": "Q6361061",
-    "nom": "Air Terjun Kanching",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.62,
-     3.3019
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.14,
-    "trajet_km": 8,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 218.5,
-    "jour": 23
-   },
-   {
-    "id": "Q6679799",
-    "nom": "Tugu Dewa Muruggan",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6839,
-     3.2374
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.19,
-    "trajet_km": 11,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 81.2,
-    "jour": 23
+    "tier": "A"
    },
    {
     "id": "Q687629",
     "nom": "Batu Caves",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     101.6839,
-     3.2374
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.44,
-    "trajet_km": 24,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 28.5,
-    "jour": 23
+    "tier": "A"
    },
    {
     "id": "Q745016",
     "nom": "Menara Kuala Lumpur",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     101.7038,
-     3.1529
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.18,
-    "trajet_km": 10,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 30.2,
-    "jour": 24
-   },
-   {
-    "id": "Q5552448",
-    "nom": "Katedral St. John, Kuala Lumpur",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6994,
-     3.1498
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.13,
-    "trajet_km": 1,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 180.6,
-    "jour": 24
-   },
-   {
-    "id": "Q7393613",
-    "nom": "Muzium Telekom",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6991,
-     3.1489
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.02,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 182.1,
-    "jour": 24
-   },
-   {
-    "id": "Q7261706",
-    "nom": "Pusat Sains Negara",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6449,
-     3.1489
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.12,
-    "trajet_km": 7,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 100.8,
-    "jour": 24
-   },
-   {
-    "id": "Q3294835",
-    "nom": "Balai Seni Visual Negara",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.705,
-     3.1735
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.13,
-    "trajet_km": 7,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 188.6,
-    "jour": 24
-   },
-   {
-    "id": "Q2639733",
-    "nom": "Tokong Thean Hou",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6876,
-     3.1218
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.1,
-    "trajet_km": 6,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 177.3,
-    "jour": 25
-   },
-   {
-    "id": "osm:node/9924537174",
-    "nom": "Globe",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6894,
-     3.0547
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.14,
-    "trajet_km": 7,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 178.9,
-    "jour": 25
-   },
-   {
-    "id": "Q6912158",
-    "nom": "Pantai Morib",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.443,
-     2.7519
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.79,
-    "trajet_km": 43,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 291.3,
-    "jour": 25
-   },
-   {
-    "id": "Q7586292",
-    "nom": "Kuil Sri Sundaraja Perumal, Klang",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.4378,
-     3.0337
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.51,
-    "trajet_km": 28,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 280.1,
-    "jour": 25
-   },
-   {
-    "id": "Q5967609",
-    "nom": "I-City",
-    "tier": "B",
-    "cat": "ville",
-    "coord": [
-     101.4834,
-     3.066
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.11,
-    "trajet_km": 6,
-    "usd": 0,
-    "visite_min": 120,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 282.1,
-    "jour": 26
-   },
-   {
-    "id": "Q3503999",
-    "nom": "Sunway Lagoon",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     101.607,
-     3.0692
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.26,
-    "trajet_km": 14,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 32,
-    "jour": 26
-   },
-   {
-    "id": "Q7972928",
-    "nom": "Wat Chetawan",
-    "tier": "B",
-    "cat": "temple",
-    "coord": [
-     101.6513,
-     3.1026
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.11,
-    "trajet_km": 6,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 85.7,
-    "jour": 26
-   },
-   {
-    "id": "Q2998295",
-    "nom": "Berjaya Times Square Theme Park",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.7106,
-     3.1422
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.14,
-    "trajet_km": 8,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 230.5,
-    "jour": 26
+    "tier": "A"
    },
    {
     "id": "Q29168",
     "nom": "Aquaria KLCC",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     101.7131,
-     3.1534
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.27,
-    "trajet_km": 15,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 33.8,
-    "jour": 26
-   },
-   {
-    "id": "Q6332465",
-    "nom": "Taman KLCC",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.715,
-     3.1556
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.07,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 136.2,
-    "jour": 27
-   },
-   {
-    "id": "Q7408028",
-    "nom": "Petrosains",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.7122,
-     3.1575
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.08,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 151.9,
-    "jour": 27
+    "tier": "A"
    },
    {
     "id": "osm:node/3865639637",
     "nom": "Station",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     101.7713,
-     3.0923
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.17,
-    "trajet_km": 9,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 35.4,
-    "jour": 27
+    "tier": "A"
    },
    {
-    "id": "Q7167667",
-    "nom": "Yayasan Kepimpinan Perdana",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     101.6739,
-     2.9128
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.41,
-    "trajet_km": 23,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 241.2,
-    "jour": 27
-   },
-   {
-    "id": "Q12687182",
-    "nom": "Gunung Angsi",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.048,
-     2.6986
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.97,
-    "trajet_km": 53,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 93.2,
-    "jour": 28
-   },
-   {
-    "id": "Q7368081",
-    "nom": "Kuil Sri Poyyatha Vinayagar Moorthi",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.242,
-     2.2056
-    ],
-    "mode": "non_routable",
-    "trajet_h": 1.07,
-    "trajet_km": 59,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 232.3,
-    "jour": 28
-   },
-   {
-    "id": "Q4802284",
-    "nom": "Zoo Melaka dan Taman Burung",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.3017,
-     2.2778
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.99,
-    "trajet_km": 55,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 159.9,
-    "jour": 28
-   },
-   {
-    "id": "Q7338528",
-    "nom": "Gereja St. Peter",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.253,
-     2.2024
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.18,
-    "trajet_km": 10,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 204.9,
-    "jour": 29
+    "id": "Q3503999",
+    "nom": "Sunway Lagoon",
+    "tier": "A"
    },
    {
     "id": "Q2178942",
     "nom": "Cheng Hoon Teng",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     102.247,
-     2.1975
-    ],
-    "mode": "non_routable",
-    "trajet_h": 2.05,
-    "trajet_km": 113,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 39,
-    "jour": 29
-   },
-   {
-    "id": "Q4837359",
-    "nom": "Muzium Warisan Baba Nyonya",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.247,
-     2.1953
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.05,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 116.2,
-    "jour": 29
-   },
-   {
-    "id": "Q19457660",
-    "nom": "Muzium Budaya Cheng Ho",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.249,
-     2.1954
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.05,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 117.7,
-    "jour": 29
-   },
-   {
-    "id": "osm:node/7057503886",
-    "nom": "Quay",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.2492,
-     2.1952
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.01,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 119.3,
-    "jour": 30
-   },
-   {
-    "id": "Q7338517",
-    "nom": "Gereja St. Francis Xavier",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.251,
-     2.1953
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.04,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 134.7,
-    "jour": 30
-   },
-   {
-    "id": "Q5108702",
-    "nom": "Gereja Christ, Melaka",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.2493,
-     2.1943
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.02,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 120.8,
-    "jour": 30
-   },
-   {
-    "id": "Q7393548",
-    "nom": "Muzium Sastera Melaka",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.25,
-     2.1938
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.02,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 122.3,
-    "jour": 30
-   },
-   {
-    "id": "Q7353928",
-    "nom": "Muzium Istana Kesultanan Melaka",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.2504,
-     2.1929
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.02,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 123.8,
-    "jour": 30
-   },
-   {
-    "id": "Q7591055",
-    "nom": "Gereja St. Paul",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.249,
-     2.1928
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.03,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 125.4,
-    "jour": 31
-   },
-   {
-    "id": "Q7393518",
-    "nom": "Muzium Rakyat",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.249,
-     2.1917
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.03,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 126.9,
-    "jour": 31
-   },
-   {
-    "id": "Q12697616",
-    "nom": "Menara Taming Sari",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.247,
-     2.1908
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.05,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 128.4,
-    "jour": 31
-   },
-   {
-    "id": "Q7393527",
-    "nom": "Muzium Samudera",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.246,
-     2.1918
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.03,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 130,
-    "jour": 31
-   },
-   {
-    "id": "Q20716035",
-    "nom": "Muzium Penjara Malaysia",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.2628,
-     2.1883
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.42,
-    "trajet_km": 2,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 251.9,
-    "jour": 31
-   },
-   {
-    "id": "Q3663554",
-    "nom": "Taman Negara Endau-Rompin",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.273,
-     2.4389
-    ],
-    "mode": "non_routable",
-    "trajet_h": 2.1,
-    "trajet_km": 116,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 284.3,
-    "jour": 32
-   },
-   {
-    "id": "Q15222307",
-    "nom": "Gunung Lambak (Utara)",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.3574,
-     2.0275
-    ],
-    "mode": "non_routable",
-    "trajet_h": 2.24,
-    "trajet_km": 123,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 253.8,
-    "jour": 32
-   },
-   {
-    "id": "Q5052471",
-    "nom": "Katedral Hati Kudus Yesus",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.7699,
-     1.4872
-    ],
-    "mode": "non_routable",
-    "trajet_h": 1.37,
-    "trajet_km": 76,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 255.6,
-    "jour": 33
+    "tier": "A"
    },
    {
     "id": "Q3229105",
     "nom": "Legoland Malaysia",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     103.6272,
-     1.425
-    ],
-    "mode": "non_routable",
-    "trajet_h": 3.2,
-    "trajet_km": 176,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 43.7,
-    "jour": 33
-   },
-   {
-    "id": "Q7382689",
-    "nom": "Makam Diraja Mahmoodiah",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.7481,
-     1.464
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.26,
-    "trajet_km": 14,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 213.3,
-    "jour": 34
-   },
-   {
-    "id": "Q28219616",
-    "nom": "Zoo Johor",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.7523,
-     1.4575
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.26,
-    "trajet_km": 14,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 211.7,
-    "jour": 34
-   },
-   {
-    "id": "Q2117455",
-    "nom": "Kuil Cina Lama Johor Bahru",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.7631,
-     1.4606
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.28,
-    "trajet_km": 1,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 228.7,
-    "jour": 34
-   },
-   {
-    "id": "Q24947474",
-    "nom": "Gereja Kandungan Suci, Johor Bharu",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.7588,
-     1.4652
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.25,
-    "trajet_km": 1,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 225.4,
-    "jour": 34
-   },
-   {
-    "id": "Q4802043",
-    "nom": "Kuil Kaca Arulmigu Sri Rajakaliamman",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.7597,
-     1.4686
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.09,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 227,
-    "jour": 34
-   },
-   {
-    "id": "Q19840336",
-    "nom": "Lee Kong Chian Natural History Museum",
-    "tier": "B",
-    "cat": "musee",
-    "coord": [
-     103.7736,
-     1.3014
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.39,
-    "trajet_km": 21,
-    "usd": 0,
-    "visite_min": 75,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 78.3,
-    "jour": 35
-   },
-   {
-    "id": "Q573956",
-    "nom": "Dragon's Teeth Gate",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.8053,
-     1.263
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.1,
-    "trajet_km": 6,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 190.3,
-    "jour": 35
-   },
-   {
-    "id": "Q7282563",
-    "nom": "Raffles' Landing Site",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.8508,
-     1.2877
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.1,
-    "trajet_km": 6,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 191.8,
-    "jour": 35
-   },
-   {
-    "id": "Q6970475",
-    "nom": "National Gallery Singapore",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.8515,
-     1.2903
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.07,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 193.4,
-    "jour": 35
-   },
-   {
-    "id": "Q19840386",
-    "nom": "Madame Tussauds Singapore",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.8178,
-     1.2541
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.1,
-    "trajet_km": 5,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 196.6,
-    "jour": 35
-   },
-   {
-    "id": "osm:node/512071256",
-    "nom": "Esplanade",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.8551,
-     1.2898
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.09,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 195,
-    "jour": 36
-   },
-   {
-    "id": "Q7662965",
-    "nom": "Syonan Jinja",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.8138,
-     1.3483
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.12,
-    "trajet_km": 7,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 185.3,
-    "jour": 36
-   },
-   {
-    "id": "Q16334460",
-    "nom": "Singapore City Gallery",
-    "tier": "B",
-    "cat": "ville",
-    "coord": [
-     103.8452,
-     1.2795
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.15,
-    "trajet_km": 8,
-    "usd": 0,
-    "visite_min": 120,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 259.6,
-    "jour": 36
+    "tier": "A"
    },
    {
     "id": "Q1318670",
     "nom": "Chinatown",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     103.8437,
-     1.28
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.53,
-    "trajet_km": 29,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 45.7,
-    "jour": 36
-   },
-   {
-    "id": "Q839965",
-    "nom": "新加坡佛牙寺龙华院",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     103.8444,
-     1.2813
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.04,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 99.3,
-    "jour": 36
-   },
-   {
-    "id": "Q6441143",
-    "nom": "Kubah National Park",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     110.1944,
-     1.5976
-    ],
-    "mode": "non_routable",
-    "trajet_h": 12.85,
-    "trajet_km": 707,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 264.9,
-    "jour": 37
-   },
-   {
-    "id": "Q19819549",
-    "nom": "Katedral St. Joseph, Kuching",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     110.3423,
-     1.5507
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.31,
-    "trajet_km": 17,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 271.6,
-    "jour": 38
-   },
-   {
-    "id": "Q3329752",
-    "nom": "Sarawak Muzium",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     110.3436,
-     1.5547
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.31,
-    "trajet_km": 17,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 270,
-    "jour": 38
-   },
-   {
-    "id": "Q111536310",
-    "nom": "Muzium Budaya Borneo",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     110.3427,
-     1.5556
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.31,
-    "trajet_km": 17,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 268.5,
-    "jour": 38
-   },
-   {
-    "id": "Q128034309",
-    "nom": "Gereja Katolik Santo Peter, Kuching",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     110.3587,
-     1.552
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.41,
-    "trajet_km": 2,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 273.6,
-    "jour": 38
-   },
-   {
-    "id": "Q6441519",
-    "nom": "Taman Negara Tanah Lembap Kuching",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     110.25,
-     1.6833
-    ],
-    "mode": "non_routable",
-    "trajet_h": 12.97,
-    "trajet_km": 713,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 263.3,
-    "jour": 39
-   },
-   {
-    "id": "Q6441508",
-    "nom": "Muzium Kucing Kuching",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     110.334,
-     1.5866
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.26,
-    "trajet_km": 14,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 266.6,
-    "jour": 40
-   },
-   {
-    "id": "Q4868577",
-    "nom": "parc national de Batang Ai",
-    "tier": "B",
-    "cat": "nature",
-    "coord": [
-     111.8833,
-     1.1333
-    ],
-    "mode": "non_routable",
-    "trajet_h": 3.26,
-    "trajet_km": 179,
-    "usd": 0,
-    "visite_min": 150,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 304.5,
-    "jour": 40
-   },
-   {
-    "id": "Q7397109",
-    "nom": "Katedral Hati Suci, Sibu",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     111.8322,
-     2.2867
-    ],
-    "mode": "non_routable",
-    "trajet_h": 16.27,
-    "trajet_km": 895,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 261.7,
-    "jour": 41
-   },
-   {
-    "id": "Q1984562",
-    "nom": "Taman Negara Niah",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     113.7814,
-     3.8139
-    ],
-    "mode": "non_routable",
-    "trajet_h": 20.71,
-    "trajet_km": 1139,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 244.8,
-    "jour": 42
-   },
-   {
-    "id": "Q6481482",
-    "nom": "Taman Negara Bukit Lambir",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     114.03,
-     4.213
-    ],
-    "mode": "non_routable",
-    "trajet_h": 21.4,
-    "trajet_km": 1177,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 243,
-    "jour": 43
-   },
-   {
-    "id": "Q61535",
-    "nom": "Taman Negara Mulu",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     114.8125,
-     4.0425
-    ],
-    "mode": "non_routable",
-    "trajet_h": 1.62,
-    "trajet_km": 89,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 277.9,
-    "jour": 44
-   },
-   {
-    "id": "Q4986877",
-    "nom": "Bukit Batu Lawi",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     115.3864,
-     3.8693
-    ],
-    "mode": "non_routable",
-    "trajet_h": 1.21,
-    "trajet_km": 67,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 293.7,
-    "jour": 44
-   },
-   {
-    "id": "Q7689242",
-    "nom": "Tawau Hills National Park",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     117.9,
-     4.4
-    ],
-    "mode": "non_routable",
-    "trajet_h": 5.18,
-    "trajet_km": 285,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 315.7,
-    "jour": 45
-   },
-   {
-    "id": "Q14912451",
-    "nom": "St. Mary's Cathedral, Sandakan",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     118.1115,
-     5.84
-    ],
-    "mode": "non_routable",
-    "trajet_h": 2.94,
-    "trajet_km": 162,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 321.3,
-    "jour": 46
-   },
-   {
-    "id": "Q1584292",
-    "nom": "Sepilok Orangutan Rehabilitation Centre",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     117.9488,
-     5.865
-    ],
-    "mode": "non_routable",
-    "trajet_h": 2.96,
-    "trajet_km": 163,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 319.4,
-    "jour": 46
-   },
-   {
-    "id": "Q1099076",
-    "nom": "Mount Trus Madi",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     116.5167,
-     5.55
-    ],
-    "mode": "non_routable",
-    "trajet_h": 4.09,
-    "trajet_km": 225,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 296.4,
-    "jour": 47
-   },
-   {
-    "id": "Q1974550",
-    "nom": "Taman Negara Banjaran Crocker",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     116.0833,
-     5.5833
-    ],
-    "mode": "non_routable",
-    "trajet_h": 4.98,
-    "trajet_km": 274,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 246.6,
-    "jour": 48
-   },
-   {
-    "id": "Q1741685",
-    "nom": "Rumah Besar Kinarut",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     116.0082,
-     5.8002
-    ],
-    "mode": "non_routable",
-    "trajet_h": 26.18,
-    "trajet_km": 1440,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 223.7,
-    "jour": 49
-   },
-   {
-    "id": "Q1097024",
-    "nom": "Taman Negara Tunku Abdul Rahman",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     116,
-     5.9667
-    ],
-    "mode": "non_routable",
-    "trajet_h": 26.29,
-    "trajet_km": 1446,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 144,
-    "jour": 50
-   },
-   {
-    "id": "Q2754389",
-    "nom": "Tugu Peringatan Double Six",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     116.0618,
-     5.9622
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.12,
-    "trajet_km": 7,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 220.2,
-    "jour": 51
-   },
-   {
-    "id": "Q2209383",
-    "nom": "Muzium Sabah",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     116.0717,
-     5.9606
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.14,
-    "trajet_km": 8,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 164.7,
-    "jour": 51
-   },
-   {
-    "id": "Q6902629",
-    "nom": "Monsopiad",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     116.0792,
-     5.8891
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.15,
-    "trajet_km": 8,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 210,
-    "jour": 51
-   },
-   {
-    "id": "Q15274240",
-    "nom": "Katedral Hati Suci, Kota Kinabalu",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     116.072,
-     5.965
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.14,
-    "trajet_km": 8,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 158.3,
-    "jour": 51
-   },
-   {
-    "id": "Q1786431",
-    "nom": "tugu peringatan petagas",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     116.0548,
-     5.921
-    ],
-    "mode": "non_routable",
-    "trajet_h": 26.36,
-    "trajet_km": 1450,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 87.2,
-    "jour": 52
-   },
-   {
-    "id": "Q1464088",
-    "nom": "Gereja St. Michael, Penampang",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     116.1098,
-     5.9077
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.11,
-    "trajet_km": 6,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 97.7,
-    "jour": 53
-   },
-   {
-    "id": "Q4281727",
-    "nom": "Menara Jam Atkinson",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     116.0773,
-     5.9822
-    ],
-    "mode": "non_routable",
-    "trajet_h": 0.16,
-    "trajet_km": 9,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 201.6,
-    "jour": 53
-   },
-   {
-    "id": "osm:node/5505189926",
-    "nom": "Sunset",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     116.0759,
-     5.988
-    ],
-    "mode": "pedestrian",
-    "trajet_h": 0.15,
-    "trajet_km": 1,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à pied (distance courte)",
-    "cumul_h": 203.2,
-    "jour": 53
+    "tier": "A"
    },
    {
     "id": "Q834893",
     "nom": "Taman Kinabalu",
-    "tier": "A",
-    "cat": "patrimoine",
-    "coord": [
-     116.65,
-     6.15
-    ],
-    "mode": "non_routable",
-    "trajet_h": 27.64,
-    "trajet_km": 1520,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "aucun mode viable — passer par un hub",
-    "non_routable": true,
-    "cumul_h": 74.8,
-    "jour": 54
+    "tier": "A"
+   },
+   {
+    "id": "Q21634292",
+    "nom": "Lost World of Tambun",
+    "tier": "B"
+   },
+   {
+    "id": "Q917630",
+    "nom": "Muzium Negara",
+    "tier": "B"
+   },
+   {
+    "id": "Q724745",
+    "nom": "Tugu Negara",
+    "tier": "B"
+   },
+   {
+    "id": "Q7408028",
+    "nom": "Petrosains",
+    "tier": "B"
+   },
+   {
+    "id": "Q4868577",
+    "nom": "parc national de Batang Ai",
+    "tier": "B"
+   },
+   {
+    "id": "Q125457863",
+    "nom": "Taman Tugu",
+    "tier": "B"
+   },
+   {
+    "id": "Q1142942",
+    "nom": "Zoo Negara",
+    "tier": "B"
+   },
+   {
+    "id": "Q3663554",
+    "nom": "Taman Negara Endau-Rompin",
+    "tier": "B"
+   },
+   {
+    "id": "Q6912158",
+    "nom": "Pantai Morib",
+    "tier": "B"
+   },
+   {
+    "id": "Q1584292",
+    "nom": "Sepilok Orangutan Rehabilitation Centre",
+    "tier": "B"
+   },
+   {
+    "id": "Q61535",
+    "nom": "Taman Negara Mulu",
+    "tier": "B"
+   },
+   {
+    "id": "Q7162231",
+    "nom": "Taman Negara Pulau Pinang",
+    "tier": "B"
+   },
+   {
+    "id": "osm:node/5505189926",
+    "nom": "Sunset",
+    "tier": "B"
+   },
+   {
+    "id": "Q2896743",
+    "nom": "The Cenotaph War Memorial",
+    "tier": "B"
+   },
+   {
+    "id": "Q2407453",
+    "nom": "Gua Tempurung",
+    "tier": "B"
+   },
+   {
+    "id": "Q12687182",
+    "nom": "Gunung Angsi",
+    "tier": "B"
+   },
+   {
+    "id": "osm:node/9924537174",
+    "nom": "Globe",
+    "tier": "B"
+   },
+   {
+    "id": "Q20468030",
+    "nom": "Bukit Kutu",
+    "tier": "B"
+   },
+   {
+    "id": "Q6361061",
+    "nom": "Air Terjun Kanching",
+    "tier": "B"
+   },
+   {
+    "id": "Q1984562",
+    "nom": "Taman Negara Niah",
+    "tier": "B"
+   },
+   {
+    "id": "osm:node/1637936320",
+    "nom": "Lata Berkoh",
+    "tier": "B"
+   },
+   {
+    "id": "Q8074067",
+    "nom": "Zoo Taiping",
+    "tier": "B"
+   },
+   {
+    "id": "Q7676335",
+    "nom": "Taman Tasik Taiping",
+    "tier": "B"
+   },
+   {
+    "id": "Q6679799",
+    "nom": "Tugu Dewa Muruggan",
+    "tier": "B"
+   },
+   {
+    "id": "Q6970475",
+    "nom": "National Gallery Singapore",
+    "tier": "B"
+   },
+   {
+    "id": "Q2639733",
+    "nom": "Tokong Thean Hou",
+    "tier": "B"
+   },
+   {
+    "id": "Q66041057",
+    "nom": "Galeri Kuala Lumpur",
+    "tier": "B"
+   },
+   {
+    "id": "Q21523055",
+    "nom": "Birch Memorial Clock Tower",
+    "tier": "B"
+   },
+   {
+    "id": "Q3181128",
+    "nom": "Lembah Bujang",
+    "tier": "B"
+   },
+   {
+    "id": "Q33329254",
+    "nom": "Pasir Panjang",
+    "tier": "B"
+   },
+   {
+    "id": "Q839965",
+    "nom": "新加坡佛牙寺龙华院",
+    "tier": "B"
+   },
+   {
+    "id": "Q3330187",
+    "nom": "Muzium Kesenian Islam",
+    "tier": "B"
+   },
+   {
+    "id": "Q2660049",
+    "nom": "Taman Burung Kuala Lumpur",
+    "tier": "B"
+   },
+   {
+    "id": "Q17052246",
+    "nom": "Istana Kellie",
+    "tier": "B"
+   },
+   {
+    "id": "Q3329752",
+    "nom": "Sarawak Muzium",
+    "tier": "B"
+   },
+   {
+    "id": "Q12061078",
+    "nom": "Taman Botani Perdana",
+    "tier": "B"
+   },
+   {
+    "id": "osm:node/512071256",
+    "nom": "Esplanade",
+    "tier": "B"
+   },
+   {
+    "id": "Q6332465",
+    "nom": "Taman KLCC",
+    "tier": "B"
+   },
+   {
+    "id": "Q14206230",
+    "nom": "Hutan Belum",
+    "tier": "B"
+   },
+   {
+    "id": "Q1097024",
+    "nom": "Taman Negara Tunku Abdul Rahman",
+    "tier": "B"
+   },
+   {
+    "id": "Q182774",
+    "nom": "Tokong Ular",
+    "tier": "B"
+   },
+   {
+    "id": "Q1099076",
+    "nom": "Mount Trus Madi",
+    "tier": "B"
+   },
+   {
+    "id": "Q7676344",
+    "nom": "Taiping War Cemetery",
+    "tier": "B"
+   },
+   {
+    "id": "Q5108702",
+    "nom": "Gereja Christ, Melaka",
+    "tier": "B"
+   },
+   {
+    "id": "Q2998295",
+    "nom": "Berjaya Times Square Theme Park",
+    "tier": "B"
+   },
+   {
+    "id": "Q7591055",
+    "nom": "Gereja St. Paul",
+    "tier": "B"
+   },
+   {
+    "id": "Q1974550",
+    "nom": "Taman Negara Banjaran Crocker",
+    "tier": "B"
+   },
+   {
+    "id": "Q5552448",
+    "nom": "Katedral St. John, Kuala Lumpur",
+    "tier": "B"
+   },
+   {
+    "id": "Q7353928",
+    "nom": "Muzium Istana Kesultanan Melaka",
+    "tier": "B"
+   },
+   {
+    "id": "Q6441508",
+    "nom": "Muzium Kucing Kuching",
+    "tier": "B"
+   },
+   {
+    "id": "Q7586152",
+    "nom": "Kuil Sri Maha Mariamman, Kuala Lumpur",
+    "tier": "B"
+   },
+   {
+    "id": "Q7586151",
+    "nom": "Kuil Sri Mariamman, Pulau Pinang",
+    "tier": "B"
+   },
+   {
+    "id": "Q924297",
+    "nom": "Planetarium Negara",
+    "tier": "B"
+   },
+   {
+    "id": "Q7368081",
+    "nom": "Kuil Sri Poyyatha Vinayagar Moorthi",
+    "tier": "B"
+   },
+   {
+    "id": "Q6481482",
+    "nom": "Taman Negara Bukit Lambir",
+    "tier": "B"
+   },
+   {
+    "id": "Q4281727",
+    "nom": "Menara Jam Atkinson",
+    "tier": "B"
+   },
+   {
+    "id": "Q2209383",
+    "nom": "Muzium Sabah",
+    "tier": "B"
+   },
+   {
+    "id": "Q18109816",
+    "nom": "Kuil Balathandayuthapani",
+    "tier": "B"
+   },
+   {
+    "id": "Q2269147",
+    "nom": "Kuil Gua Chin Swee",
+    "tier": "B"
+   },
+   {
+    "id": "Q6509813",
+    "nom": "Menara Condong Teluk Intan",
+    "tier": "B"
+   },
+   {
+    "id": "Q3281008",
+    "nom": "St. George's Church, Pulau Pinang",
+    "tier": "B"
+   },
+   {
+    "id": "Q6861971",
+    "nom": "Mimaland",
+    "tier": "B"
+   },
+   {
+    "id": "Q2070096",
+    "nom": "Perak Tong",
+    "tier": "B"
+   },
+   {
+    "id": "Q7375999",
+    "nom": "Lata Iskandar",
+    "tier": "B"
+   },
+   {
+    "id": "Q4309474",
+    "nom": "St.Anne Bukit Mertajam",
+    "tier": "B"
+   },
+   {
+    "id": "Q6902629",
+    "nom": "Monsopiad",
+    "tier": "B"
+   },
+   {
+    "id": "Q28034427",
+    "nom": "Rumah Agam Peranakan Pulau Pinang",
+    "tier": "B"
+   },
+   {
+    "id": "Q4802284",
+    "nom": "Zoo Melaka dan Taman Burung",
+    "tier": "B"
+   },
+   {
+    "id": "Q4802043",
+    "nom": "Kuil Kaca Arulmigu Sri Rajakaliamman",
+    "tier": "B"
+   },
+   {
+    "id": "Q17058506",
+    "nom": "Genting SkyWorlds",
+    "tier": "B"
+   },
+   {
+    "id": "Q15222307",
+    "nom": "Gunung Lambak (Utara)",
+    "tier": "B"
+   },
+   {
+    "id": "Q19840336",
+    "nom": "Lee Kong Chian Natural History Museum",
+    "tier": "B"
+   },
+   {
+    "id": "Q7338517",
+    "nom": "Gereja St. Francis Xavier",
+    "tier": "B"
+   },
+   {
+    "id": "Q7382689",
+    "nom": "Makam Diraja Mahmoodiah",
+    "tier": "B"
+   },
+   {
+    "id": "Q111536310",
+    "nom": "Muzium Budaya Borneo",
+    "tier": "B"
+   },
+   {
+    "id": "Q2494864",
+    "nom": "Tokong Sin Sze Si Ya",
+    "tier": "B"
+   },
+   {
+    "id": "Q5967609",
+    "nom": "I-City",
+    "tier": "B"
+   },
+   {
+    "id": "Q4845058",
+    "nom": "Katedral St. Mary, Kuala Lumpur",
+    "tier": "B"
+   },
+   {
+    "id": "Q6429126",
+    "nom": "Kuil Dewi Rahmat",
+    "tier": "B"
+   },
+   {
+    "id": "Q6738654",
+    "nom": "Makam Pahlawan",
+    "tier": "B"
+   },
+   {
+    "id": "Q19819549",
+    "nom": "Katedral St. Joseph, Kuching",
+    "tier": "B"
+   },
+   {
+    "id": "Q5117810",
+    "nom": "Gereja Assumption (Pulau Pinang)",
+    "tier": "B"
+   },
+   {
+    "id": "Q28219616",
+    "nom": "Zoo Johor",
+    "tier": "B"
+   },
+   {
+    "id": "Q19117247",
+    "nom": "Muzium Tekstil Negara",
+    "tier": "B"
+   },
+   {
+    "id": "Q3294835",
+    "nom": "Balai Seni Visual Negara",
+    "tier": "B"
+   },
+   {
+    "id": "Q16900890",
+    "nom": "Muzium Sun Yat-sen Pulau Pinang",
+    "tier": "B"
+   },
+   {
+    "id": "Q7662965",
+    "nom": "Syonan Jinja",
+    "tier": "B"
+   },
+   {
+    "id": "Q6382509",
+    "nom": "Makam Diraja Langgar",
+    "tier": "B"
+   },
+   {
+    "id": "Q573956",
+    "nom": "Dragon's Teeth Gate",
+    "tier": "B"
+   },
+   {
+    "id": "Q24946645",
+    "nom": "Teluk Gurney",
+    "tier": "B"
+   },
+   {
+    "id": "Q2117455",
+    "nom": "Kuil Cina Lama Johor Bahru",
+    "tier": "B"
+   },
+   {
+    "id": "Q19840386",
+    "nom": "Madame Tussauds Singapore",
+    "tier": "B"
+   },
+   {
+    "id": "Q7393527",
+    "nom": "Muzium Samudera",
+    "tier": "B"
+   },
+   {
+    "id": "Q104844957",
+    "nom": "Sungai Batu",
+    "tier": "B"
+   },
+   {
+    "id": "Q15274240",
+    "nom": "Katedral Hati Suci, Kota Kinabalu",
+    "tier": "B"
+   },
+   {
+    "id": "Q1552550",
+    "nom": "Gua Tambun",
+    "tier": "B"
+   },
+   {
+    "id": "Q5268861",
+    "nom": "Kuil Burma Dhammikarama",
+    "tier": "B"
+   },
+   {
+    "id": "osm:node/7057503886",
+    "nom": "Quay",
+    "tier": "B"
+   },
+   {
+    "id": "Q6441143",
+    "nom": "Kubah National Park",
+    "tier": "B"
+   },
+   {
+    "id": "Q4837359",
+    "nom": "Muzium Warisan Baba Nyonya",
+    "tier": "B"
+   },
+   {
+    "id": "Q7162208",
+    "nom": "Taman Botani Pulau Pinang",
+    "tier": "B"
+   },
+   {
+    "id": "Q7689242",
+    "nom": "Tawau Hills National Park",
+    "tier": "B"
+   },
+   {
+    "id": "Q7338528",
+    "nom": "Gereja St. Peter",
+    "tier": "B"
+   },
+   {
+    "id": "Q4986877",
+    "nom": "Bukit Batu Lawi",
+    "tier": "B"
+   },
+   {
+    "id": "Q7397109",
+    "nom": "Katedral Hati Suci, Sibu",
+    "tier": "B"
+   },
+   {
+    "id": "Q5886222",
+    "nom": "Katedral Roh Kudus, Pulau Pinang",
+    "tier": "B"
+   },
+   {
+    "id": "Q7393613",
+    "nom": "Muzium Telekom",
+    "tier": "B"
+   },
+   {
+    "id": "Q6440990",
+    "nom": "Taman Rama-Rama Kuala Lumpur",
+    "tier": "B"
+   },
+   {
+    "id": "Q20716035",
+    "nom": "Muzium Penjara Malaysia",
+    "tier": "B"
+   },
+   {
+    "id": "Q1786431",
+    "nom": "tugu peringatan petagas",
+    "tier": "B"
+   },
+   {
+    "id": "Q3015254",
+    "nom": "Muzium Polis Diraja Malaysia",
+    "tier": "B"
+   },
+   {
+    "id": "Q128034309",
+    "nom": "Gereja Katolik Santo Peter, Kuching",
+    "tier": "B"
+   },
+   {
+    "id": "Q7261706",
+    "nom": "Pusat Sains Negara",
+    "tier": "B"
+   },
+   {
+    "id": "Q19457660",
+    "nom": "Muzium Budaya Cheng Ho",
+    "tier": "B"
+   },
+   {
+    "id": "Q6921428",
+    "nom": "Gunung Irau",
+    "tier": "B"
+   },
+   {
+    "id": "Q13161247",
+    "nom": "Kuil Sri Kandaswamy",
+    "tier": "B"
+   },
+   {
+    "id": "Q19595617",
+    "nom": "Tokong Sam Poh Tong",
+    "tier": "B"
+   },
+   {
+    "id": "Q6441519",
+    "nom": "Taman Negara Tanah Lembap Kuching",
+    "tier": "B"
+   },
+   {
+    "id": "Q106179173",
+    "nom": "Tokong Guandi Kuala Lumpur",
+    "tier": "B"
+   },
+   {
+    "id": "Q16334460",
+    "nom": "Singapore City Gallery",
+    "tier": "B"
+   },
+   {
+    "id": "Q7586292",
+    "nom": "Kuil Sri Sundaraja Perumal, Klang",
+    "tier": "B"
+   },
+   {
+    "id": "Q14912451",
+    "nom": "St. Mary's Cathedral, Sandakan",
+    "tier": "B"
+   },
+   {
+    "id": "Q12697616",
+    "nom": "Menara Taming Sari",
+    "tier": "B"
+   },
+   {
+    "id": "Q7972928",
+    "nom": "Wat Chetawan",
+    "tier": "B"
+   },
+   {
+    "id": "Q1464088",
+    "nom": "Gereja St. Michael, Penampang",
+    "tier": "B"
+   },
+   {
+    "id": "Q1741685",
+    "nom": "Rumah Besar Kinarut",
+    "tier": "B"
+   },
+   {
+    "id": "Q5052471",
+    "nom": "Katedral Hati Kudus Yesus",
+    "tier": "B"
+   },
+   {
+    "id": "Q7166877",
+    "nom": "Muzium Perak",
+    "tier": "B"
+   },
+   {
+    "id": "Q2754389",
+    "nom": "Tugu Peringatan Double Six",
+    "tier": "B"
+   },
+   {
+    "id": "Q7167667",
+    "nom": "Yayasan Kepimpinan Perdana",
+    "tier": "B"
+   },
+   {
+    "id": "Q7282563",
+    "nom": "Raffles' Landing Site",
+    "tier": "B"
+   },
+   {
+    "id": "Q7393518",
+    "nom": "Muzium Rakyat",
+    "tier": "B"
+   },
+   {
+    "id": "Q7393548",
+    "nom": "Muzium Sastera Melaka",
+    "tier": "B"
+   },
+   {
+    "id": "Q12697599",
+    "nom": "Memorial Tun Abdul Razak",
+    "tier": "B"
+   },
+   {
+    "id": "Q24947474",
+    "nom": "Gereja Kandungan Suci, Johor Bharu",
+    "tier": "B"
+   },
+   {
+    "id": "Q135315506",
+    "nom": "Forest Research Institute Malaysia Forest Park Selangor",
+    "tier": "B"
+   },
+   {
+    "id": "Q3370009",
+    "nom": "Lembah Lenggong",
+    "tier": "B"
+   },
+   {
+    "id": "Q7393361",
+    "nom": "Muzium Islam, Pulau Pinang",
+    "tier": "B"
+   },
+   {
+    "id": "Q7805179",
+    "nom": "Muzium Time Tunnel",
+    "tier": "B"
+   },
+   {
+    "id": "Q4873309",
+    "nom": "Batu Ferringhi",
+    "tier": "A"
    }
   ],
-  "non_visites": [],
   "total": {
-   "etapes": 152,
-   "A": 13,
-   "B": 139,
-   "temps_h": 347.2,
-   "km": 20945,
+   "etapes": 0,
+   "A": 0,
+   "B": 0,
+   "temps_h": 0,
+   "km": 0,
    "usd": 0,
-   "retour_h": 25.98,
-   "retour_mode": "non_routable"
+   "retour_h": 0,
+   "retour_mode": "pedestrian"
   },
   "candidats": [
    {
-    "id": "economique-39",
+    "id": "economique-1",
     "profil": "economique",
-    "jours": 39,
-    "couverture": 100,
-    "A": 13,
-    "B": 139,
+    "jours": 1,
+    "couverture": 0,
+    "A": 0,
+    "B": 0,
     "usd": 0,
-    "km": 20945,
-    "temps_h": 347.2,
-    "manquants": 0,
-    "complet": true
-   },
-   {
-    "id": "economique-36",
-    "profil": "economique",
-    "jours": 36,
-    "couverture": 98.5,
-    "A": 12,
-    "B": 139,
-    "usd": 0,
-    "km": 19376,
-    "temps_h": 317.2,
-    "manquants": 1,
-    "complet": false
-   },
-   {
-    "id": "economique-35",
-    "profil": "economique",
-    "jours": 35,
-    "couverture": 96.8,
-    "A": 12,
-    "B": 136,
-    "usd": 0,
-    "km": 18766,
-    "temps_h": 305.4,
-    "manquants": 4,
-    "complet": false
-   },
-   {
-    "id": "economique-34",
-    "profil": "economique",
-    "jours": 34,
-    "couverture": 96.2,
-    "A": 12,
-    "B": 135,
-    "usd": 0,
-    "km": 18608,
-    "temps_h": 300.5,
-    "manquants": 5,
-    "complet": false
-   },
-   {
-    "id": "economique-33",
-    "profil": "economique",
-    "jours": 33,
-    "couverture": 95,
-    "A": 12,
-    "B": 133,
-    "usd": 0,
-    "km": 17672,
-    "temps_h": 292.3,
-    "manquants": 7,
-    "complet": false
-   },
-   {
-    "id": "economique-32",
-    "profil": "economique",
-    "jours": 32,
-    "couverture": 92.7,
-    "A": 12,
-    "B": 129,
-    "usd": 0,
-    "km": 17289,
-    "temps_h": 282.5,
-    "manquants": 11,
-    "complet": false
-   },
-   {
-    "id": "economique-31",
-    "profil": "economique",
-    "jours": 31,
-    "couverture": 90.4,
-    "A": 12,
-    "B": 125,
-    "usd": 0,
-    "km": 17108,
-    "temps_h": 273.8,
-    "manquants": 15,
-    "complet": false
-   },
-   {
-    "id": "economique-30",
-    "profil": "economique",
-    "jours": 30,
-    "couverture": 87.5,
-    "A": 12,
-    "B": 120,
-    "usd": 0,
-    "km": 16919,
-    "temps_h": 264.4,
-    "manquants": 20,
+    "km": 0,
+    "temps_h": 0,
+    "manquants": 152,
     "complet": false
    }
   ],
-  "candidat_retenu": "economique-39",
-  "jours_retenus": 54,
-  "jours_du_benchmark": 39,
-  "borne_valeur": 686,
-  "valeur_collectee": 686,
+  "jours_retenus": 0,
+  "jours_du_benchmark": 4,
+  "borne_valeur": 178,
+  "valeur_collectee": 0,
   "valeur_totale": 686,
   "corridors": true,
   "aeroports": [
@@ -7980,6 +1027,7 @@
     ],
     "international": true
    }
-  ]
+  ],
+  "candidat_retenu": "economique-1"
  }
 }

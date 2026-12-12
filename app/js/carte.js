@@ -1503,6 +1503,18 @@ function rendreTableauPlans() {
     modes.className = 'iti-plan-modes';
     modes.textContent = plan.modes.slice(0, 3).join(', ');
 
+    // un plan dont des segments ne sont pas routables est signalé : il reste consultable,
+    // mais on ne fait pas croire qu'il est exécutable en l'état
+    if (plan.executable === false) {
+      const alerte = document.createElement('span');
+      alerte.className = 'iti-plan-alerte';
+      alerte.textContent = plan.non_routables
+        ? `${plan.non_routables} liaison(s) non routable(s)`
+        : 'non exécutable';
+      alerte.title = 'Segments sans itinéraire connu : le tracé ne suit pas une route';
+      li.append(alerte);
+    }
+
     li.append(jours, couv, cout, modes);
     li.addEventListener('click', () => choisirPlan(plan.id));
     li.addEventListener('keydown', (e) => {

@@ -69,7 +69,15 @@ mkdirSync(cache, { recursive: true });
 const matrices = {};
 for (const profil of ['auto', 'bicycle', 'pedestrian']) {
   const t0 = Date.now();
-  const m = await matrice({ points, profil, cache });
+  let m = [];
+  try {
+    m = await matrice({ points, profil, cache });
+  } catch (e) {
+    // une matrice impossible ne doit pas emporter le pays entier : on continue avec ce
+    // qu'on a, et le plan le dira (segments non routables plutôt que plantage)
+    console.warn(`  ${profil} : matrice indisponible (${e.message})`);
+    m = [];
+  }
   matrices[profil] = m;
   const paires = m.flat().filter(Boolean).length;
   console.log(`  ${profil.padEnd(11)} ${paires} paires mesurées (${Math.round((Date.now() - t0) / 1000)} s)`);
@@ -136,15 +144,6 @@ itineraire.jours = calendrier.jours;
 // la frontière de Pareto : les plans non dominés, triés par couverture puis coût
 const candidats = frontierePareto(resultats, pois);
 itineraire.candidats = candidats;
-if (candidats.length) {
-  const meilleur = candidats[0];
-  itineraire.candidat_retenu = meilleur.id;
-  console.log(
-    `frontière : ${candidats.length} plans non dominés · meilleur ${meilleur.couverture} % en ` +
-      `${meilleur.jours} j pour ${meilleur.usd} $`,
-  );
-}
-
 itineraire.jours_retenus = calendrier.jours.length;
 itineraire.jours_du_benchmark = joursRetenus;
 itineraire.borne_valeur = borneSuperieure({ pois, jours: joursRetenus, heuresJour });
@@ -272,6 +271,12 @@ for (const c of candidats) {
     .sort((a, b) => b[1] - a[1])
     .map(([m]) => m);
 
+  // un plan qui compte des segments non routables n'est pas exécutable : il reste affiché
+  // comme information, mais ne peut pas devenir le plan retenu
+  const nonRoutables = it.etapes.filter((e) => e.non_routable).length;
+  const taux = it.etapes.length ? nonRoutables / it.etapes.length : 0;
+  const executable = taux <= 0.10;
+
   const segs = simplifierTraces(await tracer(it));
   writeFileSync(
     join(dirPlans, `${c.id}.geojson`),
@@ -295,6 +300,9 @@ for (const c of candidats) {
     A: it.total.A,
     B: it.total.B,
     modes,
+    non_routables: nonRoutables,
+    taux_non_routable: Number(taux.toFixed(3)),
+    executable,
     // modèle v2 : les journées portent leurs étapes (heures, mode, coût), pas un compte
     jours_detail: cal.jours.map((j) => ({
       jour: j.jour,
@@ -307,10 +315,87 @@ for (const c of candidats) {
   });
   console.log(`  plan ${c.id} : ${segs.length} segments, ${jours} j (${cal.jours.length} journées)`);
 }
+// Le plan « principal » est celui du benchmark, construit pas à pas : ses segments ont été
+// routés un par un. Les plans de la frontière repartent d'un itinéraire recalculé par durée,
+// et certains de leurs tronçons sortent non routables. On garde donc le principal comme
+// référence quand il est plus propre, au lieu d'afficher un tracé dégradé.
+{
+  const tauxPrincipal = itineraire.etapes.length
+    ? (itineraire.etapes.filter((e) => e.non_routable).length / itineraire.etapes.length)
+    : 1;
+  const tauxMeilleur = plans[0]?.taux_non_routable ?? 1;
+  if (tauxPrincipal < tauxMeilleur) {
+    // `segments` est le tracé fraîchement calculé de ce run ; `itineraire.geojson` sur disque
+    // est encore celui du run précédent à cet instant (mesuré : 55 segments périmés)
+    const geoPrincipal = { type: 'FeatureCollection', features: simplifierTraces(segments) };
+    writeFileSync(
+      join(dirPlans, `principal.geojson`),
+      JSON.stringify(geoPrincipal),
+    );
+    plans.unshift({
+      id: 'principal',
+      profil: itineraire.profil ?? 'rapide',
+      jours: itineraire.jours_du_benchmark ?? joursRetenus,
+      jours_calendrier: itineraire.jours_retenus,
+      couverture:
+        itineraire.total?.A === pois.filter((p) => p.tier === 'A').length
+          ? Object.keys(itineraire.non_visites ?? {}).length === 0
+            ? 100
+            : plans[0]?.couverture ?? 0
+          : plans[0]?.couverture ?? 0,
+      manquants: plans[0]?.manquants ?? 0,
+      complet: plans[0]?.complet ?? false,
+      usd: itineraire.total.usd,
+      km: itineraire.total.km,
+      temps_h: itineraire.total.temps_h,
+      etapes: itineraire.etapes.length,
+      A: itineraire.total.A,
+      B: itineraire.total.B,
+      modes: [...new Set(itineraire.etapes.map((e) => e.mode))].filter(Boolean),
+      non_routables: itineraire.etapes.filter((e) => e.non_routable).length,
+      taux_non_routable: Number(tauxPrincipal.toFixed(3)),
+      executable: tauxPrincipal <= 0.1,
+      jours_detail: itineraire.jours,
+    });
+    console.log(
+      `  plan principal : ${itineraire.etapes.length} segments · ` +
+        `non routables ${itineraire.etapes.filter((e) => e.non_routable).length}`,
+    );
+  }
+}
+
+// le plan retenu : le plus complet et le plus court **parmi les exécutables**
+if (candidats.length) {
+  const executables = plans.filter((p) => p.executable !== false);
+  const meilleur =
+    [...(executables.length ? executables : plans)].sort(
+      (a, b) => (b.couverture ?? 0) - (a.couverture ?? 0) || a.jours - b.jours,
+    )[0] ?? candidats[0];
+  itineraire.candidat_retenu = meilleur.id;
+  // le retenu passe en tête : la carte lit `plans[0]` pour le tracé affiché
+  plans.sort((a, b) => (a.id === meilleur.id ? -1 : b.id === meilleur.id ? 1 : 0));
+  console.log(
+    `frontière : ${candidats.length} plans · retenu ${meilleur.id} (${meilleur.couverture} %, ` +
+      `${meilleur.jours} j)${meilleur.executable === false ? ' — faute d’exécutable' : ''}`,
+  );
+}
+
+// un plan sans étape n'est pas un plan : on ne publie pas une coquille vide
+const plansUtiles = plans.filter((p) => (p.etapes ?? 0) > 0 && (p.jours ?? 0) > 0);
+if (plansUtiles.length !== plans.length) {
+  console.warn(`  ${plans.length - plansUtiles.length} plan(s) vide(s) écarté(s)`);
+}
+
 writeFileSync(
   join(RACINE, 'data', master.destination.slug, 'plans.json'),
   JSON.stringify(
-    { version: '1.1', slug: master.destination.slug, date_debut: dateDebut, plans },
+    {
+      version: '1.1',
+      slug: master.destination.slug,
+      date_debut: dateDebut,
+      plans: plansUtiles,
+      ...(plansUtiles.length ? {} : { motif: 'aucun itinéraire calculable avec ces données' }),
+    },
     null,
     1,
   ),

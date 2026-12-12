@@ -1,0 +1,30 @@
+{
+ "slug": "france",
+ "nom": "France",
+ "pays_qid": "Q142",
+ "bbox": [
+  -178.3873749,
+  -50.2187169,
+  172.3057152,
+  51.3055721
+ ],
+ "langues": [
+  "fr",
+  "en",
+  "de",
+  "es",
+  "ru",
+  "it",
+  "ja",
+  "nl"
+ ],
+ "devise": null,
+ "genere_le": "2026-12-12",
+ "unesco": [],
+ "transport": {
+  "aeroports": [],
+  "hubs": [],
+  "couverture": "absente"
+ },
+ "presets": {}
+}

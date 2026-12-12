@@ -2468,3 +2468,20 @@ features:
       - "tests/unit/jours.test.mjs::chaque journee porte sa date reelle et sa saison"
     preuve: null
     garde: "Un plan qui dit 21 jours sans dates ne permet pas de reserver"
+  - id: FEAT-491
+    phase: P53
+    titre: "Un plan non executable est signale, pas presente comme un itineraire"
+    statut: done
+    tests:
+      - "tests/unit/itineraire.test.mjs::un mode hors bornes n est jamais propose"
+    preuve: null
+    garde: "Afficher 300 km en taxi et 100 km a pied comme un plan, c est mentir sur le trajet"
+
+  - id: FEAT-492
+    phase: P53
+    titre: "Aucun plan vide n est publie"
+    statut: done
+    tests:
+      - "tests/unit/itineraire.test.mjs::un trajet court reste faisable a pied, un trajet long en avion"
+    preuve: null
+    garde: "Un plan a 0 etape avec 0 % de couverture n est pas un plan"

@@ -1,7 +1,7 @@
 {
  "genere_le": "2026-12-12",
  "slug": "laos",
- "jours_retenus": 7,
+ "jours_retenus": 14,
  "heures_par_jour": 9,
  "profils": {
   "economique": {
@@ -9,548 +9,788 @@
     {
      "jours": 1,
      "A": 0,
+     "B": 0,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 0,
+     "usd": 0,
+     "temps_h": 0
+    },
+    {
+     "jours": 2,
+     "A": 0,
      "B": 1,
      "valeur": 4,
      "couverture": 2.7,
      "km": 591,
-     "usd": 0,
-     "temps_h": 6.9
-    },
-    {
-     "jours": 2,
-     "A": 1,
-     "B": 0,
-     "valeur": 10,
-     "couverture": 6.8,
-     "km": 591,
-     "usd": 0,
-     "temps_h": 12.3
+     "usd": 887,
+     "temps_h": 13.3
     },
     {
      "jours": 3,
-     "A": 1,
-     "B": 1,
-     "valeur": 14,
-     "couverture": 9.6,
-     "km": 591,
-     "usd": 0,
-     "temps_h": 13.8
+     "A": 0,
+     "B": 3,
+     "valeur": 12,
+     "couverture": 8.2,
+     "km": 1352,
+     "usd": 2029,
+     "temps_h": 24
     },
     {
      "jours": 4,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 12.3,
+     "km": 771,
+     "usd": 1157,
+     "temps_h": 31.6
+    },
+    {
+     "jours": 5,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 12.3,
+     "km": 771,
+     "usd": 1156,
+     "temps_h": 19.2
+    },
+    {
+     "jours": 6,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 12.3,
+     "km": 772,
+     "usd": 1157,
+     "temps_h": 30.7
+    },
+    {
+     "jours": 7,
      "A": 2,
      "B": 0,
      "valeur": 20,
      "couverture": 13.7,
      "km": 1373,
-     "usd": 0,
-     "temps_h": 29
-    },
-    {
-     "jours": 5,
-     "A": 4,
-     "B": 3,
-     "valeur": 52,
-     "couverture": 35.6,
-     "km": 2317,
-     "usd": 0,
-     "temps_h": 44.8
-    },
-    {
-     "jours": 6,
-     "A": 6,
-     "B": 7,
-     "valeur": 88,
-     "couverture": 60.3,
-     "km": 2741,
-     "usd": 0,
-     "temps_h": 53.7
-    },
-    {
-     "jours": 7,
-     "A": 7,
-     "B": 9,
-     "valeur": 106,
-     "couverture": 72.6,
-     "km": 3189,
-     "usd": 0,
-     "temps_h": 61.5
+     "usd": 2060,
+     "temps_h": 58.9
     },
     {
      "jours": 8,
+     "A": 3,
+     "B": 1,
+     "valeur": 34,
+     "couverture": 23.3,
+     "km": 1795,
+     "usd": 2695,
+     "temps_h": 60
+    },
+    {
+     "jours": 9,
+     "A": 4,
+     "B": 4,
+     "valeur": 56,
+     "couverture": 38.4,
+     "km": 2392,
+     "usd": 3587,
+     "temps_h": 79.4
+    },
+    {
+     "jours": 10,
+     "A": 4,
+     "B": 7,
+     "valeur": 68,
+     "couverture": 46.6,
+     "km": 2611,
+     "usd": 3916,
+     "temps_h": 85.4
+    },
+    {
+     "jours": 11,
+     "A": 6,
+     "B": 8,
+     "valeur": 92,
+     "couverture": 63,
+     "km": 2886,
+     "usd": 4327,
+     "temps_h": 90.7
+    },
+    {
+     "jours": 12,
+     "A": 6,
+     "B": 10,
+     "valeur": 100,
+     "couverture": 68.5,
+     "km": 2989,
+     "usd": 4482,
+     "temps_h": 98.7
+    },
+    {
+     "jours": 13,
+     "A": 6,
+     "B": 11,
+     "valeur": 104,
+     "couverture": 71.2,
+     "km": 3145,
+     "usd": 4716,
+     "temps_h": 106.3
+    },
+    {
+     "jours": 14,
      "A": 7,
      "B": 12,
      "valeur": 118,
      "couverture": 80.8,
-     "km": 3314,
-     "usd": 0,
-     "temps_h": 68.6
+     "km": 3457,
+     "usd": 5185,
+     "temps_h": 121.5
     },
     {
-     "jours": 9,
+     "jours": 15,
      "A": 7,
-     "B": 16,
-     "valeur": 134,
-     "couverture": 91.8,
-     "km": 3601,
-     "usd": 0,
-     "temps_h": 80
+     "B": 17,
+     "valeur": 138,
+     "couverture": 94.5,
+     "km": 3589,
+     "usd": 5379,
+     "temps_h": 134.9
     },
     {
-     "jours": 10,
-     "A": 7,
-     "B": 19,
-     "valeur": 146,
-     "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
-    },
-    {
-     "jours": 11,
+     "jours": 16,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
     },
     {
-     "jours": 12,
+     "jours": 17,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
     },
     {
-     "jours": 13,
+     "jours": 18,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
+    },
+    {
+     "jours": 19,
+     "A": 7,
+     "B": 19,
+     "valeur": 146,
+     "couverture": 100,
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
     }
    ],
-   "jours_plateau": 13,
-   "jours_A_complet": 7,
-   "jours_complet": 10
+   "jours_plateau": 19,
+   "jours_A_complet": 14,
+   "jours_complet": 16
   },
   "rapide": {
    "courbe": [
     {
      "jours": 1,
      "A": 0,
+     "B": 0,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 0,
+     "usd": 0,
+     "temps_h": 0
+    },
+    {
+     "jours": 2,
+     "A": 0,
      "B": 1,
      "valeur": 4,
      "couverture": 2.7,
      "km": 591,
-     "usd": 0,
-     "temps_h": 6.9
-    },
-    {
-     "jours": 2,
-     "A": 1,
-     "B": 0,
-     "valeur": 10,
-     "couverture": 6.8,
-     "km": 591,
-     "usd": 0,
-     "temps_h": 12.3
+     "usd": 887,
+     "temps_h": 13.3
     },
     {
      "jours": 3,
-     "A": 1,
-     "B": 1,
-     "valeur": 14,
-     "couverture": 9.6,
-     "km": 591,
-     "usd": 0,
-     "temps_h": 13.8
+     "A": 0,
+     "B": 3,
+     "valeur": 12,
+     "couverture": 8.2,
+     "km": 1352,
+     "usd": 2029,
+     "temps_h": 24
     },
     {
      "jours": 4,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 12.3,
+     "km": 771,
+     "usd": 1157,
+     "temps_h": 31.6
+    },
+    {
+     "jours": 5,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 12.3,
+     "km": 771,
+     "usd": 1156,
+     "temps_h": 19.2
+    },
+    {
+     "jours": 6,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 12.3,
+     "km": 772,
+     "usd": 1157,
+     "temps_h": 30.7
+    },
+    {
+     "jours": 7,
      "A": 2,
      "B": 0,
      "valeur": 20,
      "couverture": 13.7,
      "km": 1373,
-     "usd": 0,
-     "temps_h": 29
-    },
-    {
-     "jours": 5,
-     "A": 4,
-     "B": 3,
-     "valeur": 52,
-     "couverture": 35.6,
-     "km": 2317,
-     "usd": 0,
-     "temps_h": 44.8
-    },
-    {
-     "jours": 6,
-     "A": 6,
-     "B": 7,
-     "valeur": 88,
-     "couverture": 60.3,
-     "km": 2741,
-     "usd": 0,
-     "temps_h": 53.7
-    },
-    {
-     "jours": 7,
-     "A": 7,
-     "B": 9,
-     "valeur": 106,
-     "couverture": 72.6,
-     "km": 3189,
-     "usd": 0,
-     "temps_h": 61.5
+     "usd": 2060,
+     "temps_h": 58.9
     },
     {
      "jours": 8,
+     "A": 3,
+     "B": 1,
+     "valeur": 34,
+     "couverture": 23.3,
+     "km": 1795,
+     "usd": 2695,
+     "temps_h": 60
+    },
+    {
+     "jours": 9,
+     "A": 4,
+     "B": 4,
+     "valeur": 56,
+     "couverture": 38.4,
+     "km": 2392,
+     "usd": 3587,
+     "temps_h": 79.4
+    },
+    {
+     "jours": 10,
+     "A": 4,
+     "B": 7,
+     "valeur": 68,
+     "couverture": 46.6,
+     "km": 2611,
+     "usd": 3916,
+     "temps_h": 85.4
+    },
+    {
+     "jours": 11,
+     "A": 6,
+     "B": 8,
+     "valeur": 92,
+     "couverture": 63,
+     "km": 2886,
+     "usd": 4327,
+     "temps_h": 90.7
+    },
+    {
+     "jours": 12,
+     "A": 6,
+     "B": 10,
+     "valeur": 100,
+     "couverture": 68.5,
+     "km": 2989,
+     "usd": 4482,
+     "temps_h": 98.7
+    },
+    {
+     "jours": 13,
+     "A": 6,
+     "B": 11,
+     "valeur": 104,
+     "couverture": 71.2,
+     "km": 3145,
+     "usd": 4716,
+     "temps_h": 106.3
+    },
+    {
+     "jours": 14,
      "A": 7,
      "B": 12,
      "valeur": 118,
      "couverture": 80.8,
-     "km": 3314,
-     "usd": 0,
-     "temps_h": 68.6
+     "km": 3457,
+     "usd": 5185,
+     "temps_h": 121.5
     },
     {
-     "jours": 9,
+     "jours": 15,
      "A": 7,
-     "B": 16,
-     "valeur": 134,
-     "couverture": 91.8,
-     "km": 3601,
-     "usd": 0,
-     "temps_h": 80
+     "B": 17,
+     "valeur": 138,
+     "couverture": 94.5,
+     "km": 3589,
+     "usd": 5379,
+     "temps_h": 134.9
     },
     {
-     "jours": 10,
-     "A": 7,
-     "B": 19,
-     "valeur": 146,
-     "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
-    },
-    {
-     "jours": 11,
+     "jours": 16,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
     },
     {
-     "jours": 12,
+     "jours": 17,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
     },
     {
-     "jours": 13,
+     "jours": 18,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
+    },
+    {
+     "jours": 19,
+     "A": 7,
+     "B": 19,
+     "valeur": 146,
+     "couverture": 100,
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
     }
    ],
-   "jours_plateau": 13,
-   "jours_A_complet": 7,
-   "jours_complet": 10
+   "jours_plateau": 19,
+   "jours_A_complet": 14,
+   "jours_complet": 16
   },
   "confort": {
    "courbe": [
     {
      "jours": 1,
      "A": 0,
+     "B": 0,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 0,
+     "usd": 0,
+     "temps_h": 0
+    },
+    {
+     "jours": 2,
+     "A": 0,
      "B": 1,
      "valeur": 4,
      "couverture": 2.7,
      "km": 591,
-     "usd": 0,
-     "temps_h": 6.9
-    },
-    {
-     "jours": 2,
-     "A": 1,
-     "B": 0,
-     "valeur": 10,
-     "couverture": 6.8,
-     "km": 591,
-     "usd": 0,
-     "temps_h": 12.3
+     "usd": 887,
+     "temps_h": 13.3
     },
     {
      "jours": 3,
-     "A": 1,
-     "B": 1,
-     "valeur": 14,
-     "couverture": 9.6,
-     "km": 591,
-     "usd": 0,
-     "temps_h": 13.8
+     "A": 0,
+     "B": 3,
+     "valeur": 12,
+     "couverture": 8.2,
+     "km": 1352,
+     "usd": 2029,
+     "temps_h": 24
     },
     {
      "jours": 4,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 12.3,
+     "km": 771,
+     "usd": 1157,
+     "temps_h": 31.6
+    },
+    {
+     "jours": 5,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 12.3,
+     "km": 771,
+     "usd": 1156,
+     "temps_h": 19.2
+    },
+    {
+     "jours": 6,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 12.3,
+     "km": 772,
+     "usd": 1157,
+     "temps_h": 30.7
+    },
+    {
+     "jours": 7,
      "A": 2,
      "B": 0,
      "valeur": 20,
      "couverture": 13.7,
      "km": 1373,
-     "usd": 0,
-     "temps_h": 29
-    },
-    {
-     "jours": 5,
-     "A": 4,
-     "B": 3,
-     "valeur": 52,
-     "couverture": 35.6,
-     "km": 2317,
-     "usd": 0,
-     "temps_h": 44.8
-    },
-    {
-     "jours": 6,
-     "A": 6,
-     "B": 7,
-     "valeur": 88,
-     "couverture": 60.3,
-     "km": 2741,
-     "usd": 0,
-     "temps_h": 53.7
-    },
-    {
-     "jours": 7,
-     "A": 7,
-     "B": 9,
-     "valeur": 106,
-     "couverture": 72.6,
-     "km": 3189,
-     "usd": 0,
-     "temps_h": 61.5
+     "usd": 2060,
+     "temps_h": 58.9
     },
     {
      "jours": 8,
+     "A": 3,
+     "B": 1,
+     "valeur": 34,
+     "couverture": 23.3,
+     "km": 1795,
+     "usd": 2695,
+     "temps_h": 60
+    },
+    {
+     "jours": 9,
+     "A": 4,
+     "B": 4,
+     "valeur": 56,
+     "couverture": 38.4,
+     "km": 2392,
+     "usd": 3587,
+     "temps_h": 79.4
+    },
+    {
+     "jours": 10,
+     "A": 4,
+     "B": 7,
+     "valeur": 68,
+     "couverture": 46.6,
+     "km": 2611,
+     "usd": 3916,
+     "temps_h": 85.4
+    },
+    {
+     "jours": 11,
+     "A": 6,
+     "B": 8,
+     "valeur": 92,
+     "couverture": 63,
+     "km": 2886,
+     "usd": 4327,
+     "temps_h": 90.7
+    },
+    {
+     "jours": 12,
+     "A": 6,
+     "B": 10,
+     "valeur": 100,
+     "couverture": 68.5,
+     "km": 2989,
+     "usd": 4482,
+     "temps_h": 98.7
+    },
+    {
+     "jours": 13,
+     "A": 6,
+     "B": 11,
+     "valeur": 104,
+     "couverture": 71.2,
+     "km": 3145,
+     "usd": 4716,
+     "temps_h": 106.3
+    },
+    {
+     "jours": 14,
      "A": 7,
      "B": 12,
      "valeur": 118,
      "couverture": 80.8,
-     "km": 3314,
-     "usd": 0,
-     "temps_h": 68.6
+     "km": 3457,
+     "usd": 5185,
+     "temps_h": 121.5
     },
     {
-     "jours": 9,
+     "jours": 15,
      "A": 7,
-     "B": 16,
-     "valeur": 134,
-     "couverture": 91.8,
-     "km": 3601,
-     "usd": 0,
-     "temps_h": 80
+     "B": 17,
+     "valeur": 138,
+     "couverture": 94.5,
+     "km": 3589,
+     "usd": 5379,
+     "temps_h": 134.9
     },
     {
-     "jours": 10,
-     "A": 7,
-     "B": 19,
-     "valeur": 146,
-     "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
-    },
-    {
-     "jours": 11,
+     "jours": 16,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
     },
     {
-     "jours": 12,
+     "jours": 17,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
     },
     {
-     "jours": 13,
+     "jours": 18,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
+    },
+    {
+     "jours": 19,
+     "A": 7,
+     "B": 19,
+     "valeur": 146,
+     "couverture": 100,
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
     }
    ],
-   "jours_plateau": 13,
-   "jours_A_complet": 7,
-   "jours_complet": 10
+   "jours_plateau": 19,
+   "jours_A_complet": 14,
+   "jours_complet": 16
   },
   "aventure": {
    "courbe": [
     {
      "jours": 1,
      "A": 0,
+     "B": 0,
+     "valeur": 0,
+     "couverture": 0,
+     "km": 0,
+     "usd": 0,
+     "temps_h": 0
+    },
+    {
+     "jours": 2,
+     "A": 0,
      "B": 1,
      "valeur": 4,
      "couverture": 2.7,
      "km": 591,
-     "usd": 0,
-     "temps_h": 6.9
-    },
-    {
-     "jours": 2,
-     "A": 1,
-     "B": 0,
-     "valeur": 10,
-     "couverture": 6.8,
-     "km": 591,
-     "usd": 0,
-     "temps_h": 12.3
+     "usd": 887,
+     "temps_h": 13.3
     },
     {
      "jours": 3,
-     "A": 1,
-     "B": 1,
-     "valeur": 14,
-     "couverture": 9.6,
-     "km": 591,
-     "usd": 0,
-     "temps_h": 13.8
+     "A": 0,
+     "B": 3,
+     "valeur": 12,
+     "couverture": 8.2,
+     "km": 1352,
+     "usd": 2029,
+     "temps_h": 24
     },
     {
      "jours": 4,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 12.3,
+     "km": 771,
+     "usd": 1157,
+     "temps_h": 31.6
+    },
+    {
+     "jours": 5,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 12.3,
+     "km": 771,
+     "usd": 1156,
+     "temps_h": 19.2
+    },
+    {
+     "jours": 6,
+     "A": 1,
+     "B": 2,
+     "valeur": 18,
+     "couverture": 12.3,
+     "km": 772,
+     "usd": 1157,
+     "temps_h": 30.7
+    },
+    {
+     "jours": 7,
      "A": 2,
      "B": 0,
      "valeur": 20,
      "couverture": 13.7,
      "km": 1373,
-     "usd": 0,
-     "temps_h": 29
-    },
-    {
-     "jours": 5,
-     "A": 4,
-     "B": 3,
-     "valeur": 52,
-     "couverture": 35.6,
-     "km": 2317,
-     "usd": 0,
-     "temps_h": 44.8
-    },
-    {
-     "jours": 6,
-     "A": 6,
-     "B": 7,
-     "valeur": 88,
-     "couverture": 60.3,
-     "km": 2741,
-     "usd": 0,
-     "temps_h": 53.7
-    },
-    {
-     "jours": 7,
-     "A": 7,
-     "B": 9,
-     "valeur": 106,
-     "couverture": 72.6,
-     "km": 3189,
-     "usd": 0,
-     "temps_h": 61.5
+     "usd": 2060,
+     "temps_h": 58.9
     },
     {
      "jours": 8,
+     "A": 3,
+     "B": 1,
+     "valeur": 34,
+     "couverture": 23.3,
+     "km": 1795,
+     "usd": 2695,
+     "temps_h": 60
+    },
+    {
+     "jours": 9,
+     "A": 4,
+     "B": 4,
+     "valeur": 56,
+     "couverture": 38.4,
+     "km": 2392,
+     "usd": 3587,
+     "temps_h": 79.4
+    },
+    {
+     "jours": 10,
+     "A": 4,
+     "B": 7,
+     "valeur": 68,
+     "couverture": 46.6,
+     "km": 2611,
+     "usd": 3916,
+     "temps_h": 85.4
+    },
+    {
+     "jours": 11,
+     "A": 6,
+     "B": 8,
+     "valeur": 92,
+     "couverture": 63,
+     "km": 2886,
+     "usd": 4327,
+     "temps_h": 90.7
+    },
+    {
+     "jours": 12,
+     "A": 6,
+     "B": 10,
+     "valeur": 100,
+     "couverture": 68.5,
+     "km": 2989,
+     "usd": 4482,
+     "temps_h": 98.7
+    },
+    {
+     "jours": 13,
+     "A": 6,
+     "B": 11,
+     "valeur": 104,
+     "couverture": 71.2,
+     "km": 3145,
+     "usd": 4716,
+     "temps_h": 106.3
+    },
+    {
+     "jours": 14,
      "A": 7,
      "B": 12,
      "valeur": 118,
      "couverture": 80.8,
-     "km": 3314,
-     "usd": 0,
-     "temps_h": 68.6
+     "km": 3457,
+     "usd": 5185,
+     "temps_h": 121.5
     },
     {
-     "jours": 9,
+     "jours": 15,
      "A": 7,
-     "B": 16,
-     "valeur": 134,
-     "couverture": 91.8,
-     "km": 3601,
-     "usd": 0,
-     "temps_h": 80
+     "B": 17,
+     "valeur": 138,
+     "couverture": 94.5,
+     "km": 3589,
+     "usd": 5379,
+     "temps_h": 134.9
     },
     {
-     "jours": 10,
-     "A": 7,
-     "B": 19,
-     "valeur": 146,
-     "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
-    },
-    {
-     "jours": 11,
+     "jours": 16,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
     },
     {
-     "jours": 12,
+     "jours": 17,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
     },
     {
-     "jours": 13,
+     "jours": 18,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3746,
-     "usd": 0,
-     "temps_h": 87
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
+    },
+    {
+     "jours": 19,
+     "A": 7,
+     "B": 19,
+     "valeur": 146,
+     "couverture": 100,
+     "km": 3735,
+     "usd": 5598,
+     "temps_h": 143.5
     }
    ],
-   "jours_plateau": 13,
-   "jours_A_complet": 7,
-   "jours_complet": 10
+   "jours_plateau": 19,
+   "jours_A_complet": 14,
+   "jours_complet": 16
   }
  },
  "itineraire": {
@@ -558,13 +798,15 @@
   "jours": [
    {
     "jour": 1,
+    "date": "2027-01-11",
+    "date_lisible": "lun. 11 janv.",
     "budget_min": {
-     "visite": 180,
-     "trajet": 323,
-     "total": 503,
+     "visite": 90,
+     "trajet": 709,
+     "total": 799,
      "max": 540,
-     "fin": "14:53",
-     "realisable": true
+     "fin": "19:49",
+     "realisable": false
     },
     "etapes": [
      {
@@ -575,15 +817,35 @@
       "depuis": null,
       "mode": "non_routable",
       "km": 296,
-      "min": 322,
-      "usd": 0,
+      "min": 709,
+      "usd": 443,
       "visite_min": 90,
-      "arrivee": "11:52",
-      "depart": "13:22",
+      "arrivee": "18:19",
+      "depart": "19:49",
       "cat": "patrimoine"
-     },
+     }
+    ],
+    "totaux": {
+     "km": 296,
+     "usd": 443,
+     "etapes": 1
+    }
+   },
+   {
+    "jour": 2,
+    "date": "2027-01-12",
+    "date_lisible": "mar. 12 janv.",
+    "budget_min": {
+     "visite": 270,
+     "trajet": 259,
+     "total": 529,
+     "max": 540,
+     "fin": "15:19",
+     "realisable": true
+    },
+    "etapes": [
      {
-      "rang": 2,
+      "rang": 1,
       "id": "osm:node/427599195",
       "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
       "tier": "B",
@@ -593,59 +855,58 @@
       "min": 1,
       "usd": 0,
       "visite_min": 90,
-      "arrivee": "13:23",
-      "depart": "14:53",
+      "arrivee": "06:31",
+      "depart": "08:01",
       "cat": "patrimoine"
-     }
-    ],
-    "totaux": {
-     "km": 296,
-     "usd": 0,
-     "etapes": 2
-    }
-   },
-   {
-    "jour": 2,
-    "budget_min": {
-     "visite": 90,
-     "trajet": 103,
-     "total": 193,
-     "max": 540,
-     "fin": "09:43",
-     "realisable": true
-    },
-    "etapes": [
+     },
      {
-      "rang": 1,
+      "rang": 2,
       "id": "Q4018500",
       "nom": "Oum Moung",
       "tier": "B",
       "depuis": null,
       "mode": "non_routable",
       "km": 95,
-      "min": 103,
-      "usd": 0,
+      "min": 227,
+      "usd": 142,
       "visite_min": 90,
-      "arrivee": "08:13",
-      "depart": "09:43",
+      "arrivee": "11:48",
+      "depart": "13:18",
+      "cat": "patrimoine"
+     },
+     {
+      "rang": 3,
+      "id": "Q3888860",
+      "nom": "Champasak cultural landscape",
+      "tier": "B",
+      "depuis": null,
+      "mode": "non_routable",
+      "km": 13,
+      "min": 31,
+      "usd": 19,
+      "visite_min": 90,
+      "arrivee": "13:49",
+      "depart": "15:19",
       "cat": "patrimoine"
      }
     ],
     "totaux": {
-     "km": 95,
-     "usd": 0,
-     "etapes": 1
+     "km": 108,
+     "usd": 161,
+     "etapes": 3
     }
    },
    {
     "jour": 3,
+    "date": "2027-01-13",
+    "date_lisible": "mer. 13 janv.",
     "budget_min": {
      "visite": 150,
-     "trajet": 434,
-     "total": 584,
+     "trajet": 955,
+     "total": 1105,
      "max": 540,
-     "fin": "16:14",
-     "realisable": true
+     "fin": "24:55",
+     "realisable": false
     },
     "etapes": [
      {
@@ -656,28 +917,30 @@
       "depuis": null,
       "mode": "non_routable",
       "km": 398,
-      "min": 434,
-      "usd": 0,
+      "min": 955,
+      "usd": 597,
       "visite_min": 150,
-      "arrivee": "13:44",
-      "depart": "16:14",
+      "arrivee": "22:25",
+      "depart": "00:55",
       "cat": "nature"
      }
     ],
     "totaux": {
      "km": 398,
-     "usd": 0,
+     "usd": 597,
      "etapes": 1
     }
    },
    {
     "jour": 4,
+    "date": "2027-01-14",
+    "date_lisible": "jeu. 14 janv.",
     "budget_min": {
-     "visite": 180,
-     "trajet": 174,
-     "total": 355,
+     "visite": 90,
+     "trajet": 59,
+     "total": 149,
      "max": 540,
-     "fin": "12:24",
+     "fin": "08:59",
      "realisable": true
     },
     "etapes": [
@@ -689,44 +952,66 @@
       "depuis": null,
       "mode": "non_routable",
       "km": 24,
-      "min": 26,
-      "usd": 0,
+      "min": 59,
+      "usd": 37,
       "visite_min": 90,
-      "arrivee": "06:56",
-      "depart": "08:26",
+      "arrivee": "07:29",
+      "depart": "08:59",
       "cat": "patrimoine"
-     },
+     }
+    ],
+    "totaux": {
+     "km": 24,
+     "usd": 37,
+     "etapes": 1
+    }
+   },
+   {
+    "jour": 5,
+    "date": "2027-01-15",
+    "date_lisible": "ven. 15 janv.",
+    "budget_min": {
+     "visite": 90,
+     "trajet": 326,
+     "total": 416,
+     "max": 540,
+     "fin": "13:26",
+     "realisable": true
+    },
+    "etapes": [
      {
-      "rang": 2,
+      "rang": 1,
       "id": "Q7709772",
       "nom": "ຖ້ຳກອງລໍ",
       "tier": "B",
       "depuis": null,
       "mode": "non_routable",
       "km": 136,
-      "min": 148,
-      "usd": 0,
+      "min": 326,
+      "usd": 204,
       "visite_min": 90,
-      "arrivee": "10:54",
-      "depart": "12:24",
+      "arrivee": "11:56",
+      "depart": "13:26",
       "cat": "patrimoine"
      }
     ],
     "totaux": {
-     "km": 160,
-     "usd": 0,
-     "etapes": 2
+     "km": 136,
+     "usd": 204,
+     "etapes": 1
     }
    },
    {
-    "jour": 5,
+    "jour": 6,
+    "date": "2027-01-16",
+    "date_lisible": "sam. 16 janv.",
     "budget_min": {
      "visite": 90,
-     "trajet": 394,
-     "total": 484,
+     "trajet": 866,
+     "total": 956,
      "max": 540,
-     "fin": "14:34",
-     "realisable": true
+     "fin": "22:26",
+     "realisable": false
     },
     "etapes": [
      {
@@ -737,28 +1022,30 @@
       "depuis": null,
       "mode": "non_routable",
       "km": 361,
-      "min": 394,
-      "usd": 0,
+      "min": 866,
+      "usd": 541,
       "visite_min": 90,
-      "arrivee": "13:04",
-      "depart": "14:34",
+      "arrivee": "20:56",
+      "depart": "22:26",
       "cat": "patrimoine"
      }
     ],
     "totaux": {
      "km": 361,
-     "usd": 0,
+     "usd": 541,
      "etapes": 1
     }
    },
    {
-    "jour": 6,
+    "jour": 7,
+    "date": "2027-01-17",
+    "date_lisible": "dim. 17 janv.",
     "budget_min": {
-     "visite": 255,
-     "trajet": 199,
-     "total": 454,
+     "visite": 75,
+     "trajet": 43,
+     "total": 118,
      "max": 540,
-     "fin": "14:04",
+     "fin": "08:28",
      "realisable": true
     },
     "etapes": [
@@ -770,58 +1057,100 @@
       "depuis": null,
       "mode": "non_routable",
       "km": 18,
-      "min": 19,
-      "usd": 0,
+      "min": 43,
+      "usd": 26,
       "visite_min": 75,
-      "arrivee": "06:49",
-      "depart": "08:04",
+      "arrivee": "07:13",
+      "depart": "08:28",
       "cat": "musee"
-     },
+     }
+    ],
+    "totaux": {
+     "km": 18,
+     "usd": 26,
+     "etapes": 1
+    }
+   },
+   {
+    "jour": 8,
+    "date": "2027-01-18",
+    "date_lisible": "lun. 18 janv.",
+    "budget_min": {
+     "visite": 90,
+     "trajet": 383,
+     "total": 473,
+     "max": 540,
+     "fin": "14:23",
+     "realisable": true
+    },
+    "etapes": [
      {
-      "rang": 2,
+      "rang": 1,
       "id": "osm:node/5370234791",
       "nom": "Jars",
       "tier": "B",
       "depuis": null,
       "mode": "non_routable",
-      "km": 151,
-      "min": 164,
-      "usd": 0,
+      "km": 160,
+      "min": 383,
+      "usd": 239,
       "visite_min": 90,
-      "arrivee": "10:48",
-      "depart": "12:18",
+      "arrivee": "12:53",
+      "depart": "14:23",
       "cat": "patrimoine"
-     },
+     }
+    ],
+    "totaux": {
+     "km": 160,
+     "usd": 239,
+     "etapes": 1
+    }
+   },
+   {
+    "jour": 9,
+    "date": "2027-01-19",
+    "date_lisible": "mar. 19 janv.",
+    "budget_min": {
+     "visite": 90,
+     "trajet": 35,
+     "total": 125,
+     "max": 540,
+     "fin": "08:35",
+     "realisable": true
+    },
+    "etapes": [
      {
-      "rang": 3,
+      "rang": 1,
       "id": "osm:node/259055962",
       "nom": "ທົ່ງໄຫຫີນ",
       "tier": "B",
       "depuis": null,
       "mode": "non_routable",
       "km": 14,
-      "min": 16,
-      "usd": 0,
+      "min": 35,
+      "usd": 22,
       "visite_min": 90,
-      "arrivee": "12:34",
-      "depart": "14:04",
+      "arrivee": "07:05",
+      "depart": "08:35",
       "cat": "patrimoine"
      }
     ],
     "totaux": {
-     "km": 183,
-     "usd": 0,
-     "etapes": 3
+     "km": 14,
+     "usd": 22,
+     "etapes": 1
     }
    },
    {
-    "jour": 7,
+    "jour": 10,
+    "date": "2027-01-20",
+    "date_lisible": "mer. 20 janv.",
     "budget_min": {
-     "visite": 180,
-     "trajet": 308,
-     "total": 487,
+     "visite": 90,
+     "trajet": 417,
+     "total": 507,
      "max": 540,
-     "fin": "14:38",
+     "fin": "14:57",
      "realisable": true
     },
     "etapes": [
@@ -833,43 +1162,135 @@
       "depuis": null,
       "mode": "non_routable",
       "km": 174,
-      "min": 190,
-      "usd": 0,
+      "min": 417,
+      "usd": 261,
       "visite_min": 90,
-      "arrivee": "09:40",
-      "depart": "11:10",
+      "arrivee": "13:27",
+      "depart": "14:57",
       "cat": "patrimoine"
-     },
+     }
+    ],
+    "totaux": {
+     "km": 174,
+     "usd": 261,
+     "etapes": 1
+    }
+   },
+   {
+    "jour": 11,
+    "date": "2027-01-21",
+    "date_lisible": "jeu. 21 janv.",
+    "budget_min": {
+     "visite": 90,
+     "trajet": 374,
+     "total": 464,
+     "max": 540,
+     "fin": "14:14",
+     "realisable": true
+    },
+    "etapes": [
      {
-      "rang": 2,
+      "rang": 1,
+      "id": "Q2091650",
+      "nom": "grottes de Viangxai",
+      "tier": "B",
+      "depuis": null,
+      "mode": "non_routable",
+      "km": 156,
+      "min": 374,
+      "usd": 234,
+      "visite_min": 90,
+      "arrivee": "12:44",
+      "depart": "14:14",
+      "cat": "patrimoine"
+     }
+    ],
+    "totaux": {
+     "km": 156,
+     "usd": 234,
+     "etapes": 1
+    }
+   },
+   {
+    "jour": 12,
+    "date": "2027-01-22",
+    "date_lisible": "ven. 22 janv.",
+    "budget_min": {
+     "visite": 90,
+     "trajet": 217,
+     "total": 307,
+     "max": 540,
+     "fin": "11:37",
+     "realisable": true
+    },
+    "etapes": [
+     {
+      "rang": 1,
+      "id": "Q27922296",
+      "nom": "grotte de Tam Pa Ling",
+      "tier": "B",
+      "depuis": null,
+      "mode": "non_routable",
+      "km": 91,
+      "min": 217,
+      "usd": 136,
+      "visite_min": 90,
+      "arrivee": "10:07",
+      "depart": "11:37",
+      "cat": "patrimoine"
+     }
+    ],
+    "totaux": {
+     "km": 91,
+     "usd": 136,
+     "etapes": 1
+    }
+   },
+   {
+    "jour": 13,
+    "date": "2027-01-23",
+    "date_lisible": "sam. 23 janv.",
+    "budget_min": {
+     "visite": 90,
+     "trajet": 259,
+     "total": 349,
+     "max": 540,
+     "fin": "12:19",
+     "realisable": true
+    },
+    "etapes": [
+     {
+      "rang": 1,
       "id": "Q7687776",
       "nom": "Tat Sae Waterfalls",
       "tier": "B",
       "depuis": null,
       "mode": "non_routable",
       "km": 108,
-      "min": 118,
-      "usd": 0,
+      "min": 259,
+      "usd": 162,
       "visite_min": 90,
-      "arrivee": "13:08",
-      "depart": "14:38",
+      "arrivee": "10:49",
+      "depart": "12:19",
       "cat": "patrimoine"
      }
     ],
     "totaux": {
-     "km": 282,
-     "usd": 0,
-     "etapes": 2
+     "km": 108,
+     "usd": 162,
+     "etapes": 1
     }
    },
    {
-    "jour": 8,
+    "jour": 14,
+    "date": "2027-01-24",
+    "date_lisible": "dim. 24 janv.",
     "budget_min": {
      "visite": 180,
-     "trajet": 153,
-     "total": 333,
+     "trajet": 338,
+     "total": 517,
      "max": 540,
-     "fin": "12:03",
+     "fin": "15:08",
      "realisable": true
     },
     "etapes": [
@@ -881,11 +1302,11 @@
       "depuis": null,
       "mode": "non_routable",
       "km": 118,
-      "min": 128,
-      "usd": 0,
+      "min": 283,
+      "usd": 177,
       "visite_min": 90,
-      "arrivee": "08:38",
-      "depart": "10:08",
+      "arrivee": "11:13",
+      "depart": "12:43",
       "cat": "temple"
      },
      {
@@ -896,28 +1317,30 @@
       "depuis": null,
       "mode": "non_routable",
       "km": 23,
-      "min": 25,
-      "usd": 0,
+      "min": 55,
+      "usd": 34,
       "visite_min": 90,
-      "arrivee": "10:33",
-      "depart": "12:03",
+      "arrivee": "13:38",
+      "depart": "15:08",
       "cat": "patrimoine"
      }
     ],
     "totaux": {
      "km": 141,
-     "usd": 0,
+     "usd": 211,
      "etapes": 2
     }
    },
    {
-    "jour": 9,
+    "jour": 15,
+    "date": "2027-01-25",
+    "date_lisible": "lun. 25 janv.",
     "budget_min": {
-     "visite": 165,
-     "trajet": 314,
-     "total": 479,
+     "visite": 75,
+     "trajet": 366,
+     "total": 441,
      "max": 540,
-     "fin": "14:29",
+     "fin": "13:51",
      "realisable": true
     },
     "etapes": [
@@ -929,33 +1352,53 @@
       "depuis": null,
       "mode": "non_routable",
       "km": 152,
-      "min": 166,
-      "usd": 0,
+      "min": 366,
+      "usd": 229,
       "visite_min": 75,
-      "arrivee": "09:16",
-      "depart": "10:31",
+      "arrivee": "12:36",
+      "depart": "13:51",
       "cat": "musee"
-     },
+     }
+    ],
+    "totaux": {
+     "km": 152,
+     "usd": 229,
+     "etapes": 1
+    }
+   },
+   {
+    "jour": 16,
+    "date": "2027-01-26",
+    "date_lisible": "mar. 26 janv.",
+    "budget_min": {
+     "visite": 90,
+     "trajet": 325,
+     "total": 415,
+     "max": 540,
+     "fin": "13:25",
+     "realisable": true
+    },
+    "etapes": [
      {
-      "rang": 2,
+      "rang": 1,
       "id": "Q2671098",
       "nom": "grottes de Pak Ou",
       "tier": "B",
       "depuis": null,
       "mode": "non_routable",
       "km": 135,
-      "min": 148,
-      "usd": 0,
+      "min": 325,
+      "usd": 203,
       "visite_min": 90,
-      "arrivee": "12:59",
-      "depart": "14:29",
+      "arrivee": "11:55",
+      "depart": "13:25",
       "cat": "patrimoine"
      }
     ],
     "totaux": {
-     "km": 287,
-     "usd": 0,
-     "etapes": 2
+     "km": 135,
+     "usd": 203,
+     "etapes": 1
     }
    }
   ],
@@ -970,13 +1413,13 @@
      13.9597
     ],
     "mode": "non_routable",
-    "trajet_h": 5.37,
+    "trajet_h": 11.82,
     "trajet_km": 296,
-    "usd": 0,
+    "usd": 443,
     "visite_min": 90,
     "source": "aucun mode viable — passer par un hub",
     "non_routable": true,
-    "cumul_h": 6.9,
+    "cumul_h": 13.3,
     "jour": 1
    },
    {
@@ -994,8 +1437,8 @@
     "usd": 0,
     "visite_min": 90,
     "source": "à pied (distance courte)",
-    "cumul_h": 44.6,
-    "jour": 1
+    "cumul_h": 74.8,
+    "jour": 2
    },
    {
     "id": "Q4018500",
@@ -1007,13 +1450,32 @@
      14.8103
     ],
     "mode": "non_routable",
-    "trajet_h": 1.72,
+    "trajet_h": 3.79,
     "trajet_km": 95,
-    "usd": 0,
+    "usd": 142,
     "visite_min": 90,
     "source": "aucun mode viable — passer par un hub",
     "non_routable": true,
-    "cumul_h": 47.6,
+    "cumul_h": 80.9,
+    "jour": 2
+   },
+   {
+    "id": "Q3888860",
+    "nom": "Champasak cultural landscape",
+    "tier": "B",
+    "cat": "patrimoine",
+    "coord": [
+     105.8,
+     14.8333
+    ],
+    "mode": "non_routable",
+    "trajet_h": 0.51,
+    "trajet_km": 13,
+    "usd": 19,
+    "visite_min": 90,
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
+    "cumul_h": 99.7,
     "jour": 2
    },
    {
@@ -1026,13 +1488,13 @@
      17.5333
     ],
     "mode": "non_routable",
-    "trajet_h": 7.23,
+    "trajet_h": 15.91,
     "trajet_km": 398,
-    "usd": 0,
+    "usd": 597,
     "visite_min": 150,
     "source": "aucun mode viable — passer par un hub",
     "non_routable": true,
-    "cumul_h": 16.6,
+    "cumul_h": 31.7,
     "jour": 3
    },
    {
@@ -1045,13 +1507,13 @@
      17.4583
     ],
     "mode": "non_routable",
-    "trajet_h": 0.44,
+    "trajet_h": 0.98,
     "trajet_km": 24,
-    "usd": 0,
+    "usd": 37,
     "visite_min": 90,
     "source": "aucun mode viable — passer par un hub",
     "non_routable": true,
-    "cumul_h": 52.2,
+    "cumul_h": 85.7,
     "jour": 4
    },
    {
@@ -1064,14 +1526,14 @@
      17.9561
     ],
     "mode": "non_routable",
-    "trajet_h": 2.47,
+    "trajet_h": 5.44,
     "trajet_km": 136,
-    "usd": 0,
+    "usd": 204,
     "visite_min": 90,
     "source": "aucun mode viable — passer par un hub",
     "non_routable": true,
-    "cumul_h": 60.3,
-    "jour": 4
+    "cumul_h": 94,
+    "jour": 5
    },
    {
     "id": "Q655853",
@@ -1083,14 +1545,14 @@
      17.9123
     ],
     "mode": "non_routable",
-    "trajet_h": 6.56,
+    "trajet_h": 14.44,
     "trajet_km": 361,
-    "usd": 0,
+    "usd": 541,
     "visite_min": 90,
     "source": "aucun mode viable — passer par un hub",
     "non_routable": true,
-    "cumul_h": 24.7,
-    "jour": 5
+    "cumul_h": 47.7,
+    "jour": 6
    },
    {
     "id": "Q132576608",
@@ -1102,14 +1564,14 @@
      18.0281
     ],
     "mode": "non_routable",
-    "trajet_h": 0.32,
+    "trajet_h": 0.71,
     "trajet_km": 18,
-    "usd": 0,
+    "usd": 26,
     "visite_min": 75,
     "source": "aucun mode viable — passer par un hub",
     "non_routable": true,
-    "cumul_h": 41.6,
-    "jour": 6
+    "cumul_h": 84.1,
+    "jour": 7
    },
    {
     "id": "osm:node/5370234791",
@@ -1121,14 +1583,14 @@
      19.3017
     ],
     "mode": "non_routable",
-    "trajet_h": 2.74,
-    "trajet_km": 151,
-    "usd": 0,
+    "trajet_h": 6.38,
+    "trajet_km": 160,
+    "usd": 239,
     "visite_min": 90,
     "source": "aucun mode viable — passer par un hub",
     "non_routable": true,
-    "cumul_h": 46.1,
-    "jour": 6
+    "cumul_h": 77.9,
+    "jour": 8
    },
    {
     "id": "osm:node/259055962",
@@ -1140,14 +1602,14 @@
      19.4315
     ],
     "mode": "non_routable",
-    "trajet_h": 0.26,
+    "trajet_h": 0.58,
     "trajet_km": 14,
-    "usd": 0,
+    "usd": 22,
     "visite_min": 90,
     "source": "aucun mode viable — passer par un hub",
     "non_routable": true,
-    "cumul_h": 49.1,
-    "jour": 6
+    "cumul_h": 79.4,
+    "jour": 9
    },
    {
     "id": "Q870258",
@@ -1159,14 +1621,52 @@
      19.4311
     ],
     "mode": "non_routable",
-    "trajet_h": 3.16,
+    "trajet_h": 6.95,
     "trajet_km": 174,
-    "usd": 0,
+    "usd": 261,
     "visite_min": 90,
     "source": "aucun mode viable — passer par un hub",
     "non_routable": true,
-    "cumul_h": 29.3,
-    "jour": 7
+    "cumul_h": 56.1,
+    "jour": 10
+   },
+   {
+    "id": "Q2091650",
+    "nom": "grottes de Viangxai",
+    "tier": "B",
+    "cat": "patrimoine",
+    "coord": [
+     104.23,
+     20.4
+    ],
+    "mode": "non_routable",
+    "trajet_h": 6.23,
+    "trajet_km": 156,
+    "usd": 234,
+    "visite_min": 90,
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
+    "cumul_h": 113.4,
+    "jour": 11
+   },
+   {
+    "id": "Q27922296",
+    "nom": "grotte de Tam Pa Ling",
+    "tier": "B",
+    "cat": "patrimoine",
+    "coord": [
+     103.4097,
+     20.2086
+    ],
+    "mode": "non_routable",
+    "trajet_h": 3.62,
+    "trajet_km": 91,
+    "usd": 136,
+    "visite_min": 90,
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
+    "cumul_h": 105.8,
+    "jour": 12
    },
    {
     "id": "Q7687776",
@@ -1178,14 +1678,14 @@
      19.8438
     ],
     "mode": "non_routable",
-    "trajet_h": 1.96,
+    "trajet_h": 4.31,
     "trajet_km": 108,
-    "usd": 0,
+    "usd": 162,
     "visite_min": 90,
     "source": "aucun mode viable — passer par un hub",
     "non_routable": true,
-    "cumul_h": 43.1,
-    "jour": 7
+    "cumul_h": 76.4,
+    "jour": 13
    },
    {
     "id": "Q7972957",
@@ -1197,14 +1697,14 @@
      19.8956
     ],
     "mode": "non_routable",
-    "trajet_h": 2.14,
+    "trajet_h": 4.71,
     "trajet_km": 118,
-    "usd": 0,
+    "usd": 177,
     "visite_min": 90,
     "source": "aucun mode viable — passer par un hub",
     "non_routable": true,
-    "cumul_h": 33,
-    "jour": 8
+    "cumul_h": 62.3,
+    "jour": 14
    },
    {
     "id": "Q2584261",
@@ -1216,14 +1716,14 @@
      19.7492
     ],
     "mode": "non_routable",
-    "trajet_h": 0.41,
+    "trajet_h": 0.91,
     "trajet_km": 23,
-    "usd": 0,
+    "usd": 34,
     "visite_min": 90,
     "source": "aucun mode viable — passer par un hub",
     "non_routable": true,
-    "cumul_h": 34.9,
-    "jour": 8
+    "cumul_h": 64.7,
+    "jour": 14
    },
    {
     "id": "Q6695002",
@@ -1235,14 +1735,14 @@
      21.0058
     ],
     "mode": "non_routable",
-    "trajet_h": 2.77,
+    "trajet_h": 6.1,
     "trajet_km": 152,
-    "usd": 0,
+    "usd": 229,
     "visite_min": 75,
     "source": "aucun mode viable — passer par un hub",
     "non_routable": true,
-    "cumul_h": 38.9,
-    "jour": 9
+    "cumul_h": 72.1,
+    "jour": 15
    },
    {
     "id": "Q2671098",
@@ -1254,37 +1754,17 @@
      20.0487
     ],
     "mode": "non_routable",
-    "trajet_h": 2.46,
+    "trajet_h": 5.41,
     "trajet_km": 135,
-    "usd": 0,
+    "usd": 203,
     "visite_min": 90,
     "source": "aucun mode viable — passer par un hub",
     "non_routable": true,
-    "cumul_h": 61.9,
-    "jour": 9
+    "cumul_h": 97.8,
+    "jour": 16
    }
   ],
   "non_visites": [
-   {
-    "id": "Q54468244",
-    "nom": "Wat Phol Phao",
-    "tier": "B"
-   },
-   {
-    "id": "Q27922296",
-    "nom": "grotte de Tam Pa Ling",
-    "tier": "B"
-   },
-   {
-    "id": "Q3888860",
-    "nom": "Champasak cultural landscape",
-    "tier": "B"
-   },
-   {
-    "id": "Q2091650",
-    "nom": "grottes de Viangxai",
-    "tier": "B"
-   },
    {
     "id": "Q25017398",
     "nom": "cathédrale du Sacré-Cœur de Vientiane",
@@ -1293,6 +1773,11 @@
    {
     "id": "Q96385539",
     "nom": "Kaysone Phomvihane Museum",
+    "tier": "B"
+   },
+   {
+    "id": "Q54468244",
+    "nom": "Wat Phol Phao",
     "tier": "B"
    },
    {
@@ -1317,126 +1802,125 @@
    }
   ],
   "total": {
-   "etapes": 16,
+   "etapes": 19,
    "A": 7,
-   "B": 9,
-   "temps_h": 61.5,
-   "km": 3189,
-   "usd": 0,
-   "retour_h": 17.93,
+   "B": 12,
+   "temps_h": 121.5,
+   "km": 3457,
+   "usd": 5185,
+   "retour_h": 39.46,
    "retour_mode": "non_routable"
   },
   "candidats": [
    {
-    "id": "economique-10",
+    "id": "economique-16",
     "profil": "economique",
-    "jours": 10,
+    "jours": 16,
     "couverture": 100,
     "A": 7,
     "B": 19,
-    "usd": 0,
-    "km": 3746,
-    "temps_h": 87,
+    "usd": 5598,
+    "km": 3735,
+    "temps_h": 143.5,
     "manquants": 0,
     "complet": true
+   },
+   {
+    "id": "economique-15",
+    "profil": "economique",
+    "jours": 15,
+    "couverture": 94.5,
+    "A": 7,
+    "B": 17,
+    "usd": 5379,
+    "km": 3589,
+    "temps_h": 134.9,
+    "manquants": 2,
+    "complet": false
+   },
+   {
+    "id": "economique-14",
+    "profil": "economique",
+    "jours": 14,
+    "couverture": 80.8,
+    "A": 7,
+    "B": 12,
+    "usd": 5185,
+    "km": 3457,
+    "temps_h": 121.5,
+    "manquants": 7,
+    "complet": false
+   },
+   {
+    "id": "economique-13",
+    "profil": "economique",
+    "jours": 13,
+    "couverture": 71.2,
+    "A": 6,
+    "B": 11,
+    "usd": 4716,
+    "km": 3145,
+    "temps_h": 106.3,
+    "manquants": 9,
+    "complet": false
+   },
+   {
+    "id": "economique-12",
+    "profil": "economique",
+    "jours": 12,
+    "couverture": 68.5,
+    "A": 6,
+    "B": 10,
+    "usd": 4482,
+    "km": 2989,
+    "temps_h": 98.7,
+    "manquants": 10,
+    "complet": false
+   },
+   {
+    "id": "economique-11",
+    "profil": "economique",
+    "jours": 11,
+    "couverture": 63,
+    "A": 6,
+    "B": 8,
+    "usd": 4327,
+    "km": 2886,
+    "temps_h": 90.7,
+    "manquants": 12,
+    "complet": false
+   },
+   {
+    "id": "economique-10",
+    "profil": "economique",
+    "jours": 10,
+    "couverture": 46.6,
+    "A": 4,
+    "B": 7,
+    "usd": 3916,
+    "km": 2611,
+    "temps_h": 85.4,
+    "manquants": 15,
+    "complet": false
    },
    {
     "id": "economique-9",
     "profil": "economique",
     "jours": 9,
-    "couverture": 91.8,
-    "A": 7,
-    "B": 16,
-    "usd": 0,
-    "km": 3601,
-    "temps_h": 80,
-    "manquants": 3,
-    "complet": false
-   },
-   {
-    "id": "economique-8",
-    "profil": "economique",
-    "jours": 8,
-    "couverture": 80.8,
-    "A": 7,
-    "B": 12,
-    "usd": 0,
-    "km": 3314,
-    "temps_h": 68.6,
-    "manquants": 7,
-    "complet": false
-   },
-   {
-    "id": "economique-7",
-    "profil": "economique",
-    "jours": 7,
-    "couverture": 72.6,
-    "A": 7,
-    "B": 9,
-    "usd": 0,
-    "km": 3189,
-    "temps_h": 61.5,
-    "manquants": 10,
-    "complet": false
-   },
-   {
-    "id": "economique-6",
-    "profil": "economique",
-    "jours": 6,
-    "couverture": 60.3,
-    "A": 6,
-    "B": 7,
-    "usd": 0,
-    "km": 2741,
-    "temps_h": 53.7,
-    "manquants": 13,
-    "complet": false
-   },
-   {
-    "id": "economique-5",
-    "profil": "economique",
-    "jours": 5,
-    "couverture": 35.6,
+    "couverture": 38.4,
     "A": 4,
-    "B": 3,
-    "usd": 0,
-    "km": 2317,
-    "temps_h": 44.8,
-    "manquants": 19,
-    "complet": false
-   },
-   {
-    "id": "economique-4",
-    "profil": "economique",
-    "jours": 4,
-    "couverture": 13.7,
-    "A": 2,
-    "B": 0,
-    "usd": 0,
-    "km": 1373,
-    "temps_h": 29,
-    "manquants": 24,
-    "complet": false
-   },
-   {
-    "id": "economique-3",
-    "profil": "economique",
-    "jours": 3,
-    "couverture": 9.6,
-    "A": 1,
-    "B": 1,
-    "usd": 0,
-    "km": 591,
-    "temps_h": 13.8,
-    "manquants": 24,
+    "B": 4,
+    "usd": 3587,
+    "km": 2392,
+    "temps_h": 79.4,
+    "manquants": 18,
     "complet": false
    }
   ],
-  "candidat_retenu": "economique-10",
-  "jours_retenus": 9,
-  "jours_du_benchmark": 7,
+  "jours_retenus": 16,
+  "jours_du_benchmark": 14,
   "borne_valeur": 146,
-  "valeur_collectee": 106,
+  "valeur_collectee": 118,
   "valeur_totale": 146,
   "corridors": true,
   "aeroports": [
@@ -1476,6 +1960,7 @@
     ],
     "international": true
    }
-  ]
+  ],
+  "candidat_retenu": "economique-16"
  }
 }

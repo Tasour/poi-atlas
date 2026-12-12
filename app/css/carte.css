@@ -1290,3 +1290,15 @@ body.avec-nav-flottante .filtres {
     display: none;
   }
 }
+
+/* Un plan non exécutable reste lisible, mais il est signalé : un trajet qu'on ne sait pas
+   router ne doit pas être présenté comme un itinéraire. */
+.iti-plan-alerte {
+  display: inline-block;
+  margin-left: var(--e2);
+  padding: 1px 6px;
+  font-size: 0.72rem;
+  color: var(--alerte-texte);
+  border: 1px solid currentColor;
+  border-radius: 999px;
+}

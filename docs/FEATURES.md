@@ -479,3 +479,10 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-489** Aucun mode de transport hors bornes n est propose | Un taxi sur 300 km et une marche de 100 km sont la meme erreur : un mode non viable | `un mode hors bornes n est jamais propose`<br>`un trajet court reste faisable a pied, un trajet long en avion` | — |
 | ✓ | **FEAT-490** Chaque journee d itineraire porte sa date reelle | Un plan qui dit 21 jours sans dates ne permet pas de reserver | `chaque journee porte sa date reelle et sa saison` | — |
 
+## P53 — 2/2 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-491** Un plan non executable est signale, pas presente comme un itineraire | Afficher 300 km en taxi et 100 km a pied comme un plan, c est mentir sur le trajet | `un mode hors bornes n est jamais propose` | — |
+| ✓ | **FEAT-492** Aucun plan vide n est publie | Un plan a 0 etape avec 0 % de couverture n est pas un plan | `un trajet court reste faisable a pied, un trajet long en avion` | — |
+

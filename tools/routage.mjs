@@ -7,6 +7,7 @@
  * à un autre.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 
@@ -19,11 +20,19 @@ export const RAYONS = {
   pedestrian: 6,
   bicycle: 45,
   motor_scooter: 100,
-  taxi: 900,
-  auto: 900,
+  // 400 km : au-delà, la requête matricielle dépasse la limite de Valhalla (200 km par
+  // défaut) et le service a été tué par une matrice trop grosse (mesuré : exit 139).
+  // Les trajets plus longs passent par les corridors (avion, train, bus).
+  taxi: 400,
+  auto: 400,
 };
 
 export const PROFILS = Object.keys(RAYONS);
+
+// Le rayon de recherche fait partie de la clé de cache : changer la façon d'interroger
+// Valhalla doit invalider les matrices, sinon on réutilise des paires manquantes calculées
+// avec d'anciens réglages (mesuré : 94 segments non routables en Thaïlande).
+export const VERSION_CACHE = 'r1500-v3-400km';
 
 const sha = (s) => createHash('sha1').update(s).digest('hex').slice(0, 16);
 
@@ -57,6 +66,30 @@ export async function disponible(url = VALHALLA) {
  * @param {Array<[number,number]>} points  [lon, lat]
  * @returns {Promise<Array<Array<{km:number, s:number}|null>>>}
  */
+/** Le service répond-il ? */
+export async function vivant(url = VALHALLA) {
+  try {
+    const r = await fetch(`${url}/status`, { signal: AbortSignal.timeout(4000) });
+    return r.ok;
+  } catch {
+    return false;
+  }
+}
+
+/** Relance le conteneur Valhalla (une fois par appel) — le préprocessing n'est pas refait. */
+export async function relancer() {
+  try {
+    execFileSync('docker', ['start', 'poi-valhalla'], { stdio: 'ignore' });
+    for (let i = 0; i < 30; i++) {
+      await new Promise((r) => setTimeout(r, 2000));
+      if (await vivant()) return true;
+    }
+  } catch {
+    /* docker absent ou conteneur inconnu */
+  }
+  return false;
+}
+
 export async function matrice({ points, profil = 'auto', cache = null, lot = 40, url = VALHALLA }) {
   const rayon = RAYONS[profil] ?? 400;
   const n = points.length;
@@ -75,7 +108,7 @@ export async function matrice({ points, profil = 'auto', cache = null, lot = 40,
     const tranche = pairesUtiles.slice(debut, debut + lot);
     const sources = [...new Set(tranche.map(([i]) => i))];
     const cibles = [...new Set(tranche.map(([, j]) => j))];
-    const cle = `mx-${profil}-${sha(JSON.stringify([sources.map((i) => points[i]), cibles.map((j) => points[j])]))}`;
+    const cle = `mx-${profil}-${VERSION_CACHE}-${sha(JSON.stringify([sources.map((i) => points[i]), cibles.map((j) => points[j])]))}`;
     const fichier = cache ? join(cache, `${cle}.json`) : null;
 
     let doc = null;
@@ -83,8 +116,10 @@ export async function matrice({ points, profil = 'auto', cache = null, lot = 40,
       doc = JSON.parse(readFileSync(fichier, 'utf8'));
     } else {
       const corps = {
-        sources: sources.map((i) => ({ lat: points[i][1], lon: points[i][0] })),
-        targets: cibles.map((j) => ({ lat: points[j][1], lon: points[j][0] })),
+        // un temple est rarement sur une route : sans rayon de recherche, Valhalla répond
+        // « no suitable edges » et la paire manque (mesuré : 56 segments non routables)
+        sources: sources.map((i) => ({ lat: points[i][1], lon: points[i][0], search_radius: 1500 })),
+        targets: cibles.map((j) => ({ lat: points[j][1], lon: points[j][0], search_radius: 1500 })),
         costing: profil,
         units: 'kilometers',
       };
@@ -101,8 +136,12 @@ export async function matrice({ points, profil = 'auto', cache = null, lot = 40,
           mkdirSync(cache, { recursive: true });
           writeFileSync(fichier, JSON.stringify(doc));
         }
-      } catch {
-        continue; // une paire manquante vaut mieux qu'une matrice fausse
+      } catch (e) {
+        // Valhalla a déjà segfaulté sur une matrice (exit 139) : une paire manquante vaut
+        // mieux qu'une matrice fausse, mais un service mort bloque tout le pays. On le
+        // relance une fois, puis on continue.
+        if (!(await vivant(url))) await relancer();
+        continue;
       }
     }
 
@@ -125,7 +164,7 @@ export async function matrice({ points, profil = 'auto', cache = null, lot = 40,
  */
 export async function trace({ points, profil = 'auto', cache = null, forme = true, url = VALHALLA }) {
   if (points.length < 2) return null;
-  const cle = `tr-${profil}-${sha(JSON.stringify(points))}`;
+  const cle = `tr-${profil}-${VERSION_CACHE}-${sha(JSON.stringify(points))}`;
   const fichier = cache ? join(cache, `${cle}.json`) : null;
   let doc = null;
 
@@ -136,7 +175,8 @@ export async function trace({ points, profil = 'auto', cache = null, forme = tru
         method: 'POST',
         headers: { 'content-type': 'application/json' },
         body: JSON.stringify({
-          locations: points.map(([lon, lat]) => ({ lat, lon })),
+          // même raison que pour les matrices : un POI n'est pas sur la route
+          locations: points.map(([lon, lat]) => ({ lat, lon, search_radius: 1500 })),
           costing: profil,
           units: 'kilometers',
           directions_options: { units: 'kilometers' },

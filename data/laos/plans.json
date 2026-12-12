@@ -1,18 +1,19 @@
 {
- "version": "1.0",
+ "version": "1.1",
  "slug": "laos",
+ "date_debut": "2027-01-11",
  "plans": [
   {
-   "id": "economique-10",
+   "id": "economique-16",
    "profil": "economique",
-   "jours": 10,
-   "jours_calendrier": 13,
+   "jours": 16,
+   "jours_calendrier": 20,
    "couverture": 100,
    "manquants": 0,
    "complet": true,
-   "usd": 0,
-   "km": 3746,
-   "temps_h": 87,
+   "usd": 5598,
+   "km": 3735,
+   "temps_h": 143.5,
    "etapes": 26,
    "A": 7,
    "B": 19,
@@ -20,16 +21,21 @@
     "non_routable",
     "pedestrian"
    ],
+   "non_routables": 21,
+   "taux_non_routable": 0.808,
+   "executable": false,
    "jours_detail": [
     {
      "jour": 1,
+     "date": "2027-01-11",
+     "date_lisible": "lun. 11 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 323,
-      "total": 503,
+      "visite": 90,
+      "trajet": 709,
+      "total": 799,
       "max": 540,
-      "fin": "14:53",
-      "realisable": true
+      "fin": "19:49",
+      "realisable": false
      },
      "etapes": [
       {
@@ -40,15 +46,35 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 296,
-       "min": 322,
-       "usd": 0,
+       "min": 709,
+       "usd": 443,
        "visite_min": 90,
-       "arrivee": "11:52",
-       "depart": "13:22",
+       "arrivee": "18:19",
+       "depart": "19:49",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 296,
+      "usd": 443,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 2,
+     "date": "2027-01-12",
+     "date_lisible": "mar. 12 janv.",
+     "budget_min": {
+      "visite": 270,
+      "trajet": 259,
+      "total": 529,
+      "max": 540,
+      "fin": "15:19",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "osm:node/427599195",
        "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
        "tier": "B",
@@ -58,74 +84,58 @@
        "min": 1,
        "usd": 0,
        "visite_min": 90,
-       "arrivee": "13:23",
-       "depart": "14:53",
+       "arrivee": "06:31",
+       "depart": "08:01",
        "cat": "patrimoine"
-      }
-     ],
-     "totaux": {
-      "km": 296,
-      "usd": 0,
-      "etapes": 2
-     }
-    },
-    {
-     "jour": 2,
-     "budget_min": {
-      "visite": 180,
-      "trajet": 117,
-      "total": 297,
-      "max": 540,
-      "fin": "11:27",
-      "realisable": true
-     },
-     "etapes": [
+      },
       {
-       "rang": 1,
+       "rang": 2,
        "id": "Q4018500",
        "nom": "Oum Moung",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 95,
-       "min": 103,
-       "usd": 0,
+       "min": 227,
+       "usd": 142,
        "visite_min": 90,
-       "arrivee": "08:13",
-       "depart": "09:43",
+       "arrivee": "11:48",
+       "depart": "13:18",
        "cat": "patrimoine"
       },
       {
-       "rang": 2,
+       "rang": 3,
        "id": "Q3888860",
        "nom": "Champasak cultural landscape",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 13,
-       "min": 14,
-       "usd": 0,
+       "min": 31,
+       "usd": 19,
        "visite_min": 90,
-       "arrivee": "09:57",
-       "depart": "11:27",
+       "arrivee": "13:49",
+       "depart": "15:19",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 108,
-      "usd": 0,
-      "etapes": 2
+      "usd": 161,
+      "etapes": 3
      }
     },
     {
      "jour": 3,
+     "date": "2027-01-13",
+     "date_lisible": "mer. 13 janv.",
      "budget_min": {
       "visite": 150,
-      "trajet": 434,
-      "total": 584,
+      "trajet": 955,
+      "total": 1105,
       "max": 540,
-      "fin": "16:14",
-      "realisable": true
+      "fin": "24:55",
+      "realisable": false
      },
      "etapes": [
       {
@@ -136,28 +146,30 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 398,
-       "min": 434,
-       "usd": 0,
+       "min": 955,
+       "usd": 597,
        "visite_min": 150,
-       "arrivee": "13:44",
-       "depart": "16:14",
+       "arrivee": "22:25",
+       "depart": "00:55",
        "cat": "nature"
       }
      ],
      "totaux": {
       "km": 398,
-      "usd": 0,
+      "usd": 597,
       "etapes": 1
      }
     },
     {
      "jour": 4,
+     "date": "2027-01-14",
+     "date_lisible": "jeu. 14 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 174,
-      "total": 355,
+      "visite": 90,
+      "trajet": 59,
+      "total": 149,
       "max": 540,
-      "fin": "12:24",
+      "fin": "08:59",
       "realisable": true
      },
      "etapes": [
@@ -169,44 +181,66 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 24,
-       "min": 26,
-       "usd": 0,
+       "min": 59,
+       "usd": 37,
        "visite_min": 90,
-       "arrivee": "06:56",
-       "depart": "08:26",
+       "arrivee": "07:29",
+       "depart": "08:59",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 24,
+      "usd": 37,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 5,
+     "date": "2027-01-15",
+     "date_lisible": "ven. 15 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 326,
+      "total": 416,
+      "max": 540,
+      "fin": "13:26",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "Q7709772",
        "nom": "ຖ້ຳກອງລໍ",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 136,
-       "min": 148,
-       "usd": 0,
+       "min": 326,
+       "usd": 204,
        "visite_min": 90,
-       "arrivee": "10:54",
-       "depart": "12:24",
+       "arrivee": "11:56",
+       "depart": "13:26",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 160,
-      "usd": 0,
-      "etapes": 2
+      "km": 136,
+      "usd": 204,
+      "etapes": 1
      }
     },
     {
-     "jour": 5,
+     "jour": 6,
+     "date": "2027-01-16",
+     "date_lisible": "sam. 16 janv.",
      "budget_min": {
       "visite": 90,
-      "trajet": 394,
-      "total": 484,
+      "trajet": 866,
+      "total": 956,
       "max": 540,
-      "fin": "14:34",
-      "realisable": true
+      "fin": "22:26",
+      "realisable": false
      },
      "etapes": [
       {
@@ -217,28 +251,30 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 361,
-       "min": 394,
-       "usd": 0,
+       "min": 866,
+       "usd": 541,
        "visite_min": 90,
-       "arrivee": "13:04",
-       "depart": "14:34",
+       "arrivee": "20:56",
+       "depart": "22:26",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 361,
-      "usd": 0,
+      "usd": 541,
       "etapes": 1
      }
     },
     {
-     "jour": 6,
+     "jour": 7,
+     "date": "2027-01-17",
+     "date_lisible": "dim. 17 janv.",
      "budget_min": {
-      "visite": 255,
-      "trajet": 199,
-      "total": 454,
+      "visite": 75,
+      "trajet": 43,
+      "total": 118,
       "max": 540,
-      "fin": "14:04",
+      "fin": "08:28",
       "realisable": true
      },
      "etapes": [
@@ -250,58 +286,100 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 18,
-       "min": 19,
-       "usd": 0,
+       "min": 43,
+       "usd": 26,
        "visite_min": 75,
-       "arrivee": "06:49",
-       "depart": "08:04",
+       "arrivee": "07:13",
+       "depart": "08:28",
        "cat": "musee"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 18,
+      "usd": 26,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 8,
+     "date": "2027-01-18",
+     "date_lisible": "lun. 18 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 383,
+      "total": 473,
+      "max": 540,
+      "fin": "14:23",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "osm:node/5370234791",
        "nom": "Jars",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
-       "km": 151,
-       "min": 164,
-       "usd": 0,
+       "km": 160,
+       "min": 383,
+       "usd": 239,
        "visite_min": 90,
-       "arrivee": "10:48",
-       "depart": "12:18",
+       "arrivee": "12:53",
+       "depart": "14:23",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 160,
+      "usd": 239,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 9,
+     "date": "2027-01-19",
+     "date_lisible": "mar. 19 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 35,
+      "total": 125,
+      "max": 540,
+      "fin": "08:35",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 3,
+       "rang": 1,
        "id": "osm:node/259055962",
        "nom": "ທົ່ງໄຫຫີນ",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 14,
-       "min": 16,
-       "usd": 0,
+       "min": 35,
+       "usd": 22,
        "visite_min": 90,
-       "arrivee": "12:34",
-       "depart": "14:04",
+       "arrivee": "07:05",
+       "depart": "08:35",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 183,
-      "usd": 0,
-      "etapes": 3
+      "km": 14,
+      "usd": 22,
+      "etapes": 1
      }
     },
     {
-     "jour": 7,
+     "jour": 10,
+     "date": "2027-01-20",
+     "date_lisible": "mer. 20 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 360,
-      "total": 539,
+      "visite": 90,
+      "trajet": 417,
+      "total": 507,
       "max": 540,
-      "fin": "15:30",
+      "fin": "14:57",
       "realisable": true
      },
      "etapes": [
@@ -313,43 +391,65 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 174,
-       "min": 190,
-       "usd": 0,
+       "min": 417,
+       "usd": 261,
        "visite_min": 90,
-       "arrivee": "09:40",
-       "depart": "11:10",
+       "arrivee": "13:27",
+       "depart": "14:57",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 174,
+      "usd": 261,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 11,
+     "date": "2027-01-21",
+     "date_lisible": "jeu. 21 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 374,
+      "total": 464,
+      "max": 540,
+      "fin": "14:14",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "Q2091650",
        "nom": "grottes de Viangxai",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 156,
-       "min": 170,
-       "usd": 0,
+       "min": 374,
+       "usd": 234,
        "visite_min": 90,
-       "arrivee": "14:00",
-       "depart": "15:30",
+       "arrivee": "12:44",
+       "depart": "14:14",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 330,
-      "usd": 0,
-      "etapes": 2
+      "km": 156,
+      "usd": 234,
+      "etapes": 1
      }
     },
     {
-     "jour": 8,
+     "jour": 12,
+     "date": "2027-01-22",
+     "date_lisible": "ven. 22 janv.",
      "budget_min": {
-      "visite": 180,
+      "visite": 90,
       "trajet": 217,
-      "total": 397,
+      "total": 307,
       "max": 540,
-      "fin": "13:07",
+      "fin": "11:37",
       "realisable": true
      },
      "etapes": [
@@ -361,43 +461,65 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 91,
-       "min": 99,
-       "usd": 0,
+       "min": 217,
+       "usd": 136,
        "visite_min": 90,
-       "arrivee": "08:09",
-       "depart": "09:39",
+       "arrivee": "10:07",
+       "depart": "11:37",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 91,
+      "usd": 136,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 13,
+     "date": "2027-01-23",
+     "date_lisible": "sam. 23 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 259,
+      "total": 349,
+      "max": 540,
+      "fin": "12:19",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "Q7687776",
        "nom": "Tat Sae Waterfalls",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 108,
-       "min": 118,
-       "usd": 0,
+       "min": 259,
+       "usd": 162,
        "visite_min": 90,
-       "arrivee": "11:37",
-       "depart": "13:07",
+       "arrivee": "10:49",
+       "depart": "12:19",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 199,
-      "usd": 0,
-      "etapes": 2
+      "km": 108,
+      "usd": 162,
+      "etapes": 1
      }
     },
     {
-     "jour": 9,
+     "jour": 14,
+     "date": "2027-01-24",
+     "date_lisible": "dim. 24 janv.",
      "budget_min": {
-      "visite": 270,
-      "trajet": 176,
-      "total": 446,
+      "visite": 180,
+      "trajet": 338,
+      "total": 517,
       "max": 540,
-      "fin": "13:56",
+      "fin": "15:08",
       "realisable": true
      },
      "etapes": [
@@ -409,11 +531,11 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 118,
-       "min": 128,
-       "usd": 0,
+       "min": 283,
+       "usd": 177,
        "visite_min": 90,
-       "arrivee": "08:38",
-       "depart": "10:08",
+       "arrivee": "11:13",
+       "depart": "12:43",
        "cat": "temple"
       },
       {
@@ -424,43 +546,30 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 23,
-       "min": 25,
-       "usd": 0,
+       "min": 55,
+       "usd": 34,
        "visite_min": 90,
-       "arrivee": "10:33",
-       "depart": "12:03",
+       "arrivee": "13:38",
+       "depart": "15:08",
        "cat": "patrimoine"
-      },
-      {
-       "rang": 3,
-       "id": "Q54468244",
-       "nom": "Wat Phol Phao",
-       "tier": "B",
-       "depuis": null,
-       "mode": "non_routable",
-       "km": 22,
-       "min": 23,
-       "usd": 0,
-       "visite_min": 90,
-       "arrivee": "12:26",
-       "depart": "13:56",
-       "cat": "temple"
       }
      ],
      "totaux": {
-      "km": 163,
-      "usd": 0,
-      "etapes": 3
+      "km": 141,
+      "usd": 211,
+      "etapes": 2
      }
     },
     {
-     "jour": 10,
+     "jour": 15,
+     "date": "2027-01-25",
+     "date_lisible": "lun. 25 janv.",
      "budget_min": {
-      "visite": 165,
-      "trajet": 314,
-      "total": 479,
+      "visite": 75,
+      "trajet": 366,
+      "total": 441,
       "max": 540,
-      "fin": "14:29",
+      "fin": "13:51",
       "realisable": true
      },
      "etapes": [
@@ -472,43 +581,65 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 152,
-       "min": 166,
-       "usd": 0,
+       "min": 366,
+       "usd": 229,
        "visite_min": 75,
-       "arrivee": "09:16",
-       "depart": "10:31",
+       "arrivee": "12:36",
+       "depart": "13:51",
        "cat": "musee"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 152,
+      "usd": 229,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 16,
+     "date": "2027-01-26",
+     "date_lisible": "mar. 26 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 325,
+      "total": 415,
+      "max": 540,
+      "fin": "13:25",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "Q2671098",
        "nom": "grottes de Pak Ou",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 135,
-       "min": 148,
-       "usd": 0,
+       "min": 325,
+       "usd": 203,
        "visite_min": 90,
-       "arrivee": "12:59",
-       "depart": "14:29",
+       "arrivee": "11:55",
+       "depart": "13:25",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 287,
-      "usd": 0,
-      "etapes": 2
+      "km": 135,
+      "usd": 203,
+      "etapes": 1
      }
     },
     {
-     "jour": 11,
+     "jour": 17,
+     "date": "2027-01-27",
+     "date_lisible": "mer. 27 janv.",
      "budget_min": {
-      "visite": 360,
-      "trajet": 179,
-      "total": 538,
+      "visite": 180,
+      "trajet": 357,
+      "total": 537,
       "max": 540,
-      "fin": "15:29",
+      "fin": "15:27",
       "realisable": true
      },
      "etapes": [
@@ -520,11 +651,11 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 145,
-       "min": 159,
-       "usd": 0,
+       "min": 349,
+       "usd": 218,
        "visite_min": 90,
-       "arrivee": "09:09",
-       "depart": "10:39",
+       "arrivee": "12:19",
+       "depart": "13:49",
        "cat": "temple"
       },
       {
@@ -538,12 +669,32 @@
        "min": 8,
        "usd": 0,
        "visite_min": 90,
-       "arrivee": "10:47",
-       "depart": "12:17",
+       "arrivee": "13:57",
+       "depart": "15:27",
        "cat": "temple"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 146,
+      "usd": 218,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 18,
+     "date": "2027-01-28",
+     "date_lisible": "jeu. 28 janv.",
+     "budget_min": {
+      "visite": 270,
+      "trajet": 35,
+      "total": 304,
+      "max": 540,
+      "fin": "11:35",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 3,
+       "rang": 1,
        "id": "Q51668648",
        "nom": "Wat Mahathat",
        "tier": "B",
@@ -553,12 +704,12 @@
        "min": 7,
        "usd": 0,
        "visite_min": 90,
-       "arrivee": "12:24",
-       "depart": "13:54",
+       "arrivee": "06:37",
+       "depart": "08:07",
        "cat": "temple"
       },
       {
-       "rang": 4,
+       "rang": 2,
        "id": "Q190165",
        "nom": "Luang Prabang",
        "tier": "B",
@@ -568,26 +719,43 @@
        "min": 5,
        "usd": 0,
        "visite_min": 90,
-       "arrivee": "13:59",
-       "depart": "15:29",
+       "arrivee": "08:12",
+       "depart": "09:42",
        "cat": "patrimoine"
+      },
+      {
+       "rang": 3,
+       "id": "Q54468244",
+       "nom": "Wat Phol Phao",
+       "tier": "B",
+       "depuis": null,
+       "mode": "pedestrian",
+       "km": 2,
+       "min": 23,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "10:05",
+       "depart": "11:35",
+       "cat": "temple"
       }
      ],
      "totaux": {
-      "km": 146,
+      "km": 2,
       "usd": 0,
-      "etapes": 4
+      "etapes": 3
      }
     },
     {
-     "jour": 12,
+     "jour": 19,
+     "date": "2027-01-29",
+     "date_lisible": "ven. 29 janv.",
      "budget_min": {
       "visite": 75,
-      "trajet": 390,
-      "total": 465,
+      "trajet": 859,
+      "total": 934,
       "max": 540,
-      "fin": "14:15",
-      "realisable": true
+      "fin": "22:04",
+      "realisable": false
      },
      "etapes": [
       {
@@ -598,28 +766,30 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 358,
-       "min": 390,
-       "usd": 0,
+       "min": 859,
+       "usd": 537,
        "visite_min": 75,
-       "arrivee": "13:00",
-       "depart": "14:15",
+       "arrivee": "20:49",
+       "depart": "22:04",
        "cat": "musee"
       }
      ],
      "totaux": {
       "km": 358,
-      "usd": 0,
+      "usd": 537,
       "etapes": 1
      }
     },
     {
-     "jour": 13,
+     "jour": 20,
+     "date": "2027-01-30",
+     "date_lisible": "sam. 30 janv.",
      "budget_min": {
       "visite": 90,
-      "trajet": 7,
-      "total": 97,
+      "trajet": 14,
+      "total": 104,
       "max": 540,
-      "fin": "08:07",
+      "fin": "08:14",
       "realisable": true
      },
      "etapes": [
@@ -631,50 +801,55 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 6,
-       "min": 7,
-       "usd": 0,
+       "min": 14,
+       "usd": 9,
        "visite_min": 90,
-       "arrivee": "06:37",
-       "depart": "08:07",
+       "arrivee": "06:44",
+       "depart": "08:14",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 6,
-      "usd": 0,
+      "usd": 9,
       "etapes": 1
      }
     }
    ]
   },
   {
-   "id": "economique-9",
+   "id": "economique-15",
    "profil": "economique",
-   "jours": 9,
-   "jours_calendrier": 11,
-   "couverture": 91.8,
-   "manquants": 3,
+   "jours": 15,
+   "jours_calendrier": 18,
+   "couverture": 94.5,
+   "manquants": 2,
    "complet": false,
-   "usd": 0,
-   "km": 3601,
-   "temps_h": 80,
-   "etapes": 23,
+   "usd": 5379,
+   "km": 3589,
+   "temps_h": 134.9,
+   "etapes": 24,
    "A": 7,
-   "B": 16,
+   "B": 17,
    "modes": [
     "non_routable",
     "pedestrian"
    ],
+   "non_routables": 19,
+   "taux_non_routable": 0.792,
+   "executable": false,
    "jours_detail": [
     {
      "jour": 1,
+     "date": "2027-01-11",
+     "date_lisible": "lun. 11 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 323,
-      "total": 503,
+      "visite": 90,
+      "trajet": 709,
+      "total": 799,
       "max": 540,
-      "fin": "14:53",
-      "realisable": true
+      "fin": "19:49",
+      "realisable": false
      },
      "etapes": [
       {
@@ -685,15 +860,35 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 296,
-       "min": 322,
-       "usd": 0,
+       "min": 709,
+       "usd": 443,
        "visite_min": 90,
-       "arrivee": "11:52",
-       "depart": "13:22",
+       "arrivee": "18:19",
+       "depart": "19:49",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 296,
+      "usd": 443,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 2,
+     "date": "2027-01-12",
+     "date_lisible": "mar. 12 janv.",
+     "budget_min": {
+      "visite": 270,
+      "trajet": 259,
+      "total": 529,
+      "max": 540,
+      "fin": "15:19",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "osm:node/427599195",
        "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
        "tier": "B",
@@ -703,74 +898,58 @@
        "min": 1,
        "usd": 0,
        "visite_min": 90,
-       "arrivee": "13:23",
-       "depart": "14:53",
+       "arrivee": "06:31",
+       "depart": "08:01",
        "cat": "patrimoine"
-      }
-     ],
-     "totaux": {
-      "km": 296,
-      "usd": 0,
-      "etapes": 2
-     }
-    },
-    {
-     "jour": 2,
-     "budget_min": {
-      "visite": 180,
-      "trajet": 117,
-      "total": 297,
-      "max": 540,
-      "fin": "11:27",
-      "realisable": true
-     },
-     "etapes": [
+      },
       {
-       "rang": 1,
+       "rang": 2,
        "id": "Q4018500",
        "nom": "Oum Moung",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 95,
-       "min": 103,
-       "usd": 0,
+       "min": 227,
+       "usd": 142,
        "visite_min": 90,
-       "arrivee": "08:13",
-       "depart": "09:43",
+       "arrivee": "11:48",
+       "depart": "13:18",
        "cat": "patrimoine"
       },
       {
-       "rang": 2,
+       "rang": 3,
        "id": "Q3888860",
        "nom": "Champasak cultural landscape",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 13,
-       "min": 14,
-       "usd": 0,
+       "min": 31,
+       "usd": 19,
        "visite_min": 90,
-       "arrivee": "09:57",
-       "depart": "11:27",
+       "arrivee": "13:49",
+       "depart": "15:19",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 108,
-      "usd": 0,
-      "etapes": 2
+      "usd": 161,
+      "etapes": 3
      }
     },
     {
      "jour": 3,
+     "date": "2027-01-13",
+     "date_lisible": "mer. 13 janv.",
      "budget_min": {
       "visite": 150,
-      "trajet": 434,
-      "total": 584,
+      "trajet": 955,
+      "total": 1105,
       "max": 540,
-      "fin": "16:14",
-      "realisable": true
+      "fin": "24:55",
+      "realisable": false
      },
      "etapes": [
       {
@@ -781,28 +960,30 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 398,
-       "min": 434,
-       "usd": 0,
+       "min": 955,
+       "usd": 597,
        "visite_min": 150,
-       "arrivee": "13:44",
-       "depart": "16:14",
+       "arrivee": "22:25",
+       "depart": "00:55",
        "cat": "nature"
       }
      ],
      "totaux": {
       "km": 398,
-      "usd": 0,
+      "usd": 597,
       "etapes": 1
      }
     },
     {
      "jour": 4,
+     "date": "2027-01-14",
+     "date_lisible": "jeu. 14 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 174,
-      "total": 355,
+      "visite": 90,
+      "trajet": 59,
+      "total": 149,
       "max": 540,
-      "fin": "12:24",
+      "fin": "08:59",
       "realisable": true
      },
      "etapes": [
@@ -814,44 +995,66 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 24,
-       "min": 26,
-       "usd": 0,
+       "min": 59,
+       "usd": 37,
        "visite_min": 90,
-       "arrivee": "06:56",
-       "depart": "08:26",
+       "arrivee": "07:29",
+       "depart": "08:59",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 24,
+      "usd": 37,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 5,
+     "date": "2027-01-15",
+     "date_lisible": "ven. 15 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 326,
+      "total": 416,
+      "max": 540,
+      "fin": "13:26",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "Q7709772",
        "nom": "ຖ້ຳກອງລໍ",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 136,
-       "min": 148,
-       "usd": 0,
+       "min": 326,
+       "usd": 204,
        "visite_min": 90,
-       "arrivee": "10:54",
-       "depart": "12:24",
+       "arrivee": "11:56",
+       "depart": "13:26",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 160,
-      "usd": 0,
-      "etapes": 2
+      "km": 136,
+      "usd": 204,
+      "etapes": 1
      }
     },
     {
-     "jour": 5,
+     "jour": 6,
+     "date": "2027-01-16",
+     "date_lisible": "sam. 16 janv.",
      "budget_min": {
       "visite": 90,
-      "trajet": 394,
-      "total": 484,
+      "trajet": 866,
+      "total": 956,
       "max": 540,
-      "fin": "14:34",
-      "realisable": true
+      "fin": "22:26",
+      "realisable": false
      },
      "etapes": [
       {
@@ -862,28 +1065,30 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 361,
-       "min": 394,
-       "usd": 0,
+       "min": 866,
+       "usd": 541,
        "visite_min": 90,
-       "arrivee": "13:04",
-       "depart": "14:34",
+       "arrivee": "20:56",
+       "depart": "22:26",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 361,
-      "usd": 0,
+      "usd": 541,
       "etapes": 1
      }
     },
     {
-     "jour": 6,
+     "jour": 7,
+     "date": "2027-01-17",
+     "date_lisible": "dim. 17 janv.",
      "budget_min": {
-      "visite": 255,
-      "trajet": 199,
-      "total": 454,
+      "visite": 75,
+      "trajet": 43,
+      "total": 118,
       "max": 540,
-      "fin": "14:04",
+      "fin": "08:28",
       "realisable": true
      },
      "etapes": [
@@ -895,58 +1100,100 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 18,
-       "min": 19,
-       "usd": 0,
+       "min": 43,
+       "usd": 26,
        "visite_min": 75,
-       "arrivee": "06:49",
-       "depart": "08:04",
+       "arrivee": "07:13",
+       "depart": "08:28",
        "cat": "musee"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 18,
+      "usd": 26,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 8,
+     "date": "2027-01-18",
+     "date_lisible": "lun. 18 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 383,
+      "total": 473,
+      "max": 540,
+      "fin": "14:23",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "osm:node/5370234791",
        "nom": "Jars",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
-       "km": 151,
-       "min": 164,
-       "usd": 0,
+       "km": 160,
+       "min": 383,
+       "usd": 239,
        "visite_min": 90,
-       "arrivee": "10:48",
-       "depart": "12:18",
+       "arrivee": "12:53",
+       "depart": "14:23",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 160,
+      "usd": 239,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 9,
+     "date": "2027-01-19",
+     "date_lisible": "mar. 19 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 35,
+      "total": 125,
+      "max": 540,
+      "fin": "08:35",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 3,
+       "rang": 1,
        "id": "osm:node/259055962",
        "nom": "ທົ່ງໄຫຫີນ",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 14,
-       "min": 16,
-       "usd": 0,
+       "min": 35,
+       "usd": 22,
        "visite_min": 90,
-       "arrivee": "12:34",
-       "depart": "14:04",
+       "arrivee": "07:05",
+       "depart": "08:35",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 183,
-      "usd": 0,
-      "etapes": 3
+      "km": 14,
+      "usd": 22,
+      "etapes": 1
      }
     },
     {
-     "jour": 7,
+     "jour": 10,
+     "date": "2027-01-20",
+     "date_lisible": "mer. 20 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 360,
-      "total": 539,
+      "visite": 90,
+      "trajet": 417,
+      "total": 507,
       "max": 540,
-      "fin": "15:30",
+      "fin": "14:57",
       "realisable": true
      },
      "etapes": [
@@ -958,43 +1205,65 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 174,
-       "min": 190,
-       "usd": 0,
+       "min": 417,
+       "usd": 261,
        "visite_min": 90,
-       "arrivee": "09:40",
-       "depart": "11:10",
+       "arrivee": "13:27",
+       "depart": "14:57",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 174,
+      "usd": 261,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 11,
+     "date": "2027-01-21",
+     "date_lisible": "jeu. 21 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 374,
+      "total": 464,
+      "max": 540,
+      "fin": "14:14",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "Q2091650",
        "nom": "grottes de Viangxai",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 156,
-       "min": 170,
-       "usd": 0,
+       "min": 374,
+       "usd": 234,
        "visite_min": 90,
-       "arrivee": "14:00",
-       "depart": "15:30",
+       "arrivee": "12:44",
+       "depart": "14:14",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 330,
-      "usd": 0,
-      "etapes": 2
+      "km": 156,
+      "usd": 234,
+      "etapes": 1
      }
     },
     {
-     "jour": 8,
+     "jour": 12,
+     "date": "2027-01-22",
+     "date_lisible": "ven. 22 janv.",
      "budget_min": {
-      "visite": 180,
+      "visite": 90,
       "trajet": 217,
-      "total": 397,
+      "total": 307,
       "max": 540,
-      "fin": "13:07",
+      "fin": "11:37",
       "realisable": true
      },
      "etapes": [
@@ -1006,43 +1275,65 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 91,
-       "min": 99,
-       "usd": 0,
+       "min": 217,
+       "usd": 136,
        "visite_min": 90,
-       "arrivee": "08:09",
-       "depart": "09:39",
+       "arrivee": "10:07",
+       "depart": "11:37",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 91,
+      "usd": 136,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 13,
+     "date": "2027-01-23",
+     "date_lisible": "sam. 23 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 259,
+      "total": 349,
+      "max": 540,
+      "fin": "12:19",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "Q7687776",
        "nom": "Tat Sae Waterfalls",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 108,
-       "min": 118,
-       "usd": 0,
+       "min": 259,
+       "usd": 162,
        "visite_min": 90,
-       "arrivee": "11:37",
-       "depart": "13:07",
+       "arrivee": "10:49",
+       "depart": "12:19",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 199,
-      "usd": 0,
-      "etapes": 2
+      "km": 108,
+      "usd": 162,
+      "etapes": 1
      }
     },
     {
-     "jour": 9,
+     "jour": 14,
+     "date": "2027-01-24",
+     "date_lisible": "dim. 24 janv.",
      "budget_min": {
-      "visite": 270,
-      "trajet": 176,
-      "total": 446,
+      "visite": 180,
+      "trajet": 338,
+      "total": 517,
       "max": 540,
-      "fin": "13:56",
+      "fin": "15:08",
       "realisable": true
      },
      "etapes": [
@@ -1054,11 +1345,11 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 118,
-       "min": 128,
-       "usd": 0,
+       "min": 283,
+       "usd": 177,
        "visite_min": 90,
-       "arrivee": "08:38",
-       "depart": "10:08",
+       "arrivee": "11:13",
+       "depart": "12:43",
        "cat": "temple"
       },
       {
@@ -1069,43 +1360,30 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 23,
-       "min": 25,
-       "usd": 0,
+       "min": 55,
+       "usd": 34,
        "visite_min": 90,
-       "arrivee": "10:33",
-       "depart": "12:03",
+       "arrivee": "13:38",
+       "depart": "15:08",
        "cat": "patrimoine"
-      },
-      {
-       "rang": 3,
-       "id": "Q54468244",
-       "nom": "Wat Phol Phao",
-       "tier": "B",
-       "depuis": null,
-       "mode": "non_routable",
-       "km": 22,
-       "min": 23,
-       "usd": 0,
-       "visite_min": 90,
-       "arrivee": "12:26",
-       "depart": "13:56",
-       "cat": "temple"
       }
      ],
      "totaux": {
-      "km": 163,
-      "usd": 0,
-      "etapes": 3
+      "km": 141,
+      "usd": 211,
+      "etapes": 2
      }
     },
     {
-     "jour": 10,
+     "jour": 15,
+     "date": "2027-01-25",
+     "date_lisible": "lun. 25 janv.",
      "budget_min": {
-      "visite": 165,
-      "trajet": 314,
-      "total": 479,
+      "visite": 75,
+      "trajet": 366,
+      "total": 441,
       "max": 540,
-      "fin": "14:29",
+      "fin": "13:51",
       "realisable": true
      },
      "etapes": [
@@ -1117,43 +1395,65 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 152,
-       "min": 166,
-       "usd": 0,
+       "min": 366,
+       "usd": 229,
        "visite_min": 75,
-       "arrivee": "09:16",
-       "depart": "10:31",
+       "arrivee": "12:36",
+       "depart": "13:51",
        "cat": "musee"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 152,
+      "usd": 229,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 16,
+     "date": "2027-01-26",
+     "date_lisible": "mar. 26 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 325,
+      "total": 415,
+      "max": 540,
+      "fin": "13:25",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "Q2671098",
        "nom": "grottes de Pak Ou",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 135,
-       "min": 148,
-       "usd": 0,
+       "min": 325,
+       "usd": 203,
        "visite_min": 90,
-       "arrivee": "12:59",
-       "depart": "14:29",
+       "arrivee": "11:55",
+       "depart": "13:25",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 287,
-      "usd": 0,
-      "etapes": 2
+      "km": 135,
+      "usd": 203,
+      "etapes": 1
      }
     },
     {
-     "jour": 11,
+     "jour": 17,
+     "date": "2027-01-27",
+     "date_lisible": "mer. 27 janv.",
      "budget_min": {
-      "visite": 270,
-      "trajet": 174,
-      "total": 443,
+      "visite": 180,
+      "trajet": 357,
+      "total": 537,
       "max": 540,
-      "fin": "13:54",
+      "fin": "15:27",
       "realisable": true
      },
      "etapes": [
@@ -1165,11 +1465,11 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 145,
-       "min": 159,
-       "usd": 0,
+       "min": 349,
+       "usd": 218,
        "visite_min": 90,
-       "arrivee": "09:09",
-       "depart": "10:39",
+       "arrivee": "12:19",
+       "depart": "13:49",
        "cat": "temple"
       },
       {
@@ -1183,12 +1483,32 @@
        "min": 8,
        "usd": 0,
        "visite_min": 90,
-       "arrivee": "10:47",
-       "depart": "12:17",
+       "arrivee": "13:57",
+       "depart": "15:27",
        "cat": "temple"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 146,
+      "usd": 218,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 18,
+     "date": "2027-01-28",
+     "date_lisible": "jeu. 28 janv.",
+     "budget_min": {
+      "visite": 270,
+      "trajet": 35,
+      "total": 304,
+      "max": 540,
+      "fin": "11:35",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 3,
+       "rang": 1,
        "id": "Q51668648",
        "nom": "Wat Mahathat",
        "tier": "B",
@@ -1198,13 +1518,43 @@
        "min": 7,
        "usd": 0,
        "visite_min": 90,
-       "arrivee": "12:24",
-       "depart": "13:54",
+       "arrivee": "06:37",
+       "depart": "08:07",
+       "cat": "temple"
+      },
+      {
+       "rang": 2,
+       "id": "Q190165",
+       "nom": "Luang Prabang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "pedestrian",
+       "km": 0,
+       "min": 5,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "08:12",
+       "depart": "09:42",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 3,
+       "id": "Q54468244",
+       "nom": "Wat Phol Phao",
+       "tier": "B",
+       "depuis": null,
+       "mode": "pedestrian",
+       "km": 2,
+       "min": 23,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "10:05",
+       "depart": "11:35",
        "cat": "temple"
       }
      ],
      "totaux": {
-      "km": 146,
+      "km": 2,
       "usd": 0,
       "etapes": 3
      }
@@ -1212,16 +1562,16 @@
    ]
   },
   {
-   "id": "economique-8",
+   "id": "economique-14",
    "profil": "economique",
-   "jours": 8,
-   "jours_calendrier": 10,
+   "jours": 14,
+   "jours_calendrier": 16,
    "couverture": 80.8,
    "manquants": 7,
    "complet": false,
-   "usd": 0,
-   "km": 3314,
-   "temps_h": 68.6,
+   "usd": 5185,
+   "km": 3457,
+   "temps_h": 121.5,
    "etapes": 19,
    "A": 7,
    "B": 12,
@@ -1229,16 +1579,21 @@
     "non_routable",
     "pedestrian"
    ],
+   "non_routables": 18,
+   "taux_non_routable": 0.947,
+   "executable": false,
    "jours_detail": [
     {
      "jour": 1,
+     "date": "2027-01-11",
+     "date_lisible": "lun. 11 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 323,
-      "total": 503,
+      "visite": 90,
+      "trajet": 709,
+      "total": 799,
       "max": 540,
-      "fin": "14:53",
-      "realisable": true
+      "fin": "19:49",
+      "realisable": false
      },
      "etapes": [
       {
@@ -1249,15 +1604,35 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 296,
-       "min": 322,
-       "usd": 0,
+       "min": 709,
+       "usd": 443,
        "visite_min": 90,
-       "arrivee": "11:52",
-       "depart": "13:22",
+       "arrivee": "18:19",
+       "depart": "19:49",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 296,
+      "usd": 443,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 2,
+     "date": "2027-01-12",
+     "date_lisible": "mar. 12 janv.",
+     "budget_min": {
+      "visite": 270,
+      "trajet": 259,
+      "total": 529,
+      "max": 540,
+      "fin": "15:19",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "osm:node/427599195",
        "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
        "tier": "B",
@@ -1267,74 +1642,58 @@
        "min": 1,
        "usd": 0,
        "visite_min": 90,
-       "arrivee": "13:23",
-       "depart": "14:53",
+       "arrivee": "06:31",
+       "depart": "08:01",
        "cat": "patrimoine"
-      }
-     ],
-     "totaux": {
-      "km": 296,
-      "usd": 0,
-      "etapes": 2
-     }
-    },
-    {
-     "jour": 2,
-     "budget_min": {
-      "visite": 180,
-      "trajet": 117,
-      "total": 297,
-      "max": 540,
-      "fin": "11:27",
-      "realisable": true
-     },
-     "etapes": [
+      },
       {
-       "rang": 1,
+       "rang": 2,
        "id": "Q4018500",
        "nom": "Oum Moung",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 95,
-       "min": 103,
-       "usd": 0,
+       "min": 227,
+       "usd": 142,
        "visite_min": 90,
-       "arrivee": "08:13",
-       "depart": "09:43",
+       "arrivee": "11:48",
+       "depart": "13:18",
        "cat": "patrimoine"
       },
       {
-       "rang": 2,
+       "rang": 3,
        "id": "Q3888860",
        "nom": "Champasak cultural landscape",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 13,
-       "min": 14,
-       "usd": 0,
+       "min": 31,
+       "usd": 19,
        "visite_min": 90,
-       "arrivee": "09:57",
-       "depart": "11:27",
+       "arrivee": "13:49",
+       "depart": "15:19",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 108,
-      "usd": 0,
-      "etapes": 2
+      "usd": 161,
+      "etapes": 3
      }
     },
     {
      "jour": 3,
+     "date": "2027-01-13",
+     "date_lisible": "mer. 13 janv.",
      "budget_min": {
       "visite": 150,
-      "trajet": 434,
-      "total": 584,
+      "trajet": 955,
+      "total": 1105,
       "max": 540,
-      "fin": "16:14",
-      "realisable": true
+      "fin": "24:55",
+      "realisable": false
      },
      "etapes": [
       {
@@ -1345,28 +1704,30 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 398,
-       "min": 434,
-       "usd": 0,
+       "min": 955,
+       "usd": 597,
        "visite_min": 150,
-       "arrivee": "13:44",
-       "depart": "16:14",
+       "arrivee": "22:25",
+       "depart": "00:55",
        "cat": "nature"
       }
      ],
      "totaux": {
       "km": 398,
-      "usd": 0,
+      "usd": 597,
       "etapes": 1
      }
     },
     {
      "jour": 4,
+     "date": "2027-01-14",
+     "date_lisible": "jeu. 14 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 174,
-      "total": 355,
+      "visite": 90,
+      "trajet": 59,
+      "total": 149,
       "max": 540,
-      "fin": "12:24",
+      "fin": "08:59",
       "realisable": true
      },
      "etapes": [
@@ -1378,44 +1739,66 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 24,
-       "min": 26,
-       "usd": 0,
+       "min": 59,
+       "usd": 37,
        "visite_min": 90,
-       "arrivee": "06:56",
-       "depart": "08:26",
+       "arrivee": "07:29",
+       "depart": "08:59",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 24,
+      "usd": 37,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 5,
+     "date": "2027-01-15",
+     "date_lisible": "ven. 15 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 326,
+      "total": 416,
+      "max": 540,
+      "fin": "13:26",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "Q7709772",
        "nom": "ຖ້ຳກອງລໍ",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 136,
-       "min": 148,
-       "usd": 0,
+       "min": 326,
+       "usd": 204,
        "visite_min": 90,
-       "arrivee": "10:54",
-       "depart": "12:24",
+       "arrivee": "11:56",
+       "depart": "13:26",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 160,
-      "usd": 0,
-      "etapes": 2
+      "km": 136,
+      "usd": 204,
+      "etapes": 1
      }
     },
     {
-     "jour": 5,
+     "jour": 6,
+     "date": "2027-01-16",
+     "date_lisible": "sam. 16 janv.",
      "budget_min": {
       "visite": 90,
-      "trajet": 394,
-      "total": 484,
+      "trajet": 866,
+      "total": 956,
       "max": 540,
-      "fin": "14:34",
-      "realisable": true
+      "fin": "22:26",
+      "realisable": false
      },
      "etapes": [
       {
@@ -1426,28 +1809,30 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 361,
-       "min": 394,
-       "usd": 0,
+       "min": 866,
+       "usd": 541,
        "visite_min": 90,
-       "arrivee": "13:04",
-       "depart": "14:34",
+       "arrivee": "20:56",
+       "depart": "22:26",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 361,
-      "usd": 0,
+      "usd": 541,
       "etapes": 1
      }
     },
     {
-     "jour": 6,
+     "jour": 7,
+     "date": "2027-01-17",
+     "date_lisible": "dim. 17 janv.",
      "budget_min": {
-      "visite": 255,
-      "trajet": 199,
-      "total": 454,
+      "visite": 75,
+      "trajet": 43,
+      "total": 118,
       "max": 540,
-      "fin": "14:04",
+      "fin": "08:28",
       "realisable": true
      },
      "etapes": [
@@ -1459,58 +1844,100 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 18,
-       "min": 19,
-       "usd": 0,
+       "min": 43,
+       "usd": 26,
        "visite_min": 75,
-       "arrivee": "06:49",
-       "depart": "08:04",
+       "arrivee": "07:13",
+       "depart": "08:28",
        "cat": "musee"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 18,
+      "usd": 26,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 8,
+     "date": "2027-01-18",
+     "date_lisible": "lun. 18 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 383,
+      "total": 473,
+      "max": 540,
+      "fin": "14:23",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "osm:node/5370234791",
        "nom": "Jars",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
-       "km": 151,
-       "min": 164,
-       "usd": 0,
+       "km": 160,
+       "min": 383,
+       "usd": 239,
        "visite_min": 90,
-       "arrivee": "10:48",
-       "depart": "12:18",
+       "arrivee": "12:53",
+       "depart": "14:23",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 160,
+      "usd": 239,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 9,
+     "date": "2027-01-19",
+     "date_lisible": "mar. 19 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 35,
+      "total": 125,
+      "max": 540,
+      "fin": "08:35",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 3,
+       "rang": 1,
        "id": "osm:node/259055962",
        "nom": "ທົ່ງໄຫຫີນ",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 14,
-       "min": 16,
-       "usd": 0,
+       "min": 35,
+       "usd": 22,
        "visite_min": 90,
-       "arrivee": "12:34",
-       "depart": "14:04",
+       "arrivee": "07:05",
+       "depart": "08:35",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 183,
-      "usd": 0,
-      "etapes": 3
+      "km": 14,
+      "usd": 22,
+      "etapes": 1
      }
     },
     {
-     "jour": 7,
+     "jour": 10,
+     "date": "2027-01-20",
+     "date_lisible": "mer. 20 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 289,
-      "total": 469,
+      "visite": 90,
+      "trajet": 417,
+      "total": 507,
       "max": 540,
-      "fin": "14:19",
+      "fin": "14:57",
       "realisable": true
      },
      "etapes": [
@@ -1522,43 +1949,100 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 174,
-       "min": 190,
-       "usd": 0,
+       "min": 417,
+       "usd": 261,
        "visite_min": 90,
-       "arrivee": "09:40",
-       "depart": "11:10",
+       "arrivee": "13:27",
+       "depart": "14:57",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 174,
+      "usd": 261,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 11,
+     "date": "2027-01-21",
+     "date_lisible": "jeu. 21 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 374,
+      "total": 464,
+      "max": 540,
+      "fin": "14:14",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
+       "id": "Q2091650",
+       "nom": "grottes de Viangxai",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 156,
+       "min": 374,
+       "usd": 234,
+       "visite_min": 90,
+       "arrivee": "12:44",
+       "depart": "14:14",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 156,
+      "usd": 234,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 12,
+     "date": "2027-01-22",
+     "date_lisible": "ven. 22 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 217,
+      "total": 307,
+      "max": 540,
+      "fin": "11:37",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
        "id": "Q27922296",
        "nom": "grotte de Tam Pa Ling",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 91,
-       "min": 99,
-       "usd": 0,
+       "min": 217,
+       "usd": 136,
        "visite_min": 90,
-       "arrivee": "12:49",
-       "depart": "14:19",
+       "arrivee": "10:07",
+       "depart": "11:37",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 265,
-      "usd": 0,
-      "etapes": 2
+      "km": 91,
+      "usd": 136,
+      "etapes": 1
      }
     },
     {
-     "jour": 8,
+     "jour": 13,
+     "date": "2027-01-23",
+     "date_lisible": "sam. 23 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 246,
-      "total": 426,
+      "visite": 90,
+      "trajet": 259,
+      "total": 349,
       "max": 540,
-      "fin": "13:36",
+      "fin": "12:19",
       "realisable": true
      },
      "etapes": [
@@ -1570,106 +2054,115 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 108,
-       "min": 118,
-       "usd": 0,
+       "min": 259,
+       "usd": 162,
        "visite_min": 90,
-       "arrivee": "08:28",
-       "depart": "09:58",
+       "arrivee": "10:49",
+       "depart": "12:19",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 108,
+      "usd": 162,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 14,
+     "date": "2027-01-24",
+     "date_lisible": "dim. 24 janv.",
+     "budget_min": {
+      "visite": 180,
+      "trajet": 338,
+      "total": 517,
+      "max": 540,
+      "fin": "15:08",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "Q7972957",
        "nom": "Wat Sen",
        "tier": "A",
        "depuis": null,
        "mode": "non_routable",
        "km": 118,
-       "min": 128,
-       "usd": 0,
+       "min": 283,
+       "usd": 177,
        "visite_min": 90,
-       "arrivee": "12:06",
-       "depart": "13:36",
+       "arrivee": "11:13",
+       "depart": "12:43",
        "cat": "temple"
-      }
-     ],
-     "totaux": {
-      "km": 226,
-      "usd": 0,
-      "etapes": 2
-     }
-    },
-    {
-     "jour": 9,
-     "budget_min": {
-      "visite": 255,
-      "trajet": 214,
-      "total": 469,
-      "max": 540,
-      "fin": "14:19",
-      "realisable": true
-     },
-     "etapes": [
+      },
       {
-       "rang": 1,
+       "rang": 2,
        "id": "Q2584261",
        "nom": "chutes de Kouang Si",
        "tier": "A",
        "depuis": null,
        "mode": "non_routable",
        "km": 23,
-       "min": 25,
-       "usd": 0,
+       "min": 55,
+       "usd": 34,
        "visite_min": 90,
-       "arrivee": "06:55",
-       "depart": "08:25",
+       "arrivee": "13:38",
+       "depart": "15:08",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 141,
+      "usd": 211,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 15,
+     "date": "2027-01-25",
+     "date_lisible": "lun. 25 janv.",
+     "budget_min": {
+      "visite": 75,
+      "trajet": 366,
+      "total": 441,
+      "max": 540,
+      "fin": "13:51",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
-       "id": "Q54468244",
-       "nom": "Wat Phol Phao",
-       "tier": "B",
-       "depuis": null,
-       "mode": "non_routable",
-       "km": 22,
-       "min": 23,
-       "usd": 0,
-       "visite_min": 90,
-       "arrivee": "08:48",
-       "depart": "10:18",
-       "cat": "temple"
-      },
-      {
-       "rang": 3,
+       "rang": 1,
        "id": "Q6695002",
        "nom": "Luang Namtha Museum",
        "tier": "A",
        "depuis": null,
        "mode": "non_routable",
        "km": 152,
-       "min": 166,
-       "usd": 0,
+       "min": 366,
+       "usd": 229,
        "visite_min": 75,
-       "arrivee": "13:04",
-       "depart": "14:19",
+       "arrivee": "12:36",
+       "depart": "13:51",
        "cat": "musee"
       }
      ],
      "totaux": {
-      "km": 197,
-      "usd": 0,
-      "etapes": 3
+      "km": 152,
+      "usd": 229,
+      "etapes": 1
      }
     },
     {
-     "jour": 10,
+     "jour": 16,
+     "date": "2027-01-26",
+     "date_lisible": "mar. 26 janv.",
      "budget_min": {
       "visite": 90,
-      "trajet": 148,
-      "total": 238,
+      "trajet": 325,
+      "total": 415,
       "max": 540,
-      "fin": "10:28",
+      "fin": "13:25",
       "realisable": true
      },
      "etapes": [
@@ -1681,50 +2174,55 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 135,
-       "min": 148,
-       "usd": 0,
+       "min": 325,
+       "usd": 203,
        "visite_min": 90,
-       "arrivee": "08:58",
-       "depart": "10:28",
+       "arrivee": "11:55",
+       "depart": "13:25",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 135,
-      "usd": 0,
+      "usd": 203,
       "etapes": 1
      }
     }
    ]
   },
   {
-   "id": "economique-7",
+   "id": "economique-13",
    "profil": "economique",
-   "jours": 7,
-   "jours_calendrier": 9,
-   "couverture": 72.6,
-   "manquants": 10,
+   "jours": 13,
+   "jours_calendrier": 14,
+   "couverture": 71.2,
+   "manquants": 9,
    "complet": false,
-   "usd": 0,
-   "km": 3189,
-   "temps_h": 61.5,
-   "etapes": 16,
-   "A": 7,
-   "B": 9,
+   "usd": 4716,
+   "km": 3145,
+   "temps_h": 106.3,
+   "etapes": 17,
+   "A": 6,
+   "B": 11,
    "modes": [
     "non_routable",
     "pedestrian"
    ],
+   "non_routables": 16,
+   "taux_non_routable": 0.941,
+   "executable": false,
    "jours_detail": [
     {
      "jour": 1,
+     "date": "2027-01-11",
+     "date_lisible": "lun. 11 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 323,
-      "total": 503,
+      "visite": 90,
+      "trajet": 709,
+      "total": 799,
       "max": 540,
-      "fin": "14:53",
-      "realisable": true
+      "fin": "19:49",
+      "realisable": false
      },
      "etapes": [
       {
@@ -1735,15 +2233,35 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 296,
-       "min": 322,
-       "usd": 0,
+       "min": 709,
+       "usd": 443,
        "visite_min": 90,
-       "arrivee": "11:52",
-       "depart": "13:22",
+       "arrivee": "18:19",
+       "depart": "19:49",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 296,
+      "usd": 443,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 2,
+     "date": "2027-01-12",
+     "date_lisible": "mar. 12 janv.",
+     "budget_min": {
+      "visite": 270,
+      "trajet": 259,
+      "total": 529,
+      "max": 540,
+      "fin": "15:19",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "osm:node/427599195",
        "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
        "tier": "B",
@@ -1753,59 +2271,58 @@
        "min": 1,
        "usd": 0,
        "visite_min": 90,
-       "arrivee": "13:23",
-       "depart": "14:53",
+       "arrivee": "06:31",
+       "depart": "08:01",
        "cat": "patrimoine"
-      }
-     ],
-     "totaux": {
-      "km": 296,
-      "usd": 0,
-      "etapes": 2
-     }
-    },
-    {
-     "jour": 2,
-     "budget_min": {
-      "visite": 90,
-      "trajet": 103,
-      "total": 193,
-      "max": 540,
-      "fin": "09:43",
-      "realisable": true
-     },
-     "etapes": [
+      },
       {
-       "rang": 1,
+       "rang": 2,
        "id": "Q4018500",
        "nom": "Oum Moung",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 95,
-       "min": 103,
-       "usd": 0,
+       "min": 227,
+       "usd": 142,
        "visite_min": 90,
-       "arrivee": "08:13",
-       "depart": "09:43",
+       "arrivee": "11:48",
+       "depart": "13:18",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 3,
+       "id": "Q3888860",
+       "nom": "Champasak cultural landscape",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 13,
+       "min": 31,
+       "usd": 19,
+       "visite_min": 90,
+       "arrivee": "13:49",
+       "depart": "15:19",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 95,
-      "usd": 0,
-      "etapes": 1
+      "km": 108,
+      "usd": 161,
+      "etapes": 3
      }
     },
     {
      "jour": 3,
+     "date": "2027-01-13",
+     "date_lisible": "mer. 13 janv.",
      "budget_min": {
       "visite": 150,
-      "trajet": 434,
-      "total": 584,
+      "trajet": 955,
+      "total": 1105,
       "max": 540,
-      "fin": "16:14",
-      "realisable": true
+      "fin": "24:55",
+      "realisable": false
      },
      "etapes": [
       {
@@ -1816,28 +2333,30 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 398,
-       "min": 434,
-       "usd": 0,
+       "min": 955,
+       "usd": 597,
        "visite_min": 150,
-       "arrivee": "13:44",
-       "depart": "16:14",
+       "arrivee": "22:25",
+       "depart": "00:55",
        "cat": "nature"
       }
      ],
      "totaux": {
       "km": 398,
-      "usd": 0,
+      "usd": 597,
       "etapes": 1
      }
     },
     {
      "jour": 4,
+     "date": "2027-01-14",
+     "date_lisible": "jeu. 14 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 174,
-      "total": 355,
+      "visite": 90,
+      "trajet": 59,
+      "total": 149,
       "max": 540,
-      "fin": "12:24",
+      "fin": "08:59",
       "realisable": true
      },
      "etapes": [
@@ -1849,44 +2368,66 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 24,
-       "min": 26,
-       "usd": 0,
+       "min": 59,
+       "usd": 37,
        "visite_min": 90,
-       "arrivee": "06:56",
-       "depart": "08:26",
+       "arrivee": "07:29",
+       "depart": "08:59",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 24,
+      "usd": 37,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 5,
+     "date": "2027-01-15",
+     "date_lisible": "ven. 15 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 326,
+      "total": 416,
+      "max": 540,
+      "fin": "13:26",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "Q7709772",
        "nom": "ຖ້ຳກອງລໍ",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 136,
-       "min": 148,
-       "usd": 0,
+       "min": 326,
+       "usd": 204,
        "visite_min": 90,
-       "arrivee": "10:54",
-       "depart": "12:24",
+       "arrivee": "11:56",
+       "depart": "13:26",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 160,
-      "usd": 0,
-      "etapes": 2
+      "km": 136,
+      "usd": 204,
+      "etapes": 1
      }
     },
     {
-     "jour": 5,
+     "jour": 6,
+     "date": "2027-01-16",
+     "date_lisible": "sam. 16 janv.",
      "budget_min": {
       "visite": 90,
-      "trajet": 394,
-      "total": 484,
+      "trajet": 866,
+      "total": 956,
       "max": 540,
-      "fin": "14:34",
-      "realisable": true
+      "fin": "22:26",
+      "realisable": false
      },
      "etapes": [
       {
@@ -1897,28 +2438,30 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 361,
-       "min": 394,
-       "usd": 0,
+       "min": 866,
+       "usd": 541,
        "visite_min": 90,
-       "arrivee": "13:04",
-       "depart": "14:34",
+       "arrivee": "20:56",
+       "depart": "22:26",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 361,
-      "usd": 0,
+      "usd": 541,
       "etapes": 1
      }
     },
     {
-     "jour": 6,
+     "jour": 7,
+     "date": "2027-01-17",
+     "date_lisible": "dim. 17 janv.",
      "budget_min": {
-      "visite": 255,
-      "trajet": 199,
-      "total": 454,
+      "visite": 75,
+      "trajet": 43,
+      "total": 118,
       "max": 540,
-      "fin": "14:04",
+      "fin": "08:28",
       "realisable": true
      },
      "etapes": [
@@ -1930,58 +2473,100 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 18,
-       "min": 19,
-       "usd": 0,
+       "min": 43,
+       "usd": 26,
        "visite_min": 75,
-       "arrivee": "06:49",
-       "depart": "08:04",
+       "arrivee": "07:13",
+       "depart": "08:28",
        "cat": "musee"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 18,
+      "usd": 26,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 8,
+     "date": "2027-01-18",
+     "date_lisible": "lun. 18 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 383,
+      "total": 473,
+      "max": 540,
+      "fin": "14:23",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "osm:node/5370234791",
        "nom": "Jars",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
-       "km": 151,
-       "min": 164,
-       "usd": 0,
+       "km": 160,
+       "min": 383,
+       "usd": 239,
        "visite_min": 90,
-       "arrivee": "10:48",
-       "depart": "12:18",
+       "arrivee": "12:53",
+       "depart": "14:23",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 160,
+      "usd": 239,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 9,
+     "date": "2027-01-19",
+     "date_lisible": "mar. 19 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 35,
+      "total": 125,
+      "max": 540,
+      "fin": "08:35",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 3,
+       "rang": 1,
        "id": "osm:node/259055962",
        "nom": "ທົ່ງໄຫຫີນ",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 14,
-       "min": 16,
-       "usd": 0,
+       "min": 35,
+       "usd": 22,
        "visite_min": 90,
-       "arrivee": "12:34",
-       "depart": "14:04",
+       "arrivee": "07:05",
+       "depart": "08:35",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 183,
-      "usd": 0,
-      "etapes": 3
+      "km": 14,
+      "usd": 22,
+      "etapes": 1
      }
     },
     {
-     "jour": 7,
+     "jour": 10,
+     "date": "2027-01-20",
+     "date_lisible": "mer. 20 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 308,
-      "total": 487,
+      "visite": 90,
+      "trajet": 417,
+      "total": 507,
       "max": 540,
-      "fin": "14:38",
+      "fin": "14:57",
       "realisable": true
      },
      "etapes": [
@@ -1993,43 +2578,135 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 174,
-       "min": 190,
-       "usd": 0,
+       "min": 417,
+       "usd": 261,
        "visite_min": 90,
-       "arrivee": "09:40",
-       "depart": "11:10",
+       "arrivee": "13:27",
+       "depart": "14:57",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 174,
+      "usd": 261,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 11,
+     "date": "2027-01-21",
+     "date_lisible": "jeu. 21 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 374,
+      "total": 464,
+      "max": 540,
+      "fin": "14:14",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
+       "id": "Q2091650",
+       "nom": "grottes de Viangxai",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 156,
+       "min": 374,
+       "usd": 234,
+       "visite_min": 90,
+       "arrivee": "12:44",
+       "depart": "14:14",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 156,
+      "usd": 234,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 12,
+     "date": "2027-01-22",
+     "date_lisible": "ven. 22 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 217,
+      "total": 307,
+      "max": 540,
+      "fin": "11:37",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q27922296",
+       "nom": "grotte de Tam Pa Ling",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 91,
+       "min": 217,
+       "usd": 136,
+       "visite_min": 90,
+       "arrivee": "10:07",
+       "depart": "11:37",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 91,
+      "usd": 136,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 13,
+     "date": "2027-01-23",
+     "date_lisible": "sam. 23 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 259,
+      "total": 349,
+      "max": 540,
+      "fin": "12:19",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
        "id": "Q7687776",
        "nom": "Tat Sae Waterfalls",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 108,
-       "min": 118,
-       "usd": 0,
+       "min": 259,
+       "usd": 162,
        "visite_min": 90,
-       "arrivee": "13:08",
-       "depart": "14:38",
+       "arrivee": "10:49",
+       "depart": "12:19",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 282,
-      "usd": 0,
-      "etapes": 2
+      "km": 108,
+      "usd": 162,
+      "etapes": 1
      }
     },
     {
-     "jour": 8,
+     "jour": 14,
+     "date": "2027-01-24",
+     "date_lisible": "dim. 24 janv.",
      "budget_min": {
       "visite": 180,
-      "trajet": 153,
-      "total": 333,
+      "trajet": 338,
+      "total": 517,
       "max": 540,
-      "fin": "12:03",
+      "fin": "15:08",
       "realisable": true
      },
      "etapes": [
@@ -2041,11 +2718,11 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 118,
-       "min": 128,
-       "usd": 0,
+       "min": 283,
+       "usd": 177,
        "visite_min": 90,
-       "arrivee": "08:38",
-       "depart": "10:08",
+       "arrivee": "11:13",
+       "depart": "12:43",
        "cat": "temple"
       },
       {
@@ -2056,98 +2733,55 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 23,
-       "min": 25,
-       "usd": 0,
+       "min": 55,
+       "usd": 34,
        "visite_min": 90,
-       "arrivee": "10:33",
-       "depart": "12:03",
+       "arrivee": "13:38",
+       "depart": "15:08",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 141,
-      "usd": 0,
-      "etapes": 2
-     }
-    },
-    {
-     "jour": 9,
-     "budget_min": {
-      "visite": 165,
-      "trajet": 314,
-      "total": 479,
-      "max": 540,
-      "fin": "14:29",
-      "realisable": true
-     },
-     "etapes": [
-      {
-       "rang": 1,
-       "id": "Q6695002",
-       "nom": "Luang Namtha Museum",
-       "tier": "A",
-       "depuis": null,
-       "mode": "non_routable",
-       "km": 152,
-       "min": 166,
-       "usd": 0,
-       "visite_min": 75,
-       "arrivee": "09:16",
-       "depart": "10:31",
-       "cat": "musee"
-      },
-      {
-       "rang": 2,
-       "id": "Q2671098",
-       "nom": "grottes de Pak Ou",
-       "tier": "B",
-       "depuis": null,
-       "mode": "non_routable",
-       "km": 135,
-       "min": 148,
-       "usd": 0,
-       "visite_min": 90,
-       "arrivee": "12:59",
-       "depart": "14:29",
-       "cat": "patrimoine"
-      }
-     ],
-     "totaux": {
-      "km": 287,
-      "usd": 0,
+      "usd": 211,
       "etapes": 2
      }
     }
    ]
   },
   {
-   "id": "economique-6",
+   "id": "economique-12",
    "profil": "economique",
-   "jours": 6,
-   "jours_calendrier": 8,
-   "couverture": 60.3,
-   "manquants": 13,
+   "jours": 12,
+   "jours_calendrier": 13,
+   "couverture": 68.5,
+   "manquants": 10,
    "complet": false,
-   "usd": 0,
-   "km": 2741,
-   "temps_h": 53.7,
-   "etapes": 13,
+   "usd": 4482,
+   "km": 2989,
+   "temps_h": 98.7,
+   "etapes": 16,
    "A": 6,
-   "B": 7,
+   "B": 10,
    "modes": [
     "non_routable",
     "pedestrian"
    ],
+   "non_routables": 15,
+   "taux_non_routable": 0.938,
+   "executable": false,
    "jours_detail": [
     {
      "jour": 1,
+     "date": "2027-01-11",
+     "date_lisible": "lun. 11 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 323,
-      "total": 503,
+      "visite": 90,
+      "trajet": 709,
+      "total": 799,
       "max": 540,
-      "fin": "14:53",
-      "realisable": true
+      "fin": "19:49",
+      "realisable": false
      },
      "etapes": [
       {
@@ -2158,15 +2792,35 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 296,
-       "min": 322,
-       "usd": 0,
+       "min": 709,
+       "usd": 443,
        "visite_min": 90,
-       "arrivee": "11:52",
-       "depart": "13:22",
+       "arrivee": "18:19",
+       "depart": "19:49",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 296,
+      "usd": 443,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 2,
+     "date": "2027-01-12",
+     "date_lisible": "mar. 12 janv.",
+     "budget_min": {
+      "visite": 270,
+      "trajet": 259,
+      "total": 529,
+      "max": 540,
+      "fin": "15:19",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "osm:node/427599195",
        "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
        "tier": "B",
@@ -2176,59 +2830,58 @@
        "min": 1,
        "usd": 0,
        "visite_min": 90,
-       "arrivee": "13:23",
-       "depart": "14:53",
+       "arrivee": "06:31",
+       "depart": "08:01",
        "cat": "patrimoine"
-      }
-     ],
-     "totaux": {
-      "km": 296,
-      "usd": 0,
-      "etapes": 2
-     }
-    },
-    {
-     "jour": 2,
-     "budget_min": {
-      "visite": 90,
-      "trajet": 103,
-      "total": 193,
-      "max": 540,
-      "fin": "09:43",
-      "realisable": true
-     },
-     "etapes": [
+      },
       {
-       "rang": 1,
+       "rang": 2,
        "id": "Q4018500",
        "nom": "Oum Moung",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 95,
-       "min": 103,
-       "usd": 0,
+       "min": 227,
+       "usd": 142,
        "visite_min": 90,
-       "arrivee": "08:13",
-       "depart": "09:43",
+       "arrivee": "11:48",
+       "depart": "13:18",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 3,
+       "id": "Q3888860",
+       "nom": "Champasak cultural landscape",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 13,
+       "min": 31,
+       "usd": 19,
+       "visite_min": 90,
+       "arrivee": "13:49",
+       "depart": "15:19",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 95,
-      "usd": 0,
-      "etapes": 1
+      "km": 108,
+      "usd": 161,
+      "etapes": 3
      }
     },
     {
      "jour": 3,
+     "date": "2027-01-13",
+     "date_lisible": "mer. 13 janv.",
      "budget_min": {
       "visite": 150,
-      "trajet": 434,
-      "total": 584,
+      "trajet": 955,
+      "total": 1105,
       "max": 540,
-      "fin": "16:14",
-      "realisable": true
+      "fin": "24:55",
+      "realisable": false
      },
      "etapes": [
       {
@@ -2239,28 +2892,30 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 398,
-       "min": 434,
-       "usd": 0,
+       "min": 955,
+       "usd": 597,
        "visite_min": 150,
-       "arrivee": "13:44",
-       "depart": "16:14",
+       "arrivee": "22:25",
+       "depart": "00:55",
        "cat": "nature"
       }
      ],
      "totaux": {
       "km": 398,
-      "usd": 0,
+      "usd": 597,
       "etapes": 1
      }
     },
     {
      "jour": 4,
+     "date": "2027-01-14",
+     "date_lisible": "jeu. 14 janv.",
      "budget_min": {
       "visite": 90,
-      "trajet": 26,
-      "total": 116,
+      "trajet": 59,
+      "total": 149,
       "max": 540,
-      "fin": "08:26",
+      "fin": "08:59",
       "realisable": true
      },
      "etapes": [
@@ -2272,29 +2927,66 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 24,
-       "min": 26,
-       "usd": 0,
+       "min": 59,
+       "usd": 37,
        "visite_min": 90,
-       "arrivee": "06:56",
-       "depart": "08:26",
+       "arrivee": "07:29",
+       "depart": "08:59",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 24,
-      "usd": 0,
+      "usd": 37,
       "etapes": 1
      }
     },
     {
      "jour": 5,
+     "date": "2027-01-15",
+     "date_lisible": "ven. 15 janv.",
      "budget_min": {
       "visite": 90,
-      "trajet": 394,
-      "total": 484,
+      "trajet": 326,
+      "total": 416,
       "max": 540,
-      "fin": "14:34",
+      "fin": "13:26",
       "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7709772",
+       "nom": "ຖ້ຳກອງລໍ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 136,
+       "min": 326,
+       "usd": 204,
+       "visite_min": 90,
+       "arrivee": "11:56",
+       "depart": "13:26",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 136,
+      "usd": 204,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 6,
+     "date": "2027-01-16",
+     "date_lisible": "sam. 16 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 866,
+      "total": 956,
+      "max": 540,
+      "fin": "22:26",
+      "realisable": false
      },
      "etapes": [
       {
@@ -2305,28 +2997,30 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 361,
-       "min": 394,
-       "usd": 0,
+       "min": 866,
+       "usd": 541,
        "visite_min": 90,
-       "arrivee": "13:04",
-       "depart": "14:34",
+       "arrivee": "20:56",
+       "depart": "22:26",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 361,
-      "usd": 0,
+      "usd": 541,
       "etapes": 1
      }
     },
     {
-     "jour": 6,
+     "jour": 7,
+     "date": "2027-01-17",
+     "date_lisible": "dim. 17 janv.",
      "budget_min": {
-      "visite": 255,
-      "trajet": 199,
-      "total": 454,
+      "visite": 75,
+      "trajet": 43,
+      "total": 118,
       "max": 540,
-      "fin": "14:04",
+      "fin": "08:28",
       "realisable": true
      },
      "etapes": [
@@ -2338,58 +3032,100 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 18,
-       "min": 19,
-       "usd": 0,
+       "min": 43,
+       "usd": 26,
        "visite_min": 75,
-       "arrivee": "06:49",
-       "depart": "08:04",
+       "arrivee": "07:13",
+       "depart": "08:28",
        "cat": "musee"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 18,
+      "usd": 26,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 8,
+     "date": "2027-01-18",
+     "date_lisible": "lun. 18 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 383,
+      "total": 473,
+      "max": 540,
+      "fin": "14:23",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "osm:node/5370234791",
        "nom": "Jars",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
-       "km": 151,
-       "min": 164,
-       "usd": 0,
+       "km": 160,
+       "min": 383,
+       "usd": 239,
        "visite_min": 90,
-       "arrivee": "10:48",
-       "depart": "12:18",
+       "arrivee": "12:53",
+       "depart": "14:23",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 160,
+      "usd": 239,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 9,
+     "date": "2027-01-19",
+     "date_lisible": "mar. 19 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 35,
+      "total": 125,
+      "max": 540,
+      "fin": "08:35",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 3,
+       "rang": 1,
        "id": "osm:node/259055962",
        "nom": "ທົ່ງໄຫຫີນ",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 14,
-       "min": 16,
-       "usd": 0,
+       "min": 35,
+       "usd": 22,
        "visite_min": 90,
-       "arrivee": "12:34",
-       "depart": "14:04",
+       "arrivee": "07:05",
+       "depart": "08:35",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 183,
-      "usd": 0,
-      "etapes": 3
+      "km": 14,
+      "usd": 22,
+      "etapes": 1
      }
     },
     {
-     "jour": 7,
+     "jour": 10,
+     "date": "2027-01-20",
+     "date_lisible": "mer. 20 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 308,
-      "total": 487,
+      "visite": 90,
+      "trajet": 417,
+      "total": 507,
       "max": 540,
-      "fin": "14:38",
+      "fin": "14:57",
       "realisable": true
      },
      "etapes": [
@@ -2401,43 +3137,100 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 174,
-       "min": 190,
-       "usd": 0,
+       "min": 417,
+       "usd": 261,
        "visite_min": 90,
-       "arrivee": "09:40",
-       "depart": "11:10",
+       "arrivee": "13:27",
+       "depart": "14:57",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 174,
+      "usd": 261,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 11,
+     "date": "2027-01-21",
+     "date_lisible": "jeu. 21 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 217,
+      "total": 307,
+      "max": 540,
+      "fin": "11:37",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
+       "id": "Q27922296",
+       "nom": "grotte de Tam Pa Ling",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 91,
+       "min": 217,
+       "usd": 136,
+       "visite_min": 90,
+       "arrivee": "10:07",
+       "depart": "11:37",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 91,
+      "usd": 136,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 12,
+     "date": "2027-01-22",
+     "date_lisible": "ven. 22 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 259,
+      "total": 349,
+      "max": 540,
+      "fin": "12:19",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
        "id": "Q7687776",
        "nom": "Tat Sae Waterfalls",
        "tier": "B",
        "depuis": null,
        "mode": "non_routable",
        "km": 108,
-       "min": 118,
-       "usd": 0,
+       "min": 259,
+       "usd": 162,
        "visite_min": 90,
-       "arrivee": "13:08",
-       "depart": "14:38",
+       "arrivee": "10:49",
+       "depart": "12:19",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 282,
-      "usd": 0,
-      "etapes": 2
+      "km": 108,
+      "usd": 162,
+      "etapes": 1
      }
     },
     {
-     "jour": 8,
+     "jour": 13,
+     "date": "2027-01-23",
+     "date_lisible": "sam. 23 janv.",
      "budget_min": {
       "visite": 180,
-      "trajet": 153,
-      "total": 333,
+      "trajet": 338,
+      "total": 517,
       "max": 540,
-      "fin": "12:03",
+      "fin": "15:08",
       "realisable": true
      },
      "etapes": [
@@ -2449,11 +3242,11 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 118,
-       "min": 128,
-       "usd": 0,
+       "min": 283,
+       "usd": 177,
        "visite_min": 90,
-       "arrivee": "08:38",
-       "depart": "10:08",
+       "arrivee": "11:13",
+       "depart": "12:43",
        "cat": "temple"
       },
       {
@@ -2464,50 +3257,55 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 23,
-       "min": 25,
-       "usd": 0,
+       "min": 55,
+       "usd": 34,
        "visite_min": 90,
-       "arrivee": "10:33",
-       "depart": "12:03",
+       "arrivee": "13:38",
+       "depart": "15:08",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 141,
-      "usd": 0,
+      "usd": 211,
       "etapes": 2
      }
     }
    ]
   },
   {
-   "id": "economique-5",
+   "id": "economique-11",
    "profil": "economique",
-   "jours": 5,
-   "jours_calendrier": 5,
-   "couverture": 35.6,
-   "manquants": 19,
+   "jours": 11,
+   "jours_calendrier": 12,
+   "couverture": 63,
+   "manquants": 12,
    "complet": false,
-   "usd": 0,
-   "km": 2317,
-   "temps_h": 44.8,
-   "etapes": 7,
-   "A": 4,
-   "B": 3,
+   "usd": 4327,
+   "km": 2886,
+   "temps_h": 90.7,
+   "etapes": 14,
+   "A": 6,
+   "B": 8,
    "modes": [
     "non_routable",
     "pedestrian"
    ],
+   "non_routables": 13,
+   "taux_non_routable": 0.929,
+   "executable": false,
    "jours_detail": [
     {
      "jour": 1,
+     "date": "2027-01-11",
+     "date_lisible": "lun. 11 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 323,
-      "total": 503,
+      "visite": 90,
+      "trajet": 709,
+      "total": 799,
       "max": 540,
-      "fin": "14:53",
-      "realisable": true
+      "fin": "19:49",
+      "realisable": false
      },
      "etapes": [
       {
@@ -2518,15 +3316,35 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 296,
-       "min": 322,
-       "usd": 0,
+       "min": 709,
+       "usd": 443,
        "visite_min": 90,
-       "arrivee": "11:52",
-       "depart": "13:22",
+       "arrivee": "18:19",
+       "depart": "19:49",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 296,
+      "usd": 443,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 2,
+     "date": "2027-01-12",
+     "date_lisible": "mar. 12 janv.",
+     "budget_min": {
+      "visite": 180,
+      "trajet": 228,
+      "total": 408,
+      "max": 540,
+      "fin": "13:18",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "osm:node/427599195",
        "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
        "tier": "B",
@@ -2536,26 +3354,43 @@
        "min": 1,
        "usd": 0,
        "visite_min": 90,
-       "arrivee": "13:23",
-       "depart": "14:53",
+       "arrivee": "06:31",
+       "depart": "08:01",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q4018500",
+       "nom": "Oum Moung",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 95,
+       "min": 227,
+       "usd": 142,
+       "visite_min": 90,
+       "arrivee": "11:48",
+       "depart": "13:18",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 296,
-      "usd": 0,
+      "km": 95,
+      "usd": 142,
       "etapes": 2
      }
     },
     {
-     "jour": 2,
+     "jour": 3,
+     "date": "2027-01-13",
+     "date_lisible": "mer. 13 janv.",
      "budget_min": {
       "visite": 150,
-      "trajet": 434,
-      "total": 584,
+      "trajet": 955,
+      "total": 1105,
       "max": 540,
-      "fin": "16:14",
-      "realisable": true
+      "fin": "24:55",
+      "realisable": false
      },
      "etapes": [
       {
@@ -2566,29 +3401,101 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 398,
-       "min": 434,
-       "usd": 0,
+       "min": 955,
+       "usd": 597,
        "visite_min": 150,
-       "arrivee": "13:44",
-       "depart": "16:14",
+       "arrivee": "22:25",
+       "depart": "00:55",
        "cat": "nature"
       }
      ],
      "totaux": {
       "km": 398,
-      "usd": 0,
+      "usd": 597,
       "etapes": 1
      }
     },
     {
-     "jour": 3,
+     "jour": 4,
+     "date": "2027-01-14",
+     "date_lisible": "jeu. 14 janv.",
      "budget_min": {
       "visite": 90,
-      "trajet": 394,
-      "total": 484,
+      "trajet": 59,
+      "total": 149,
       "max": 540,
-      "fin": "14:34",
+      "fin": "08:59",
       "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q5765542",
+       "nom": "Hin Nam No National Protected Area",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 24,
+       "min": 59,
+       "usd": 37,
+       "visite_min": 90,
+       "arrivee": "07:29",
+       "depart": "08:59",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 24,
+      "usd": 37,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 5,
+     "date": "2027-01-15",
+     "date_lisible": "ven. 15 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 326,
+      "total": 416,
+      "max": 540,
+      "fin": "13:26",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7709772",
+       "nom": "ຖ້ຳກອງລໍ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 136,
+       "min": 326,
+       "usd": 204,
+       "visite_min": 90,
+       "arrivee": "11:56",
+       "depart": "13:26",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 136,
+      "usd": 204,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 6,
+     "date": "2027-01-16",
+     "date_lisible": "sam. 16 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 866,
+      "total": 956,
+      "max": 540,
+      "fin": "22:26",
+      "realisable": false
      },
      "etapes": [
       {
@@ -2599,28 +3506,30 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 361,
-       "min": 394,
-       "usd": 0,
+       "min": 866,
+       "usd": 541,
        "visite_min": 90,
-       "arrivee": "13:04",
-       "depart": "14:34",
+       "arrivee": "20:56",
+       "depart": "22:26",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 361,
-      "usd": 0,
+      "usd": 541,
       "etapes": 1
      }
     },
     {
-     "jour": 4,
+     "jour": 7,
+     "date": "2027-01-17",
+     "date_lisible": "dim. 17 janv.",
      "budget_min": {
-      "visite": 165,
-      "trajet": 209,
-      "total": 374,
+      "visite": 75,
+      "trajet": 43,
+      "total": 118,
       "max": 540,
-      "fin": "12:44",
+      "fin": "08:28",
       "realisable": true
      },
      "etapes": [
@@ -2632,43 +3541,135 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 18,
-       "min": 19,
-       "usd": 0,
+       "min": 43,
+       "usd": 26,
        "visite_min": 75,
-       "arrivee": "06:49",
-       "depart": "08:04",
+       "arrivee": "07:13",
+       "depart": "08:28",
        "cat": "musee"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 18,
+      "usd": 26,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 8,
+     "date": "2027-01-18",
+     "date_lisible": "lun. 18 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 383,
+      "total": 473,
+      "max": 540,
+      "fin": "14:23",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
+       "id": "osm:node/5370234791",
+       "nom": "Jars",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 160,
+       "min": 383,
+       "usd": 239,
+       "visite_min": 90,
+       "arrivee": "12:53",
+       "depart": "14:23",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 160,
+      "usd": 239,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 9,
+     "date": "2027-01-19",
+     "date_lisible": "mar. 19 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 35,
+      "total": 125,
+      "max": 540,
+      "fin": "08:35",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/259055962",
+       "nom": "ທົ່ງໄຫຫີນ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 14,
+       "min": 35,
+       "usd": 22,
+       "visite_min": 90,
+       "arrivee": "07:05",
+       "depart": "08:35",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 14,
+      "usd": 22,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 10,
+     "date": "2027-01-20",
+     "date_lisible": "mer. 20 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 417,
+      "total": 507,
+      "max": 540,
+      "fin": "14:57",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
        "id": "Q870258",
        "nom": "Plaine des Jarres",
        "tier": "A",
        "depuis": null,
        "mode": "non_routable",
        "km": 174,
-       "min": 190,
-       "usd": 0,
+       "min": 417,
+       "usd": 261,
        "visite_min": 90,
-       "arrivee": "11:14",
-       "depart": "12:44",
+       "arrivee": "13:27",
+       "depart": "14:57",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 192,
-      "usd": 0,
-      "etapes": 2
+      "km": 174,
+      "usd": 261,
+      "etapes": 1
      }
     },
     {
-     "jour": 5,
+     "jour": 11,
+     "date": "2027-01-21",
+     "date_lisible": "jeu. 21 janv.",
      "budget_min": {
       "visite": 90,
-      "trajet": 118,
-      "total": 208,
+      "trajet": 259,
+      "total": 349,
       "max": 540,
-      "fin": "09:58",
+      "fin": "12:19",
       "realisable": true
      },
      "etapes": [
@@ -2680,49 +3681,105 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 108,
-       "min": 118,
-       "usd": 0,
+       "min": 259,
+       "usd": 162,
        "visite_min": 90,
-       "arrivee": "08:28",
-       "depart": "09:58",
+       "arrivee": "10:49",
+       "depart": "12:19",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 108,
-      "usd": 0,
+      "usd": 162,
       "etapes": 1
+     }
+    },
+    {
+     "jour": 12,
+     "date": "2027-01-22",
+     "date_lisible": "ven. 22 janv.",
+     "budget_min": {
+      "visite": 180,
+      "trajet": 338,
+      "total": 517,
+      "max": 540,
+      "fin": "15:08",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7972957",
+       "nom": "Wat Sen",
+       "tier": "A",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 118,
+       "min": 283,
+       "usd": 177,
+       "visite_min": 90,
+       "arrivee": "11:13",
+       "depart": "12:43",
+       "cat": "temple"
+      },
+      {
+       "rang": 2,
+       "id": "Q2584261",
+       "nom": "chutes de Kouang Si",
+       "tier": "A",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 23,
+       "min": 55,
+       "usd": 34,
+       "visite_min": 90,
+       "arrivee": "13:38",
+       "depart": "15:08",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 141,
+      "usd": 211,
+      "etapes": 2
      }
     }
    ]
   },
   {
-   "id": "economique-4",
+   "id": "economique-10",
    "profil": "economique",
-   "jours": 4,
-   "jours_calendrier": 2,
-   "couverture": 13.7,
-   "manquants": 24,
+   "jours": 10,
+   "jours_calendrier": 10,
+   "couverture": 46.6,
+   "manquants": 15,
    "complet": false,
-   "usd": 0,
-   "km": 1373,
-   "temps_h": 29,
-   "etapes": 2,
-   "A": 2,
-   "B": 0,
+   "usd": 3916,
+   "km": 2611,
+   "temps_h": 85.4,
+   "etapes": 11,
+   "A": 4,
+   "B": 7,
    "modes": [
-    "non_routable"
+    "non_routable",
+    "pedestrian"
    ],
+   "non_routables": 10,
+   "taux_non_routable": 0.909,
+   "executable": false,
    "jours_detail": [
     {
      "jour": 1,
+     "date": "2027-01-11",
+     "date_lisible": "lun. 11 janv.",
      "budget_min": {
       "visite": 90,
-      "trajet": 322,
-      "total": 412,
+      "trajet": 709,
+      "total": 799,
       "max": 540,
-      "fin": "13:22",
-      "realisable": true
+      "fin": "19:49",
+      "realisable": false
      },
      "etapes": [
       {
@@ -2733,29 +3790,81 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 296,
-       "min": 322,
-       "usd": 0,
+       "min": 709,
+       "usd": 443,
        "visite_min": 90,
-       "arrivee": "11:52",
-       "depart": "13:22",
+       "arrivee": "18:19",
+       "depart": "19:49",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
       "km": 296,
-      "usd": 0,
+      "usd": 443,
       "etapes": 1
      }
     },
     {
      "jour": 2,
+     "date": "2027-01-12",
+     "date_lisible": "mar. 12 janv.",
+     "budget_min": {
+      "visite": 180,
+      "trajet": 228,
+      "total": 408,
+      "max": 540,
+      "fin": "13:18",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/427599195",
+       "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "pedestrian",
+       "km": 0,
+       "min": 1,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "06:31",
+       "depart": "08:01",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q4018500",
+       "nom": "Oum Moung",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 95,
+       "min": 227,
+       "usd": 142,
+       "visite_min": 90,
+       "arrivee": "11:48",
+       "depart": "13:18",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 95,
+      "usd": 142,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 3,
+     "date": "2027-01-13",
+     "date_lisible": "mer. 13 janv.",
      "budget_min": {
       "visite": 150,
-      "trajet": 434,
-      "total": 584,
+      "trajet": 955,
+      "total": 1105,
       "max": 540,
-      "fin": "16:14",
-      "realisable": true
+      "fin": "24:55",
+      "realisable": false
      },
      "etapes": [
       {
@@ -2766,50 +3875,300 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 398,
-       "min": 434,
-       "usd": 0,
+       "min": 955,
+       "usd": 597,
        "visite_min": 150,
-       "arrivee": "13:44",
-       "depart": "16:14",
+       "arrivee": "22:25",
+       "depart": "00:55",
        "cat": "nature"
       }
      ],
      "totaux": {
       "km": 398,
-      "usd": 0,
+      "usd": 597,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 4,
+     "date": "2027-01-14",
+     "date_lisible": "jeu. 14 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 59,
+      "total": 149,
+      "max": 540,
+      "fin": "08:59",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q5765542",
+       "nom": "Hin Nam No National Protected Area",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 24,
+       "min": 59,
+       "usd": 37,
+       "visite_min": 90,
+       "arrivee": "07:29",
+       "depart": "08:59",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 24,
+      "usd": 37,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 5,
+     "date": "2027-01-15",
+     "date_lisible": "ven. 15 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 866,
+      "total": 956,
+      "max": 540,
+      "fin": "22:26",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q655853",
+       "nom": "parc du Bouddha",
+       "tier": "A",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 361,
+       "min": 866,
+       "usd": 541,
+       "visite_min": 90,
+       "arrivee": "20:56",
+       "depart": "22:26",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 361,
+      "usd": 541,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 6,
+     "date": "2027-01-16",
+     "date_lisible": "sam. 16 janv.",
+     "budget_min": {
+      "visite": 75,
+      "trajet": 43,
+      "total": 118,
+      "max": 540,
+      "fin": "08:28",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q132576608",
+       "nom": "Vientiane Museum of Contemporary Arts",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 18,
+       "min": 43,
+       "usd": 26,
+       "visite_min": 75,
+       "arrivee": "07:13",
+       "depart": "08:28",
+       "cat": "musee"
+      }
+     ],
+     "totaux": {
+      "km": 18,
+      "usd": 26,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 7,
+     "date": "2027-01-17",
+     "date_lisible": "dim. 17 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 383,
+      "total": 473,
+      "max": 540,
+      "fin": "14:23",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/5370234791",
+       "nom": "Jars",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 160,
+       "min": 383,
+       "usd": 239,
+       "visite_min": 90,
+       "arrivee": "12:53",
+       "depart": "14:23",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 160,
+      "usd": 239,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 8,
+     "date": "2027-01-18",
+     "date_lisible": "lun. 18 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 35,
+      "total": 125,
+      "max": 540,
+      "fin": "08:35",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/259055962",
+       "nom": "ທົ່ງໄຫຫີນ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 14,
+       "min": 35,
+       "usd": 22,
+       "visite_min": 90,
+       "arrivee": "07:05",
+       "depart": "08:35",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 14,
+      "usd": 22,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 9,
+     "date": "2027-01-19",
+     "date_lisible": "mar. 19 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 417,
+      "total": 507,
+      "max": 540,
+      "fin": "14:57",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q870258",
+       "nom": "Plaine des Jarres",
+       "tier": "A",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 174,
+       "min": 417,
+       "usd": 261,
+       "visite_min": 90,
+       "arrivee": "13:27",
+       "depart": "14:57",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 174,
+      "usd": 261,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 10,
+     "date": "2027-01-20",
+     "date_lisible": "mer. 20 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 259,
+      "total": 349,
+      "max": 540,
+      "fin": "12:19",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7687776",
+       "nom": "Tat Sae Waterfalls",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 108,
+       "min": 259,
+       "usd": 162,
+       "visite_min": 90,
+       "arrivee": "10:49",
+       "depart": "12:19",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 108,
+      "usd": 162,
       "etapes": 1
      }
     }
    ]
   },
   {
-   "id": "economique-3",
+   "id": "economique-9",
    "profil": "economique",
-   "jours": 3,
-   "jours_calendrier": 1,
-   "couverture": 9.6,
-   "manquants": 24,
+   "jours": 9,
+   "jours_calendrier": 7,
+   "couverture": 38.4,
+   "manquants": 18,
    "complet": false,
-   "usd": 0,
-   "km": 591,
-   "temps_h": 13.8,
-   "etapes": 2,
-   "A": 1,
-   "B": 1,
+   "usd": 3587,
+   "km": 2392,
+   "temps_h": 79.4,
+   "etapes": 8,
+   "A": 4,
+   "B": 4,
    "modes": [
     "non_routable",
     "pedestrian"
    ],
+   "non_routables": 7,
+   "taux_non_routable": 0.875,
+   "executable": false,
    "jours_detail": [
     {
      "jour": 1,
+     "date": "2027-01-11",
+     "date_lisible": "lun. 11 janv.",
      "budget_min": {
-      "visite": 180,
-      "trajet": 323,
-      "total": 503,
+      "visite": 90,
+      "trajet": 709,
+      "total": 799,
       "max": 540,
-      "fin": "14:53",
-      "realisable": true
+      "fin": "19:49",
+      "realisable": false
      },
      "etapes": [
       {
@@ -2820,15 +4179,35 @@
        "depuis": null,
        "mode": "non_routable",
        "km": 296,
-       "min": 322,
-       "usd": 0,
+       "min": 709,
+       "usd": 443,
        "visite_min": 90,
-       "arrivee": "11:52",
-       "depart": "13:22",
+       "arrivee": "18:19",
+       "depart": "19:49",
        "cat": "patrimoine"
-      },
+      }
+     ],
+     "totaux": {
+      "km": 296,
+      "usd": 443,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 2,
+     "date": "2027-01-12",
+     "date_lisible": "mar. 12 janv.",
+     "budget_min": {
+      "visite": 180,
+      "trajet": 228,
+      "total": 408,
+      "max": 540,
+      "fin": "13:18",
+      "realisable": true
+     },
+     "etapes": [
       {
-       "rang": 2,
+       "rang": 1,
        "id": "osm:node/427599195",
        "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
        "tier": "B",
@@ -2838,15 +4217,205 @@
        "min": 1,
        "usd": 0,
        "visite_min": 90,
-       "arrivee": "13:23",
-       "depart": "14:53",
+       "arrivee": "06:31",
+       "depart": "08:01",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q4018500",
+       "nom": "Oum Moung",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 95,
+       "min": 227,
+       "usd": 142,
+       "visite_min": 90,
+       "arrivee": "11:48",
+       "depart": "13:18",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 296,
-      "usd": 0,
+      "km": 95,
+      "usd": 142,
       "etapes": 2
+     }
+    },
+    {
+     "jour": 3,
+     "date": "2027-01-13",
+     "date_lisible": "mer. 13 janv.",
+     "budget_min": {
+      "visite": 150,
+      "trajet": 955,
+      "total": 1105,
+      "max": 540,
+      "fin": "24:55",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q23513",
+       "nom": "parc national de Phong Nha-Kẻ Bàng",
+       "tier": "A",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 398,
+       "min": 955,
+       "usd": 597,
+       "visite_min": 150,
+       "arrivee": "22:25",
+       "depart": "00:55",
+       "cat": "nature"
+      }
+     ],
+     "totaux": {
+      "km": 398,
+      "usd": 597,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 4,
+     "date": "2027-01-14",
+     "date_lisible": "jeu. 14 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 866,
+      "total": 956,
+      "max": 540,
+      "fin": "22:26",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q655853",
+       "nom": "parc du Bouddha",
+       "tier": "A",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 361,
+       "min": 866,
+       "usd": 541,
+       "visite_min": 90,
+       "arrivee": "20:56",
+       "depart": "22:26",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 361,
+      "usd": 541,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 5,
+     "date": "2027-01-15",
+     "date_lisible": "ven. 15 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 383,
+      "total": 473,
+      "max": 540,
+      "fin": "14:23",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/5370234791",
+       "nom": "Jars",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 160,
+       "min": 383,
+       "usd": 239,
+       "visite_min": 90,
+       "arrivee": "12:53",
+       "depart": "14:23",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 160,
+      "usd": 239,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 6,
+     "date": "2027-01-16",
+     "date_lisible": "sam. 16 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 35,
+      "total": 125,
+      "max": 540,
+      "fin": "08:35",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/259055962",
+       "nom": "ທົ່ງໄຫຫີນ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 14,
+       "min": 35,
+       "usd": 22,
+       "visite_min": 90,
+       "arrivee": "07:05",
+       "depart": "08:35",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 14,
+      "usd": 22,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 7,
+     "date": "2027-01-17",
+     "date_lisible": "dim. 17 janv.",
+     "budget_min": {
+      "visite": 90,
+      "trajet": 417,
+      "total": 507,
+      "max": 540,
+      "fin": "14:57",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q870258",
+       "nom": "Plaine des Jarres",
+       "tier": "A",
+       "depuis": null,
+       "mode": "non_routable",
+       "km": 174,
+       "min": 417,
+       "usd": 261,
+       "visite_min": 90,
+       "arrivee": "13:27",
+       "depart": "14:57",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 174,
+      "usd": 261,
+      "etapes": 1
      }
     }
    ]

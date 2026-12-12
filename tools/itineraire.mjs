@@ -132,6 +132,23 @@ export function trajet(a, b, { profil = 'rapide', matrices = {}, hubs = null } =
     }
   }
 
+  // Bus interurbain sans corridor curé : le bus suit la route, donc la matrice voiture donne
+  // une géométrie et un temps crédibles. On le déclare comme estimation sur réseau routier,
+  // jamais comme une mesure — mais le tracé suit enfin les routes.
+  if (!options.length && p.modes.some((m) => m.startsWith('bus'))) {
+    const m = matrices.auto;
+    if (m && Number.isInteger(a.i) && Number.isInteger(b.i) && m[a.i]?.[b.i] && vol >= 15) {
+      const { km, s: sec } = m[a.i][b.i];
+      return {
+        mode: 'bus',
+        km,
+        h: (sec / 3600) * 1.35,
+        usd: Math.max(2, km * 0.03),
+        source: 'réseau routier, horaire type (estimation)',
+      };
+    }
+  }
+
   // à moins de 5 km, la marche reste une option même sans matrice : personne n'a besoin
   // d'un itinéraire routier pour traverser un village, et un segment court en ligne droite
   // ne trompe personne sur la nature du trajet
@@ -152,8 +169,10 @@ export function trajet(a, b, { profil = 'rapide', matrices = {}, hubs = null } =
     return {
       mode: 'non_routable',
       km: vol,
-      h: vol / 55,
-      usd: 0,
+      // coût volontairement dissuasif : une liaison qu'on ne sait pas router doit être
+      // choisie en dernier recours, sinon le plan se remplit de segments non exécutables
+      h: vol / 25,
+      usd: vol * 1.5,
       source: 'aucun mode viable — passer par un hub',
       nonRoutable: true,
     };
