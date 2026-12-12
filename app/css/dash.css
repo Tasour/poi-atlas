@@ -440,3 +440,103 @@ body.dash > .nav-app {
     animation: none !important;
   }
 }
+
+/* Panneaux du tableau de bord : lancer, publier, journal.
+   Ils recouvrent les graphes au lieu de les cacher — on garde le contexte. */
+.panneau {
+  width: min(460px, calc(100vw - 32px));
+  padding: var(--e4);
+  color: var(--encre);
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-radius: var(--r2);
+}
+
+.panneau-large {
+  width: min(760px, calc(100vw - 32px));
+}
+
+.panneau::backdrop {
+  background: var(--voile);
+}
+
+.panneau h2 {
+  margin: 0 0 var(--e3);
+  font-size: 1rem;
+}
+
+.panneau-form label,
+.panneau-filtre {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e2);
+  margin-bottom: var(--e2);
+  font-size: 0.85rem;
+}
+
+.panneau-form input,
+.panneau-form select,
+.panneau-filtre input {
+  min-height: var(--tap-min);
+  padding: 0 var(--e2);
+  font: inherit;
+  color: var(--encre);
+  background: var(--fond);
+  border: 1px solid var(--bord);
+  border-radius: 8px;
+}
+
+.panneau menu {
+  display: flex;
+  gap: var(--e2);
+  justify-content: flex-end;
+  margin: var(--e3) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.panneau button {
+  min-height: var(--tap-min);
+  padding: 0 var(--e3);
+  font: inherit;
+  color: var(--encre);
+  background: var(--fond);
+  border: 1px solid var(--bord);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.panneau button.principal {
+  color: var(--surface);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.panneau-note {
+  margin: var(--e2) 0 0;
+  font-size: 0.78rem;
+  color: var(--encre-doux);
+}
+
+.panneau-etapes {
+  margin: 0;
+  padding-left: 1.2rem;
+  font-size: 0.85rem;
+  line-height: 1.9;
+}
+
+.panneau-journal {
+  max-height: 46vh;
+  overflow: auto;
+  padding: var(--e2);
+  font-size: 0.72rem;
+  line-height: 1.5;
+  background: var(--fond);
+  border: 1px solid var(--bord);
+  border-radius: 8px;
+  white-space: pre-wrap;
+}
+
+.panneau-etapes li[data-etat='fait'] { color: var(--succes); }
+.panneau-etapes li[data-etat='attente'] { color: var(--encre-doux); }

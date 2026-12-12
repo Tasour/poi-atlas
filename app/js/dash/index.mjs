@@ -610,6 +610,131 @@ document.addEventListener('visibilitychange', () => {
 // le thème peut changer : les graphes lisent des tokens, donc on redessine
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => rendreTout());
 
+/**
+ * Trois panneaux : lancer, publier, journal.
+ * Les deux premiers n'existent qu'en local — sur le site publié il n'y a pas de serveur
+ * pour lancer une collecte, et un bouton inerte serait un mensonge.
+ */
+const local = globalThis.__POI_ATLAS_LOCAL__ === true;
+
+function fermerAuClicExterieur(dialogue) {
+  dialogue?.addEventListener('click', (e) => {
+    if (e.target === dialogue) dialogue.close();
+  });
+  dialogue?.querySelector('[data-fermer]')?.addEventListener('click', () => dialogue.close());
+}
+
+const panneauLancer = document.getElementById('p-lancer');
+const panneauPublier = document.getElementById('p-publier');
+const panneauJournal = document.getElementById('p-journal');
+for (const d of [panneauLancer, panneauPublier, panneauJournal]) fermerAuClicExterieur(d);
+
+$('#btn-lancer').hidden = !local;
+$('#btn-publier').hidden = !local;
+$('#btn-lancer')?.addEventListener('click', () => {
+  document.getElementById('l-note').textContent = '';
+  panneauLancer.showModal();
+});
+$('#btn-publier')?.addEventListener('click', () => {
+  document.getElementById('pub-note').textContent = '';
+  panneauPublier.showModal();
+});
+$('#btn-journal')?.addEventListener('click', async () => {
+  panneauJournal.showModal();
+  await chargerJournal();
+});
+
+async function chargerJournal() {
+  const zone = document.getElementById('j-lignes');
+  if (!zone) return;
+  const filtre = (document.getElementById('j-filtre').value ?? '').toLowerCase();
+  try {
+    const id = etat.runId ?? new URLSearchParams(location.search).get('run');
+    if (!id) {
+      zone.textContent = 'Aucune campagne sélectionnée.';
+      return;
+    }
+    const r = await fetch(`/api/events?run=${encodeURIComponent(id)}`);
+    if (!r.ok || !r.headers.get('content-type')?.includes('json')) {
+      zone.textContent = 'Journal disponible seulement en mode local.';
+      return;
+    }
+    const { evenements } = await r.json();
+    const lignes = evenements
+      .slice(-400)
+      .map((e) => {
+        const heure = (e.le ?? '').slice(11, 19);
+        const etage = e.etage ? `${e.etage} ` : '';
+        const detail = e.id ?? e.message ?? e.resume ?? e.statut ?? '';
+        return `${heure} ${e.t} ${etage}${typeof detail === 'object' ? JSON.stringify(detail) : detail}`;
+      })
+      .filter((l) => !filtre || l.toLowerCase().includes(filtre));
+    zone.textContent = lignes.length ? lignes.join('\n') : 'Aucune ligne ne correspond.';
+    zone.scrollTop = zone.scrollHeight;
+  } catch {
+    zone.textContent = 'Journal injoignable.';
+  }
+}
+
+document.getElementById('j-filtre')?.addEventListener('input', () => chargerJournal());
+
+document.getElementById('form-lancer')?.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const note = document.getElementById('l-note');
+  const corps = {
+    slug: document.getElementById('l-slug').value,
+    pages: Number(document.getElementById('l-pages').value) || 400,
+    profondeur: Number(document.getElementById('l-profondeur').value) || 2,
+    delaiParHote: Number(document.getElementById('l-delai').value) || 200,
+    sources: ['wikidata', 'overpass', 'wikivoyage', 'serp'],
+  };
+  note.textContent = 'Lancement…';
+  try {
+    const r = await fetch('/campagne', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(corps),
+    });
+    const d = await r.json();
+    if (!r.ok) {
+      note.textContent = d.erreur ?? 'Lancement refusé.';
+      return;
+    }
+    panneauLancer.close();
+    location.href = `dash.html?run=${encodeURIComponent(d.id)}`;
+  } catch {
+    note.textContent = 'Serveur local injoignable.';
+  }
+});
+
+document.getElementById('lancer-publication')?.addEventListener('click', async () => {
+  const note = document.getElementById('pub-note');
+  const run = etat.runId ?? new URLSearchParams(location.search).get('run');
+  if (!run) {
+    note.textContent = 'Aucune campagne sélectionnée.';
+    return;
+  }
+  note.textContent = 'Publication en cours…';
+  const etapes = ['et-produire', 'et-build', 'et-certificat'];
+  for (const id of etapes) document.getElementById(id).dataset.etat = 'attente';
+  try {
+    const r = await fetch('/publier', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ run }),
+    });
+    const d = await r.json();
+    if (!r.ok) {
+      note.textContent = d.erreur ?? 'Publication refusée.';
+      return;
+    }
+    for (const id of etapes) document.getElementById(id).dataset.etat = 'fait';
+    note.textContent = d.resume ?? 'Publié.';
+  } catch {
+    note.textContent = 'Serveur local injoignable.';
+  }
+});
+
 const run = new URLSearchParams(location.search).get('run');
 $('#btn-pause').hidden = !run;
 await remplirChoixRun();

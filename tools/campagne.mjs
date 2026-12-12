@@ -248,7 +248,9 @@ export async function lancerCampagne({
       const locale = pays.langues.find((l) => !['fr', 'en'].includes(l));
       const kms = await titresLocaux({ ids: notables, langue: locale, cache: join(racine, '.cache', 'pool') });
       if (kms.length) {
-        const urls = kms.map((k) => `https://km.wikipedia.org/wiki/${encodeURIComponent(k.titre.replace(/ /g, '_'))}`);
+        // le domaine suit la **langue demandée** : `km.wikipedia` avec un titre lao renvoyait
+        // 404 sur 404 (mesuré : 19 échecs, 0 page collectée au Laos)
+        const urls = kms.map((k) => `https://${locale}.wikipedia.org/wiki/${encodeURIComponent(k.titre.replace(/ /g, '_'))}`);
         graines = [...graines, ...urls];
         resume.langue_locale = { langue: locale, articles: urls.length };
         journal.log('info', `corpus ${locale} : ${urls.length} articles Wikipédia ajoutés`);

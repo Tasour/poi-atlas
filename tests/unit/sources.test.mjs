@@ -70,3 +70,17 @@ test('le registre retient les requetes et refuse les doublons', async () => {
   enregistrerRequetes(r, ['b', 'c'], { run: 'r2' });
   assert.deepEqual(r.requetes.map((x) => x.requete), ['a', 'b', 'c']);
 });
+
+test('un domaine deja vu ne bloque pas ses autres dossiers', () => {
+  // mesuré : le Laos avait 157 racines connues, toutes de **domaine**, et plus aucune page
+  // n'était visitée — l'expansion ne pouvait rien trouver. Une racine de dossier bloque ce
+  // dossier ; une racine de domaine ne bloque que le domaine lui-même, pas ses articles.
+  const domaineSeul = racineDe('https://exemple.com/');
+  const article = racineDe('https://exemple.com/un-article');
+  const dossier = racineDe('https://exemple.com/laos/nord/temple');
+
+  assert.equal(domaineSeul, 'exemple.com');
+  assert.equal(article, 'exemple.com'); // un article seul ne crée pas un dossier
+  assert.equal(dossier, 'exemple.com/laos');
+  assert.notEqual(dossier, domaineSeul, 'un dossier reste distinct du domaine');
+});

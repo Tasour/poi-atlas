@@ -33,8 +33,59 @@
         <select id="choix-run" class="dash-select"></select>
       </label>
       <div class="dash-actions">
+        <button type="button" class="dash-bouton" id="btn-lancer" hidden>Lancer</button>
+        <button type="button" class="dash-bouton" id="btn-publier" hidden>Publier</button>
+        <button type="button" class="dash-bouton" id="btn-journal">Journal</button>
         <button type="button" class="dash-bouton" id="btn-pause" aria-pressed="false" hidden>Figer</button>
       </div>
+    </header>
+
+    <!-- Trois panneaux, pas six : lancer, publier, journal. Le reste est déjà à l'écran. -->
+    <dialog id="p-lancer" class="panneau" aria-labelledby="t-lancer">
+      <h2 id="t-lancer">Lancer une campagne</h2>
+      <form id="form-lancer" class="panneau-form">
+        <label>Destination
+          <select id="l-slug">
+            <option value="cambodge">Cambodge</option>
+            <option value="thailande">Thaïlande</option>
+            <option value="vietnam">Viêt Nam</option>
+            <option value="laos">Laos</option>
+            <option value="malaisie">Malaisie</option>
+          </select>
+        </label>
+        <label>Pages <input id="l-pages" type="number" min="5" max="6000" value="400" /></label>
+        <label>Profondeur <input id="l-profondeur" type="number" min="1" max="3" value="2" /></label>
+        <label>Délai par hôte (ms) <input id="l-delai" type="number" min="0" max="5000" value="200" /></label>
+        <p class="panneau-note" id="l-note"></p>
+        <menu>
+          <button type="button" value="annuler" data-fermer>Annuler</button>
+          <button type="submit" class="principal">Lancer</button>
+        </menu>
+      </form>
+    </dialog>
+
+    <dialog id="p-publier" class="panneau" aria-labelledby="t-publier">
+      <h2 id="t-publier">Publier la campagne</h2>
+      <ol class="panneau-etapes">
+        <li id="et-produire">produire — master du projet</li>
+        <li id="et-build">build — données, images, KMZ</li>
+        <li id="et-certificat">certificat — ce qui est couvert</li>
+      </ol>
+      <p class="panneau-note" id="pub-note"></p>
+      <menu>
+        <button type="button" value="annuler" data-fermer>Fermer</button>
+        <button type="button" class="principal" id="lancer-publication">Publier</button>
+      </menu>
+    </dialog>
+
+    <dialog id="p-journal" class="panneau panneau-large" aria-labelledby="t-journal">
+      <h2 id="t-journal">Journal du run</h2>
+      <label class="panneau-filtre">Filtrer <input id="j-filtre" type="search" placeholder="corpus, erreur, domaine…" /></label>
+      <pre id="j-lignes" class="panneau-journal" tabindex="0" role="region" aria-label="Lignes du journal"></pre>
+      <menu>
+        <button type="button" value="annuler" data-fermer>Fermer</button>
+      </menu>
+    </dialog>
     </header>
 
     <main class="dash-grille" id="dash-principal">

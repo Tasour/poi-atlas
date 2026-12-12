@@ -3,32 +3,31 @@
  "slug": "laos",
  "plans": [
   {
-   "id": "economique-6",
+   "id": "economique-10",
    "profil": "economique",
-   "jours": 6,
-   "jours_calendrier": 6,
+   "jours": 10,
+   "jours_calendrier": 14,
    "couverture": 100,
    "manquants": 0,
    "complet": true,
-   "usd": 346,
-   "km": 2408,
-   "temps_h": 52.1,
-   "etapes": 10,
-   "A": 4,
-   "B": 6,
+   "usd": 197,
+   "km": 3937,
+   "temps_h": 86.1,
+   "etapes": 26,
+   "A": 7,
+   "B": 19,
    "modes": [
-    "estimation",
-    "auto"
+    "estimation"
    ],
    "jours_detail": [
     {
      "jour": 1,
      "budget_min": {
-      "visite": 90,
-      "trajet": 345,
-      "total": 435,
+      "visite": 180,
+      "trajet": 322,
+      "total": 502,
       "max": 540,
-      "fin": "13:45",
+      "fin": "14:52",
       "realisable": true
      },
      "etapes": [
@@ -38,24 +37,87 @@
        "nom": "chutes de Khone",
        "tier": "A",
        "depuis": null,
-       "mode": "auto",
-       "km": 458,
-       "min": 345,
-       "usd": 249,
+       "mode": "estimation",
+       "km": 296,
+       "min": 322,
+       "usd": 15,
        "visite_min": 90,
-       "arrivee": "12:15",
-       "depart": "13:45",
+       "arrivee": "11:52",
+       "depart": "13:22",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "osm:node/427599195",
+       "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 0,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "13:22",
+       "depart": "14:52",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 458,
-      "usd": 249,
-      "etapes": 1
+      "km": 296,
+      "usd": 15,
+      "etapes": 2
      }
     },
     {
      "jour": 2,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 117,
+      "total": 297,
+      "max": 540,
+      "fin": "11:27",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q4018500",
+       "nom": "Oum Moung",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 95,
+       "min": 103,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "08:13",
+       "depart": "09:43",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q3888860",
+       "nom": "Champasak cultural landscape",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 13,
+       "min": 14,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "09:57",
+       "depart": "11:27",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 108,
+      "usd": 6,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 3,
      "budget_min": {
       "visite": 150,
       "trajet": 434,
@@ -88,13 +150,13 @@
      }
     },
     {
-     "jour": 3,
+     "jour": 4,
      "budget_min": {
-      "visite": 90,
-      "trajet": 26,
-      "total": 116,
+      "visite": 180,
+      "trajet": 174,
+      "total": 355,
       "max": 540,
-      "fin": "08:26",
+      "fin": "12:24",
       "realisable": true
      },
      "etapes": [
@@ -112,22 +174,118 @@
        "arrivee": "06:56",
        "depart": "08:26",
        "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q7709772",
+       "nom": "ຖ້ຳກອງລໍ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 136,
+       "min": 148,
+       "usd": 7,
+       "visite_min": 90,
+       "arrivee": "10:54",
+       "depart": "12:24",
+       "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 24,
-      "usd": 1,
+      "km": 160,
+      "usd": 8,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 5,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 394,
+      "total": 484,
+      "max": 540,
+      "fin": "14:34",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q655853",
+       "nom": "parc du Bouddha",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 361,
+       "min": 394,
+       "usd": 18,
+       "visite_min": 90,
+       "arrivee": "13:04",
+       "depart": "14:34",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 361,
+      "usd": 18,
       "etapes": 1
      }
     },
     {
-     "jour": 4,
+     "jour": 6,
      "budget_min": {
-      "visite": 90,
-      "trajet": 415,
-      "total": 505,
+      "visite": 180,
+      "trajet": 190,
+      "total": 370,
       "max": 540,
-      "fin": "14:55",
+      "fin": "12:40",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/5370234791",
+       "nom": "Jars",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 160,
+       "min": 174,
+       "usd": 8,
+       "visite_min": 90,
+       "arrivee": "09:24",
+       "depart": "10:54",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "osm:node/259055962",
+       "nom": "ທົ່ງໄຫຫີນ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 14,
+       "min": 16,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "11:10",
+       "depart": "12:40",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 174,
+      "usd": 9,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 7,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 360,
+      "total": 539,
+      "max": 540,
+      "fin": "15:30",
       "realisable": true
      },
      "etapes": [
@@ -138,29 +296,248 @@
        "tier": "A",
        "depuis": null,
        "mode": "estimation",
-       "km": 380,
-       "min": 415,
-       "usd": 19,
+       "km": 174,
+       "min": 190,
+       "usd": 9,
        "visite_min": 90,
-       "arrivee": "13:25",
-       "depart": "14:55",
+       "arrivee": "09:40",
+       "depart": "11:10",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q2091650",
+       "nom": "grottes de Viangxai",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 156,
+       "min": 170,
+       "usd": 8,
+       "visite_min": 90,
+       "arrivee": "14:00",
+       "depart": "15:30",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 380,
-      "usd": 19,
-      "etapes": 1
+      "km": 330,
+      "usd": 17,
+      "etapes": 2
      }
     },
     {
-     "jour": 5,
+     "jour": 8,
+     "budget_min": {
+      "visite": 270,
+      "trajet": 227,
+      "total": 496,
+      "max": 540,
+      "fin": "14:47",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q27922296",
+       "nom": "grotte de Tam Pa Ling",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 91,
+       "min": 99,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "08:09",
+       "depart": "09:39",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q7687776",
+       "nom": "Tat Sae Waterfalls",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 108,
+       "min": 118,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "11:37",
+       "depart": "13:07",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 3,
+       "id": "Q54468244",
+       "nom": "Wat Phol Phao",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 9,
+       "min": 10,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "13:17",
+       "depart": "14:47",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 208,
+      "usd": 10,
+      "etapes": 3
+     }
+    },
+    {
+     "jour": 9,
      "budget_min": {
       "visite": 360,
-      "trajet": 153,
-      "total": 514,
+      "trajet": 132,
+      "total": 492,
       "max": 540,
-      "fin": "15:03",
+      "fin": "14:42",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7972957",
+       "nom": "Wat Sen",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 118,
+       "min": 128,
+       "usd": 6,
+       "visite_min": 90,
+       "arrivee": "08:38",
+       "depart": "10:08",
+       "cat": "temple"
+      },
+      {
+       "rang": 2,
+       "id": "Q190165",
+       "nom": "Luang Prabang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 1,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "10:09",
+       "depart": "11:39",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 3,
+       "id": "Q51668648",
+       "nom": "Wat Mahathat",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 1,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "11:40",
+       "depart": "13:10",
+       "cat": "temple"
+      },
+      {
+       "rang": 4,
+       "id": "Q51670402",
+       "nom": "Wat That Luang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 2,
+       "min": 2,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "13:12",
+       "depart": "14:42",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 121,
+      "usd": 6,
+      "etapes": 4
+     }
+    },
+    {
+     "jour": 10,
+     "budget_min": {
+      "visite": 255,
+      "trajet": 192,
+      "total": 446,
+      "max": 540,
+      "fin": "13:57",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q51671196",
+       "nom": "Wat Phabat Tai",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 1,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "06:31",
+       "depart": "08:01",
+       "cat": "temple"
+      },
+      {
+       "rang": 2,
+       "id": "Q2584261",
+       "nom": "chutes de Kouang Si",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 23,
+       "min": 25,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "08:26",
+       "depart": "09:56",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 3,
+       "id": "Q6695002",
+       "nom": "Luang Namtha Museum",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 152,
+       "min": 166,
+       "usd": 8,
+       "visite_min": 75,
+       "arrivee": "12:42",
+       "depart": "13:57",
+       "cat": "musee"
+      }
+     ],
+     "totaux": {
+      "km": 176,
+      "usd": 9,
+      "etapes": 3
+     }
+    },
+    {
+     "jour": 11,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 148,
+      "total": 238,
+      "max": 540,
+      "fin": "10:28",
       "realisable": true
      },
      "etapes": [
@@ -168,30 +545,2983 @@
        "rang": 1,
        "id": "Q2671098",
        "nom": "grottes de Pak Ou",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 135,
+       "min": 148,
+       "usd": 7,
+       "visite_min": 90,
+       "arrivee": "08:58",
+       "depart": "10:28",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 135,
+      "usd": 7,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 12,
+     "budget_min": {
+      "visite": 75,
+      "trajet": 388,
+      "total": 463,
+      "max": 540,
+      "fin": "14:13",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q132576608",
+       "nom": "Vientiane Museum of Contemporary Arts",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 356,
+       "min": 388,
+       "usd": 18,
+       "visite_min": 75,
+       "arrivee": "12:58",
+       "depart": "14:13",
+       "cat": "musee"
+      }
+     ],
+     "totaux": {
+      "km": 356,
+      "usd": 18,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 13,
+     "budget_min": {
+      "visite": 75,
+      "trajet": 390,
+      "total": 465,
+      "max": 540,
+      "fin": "14:15",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q96385539",
+       "nom": "Kaysone Phomvihane Museum",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 358,
+       "min": 390,
+       "usd": 18,
+       "visite_min": 75,
+       "arrivee": "13:00",
+       "depart": "14:15",
+       "cat": "musee"
+      }
+     ],
+     "totaux": {
+      "km": 358,
+      "usd": 18,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 14,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 7,
+      "total": 97,
+      "max": 540,
+      "fin": "08:07",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q25017398",
+       "nom": "cathédrale du Sacré-Cœur de Vientiane",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 6,
+       "min": 7,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "06:37",
+       "depart": "08:07",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 6,
+      "usd": 0,
+      "etapes": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "economique-9",
+   "profil": "economique",
+   "jours": 9,
+   "jours_calendrier": 12,
+   "couverture": 94.5,
+   "manquants": 2,
+   "complet": false,
+   "usd": 179,
+   "km": 3579,
+   "temps_h": 76.8,
+   "etapes": 24,
+   "A": 7,
+   "B": 17,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 322,
+      "total": 502,
+      "max": 540,
+      "fin": "14:52",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q38161",
+       "nom": "chutes de Khone",
        "tier": "A",
        "depuis": null,
        "mode": "estimation",
-       "km": 120,
-       "min": 131,
+       "km": 296,
+       "min": 322,
+       "usd": 15,
+       "visite_min": 90,
+       "arrivee": "11:52",
+       "depart": "13:22",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "osm:node/427599195",
+       "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 0,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "13:22",
+       "depart": "14:52",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 296,
+      "usd": 15,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 2,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 117,
+      "total": 297,
+      "max": 540,
+      "fin": "11:27",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q4018500",
+       "nom": "Oum Moung",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 95,
+       "min": 103,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "08:13",
+       "depart": "09:43",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q3888860",
+       "nom": "Champasak cultural landscape",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 13,
+       "min": 14,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "09:57",
+       "depart": "11:27",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 108,
+      "usd": 6,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 3,
+     "budget_min": {
+      "visite": 150,
+      "trajet": 434,
+      "total": 584,
+      "max": 540,
+      "fin": "16:14",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q23513",
+       "nom": "parc national de Phong Nha-Kẻ Bàng",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 398,
+       "min": 434,
+       "usd": 20,
+       "visite_min": 150,
+       "arrivee": "13:44",
+       "depart": "16:14",
+       "cat": "nature"
+      }
+     ],
+     "totaux": {
+      "km": 398,
+      "usd": 20,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 4,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 174,
+      "total": 355,
+      "max": 540,
+      "fin": "12:24",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q5765542",
+       "nom": "Hin Nam No National Protected Area",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 24,
+       "min": 26,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "06:56",
+       "depart": "08:26",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q7709772",
+       "nom": "ຖ້ຳກອງລໍ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 136,
+       "min": 148,
+       "usd": 7,
+       "visite_min": 90,
+       "arrivee": "10:54",
+       "depart": "12:24",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 160,
+      "usd": 8,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 5,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 394,
+      "total": 484,
+      "max": 540,
+      "fin": "14:34",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q655853",
+       "nom": "parc du Bouddha",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 361,
+       "min": 394,
+       "usd": 18,
+       "visite_min": 90,
+       "arrivee": "13:04",
+       "depart": "14:34",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 361,
+      "usd": 18,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 6,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 190,
+      "total": 370,
+      "max": 540,
+      "fin": "12:40",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/5370234791",
+       "nom": "Jars",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 160,
+       "min": 174,
+       "usd": 8,
+       "visite_min": 90,
+       "arrivee": "09:24",
+       "depart": "10:54",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "osm:node/259055962",
+       "nom": "ທົ່ງໄຫຫີນ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 14,
+       "min": 16,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "11:10",
+       "depart": "12:40",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 174,
+      "usd": 9,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 7,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 360,
+      "total": 539,
+      "max": 540,
+      "fin": "15:30",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q870258",
+       "nom": "Plaine des Jarres",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 174,
+       "min": 190,
+       "usd": 9,
+       "visite_min": 90,
+       "arrivee": "09:40",
+       "depart": "11:10",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q2091650",
+       "nom": "grottes de Viangxai",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 156,
+       "min": 170,
+       "usd": 8,
+       "visite_min": 90,
+       "arrivee": "14:00",
+       "depart": "15:30",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 330,
+      "usd": 17,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 8,
+     "budget_min": {
+      "visite": 270,
+      "trajet": 227,
+      "total": 496,
+      "max": 540,
+      "fin": "14:47",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q27922296",
+       "nom": "grotte de Tam Pa Ling",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 91,
+       "min": 99,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "08:09",
+       "depart": "09:39",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q7687776",
+       "nom": "Tat Sae Waterfalls",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 108,
+       "min": 118,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "11:37",
+       "depart": "13:07",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 3,
+       "id": "Q54468244",
+       "nom": "Wat Phol Phao",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 9,
+       "min": 10,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "13:17",
+       "depart": "14:47",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 208,
+      "usd": 10,
+      "etapes": 3
+     }
+    },
+    {
+     "jour": 9,
+     "budget_min": {
+      "visite": 360,
+      "trajet": 132,
+      "total": 492,
+      "max": 540,
+      "fin": "14:42",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7972957",
+       "nom": "Wat Sen",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 118,
+       "min": 128,
        "usd": 6,
        "visite_min": 90,
-       "arrivee": "08:41",
-       "depart": "10:11",
+       "arrivee": "08:38",
+       "depart": "10:08",
+       "cat": "temple"
+      },
+      {
+       "rang": 2,
+       "id": "Q190165",
+       "nom": "Luang Prabang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 1,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "10:09",
+       "depart": "11:39",
        "cat": "patrimoine"
+      },
+      {
+       "rang": 3,
+       "id": "Q51668648",
+       "nom": "Wat Mahathat",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 1,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "11:40",
+       "depart": "13:10",
+       "cat": "temple"
+      },
+      {
+       "rang": 4,
+       "id": "Q51670402",
+       "nom": "Wat That Luang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 2,
+       "min": 2,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "13:12",
+       "depart": "14:42",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 121,
+      "usd": 6,
+      "etapes": 4
+     }
+    },
+    {
+     "jour": 10,
+     "budget_min": {
+      "visite": 255,
+      "trajet": 192,
+      "total": 446,
+      "max": 540,
+      "fin": "13:57",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q51671196",
+       "nom": "Wat Phabat Tai",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 1,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "06:31",
+       "depart": "08:01",
+       "cat": "temple"
+      },
+      {
+       "rang": 2,
+       "id": "Q2584261",
+       "nom": "chutes de Kouang Si",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 23,
+       "min": 25,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "08:26",
+       "depart": "09:56",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 3,
+       "id": "Q6695002",
+       "nom": "Luang Namtha Museum",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 152,
+       "min": 166,
+       "usd": 8,
+       "visite_min": 75,
+       "arrivee": "12:42",
+       "depart": "13:57",
+       "cat": "musee"
+      }
+     ],
+     "totaux": {
+      "km": 176,
+      "usd": 9,
+      "etapes": 3
+     }
+    },
+    {
+     "jour": 11,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 148,
+      "total": 238,
+      "max": 540,
+      "fin": "10:28",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q2671098",
+       "nom": "grottes de Pak Ou",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 135,
+       "min": 148,
+       "usd": 7,
+       "visite_min": 90,
+       "arrivee": "08:58",
+       "depart": "10:28",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 135,
+      "usd": 7,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 12,
+     "budget_min": {
+      "visite": 75,
+      "trajet": 388,
+      "total": 463,
+      "max": 540,
+      "fin": "14:13",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q132576608",
+       "nom": "Vientiane Museum of Contemporary Arts",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 356,
+       "min": 388,
+       "usd": 18,
+       "visite_min": 75,
+       "arrivee": "12:58",
+       "depart": "14:13",
+       "cat": "musee"
+      }
+     ],
+     "totaux": {
+      "km": 356,
+      "usd": 18,
+      "etapes": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "aventure-21",
+   "profil": "aventure",
+   "jours": 21,
+   "jours_calendrier": 20,
+   "couverture": 91.8,
+   "manquants": 3,
+   "complet": false,
+   "usd": 173,
+   "km": 3451,
+   "temps_h": 184.6,
+   "etapes": 23,
+   "A": 7,
+   "B": 16,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 1267,
+      "total": 1357,
+      "max": 540,
+      "fin": "29:07",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q38161",
+       "nom": "chutes de Khone",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 296,
+       "min": 1267,
+       "usd": 15,
+       "visite_min": 90,
+       "arrivee": "03:37",
+       "depart": "05:07",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 296,
+      "usd": 15,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 2,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 0,
+      "total": 90,
+      "max": 540,
+      "fin": "08:00",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/427599195",
+       "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 0,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "06:30",
+       "depart": "08:00",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 0,
+      "usd": 0,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 3,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 407,
+      "total": 497,
+      "max": 540,
+      "fin": "14:47",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q4018500",
+       "nom": "Oum Moung",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 95,
+       "min": 407,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "13:17",
+       "depart": "14:47",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 95,
+      "usd": 5,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 4,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 55,
+      "total": 145,
+      "max": 540,
+      "fin": "08:55",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q3888860",
+       "nom": "Champasak cultural landscape",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 13,
+       "min": 55,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "07:25",
+       "depart": "08:55",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 13,
+      "usd": 1,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 5,
+     "budget_min": {
+      "visite": 150,
+      "trajet": 1705,
+      "total": 1855,
+      "max": 540,
+      "fin": "37:25",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q23513",
+       "nom": "parc national de Phong Nha-Kẻ Bàng",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 398,
+       "min": 1705,
+       "usd": 20,
+       "visite_min": 150,
+       "arrivee": "10:55",
+       "depart": "13:25",
+       "cat": "nature"
+      }
+     ],
+     "totaux": {
+      "km": 398,
+      "usd": 20,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 6,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 105,
+      "total": 195,
+      "max": 540,
+      "fin": "09:45",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q5765542",
+       "nom": "Hin Nam No National Protected Area",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 24,
+       "min": 105,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "08:15",
+       "depart": "09:45",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 24,
+      "usd": 1,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 7,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 583,
+      "total": 673,
+      "max": 540,
+      "fin": "17:43",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7709772",
+       "nom": "ຖ້ຳກອງລໍ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 136,
+       "min": 583,
+       "usd": 7,
+       "visite_min": 90,
+       "arrivee": "16:13",
+       "depart": "17:43",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 136,
+      "usd": 7,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 8,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 1547,
+      "total": 1637,
+      "max": 540,
+      "fin": "33:47",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q655853",
+       "nom": "parc du Bouddha",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 361,
+       "min": 1547,
+       "usd": 18,
+       "visite_min": 90,
+       "arrivee": "08:17",
+       "depart": "09:47",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 361,
+      "usd": 18,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 9,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 684,
+      "total": 774,
+      "max": 540,
+      "fin": "19:24",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/5370234791",
+       "nom": "Jars",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 160,
+       "min": 684,
+       "usd": 8,
+       "visite_min": 90,
+       "arrivee": "17:54",
+       "depart": "19:24",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 160,
+      "usd": 8,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 10,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 62,
+      "total": 152,
+      "max": 540,
+      "fin": "09:02",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/259055962",
+       "nom": "ທົ່ງໄຫຫີນ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 14,
+       "min": 62,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "07:32",
+       "depart": "09:02",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 14,
+      "usd": 1,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 11,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 745,
+      "total": 835,
+      "max": 540,
+      "fin": "20:25",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q870258",
+       "nom": "Plaine des Jarres",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 174,
+       "min": 745,
+       "usd": 9,
+       "visite_min": 90,
+       "arrivee": "18:55",
+       "depart": "20:25",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 174,
+      "usd": 9,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 12,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 668,
+      "total": 758,
+      "max": 540,
+      "fin": "19:08",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q2091650",
+       "nom": "grottes de Viangxai",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 156,
+       "min": 668,
+       "usd": 8,
+       "visite_min": 90,
+       "arrivee": "17:38",
+       "depart": "19:08",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 156,
+      "usd": 8,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 13,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 388,
+      "total": 478,
+      "max": 540,
+      "fin": "14:28",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q27922296",
+       "nom": "grotte de Tam Pa Ling",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 91,
+       "min": 388,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "12:58",
+       "depart": "14:28",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 91,
+      "usd": 5,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 14,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 462,
+      "total": 552,
+      "max": 540,
+      "fin": "15:42",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7687776",
+       "nom": "Tat Sae Waterfalls",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 108,
+       "min": 462,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "14:12",
+       "depart": "15:42",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 108,
+      "usd": 5,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 15,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 37,
+      "total": 127,
+      "max": 540,
+      "fin": "08:37",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q54468244",
+       "nom": "Wat Phol Phao",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 9,
+       "min": 37,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "07:07",
+       "depart": "08:37",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 9,
+      "usd": 0,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 16,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 505,
+      "total": 595,
+      "max": 540,
+      "fin": "16:25",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7972957",
+       "nom": "Wat Sen",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 118,
+       "min": 505,
+       "usd": 6,
+       "visite_min": 90,
+       "arrivee": "14:55",
+       "depart": "16:25",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 118,
+      "usd": 6,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 17,
+     "budget_min": {
+      "visite": 360,
+      "trajet": 16,
+      "total": 376,
+      "max": 540,
+      "fin": "12:46",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q190165",
+       "nom": "Luang Prabang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 4,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "06:34",
+       "depart": "08:04",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q51668648",
+       "nom": "Wat Mahathat",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 2,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "08:06",
+       "depart": "09:36",
+       "cat": "temple"
+      },
+      {
+       "rang": 3,
+       "id": "Q51670402",
+       "nom": "Wat That Luang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 2,
+       "min": 8,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "09:44",
+       "depart": "11:14",
+       "cat": "temple"
+      },
+      {
+       "rang": 4,
+       "id": "Q51671196",
+       "nom": "Wat Phabat Tai",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 2,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "11:16",
+       "depart": "12:46",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 4,
+      "usd": 0,
+      "etapes": 4
+     }
+    },
+    {
+     "jour": 18,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 97,
+      "total": 187,
+      "max": 540,
+      "fin": "09:37",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q2584261",
+       "nom": "chutes de Kouang Si",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 23,
+       "min": 97,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "08:07",
+       "depart": "09:37",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 23,
+      "usd": 1,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 19,
+     "budget_min": {
+      "visite": 75,
+      "trajet": 653,
+      "total": 728,
+      "max": 540,
+      "fin": "18:38",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q6695002",
+       "nom": "Luang Namtha Museum",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 152,
+       "min": 653,
+       "usd": 8,
+       "visite_min": 75,
+       "arrivee": "17:23",
+       "depart": "18:38",
+       "cat": "musee"
+      }
+     ],
+     "totaux": {
+      "km": 152,
+      "usd": 8,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 20,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 580,
+      "total": 670,
+      "max": 540,
+      "fin": "17:40",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q2671098",
+       "nom": "grottes de Pak Ou",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 135,
+       "min": 580,
+       "usd": 7,
+       "visite_min": 90,
+       "arrivee": "16:10",
+       "depart": "17:40",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 135,
+      "usd": 7,
+      "etapes": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "economique-8",
+   "profil": "economique",
+   "jours": 8,
+   "jours_calendrier": 10,
+   "couverture": 89,
+   "manquants": 4,
+   "complet": false,
+   "usd": 165,
+   "km": 3295,
+   "temps_h": 69,
+   "etapes": 22,
+   "A": 7,
+   "B": 15,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 322,
+      "total": 502,
+      "max": 540,
+      "fin": "14:52",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q38161",
+       "nom": "chutes de Khone",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 296,
+       "min": 322,
+       "usd": 15,
+       "visite_min": 90,
+       "arrivee": "11:52",
+       "depart": "13:22",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "osm:node/427599195",
+       "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 0,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "13:22",
+       "depart": "14:52",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 296,
+      "usd": 15,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 2,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 117,
+      "total": 297,
+      "max": 540,
+      "fin": "11:27",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q4018500",
+       "nom": "Oum Moung",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 95,
+       "min": 103,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "08:13",
+       "depart": "09:43",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q3888860",
+       "nom": "Champasak cultural landscape",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 13,
+       "min": 14,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "09:57",
+       "depart": "11:27",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 108,
+      "usd": 6,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 3,
+     "budget_min": {
+      "visite": 150,
+      "trajet": 434,
+      "total": 584,
+      "max": 540,
+      "fin": "16:14",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q23513",
+       "nom": "parc national de Phong Nha-Kẻ Bàng",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 398,
+       "min": 434,
+       "usd": 20,
+       "visite_min": 150,
+       "arrivee": "13:44",
+       "depart": "16:14",
+       "cat": "nature"
+      }
+     ],
+     "totaux": {
+      "km": 398,
+      "usd": 20,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 4,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 174,
+      "total": 355,
+      "max": 540,
+      "fin": "12:24",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q5765542",
+       "nom": "Hin Nam No National Protected Area",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 24,
+       "min": 26,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "06:56",
+       "depart": "08:26",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q7709772",
+       "nom": "ຖ້ຳກອງລໍ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 136,
+       "min": 148,
+       "usd": 7,
+       "visite_min": 90,
+       "arrivee": "10:54",
+       "depart": "12:24",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 160,
+      "usd": 8,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 5,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 394,
+      "total": 484,
+      "max": 540,
+      "fin": "14:34",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q655853",
+       "nom": "parc du Bouddha",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 361,
+       "min": 394,
+       "usd": 18,
+       "visite_min": 90,
+       "arrivee": "13:04",
+       "depart": "14:34",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 361,
+      "usd": 18,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 6,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 190,
+      "total": 370,
+      "max": 540,
+      "fin": "12:40",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/5370234791",
+       "nom": "Jars",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 160,
+       "min": 174,
+       "usd": 8,
+       "visite_min": 90,
+       "arrivee": "09:24",
+       "depart": "10:54",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "osm:node/259055962",
+       "nom": "ທົ່ງໄຫຫີນ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 14,
+       "min": 16,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "11:10",
+       "depart": "12:40",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 174,
+      "usd": 9,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 7,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 289,
+      "total": 469,
+      "max": 540,
+      "fin": "14:19",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q870258",
+       "nom": "Plaine des Jarres",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 174,
+       "min": 190,
+       "usd": 9,
+       "visite_min": 90,
+       "arrivee": "09:40",
+       "depart": "11:10",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q27922296",
+       "nom": "grotte de Tam Pa Ling",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 91,
+       "min": 99,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "12:49",
+       "depart": "14:19",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 265,
+      "usd": 14,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 8,
+     "budget_min": {
+      "visite": 270,
+      "trajet": 256,
+      "total": 526,
+      "max": 540,
+      "fin": "15:16",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7687776",
+       "nom": "Tat Sae Waterfalls",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 108,
+       "min": 118,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "08:28",
+       "depart": "09:58",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q54468244",
+       "nom": "Wat Phol Phao",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 9,
+       "min": 10,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "10:08",
+       "depart": "11:38",
+       "cat": "temple"
+      },
+      {
+       "rang": 3,
+       "id": "Q7972957",
+       "nom": "Wat Sen",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 118,
+       "min": 128,
+       "usd": 6,
+       "visite_min": 90,
+       "arrivee": "13:46",
+       "depart": "15:16",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 235,
+      "usd": 11,
+      "etapes": 3
+     }
+    },
+    {
+     "jour": 9,
+     "budget_min": {
+      "visite": 450,
+      "trajet": 30,
+      "total": 479,
+      "max": 540,
+      "fin": "14:30",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q190165",
+       "nom": "Luang Prabang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 1,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "06:31",
+       "depart": "08:01",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q51668648",
+       "nom": "Wat Mahathat",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 1,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "08:02",
+       "depart": "09:32",
+       "cat": "temple"
+      },
+      {
+       "rang": 3,
+       "id": "Q51670402",
+       "nom": "Wat That Luang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 2,
+       "min": 2,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "09:34",
+       "depart": "11:04",
+       "cat": "temple"
+      },
+      {
+       "rang": 4,
+       "id": "Q51671196",
+       "nom": "Wat Phabat Tai",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 1,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "11:05",
+       "depart": "12:35",
+       "cat": "temple"
+      },
+      {
+       "rang": 5,
+       "id": "Q2584261",
+       "nom": "chutes de Kouang Si",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 23,
+       "min": 25,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "13:00",
+       "depart": "14:30",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 27,
+      "usd": 1,
+      "etapes": 5
+     }
+    },
+    {
+     "jour": 10,
+     "budget_min": {
+      "visite": 165,
+      "trajet": 314,
+      "total": 479,
+      "max": 540,
+      "fin": "14:29",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q6695002",
+       "nom": "Luang Namtha Museum",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 152,
+       "min": 166,
+       "usd": 8,
+       "visite_min": 75,
+       "arrivee": "09:16",
+       "depart": "10:31",
+       "cat": "musee"
+      },
+      {
+       "rang": 2,
+       "id": "Q2671098",
+       "nom": "grottes de Pak Ou",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 135,
+       "min": 148,
+       "usd": 7,
+       "visite_min": 90,
+       "arrivee": "12:59",
+       "depart": "14:29",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 287,
+      "usd": 15,
+      "etapes": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "aventure-19",
+   "profil": "aventure",
+   "jours": 19,
+   "jours_calendrier": 18,
+   "couverture": 82.2,
+   "manquants": 5,
+   "complet": false,
+   "usd": 156,
+   "km": 3139,
+   "temps_h": 159.6,
+   "etapes": 21,
+   "A": 6,
+   "B": 15,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 1267,
+      "total": 1357,
+      "max": 540,
+      "fin": "29:07",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q38161",
+       "nom": "chutes de Khone",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 296,
+       "min": 1267,
+       "usd": 15,
+       "visite_min": 90,
+       "arrivee": "03:37",
+       "depart": "05:07",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 296,
+      "usd": 15,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 2,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 0,
+      "total": 90,
+      "max": 540,
+      "fin": "08:00",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/427599195",
+       "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 0,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "06:30",
+       "depart": "08:00",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 0,
+      "usd": 0,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 3,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 407,
+      "total": 497,
+      "max": 540,
+      "fin": "14:47",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q4018500",
+       "nom": "Oum Moung",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 95,
+       "min": 407,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "13:17",
+       "depart": "14:47",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 95,
+      "usd": 5,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 4,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 55,
+      "total": 145,
+      "max": 540,
+      "fin": "08:55",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q3888860",
+       "nom": "Champasak cultural landscape",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 13,
+       "min": 55,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "07:25",
+       "depart": "08:55",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 13,
+      "usd": 1,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 5,
+     "budget_min": {
+      "visite": 150,
+      "trajet": 1705,
+      "total": 1855,
+      "max": 540,
+      "fin": "37:25",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q23513",
+       "nom": "parc national de Phong Nha-Kẻ Bàng",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 398,
+       "min": 1705,
+       "usd": 20,
+       "visite_min": 150,
+       "arrivee": "10:55",
+       "depart": "13:25",
+       "cat": "nature"
+      }
+     ],
+     "totaux": {
+      "km": 398,
+      "usd": 20,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 6,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 105,
+      "total": 195,
+      "max": 540,
+      "fin": "09:45",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q5765542",
+       "nom": "Hin Nam No National Protected Area",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 24,
+       "min": 105,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "08:15",
+       "depart": "09:45",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 24,
+      "usd": 1,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 7,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 583,
+      "total": 673,
+      "max": 540,
+      "fin": "17:43",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7709772",
+       "nom": "ຖ້ຳກອງລໍ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 136,
+       "min": 583,
+       "usd": 7,
+       "visite_min": 90,
+       "arrivee": "16:13",
+       "depart": "17:43",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 136,
+      "usd": 7,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 8,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 1547,
+      "total": 1637,
+      "max": 540,
+      "fin": "33:47",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q655853",
+       "nom": "parc du Bouddha",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 361,
+       "min": 1547,
+       "usd": 18,
+       "visite_min": 90,
+       "arrivee": "08:17",
+       "depart": "09:47",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 361,
+      "usd": 18,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 9,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 684,
+      "total": 774,
+      "max": 540,
+      "fin": "19:24",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/5370234791",
+       "nom": "Jars",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 160,
+       "min": 684,
+       "usd": 8,
+       "visite_min": 90,
+       "arrivee": "17:54",
+       "depart": "19:24",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 160,
+      "usd": 8,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 10,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 62,
+      "total": 152,
+      "max": 540,
+      "fin": "09:02",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/259055962",
+       "nom": "ທົ່ງໄຫຫີນ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 14,
+       "min": 62,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "07:32",
+       "depart": "09:02",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 14,
+      "usd": 1,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 11,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 745,
+      "total": 835,
+      "max": 540,
+      "fin": "20:25",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q870258",
+       "nom": "Plaine des Jarres",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 174,
+       "min": 745,
+       "usd": 9,
+       "visite_min": 90,
+       "arrivee": "18:55",
+       "depart": "20:25",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 174,
+      "usd": 9,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 12,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 668,
+      "total": 758,
+      "max": 540,
+      "fin": "19:08",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q2091650",
+       "nom": "grottes de Viangxai",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 156,
+       "min": 668,
+       "usd": 8,
+       "visite_min": 90,
+       "arrivee": "17:38",
+       "depart": "19:08",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 156,
+      "usd": 8,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 13,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 388,
+      "total": 478,
+      "max": 540,
+      "fin": "14:28",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q27922296",
+       "nom": "grotte de Tam Pa Ling",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 91,
+       "min": 388,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "12:58",
+       "depart": "14:28",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 91,
+      "usd": 5,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 14,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 462,
+      "total": 552,
+      "max": 540,
+      "fin": "15:42",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7687776",
+       "nom": "Tat Sae Waterfalls",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 108,
+       "min": 462,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "14:12",
+       "depart": "15:42",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 108,
+      "usd": 5,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 15,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 37,
+      "total": 127,
+      "max": 540,
+      "fin": "08:37",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q54468244",
+       "nom": "Wat Phol Phao",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 9,
+       "min": 37,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "07:07",
+       "depart": "08:37",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 9,
+      "usd": 0,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 16,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 505,
+      "total": 595,
+      "max": 540,
+      "fin": "16:25",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7972957",
+       "nom": "Wat Sen",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 118,
+       "min": 505,
+       "usd": 6,
+       "visite_min": 90,
+       "arrivee": "14:55",
+       "depart": "16:25",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 118,
+      "usd": 6,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 17,
+     "budget_min": {
+      "visite": 360,
+      "trajet": 16,
+      "total": 376,
+      "max": 540,
+      "fin": "12:46",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q190165",
+       "nom": "Luang Prabang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 4,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "06:34",
+       "depart": "08:04",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q51668648",
+       "nom": "Wat Mahathat",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 2,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "08:06",
+       "depart": "09:36",
+       "cat": "temple"
+      },
+      {
+       "rang": 3,
+       "id": "Q51670402",
+       "nom": "Wat That Luang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 2,
+       "min": 8,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "09:44",
+       "depart": "11:14",
+       "cat": "temple"
+      },
+      {
+       "rang": 4,
+       "id": "Q51671196",
+       "nom": "Wat Phabat Tai",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 2,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "11:16",
+       "depart": "12:46",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 4,
+      "usd": 0,
+      "etapes": 4
+     }
+    },
+    {
+     "jour": 18,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 97,
+      "total": 187,
+      "max": 540,
+      "fin": "09:37",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q2584261",
+       "nom": "chutes de Kouang Si",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 23,
+       "min": 97,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "08:07",
+       "depart": "09:37",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 23,
+      "usd": 1,
+      "etapes": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "economique-7",
+   "profil": "economique",
+   "jours": 7,
+   "jours_calendrier": 9,
+   "couverture": 80.8,
+   "manquants": 7,
+   "complet": false,
+   "usd": 159,
+   "km": 3184,
+   "temps_h": 62.1,
+   "etapes": 19,
+   "A": 7,
+   "B": 12,
+   "modes": [
+    "estimation"
+   ],
+   "jours_detail": [
+    {
+     "jour": 1,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 322,
+      "total": 502,
+      "max": 540,
+      "fin": "14:52",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q38161",
+       "nom": "chutes de Khone",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 296,
+       "min": 322,
+       "usd": 15,
+       "visite_min": 90,
+       "arrivee": "11:52",
+       "depart": "13:22",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "osm:node/427599195",
+       "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 0,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "13:22",
+       "depart": "14:52",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 296,
+      "usd": 15,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 2,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 103,
+      "total": 193,
+      "max": 540,
+      "fin": "09:43",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q4018500",
+       "nom": "Oum Moung",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 95,
+       "min": 103,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "08:13",
+       "depart": "09:43",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 95,
+      "usd": 5,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 3,
+     "budget_min": {
+      "visite": 150,
+      "trajet": 434,
+      "total": 584,
+      "max": 540,
+      "fin": "16:14",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q23513",
+       "nom": "parc national de Phong Nha-Kẻ Bàng",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 398,
+       "min": 434,
+       "usd": 20,
+       "visite_min": 150,
+       "arrivee": "13:44",
+       "depart": "16:14",
+       "cat": "nature"
+      }
+     ],
+     "totaux": {
+      "km": 398,
+      "usd": 20,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 4,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 174,
+      "total": 355,
+      "max": 540,
+      "fin": "12:24",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q5765542",
+       "nom": "Hin Nam No National Protected Area",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 24,
+       "min": 26,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "06:56",
+       "depart": "08:26",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q7709772",
+       "nom": "ຖ້ຳກອງລໍ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 136,
+       "min": 148,
+       "usd": 7,
+       "visite_min": 90,
+       "arrivee": "10:54",
+       "depart": "12:24",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 160,
+      "usd": 8,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 5,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 394,
+      "total": 484,
+      "max": 540,
+      "fin": "14:34",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q655853",
+       "nom": "parc du Bouddha",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 361,
+       "min": 394,
+       "usd": 18,
+       "visite_min": 90,
+       "arrivee": "13:04",
+       "depart": "14:34",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 361,
+      "usd": 18,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 6,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 190,
+      "total": 370,
+      "max": 540,
+      "fin": "12:40",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/5370234791",
+       "nom": "Jars",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 160,
+       "min": 174,
+       "usd": 8,
+       "visite_min": 90,
+       "arrivee": "09:24",
+       "depart": "10:54",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "osm:node/259055962",
+       "nom": "ທົ່ງໄຫຫີນ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 14,
+       "min": 16,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "11:10",
+       "depart": "12:40",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 174,
+      "usd": 9,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 7,
+     "budget_min": {
+      "visite": 180,
+      "trajet": 308,
+      "total": 487,
+      "max": 540,
+      "fin": "14:38",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q870258",
+       "nom": "Plaine des Jarres",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 174,
+       "min": 190,
+       "usd": 9,
+       "visite_min": 90,
+       "arrivee": "09:40",
+       "depart": "11:10",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q7687776",
+       "nom": "Tat Sae Waterfalls",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 108,
+       "min": 118,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "13:08",
+       "depart": "14:38",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 282,
+      "usd": 14,
+      "etapes": 2
+     }
+    },
+    {
+     "jour": 8,
+     "budget_min": {
+      "visite": 360,
+      "trajet": 140,
+      "total": 500,
+      "max": 540,
+      "fin": "14:50",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q54468244",
+       "nom": "Wat Phol Phao",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 9,
+       "min": 10,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "06:40",
+       "depart": "08:10",
+       "cat": "temple"
       },
       {
        "rang": 2,
        "id": "Q7972957",
        "nom": "Wat Sen",
-       "tier": "B",
+       "tier": "A",
        "depuis": null,
        "mode": "estimation",
-       "km": 18,
-       "min": 20,
-       "usd": 1,
+       "km": 118,
+       "min": 128,
+       "usd": 6,
        "visite_min": 90,
-       "arrivee": "10:31",
-       "depart": "12:01",
+       "arrivee": "10:18",
+       "depart": "11:48",
        "cat": "temple"
       },
       {
@@ -205,14 +3535,62 @@
        "min": 1,
        "usd": 0,
        "visite_min": 90,
-       "arrivee": "12:02",
-       "depart": "13:32",
+       "arrivee": "11:49",
+       "depart": "13:19",
        "cat": "patrimoine"
       },
       {
        "rang": 4,
+       "id": "Q51668648",
+       "nom": "Wat Mahathat",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 1,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "13:20",
+       "depart": "14:50",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 128,
+      "usd": 6,
+      "etapes": 4
+     }
+    },
+    {
+     "jour": 9,
+     "budget_min": {
+      "visite": 345,
+      "trajet": 194,
+      "total": 538,
+      "max": 540,
+      "fin": "15:29",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
        "id": "Q51670402",
        "nom": "Wat That Luang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 2,
+       "min": 2,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "06:32",
+       "depart": "08:02",
+       "cat": "temple"
+      },
+      {
+       "rang": 2,
+       "id": "Q51671196",
+       "nom": "Wat Phabat Tai",
        "tier": "B",
        "depuis": null,
        "mode": "estimation",
@@ -220,95 +3598,76 @@
        "min": 1,
        "usd": 0,
        "visite_min": 90,
-       "arrivee": "13:33",
-       "depart": "15:03",
+       "arrivee": "08:03",
+       "depart": "09:33",
        "cat": "temple"
-      }
-     ],
-     "totaux": {
-      "km": 140,
-      "usd": 7,
-      "etapes": 4
-     }
-    },
-    {
-     "jour": 6,
-     "budget_min": {
-      "visite": 180,
-      "trajet": 290,
-      "total": 470,
-      "max": 540,
-      "fin": "14:20",
-      "realisable": true
-     },
-     "etapes": [
+      },
       {
-       "rang": 1,
+       "rang": 3,
        "id": "Q2584261",
        "nom": "chutes de Kouang Si",
-       "tier": "B",
+       "tier": "A",
        "depuis": null,
        "mode": "estimation",
-       "km": 21,
-       "min": 23,
+       "km": 23,
+       "min": 25,
        "usd": 1,
        "visite_min": 90,
-       "arrivee": "06:53",
-       "depart": "08:23",
+       "arrivee": "09:58",
+       "depart": "11:28",
        "cat": "patrimoine"
       },
       {
-       "rang": 2,
-       "id": "Q655853",
-       "nom": "parc du Bouddha",
-       "tier": "B",
+       "rang": 4,
+       "id": "Q6695002",
+       "nom": "Luang Namtha Museum",
+       "tier": "A",
        "depuis": null,
        "mode": "estimation",
-       "km": 245,
-       "min": 267,
-       "usd": 12,
-       "visite_min": 90,
-       "arrivee": "12:50",
-       "depart": "14:20",
-       "cat": "patrimoine"
+       "km": 152,
+       "min": 166,
+       "usd": 8,
+       "visite_min": 75,
+       "arrivee": "14:14",
+       "depart": "15:29",
+       "cat": "musee"
       }
      ],
      "totaux": {
-      "km": 266,
-      "usd": 13,
-      "etapes": 2
+      "km": 178,
+      "usd": 9,
+      "etapes": 4
      }
     }
    ]
   },
   {
-   "id": "economique-5",
-   "profil": "economique",
-   "jours": 5,
-   "jours_calendrier": 5,
-   "couverture": 68.8,
-   "manquants": 5,
+   "id": "aventure-18",
+   "profil": "aventure",
+   "jours": 18,
+   "jours_calendrier": 17,
+   "couverture": 79.5,
+   "manquants": 6,
    "complet": false,
-   "usd": 345,
-   "km": 2366,
-   "temps_h": 43.8,
-   "etapes": 5,
-   "A": 4,
-   "B": 1,
+   "usd": 149,
+   "km": 2983,
+   "temps_h": 147.1,
+   "etapes": 20,
+   "A": 6,
+   "B": 14,
    "modes": [
-    "estimation",
-    "auto"
+    "estimation"
    ],
    "jours_detail": [
     {
      "jour": 1,
      "budget_min": {
       "visite": 90,
-      "trajet": 345,
-      "total": 435,
+      "trajet": 1267,
+      "total": 1357,
       "max": 540,
-      "fin": "13:45",
-      "realisable": true
+      "fin": "29:07",
+      "realisable": false
      },
      "etapes": [
       {
@@ -317,31 +3676,130 @@
        "nom": "chutes de Khone",
        "tier": "A",
        "depuis": null,
-       "mode": "auto",
-       "km": 458,
-       "min": 345,
-       "usd": 249,
+       "mode": "estimation",
+       "km": 296,
+       "min": 1267,
+       "usd": 15,
        "visite_min": 90,
-       "arrivee": "12:15",
-       "depart": "13:45",
+       "arrivee": "03:37",
+       "depart": "05:07",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 458,
-      "usd": 249,
+      "km": 296,
+      "usd": 15,
       "etapes": 1
      }
     },
     {
      "jour": 2,
      "budget_min": {
-      "visite": 150,
-      "trajet": 434,
-      "total": 584,
+      "visite": 90,
+      "trajet": 0,
+      "total": 90,
       "max": 540,
-      "fin": "16:14",
+      "fin": "08:00",
       "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/427599195",
+       "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 0,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "06:30",
+       "depart": "08:00",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 0,
+      "usd": 0,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 3,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 407,
+      "total": 497,
+      "max": 540,
+      "fin": "14:47",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q4018500",
+       "nom": "Oum Moung",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 95,
+       "min": 407,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "13:17",
+       "depart": "14:47",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 95,
+      "usd": 5,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 4,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 55,
+      "total": 145,
+      "max": 540,
+      "fin": "08:55",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q3888860",
+       "nom": "Champasak cultural landscape",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 13,
+       "min": 55,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "07:25",
+       "depart": "08:55",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 13,
+      "usd": 1,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 5,
+     "budget_min": {
+      "visite": 150,
+      "trajet": 1705,
+      "total": 1855,
+      "max": 540,
+      "fin": "37:25",
+      "realisable": false
      },
      "etapes": [
       {
@@ -352,11 +3810,11 @@
        "depuis": null,
        "mode": "estimation",
        "km": 398,
-       "min": 434,
+       "min": 1705,
        "usd": 20,
        "visite_min": 150,
-       "arrivee": "13:44",
-       "depart": "16:14",
+       "arrivee": "10:55",
+       "depart": "13:25",
        "cat": "nature"
       }
      ],
@@ -367,13 +3825,13 @@
      }
     },
     {
-     "jour": 3,
+     "jour": 6,
      "budget_min": {
       "visite": 90,
-      "trajet": 26,
-      "total": 116,
+      "trajet": 105,
+      "total": 195,
       "max": 540,
-      "fin": "08:26",
+      "fin": "09:45",
       "realisable": true
      },
      "etapes": [
@@ -385,11 +3843,11 @@
        "depuis": null,
        "mode": "estimation",
        "km": 24,
-       "min": 26,
+       "min": 105,
        "usd": 1,
        "visite_min": 90,
-       "arrivee": "06:56",
-       "depart": "08:26",
+       "arrivee": "08:15",
+       "depart": "09:45",
        "cat": "patrimoine"
       }
      ],
@@ -400,14 +3858,146 @@
      }
     },
     {
-     "jour": 4,
+     "jour": 7,
      "budget_min": {
       "visite": 90,
-      "trajet": 415,
-      "total": 505,
+      "trajet": 583,
+      "total": 673,
       "max": 540,
-      "fin": "14:55",
+      "fin": "17:43",
       "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7709772",
+       "nom": "ຖ້ຳກອງລໍ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 136,
+       "min": 583,
+       "usd": 7,
+       "visite_min": 90,
+       "arrivee": "16:13",
+       "depart": "17:43",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 136,
+      "usd": 7,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 8,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 1547,
+      "total": 1637,
+      "max": 540,
+      "fin": "33:47",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q655853",
+       "nom": "parc du Bouddha",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 361,
+       "min": 1547,
+       "usd": 18,
+       "visite_min": 90,
+       "arrivee": "08:17",
+       "depart": "09:47",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 361,
+      "usd": 18,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 9,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 684,
+      "total": 774,
+      "max": 540,
+      "fin": "19:24",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/5370234791",
+       "nom": "Jars",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 160,
+       "min": 684,
+       "usd": 8,
+       "visite_min": 90,
+       "arrivee": "17:54",
+       "depart": "19:24",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 160,
+      "usd": 8,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 10,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 62,
+      "total": 152,
+      "max": 540,
+      "fin": "09:02",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/259055962",
+       "nom": "ທົ່ງໄຫຫີນ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 14,
+       "min": 62,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "07:32",
+       "depart": "09:02",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 14,
+      "usd": 1,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 11,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 745,
+      "total": 835,
+      "max": 540,
+      "fin": "20:25",
+      "realisable": false
      },
      "etapes": [
       {
@@ -417,72 +4007,281 @@
        "tier": "A",
        "depuis": null,
        "mode": "estimation",
-       "km": 380,
-       "min": 415,
-       "usd": 19,
+       "km": 174,
+       "min": 745,
+       "usd": 9,
        "visite_min": 90,
-       "arrivee": "13:25",
-       "depart": "14:55",
+       "arrivee": "18:55",
+       "depart": "20:25",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 380,
-      "usd": 19,
+      "km": 174,
+      "usd": 9,
       "etapes": 1
      }
     },
     {
-     "jour": 5,
+     "jour": 12,
      "budget_min": {
       "visite": 90,
-      "trajet": 131,
-      "total": 221,
+      "trajet": 388,
+      "total": 478,
       "max": 540,
-      "fin": "10:11",
+      "fin": "14:28",
       "realisable": true
      },
      "etapes": [
       {
        "rang": 1,
-       "id": "Q2671098",
-       "nom": "grottes de Pak Ou",
-       "tier": "A",
+       "id": "Q27922296",
+       "nom": "grotte de Tam Pa Ling",
+       "tier": "B",
        "depuis": null,
        "mode": "estimation",
-       "km": 120,
-       "min": 131,
-       "usd": 6,
+       "km": 91,
+       "min": 388,
+       "usd": 5,
        "visite_min": 90,
-       "arrivee": "08:41",
-       "depart": "10:11",
+       "arrivee": "12:58",
+       "depart": "14:28",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 120,
+      "km": 91,
+      "usd": 5,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 13,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 462,
+      "total": 552,
+      "max": 540,
+      "fin": "15:42",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7687776",
+       "nom": "Tat Sae Waterfalls",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 108,
+       "min": 462,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "14:12",
+       "depart": "15:42",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 108,
+      "usd": 5,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 14,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 37,
+      "total": 127,
+      "max": 540,
+      "fin": "08:37",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q54468244",
+       "nom": "Wat Phol Phao",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 9,
+       "min": 37,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "07:07",
+       "depart": "08:37",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 9,
+      "usd": 0,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 15,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 505,
+      "total": 595,
+      "max": 540,
+      "fin": "16:25",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7972957",
+       "nom": "Wat Sen",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 118,
+       "min": 505,
+       "usd": 6,
+       "visite_min": 90,
+       "arrivee": "14:55",
+       "depart": "16:25",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 118,
       "usd": 6,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 16,
+     "budget_min": {
+      "visite": 360,
+      "trajet": 16,
+      "total": 376,
+      "max": 540,
+      "fin": "12:46",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q190165",
+       "nom": "Luang Prabang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 4,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "06:34",
+       "depart": "08:04",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q51668648",
+       "nom": "Wat Mahathat",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 2,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "08:06",
+       "depart": "09:36",
+       "cat": "temple"
+      },
+      {
+       "rang": 3,
+       "id": "Q51670402",
+       "nom": "Wat That Luang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 2,
+       "min": 8,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "09:44",
+       "depart": "11:14",
+       "cat": "temple"
+      },
+      {
+       "rang": 4,
+       "id": "Q51671196",
+       "nom": "Wat Phabat Tai",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 2,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "11:16",
+       "depart": "12:46",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 4,
+      "usd": 0,
+      "etapes": 4
+     }
+    },
+    {
+     "jour": 17,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 97,
+      "total": 187,
+      "max": 540,
+      "fin": "09:37",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q2584261",
+       "nom": "chutes de Kouang Si",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 23,
+       "min": 97,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "08:07",
+       "depart": "09:37",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 23,
+      "usd": 1,
       "etapes": 1
      }
     }
    ]
   },
   {
-   "id": "economique-4",
-   "profil": "economique",
-   "jours": 4,
-   "jours_calendrier": 2,
-   "couverture": 31.3,
-   "manquants": 8,
+   "id": "aventure-17",
+   "profil": "aventure",
+   "jours": 17,
+   "jours_calendrier": 16,
+   "couverture": 76.7,
+   "manquants": 7,
    "complet": false,
-   "usd": 303,
-   "km": 1536,
-   "temps_h": 24.6,
-   "etapes": 2,
-   "A": 2,
-   "B": 0,
+   "usd": 144,
+   "km": 2893,
+   "temps_h": 137.5,
+   "etapes": 19,
+   "A": 6,
+   "B": 13,
    "modes": [
-    "auto",
     "estimation"
    ],
    "jours_detail": [
@@ -490,11 +4289,11 @@
      "jour": 1,
      "budget_min": {
       "visite": 90,
-      "trajet": 345,
-      "total": 435,
+      "trajet": 1267,
+      "total": 1357,
       "max": 540,
-      "fin": "13:45",
-      "realisable": true
+      "fin": "29:07",
+      "realisable": false
      },
      "etapes": [
       {
@@ -503,31 +4302,130 @@
        "nom": "chutes de Khone",
        "tier": "A",
        "depuis": null,
-       "mode": "auto",
-       "km": 458,
-       "min": 345,
-       "usd": 249,
+       "mode": "estimation",
+       "km": 296,
+       "min": 1267,
+       "usd": 15,
        "visite_min": 90,
-       "arrivee": "12:15",
-       "depart": "13:45",
+       "arrivee": "03:37",
+       "depart": "05:07",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 458,
-      "usd": 249,
+      "km": 296,
+      "usd": 15,
       "etapes": 1
      }
     },
     {
      "jour": 2,
      "budget_min": {
-      "visite": 150,
-      "trajet": 434,
-      "total": 584,
+      "visite": 90,
+      "trajet": 0,
+      "total": 90,
       "max": 540,
-      "fin": "16:14",
+      "fin": "08:00",
       "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/427599195",
+       "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 0,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "06:30",
+       "depart": "08:00",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 0,
+      "usd": 0,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 3,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 407,
+      "total": 497,
+      "max": 540,
+      "fin": "14:47",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q4018500",
+       "nom": "Oum Moung",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 95,
+       "min": 407,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "13:17",
+       "depart": "14:47",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 95,
+      "usd": 5,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 4,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 55,
+      "total": 145,
+      "max": 540,
+      "fin": "08:55",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q3888860",
+       "nom": "Champasak cultural landscape",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 13,
+       "min": 55,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "07:25",
+       "depart": "08:55",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 13,
+      "usd": 1,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 5,
+     "budget_min": {
+      "visite": 150,
+      "trajet": 1705,
+      "total": 1855,
+      "max": 540,
+      "fin": "37:25",
+      "realisable": false
      },
      "etapes": [
       {
@@ -538,11 +4436,11 @@
        "depuis": null,
        "mode": "estimation",
        "km": 398,
-       "min": 434,
+       "min": 1705,
        "usd": 20,
        "visite_min": 150,
-       "arrivee": "13:44",
-       "depart": "16:14",
+       "arrivee": "10:55",
+       "depart": "13:25",
        "cat": "nature"
       }
      ],
@@ -551,78 +4449,416 @@
       "usd": 20,
       "etapes": 1
      }
-    }
-   ]
-  },
-  {
-   "id": "economique-2",
-   "profil": "economique",
-   "jours": 2,
-   "jours_calendrier": 1,
-   "couverture": 15.6,
-   "manquants": 9,
-   "complet": false,
-   "usd": 264,
-   "km": 753,
-   "temps_h": 12.6,
-   "etapes": 1,
-   "A": 1,
-   "B": 0,
-   "modes": [
-    "auto"
-   ],
-   "jours_detail": [
+    },
     {
-     "jour": 1,
+     "jour": 6,
      "budget_min": {
       "visite": 90,
-      "trajet": 345,
-      "total": 435,
+      "trajet": 105,
+      "total": 195,
       "max": 540,
-      "fin": "13:45",
+      "fin": "09:45",
       "realisable": true
      },
      "etapes": [
       {
        "rang": 1,
-       "id": "Q38161",
-       "nom": "chutes de Khone",
-       "tier": "A",
+       "id": "Q5765542",
+       "nom": "Hin Nam No National Protected Area",
+       "tier": "B",
        "depuis": null,
-       "mode": "auto",
-       "km": 458,
-       "min": 345,
-       "usd": 249,
+       "mode": "estimation",
+       "km": 24,
+       "min": 105,
+       "usd": 1,
        "visite_min": 90,
-       "arrivee": "12:15",
-       "depart": "13:45",
+       "arrivee": "08:15",
+       "depart": "09:45",
        "cat": "patrimoine"
       }
      ],
      "totaux": {
-      "km": 458,
-      "usd": 249,
+      "km": 24,
+      "usd": 1,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 7,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 583,
+      "total": 673,
+      "max": 540,
+      "fin": "17:43",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7709772",
+       "nom": "ຖ້ຳກອງລໍ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 136,
+       "min": 583,
+       "usd": 7,
+       "visite_min": 90,
+       "arrivee": "16:13",
+       "depart": "17:43",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 136,
+      "usd": 7,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 8,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 1547,
+      "total": 1637,
+      "max": 540,
+      "fin": "33:47",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q655853",
+       "nom": "parc du Bouddha",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 361,
+       "min": 1547,
+       "usd": 18,
+       "visite_min": 90,
+       "arrivee": "08:17",
+       "depart": "09:47",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 361,
+      "usd": 18,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 9,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 684,
+      "total": 774,
+      "max": 540,
+      "fin": "19:24",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/5370234791",
+       "nom": "Jars",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 160,
+       "min": 684,
+       "usd": 8,
+       "visite_min": 90,
+       "arrivee": "17:54",
+       "depart": "19:24",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 160,
+      "usd": 8,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 10,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 62,
+      "total": 152,
+      "max": 540,
+      "fin": "09:02",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "osm:node/259055962",
+       "nom": "ທົ່ງໄຫຫີນ",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 14,
+       "min": 62,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "07:32",
+       "depart": "09:02",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 14,
+      "usd": 1,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 11,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 745,
+      "total": 835,
+      "max": 540,
+      "fin": "20:25",
+      "realisable": false
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q870258",
+       "nom": "Plaine des Jarres",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 174,
+       "min": 745,
+       "usd": 9,
+       "visite_min": 90,
+       "arrivee": "18:55",
+       "depart": "20:25",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 174,
+      "usd": 9,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 12,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 462,
+      "total": 552,
+      "max": 540,
+      "fin": "15:42",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7687776",
+       "nom": "Tat Sae Waterfalls",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 108,
+       "min": 462,
+       "usd": 5,
+       "visite_min": 90,
+       "arrivee": "14:12",
+       "depart": "15:42",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 108,
+      "usd": 5,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 13,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 37,
+      "total": 127,
+      "max": 540,
+      "fin": "08:37",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q54468244",
+       "nom": "Wat Phol Phao",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 9,
+       "min": 37,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "07:07",
+       "depart": "08:37",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 9,
+      "usd": 0,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 14,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 505,
+      "total": 595,
+      "max": 540,
+      "fin": "16:25",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q7972957",
+       "nom": "Wat Sen",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 118,
+       "min": 505,
+       "usd": 6,
+       "visite_min": 90,
+       "arrivee": "14:55",
+       "depart": "16:25",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 118,
+      "usd": 6,
+      "etapes": 1
+     }
+    },
+    {
+     "jour": 15,
+     "budget_min": {
+      "visite": 360,
+      "trajet": 16,
+      "total": 376,
+      "max": 540,
+      "fin": "12:46",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q190165",
+       "nom": "Luang Prabang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 4,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "06:34",
+       "depart": "08:04",
+       "cat": "patrimoine"
+      },
+      {
+       "rang": 2,
+       "id": "Q51668648",
+       "nom": "Wat Mahathat",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 0,
+       "min": 2,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "08:06",
+       "depart": "09:36",
+       "cat": "temple"
+      },
+      {
+       "rang": 3,
+       "id": "Q51670402",
+       "nom": "Wat That Luang",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 2,
+       "min": 8,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "09:44",
+       "depart": "11:14",
+       "cat": "temple"
+      },
+      {
+       "rang": 4,
+       "id": "Q51671196",
+       "nom": "Wat Phabat Tai",
+       "tier": "B",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 1,
+       "min": 2,
+       "usd": 0,
+       "visite_min": 90,
+       "arrivee": "11:16",
+       "depart": "12:46",
+       "cat": "temple"
+      }
+     ],
+     "totaux": {
+      "km": 4,
+      "usd": 0,
+      "etapes": 4
+     }
+    },
+    {
+     "jour": 16,
+     "budget_min": {
+      "visite": 90,
+      "trajet": 97,
+      "total": 187,
+      "max": 540,
+      "fin": "09:37",
+      "realisable": true
+     },
+     "etapes": [
+      {
+       "rang": 1,
+       "id": "Q2584261",
+       "nom": "chutes de Kouang Si",
+       "tier": "A",
+       "depuis": null,
+       "mode": "estimation",
+       "km": 23,
+       "min": 97,
+       "usd": 1,
+       "visite_min": 90,
+       "arrivee": "08:07",
+       "depart": "09:37",
+       "cat": "patrimoine"
+      }
+     ],
+     "totaux": {
+      "km": 23,
+      "usd": 1,
       "etapes": 1
      }
     }
    ]
-  },
-  {
-   "id": "aventure-1",
-   "profil": "aventure",
-   "jours": 1,
-   "jours_calendrier": 0,
-   "couverture": 0,
-   "manquants": 10,
-   "complet": false,
-   "usd": 0,
-   "km": 0,
-   "temps_h": 0,
-   "etapes": 0,
-   "A": 0,
-   "B": 0,
-   "modes": [],
-   "jours_detail": []
   }
  ]
 }

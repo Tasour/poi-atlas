@@ -339,3 +339,32 @@ test('le dashboard ne presente aucune violation d accessibilite serieuse', async
     await contexte.close();
   }
 });
+
+test('le tableau de bord porte les trois panneaux, et le journal s ouvre', async () => {
+  const page = await (await navigateur.newContext({ viewport: { width: 1440, height: 950 } })).newPage();
+  try {
+    const serveur = await lancerServeur({ racine: RACINE, port: 0 });
+    await page.goto(`${serveur.url}/app/console/dash.html`, { waitUntil: 'networkidle' });
+    await page.waitForTimeout(800);
+
+    // en local, lancer et publier sont disponibles ; le journal toujours
+    assert.equal(await page.locator('#btn-lancer').isVisible(), true);
+    assert.equal(await page.locator('#btn-publier').isVisible(), true);
+    assert.equal(await page.locator('#btn-journal').isVisible(), true);
+
+    await page.click('#btn-lancer');
+    assert.equal(await page.locator('#p-lancer').evaluate((d) => d.open), true);
+    // Échap ferme : c'est un <dialog> natif, et le focus revient au déclencheur
+    await page.keyboard.press('Escape');
+    assert.equal(await page.locator('#p-lancer').evaluate((d) => d.open), false);
+
+    await page.click('#btn-journal');
+    assert.equal(await page.locator('#p-journal').evaluate((d) => d.open), true);
+    const texte = await page.textContent('#j-lignes');
+    assert.match(texte, /campagne|Aucune/i);
+
+    await serveur.fermer();
+  } finally {
+    await page.context().close();
+  }
+});

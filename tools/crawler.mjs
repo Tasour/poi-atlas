@@ -207,6 +207,7 @@ export async function explorer({
 }) {
   const b = { ...BORNES, ...bornes };
   const courant = etat ?? { vus: {}, faits: [], profondeur: {}, file: [] };
+  const dejaConnu = new Map();
   const ecartees = {
     domaine: 0,
     profondeur: 0,
@@ -254,6 +255,7 @@ export async function explorer({
     if (courant.vus[url]) continue;
 
     const domaine = domaineDe(url);
+    dejaConnu ??= new Map();
     parDomaine[domaine] ??= 0;
     if (parDomaine[domaine] >= b.parDomaine) {
       courant.vus[url] = 'cap';
@@ -270,19 +272,36 @@ export async function explorer({
     }
 
     // « arrête-toi à la racine déjà explorée » : on ne descend pas plus loin dans ce
-    // dossier du site, et on ne le compte pas comme un échec
-    if (vues.has(racineDe(url))) {
-      courant.vus[url] = 'deja_explore';
-      ecartees.deja_explore++;
-      journal.ecrire({
-        t: 'crawl.item',
-        le: new Date().toISOString(),
-        id: url,
-        domaine,
-        statut: 'deja_explore',
-        profondeur,
-      });
-      continue;
+    // dossier du site, et on ne le compte pas comme un échec.
+    //
+    // Exception mesurée : une racine **de domaine** (`exemple.com`, cas d'un article à un
+    // seul segment) bloquait tout le site pour toujours. Avec 157 domaines connus au Laos,
+    // plus aucune page n'était visitée et l'expansion trouvait 0 lieu. On autorise donc
+    // quelques pages par domaine déjà connu, sans redescendre dans un dossier déjà lu.
+    const racine = racineDe(url);
+    const racineDomaineSeul = racine && !racine.includes('/');
+    if (vues.has(racine)) {
+      if (!racineDomaineSeul) {
+        courant.vus[url] = 'deja_explore';
+        ecartees.deja_explore++;
+        journal.ecrire({
+          t: 'crawl.item',
+          le: new Date().toISOString(),
+          id: url,
+          domaine,
+          statut: 'deja_explore',
+          profondeur,
+        });
+        continue;
+      }
+      // domaine connu : quelques pages de plus, plafonnées pour ne pas refaire le site
+      const dejaPris = (dejaConnu.get(domaine) ?? 0) + 1;
+      if (dejaPris > 3) {
+        courant.vus[url] = 'deja_explore';
+        ecartees.deja_explore++;
+        continue;
+      }
+      dejaConnu.set(domaine, dejaPris);
     }
 
     if (profondeur > b.profondeur) {

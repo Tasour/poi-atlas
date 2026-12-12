@@ -54,3 +54,13 @@ test('deux resultats identiques a la casse et au slash pres ne comptent qu une f
   const canonicaliser = canonicaliseur;
   assert.equal(canonicaliser('https://Www.Routard.com/cambodge/'), canonicaliser('https://routard.com/cambodge'));
 });
+
+test('deux campagnes successives ne posent pas les mêmes requêtes, même après épuisement du pool', () => {
+  // le pool de modèles est fini : sans qualificatif qui tourne, la 3ᵉ campagne reposait
+  // exactement les mêmes requêtes et ne trouvait plus aucun domaine neuf
+  const c1 = requetesPour('Laos', { langues: ['fr', 'en'], graine: 0, taille: 6 });
+  const c2 = requetesPour('Laos', { langues: ['fr', 'en'], graine: 9, taille: 6 });
+  const c3 = requetesPour('Laos', { langues: ['fr', 'en'], graine: 18, taille: 6 });
+  assert.equal(c1.some((q) => c2.includes(q)), false, `recouvrement 1/2 : ${c1} / ${c2}`);
+  assert.equal(c2.some((q) => c3.includes(q)), false, `recouvrement 2/3 : ${c2} / ${c3}`);
+});

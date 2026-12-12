@@ -2374,3 +2374,29 @@ features:
       - "tests/unit/jours.test.mjs::v2 : chaque étape porte son mode, sa distance, sa durée et ses heures"
     preuve: null
     garde: "Publier une carte dont l onglet Itineraire dit « pas calcule » est un demi-livrable"
+  - id: FEAT-480
+    phase: P49
+    titre: "Deux campagnes successives ne posent pas les memes requetes"
+    statut: done
+    tests:
+      - "tests/unit/serp.test.mjs::deux campagnes successives ne posent pas les mêmes requêtes, même après épuisement du pool"
+    preuve: null
+    garde: "Un pool de requetes fini ramene les memes domaines, et le registre les ecarte tous"
+
+  - id: FEAT-481
+    phase: P49
+    titre: "Un domaine deja connu laisse passer quelques pages, pas tout le site"
+    statut: done
+    tests:
+      - tests/unit/sources.test.mjs::un domaine deja vu ne bloque pas ses autres dossiers
+    preuve: null
+    garde: "157 racines connues au Laos bloquaient toute nouvelle page"
+
+  - id: FEAT-482
+    phase: P49
+    titre: "Le tableau de bord porte les panneaux Lancer, Publier et Journal"
+    statut: done
+    tests:
+      - tests/e2e/dash.test.mjs::le tableau de bord porte les trois panneaux, et le journal s ouvre
+    preuve: docs/evidence/P49-dash-journal.png
+    garde: "Un poste de pilotage sans bouton de lancement n est qu un observateur"

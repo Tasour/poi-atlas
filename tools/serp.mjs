@@ -88,6 +88,25 @@ export function requetesPour(nom, { langues = ['fr', 'en'], graine = 0, dejaPose
     lo: [(n) => `${n} ສະຖານທີ່ທ່ອງທ່ຽວ`],
   };
 
+  // Le pool de modèles est fini : après deux ou trois campagnes, toutes les requêtes ont
+  // déjà été posées et la rotation ramenait les **mêmes** domaines — le registre des sources
+  // les écartait alors tous et l'expansion ne trouvait plus rien (mesuré : Laos, 157 racines
+  // connues, 0 nouveau). On ouvre donc une seconde dimension : chaque modèle reçoit un
+  // qualificatif qui tourne d'une campagne à l'autre.
+  const qualificatifs = {
+    fr: ['', 'en 2026', 'petit budget', 'en famille', 'sans touristes', 'en train et en bus', 'hors saison', 'villages et campagnes', 'gastronomie et artisanat', 'randonnée et nature'],
+    en: ['', 'in 2026', 'on a budget', 'with kids', 'away from crowds', 'by bus and train', 'off season', 'villages and countryside', 'food and crafts', 'hiking and nature'],
+    th: ['', 'ปี 2569', 'งบประหยัด', 'ธรรมชาติ'],
+    km: ['', 'ឆ្នាំ ២០២៦', 'ធម្មជាតិ'],
+    ms: ['', '2026', 'bajet rendah', 'alam semula jadi'],
+    vi: ['', 'năm 2026', 'tiết kiệm', 'thiên nhiên'],
+    lo: ['', 'ປີ 2026', 'ທໍາມະຊາດ'],
+  };
+  const qualif = (langue, i) => {
+    const liste = qualificatifs[langue] ?? [''];
+    return liste[i % liste.length];
+  };
+
   const posees = new Set(dejaPosees);
   const toutes = [];
 
@@ -97,7 +116,13 @@ export function requetesPour(nom, { langues = ['fr', 'en'], graine = 0, dejaPose
     const liste = modeles[langue];
     if (!liste?.length) continue;
     // le décalage dépend du numéro de campagne : deux campagnes ne commencent pas pareil
-    for (let i = 0; i < liste.length; i++) toutes.push(liste[(i + graine) % liste.length](nom));
+    for (let i = 0; i < liste.length; i++) {
+      const base = liste[(i + graine) % liste.length](nom);
+      // `graine` choisit le modèle, `Math.floor(graine / liste.length)` le qualificatif :
+      // deux campagnes successives changent donc **le modèle et l'angle**
+      const q = qualif(langue, Math.floor(graine / liste.length));
+      toutes.push(q ? `${base} ${q}` : base);
+    }
   }
 
   const pool = [...new Set(toutes)];
