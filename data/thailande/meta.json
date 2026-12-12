@@ -5,7 +5,7 @@
     105.7,
     20.5
   ],
-  "genere_le": "2026-12-11",
+  "genere_le": "2026-12-12",
   "nom": "Thaïlande",
   "nom_en": "Thailand",
   "packs": [
@@ -55,8 +55,8 @@
   "slug": "thailande",
   "stats": {
     "sans_coord": 0,
-    "sans_media": 718,
-    "sans_resume": 1222,
+    "sans_media": 645,
+    "sans_resume": 895,
     "tiers": {
       "A": 42,
       "B": 346,

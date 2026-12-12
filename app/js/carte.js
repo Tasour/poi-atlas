@@ -180,12 +180,13 @@ function ajouterCouches() {
         'bicycle', couleursModes().velo,
         'pedestrian', couleursModes().marche,
         'estimation', couleursModes().estimation,
+        'non_routable', couleursModes().estimation,
         couleursModes().estimation,
       ],
       'line-width': ['interpolate', ['linear'], ['zoom'], 5, 2.5, 12, 5],
       'line-dasharray': [
         'case',
-        ['==', ['get', 'mode'], 'estimation'],
+        ['in', ['get', 'mode'], ['literal', ['estimation', 'non_routable']]],
         ['literal', [2, 2]],
         ['literal', [1, 0]],
       ],
@@ -1390,7 +1391,7 @@ async function poserItineraire(doc, geometrie) {
     const li = document.createElement('li');
     const entete = document.createElement('p');
     entete.className = 'iti-jour-entete';
-    entete.textContent = `J${j.jour}${j.nuit ? ` · nuit à ${j.nuit}` : ''}${j.de ? ` · ${j.de} → ${j.vers}` : ''}`;
+    entete.textContent = `J${j.jour}${j.date_lisible ? ` · ${j.date_lisible}` : ''}${j.nuit ? ` · nuit à ${j.nuit}` : ''}${j.de ? ` · ${j.de} → ${j.vers}` : ''}`;
     const detail = document.createElement('p');
     detail.className = 'iti-jour-detail';
     // `etapes` est un compte, pas une liste : on affiche ce que la donnée contient
@@ -1549,7 +1550,8 @@ async function choisirPlan(id) {
       const li = document.createElement('li');
       const entete = document.createElement('p');
       entete.className = 'iti-jour-entete';
-      entete.textContent = `J${j.jour}${j.nuit ? ` · nuit à ${j.nuit}` : ''}`;
+      // la date vient avant le lieu : « mar. 14 janv. » se lit avant « nuit à Siem Reap »
+      entete.textContent = `J${j.jour}${j.date_lisible ? ` · ${j.date_lisible}` : ''}${j.nuit ? ` · nuit à ${j.nuit}` : ''}`;
       const detail = document.createElement('p');
       detail.className = 'iti-jour-detail';
       const etapes = Array.isArray(j.etapes) ? j.etapes : [];

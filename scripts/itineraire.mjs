@@ -121,10 +121,15 @@ const itineraire = construireItineraire({
   hubs,
 });
 // le calendrier : jours et nuits, pour que le plan soit exécutable
+// date de départ : par défaut dans un mois (le temps de réserver), ou `--depart AAAA-MM-JJ`
+const dateDebut =
+  arg('--depart', null) ??
+  new Date(Date.now() + 30 * 86400e3).toISOString().slice(0, 10);
 const calendrier = repartirEnJours(itineraire.etapes, {
   heuresJour,
   hubs: HUBS.map((h) => ({ nom: h.nom, coord: h.coord })),
   depart: entrees[0].coord,
+  dateDebut,
 });
 itineraire.etapes = calendrier.etapes;
 itineraire.jours = calendrier.jours;
@@ -255,6 +260,7 @@ for (const c of candidats) {
     heuresJour,
     hubs: HUBS.map((h) => ({ nom: h.nom, coord: h.coord })),
     depart: entrees[0].coord,
+    dateDebut,
   });
   it.etapes = cal.etapes;
   it.jours = cal.jours;
@@ -292,6 +298,7 @@ for (const c of candidats) {
     // modèle v2 : les journées portent leurs étapes (heures, mode, coût), pas un compte
     jours_detail: cal.jours.map((j) => ({
       jour: j.jour,
+      ...(j.date ? { date: j.date, date_lisible: j.date_lisible } : {}),
       ...(j.nuit ? { nuit: j.nuit } : {}),
       budget_min: j.budget_min,
       etapes: j.etapes,
@@ -302,7 +309,11 @@ for (const c of candidats) {
 }
 writeFileSync(
   join(RACINE, 'data', master.destination.slug, 'plans.json'),
-  JSON.stringify({ version: '1.0', slug: master.destination.slug, plans }, null, 1),
+  JSON.stringify(
+    { version: '1.1', slug: master.destination.slug, date_debut: dateDebut, plans },
+    null,
+    1,
+  ),
 );
 
 // la carte lit `data/<slug>/itineraire.geojson` pour le plan retenu : sans cette copie,

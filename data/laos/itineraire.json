@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-11",
+ "genere_le": "2026-12-12",
  "slug": "laos",
  "jours_retenus": 7,
  "heures_par_jour": 9,
@@ -13,7 +13,7 @@
      "valeur": 4,
      "couverture": 2.7,
      "km": 591,
-     "usd": 29,
+     "usd": 0,
      "temps_h": 6.9
     },
     {
@@ -23,7 +23,7 @@
      "valeur": 10,
      "couverture": 6.8,
      "km": 591,
-     "usd": 29,
+     "usd": 0,
      "temps_h": 12.3
     },
     {
@@ -33,7 +33,7 @@
      "valeur": 14,
      "couverture": 9.6,
      "km": 591,
-     "usd": 29,
+     "usd": 0,
      "temps_h": 13.8
     },
     {
@@ -43,58 +43,58 @@
      "valeur": 20,
      "couverture": 13.7,
      "km": 1373,
-     "usd": 68,
+     "usd": 0,
      "temps_h": 29
     },
     {
      "jours": 5,
-     "A": 6,
-     "B": 2,
-     "valeur": 68,
-     "couverture": 46.6,
-     "km": 2332,
-     "usd": 116,
-     "temps_h": 42.4
+     "A": 4,
+     "B": 3,
+     "valeur": 52,
+     "couverture": 35.6,
+     "km": 2317,
+     "usd": 0,
+     "temps_h": 44.8
     },
     {
      "jours": 6,
      "A": 6,
-     "B": 8,
-     "valeur": 92,
-     "couverture": 63,
-     "km": 2616,
-     "usd": 130,
-     "temps_h": 51.4
+     "B": 7,
+     "valeur": 88,
+     "couverture": 60.3,
+     "km": 2741,
+     "usd": 0,
+     "temps_h": 53.7
     },
     {
      "jours": 7,
      "A": 7,
-     "B": 12,
-     "valeur": 118,
-     "couverture": 80.8,
-     "km": 3184,
-     "usd": 159,
-     "temps_h": 62.1
+     "B": 9,
+     "valeur": 106,
+     "couverture": 72.6,
+     "km": 3189,
+     "usd": 0,
+     "temps_h": 61.5
     },
     {
      "jours": 8,
      "A": 7,
-     "B": 15,
-     "valeur": 130,
-     "couverture": 89,
-     "km": 3295,
-     "usd": 165,
-     "temps_h": 69
+     "B": 12,
+     "valeur": 118,
+     "couverture": 80.8,
+     "km": 3314,
+     "usd": 0,
+     "temps_h": 68.6
     },
     {
      "jours": 9,
      "A": 7,
-     "B": 17,
-     "valeur": 138,
-     "couverture": 94.5,
-     "km": 3579,
-     "usd": 179,
-     "temps_h": 76.8
+     "B": 16,
+     "valeur": 134,
+     "couverture": 91.8,
+     "km": 3601,
+     "usd": 0,
+     "temps_h": 80
     },
     {
      "jours": 10,
@@ -102,9 +102,9 @@
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 86.1
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     },
     {
      "jours": 11,
@@ -112,9 +112,9 @@
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 86.1
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     },
     {
      "jours": 12,
@@ -122,9 +122,9 @@
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 86.1
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     },
     {
      "jours": 13,
@@ -132,9 +132,9 @@
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 86.1
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     }
    ],
    "jours_plateau": 13,
@@ -150,7 +150,7 @@
      "valeur": 4,
      "couverture": 2.7,
      "km": 591,
-     "usd": 29,
+     "usd": 0,
      "temps_h": 6.9
     },
     {
@@ -160,7 +160,7 @@
      "valeur": 10,
      "couverture": 6.8,
      "km": 591,
-     "usd": 29,
+     "usd": 0,
      "temps_h": 12.3
     },
     {
@@ -170,7 +170,7 @@
      "valeur": 14,
      "couverture": 9.6,
      "km": 591,
-     "usd": 29,
+     "usd": 0,
      "temps_h": 13.8
     },
     {
@@ -180,58 +180,58 @@
      "valeur": 20,
      "couverture": 13.7,
      "km": 1373,
-     "usd": 68,
+     "usd": 0,
      "temps_h": 29
     },
     {
      "jours": 5,
-     "A": 6,
-     "B": 2,
-     "valeur": 68,
-     "couverture": 46.6,
-     "km": 2332,
-     "usd": 116,
-     "temps_h": 42.4
+     "A": 4,
+     "B": 3,
+     "valeur": 52,
+     "couverture": 35.6,
+     "km": 2317,
+     "usd": 0,
+     "temps_h": 44.8
     },
     {
      "jours": 6,
      "A": 6,
-     "B": 8,
-     "valeur": 92,
-     "couverture": 63,
-     "km": 2616,
-     "usd": 130,
-     "temps_h": 51.4
+     "B": 7,
+     "valeur": 88,
+     "couverture": 60.3,
+     "km": 2741,
+     "usd": 0,
+     "temps_h": 53.7
     },
     {
      "jours": 7,
      "A": 7,
-     "B": 12,
-     "valeur": 118,
-     "couverture": 80.8,
-     "km": 3184,
-     "usd": 159,
-     "temps_h": 62.1
+     "B": 9,
+     "valeur": 106,
+     "couverture": 72.6,
+     "km": 3189,
+     "usd": 0,
+     "temps_h": 61.5
     },
     {
      "jours": 8,
      "A": 7,
-     "B": 15,
-     "valeur": 130,
-     "couverture": 89,
-     "km": 3295,
-     "usd": 165,
-     "temps_h": 69
+     "B": 12,
+     "valeur": 118,
+     "couverture": 80.8,
+     "km": 3314,
+     "usd": 0,
+     "temps_h": 68.6
     },
     {
      "jours": 9,
      "A": 7,
-     "B": 17,
-     "valeur": 138,
-     "couverture": 94.5,
-     "km": 3579,
-     "usd": 179,
-     "temps_h": 76.8
+     "B": 16,
+     "valeur": 134,
+     "couverture": 91.8,
+     "km": 3601,
+     "usd": 0,
+     "temps_h": 80
     },
     {
      "jours": 10,
@@ -239,9 +239,9 @@
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 86.1
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     },
     {
      "jours": 11,
@@ -249,9 +249,9 @@
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 86.1
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     },
     {
      "jours": 12,
@@ -259,9 +259,9 @@
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 86.1
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     },
     {
      "jours": 13,
@@ -269,9 +269,9 @@
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 86.1
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     }
    ],
    "jours_plateau": 13,
@@ -287,7 +287,7 @@
      "valeur": 4,
      "couverture": 2.7,
      "km": 591,
-     "usd": 29,
+     "usd": 0,
      "temps_h": 6.9
     },
     {
@@ -297,7 +297,7 @@
      "valeur": 10,
      "couverture": 6.8,
      "km": 591,
-     "usd": 29,
+     "usd": 0,
      "temps_h": 12.3
     },
     {
@@ -307,7 +307,7 @@
      "valeur": 14,
      "couverture": 9.6,
      "km": 591,
-     "usd": 29,
+     "usd": 0,
      "temps_h": 13.8
     },
     {
@@ -317,58 +317,58 @@
      "valeur": 20,
      "couverture": 13.7,
      "km": 1373,
-     "usd": 68,
+     "usd": 0,
      "temps_h": 29
     },
     {
      "jours": 5,
-     "A": 6,
-     "B": 2,
-     "valeur": 68,
-     "couverture": 46.6,
-     "km": 2332,
-     "usd": 116,
-     "temps_h": 42.4
+     "A": 4,
+     "B": 3,
+     "valeur": 52,
+     "couverture": 35.6,
+     "km": 2317,
+     "usd": 0,
+     "temps_h": 44.8
     },
     {
      "jours": 6,
      "A": 6,
-     "B": 8,
-     "valeur": 92,
-     "couverture": 63,
-     "km": 2616,
-     "usd": 130,
-     "temps_h": 51.4
+     "B": 7,
+     "valeur": 88,
+     "couverture": 60.3,
+     "km": 2741,
+     "usd": 0,
+     "temps_h": 53.7
     },
     {
      "jours": 7,
      "A": 7,
-     "B": 12,
-     "valeur": 118,
-     "couverture": 80.8,
-     "km": 3184,
-     "usd": 159,
-     "temps_h": 62.1
+     "B": 9,
+     "valeur": 106,
+     "couverture": 72.6,
+     "km": 3189,
+     "usd": 0,
+     "temps_h": 61.5
     },
     {
      "jours": 8,
      "A": 7,
-     "B": 15,
-     "valeur": 130,
-     "couverture": 89,
-     "km": 3295,
-     "usd": 165,
-     "temps_h": 69
+     "B": 12,
+     "valeur": 118,
+     "couverture": 80.8,
+     "km": 3314,
+     "usd": 0,
+     "temps_h": 68.6
     },
     {
      "jours": 9,
      "A": 7,
-     "B": 17,
-     "valeur": 138,
-     "couverture": 94.5,
-     "km": 3579,
-     "usd": 179,
-     "temps_h": 76.8
+     "B": 16,
+     "valeur": 134,
+     "couverture": 91.8,
+     "km": 3601,
+     "usd": 0,
+     "temps_h": 80
     },
     {
      "jours": 10,
@@ -376,9 +376,9 @@
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 86.1
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     },
     {
      "jours": 11,
@@ -386,9 +386,9 @@
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 86.1
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     },
     {
      "jours": 12,
@@ -396,9 +396,9 @@
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 86.1
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     },
     {
      "jours": 13,
@@ -406,9 +406,9 @@
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 86.1
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     }
    ],
    "jours_plateau": 13,
@@ -420,287 +420,137 @@
     {
      "jours": 1,
      "A": 0,
-     "B": 0,
-     "valeur": 0,
-     "couverture": 0,
-     "km": 0,
+     "B": 1,
+     "valeur": 4,
+     "couverture": 2.7,
+     "km": 591,
      "usd": 0,
-     "temps_h": 0
+     "temps_h": 6.9
     },
     {
      "jours": 2,
-     "A": 0,
+     "A": 1,
      "B": 0,
-     "valeur": 0,
-     "couverture": 0,
-     "km": 0,
+     "valeur": 10,
+     "couverture": 6.8,
+     "km": 591,
      "usd": 0,
-     "temps_h": 0
+     "temps_h": 12.3
     },
     {
      "jours": 3,
-     "A": 0,
-     "B": 1,
-     "valeur": 4,
-     "couverture": 2.7,
-     "km": 591,
-     "usd": 29,
-     "temps_h": 22.6
-    },
-    {
-     "jours": 4,
-     "A": 0,
-     "B": 1,
-     "valeur": 4,
-     "couverture": 2.7,
-     "km": 591,
-     "usd": 29,
-     "temps_h": 22.6
-    },
-    {
-     "jours": 5,
-     "A": 0,
-     "B": 3,
-     "valeur": 12,
-     "couverture": 8.2,
-     "km": 1352,
-     "usd": 67,
-     "temps_h": 39.3
-    },
-    {
-     "jours": 6,
-     "A": 1,
-     "B": 0,
-     "valeur": 10,
-     "couverture": 6.8,
-     "km": 591,
-     "usd": 29,
-     "temps_h": 43.7
-    },
-    {
-     "jours": 7,
-     "A": 1,
-     "B": 2,
-     "valeur": 18,
-     "couverture": 12.3,
-     "km": 771,
-     "usd": 39,
-     "temps_h": 30.7
-    },
-    {
-     "jours": 8,
-     "A": 1,
-     "B": 2,
-     "valeur": 18,
-     "couverture": 12.3,
-     "km": 771,
-     "usd": 39,
-     "temps_h": 30.7
-    },
-    {
-     "jours": 9,
-     "A": 1,
-     "B": 0,
-     "valeur": 10,
-     "couverture": 6.8,
-     "km": 591,
-     "usd": 29,
-     "temps_h": 43.7
-    },
-    {
-     "jours": 10,
-     "A": 1,
-     "B": 3,
-     "valeur": 22,
-     "couverture": 15.1,
-     "km": 783,
-     "usd": 39,
-     "temps_h": 44.4
-    },
-    {
-     "jours": 11,
      "A": 1,
      "B": 1,
      "valeur": 14,
      "couverture": 9.6,
      "km": 591,
-     "usd": 29,
-     "temps_h": 45.2
+     "usd": 0,
+     "temps_h": 13.8
     },
     {
-     "jours": 12,
+     "jours": 4,
      "A": 2,
      "B": 0,
      "valeur": 20,
      "couverture": 13.7,
      "km": 1373,
-     "usd": 68,
-     "temps_h": 102.1
+     "usd": 0,
+     "temps_h": 29
     },
     {
-     "jours": 13,
-     "A": 3,
-     "B": 1,
-     "valeur": 34,
-     "couverture": 23.3,
-     "km": 1795,
-     "usd": 90,
-     "temps_h": 105.9
+     "jours": 5,
+     "A": 4,
+     "B": 3,
+     "valeur": 52,
+     "couverture": 35.6,
+     "km": 2317,
+     "usd": 0,
+     "temps_h": 44.8
     },
     {
-     "jours": 14,
-     "A": 5,
-     "B": 1,
-     "valeur": 54,
-     "couverture": 37,
-     "km": 2318,
-     "usd": 115,
-     "temps_h": 124.5
-    },
-    {
-     "jours": 15,
-     "A": 5,
+     "jours": 6,
+     "A": 6,
      "B": 7,
-     "valeur": 78,
-     "couverture": 53.4,
-     "km": 2601,
-     "usd": 130,
-     "temps_h": 133.6
+     "valeur": 88,
+     "couverture": 60.3,
+     "km": 2741,
+     "usd": 0,
+     "temps_h": 53.7
     },
     {
-     "jours": 16,
-     "A": 5,
+     "jours": 7,
+     "A": 7,
+     "B": 9,
+     "valeur": 106,
+     "couverture": 72.6,
+     "km": 3189,
+     "usd": 0,
+     "temps_h": 61.5
+    },
+    {
+     "jours": 8,
+     "A": 7,
      "B": 12,
-     "valeur": 98,
-     "couverture": 67.1,
-     "km": 2866,
-     "usd": 143,
-     "temps_h": 141.8
+     "valeur": 118,
+     "couverture": 80.8,
+     "km": 3314,
+     "usd": 0,
+     "temps_h": 68.6
     },
     {
-     "jours": 17,
-     "A": 6,
-     "B": 13,
-     "valeur": 112,
-     "couverture": 76.7,
-     "km": 2893,
-     "usd": 144,
-     "temps_h": 137.5
-    },
-    {
-     "jours": 18,
-     "A": 6,
-     "B": 14,
-     "valeur": 116,
-     "couverture": 79.5,
-     "km": 2983,
-     "usd": 149,
-     "temps_h": 147.1
-    },
-    {
-     "jours": 19,
-     "A": 6,
-     "B": 15,
-     "valeur": 120,
-     "couverture": 82.2,
-     "km": 3139,
-     "usd": 156,
-     "temps_h": 159.6
-    },
-    {
-     "jours": 20,
-     "A": 6,
-     "B": 15,
-     "valeur": 120,
-     "couverture": 82.2,
-     "km": 3139,
-     "usd": 156,
-     "temps_h": 159.6
-    },
-    {
-     "jours": 21,
+     "jours": 9,
      "A": 7,
      "B": 16,
      "valeur": 134,
      "couverture": 91.8,
-     "km": 3451,
-     "usd": 173,
-     "temps_h": 184.6
+     "km": 3601,
+     "usd": 0,
+     "temps_h": 80
     },
     {
-     "jours": 22,
-     "A": 7,
-     "B": 17,
-     "valeur": 138,
-     "couverture": 94.5,
-     "km": 3579,
-     "usd": 179,
-     "temps_h": 195
-    },
-    {
-     "jours": 23,
-     "A": 7,
-     "B": 17,
-     "valeur": 138,
-     "couverture": 94.5,
-     "km": 3579,
-     "usd": 179,
-     "temps_h": 195
-    },
-    {
-     "jours": 24,
-     "A": 7,
-     "B": 17,
-     "valeur": 138,
-     "couverture": 94.5,
-     "km": 3579,
-     "usd": 179,
-     "temps_h": 195
-    },
-    {
-     "jours": 25,
+     "jours": 10,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 223.3
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     },
     {
-     "jours": 26,
+     "jours": 11,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 223.3
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     },
     {
-     "jours": 27,
+     "jours": 12,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 223.3
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     },
     {
-     "jours": 28,
+     "jours": 13,
      "A": 7,
      "B": 19,
      "valeur": 146,
      "couverture": 100,
-     "km": 3937,
-     "usd": 197,
-     "temps_h": 223.3
+     "km": 3746,
+     "usd": 0,
+     "temps_h": 87
     }
    ],
-   "jours_plateau": 28,
-   "jours_A_complet": 21,
-   "jours_complet": 25
+   "jours_plateau": 13,
+   "jours_A_complet": 7,
+   "jours_complet": 10
   }
  },
  "itineraire": {
@@ -710,10 +560,10 @@
     "jour": 1,
     "budget_min": {
      "visite": 180,
-     "trajet": 322,
-     "total": 502,
+     "trajet": 323,
+     "total": 503,
      "max": 540,
-     "fin": "14:52",
+     "fin": "14:53",
      "realisable": true
     },
     "etapes": [
@@ -723,10 +573,10 @@
       "nom": "chutes de Khone",
       "tier": "A",
       "depuis": null,
-      "mode": "estimation",
+      "mode": "non_routable",
       "km": 296,
       "min": 322,
-      "usd": 15,
+      "usd": 0,
       "visite_min": 90,
       "arrivee": "11:52",
       "depart": "13:22",
@@ -738,19 +588,19 @@
       "nom": "ນ້ຳຕົກຕາດຄອນພະເພັງ",
       "tier": "B",
       "depuis": null,
-      "mode": "estimation",
+      "mode": "pedestrian",
       "km": 0,
-      "min": 0,
+      "min": 1,
       "usd": 0,
       "visite_min": 90,
-      "arrivee": "13:22",
-      "depart": "14:52",
+      "arrivee": "13:23",
+      "depart": "14:53",
       "cat": "patrimoine"
      }
     ],
     "totaux": {
      "km": 296,
-     "usd": 15,
+     "usd": 0,
      "etapes": 2
     }
    },
@@ -771,10 +621,10 @@
       "nom": "Oum Moung",
       "tier": "B",
       "depuis": null,
-      "mode": "estimation",
+      "mode": "non_routable",
       "km": 95,
       "min": 103,
-      "usd": 5,
+      "usd": 0,
       "visite_min": 90,
       "arrivee": "08:13",
       "depart": "09:43",
@@ -783,7 +633,7 @@
     ],
     "totaux": {
      "km": 95,
-     "usd": 5,
+     "usd": 0,
      "etapes": 1
     }
    },
@@ -804,10 +654,10 @@
       "nom": "parc national de Phong Nha-Kẻ Bàng",
       "tier": "A",
       "depuis": null,
-      "mode": "estimation",
+      "mode": "non_routable",
       "km": 398,
       "min": 434,
-      "usd": 20,
+      "usd": 0,
       "visite_min": 150,
       "arrivee": "13:44",
       "depart": "16:14",
@@ -816,7 +666,7 @@
     ],
     "totaux": {
      "km": 398,
-     "usd": 20,
+     "usd": 0,
      "etapes": 1
     }
    },
@@ -837,10 +687,10 @@
       "nom": "Hin Nam No National Protected Area",
       "tier": "B",
       "depuis": null,
-      "mode": "estimation",
+      "mode": "non_routable",
       "km": 24,
       "min": 26,
-      "usd": 1,
+      "usd": 0,
       "visite_min": 90,
       "arrivee": "06:56",
       "depart": "08:26",
@@ -852,10 +702,10 @@
       "nom": "ຖ້ຳກອງລໍ",
       "tier": "B",
       "depuis": null,
-      "mode": "estimation",
+      "mode": "non_routable",
       "km": 136,
       "min": 148,
-      "usd": 7,
+      "usd": 0,
       "visite_min": 90,
       "arrivee": "10:54",
       "depart": "12:24",
@@ -864,7 +714,7 @@
     ],
     "totaux": {
      "km": 160,
-     "usd": 8,
+     "usd": 0,
      "etapes": 2
     }
    },
@@ -885,10 +735,10 @@
       "nom": "parc du Bouddha",
       "tier": "A",
       "depuis": null,
-      "mode": "estimation",
+      "mode": "non_routable",
       "km": 361,
       "min": 394,
-      "usd": 18,
+      "usd": 0,
       "visite_min": 90,
       "arrivee": "13:04",
       "depart": "14:34",
@@ -897,56 +747,71 @@
     ],
     "totaux": {
      "km": 361,
-     "usd": 18,
+     "usd": 0,
      "etapes": 1
     }
    },
    {
     "jour": 6,
     "budget_min": {
-     "visite": 180,
-     "trajet": 190,
-     "total": 370,
+     "visite": 255,
+     "trajet": 199,
+     "total": 454,
      "max": 540,
-     "fin": "12:40",
+     "fin": "14:04",
      "realisable": true
     },
     "etapes": [
      {
       "rang": 1,
+      "id": "Q132576608",
+      "nom": "Vientiane Museum of Contemporary Arts",
+      "tier": "B",
+      "depuis": null,
+      "mode": "non_routable",
+      "km": 18,
+      "min": 19,
+      "usd": 0,
+      "visite_min": 75,
+      "arrivee": "06:49",
+      "depart": "08:04",
+      "cat": "musee"
+     },
+     {
+      "rang": 2,
       "id": "osm:node/5370234791",
       "nom": "Jars",
       "tier": "B",
       "depuis": null,
-      "mode": "estimation",
-      "km": 160,
-      "min": 174,
-      "usd": 8,
+      "mode": "non_routable",
+      "km": 151,
+      "min": 164,
+      "usd": 0,
       "visite_min": 90,
-      "arrivee": "09:24",
-      "depart": "10:54",
+      "arrivee": "10:48",
+      "depart": "12:18",
       "cat": "patrimoine"
      },
      {
-      "rang": 2,
+      "rang": 3,
       "id": "osm:node/259055962",
       "nom": "ທົ່ງໄຫຫີນ",
       "tier": "B",
       "depuis": null,
-      "mode": "estimation",
+      "mode": "non_routable",
       "km": 14,
       "min": 16,
-      "usd": 1,
+      "usd": 0,
       "visite_min": 90,
-      "arrivee": "11:10",
-      "depart": "12:40",
+      "arrivee": "12:34",
+      "depart": "14:04",
       "cat": "patrimoine"
      }
     ],
     "totaux": {
-     "km": 174,
-     "usd": 9,
-     "etapes": 2
+     "km": 183,
+     "usd": 0,
+     "etapes": 3
     }
    },
    {
@@ -966,10 +831,10 @@
       "nom": "Plaine des Jarres",
       "tier": "A",
       "depuis": null,
-      "mode": "estimation",
+      "mode": "non_routable",
       "km": 174,
       "min": 190,
-      "usd": 9,
+      "usd": 0,
       "visite_min": 90,
       "arrivee": "09:40",
       "depart": "11:10",
@@ -981,10 +846,10 @@
       "nom": "Tat Sae Waterfalls",
       "tier": "B",
       "depuis": null,
-      "mode": "estimation",
+      "mode": "non_routable",
       "km": 108,
       "min": 118,
-      "usd": 5,
+      "usd": 0,
       "visite_min": 90,
       "arrivee": "13:08",
       "depart": "14:38",
@@ -993,164 +858,104 @@
     ],
     "totaux": {
      "km": 282,
-     "usd": 14,
+     "usd": 0,
      "etapes": 2
     }
    },
    {
     "jour": 8,
     "budget_min": {
-     "visite": 360,
-     "trajet": 140,
-     "total": 500,
+     "visite": 180,
+     "trajet": 153,
+     "total": 333,
      "max": 540,
-     "fin": "14:50",
+     "fin": "12:03",
      "realisable": true
     },
     "etapes": [
      {
       "rang": 1,
-      "id": "Q54468244",
-      "nom": "Wat Phol Phao",
-      "tier": "B",
-      "depuis": null,
-      "mode": "estimation",
-      "km": 9,
-      "min": 10,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:40",
-      "depart": "08:10",
-      "cat": "temple"
-     },
-     {
-      "rang": 2,
       "id": "Q7972957",
       "nom": "Wat Sen",
       "tier": "A",
       "depuis": null,
-      "mode": "estimation",
+      "mode": "non_routable",
       "km": 118,
       "min": 128,
-      "usd": 6,
+      "usd": 0,
       "visite_min": 90,
-      "arrivee": "10:18",
-      "depart": "11:48",
+      "arrivee": "08:38",
+      "depart": "10:08",
       "cat": "temple"
      },
      {
-      "rang": 3,
-      "id": "Q190165",
-      "nom": "Luang Prabang",
-      "tier": "B",
+      "rang": 2,
+      "id": "Q2584261",
+      "nom": "chutes de Kouang Si",
+      "tier": "A",
       "depuis": null,
-      "mode": "estimation",
-      "km": 1,
-      "min": 1,
+      "mode": "non_routable",
+      "km": 23,
+      "min": 25,
       "usd": 0,
       "visite_min": 90,
-      "arrivee": "11:49",
-      "depart": "13:19",
+      "arrivee": "10:33",
+      "depart": "12:03",
       "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
-      "id": "Q51668648",
-      "nom": "Wat Mahathat",
-      "tier": "B",
-      "depuis": null,
-      "mode": "estimation",
-      "km": 0,
-      "min": 1,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "13:20",
-      "depart": "14:50",
-      "cat": "temple"
      }
     ],
     "totaux": {
-     "km": 128,
-     "usd": 6,
-     "etapes": 4
+     "km": 141,
+     "usd": 0,
+     "etapes": 2
     }
    },
    {
     "jour": 9,
     "budget_min": {
-     "visite": 345,
-     "trajet": 194,
-     "total": 538,
+     "visite": 165,
+     "trajet": 314,
+     "total": 479,
      "max": 540,
-     "fin": "15:29",
+     "fin": "14:29",
      "realisable": true
     },
     "etapes": [
      {
       "rang": 1,
-      "id": "Q51670402",
-      "nom": "Wat That Luang",
-      "tier": "B",
-      "depuis": null,
-      "mode": "estimation",
-      "km": 2,
-      "min": 2,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "06:32",
-      "depart": "08:02",
-      "cat": "temple"
-     },
-     {
-      "rang": 2,
-      "id": "Q51671196",
-      "nom": "Wat Phabat Tai",
-      "tier": "B",
-      "depuis": null,
-      "mode": "estimation",
-      "km": 1,
-      "min": 1,
-      "usd": 0,
-      "visite_min": 90,
-      "arrivee": "08:03",
-      "depart": "09:33",
-      "cat": "temple"
-     },
-     {
-      "rang": 3,
-      "id": "Q2584261",
-      "nom": "chutes de Kouang Si",
-      "tier": "A",
-      "depuis": null,
-      "mode": "estimation",
-      "km": 23,
-      "min": 25,
-      "usd": 1,
-      "visite_min": 90,
-      "arrivee": "09:58",
-      "depart": "11:28",
-      "cat": "patrimoine"
-     },
-     {
-      "rang": 4,
       "id": "Q6695002",
       "nom": "Luang Namtha Museum",
       "tier": "A",
       "depuis": null,
-      "mode": "estimation",
+      "mode": "non_routable",
       "km": 152,
       "min": 166,
-      "usd": 8,
+      "usd": 0,
       "visite_min": 75,
-      "arrivee": "14:14",
-      "depart": "15:29",
+      "arrivee": "09:16",
+      "depart": "10:31",
       "cat": "musee"
+     },
+     {
+      "rang": 2,
+      "id": "Q2671098",
+      "nom": "grottes de Pak Ou",
+      "tier": "B",
+      "depuis": null,
+      "mode": "non_routable",
+      "km": 135,
+      "min": 148,
+      "usd": 0,
+      "visite_min": 90,
+      "arrivee": "12:59",
+      "depart": "14:29",
+      "cat": "patrimoine"
      }
     ],
     "totaux": {
-     "km": 178,
-     "usd": 9,
-     "etapes": 4
+     "km": 287,
+     "usd": 0,
+     "etapes": 2
     }
    }
   ],
@@ -1164,12 +969,13 @@
      105.9867,
      13.9597
     ],
-    "mode": "estimation",
+    "mode": "non_routable",
     "trajet_h": 5.37,
     "trajet_km": 296,
-    "usd": 15,
+    "usd": 0,
     "visite_min": 90,
-    "source": "à vol d’oiseau",
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
     "cumul_h": 6.9,
     "jour": 1
    },
@@ -1182,13 +988,13 @@
      105.9865,
      13.9598
     ],
-    "mode": "estimation",
-    "trajet_h": 0,
+    "mode": "pedestrian",
+    "trajet_h": 0.01,
     "trajet_km": 0,
     "usd": 0,
     "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 44.4,
+    "source": "à pied (distance courte)",
+    "cumul_h": 44.6,
     "jour": 1
    },
    {
@@ -1200,13 +1006,14 @@
      105.9172,
      14.8103
     ],
-    "mode": "estimation",
+    "mode": "non_routable",
     "trajet_h": 1.72,
     "trajet_km": 95,
-    "usd": 5,
+    "usd": 0,
     "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 56.5,
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
+    "cumul_h": 47.6,
     "jour": 2
    },
    {
@@ -1218,12 +1025,13 @@
      106.15,
      17.5333
     ],
-    "mode": "estimation",
+    "mode": "non_routable",
     "trajet_h": 7.23,
     "trajet_km": 398,
-    "usd": 20,
+    "usd": 0,
     "visite_min": 150,
-    "source": "à vol d’oiseau",
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
     "cumul_h": 16.6,
     "jour": 3
    },
@@ -1236,13 +1044,14 @@
      105.9333,
      17.4583
     ],
-    "mode": "estimation",
+    "mode": "non_routable",
     "trajet_h": 0.44,
     "trajet_km": 24,
-    "usd": 1,
+    "usd": 0,
     "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 59.5,
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
+    "cumul_h": 52.2,
     "jour": 4
    },
    {
@@ -1254,13 +1063,14 @@
      104.7616,
      17.9561
     ],
-    "mode": "estimation",
+    "mode": "non_routable",
     "trajet_h": 2.47,
     "trajet_km": 136,
-    "usd": 7,
+    "usd": 0,
     "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 61.2,
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
+    "cumul_h": 60.3,
     "jour": 4
    },
    {
@@ -1272,14 +1082,34 @@
      102.7651,
      17.9123
     ],
-    "mode": "estimation",
+    "mode": "non_routable",
     "trajet_h": 6.56,
     "trajet_km": 361,
-    "usd": 18,
+    "usd": 0,
     "visite_min": 90,
-    "source": "à vol d’oiseau",
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
     "cumul_h": 24.7,
     "jour": 5
+   },
+   {
+    "id": "Q132576608",
+    "nom": "Vientiane Museum of Contemporary Arts",
+    "tier": "B",
+    "cat": "musee",
+    "coord": [
+     102.6512,
+     18.0281
+    ],
+    "mode": "non_routable",
+    "trajet_h": 0.32,
+    "trajet_km": 18,
+    "usd": 0,
+    "visite_min": 75,
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
+    "cumul_h": 41.6,
+    "jour": 6
    },
    {
     "id": "osm:node/5370234791",
@@ -1290,13 +1120,14 @@
      103.143,
      19.3017
     ],
-    "mode": "estimation",
-    "trajet_h": 2.9,
-    "trajet_km": 160,
-    "usd": 8,
+    "mode": "non_routable",
+    "trajet_h": 2.74,
+    "trajet_km": 151,
+    "usd": 0,
     "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 51.9,
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
+    "cumul_h": 46.1,
     "jour": 6
    },
    {
@@ -1308,13 +1139,14 @@
      103.1539,
      19.4315
     ],
-    "mode": "estimation",
+    "mode": "non_routable",
     "trajet_h": 0.26,
     "trajet_km": 14,
-    "usd": 1,
+    "usd": 0,
     "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 53.4,
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
+    "cumul_h": 49.1,
     "jour": 6
    },
    {
@@ -1326,12 +1158,13 @@
      103.1525,
      19.4311
     ],
-    "mode": "estimation",
+    "mode": "non_routable",
     "trajet_h": 3.16,
     "trajet_km": 174,
-    "usd": 9,
+    "usd": 0,
     "visite_min": 90,
-    "source": "à vol d’oiseau",
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
     "cumul_h": 29.3,
     "jour": 7
    },
@@ -1344,32 +1177,15 @@
      102.2205,
      19.8438
     ],
-    "mode": "estimation",
+    "mode": "non_routable",
     "trajet_h": 1.96,
     "trajet_km": 108,
-    "usd": 5,
-    "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 50.4,
-    "jour": 7
-   },
-   {
-    "id": "Q54468244",
-    "nom": "Wat Phol Phao",
-    "tier": "B",
-    "cat": "temple",
-    "coord": [
-     102.1458,
-     19.8789
-    ],
-    "mode": "estimation",
-    "trajet_h": 0.16,
-    "trajet_km": 9,
     "usd": 0,
     "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 54.9,
-    "jour": 8
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
+    "cumul_h": 43.1,
+    "jour": 7
    },
    {
     "id": "Q7972957",
@@ -1380,86 +1196,15 @@
      102.142,
      19.8956
     ],
-    "mode": "estimation",
+    "mode": "non_routable",
     "trajet_h": 2.14,
     "trajet_km": 118,
-    "usd": 6,
+    "usd": 0,
     "visite_min": 90,
-    "source": "à vol d’oiseau",
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
     "cumul_h": 33,
     "jour": 8
-   },
-   {
-    "id": "Q190165",
-    "nom": "Luang Prabang",
-    "tier": "B",
-    "cat": "patrimoine",
-    "coord": [
-     102.1347,
-     19.89
-    ],
-    "mode": "estimation",
-    "trajet_h": 0.02,
-    "trajet_km": 1,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 45.9,
-    "jour": 8
-   },
-   {
-    "id": "Q51668648",
-    "nom": "Wat Mahathat",
-    "tier": "B",
-    "cat": "temple",
-    "coord": [
-     102.1324,
-     19.8875
-    ],
-    "mode": "estimation",
-    "trajet_h": 0.01,
-    "trajet_km": 0,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 47.4,
-    "jour": 8
-   },
-   {
-    "id": "Q51670402",
-    "nom": "Wat That Luang",
-    "tier": "B",
-    "cat": "temple",
-    "coord": [
-     102.1303,
-     19.8835
-    ],
-    "mode": "estimation",
-    "trajet_h": 0.03,
-    "trajet_km": 2,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 42.9,
-    "jour": 9
-   },
-   {
-    "id": "Q51671196",
-    "nom": "Wat Phabat Tai",
-    "tier": "B",
-    "cat": "temple",
-    "coord": [
-     102.1247,
-     19.8828
-    ],
-    "mode": "estimation",
-    "trajet_h": 0.01,
-    "trajet_km": 1,
-    "usd": 0,
-    "visite_min": 90,
-    "source": "à vol d’oiseau",
-    "cumul_h": 48.9,
-    "jour": 9
    },
    {
     "id": "Q2584261",
@@ -1470,14 +1215,15 @@
      101.9917,
      19.7492
     ],
-    "mode": "estimation",
+    "mode": "non_routable",
     "trajet_h": 0.41,
     "trajet_km": 23,
-    "usd": 1,
+    "usd": 0,
     "visite_min": 90,
-    "source": "à vol d’oiseau",
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
     "cumul_h": 34.9,
-    "jour": 9
+    "jour": 8
    },
    {
     "id": "Q6695002",
@@ -1488,17 +1234,42 @@
      101.4082,
      21.0058
     ],
-    "mode": "estimation",
+    "mode": "non_routable",
     "trajet_h": 2.77,
     "trajet_km": 152,
-    "usd": 8,
+    "usd": 0,
     "visite_min": 75,
-    "source": "à vol d’oiseau",
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
     "cumul_h": 38.9,
+    "jour": 9
+   },
+   {
+    "id": "Q2671098",
+    "nom": "grottes de Pak Ou",
+    "tier": "B",
+    "cat": "patrimoine",
+    "coord": [
+     102.2105,
+     20.0487
+    ],
+    "mode": "non_routable",
+    "trajet_h": 2.46,
+    "trajet_km": 135,
+    "usd": 0,
+    "visite_min": 90,
+    "source": "aucun mode viable — passer par un hub",
+    "non_routable": true,
+    "cumul_h": 61.9,
     "jour": 9
    }
   ],
   "non_visites": [
+   {
+    "id": "Q54468244",
+    "nom": "Wat Phol Phao",
+    "tier": "B"
+   },
    {
     "id": "Q27922296",
     "nom": "grotte de Tam Pa Ling",
@@ -1525,25 +1296,35 @@
     "tier": "B"
    },
    {
-    "id": "Q132576608",
-    "nom": "Vientiane Museum of Contemporary Arts",
+    "id": "Q190165",
+    "nom": "Luang Prabang",
     "tier": "B"
    },
    {
-    "id": "Q2671098",
-    "nom": "grottes de Pak Ou",
+    "id": "Q51668648",
+    "nom": "Wat Mahathat",
+    "tier": "B"
+   },
+   {
+    "id": "Q51670402",
+    "nom": "Wat That Luang",
+    "tier": "B"
+   },
+   {
+    "id": "Q51671196",
+    "nom": "Wat Phabat Tai",
     "tier": "B"
    }
   ],
   "total": {
-   "etapes": 19,
+   "etapes": 16,
    "A": 7,
-   "B": 12,
-   "temps_h": 62.1,
-   "km": 3184,
-   "usd": 159,
-   "retour_h": 20.25,
-   "retour_mode": "estimation"
+   "B": 9,
+   "temps_h": 61.5,
+   "km": 3189,
+   "usd": 0,
+   "retour_h": 17.93,
+   "retour_mode": "non_routable"
   },
   "candidats": [
    {
@@ -1553,9 +1334,9 @@
     "couverture": 100,
     "A": 7,
     "B": 19,
-    "usd": 197,
-    "km": 3937,
-    "temps_h": 86.1,
+    "usd": 0,
+    "km": 3746,
+    "temps_h": 87,
     "manquants": 0,
     "complet": true
    },
@@ -1563,25 +1344,12 @@
     "id": "economique-9",
     "profil": "economique",
     "jours": 9,
-    "couverture": 94.5,
-    "A": 7,
-    "B": 17,
-    "usd": 179,
-    "km": 3579,
-    "temps_h": 76.8,
-    "manquants": 2,
-    "complet": false
-   },
-   {
-    "id": "aventure-21",
-    "profil": "aventure",
-    "jours": 21,
     "couverture": 91.8,
     "A": 7,
     "B": 16,
-    "usd": 173,
-    "km": 3451,
-    "temps_h": 184.6,
+    "usd": 0,
+    "km": 3601,
+    "temps_h": 80,
     "manquants": 3,
     "complet": false
    },
@@ -1589,65 +1357,78 @@
     "id": "economique-8",
     "profil": "economique",
     "jours": 8,
-    "couverture": 89,
+    "couverture": 80.8,
     "A": 7,
-    "B": 15,
-    "usd": 165,
-    "km": 3295,
-    "temps_h": 69,
-    "manquants": 4,
-    "complet": false
-   },
-   {
-    "id": "aventure-19",
-    "profil": "aventure",
-    "jours": 19,
-    "couverture": 82.2,
-    "A": 6,
-    "B": 15,
-    "usd": 156,
-    "km": 3139,
-    "temps_h": 159.6,
-    "manquants": 5,
+    "B": 12,
+    "usd": 0,
+    "km": 3314,
+    "temps_h": 68.6,
+    "manquants": 7,
     "complet": false
    },
    {
     "id": "economique-7",
     "profil": "economique",
     "jours": 7,
-    "couverture": 80.8,
+    "couverture": 72.6,
     "A": 7,
-    "B": 12,
-    "usd": 159,
-    "km": 3184,
-    "temps_h": 62.1,
-    "manquants": 7,
+    "B": 9,
+    "usd": 0,
+    "km": 3189,
+    "temps_h": 61.5,
+    "manquants": 10,
     "complet": false
    },
    {
-    "id": "aventure-18",
-    "profil": "aventure",
-    "jours": 18,
-    "couverture": 79.5,
+    "id": "economique-6",
+    "profil": "economique",
+    "jours": 6,
+    "couverture": 60.3,
     "A": 6,
-    "B": 14,
-    "usd": 149,
-    "km": 2983,
-    "temps_h": 147.1,
-    "manquants": 6,
+    "B": 7,
+    "usd": 0,
+    "km": 2741,
+    "temps_h": 53.7,
+    "manquants": 13,
     "complet": false
    },
    {
-    "id": "aventure-17",
-    "profil": "aventure",
-    "jours": 17,
-    "couverture": 76.7,
-    "A": 6,
-    "B": 13,
-    "usd": 144,
-    "km": 2893,
-    "temps_h": 137.5,
-    "manquants": 7,
+    "id": "economique-5",
+    "profil": "economique",
+    "jours": 5,
+    "couverture": 35.6,
+    "A": 4,
+    "B": 3,
+    "usd": 0,
+    "km": 2317,
+    "temps_h": 44.8,
+    "manquants": 19,
+    "complet": false
+   },
+   {
+    "id": "economique-4",
+    "profil": "economique",
+    "jours": 4,
+    "couverture": 13.7,
+    "A": 2,
+    "B": 0,
+    "usd": 0,
+    "km": 1373,
+    "temps_h": 29,
+    "manquants": 24,
+    "complet": false
+   },
+   {
+    "id": "economique-3",
+    "profil": "economique",
+    "jours": 3,
+    "couverture": 9.6,
+    "A": 1,
+    "B": 1,
+    "usd": 0,
+    "km": 591,
+    "temps_h": 13.8,
+    "manquants": 24,
     "complet": false
    }
   ],
@@ -1655,7 +1436,7 @@
   "jours_retenus": 9,
   "jours_du_benchmark": 7,
   "borne_valeur": 146,
-  "valeur_collectee": 118,
+  "valeur_collectee": 106,
   "valeur_totale": 146,
   "corridors": true,
   "aeroports": [

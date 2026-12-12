@@ -472,3 +472,10 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-487** Le tableau de bord annonce les itineraires du pays de la campagne | Un itineraire calcule mais invisible depuis le pilotage ne sert a personne | `la carte Itineraires annonce les plans du pays de la campagne` | ✓ |
 | ✓ | **FEAT-488** Un diagnostic ouvre ce qu il faut corriger | Un diagnostic qui ne se clique pas est une phrase, pas une action | `un diagnostic ouvre ce qu il faut corriger` | ✓ |
 
+## P52 — 2/2 terminées
+
+| | Feature | Garde | Tests | Preuve |
+|---|---|---|---|---|
+| ✓ | **FEAT-489** Aucun mode de transport hors bornes n est propose | Un taxi sur 300 km et une marche de 100 km sont la meme erreur : un mode non viable | `un mode hors bornes n est jamais propose`<br>`un trajet court reste faisable a pied, un trajet long en avion` | — |
+| ✓ | **FEAT-490** Chaque journee d itineraire porte sa date reelle | Un plan qui dit 21 jours sans dates ne permet pas de reserver | `chaque journee porte sa date reelle et sa saison` | — |
+

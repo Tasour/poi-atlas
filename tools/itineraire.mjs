@@ -47,6 +47,38 @@ const distanceKm = (a, b) => {
 };
 
 /**
+ * Bornes de viabilité par mode.
+ *
+ * Mesure qui a motivé cette table : un plan proposait « taxi · 300 km » et « à pied · 100 km ».
+ * Ce n'étaient pas des erreurs d'affichage mais des modes **non viables** que rien n'interdisait :
+ * au-delà de son rayon, la matrice n'existe pas, et l'estimation à vol d'oiseau prenait le relais
+ * en gardant le mode. Un mode hors bornes n'est plus une option, il disparaît.
+ */
+export const VIABILITE = {
+  pedestrian: { maxKm: 5, minKm: 0 },
+  bicycle: { maxKm: 45, minKm: 0 },
+  taxi: { maxKm: 400, minKm: 0 },
+  auto: { maxKm: 400, minKm: 0 },
+  'taxi+accès': { maxKm: 400, minKm: 0 },
+  bus: { maxKm: 900, minKm: 15 },
+  'bus+accès': { maxKm: 900, minKm: 15 },
+  train: { maxKm: 900, minKm: 30 },
+  bateau: { maxKm: 300, minKm: 2 },
+  'bateau+accès': { maxKm: 300, minKm: 2 },
+  avion: { maxKm: Infinity, minKm: 150 },
+  'avion+accès': { maxKm: Infinity, minKm: 150 },
+  estimation: { maxKm: Infinity, minKm: 0 },
+};
+
+/** Ce mode peut-il porter ce trajet, compte tenu de la distance à vol d'oiseau ? */
+export function modeViable(mode, volKm) {
+  const base = mode.split('+')[0];
+  const bornes = VIABILITE[mode] ?? VIABILITE[base];
+  if (!bornes) return true;
+  return volKm >= bornes.minKm && volKm <= bornes.maxKm;
+}
+
+/**
  * Coût d'un trajet entre deux points, pour un profil.
  *
  * Prend tout ce qu'on sait : matrices routières mesurées, corridors bus/train/avion/bateau,
@@ -60,6 +92,7 @@ export function trajet(a, b, { profil = 'rapide', matrices = {}, hubs = null } =
   const options = [];
 
   for (const mode of p.modes) {
+    if (!modeViable(mode, vol)) continue;
     const m = matrices[mode];
     // on n'utilise la matrice que si les deux points y sont indexés : sans indice, une
     // entrée manquante donnerait silencieusement « pas de route » (mesuré : 70 trajets
@@ -82,6 +115,7 @@ export function trajet(a, b, { profil = 'rapide', matrices = {}, hubs = null } =
     const db = hubs(b.coord);
     if (da.d <= 25 && db.d <= 25) {
       for (const mode of p.modes) {
+        if (!modeViable(mode, vol)) continue;
         const c = hubs.corridor(da.hub.id, db.hub.id, mode);
         if (!c) continue;
         // un bus ne part pas du temple : il faut rejoindre la gare. On l'ajoute, sinon
@@ -98,10 +132,31 @@ export function trajet(a, b, { profil = 'rapide', matrices = {}, hubs = null } =
     }
   }
 
+  // à moins de 5 km, la marche reste une option même sans matrice : personne n'a besoin
+  // d'un itinéraire routier pour traverser un village, et un segment court en ligne droite
+  // ne trompe personne sur la nature du trajet
+  if (!options.length && vol <= VIABILITE.pedestrian.maxKm) {
+    return {
+      mode: 'pedestrian',
+      km: vol,
+      h: vol / 4.5,
+      usd: 0,
+      source: 'à pied (distance courte)',
+    };
+  }
+
   if (!options.length) {
-    // rien de mesuré : on estime, et on le dit
-    const vitesse = profil === 'aventure' ? 14 : 55;
-    return { mode: 'estimation', km: vol, h: vol / vitesse, usd: vol * 0.05, source: 'à vol d’oiseau' };
+    // Aucun mode viable pour cette distance. On ne fabrique plus un trajet « routier » à vol
+    // d'oiseau : c'est ce qui dessinait des lignes droites de 300 km en taxi. Le segment est
+    // déclaré non routable, et le solveur doit passer par un hub (le plan le montrera).
+    return {
+      mode: 'non_routable',
+      km: vol,
+      h: vol / 55,
+      usd: 0,
+      source: 'aucun mode viable — passer par un hub',
+      nonRoutable: true,
+    };
   }
 
   // un seul score, en heures : temps + coût converti au taux du profil
@@ -227,6 +282,9 @@ export function construireItineraire({
       usd: Math.round(t.usd),
       visite_min: visiteMin[poi.cat] ?? 90,
       source: t.source,
+      // un segment sans mode viable est marqué : la carte et la timeline doivent le dire,
+      // au lieu de dessiner une droite qui prétend être une route
+      ...(t.nonRoutable ? { non_routable: true } : {}),
       cumul_h: Number((temps / 60).toFixed(1)),
     });
     surEtape?.(etapes.at(-1), etapes.length, 0);
@@ -266,6 +324,9 @@ export function construireItineraire({
       usd: Math.round(t.usd),
       visite_min: visiteMin[c.cat] ?? 90,
       source: t.source,
+      // un segment sans mode viable est marqué : la carte et la timeline doivent le dire,
+      // au lieu de dessiner une droite qui prétend être une route
+      ...(t.nonRoutable ? { non_routable: true } : {}),
       cumul_h: Number((temps / 60).toFixed(1)),
     });
     surEtape?.(etapes.at(-1), etapes.length, restantsB.length);

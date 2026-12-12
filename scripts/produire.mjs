@@ -190,6 +190,37 @@ async function titresWiki(ids) {
   return table;
 }
 
+/**
+ * Descriptions Wikidata : dernier recours quand ni l'article fr ni l'article en n'existent.
+ * Une ligne de description vaut mieux qu'un trou dans une fiche A+B — et elle est en CC0,
+ * donc réutilisable sans attribution obligatoire (on la cite quand même).
+ */
+async function descriptionsWiki(ids) {
+  const fichier = join(cacheApi, 'descriptions.json');
+  const table = existsSync(fichier) ? JSON.parse(readFileSync(fichier, 'utf8')) : {};
+  const manquants = ids.filter((id) => !(id in table));
+
+  for (let i = 0; i < manquants.length; i += 50) {
+    const lot = manquants.slice(i, i + 50);
+    const url =
+      'https://www.wikidata.org/w/api.php?action=wbgetentities&props=descriptions' +
+      `&languages=fr|en&ids=${lot.join('|')}&format=json&origin=*`;
+    try {
+      const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(25000) });
+      const doc = await r.json();
+      for (const [qid, ent] of Object.entries(doc.entities ?? {})) {
+        const d = ent.descriptions ?? {};
+        table[qid] = { fr: d.fr?.value ?? null, en: d.en?.value ?? null };
+      }
+      for (const id of lot) if (!(id in table)) table[id] = { fr: null, en: null };
+    } catch {
+      /* on garde ce qu'on a */
+    }
+    writeFileSync(fichier, JSON.stringify(table));
+  }
+  return table;
+}
+
 /** Coupe sur une fin de phrase si possible, sans jamais dépasser la limite du schéma. */
 function couper(texte, max) {
   if (texte.length <= max) return texte;
@@ -348,6 +379,13 @@ async function imageArticle(titre) {
 // ---------------------------------------------------------------- score et seuils
 
 const titres = await titresWiki(candidats.filter((e) => e.id.startsWith('Q')).map((e) => e.id));
+
+// Les entités notables sans article fr ni en restaient sans résumé. Une description Wikidata
+// est courte mais vraie, et c'est exactement ce qu'un voyageur veut lire en premier.
+const sansArticle = candidats
+  .filter((e) => e.id.startsWith('Q') && !titres[e.id]?.frwiki && !titres[e.id]?.enwiki)
+  .map((e) => e.id);
+const descriptions = sansArticle.length ? await descriptionsWiki(sansArticle) : {};
 
 /**
  * Les vues sont demandées pour **toute entité identifiée**, pas seulement les citées.
@@ -609,7 +647,22 @@ for (const e of RETENUS) {
     ...(media ? { media_src: media } : {}),
     ...(resume
       ? { resume: resume.resume, resume_src: { lang: resume.lang ?? 'fr', url: resume.url, licence: 'CC BY-SA 4.0' } }
-      : {}),
+      : (() => {
+          // pas d'article fr ni en : la description Wikidata, en CC0, évite un trou
+          const d = descriptions[e.id];
+          const texte = d?.fr ?? d?.en ?? null;
+          // le schéma exige 60 caractères : une description trop courte (« temple au
+          // Cambodge ») serait rejetée au build, donc on ne la pose pas du tout
+          if (!texte || texte.length < 60) return {};
+          return {
+            resume: couper(texte, 200),
+            resume_src: {
+              lang: d.fr ? 'fr' : 'en',
+              url: `https://www.wikidata.org/wiki/${e.id}`,
+              licence: 'CC0 1.0',
+            },
+          };
+        })()),
     foule: foule(e.score, e.mentions),
     // un point proche de la frontière est publié **et signalé** : on ne tranche pas à sa place
     ...(GEO.has(e.id) ? { geo: GEO.get(e.id) } : {}),

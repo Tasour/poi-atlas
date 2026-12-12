@@ -39,7 +39,7 @@ const hubLePlusProche = (coord, hubs) => {
  * @param {Array} [options.depart]        coordonnée de départ (aéroport)
  * @returns {{etapes: Array, jours: Array}}
  */
-export function repartirEnJours(etapes, { heuresJour = 9, hubs = [], depart = null } = {}) {
+export function repartirEnJours(etapes, { heuresJour = 9, hubs = [], depart = null, dateDebut = null } = {}) {
   const minutesJour = heuresJour * 60;
   const sortie = [];
   const jours = [];
@@ -90,6 +90,21 @@ export function repartirEnJours(etapes, { heuresJour = 9, hubs = [], depart = nu
   // Les journées portent leurs **étapes**, pas leur nombre : « 5 étapes · 15 km » ne se
   // suit pas sur le terrain, et ne se vérifie pas (mesuré : modèle v1).
   const DEPART_MIN = 6 * 60 + 30; // 6 h 30, début de journée réaliste
+
+  // Un plan dit « 21 jours » ; un voyageur réserve des dates. Chaque journée reçoit donc sa
+  // date réelle, et le plan porte sa saison — c'est ce qui manquait pour décider.
+  const debut = dateDebut ? new Date(`${dateDebut}T00:00:00`) : null;
+  const dateDe = (n) => {
+    if (!debut || Number.isNaN(debut.getTime())) return null;
+    const d = new Date(debut);
+    d.setDate(d.getDate() + n);
+    return d;
+  };
+  const JOURS_FR = ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'];
+  const MOIS_FR = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
+  const etiquette = (d) => `${JOURS_FR[d.getDay()]} ${d.getDate()} ${MOIS_FR[d.getMonth()]}`;
+  const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
   const joursComplets = jours.map((j) => {
     let horloge = DEPART_MIN;
     let km = 0;
@@ -125,8 +140,10 @@ export function repartirEnJours(etapes, { heuresJour = 9, hubs = [], depart = nu
 
     // faisabilité : une journée qui finit après 19 h n'est pas une journée, c'est deux
     const finMin = horloge;
+    const d = dateDe(j.jour - 1);
     return {
       jour: j.jour,
+      ...(d ? { date: iso(d), date_lisible: etiquette(d) } : {}),
       ...(j.nuit ? { nuit: j.nuit } : {}),
       budget_min: {
         visite: etapes.reduce((a, e) => a + e.visite_min, 0),

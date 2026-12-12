@@ -188,3 +188,22 @@ test('un plan complet est marque complet, un plan partiel annonce ses manquants'
   assert.equal(complet.manquants, 0);
   assert.ok(partiel.manquants > 0);
 });
+
+test('un mode hors bornes n est jamais propose', () => {
+  // mesuré en production : « taxi · 300 km » et « à pied · 100 km » dans les plans publiés
+  const a = { coord: [104.9, 11.5], i: -1 };
+  const b = { coord: [104.9, 12.6], i: -1 }; // ~122 km
+  const t = trajet(a, b, { profil: 'aventure' }); // aventure : vélo, marche, bus, bateau
+  assert.notEqual(t.mode, 'pedestrian', '122 km à pied ne doit pas être proposé');
+  assert.notEqual(t.mode, 'bicycle', '122 km à vélo ne doit pas être proposé');
+  // faute de mode viable, le segment est déclaré non routable plutôt qu'estimé en taxi
+  assert.equal(t.mode, 'non_routable');
+  assert.equal(t.nonRoutable, true);
+});
+
+test('un trajet court reste faisable a pied, un trajet long en avion', () => {
+  const court = trajet({ coord: [104.9, 11.5] }, { coord: [104.92, 11.51] }, { profil: 'aventure' });
+  assert.equal(court.nonRoutable, undefined, 'un trajet de 2 km doit rester possible');
+  const long = trajet({ coord: [104.9, 11.5] }, { coord: [100.5, 13.7] }, { profil: 'rapide' });
+  assert.equal(long.mode, 'non_routable', 'sans matrice ni corridor, aucun mode ne s’invente');
+});

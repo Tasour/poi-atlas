@@ -104,3 +104,17 @@ test('v2 : jours_resume reste lisible pour les anciens lecteurs', () => {
     assert.equal(typeof r.minutes, 'number');
   }
 });
+
+test('chaque journee porte sa date reelle et sa saison', () => {
+  const etapes = [
+    { id: 'Q1', nom: 'A', coord: [104.9, 11.5], trajet_h: 1, trajet_km: 40, visite_min: 90, mode: 'bus' },
+    { id: 'Q2', nom: 'B', coord: [104.95, 11.6], trajet_h: 0.5, trajet_km: 20, visite_min: 60, mode: 'taxi' },
+  ];
+  // deux visites de 90 et 60 min plus 90 min de trajet = 4 h : on force 3 h pour obtenir
+  // deux journées, ce qui est le cas à tester (une seule journée ne prouve pas l'incrément)
+  const { jours } = repartirEnJours(etapes, { heuresJour: 3, dateDebut: '2027-01-15' });
+  assert.ok(jours.length >= 2, `une seule journée produite : ${JSON.stringify(jours.map((j) => j.jour))}`);
+  assert.equal(jours[0].date, '2027-01-15');
+  assert.equal(jours[1].date, '2027-01-16');
+  assert.match(jours[0].date_lisible, /15 janv\./);
+});

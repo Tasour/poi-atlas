@@ -10943,6 +10943,7 @@
       "id": "Q49320943",
       "limite": 1,
       "nom": "Q49320943",
+      "thumb": "img/q49320943-320.avif",
       "tier": "C"
     },
     {
@@ -11023,6 +11024,7 @@
       "id": "Q49320966",
       "limite": 1,
       "nom": "Q49320966",
+      "thumb": "img/q49320966-320.avif",
       "tier": "C"
     },
     {
@@ -11055,6 +11057,7 @@
       ],
       "id": "Q49320974",
       "nom": "Q49320974",
+      "thumb": "img/q49320974-320.avif",
       "tier": "C"
     },
     {
@@ -11102,6 +11105,7 @@
       "id": "Q49320994",
       "limite": 0,
       "nom": "หาดแม่น้ำ",
+      "thumb": "img/q49320994-320.avif",
       "tier": "C"
     },
     {
@@ -11148,6 +11152,7 @@
       "id": "Q49321001",
       "limite": 2,
       "nom": "Q49321001",
+      "thumb": "img/q49321001-320.avif",
       "tier": "C"
     },
     {
@@ -11159,6 +11164,7 @@
       "id": "Q49321004",
       "limite": 1,
       "nom": "หาดนางทอง",
+      "thumb": "img/q49321004-320.avif",
       "tier": "C"
     },
     {
@@ -11651,6 +11657,7 @@
       "id": "Q49321825",
       "limite": 0,
       "nom": "Q49321825",
+      "thumb": "img/q49321825-320.avif",
       "tier": "C"
     },
     {
@@ -12272,6 +12279,7 @@
       ],
       "id": "Q13017453",
       "nom": "พระบรมราชานุสาวรีย์ สมเด็จพระเจ้าตากสินมหาราช",
+      "thumb": "img/q13017453-320.avif",
       "tier": "C"
     },
     {
@@ -12358,6 +12366,7 @@
       ],
       "id": "osm:node/255575561",
       "nom": "อนุสรณ์สถานสึนามิ เรือตรวจการณ์ หมายเลข 813 (บุเรศผดุงกิจ)",
+      "thumb": "img/osm-node-255575561-320.avif",
       "tier": "C"
     },
     {
@@ -12368,6 +12377,7 @@
       ],
       "id": "osm:node/257342079",
       "nom": "ปราสาทเมืองต่ำ",
+      "thumb": "img/osm-node-257342079-320.avif",
       "tier": "C"
     },
     {
@@ -12421,6 +12431,7 @@
       ],
       "id": "osm:node/262424626",
       "nom": "Memorial Bridge",
+      "thumb": "img/osm-node-262424626-320.avif",
       "tier": "C"
     },
     {
@@ -12442,6 +12453,7 @@
       "id": "osm:node/265689795",
       "limite": 2,
       "nom": "แหลมพรหมเทพ",
+      "thumb": "img/osm-node-265689795-320.avif",
       "tier": "C"
     },
     {
@@ -12452,6 +12464,7 @@
       ],
       "id": "osm:node/303924229",
       "nom": "พิพิธภัณฑ์พื้นบ้านจ่าทวี",
+      "thumb": "img/osm-node-303924229-320.avif",
       "tier": "C"
     },
     {
@@ -12497,6 +12510,7 @@
       "id": "osm:node/361389801",
       "limite": 2,
       "nom": "ดอยเวา",
+      "thumb": "img/osm-node-361389801-320.avif",
       "tier": "C"
     },
     {
@@ -12634,6 +12648,7 @@
       "id": "osm:node/447441779",
       "limite": 1,
       "nom": "Metrological center",
+      "thumb": "img/osm-node-447441779-320.avif",
       "tier": "C"
     },
     {
@@ -12757,6 +12772,7 @@
       ],
       "id": "osm:node/518653698",
       "nom": "โป่งน้ำร้อนท่าปาย",
+      "thumb": "img/osm-node-518653698-320.avif",
       "tier": "C"
     },
     {
@@ -13116,6 +13132,7 @@
       "id": "osm:node/978147592",
       "limite": 0,
       "nom": "Khao Matsee Viewpoint",
+      "thumb": "img/osm-node-978147592-320.avif",
       "tier": "C"
     },
     {
@@ -13138,6 +13155,7 @@
       ],
       "id": "osm:node/1036607935",
       "nom": "ชั้นที่๔ \"อกผีเสื้อ\"",
+      "thumb": "img/osm-node-1036607935-320.avif",
       "tier": "C"
     },
     {
@@ -13159,6 +13177,7 @@
       ],
       "id": "osm:node/1036882374",
       "nom": "น้ำตกโตนไทร",
+      "thumb": "img/osm-node-1036882374-320.avif",
       "tier": "C"
     },
     {
@@ -13225,6 +13244,7 @@
       ],
       "id": "osm:node/1123345225",
       "nom": "อนุสาวรีย์ย่าเหล",
+      "thumb": "img/osm-node-1123345225-320.avif",
       "tier": "C"
     },
     {
@@ -13270,6 +13290,7 @@
       "id": "osm:node/1163006356",
       "limite": 2,
       "nom": "น้ำตกปุญญบาล",
+      "thumb": "img/osm-node-1163006356-320.avif",
       "tier": "C"
     },
     {
@@ -13280,6 +13301,7 @@
       ],
       "id": "osm:node/1180214643",
       "nom": "Ya Roi Waterfall",
+      "thumb": "img/osm-node-1180214643-320.avif",
       "tier": "C"
     },
     {
@@ -13300,6 +13322,7 @@
       ],
       "id": "osm:node/1192029661",
       "nom": "Museum of CPM History",
+      "thumb": "img/osm-node-1192029661-320.avif",
       "tier": "C"
     },
     {
@@ -13382,6 +13405,7 @@
       ],
       "id": "osm:node/1216021974",
       "nom": "อนุสาวรีย์ จอมพลสฤษดิ์ ธนรัชต์",
+      "thumb": "img/osm-node-1216021974-320.avif",
       "tier": "C"
     },
     {
@@ -13412,6 +13436,7 @@
       ],
       "id": "osm:node/1223114500",
       "nom": "พระราชานุสาวรีย์ พระจอมเกล้าฯ",
+      "thumb": "img/osm-node-1223114500-320.avif",
       "tier": "C"
     },
     {
@@ -13443,6 +13468,7 @@
       ],
       "id": "osm:node/1268221687",
       "nom": "น้ำพร้อนเทพพนม",
+      "thumb": "img/osm-node-1268221687-320.avif",
       "tier": "C"
     },
     {
@@ -13832,6 +13858,7 @@
       ],
       "id": "osm:node/1586071772",
       "nom": "หอพระนารายณ์",
+      "thumb": "img/osm-node-1586071772-320.avif",
       "tier": "C"
     },
     {
@@ -13938,6 +13965,7 @@
       ],
       "id": "osm:node/1638690882",
       "nom": "น้ำตกแม่สา",
+      "thumb": "img/osm-node-1638690882-320.avif",
       "tier": "C"
     },
     {
@@ -13993,6 +14021,7 @@
       "id": "osm:node/1662548201",
       "limite": 0,
       "nom": "Kaysone Monument",
+      "thumb": "img/osm-node-1662548201-320.avif",
       "tier": "C"
     },
     {
@@ -14132,6 +14161,7 @@
       ],
       "id": "osm:node/1726998192",
       "nom": "ตึกวิลันดา",
+      "thumb": "img/osm-node-1726998192-320.avif",
       "tier": "C"
     },
     {
@@ -14193,6 +14223,7 @@
       ],
       "id": "osm:node/1796188969",
       "nom": "Secret waterfall",
+      "thumb": "img/osm-node-1796188969-320.avif",
       "tier": "C"
     },
     {
@@ -14238,6 +14269,7 @@
       "id": "osm:node/1822622272",
       "limite": 2,
       "nom": "น้ำตกพาราไดซ์",
+      "thumb": "img/osm-node-1822622272-320.avif",
       "tier": "C"
     },
     {
@@ -14259,6 +14291,7 @@
       "id": "osm:node/1833457650",
       "limite": 0,
       "nom": "น้ำตกแดง",
+      "thumb": "img/osm-node-1833457650-320.avif",
       "tier": "C"
     },
     {
@@ -14385,6 +14418,7 @@
       ],
       "id": "osm:node/1932511257",
       "nom": "น้ำตกตาดโตน ชัยภูมิ",
+      "thumb": "img/osm-node-1932511257-320.avif",
       "tier": "C"
     },
     {
@@ -14597,6 +14631,7 @@
       ],
       "id": "osm:node/2104194884",
       "nom": "น้ำตกแสงจันทร์",
+      "thumb": "img/osm-node-2104194884-320.avif",
       "tier": "C"
     },
     {
@@ -14678,6 +14713,7 @@
       ],
       "id": "osm:node/2122151179",
       "nom": "น้ำตกแพมบก",
+      "thumb": "img/osm-node-2122151179-320.avif",
       "tier": "C"
     },
     {
@@ -14802,6 +14838,7 @@
       ],
       "id": "osm:node/2229123273",
       "nom": "ถ้ำหลวงแม่สาบ",
+      "thumb": "img/osm-node-2229123273-320.avif",
       "tier": "C"
     },
     {
@@ -14812,6 +14849,7 @@
       ],
       "id": "osm:node/2262154851",
       "nom": "น้ำตกแม่ยะ",
+      "thumb": "img/osm-node-2262154851-320.avif",
       "tier": "C"
     },
     {
@@ -14875,6 +14913,7 @@
       "id": "osm:node/2283900437",
       "limite": 2,
       "nom": "ภูทอก (เชียงคาน)",
+      "thumb": "img/osm-node-2283900437-320.avif",
       "tier": "C"
     },
     {
@@ -15037,6 +15076,7 @@
       ],
       "id": "osm:node/2378495614",
       "nom": "น้ำตกเพ็ญพบใหม่",
+      "thumb": "img/osm-node-2378495614-320.avif",
       "tier": "C"
     },
     {
@@ -15069,6 +15109,7 @@
       ],
       "id": "osm:node/2378502841",
       "nom": "น้ำตกถ้ำใหญ่",
+      "thumb": "img/osm-node-2378502841-320.avif",
       "tier": "C"
     },
     {
@@ -15079,6 +15120,7 @@
       ],
       "id": "osm:node/2378519303",
       "nom": "ผานาน้อย",
+      "thumb": "img/osm-node-2378519303-320.avif",
       "tier": "C"
     },
     {
@@ -15198,6 +15240,7 @@
       ],
       "id": "osm:node/2432909891",
       "nom": "Ku Noi Ban Yang Ku",
+      "thumb": "img/osm-node-2432909891-320.avif",
       "tier": "C"
     },
     {
@@ -15208,6 +15251,7 @@
       ],
       "id": "osm:node/2434607516",
       "nom": "น้ำตกบางแป",
+      "thumb": "img/osm-node-2434607516-320.avif",
       "tier": "C"
     },
     {
@@ -15685,6 +15729,7 @@
       ],
       "id": "osm:node/2607935936",
       "nom": "วัดก้อนแลง",
+      "thumb": "img/osm-node-2607935936-320.avif",
       "tier": "C"
     },
     {
@@ -15695,6 +15740,7 @@
       ],
       "id": "osm:node/2609444756",
       "nom": "น้ำตกไทรย้อย",
+      "thumb": "img/osm-node-2609444756-320.avif",
       "tier": "C"
     },
     {
@@ -15758,6 +15804,7 @@
       ],
       "id": "osm:node/2622028406",
       "nom": "ประตูท่าทราย",
+      "thumb": "img/osm-node-2622028406-320.avif",
       "tier": "C"
     },
     {
@@ -15768,6 +15815,7 @@
       ],
       "id": "osm:node/2622028407",
       "nom": "ประตูป่าแดง",
+      "thumb": "img/osm-node-2622028407-320.avif",
       "tier": "C"
     },
     {
@@ -15830,6 +15878,7 @@
       ],
       "id": "osm:node/2636481293",
       "nom": "จุดชมวิวเขาดินสอ",
+      "thumb": "img/osm-node-2636481293-320.avif",
       "tier": "C"
     },
     {
@@ -15931,6 +15980,7 @@
       ],
       "id": "osm:node/2666172209",
       "nom": "ประตูชัย เมืองพิมาย",
+      "thumb": "img/osm-node-2666172209-320.avif",
       "tier": "C"
     },
     {
@@ -15993,6 +16043,7 @@
       "id": "osm:node/2683236091",
       "limite": 0,
       "nom": "Fort Carnot Viewpoint",
+      "thumb": "img/osm-node-2683236091-320.avif",
       "tier": "C"
     },
     {
@@ -16024,6 +16075,7 @@
       ],
       "id": "osm:node/2685355771",
       "nom": "Pha Chu",
+      "thumb": "img/osm-node-2685355771-320.avif",
       "tier": "C"
     },
     {
@@ -16064,6 +16116,7 @@
       ],
       "id": "osm:node/2751714706",
       "nom": "Wat Ban Don Shadow Play Museum",
+      "thumb": "img/osm-node-2751714706-320.avif",
       "tier": "C"
     },
     {
@@ -16189,6 +16242,7 @@
       ],
       "id": "osm:node/2933521303",
       "nom": "น้ำตกหมอกฟ้า",
+      "thumb": "img/osm-node-2933521303-320.avif",
       "tier": "C"
     },
     {
@@ -16231,6 +16285,7 @@
       ],
       "id": "osm:node/2985577840",
       "nom": "Wat Suwan Kuha",
+      "thumb": "img/osm-node-2985577840-320.avif",
       "tier": "C"
     },
     {
@@ -16357,6 +16412,7 @@
       ],
       "id": "osm:node/3121613929",
       "nom": "ดอยทูคู",
+      "thumb": "img/osm-node-3121613929-320.avif",
       "tier": "C"
     },
     {
@@ -16514,6 +16570,7 @@
       ],
       "id": "osm:node/3250488935",
       "nom": "Gold Mountain Buddha",
+      "thumb": "img/osm-node-3250488935-320.avif",
       "tier": "C"
     },
     {
@@ -16610,6 +16667,7 @@
       ],
       "id": "osm:node/3305148761",
       "nom": "น้ำตกลำปี",
+      "thumb": "img/osm-node-3305148761-320.avif",
       "tier": "C"
     },
     {
@@ -16642,6 +16700,7 @@
       ],
       "id": "osm:node/3331637645",
       "nom": "วัดกู่อ้ายสี",
+      "thumb": "img/osm-node-3331637645-320.avif",
       "tier": "C"
     },
     {
@@ -16719,6 +16778,7 @@
       ],
       "id": "osm:node/3384171863",
       "nom": "Tat Pho Waterfall",
+      "thumb": "img/osm-node-3384171863-320.avif",
       "tier": "C"
     },
     {
@@ -16752,6 +16812,7 @@
       "id": "osm:node/3412331605",
       "limite": 1,
       "nom": "น้ำตกคลองแก้ว",
+      "thumb": "img/osm-node-3412331605-320.avif",
       "tier": "C"
     },
     {
@@ -16878,6 +16939,7 @@
       ],
       "id": "osm:node/3527740405",
       "nom": "Tat Man Waterfall View Point",
+      "thumb": "img/osm-node-3527740405-320.avif",
       "tier": "C"
     },
     {
@@ -16909,6 +16971,7 @@
       ],
       "id": "osm:node/3548636595",
       "nom": "หอเกียรติภูมินายกรัฐมนตรีไทย",
+      "thumb": "img/osm-node-3548636595-320.avif",
       "tier": "C"
     },
     {
@@ -16940,6 +17003,7 @@
       ],
       "id": "osm:node/3637422038",
       "nom": "Khao Lak Chang Bat Cave",
+      "thumb": "img/osm-node-3637422038-320.avif",
       "tier": "C"
     },
     {
@@ -16992,6 +17056,7 @@
       ],
       "id": "osm:node/3736824585",
       "nom": "พระวิษณุกรรม",
+      "thumb": "img/osm-node-3736824585-320.avif",
       "tier": "C"
     },
     {
@@ -17076,6 +17141,7 @@
       ],
       "id": "osm:node/3791111181",
       "nom": "น้ำตกตำหนัง",
+      "thumb": "img/osm-node-3791111181-320.avif",
       "tier": "C"
     },
     {
@@ -17212,6 +17278,7 @@
       ],
       "id": "osm:node/3961429157",
       "nom": "ศาลหลักเมืองแพร่",
+      "thumb": "img/osm-node-3961429157-320.avif",
       "tier": "C"
     },
     {
@@ -17318,6 +17385,7 @@
       ],
       "id": "osm:node/3995523989",
       "nom": "พระพุทธศรีอริยเมตไตรย",
+      "thumb": "img/osm-node-3995523989-320.avif",
       "tier": "C"
     },
     {
@@ -17389,6 +17457,7 @@
       "id": "osm:node/4017379036",
       "limite": 0,
       "nom": "อนุสาวรีย์วีรชน กองบิน 5",
+      "thumb": "img/osm-node-4017379036-320.avif",
       "tier": "C"
     },
     {
@@ -17444,6 +17513,7 @@
       ],
       "id": "osm:node/4043138176",
       "nom": "Monk Statue",
+      "thumb": "img/osm-node-4043138176-320.avif",
       "tier": "C"
     },
     {
@@ -17546,6 +17616,7 @@
       ],
       "id": "osm:node/4122113603",
       "nom": "Tapee River Viewpoint ",
+      "thumb": "img/osm-node-4122113603-320.avif",
       "tier": "C"
     },
     {
@@ -17640,6 +17711,7 @@
       ],
       "id": "osm:node/4133352493",
       "nom": "วัดดงอ้อย",
+      "thumb": "img/osm-node-4133352493-320.avif",
       "tier": "C"
     },
     {
@@ -17651,6 +17723,7 @@
       "id": "osm:node/4135940348",
       "limite": 0,
       "nom": "Khao Khad sea view",
+      "thumb": "img/osm-node-4135940348-320.avif",
       "tier": "C"
     },
     {

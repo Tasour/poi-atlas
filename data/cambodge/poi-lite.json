@@ -800,6 +800,7 @@
       ],
       "id": "osm:way/988190370",
       "nom": "Banteay Chhmar",
+      "thumb": "img/osm-way-988190370-320.avif",
       "tier": "B"
     },
     {
@@ -910,6 +911,7 @@
       ],
       "id": "osm:node/2225609834",
       "nom": "Sisowath Quay",
+      "thumb": "img/osm-node-2225609834-320.avif",
       "tier": "B"
     },
     {
@@ -975,6 +977,7 @@
       ],
       "id": "Q78150582",
       "nom": "Prasat Prei Monti",
+      "thumb": "img/q78150582-320.avif",
       "tier": "B"
     },
     {
@@ -1094,6 +1097,7 @@
       ],
       "id": "osm:node/13534619301",
       "nom": "Bassac Lane",
+      "thumb": "img/osm-node-13534619301-320.avif",
       "tier": "B"
     },
     {
@@ -1104,6 +1108,7 @@
       ],
       "id": "osm:way/785451840",
       "nom": "Ta Prohm Temple",
+      "thumb": "img/osm-way-785451840-320.avif",
       "tier": "B"
     },
     {
@@ -1114,6 +1119,7 @@
       ],
       "id": "osm:node/3568300336",
       "nom": "Wat Ounalom",
+      "thumb": "img/osm-node-3568300336-320.avif",
       "tier": "B"
     },
     {
@@ -1135,6 +1141,7 @@
       ],
       "id": "osm:node/2393687557",
       "nom": "Bat Cave",
+      "thumb": "img/osm-node-2393687557-320.avif",
       "tier": "C"
     },
     {
@@ -1288,6 +1295,7 @@
       ],
       "id": "Q111170133",
       "nom": "Angkor Panorama Museum",
+      "thumb": "img/q111170133-320.avif",
       "tier": "C"
     },
     {
@@ -1430,6 +1438,7 @@
       ],
       "id": "Q65427334",
       "nom": "Wat Samrong Knong",
+      "thumb": "img/q65427334-320.avif",
       "tier": "C"
     },
     {
@@ -1669,6 +1678,7 @@
       ],
       "id": "Q136746706",
       "nom": "Preah Srey Içanavarman Museum of Economy and Money",
+      "thumb": "img/q136746706-320.avif",
       "tier": "C"
     },
     {
@@ -1814,6 +1824,7 @@
       "id": "Q638906",
       "limite": 1,
       "nom": "ปราสาทสด๊กก๊อกธม",
+      "thumb": "img/q638906-320.avif",
       "tier": "C"
     },
     {
@@ -1877,6 +1888,7 @@
       ],
       "id": "osm:node/2601243364",
       "nom": "Sen Monorom Waterfall",
+      "thumb": "img/osm-node-2601243364-320.avif",
       "tier": "C"
     },
     {
@@ -1887,6 +1899,7 @@
       ],
       "id": "osm:node/3850759180",
       "nom": "Popokvil Waterfall",
+      "thumb": "img/osm-node-3850759180-320.avif",
       "tier": "C"
     },
     {
@@ -1939,6 +1952,7 @@
       ],
       "id": "osm:node/7341491630",
       "nom": "Apsara National Authority",
+      "thumb": "img/osm-node-7341491630-320.avif",
       "tier": "C"
     },
     {
@@ -2003,6 +2017,7 @@
       ],
       "id": "osm:node/13711286970",
       "nom": "Turtles",
+      "thumb": "img/osm-node-13711286970-320.avif",
       "tier": "C"
     },
     {
@@ -2013,6 +2028,7 @@
       ],
       "id": "osm:way/227985276",
       "nom": "ប្រាសាទ​លលៃ",
+      "thumb": "img/osm-way-227985276-320.avif",
       "tier": "C"
     },
     {
@@ -2077,6 +2093,7 @@
       ],
       "id": "osm:way/807292348",
       "nom": "Battambang Museum",
+      "thumb": "img/osm-way-807292348-320.avif",
       "tier": "C"
     },
     {
@@ -2140,6 +2157,7 @@
       ],
       "id": "osm:node/336211002",
       "nom": "Wat Aek Phnom",
+      "thumb": "img/osm-node-336211002-320.avif",
       "tier": "C"
     },
     {
@@ -2833,6 +2851,7 @@
       ],
       "id": "osm:node/1452782023",
       "nom": "Tatai River Rapids",
+      "thumb": "img/osm-node-1452782023-320.avif",
       "tier": "C"
     },
     {
@@ -2874,6 +2893,7 @@
       ],
       "id": "osm:node/1650462082",
       "nom": "White Horse",
+      "thumb": "img/osm-node-1650462082-320.avif",
       "tier": "C"
     },
     {
@@ -2884,6 +2904,7 @@
       ],
       "id": "osm:node/1650510819",
       "nom": "Bokor Viewpoint",
+      "thumb": "img/osm-node-1650510819-320.avif",
       "tier": "C"
     },
     {
@@ -2935,6 +2956,7 @@
       ],
       "id": "osm:node/1831797969",
       "nom": "Buddha's place",
+      "thumb": "img/osm-node-1831797969-320.avif",
       "tier": "C"
     },
     {
@@ -2988,6 +3010,7 @@
       ],
       "id": "osm:node/2172739896",
       "nom": "Prasat Kat Kdei",
+      "thumb": "img/osm-node-2172739896-320.avif",
       "tier": "C"
     },
     {
@@ -3068,6 +3091,7 @@
       ],
       "id": "osm:node/2174681668",
       "nom": "Rohal",
+      "thumb": "img/osm-node-2174681668-320.avif",
       "tier": "C"
     },
     {
@@ -3133,6 +3157,7 @@
       ],
       "id": "osm:node/2562996303",
       "nom": "Vietnamese Friendship Monument",
+      "thumb": "img/osm-node-2562996303-320.avif",
       "tier": "C"
     },
     {
@@ -3214,6 +3239,7 @@
       ],
       "id": "osm:node/2629854692",
       "nom": "Cultural Center",
+      "thumb": "img/osm-node-2629854692-320.avif",
       "tier": "C"
     },
     {
@@ -3414,6 +3440,7 @@
       ],
       "id": "osm:node/3702822543",
       "nom": "Preah Noreai-Naraya Statue",
+      "thumb": "img/osm-node-3702822543-320.avif",
       "tier": "C"
     },
     {
@@ -3803,6 +3830,7 @@
       ],
       "id": "osm:node/4267024132",
       "nom": "Ta Dumbong Statue - តាដំបងក្រញូង",
+      "thumb": "img/osm-node-4267024132-320.avif",
       "tier": "C"
     },
     {
@@ -3813,6 +3841,7 @@
       ],
       "id": "osm:node/4270950489",
       "nom": "Crocodile Farm",
+      "thumb": "img/osm-node-4270950489-320.avif",
       "tier": "C"
     },
     {
@@ -3843,6 +3872,7 @@
       ],
       "id": "osm:node/4318464900",
       "nom": "Miniature Replicas of Angkor",
+      "thumb": "img/osm-node-4318464900-320.avif",
       "tier": "C"
     },
     {
@@ -3863,6 +3893,7 @@
       ],
       "id": "osm:node/4349322489",
       "nom": "Elephant Statue",
+      "thumb": "img/osm-node-4349322489-320.avif",
       "tier": "C"
     },
     {
@@ -3935,6 +3966,7 @@
       ],
       "id": "osm:node/4419134193",
       "nom": "Lotus Farm;SAMATOA LOTUS TEXTILES",
+      "thumb": "img/osm-node-4419134193-320.avif",
       "tier": "C"
     },
     {
@@ -3956,6 +3988,7 @@
       ],
       "id": "osm:node/4436241272",
       "nom": "ច្រកទ្វារខាងត្បូង",
+      "thumb": "img/osm-node-4436241272-320.avif",
       "tier": "C"
     },
     {
@@ -4007,6 +4040,7 @@
       ],
       "id": "osm:node/4493451191",
       "nom": "រង្វង់មូលគោព្រៃ",
+      "thumb": "img/osm-node-4493451191-320.avif",
       "tier": "C"
     },
     {
@@ -4072,6 +4106,7 @@
       ],
       "id": "osm:node/4574522299",
       "nom": "អតីតរោងភាពយន្ត បូក គោ",
+      "thumb": "img/osm-node-4574522299-320.avif",
       "tier": "C"
     },
     {
@@ -4759,6 +4794,7 @@
       ],
       "id": "osm:node/5105402650",
       "nom": "Apsara Roundabout",
+      "thumb": "img/osm-node-5105402650-320.avif",
       "tier": "C"
     },
     {
@@ -4769,6 +4805,7 @@
       ],
       "id": "osm:node/5126474304",
       "nom": "Memorial for fallen soldiers",
+      "thumb": "img/osm-node-5126474304-320.avif",
       "tier": "C"
     },
     {
@@ -5351,6 +5388,7 @@
       ],
       "id": "osm:node/6308020470",
       "nom": "ទិដ្ឋភាពថ្ងៃលិច",
+      "thumb": "img/osm-node-6308020470-320.avif",
       "tier": "C"
     },
     {
@@ -5545,6 +5583,7 @@
       ],
       "id": "osm:node/6901036485",
       "nom": "Sunrise viewing spot",
+      "thumb": "img/osm-node-6901036485-320.avif",
       "tier": "C"
     },
     {
@@ -5578,6 +5617,7 @@
       ],
       "id": "Q78010908",
       "nom": "Prasat Kandal Doeum",
+      "thumb": "img/q78010908-320.avif",
       "tier": "C"
     },
     {
@@ -5716,6 +5756,7 @@
       ],
       "id": "osm:node/7344496457",
       "nom": "Kor Sak Temple West Entrance",
+      "thumb": "img/osm-node-7344496457-320.avif",
       "tier": "C"
     },
     {
@@ -5781,6 +5822,7 @@
       ],
       "id": "osm:node/7490069245",
       "nom": "Battambang Provincial Hall",
+      "thumb": "img/osm-node-7490069245-320.avif",
       "tier": "C"
     },
     {
@@ -6286,6 +6328,7 @@
       ],
       "id": "osm:node/8382887678",
       "nom": "Van Molyvann house",
+      "thumb": "img/osm-node-8382887678-320.avif",
       "tier": "C"
     },
     {
@@ -6329,6 +6372,7 @@
       "id": "osm:node/8654631020",
       "limite": 1,
       "nom": "រង្វង់មូលព្រះថោងនាងនាគ",
+      "thumb": "img/osm-node-8654631020-320.avif",
       "tier": "C"
     },
     {
@@ -6556,6 +6600,7 @@
       ],
       "id": "osm:node/9818976823",
       "nom": "Ta Prohm - East gate",
+      "thumb": "img/osm-node-9818976823-320.avif",
       "tier": "C"
     },
     {
@@ -6649,6 +6694,7 @@
       ],
       "id": "osm:node/10978298843",
       "nom": "Louis Pasteur",
+      "thumb": "img/osm-node-10978298843-320.avif",
       "tier": "C"
     },
     {
@@ -7043,6 +7089,7 @@
       ],
       "id": "osm:node/13294514898",
       "nom": "VIMEAN SOKHA MUSEUM",
+      "thumb": "img/osm-node-13294514898-320.avif",
       "tier": "C"
     },
     {
@@ -7338,6 +7385,7 @@
       ],
       "id": "osm:node/13826883856",
       "nom": "Dina Art Gallery - Paintings & Sculptures - Phnom Penh",
+      "thumb": "img/osm-node-13826883856-320.avif",
       "tier": "C"
     },
     {
@@ -7371,6 +7419,7 @@
       ],
       "id": "osm:way/62219866",
       "nom": "ផ្សារ​រាត្រី",
+      "thumb": "img/osm-way-62219866-320.avif",
       "tier": "C"
     },
     {
@@ -7415,6 +7464,7 @@
       ],
       "id": "Q14202154",
       "nom": "ប្រាសាទរ៌ព",
+      "thumb": "img/q14202154-320.avif",
       "tier": "C"
     },
     {
@@ -7485,6 +7535,7 @@
       ],
       "id": "osm:way/205078328",
       "nom": "Prasat Vat Athvea",
+      "thumb": "img/osm-way-205078328-320.avif",
       "tier": "C"
     },
     {
@@ -7495,6 +7546,7 @@
       ],
       "id": "osm:way/211940097",
       "nom": "ប្រាសាទបន្ទាយឆ្មារ",
+      "thumb": "img/osm-way-211940097-320.avif",
       "tier": "C"
     },
     {
@@ -7515,6 +7567,7 @@
       ],
       "id": "osm:way/212172709",
       "nom": "ព្រះខ័ននៅកំពង់ស្វាយ",
+      "thumb": "img/osm-way-212172709-320.avif",
       "tier": "C"
     },
     {
@@ -7547,6 +7600,7 @@
       ],
       "id": "osm:way/222188499",
       "nom": "Phnom Mondop",
+      "thumb": "img/osm-way-222188499-320.avif",
       "tier": "C"
     },
     {
@@ -7861,6 +7915,7 @@
       ],
       "id": "osm:way/634697197",
       "nom": "Old Colonial Catholic Church",
+      "thumb": "img/osm-way-634697197-320.avif",
       "tier": "C"
     },
     {
@@ -7915,6 +7970,7 @@
       ],
       "id": "osm:way/787490044",
       "nom": "Prasat Pram",
+      "thumb": "img/osm-way-787490044-320.avif",
       "tier": "C"
     },
     {
@@ -7925,6 +7981,7 @@
       ],
       "id": "osm:way/787533245",
       "nom": "Prasat Neang Khmau",
+      "thumb": "img/osm-way-787533245-320.avif",
       "tier": "C"
     },
     {
@@ -7945,6 +8002,7 @@
       ],
       "id": "osm:way/805991289",
       "nom": "Dharmasala (House of Fire), Preah Khan",
+      "thumb": "img/osm-way-805991289-320.avif",
       "tier": "C"
     },
     {
@@ -7955,6 +8013,7 @@
       ],
       "id": "osm:way/876466695",
       "nom": "ដំណាក់​ស្លា​ខ្មៅ",
+      "thumb": "img/osm-way-876466695-320.avif",
       "tier": "C"
     },
     {
@@ -7975,6 +8034,7 @@
       ],
       "id": "osm:way/954561122",
       "nom": "ប្រាសាទវត្តនគរបាជ័យ",
+      "thumb": "img/osm-way-954561122-320.avif",
       "tier": "C"
     },
     {
@@ -8018,6 +8078,7 @@
       ],
       "id": "osm:way/958716734",
       "nom": "Eiffel Tower",
+      "thumb": "img/osm-way-958716734-320.avif",
       "tier": "C"
     },
     {
@@ -8028,6 +8089,7 @@
       ],
       "id": "osm:way/958722908",
       "nom": "Waterwheel",
+      "thumb": "img/osm-way-958722908-320.avif",
       "tier": "C"
     },
     {
@@ -8142,6 +8204,7 @@
       ],
       "id": "osm:way/1082896150",
       "nom": "Tonlé Ôm",
+      "thumb": "img/osm-way-1082896150-320.avif",
       "tier": "C"
     },
     {
@@ -8330,6 +8393,7 @@
       ],
       "id": "osm:relation/6983213",
       "nom": "Bantaey Prei temple",
+      "thumb": "img/osm-relation-6983213-320.avif",
       "tier": "C"
     },
     {
@@ -8404,6 +8468,7 @@
       ],
       "id": "osm:node/2831079240",
       "nom": "Olympic Stadium",
+      "thumb": "img/osm-node-2831079240-320.avif",
       "tier": "C"
     },
     {
@@ -8458,6 +8523,7 @@
       ],
       "id": "osm:node/1399082032",
       "nom": "Battambang Circus",
+      "thumb": "img/osm-node-1399082032-320.avif",
       "tier": "C"
     },
     {

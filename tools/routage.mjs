@@ -14,11 +14,13 @@ export const VALHALLA = process.env.VALHALLA_URL ?? 'http://127.0.0.1:8002';
 
 /** Rayon utile par profil, en km. Au-delà, le mode n'a pas de sens. */
 export const RAYONS = {
+  // la marche et le vélo restent locaux : ce sont de vraies limites d'usage, pas des
+  // limites techniques. En voiture, une matrice de 900 km est légitime (un trajet de jour).
   pedestrian: 6,
-  bicycle: 40,
-  motor_scooter: 80,
-  taxi: 400,
-  auto: 400,
+  bicycle: 45,
+  motor_scooter: 100,
+  taxi: 900,
+  auto: 900,
 };
 
 export const PROFILS = Object.keys(RAYONS);
