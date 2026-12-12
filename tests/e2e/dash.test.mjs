@@ -390,3 +390,44 @@ test('la carte Itineraires annonce les plans du pays de la campagne', async () =
     await page.context().close();
   }
 });
+
+test('un diagnostic ouvre ce qu il faut corriger', async () => {
+  const page = await (await navigateur.newContext({ viewport: { width: 1440, height: 950 } })).newPage();
+  try {
+    const serveur = await lancerServeur({ racine: RACINE, port: 0 });
+    const runs = await (await fetch(`${serveur.url}/api/runs`)).json();
+    // on cherche un run qui produit au moins un diagnostic
+    let trouve = false;
+    for (const r of runs.runs.slice(0, 6)) {
+      await page.goto(`${serveur.url}/app/console/dash.html?run=${r.id}`, { waitUntil: 'networkidle' });
+      await page.waitForTimeout(500);
+      const bouton = page.locator('#diagnostics button.action').first();
+      if (await bouton.count()) {
+        trouve = true;
+        const avant = await page.evaluate(
+          () => document.getElementById('dash-principal').scrollTop,
+        );
+        await bouton.click();
+        await page.waitForTimeout(400);
+        // l'action ouvre un panneau, pré-remplit le journal, ou ramène à la carte concernée
+        const apres = await page.evaluate(() => ({
+          panneau: ['p-journal', 'p-lancer', 'p-publier'].some(
+            (id) => document.getElementById(id)?.open,
+          ),
+          filtre: document.getElementById('j-filtre')?.value ?? '',
+          defile: document.getElementById('dash-principal').scrollTop,
+          focus: document.activeElement?.id ?? '',
+        }));
+        assert.ok(
+          apres.panneau || apres.filtre !== '' || apres.defile !== avant || apres.focus !== '',
+          `le diagnostic n’a rien fait : ${JSON.stringify(apres)}`,
+        );
+        break;
+      }
+    }
+    assert.ok(trouve, 'aucun run avec diagnostic : le test ne peut pas conclure');
+    await serveur.fermer();
+  } finally {
+    await page.context().close();
+  }
+});

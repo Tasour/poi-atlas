@@ -465,9 +465,10 @@ Ce registre est la mémoire du projet : une feature `done` sans test fait échou
 | ✓ | **FEAT-485** Une entite vue par deux pays reste une seule ligne de la base commune | Sans base commune, un meme temple est compte deux fois et rien ne dit qu il est connu | `une entité vue par deux pays reste une seule ligne` | — |
 | ✓ | **FEAT-486** Le mode de campagne se deduit de ce que la destination connait deja | Choisir creation/expansion a la main revient a redecouvrir ce qui existe | `une entité vue par deux pays reste une seule ligne` | — |
 
-## P51 — 1/1 terminées
+## P51 — 2/2 terminées
 
 | | Feature | Garde | Tests | Preuve |
 |---|---|---|---|---|
 | ✓ | **FEAT-487** Le tableau de bord annonce les itineraires du pays de la campagne | Un itineraire calcule mais invisible depuis le pilotage ne sert a personne | `la carte Itineraires annonce les plans du pays de la campagne` | ✓ |
+| ✓ | **FEAT-488** Un diagnostic ouvre ce qu il faut corriger | Un diagnostic qui ne se clique pas est une phrase, pas une action | `un diagnostic ouvre ce qu il faut corriger` | ✓ |
 

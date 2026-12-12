@@ -153,6 +153,48 @@ async function rendreItineraires() {
   }
 }
 
+/**
+ * Chaque diagnostic ouvre ce qu'il faut corriger. Sans cela, « 86 % des pages perdues »
+ * reste une phrase : on sait qu'il y a un problème et pas où regarder.
+ */
+function actionsDiagnostic(d) {
+  const ouvrirJournal = (motif) => () => {
+    const champ = document.getElementById('j-filtre');
+    if (champ) champ.value = motif;
+    document.getElementById('btn-journal')?.click();
+    // le filtre est appliqué après ouverture : on laisse la frame se peindre
+    setTimeout(() => chargerJournal(), 60);
+  };
+
+  switch (d.code) {
+    case 'pertes_subies':
+      return ouvrirJournal('robots');
+    case 'taux_429':
+      return ouvrirJournal('429');
+    case 'plafonds_satures':
+      // relever le plafond se fait en relançant une campagne : le panneau explique où
+      return () => document.getElementById('btn-lancer')?.click();
+    case 'convergence':
+    case 'non_convergence':
+      return () => {
+        const zone = document.getElementById('dash-principal');
+        zone?.scrollTo({ top: 0, behavior: 'smooth' });
+        // la courbe de saturation n'est pas focusable par nature : on la rend atteignable
+        // pour que l'action amène réellement le lecteur (clavier ou lecteur d'écran) dessus
+        const sat = document.getElementById('g-sat');
+        if (sat) {
+          sat.setAttribute('tabindex', '-1');
+          sat.focus();
+        }
+      };
+    case 'source_incomplete':
+    case 'score_non_significatif':
+      return () => document.getElementById('btn-publier')?.click();
+    default:
+      return null;
+  }
+}
+
 function rendreDiagnostics() {
   const ul = $('#diagnostics');
   ul.replaceChildren();
@@ -167,11 +209,24 @@ function rendreDiagnostics() {
   for (const d of diags) {
     const li = document.createElement('li');
     li.dataset.gravite = d.gravite;
-    li.textContent = d.message;
-    const action = document.createElement('span');
-    action.className = 'action';
-    action.textContent = `→ ${d.action}`;
-    li.append(action);
+    // le message reste du texte : un diagnostic qui se lit en une phrase
+    li.append(document.createTextNode(d.message));
+
+    // l'action n'est pas une phrase décorative : chaque code sait quoi ouvrir
+    const suite = actionsDiagnostic(d);
+    if (suite) {
+      const bouton = document.createElement('button');
+      bouton.type = 'button';
+      bouton.className = 'action';
+      bouton.textContent = `→ ${d.action}`;
+      bouton.addEventListener('click', suite);
+      li.append(bouton);
+    } else {
+      const action = document.createElement('span');
+      action.className = 'action';
+      action.textContent = `→ ${d.action}`;
+      li.append(action);
+    }
     ul.append(li);
   }
 }

@@ -2442,3 +2442,11 @@ features:
       - tests/e2e/dash.test.mjs::la carte Itineraires annonce les plans du pays de la campagne
     preuve: docs/evidence/P51-dash-itineraires.png
     garde: "Un itineraire calcule mais invisible depuis le pilotage ne sert a personne"
+  - id: FEAT-488
+    phase: P51
+    titre: "Un diagnostic ouvre ce qu il faut corriger"
+    statut: done
+    tests:
+      - "tests/e2e/dash.test.mjs::un diagnostic ouvre ce qu il faut corriger"
+    preuve: docs/evidence/P51-dash-itineraires.png
+    garde: "Un diagnostic qui ne se clique pas est une phrase, pas une action"

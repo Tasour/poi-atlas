@@ -540,3 +540,23 @@ body.dash > .nav-app {
 
 .panneau-etapes li[data-etat='fait'] { color: var(--succes); }
 .panneau-etapes li[data-etat='attente'] { color: var(--encre-doux); }
+
+/* Le diagnostic ouvre ce qu'il faut corriger : c'est un bouton, pas une légende. */
+.diagnostics .action[type='button'] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  margin-top: 2px;
+  padding: 0 var(--e2);
+  font: inherit;
+  font-size: 0.78rem;
+  color: var(--accent);
+  background: transparent;
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.diagnostics .action[type='button']:hover {
+  background: var(--fond);
+}
