@@ -101,6 +101,58 @@ function rendreCompteurs() {
   }
 }
 
+/**
+ * Les itinéraires du pays de la campagne. Le dashboard ne dessine pas le tracé (c'est la
+ * carte), il dit ce qui existe : combien de plans, le meilleur, et le lien pour les voir.
+ */
+async function rendreItineraires() {
+  const liste = document.getElementById('iti-plans');
+  const note = document.getElementById('iti-note');
+  const valeur = document.getElementById('v-iti');
+  if (!liste) return;
+  // le slug se lit dans l'identifiant du run : `20261212T001122-laos` → `laos`
+  const runId = etat.runId ?? new URLSearchParams(location.search).get('run') ?? '';
+  const slug = etat.slug ?? runId.replace(/^[0-9]{8}T[0-9]{6}-/, '');
+  if (!slug) return;
+  if (!liste.dataset.charge || liste.dataset.slug !== slug) {
+    liste.dataset.slug = slug;
+    liste.dataset.charge = '1';
+    let plans = [];
+    try {
+      // on vérifie d'abord que la destination est publiée : demander `plans.json` d'un slug
+      // inconnu produisait un 404 dans la console à chaque ouverture (mesuré sur un run de test)
+      const rd = await fetch('../../data/destinations.json', { cache: 'no-cache' });
+      const publiee = rd.ok
+        ? ((await rd.json()).destinations ?? []).some((d) => d.slug === slug)
+        : false;
+      if (publiee) {
+        const r = await fetch(`../../data/${slug}/plans.json`, { cache: 'no-cache' });
+        if (r.ok) plans = (await r.json()).plans ?? [];
+      }
+    } catch {
+      plans = [];
+    }
+    liste.replaceChildren();
+    if (!plans.length) {
+      valeur.textContent = 'aucun plan';
+      note.textContent = 'Valhalla éteint ou itinéraire non calculé : la campagne reste valide.';
+      return;
+    }
+    const titre = plans.find((p) => (p.couverture ?? 0) >= 99.9) ?? plans[0];
+    valeur.textContent = `${plans.length} plans · meilleur ${titre.jours} j`;
+    note.replaceChildren();
+    const a = document.createElement('a');
+    a.href = `../carte.html?d=${encodeURIComponent(slug)}&vue=itineraire`;
+    a.textContent = 'Voir le tracé sur la carte';
+    note.append(a);
+    for (const p of plans.slice(0, 4)) {
+      const li = document.createElement('li');
+      li.textContent = `${p.profil} · ${p.jours} j · ${Math.round(p.couverture ?? 0)} % · ${p.usd ?? '—'} $`;
+      liste.append(li);
+    }
+  }
+}
+
 function rendreDiagnostics() {
   const ul = $('#diagnostics');
   ul.replaceChildren();
@@ -512,6 +564,7 @@ function rendreTout() {
     ['étages', rendreEtages],
     ['compteurs', rendreCompteurs],
     ['diagnostics', rendreDiagnostics],
+    ['itineraires', rendreItineraires],
     ['saturation', dessinerSaturation],
     ['entonnoir', dessinerEntonnoir],
     ['budget', dessinerBudget],

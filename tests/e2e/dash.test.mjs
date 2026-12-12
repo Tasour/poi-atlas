@@ -368,3 +368,25 @@ test('le tableau de bord porte les trois panneaux, et le journal s ouvre', async
     await page.context().close();
   }
 });
+
+test('la carte Itineraires annonce les plans du pays de la campagne', async () => {
+  const page = await (await navigateur.newContext({ viewport: { width: 1440, height: 950 } })).newPage();
+  try {
+    const serveur = await lancerServeur({ racine: RACINE, port: 0 });
+    const runs = await (await fetch(`${serveur.url}/api/runs`)).json();
+    const run = runs.runs.find((r) => r.id.endsWith('-cambodge')) ?? runs.runs[0];
+    await page.goto(`${serveur.url}/app/console/dash.html?run=${run.id}`, { waitUntil: 'networkidle' });
+    await page.waitForFunction(
+      () => document.getElementById('v-iti')?.textContent?.includes('plans'),
+      null,
+      { timeout: 15000 },
+    );
+    const valeur = await page.textContent('#v-iti');
+    assert.match(valeur, /\d+ plans/);
+    const lignes = await page.locator('#iti-plans li').count();
+    assert.ok(lignes > 0, 'aucun plan listé');
+    await serveur.fermer();
+  } finally {
+    await page.context().close();
+  }
+});

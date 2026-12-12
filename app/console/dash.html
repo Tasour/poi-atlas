@@ -88,7 +88,7 @@
     </dialog>
     </header>
 
-    <main class="dash-grille" id="dash-principal">
+    <main class="dash-grille" id="dash-principal" tabindex="0">
       <!-- G1 : saturation et pente -->
       <section class="carte carte-grande" aria-labelledby="t-g1">
         <header class="carte-tete">
@@ -148,6 +148,16 @@
       <section class="carte" aria-labelledby="t-diag">
         <header class="carte-tete"><h2 id="t-diag">Diagnostics</h2></header>
         <ul class="diagnostics" id="diagnostics"></ul>
+      </section>
+
+      <!-- Itinéraires : la campagne sait ce qu'elle a produit, le dashboard le dit -->
+      <section class="carte" aria-labelledby="t-iti">
+        <header class="carte-tete">
+          <h2 id="t-iti">Itinéraires</h2>
+          <p class="carte-valeur" id="v-iti">—</p>
+        </header>
+        <ul class="diagnostics" id="iti-plans"></ul>
+        <p class="carte-note" id="iti-note"></p>
       </section>
 
       <!-- G11 : latences -->
