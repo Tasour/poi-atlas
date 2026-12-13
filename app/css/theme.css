@@ -29,6 +29,13 @@
   --puce-active-texte: #fbfaf8;
   --puce-active-bord: transparent;
 
+  /* tuile de voyage : texte et fonds fins posés sur le dégradé accent → tier A */
+  --sur-accent: #ffffff;
+  --voyage-badge: rgba(255, 255, 255, 0.22);
+  --voyage-etat: rgba(255, 255, 255, 0.18);
+  --voyage-etat-ok: rgba(0, 0, 0, 0.25);
+  --voyage-jauge-fond: rgba(255, 255, 255, 0.3);
+
   /* importance des lieux */
   --tier-a: #c0392b;
   --tier-b: #b7791f;
@@ -64,6 +71,7 @@
   --ombre: 0 1px 2px rgba(0, 0, 0, 0.06), 0 8px 24px rgba(0, 0, 0, 0.08);
   --ombre-forte: 0 10px 30px rgba(0, 0, 0, 0.16);
   --ombre-flottante: 0 2px 10px rgba(0, 0, 0, 0.08);
+  --ombre-pin: 0 1px 4px rgba(0, 0, 0, 0.35);
 
   /* échelle d'espacement */
   --e1: 4px;
@@ -109,6 +117,13 @@
   --puce-active-texte: #f2f1ee;
   --puce-active-bord: #4a4b52;
 
+  /* sur un accent clair, le texte blanc devient illisible : on inverse */
+  --sur-accent: #121213;
+  --voyage-badge: rgba(0, 0, 0, 0.22);
+  --voyage-etat: rgba(0, 0, 0, 0.18);
+  --voyage-etat-ok: rgba(255, 255, 255, 0.25);
+  --voyage-jauge-fond: rgba(0, 0, 0, 0.3);
+
   --tier-a: #ff6b5a;
   --tier-b: #e0a33a;
   --tier-b-texte: #e0a33a;
@@ -140,6 +155,7 @@
   --ombre: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.5);
   --ombre-forte: 0 10px 30px rgba(0, 0, 0, 0.55);
   --ombre-flottante: 0 2px 10px rgba(0, 0, 0, 0.45);
+  --ombre-pin: 0 1px 4px rgba(0, 0, 0, 0.6);
 }
 
 /* ---------------------------------------------------------------- MapLibre

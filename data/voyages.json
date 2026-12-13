@@ -1,0 +1,24 @@
+{
+  "voyages": [
+    {
+      "slug": "kl-bkk-kh",
+      "titre": "Kuala Lumpur → Phnom Penh",
+      "depart": "Kuala Lumpur",
+      "arrivee": "Phnom Penh",
+      "date_debut": "2027-01-03",
+      "date_fin": "2027-02-04",
+      "jours": 32,
+      "fenetre": 33,
+      "pays": [
+        "malaisie",
+        "thailande",
+        "cambodge"
+      ],
+      "a_couverts": 48,
+      "a_total": 48,
+      "etapes": 116,
+      "complet": true,
+      "maj": "2026-12-12"
+    }
+  ]
+}

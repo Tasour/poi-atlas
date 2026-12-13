@@ -1,0 +1,24 @@
+{
+  "slug": "kl-bkk-kh",
+  "depart": "Kuala Lumpur",
+  "date_debut": "2027-01-03",
+  "date_fin": "2027-02-04",
+  "jambes": [
+    {
+      "vers": "Bangkok",
+      "mode": "route"
+    },
+    {
+      "vers": "Phnom Penh",
+      "mode": "avion"
+    }
+  ],
+  "couloir_km": 60,
+  "rayon_a_km": 50,
+  "detour_min": 20,
+  "pays": [
+    "malaisie",
+    "thailande",
+    "cambodge"
+  ]
+}

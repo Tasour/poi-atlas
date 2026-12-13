@@ -29,7 +29,7 @@ export const COULEURS_OM = {
 
 const PREFIXES = { A: '01', B: '02', C: '03' };
 
-const echapper = (txt) =>
+export const echapper = (txt) =>
   String(txt)
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')

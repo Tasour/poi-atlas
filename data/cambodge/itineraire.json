@@ -3073,7 +3073,8 @@
      104.8439,
      11.5464
     ],
-    "international": true
+    "international": true,
+    "comp": 0
    },
    {
     "code": "SAI",
@@ -3082,7 +3083,8 @@
      104.2231,
      13.3692
     ],
-    "international": true
+    "international": true,
+    "comp": 0
    },
    {
     "code": "KOS",
@@ -3091,7 +3093,8 @@
      103.6369,
      10.58
     ],
-    "international": true
+    "international": true,
+    "comp": 0
    },
    {
     "code": "KTI",
@@ -3100,7 +3103,8 @@
      104.9166,
      11.3629
     ],
-    "international": true
+    "international": true,
+    "comp": 0
    }
   ],
   "candidat_retenu": "principal"

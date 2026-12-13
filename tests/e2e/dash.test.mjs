@@ -318,7 +318,7 @@ test('les destinations de la navigation sont coherentes', async () => {
   try {
     await page.waitForSelector('.nav-app-lien');
     const liens = await page.locator('.nav-app-lien').allTextContents();
-    assert.deepEqual(liens.map((l) => l.trim()), ['Cartes', 'Campagnes', 'Détails']);
+    assert.deepEqual(liens.map((l) => l.trim()), ['Cartes', 'Voyages', 'Campagnes', 'Détails']);
   } finally {
     await contexte.close();
   }

@@ -4,6 +4,42 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnage s
 
 ## [Non publié]
 
+### P56 — Export Organic Maps : l'atlas complet (2026-12-13)
+
+- **Un seul KMZ, tout l'atlas** : `kml/atlas-complet.kmz` contient **235 collections KML**,
+  **4 865 points** et **4 220 tracés** (8,2 Mo). Les 5 cartes pays (4 318 POI), le voyage
+  (116 POI), les 312 étapes d'itinéraire, les étapes datées du planning et les 44 plans
+  d'itinéraire y sont tous. Aucune déduplication : chaque source garde son nom de collection.
+- **Bouton du catalogue** : « Export Organic Maps — atlas complet (.kmz) » remplace le lien
+  codé en dur vers `cambodge.kmz`. Les exports par destination restent sur la carte.
+- **Contractuellement 100 %** : le test de contrat recalcule le nombre de points depuis les
+  sources et l'égale au nombre de `<Point>` de l'archive ; un second test reconstruit l'archive
+  octet pour octet. Preuve chiffrée dans `docs/evidence/export-global.md`.
+- **Baselines visuelles régénérées** après relecture des six captures : catalogue mobile
+  3 013 → 3 254 px de haut (tuile voyage ajoutée), catalogue desktop 3,66 % de pixels
+  différents, carte 0,20/0,25 %, fiche 0,32/0,64 %. Écarts dus à la tuile voyage, au texte
+  du pied de page et au rayon des points ; aucune capture cassée.
+- **Aller-retour Organic Maps non mesuré** (application absente de la machine) : le contrat
+  d'import est documenté, pas prouvé dans l'application.
+
+### P55 — Voyage : fin de la session interrompue (2026-12-13)
+
+- **Gate rouge réparé** : 21 couleurs littérales hors de `theme.css` (tuile voyage, carte du
+  voyage) remplacées par des tokens avec variante sombre. `app/js/voyage-carte.mjs` supprimé :
+  module jamais importé, importait un `fondPour` inexistant et portait 14 couleurs en dur.
+- **Onglet Planning** : il n'existe plus sur une carte de pays (le gate comptait 3 onglets au
+  lieu de 2) ; il est créé pour `?v=<slug>` avant le montage des onglets. Le sous-titre porte
+  la vraie fenêtre de dates du voyage.
+- **Tests navigateur réalignés** : les sélecteurs `#liste .ligne`, `#focus-pays` et
+  `ctx.audit()` visaient des éléments qui n'existent pas — ils passaient sans rien tester.
+  Le clic sur une journée cadre maintenant sur `#planning-liste .ligne-jour` et le focus sur
+  `#btn-focus-pays`. Le test de rayon attend le rendu MapLibre (600 ms mesurés) au lieu de
+  lire le cadre précédent.
+- **LCP catalogue** : les voyages sont chargés en parallèle, sans retarder le premier rendu
+  des destinations (budget 2 500 ms respecté).
+
+Tests : 428 unitaires/contracts/goldens/budgets, 183 navigateur, registre 245 fonctionnalités.
+
 ### P49-P50 — Expansion, vitesse, base commune (2026-12-12)
 
 - **Rotation des requêtes** : le pool de modèles était fini, donc la 3ᵉ campagne reposait les

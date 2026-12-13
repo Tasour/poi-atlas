@@ -732,3 +732,27 @@ a {
   font-size: 0.7rem;
   color: var(--alerte-texte);
 }
+
+/* ---- tuile de voyage : même grille que les destinations, autre objet ---- */
+
+.cellule { align-self: start; }
+.cellule-voyage { list-style: none; min-width: 0; }
+.tuile-voyage {
+  display: flex; flex-direction: column; gap: 6px; min-height: 196px;
+  background: linear-gradient(160deg, var(--accent) 0%, var(--tier-a) 100%);
+  color: var(--sur-accent); border-radius: 12px; padding: 14px; text-decoration: none;
+  box-shadow: var(--ombre);
+}
+.tuile-voyage:focus-visible { outline: 3px solid var(--encre); outline-offset: 2px; }
+.voyage-haut { display: flex; justify-content: space-between; align-items: center; }
+.badge-voyage {
+  font-size: 11px; text-transform: uppercase; letter-spacing: .08em;
+  background: var(--voyage-badge); padding: 3px 8px; border-radius: 999px;
+}
+.etat-voyage { font-size: 11px; padding: 2px 7px; border-radius: 999px; background: var(--voyage-etat); }
+.etat-voyage.ok { background: var(--voyage-etat-ok); }
+.voyage-titre { margin: 6px 0 0; font-size: 17px; line-height: 1.2; }
+.voyage-dates, .voyage-pays { margin: 0; font-size: 12px; opacity: .92; }
+.voyage-couverture { margin: auto 0 0; display: flex; flex-direction: column; gap: 5px; font-size: 12px; }
+.voyage-couverture .barre { display: block; height: 5px; border-radius: 3px; background: var(--voyage-jauge-fond); }
+.voyage-couverture .jauge { display: block; height: 100%; border-radius: 3px; background: var(--sur-accent); }

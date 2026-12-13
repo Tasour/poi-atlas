@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "nom": "Kuala Lumpur → Phnom Penh",
+  "nom_en": [
+    "Malaysia",
+    "Thailand",
+    "Cambodia"
+  ],
+  "bbox": [
+    99.054513,
+    3.134364,
+    101.696097,
+    13.815214
+  ],
+  "genere_le": "2026-12-12",
+  "tiers": {
+    "A": 48,
+    "B": 68,
+    "C": 0
+  },
+  "type": "voyage",
+  "slug": "kl-bkk-kh"
+}

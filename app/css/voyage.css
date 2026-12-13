@@ -1,0 +1,66 @@
+/* Voyage : le planning daté. Toutes les couleurs viennent de theme.css. */
+.voyage { margin: 0; background: var(--fond); color: var(--encre); }
+.voyage .bandeau { padding: 16px 20px 10px; border-bottom: 1px solid var(--bord); }
+.voyage h1 { margin: 0 0 4px; font-size: 20px; }
+.voyage .sous-titre { margin: 0; color: var(--encre-doux); font-size: 13px; }
+.voyage-grille {
+  display: grid; gap: 16px; padding: 16px 20px 40px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: start;
+}
+.carte { background: var(--surface); border: 1px solid var(--bord); border-radius: 10px; padding: 14px; }
+.carte h2 { margin: 0 0 10px; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--encre-doux); }
+.carte-large { grid-column: span 2; }
+@media (max-width: 900px) { .carte-large { grid-column: span 1; } }
+
+.stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 0; }
+.stats div { background: var(--fond); border-radius: 8px; padding: 8px 10px; }
+.stats dt { font-size: 11px; color: var(--encre-doux); }
+.stats dd { margin: 2px 0 0; font-size: 18px; font-variant-numeric: tabular-nums; }
+
+.filtres { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 10px; font-size: 13px; }
+.filtres label { display: inline-flex; gap: 6px; align-items: center; min-height: 32px; }
+
+.jours { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.jour {
+  display: grid; grid-template-columns: 92px 1fr auto; gap: 10px; align-items: center;
+  background: var(--fond); border: 1px solid var(--bord); border-radius: 8px;
+  padding: 8px 10px; cursor: pointer; text-align: left; width: 100%; font: inherit; color: inherit;
+}
+.jour:hover, .jour:focus-visible { border-color: var(--accent); outline: none; }
+.jour .date { font-size: 12px; color: var(--encre-doux); white-space: nowrap; }
+.jour .titre { font-size: 14px; overflow-wrap: anywhere; }
+.jour .meta { font-size: 12px; color: var(--encre-doux); white-space: nowrap; }
+.jour[data-type="transit"] { border-left: 4px solid var(--accent); }
+.jour[data-type="visites"] { border-left: 4px solid var(--tier-a); }
+.jour[data-type="repos"] { border-left: 4px solid var(--bord); opacity: .85; }
+.jour[hidden] { display: none; }
+
+.certificat { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.certificat li { display: flex; gap: 8px; align-items: baseline; font-size: 13px; }
+.certificat .marque { font-weight: 700; }
+.certificat .ok { color: var(--succes); }
+.certificat .ko { color: var(--erreur); }
+.angles { margin-top: 12px; font-size: 13px; }
+.angles summary { cursor: pointer; min-height: 32px; }
+.angles ul { margin: 8px 0 0; padding-left: 18px; color: var(--encre-doux); }
+
+.detail { border: 1px solid var(--bord); border-radius: 12px; padding: 18px; max-width: 520px; width: calc(100% - 32px); background: var(--surface); color: var(--encre); }
+.detail::backdrop { background: var(--voile); }
+.detail h2 { margin: 0 0 10px; font-size: 16px; }
+.detail ol { padding-left: 18px; display: grid; gap: 6px; font-size: 14px; }
+.detail .pourquoi { color: var(--encre-doux); font-size: 12px; }
+.saut-contenu { position: absolute; left: -9999px; }
+.saut-contenu:focus { left: 8px; top: 8px; background: var(--surface); padding: 8px; z-index: 10; }
+
+.carte-maplibre { height: clamp(320px, 48dvh, 520px); border-radius: 8px; overflow: hidden; }
+.carte-maplibre .maplibregl-ctrl-group { border-radius: 8px; }
+.carte-maplibre .maplibregl-ctrl button { min-width: 40px; min-height: 40px; }
+.legende { margin: 8px 0 0; font-size: 12px; color: var(--encre-doux); display: flex; gap: 14px; flex-wrap: wrap; }
+.legende .pastille { display: inline-flex; align-items: center; gap: 6px; margin-right: 6px; }
+.legende .rond { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.waypoint-pin {
+  display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%;
+  background: var(--accent); color: var(--surface); font: 700 12px/1 system-ui, sans-serif;
+  border: 2px solid var(--surface); box-shadow: var(--ombre-pin);
+}

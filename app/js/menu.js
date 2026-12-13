@@ -14,10 +14,14 @@ const modele = $('#modele-tuile');
 const boutonInstaller = $('#bouton-installer');
 
 const CATALOGUE = new URL('../../data/destinations.json', import.meta.url);
+const VOYAGES = new URL('../../data/voyages.json', import.meta.url);
+const VOYAGE = new URL('../voyage.html', import.meta.url);
 const CARTE = new URL('../carte.html', import.meta.url);
 const CONSOLE = new URL('../console/index.html', import.meta.url);
 
 let destinations = [];
+let voyages = [];
+let voyagesAjoutes = false;
 
 /** États d'une tuile — trois états terminaux, jamais un seul. */
 const ETIQUETTES = {
@@ -128,6 +132,7 @@ async function rendreAvecRuns(destinations) {
 
 function rendre(liste) {
   videLaGrille();
+  voyagesAjoutes = false;
   const visibles = liste
     .filter((d) => montrerMasquees || !prefs.masquees.includes(d.slug))
     .sort((a, b) => {
@@ -247,6 +252,8 @@ function rendre(liste) {
     grille.append(frag);
   }
 
+  ajouterVoyages();
+
   // une tuile masquée n'est pas supprimée : on peut la retrouver
   if (prefs.masquees.length) {
     const pied = document.createElement('li');
@@ -280,10 +287,76 @@ function rendre(liste) {
   afficherHorsLigne();
 }
 
+function tuileVoyage(v) {
+  const li = document.createElement('li');
+  li.className = 'cellule cellule-voyage';
+  const a = document.createElement('a');
+  a.className = 'tuile tuile-voyage';
+  a.href = `${VOYAGE.pathname}?v=${encodeURIComponent(v.slug)}`;
+
+  const haut = document.createElement('div');
+  haut.className = 'voyage-haut';
+  const badge = document.createElement('span');
+  badge.className = 'badge-voyage';
+  badge.textContent = 'Voyage';
+  const etatV = document.createElement('span');
+  etatV.className = `etat-voyage ${v.complet ? 'ok' : 'partiel'}`;
+  etatV.textContent = v.complet ? 'complet' : 'partiel';
+  haut.append(badge, etatV);
+
+  const titre = document.createElement('h3');
+  titre.className = 'voyage-titre';
+  titre.textContent = v.titre;
+
+  const dates = document.createElement('p');
+  dates.className = 'voyage-dates';
+  dates.textContent = `${v.jours} jours · ${v.date_debut} → ${v.date_fin}`;
+
+  const pays = document.createElement('p');
+  pays.className = 'voyage-pays';
+  pays.textContent = v.pays.join(' · ');
+
+  const couv = document.createElement('p');
+  couv.className = 'voyage-couverture';
+  const barre = document.createElement('span');
+  barre.className = 'barre';
+  const jauge = document.createElement('span');
+  jauge.className = 'jauge';
+  jauge.style.width = `${v.a_total ? Math.round((v.a_couverts / v.a_total) * 100) : 0}%`;
+  barre.append(jauge);
+  const txt = document.createElement('span');
+  txt.textContent = `${v.a_couverts}/${v.a_total} A · ${v.etapes} étapes`;
+  couv.append(barre, txt);
+
+  a.append(haut, titre, dates, pays, couv);
+  li.append(a);
+  return li;
+}
+
+/** Ajoute les tuiles de voyage sans reconstruire la grille des destinations. */
+function ajouterVoyages() {
+  if (voyagesAjoutes || !voyages.length) return;
+  for (const v of voyages) grille.append(tuileVoyage(v));
+  voyagesAjoutes = true;
+}
+
+async function chargerVoyages() {
+  try {
+    const r = await fetch(VOYAGES, { cache: 'no-cache' });
+    if (!r.ok) return;
+    const j = await r.json();
+    voyages = Array.isArray(j.voyages) ? j.voyages : [];
+  } catch {
+    // un catalogue de voyages absent n'empêche pas d'afficher les destinations
+    voyages = [];
+  }
+}
+
 async function charger() {
   // lu avant tout rendu : le chemin « cache hors ligne » rend aussi des tuiles, et une
   // tuile sans son run en cours pointerait vers la carte au lieu du suivi
   await chargerRunsEnCours();
+  const voyagesEnCours = chargerVoyages();
   grille.setAttribute('aria-busy', 'true');
   dire('Chargement du catalogue…');
   try {
@@ -303,6 +376,8 @@ async function charger() {
         }));
         if (destinations.length) {
           rendre(destinations);
+          await voyagesEnCours;
+          ajouterVoyages();
           grille.setAttribute('aria-busy', 'false');
           dire(`${destinations.length} projet${destinations.length > 1 ? 's' : ''}`, { type: 'pret' });
           return;
@@ -324,6 +399,8 @@ async function charger() {
 
     // les runs en cours sont lus avant le rendu : une tuile « en cours » ouvre le dashboard
     await rendreAvecRuns(destinations);
+    await voyagesEnCours;
+    ajouterVoyages();
     grille.setAttribute('aria-busy', 'false');
     dire(
       `${destinations.length} ${destinations.length > 1 ? 'destinations' : 'destination'}`,

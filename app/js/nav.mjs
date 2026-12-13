@@ -19,6 +19,7 @@ const RACINE = new URL('../', import.meta.url);
 const DESTINATIONS = [
   { cle: 'cartes', libelle: 'Cartes', fichier: 'index.html' },
   // « Campagnes » mène au tableau de bord : c'est là qu'on pilote.
+  { cle: 'voyages', libelle: 'Voyages', fichier: 'voyage.html' },
   { cle: 'campagnes', libelle: 'Campagnes', fichier: 'console/dash.html' },
   { cle: 'details', libelle: 'Détails', fichier: 'console/index.html' },
 ];
@@ -28,6 +29,7 @@ const PARAMETRES = { cle: 'parametres', libelle: 'Paramètres', fichier: 'parame
 const pageCourante = () => {
   const p = location.pathname.replace(/\/+$/, '');
   if (p.endsWith('/console/dash.html')) return 'campagnes';
+  if (p.endsWith('voyage.html')) return 'voyages';
   if (p.endsWith('/console/index.html') || p.endsWith('/console')) return 'details';
   if (p.endsWith('carte.html') || p.endsWith('itineraire.html')) return 'cartes';
   if (p.endsWith('parametres.html') || p.endsWith('nouveau.html')) return 'parametres';

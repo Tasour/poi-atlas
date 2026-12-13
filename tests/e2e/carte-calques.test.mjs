@@ -90,7 +90,9 @@ test('le regroupement se coupe sans perdre les points ni les couches', async () 
     pressed: document.getElementById('btn-regroupement').getAttribute('aria-pressed'),
   }));
   assert.equal(cluster, false);
-  assert.deepEqual(apres.couches, ['points', 'grappes', 'points-noms']);
+  // sans regroupement, la couche `grappes` disparaît volontairement : la garder laisserait
+  // une couche fantôme qui ne dessine rien (mesuré pendant la P55).
+  assert.deepEqual(apres.couches, ['points', 'points-noms']);
   assert.ok(apres.rendus > 0, 'aucun point rendu après la bascule');
   assert.equal(apres.pressed, 'false');
   assert.deepEqual(erreurs, []);

@@ -10,6 +10,7 @@ import {
   NavigationControl,
   ScaleControl,
   Popup,
+  LngLatBounds,
   setWorkerUrl,
 } from '../vendor/maplibre/maplibre-gl.mjs';
 
@@ -41,7 +42,8 @@ import { token, couleursCarte, couleursModes } from './tokens.mjs';
 const COULEURS = couleursCarte;
 
 const params = new URLSearchParams(location.search);
-const slug = params.get('d');
+const slugVoyage = params.get('v');
+let slug = params.get('d') ?? (slugVoyage ? `voyages/${slugVoyage}` : null);
 const fondImpose = params.get('fond');
 
 const etatEl = $('#etat');
@@ -308,7 +310,9 @@ function ajouterCouches() {
  * couches — sans masquer la mer, qui n'est pas un polygone.
  */
 async function monterVoilePays(nomPays) {
-  if (!nomPays || carte.getSource('voile-pays')) return;
+  // un voyage traverse plusieurs pays : le voile épargne leur union
+  const gardes = Array.isArray(nomPays) ? nomPays : nomPays ? [nomPays] : [];
+  if (!gardes.length || carte.getSource('voile-pays')) return;
   try {
     const r = await fetch('basemap/monde.geojson');
     if (!r.ok) return;
@@ -316,7 +320,7 @@ async function monterVoilePays(nomPays) {
     const voisins = {
       type: 'FeatureCollection',
       features: monde.features.filter(
-        (f) => f.properties?.kind === 'pays' && f.properties.nom !== nomPays,
+        (f) => f.properties?.kind === 'pays' && !gardes.includes(f.properties.nom),
       ),
     };
     carte.addSource('voile-pays', { type: 'geojson', data: voisins });
@@ -344,16 +348,17 @@ async function monterVoilePays(nomPays) {
  * Pas de seconde instance MapLibre : 1 600 points et un moteur WebGL, c'est trop pour 140 px.
  */
 async function monterMinimap(nomPays, bbox) {
+  const noms = Array.isArray(nomPays) ? nomPays : [nomPays];
   const chemin = document.getElementById('minimap-pays');
   const rect = document.getElementById('minimap-vue');
-  if (!chemin || !rect || !nomPays) return;
+  if (!chemin || !rect || !noms.length) return;
   let anneau = null;
   try {
     const r = await fetch('basemap/monde.geojson');
     if (r.ok) {
       const monde = await r.json();
       const f = monde.features.find(
-        (x) => x.properties?.kind === 'pays' && x.properties.nom === nomPays,
+        (x) => x.properties?.kind === 'pays' && noms.includes(x.properties.nom),
       );
       if (f) {
         // le plus grand anneau : la silhouette principale, sans les îlots
@@ -975,6 +980,8 @@ async function demarrer() {
 
     const fond = await choisirFondPartage(fondImpose, document.documentElement.dataset.theme);
     await construireCarte(fond, meta);
+    // un voyage ajoute son onglet Planning avant que les onglets soient montés
+    if (slugVoyage) await amorcerPlanning(slugVoyage);
     await chargerItineraire();
     // sur grand écran, le panneau est ouvert : la liste est le contenu principal de la page.
     // Sur mobile il reste replié, parce qu'il mange la carte (mesuré : 321 px sur 844).
@@ -1761,4 +1768,103 @@ async function chargerItineraire() {
     appliquerPadding();
     await choisirPlan(planDuHash);
   }
+}
+
+
+// ---------------------------------------------------------------- planning d'un voyage
+
+/**
+ * Le voyage est publié au format de la carte : `?v=<slug>` charge `data/voyages/<slug>/`.
+ * Le panneau gagne un onglet « Planning » qui liste les journées datées ; cliquer une
+ * journée cadre la carte sur son tracé et atténue les lieux des autres jours.
+ */
+async function amorcerPlanning(slugVoyage) {
+  // L'onglet n'existe que pour un voyage : une carte de pays garde ses deux onglets.
+  // Il est créé avant `monterOnglets()` (appelé par `chargerItineraire()`), sinon le
+  // contrôleur d'onglets ne le connaîtrait pas et le clic ne changerait rien.
+  const onglets = document.querySelector('.onglets');
+  const itineraireOnglet = document.getElementById('onglet-itineraire');
+  const vueItineraire = document.getElementById('vue-itineraire');
+  if (!onglets || !itineraireOnglet || !vueItineraire) return;
+
+  const onglet = document.createElement('button');
+  onglet.role = 'tab';
+  onglet.id = 'onglet-planning';
+  onglet.setAttribute('aria-controls', 'vue-planning');
+  onglet.setAttribute('aria-selected', 'false');
+  onglet.tabIndex = -1;
+  onglet.textContent = 'Planning';
+  itineraireOnglet.after(onglet);
+
+  const panneau = document.createElement('div');
+  panneau.id = 'vue-planning';
+  panneau.setAttribute('role', 'tabpanel');
+  panneau.setAttribute('aria-labelledby', 'onglet-planning');
+  panneau.hidden = true;
+  const resume = document.createElement('div');
+  resume.id = 'planning-etat';
+  resume.className = 'iti-etat';
+  const liste = document.createElement('ol');
+  liste.id = 'planning-liste';
+  liste.className = 'planning-liste';
+  panneau.append(resume, liste);
+  vueItineraire.after(panneau);
+
+  let plan;
+  let geo;
+  try {
+    const [r1, r2] = await Promise.all([
+      fetch(`../data/voyages/${slugVoyage}/plan.json`),
+      fetch(`../data/voyages/${slugVoyage}/plan.geojson`),
+    ]);
+    if (!r1.ok) throw new Error(`plan indisponible (${r1.status})`);
+    plan = await r1.json();
+    geo = r2.ok ? await r2.json() : { features: [] };
+  } catch (e) {
+    resume.textContent = `planning indisponible : ${e.message}`;
+    return;
+  }
+
+  const c = plan.couverture ?? {};
+  const premier = plan.jours[0]?.date;
+  const dernier = plan.jours.at(-1)?.date;
+  if (premier && dernier) {
+    $('#sous-titre').textContent =
+      `${plan.jours.length} jours · ${dateFr(premier)} → ${dateFr(dernier)} · ${plan.pays.join(', ')}`;
+  }
+  resume.textContent = `${plan.jours.length} jours · ${c.a_couverts}/${c.a_total} A · ${plan.pays.length} pays`;
+
+  liste.replaceChildren();
+  for (const j of plan.jours) {
+    const li = document.createElement('li');
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'ligne-jour';
+    b.dataset.type = j.type;
+    const date = document.createElement('span');
+    date.className = 'jour-date';
+    date.textContent = j.libelle;
+    const titre = document.createElement('span');
+    titre.className = 'jour-titre';
+    titre.textContent = j.titre;
+    const meta = document.createElement('span');
+    meta.className = 'jour-meta';
+    meta.textContent = j.km ? `${j.km} km` : '';
+    b.append(date, titre, meta);
+    b.addEventListener('click', () => cadrerJour(j, plan, geo));
+    li.append(b);
+    liste.append(li);
+  }
+}
+
+function cadrerJour(jour, plan, geo) {
+  const f = (geo.features ?? []).find((x) => x.properties.jour === jour.date);
+  if (!f) return;
+  const b = new LngLatBounds();
+  for (const c of f.geometry.coordinates) b.extend(c);
+  carte.fitBounds(b, { padding: { top: 80, bottom: 80, left: 420, right: 60 }, duration: 600 });
+  const ids = new Set((jour.etapes ?? []).map((e) => e.id));
+  carte.setFilter('points', ['in', ['get', 'id'], ['literal', [...ids]]]);
+  compteEl.textContent = `${jour.libelle} · ${jour.etapes?.length ?? 0} étape(s)`;
+  void plan;
 }

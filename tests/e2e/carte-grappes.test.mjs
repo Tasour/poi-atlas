@@ -275,15 +275,18 @@ test('le rayon des points croit avec le zoom', async () => {
   assert.match(expr, /interpolate/);
   assert.match(expr, /zoom/);
 
-  const tailles = await page.evaluate(() => {
+  const tailles = await page.evaluate(async () => {
     const c = window.__carte.carte;
     // Angkor : un lieu où il y a réellement des points à toutes les échelles. Au centre du
     // Tonlé Sap, le zoom 12 ne rend rien et le test échouait pour une mauvaise raison.
-    const mesure = (z) => {
+    // MapLibre redessine sur rAF : sans attendre, on mesure le rendu précédent.
+    // En headless, deux frames ne suffisent pas toujours : 600 ms mesurés.
+    const mesure = async (z) => {
       c.jumpTo({ center: [103.8667, 13.4125], zoom: z });
+      await new Promise((r) => setTimeout(r, 600));
       return c.queryRenderedFeatures({ layers: ['points'] }).length;
     };
-    return { bas: mesure(5), haut: mesure(12) };
+    return { bas: await mesure(5), haut: await mesure(12) };
   });
   assert.ok(tailles.bas > 0, 'des points doivent rester visibles au zoom pays');
   assert.ok(tailles.haut > 0, 'et à zoom rapproché');

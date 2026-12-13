@@ -1,0 +1,4671 @@
+{
+ "version": "1.0",
+ "domaines": {
+  "fr.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "en.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "de.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 40,
+   "lieux": 0
+  },
+  "donate.wikimedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "bn.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "cs.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "de.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "el.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "eo.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "es.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "fa.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "fi.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "he.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "id.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "it.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ja.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "nl.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "pl.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "pt.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ro.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ru.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sv.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tr.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "uk.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vi.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "zh.wikivoyage.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "abstract.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "commons.wikimedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 4,
+   "lieux": 0
+  },
+  "fr.wikinews.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "fr.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 6,
+   "lieux": 0
+  },
+  "fr.wikiquote.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "france.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "adn-tourisme.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "paris.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "bordeaux.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lyon.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "marseille.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "montpellier.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "nice.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "strasbourg.eu": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "about-france.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "groupe-sncf.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "mobicoop.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "xe.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "oanda.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "fxtop.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vins-bourgogne.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "bistrotdepays.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "hifrance.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "voyage.gc.ca": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "eda.admin.ch": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "insee.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "creativecommons.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 4,
+   "lieux": 0
+  },
+  "developer.wikimedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "stats.wikimedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "wikimedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "mediawiki.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "meta.wikimedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "en.wikinews.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "en.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "en.wikiquote.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "wikivoyage.toolforge.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "wikidata.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "diplomatie.gouv.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ofii.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "dfds.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "brittanyferries.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "condorferries.co.uk": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "brittany-ferries.ie": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "irishferries.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "eurostar.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "tgv-lyria.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "alsa.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "flixbus.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "itabus.it": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "avenuevertelondonparis.co.uk": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "hop.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "easyjet.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ryanair.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "volotea.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "aircorsica.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "en.chalair.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "helisecurite.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "rezopouce.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sncf-voyageurs.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ouigo.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "thetrainline.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "global.flixbus.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "g7.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "pro.vegoresto.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "happycow.net": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "gitelink.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "airbnb.co.uk": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ens.psl.eu": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "polytechnique.edu": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "prepaid-data-sim-card.fandom.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "af.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "als.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "am.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "an.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ang.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ar.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "arz.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "as.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ast.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "avk.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "az.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "azb.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ba.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ban.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "bat-smg.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "bcl.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "be-tarask.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "be.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "bew.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "bg.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "bjn.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "bn.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "br.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "bs.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ca.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ce.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ceb.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ckb.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "crh.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "cs.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "cv.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "cy.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "da.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "diq.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "dsb.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "dv.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "el.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "eo.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "es.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "et.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "eu.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "fa.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "fi.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "fo.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "fy.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ga.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "gd.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "gl.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "gn.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "gom.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "got.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "gu.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ha.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "hak.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "he.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "hi.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "hif.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "hr.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "hsb.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ht.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "hu.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "hy.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "hyw.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ia.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "id.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ik.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ilo.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "io.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "is.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "it.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ja.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "jv.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ka.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "kaa.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "kab.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "kbp.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "kge.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "kk.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "km.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "kn.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ko.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ks.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ksh.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ku.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "kw.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ky.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "la.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "lb.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "lfn.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "li.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "lij.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "lmo.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "lo.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lt.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "lv.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "mad.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "mag.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "mai.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "mg.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "mk.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ml.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "mn.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "mnw.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "mr.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ms.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "mt.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "mwl.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "my.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "mzn.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "nap.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "nds-nl.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "nds.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ne.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "new.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "nl.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "nn.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "no.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "oc.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "pa.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "pcd.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "pl.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "pms.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "pnb.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ps.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "pt.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "pwn.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "rm.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ro.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "ru.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "rue.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sah.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "scn.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sco.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sd.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "se.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sh.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "shi.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "si.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "simple.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sk.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sl.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sq.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sr.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "stq.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "su.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sv.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sw.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "szl.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ta.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "te.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tg.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "th.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tl.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tly.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tok.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tr.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tt.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "tw.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "uk.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ur.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "uz.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vec.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vep.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vi.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vls.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vo.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "war.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "wuu.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "xmf.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "yi.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "zea.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "zh-min-nan.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "zh-yue.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "zh.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "upload.wikimedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "zdf.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "archiv.ub.uni-heidelberg.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "zdb-katalog.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 5,
+   "lieux": 0
+  },
+  "epub.ub.uni-muenchen.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "en.wikisource.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "de.wiktionary.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "fr.wikisource.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "toureiffel.paris": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "blog.nationalmuseum.ch": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "research-collection.ethz.ch": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "wolfgang-pfaller.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "archive.li": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "e-architect.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "dokumente-documents.info": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ptb.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "arxiv.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "english.radio.cz": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "spiegel.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 5,
+   "lieux": 0
+  },
+  "architektur-online.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "orf.at": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "deutschlandfunk.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sportschau.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sportetsociete.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "focus.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "blick.ch": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "chosesasavoir.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "rp-online.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "eiffelguidedtours.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "web.archive.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "dw.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sn.at": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sortiraparis.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "merci-facteur.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "n-tv.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "europe1.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "statista.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "sete.toureiffel.paris": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "tourism-review.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "air-journal.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "pariszigzag.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "gettyimages.at": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "henusodeblog.blogspot.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "theguardian.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "de.euronews.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "welt.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "vatican.va": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "morecambe.co.uk": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "joyn.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "youtube.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "parisianmacao.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "innenarchitekten-in-berlin.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "jv.gilead.org.il": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "christies.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "guggenheim.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "museum-folkwang.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "bekannte-drehorte.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "de.paperblog.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "moviemaster.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "valocchi.it": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "timbres-de-france.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0
+  },
+  "corporate.airfrance.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "radiomap.eu": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "portal.dnb.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "explore.gnd.network": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "lobid.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "id.ndl.go.jp": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "viaf.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "pageviews.wmcloud.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "foundation.wikimedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 3,
+   "lieux": 0
+  },
+  "arc.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ary.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "bo.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "bxr.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "frp.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "fur.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "glk.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "haw.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "iba.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "ie.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "jbo.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "kv.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "myv.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "nov.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "os.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  },
+  "qu.wikipedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0
+  }
+ },
+ "racines": {
+  "fr.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 40,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "en.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 40,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "de.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 40,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "donate.wikimedia.org/w": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "bn.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "cs.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "de.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "el.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "eo.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "es.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "fa.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "fi.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "he.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "id.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "it.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ja.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "nl.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "pl.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "pt.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ro.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ru.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sv.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "tr.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "uk.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "vi.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "zh.wikivoyage.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "abstract.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "commons.wikimedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 4,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "fr.wikinews.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "fr.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 6,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "fr.wikiquote.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "france.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "adn-tourisme.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "paris.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "bordeaux.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "lyon.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "marseille.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "montpellier.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "nice.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "strasbourg.eu": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "about-france.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "groupe-sncf.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "mobicoop.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "xe.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "oanda.com/currency-converter": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "fxtop.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "vins-bourgogne.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "bistrotdepays.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "hifrance.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "voyage.gc.ca/destinations": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "eda.admin.ch": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "insee.fr/fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "creativecommons.org/licenses": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 4,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "developer.wikimedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "stats.wikimedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "wikimedia.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "mediawiki.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "meta.wikimedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "en.wikinews.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "en.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "en.wikiquote.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "wikivoyage.toolforge.org/w": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "wikidata.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "diplomatie.gouv.fr/en": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ofii.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "dfds.com/en-gb": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "brittanyferries.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "condorferries.co.uk": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "brittany-ferries.ie": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "irishferries.com/uk-en": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "eurostar.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "tgv-lyria.com/fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "alsa.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "flixbus.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "itabus.it/en": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "eurostar.com/uk-en": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "avenuevertelondonparis.co.uk": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "hop.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "easyjet.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ryanair.com/fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "volotea.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "aircorsica.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "en.chalair.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "helisecurite.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "rezopouce.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sncf-voyageurs.com/fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ouigo.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "thetrainline.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "global.flixbus.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "g7.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "pro.vegoresto.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "happycow.net/europe": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "gitelink.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "airbnb.co.uk": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ens.psl.eu": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "polytechnique.edu": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "prepaid-data-sim-card.fandom.com/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "af.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "als.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "am.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "an.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ang.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ar.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "arz.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "as.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ast.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "avk.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "az.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "azb.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ba.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ban.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "bat-smg.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "bcl.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "be-tarask.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "be.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "bew.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "bg.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "bjn.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "bn.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "br.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "bs.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ca.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ce.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ceb.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ckb.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "crh.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "cs.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "cv.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "cy.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "da.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "diq.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "dsb.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "dv.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "el.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "eo.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "es.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "et.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "eu.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "fa.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "fi.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "fo.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "fy.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ga.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "gd.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "gl.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "gn.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "gom.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "got.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "gu.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ha.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "hak.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "he.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "hi.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "hif.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "hr.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "hsb.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ht.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "hu.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "hy.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "hyw.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ia.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "id.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ik.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ilo.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "io.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "is.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "it.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ja.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "jv.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ka.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "kaa.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "kab.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "kbp.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "kge.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "kk.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "km.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "kn.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ko.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ks.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ksh.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ku.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "kw.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ky.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "la.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "lb.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "lfn.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "li.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "lij.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "lmo.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "lo.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "lt.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "lv.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "mad.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "mag.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "mai.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "mg.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "mk.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ml.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "mn.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "mnw.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "mr.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ms.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "mt.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "mwl.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "my.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "mzn.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "nap.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "nds-nl.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "nds.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ne.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "new.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "nl.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "nn.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "no.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "oc.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "pa.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "pcd.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "pl.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "pms.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "pnb.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ps.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "pt.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "pwn.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "rm.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ro.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ru.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "rue.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sah.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "scn.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sco.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sd.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "se.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sh.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "shi.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "si.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "simple.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sk.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sl.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sq.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sr.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "stq.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "su.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sv.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sw.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "szl.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ta.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "te.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "tg.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "th.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "tl.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "tly.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "tok.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "tr.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "tt.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "tw.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "uk.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ur.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "uz.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "vec.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "vep.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "vi.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "vls.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "vo.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "war.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "wuu.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "xmf.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "yi.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "zea.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "zh-min-nan.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "zh-yue.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "zh.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "upload.wikimedia.org/wikipedia": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "zdf.de/video": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "archiv.ub.uni-heidelberg.de/artdok": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "zdb-katalog.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 5,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "epub.ub.uni-muenchen.de/558": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "en.wikisource.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "de.wiktionary.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "fr.wikisource.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "toureiffel.paris": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "blog.nationalmuseum.ch/2025": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "research-collection.ethz.ch/entities": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "wolfgang-pfaller.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "archive.li/20130122053612": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "e-architect.com/paris": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "dokumente-documents.info/fileadmin": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ptb.de/cms": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "arxiv.org/abs": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "english.radio.cz": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "spiegel.de/reise": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "architektur-online.com/projekte": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "orf.at": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "deutschlandfunk.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "spiegel.de/panorama": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sportschau.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sportetsociete.org/2016": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "focus.de/reisen": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "blick.ch/news": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "chosesasavoir.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "rp-online.de/nrw": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "eiffelguidedtours.com/blog": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "web.archive.org/web": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "dw.com/de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sn.at/politik": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sortiraparis.com/de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "merci-facteur.com/cartes": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "n-tv.de/panorama": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "europe1.fr/culture": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "statista.com/statistics": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "sete.toureiffel.paris/fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "tourism-review.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "air-journal.fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "pariszigzag.fr/insolite": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "gettyimages.at/detail": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "henusodeblog.blogspot.com/2008": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "spiegel.de/video": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "theguardian.com/world": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "de.euronews.com/video": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "welt.de/reise": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "spiegel.de/kultur": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "vatican.va/content": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "theguardian.com/artanddesign": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "morecambe.co.uk/gallery": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "joyn.de/mediatheken": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "youtube.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "parisianmacao.com/amenities": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "innenarchitekten-in-berlin.de/architektur": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "jv.gilead.org.il/pg": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "christies.com/en": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "guggenheim.org/artwork": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "museum-folkwang.de/de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "bekannte-drehorte.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "de.paperblog.com": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "moviemaster.de/filme": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "valocchi.it": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "timbres-de-france.com/collection": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 2,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "corporate.airfrance.com/en": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "radiomap.eu/fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "portal.dnb.de": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "explore.gnd.network/gnd": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "lobid.org/gnd": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "id.ndl.go.jp/auth": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "viaf.org/fr": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "pageviews.wmcloud.org": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "foundation.wikimedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 3,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "arc.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ary.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "bo.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "bxr.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "frp.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "fur.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "glk.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "haw.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "iba.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "ie.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "jbo.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "kv.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "myv.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "nov.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "os.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  },
+  "qu.wikipedia.org/wiki": {
+   "premiere": "2026-12-12T06:46:48.577Z",
+   "derniere": "2026-12-12T06:46:48.577Z",
+   "pages": 1,
+   "lieux": 0,
+   "run": "20261212T055512-france"
+  }
+ },
+ "requetes": []
+}

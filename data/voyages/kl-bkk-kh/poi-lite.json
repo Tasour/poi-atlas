@@ -1,0 +1,1291 @@
+{
+  "version": "1.0",
+  "slug": "kl-bkk-kh",
+  "genere_le": "2026-12-12",
+  "nom": "Kuala Lumpur → Phnom Penh",
+  "nom_en": [
+    "Malaysia",
+    "Thailand",
+    "Cambodia"
+  ],
+  "bbox": [
+    99.054513,
+    3.134364,
+    101.696097,
+    13.815214
+  ],
+  "tiers": {
+    "A": 48,
+    "B": 68,
+    "C": 0
+  },
+  "pois": [
+    {
+      "id": "Q12697599",
+      "nom": "Memorial Tun Abdul Razak",
+      "cat": "memoire",
+      "tier": "B",
+      "coord": [
+        101.6866,
+        3.1424
+      ],
+      "resume": "The Tun Abdul Razak Memorial is an official residence building of Tun Abdul Razak in Kuala Lumpur, Malaysia which was originally known as the Sri Taman Building. This building was later turned into a museum to commemorate his services and was inaugurated by Prime Minister Mahathir Mohamad on 6 May 1982. Tun Abdul Razak had lived in this building since 1962 until he died in January 1976."
+    },
+    {
+      "id": "Q2660049",
+      "nom": "Taman Burung Kuala Lumpur",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6885,
+        3.1424
+      ],
+      "resume": "Le Kuala Lumpur Bird Park est un parc zoologique malaisien, situé dans la capitale, Kuala Lumpur. Ce parc ornithologique de 8,5 hectares a ouvert en 1991."
+    },
+    {
+      "id": "Q6440990",
+      "nom": "Taman Rama-Rama Kuala Lumpur",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.689,
+        3.1457
+      ],
+      "resume": "Kuala Lumpur Butterfly Park is a large public butterfly zoo in Kuala Lumpur, Malaysia. It is a popular tourist attraction in the country, as well as one of the largest such houses in the world, spanning over an area 80,000 sq ft (7,400 m2) of land and located adjacent to the Lake Gardens and Kuala Lumpur Bird Park."
+    },
+    {
+      "id": "Q3015254",
+      "nom": "Muzium Polis Diraja Malaysia",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6886,
+        3.1411
+      ],
+      "resume": "The Royal Malaysia Police Museum is a museum that showcases the history of the Royal Malaysia Police, located in Kuala Lumpur, Malaysia. The museum includes exhibits from the history of the Royal Malaysia Police since its origins under British colonial rule until the 1970s. It is open daily, except Monday, from 1000 to 1800 hours, and admission is free."
+    },
+    {
+      "id": "Q3330187",
+      "nom": "Muzium Kesenian Islam",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.689,
+        3.1429
+      ],
+      "resume": "Le Musée des arts islamiques de Malaisie (IAMM) ouvert le 12 décembre 1998 est le plus grand musée d'art islamique en Asie du Sud-Est. Situé à Jalan Lembah Perdana, au centre de Kuala Lumpur, il s'étend sur 4 étages et couvre une surface de 30 000 m2. Décoré par des artisans d'Iran et d'Ouzbékistan, il abrite 12 galeries et possède 5 dômes représentant les 5 piliers de l'islam. Il renferme 6 000 objets d'arts, dont 200 manuscrits islamiques et la plus grande maquette au monde de la Mosquée al-Haram de La Mecque. La construction du musée a coûté 70 millions de."
+    },
+    {
+      "id": "Q924297",
+      "nom": "Planetarium Negara",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6893,
+        3.1395
+      ],
+      "resume": "Le planétarium national de Malaisie, ou planétarium Negara, à Kuala Lumpur est situé au sommet d'une colline du Lake Gardens.\nReconnaissable à son impressionnant dôme bleu, il a été inauguré en 1994."
+    },
+    {
+      "id": "Q4845058",
+      "nom": "Katedral St. Mary, Kuala Lumpur",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6933,
+        3.1504
+      ],
+      "resume": "The Cathedral of St. Mary the Virgin or St. Mary's Cathedral is the cathedral of the Diocese of West Malaysia of the Anglican Church of the Province of South East Asia, located in Kuala Lumpur, Malaysia. It is the episcopal see of the Anglican Bishop of West Malaysia and the mother church of the diocese."
+    },
+    {
+      "id": "Q6738654",
+      "nom": "Makam Pahlawan",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6907,
+        3.142
+      ],
+      "resume": "The Makam Pahlawan is the burial ground of several Malaysian leaders and politicians. It is located next to the Malaysian national mosque, Masjid Negara, in the national capital, Kuala Lumpur. Construction of the mausoleum began in 1963 in conjunction with the construction of Masjid Negara, and was completed in 1965."
+    },
+    {
+      "id": "Q66041057",
+      "nom": "Galeri Kuala Lumpur",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6933,
+        3.1472
+      ],
+      "resume": "Kuala Lumpur City Gallery is a gallery in Kuala Lumpur, Malaysia that presents the history, culture and development of the city. It is owned and operated by ARCH Collection Sdn. Bhd. and opened to the public in January 2012. The gallery was formerly located in the Selangor Government Printing Office building before relocating to Bangunan Sultan Abdul Samad in 2026."
+    },
+    {
+      "id": "Q19117247",
+      "nom": "Muzium Tekstil Negara",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.694,
+        3.1467
+      ],
+      "resume": "The National Textile Museum is a museum in Kuala Lumpur, Malaysia. The museum is open daily from 9 am to 6 pm, with admission fees ranging from RM2 to RM5."
+    },
+    {
+      "id": "Q2998295",
+      "nom": "Berjaya Times Square Theme Park",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.7106,
+        3.1422
+      ],
+      "resume": "Berjaya Times Square Theme Park est un parc d'attractions intérieur situé entre le 5e et le 8e étage de Berjaya Times Square, à Kuala Lumpur, Malaisie. Le parc est inscrit au Malaysia Book of Records en tant que plus grand parc à thème couvert de Malaisie."
+    },
+    {
+      "id": "Q29168",
+      "nom": "Aquaria KLCC",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        101.7131,
+        3.1534
+      ],
+      "resume": "Aquaria KLCC est un aquarium public de Kuala Lumpur, la capitale de la Malaisie."
+    },
+    {
+      "id": "Q7408028",
+      "nom": "Petrosains",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.7122,
+        3.1575
+      ],
+      "resume": "Petrosains, also known as Petrosains, The Discovery Centre is a Malaysian science and technology museum located in the heart of Kuala Lumpur within Suria KLCC, Petronas Twin Towers. Petrosains was a brainchild of 4th Prime Minister Mahathir Mohamad and established on 25 March 1999. It is owned and operated by Petrosains Sdn. Bhd., a wholly owned subsidiary of the Malaysian oil and gas conglomerate Petronas. Tengku Nasariah Tengku Syed Ibrahim is the CEO of Petrosains until 2018. The current CEO is Ezarisma Azni Mohamad."
+    },
+    {
+      "id": "Q1142942",
+      "nom": "Zoo Negara",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.7578,
+        3.2097
+      ],
+      "resume": "Le Zoo Negara est un parc zoologique malaisien situé à Ampang Jaya, dans la périphérie nord-est de Kuala Lumpur. Ce zoo a été ouvert le 14 novembre 1963. Il est actuellement dirigé par une organisation non gouvernementale, la Société Zoologique Malaisienne."
+    },
+    {
+      "id": "Q6332465",
+      "nom": "Taman KLCC",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.715,
+        3.1556
+      ],
+      "resume": "The KLCC Park is an urban park in Kuala Lumpur City Centre, Kuala Lumpur, Malaysia. The park has been designed to provide greenery to the Petronas Twin Towers and to the areas surrounding it."
+    },
+    {
+      "id": "Q745016",
+      "nom": "Menara Kuala Lumpur",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        101.7038,
+        3.1529
+      ],
+      "resume": "La Menara Kuala Lumpur appelée aussi Tour KL est une tour de 421 mètres située en Malaisie à Kuala Lumpur."
+    },
+    {
+      "id": "Q5552448",
+      "nom": "Katedral St. John, Kuala Lumpur",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6994,
+        3.1498
+      ],
+      "resume": "Cathedral of St John The Evangelist is the mother church of the Roman Catholic Archdiocese of Kuala Lumpur and the seat of its Archbishop, Julian Leow Beng Kim. The first church on a nearby site was established in 1883, and consisted of a long wooden hall with a few windows built on a forested area of Bukit Nanas, and was dedicated to St John the Evangelist. It was later rebuilt with bricks walls and tile roofed, and today is used as \"The Community Services Centre\". It has however been converted into the Archdiocese of Kuala Lumpur Museum which will commence operations in 2025 and is currently undergoing restoration of its original stained glass windows and high altar."
+    },
+    {
+      "id": "Q7586152",
+      "nom": "Kuil Sri Maha Mariamman, Kuala Lumpur",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.696,
+        3.1433
+      ],
+      "resume": "Le temple Sri Mahamariamman est un temple situé rue Jalan Tun H.S. Lee, à Kuala Lumpur, en Malaisie nommé en l'honneur de Mariamman."
+    },
+    {
+      "id": "Q2494864",
+      "nom": "Tokong Sin Sze Si Ya",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6963,
+        3.1455
+      ],
+      "resume": "Sin Sze Si Ya Temple is a Chinese temple located at 14A Lebuh Pudu, close to the Central Market of Kuala Lumpur, Malaysia. It was built by Yap Ah Loy for two deities he believed guided him in the Selangor Civil War. The temple is the oldest Taoist temple in the city."
+    },
+    {
+      "id": "Q7393613",
+      "nom": "Muzium Telekom",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6991,
+        3.1489
+      ]
+    },
+    {
+      "id": "Q106179173",
+      "nom": "Tokong Guandi Kuala Lumpur",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6969,
+        3.144
+      ],
+      "resume": "Kuala Lumpur Guan Di Temple, or Kuala Lumpur Emperor Guan Temple, also known as the Kuala Lumpur Kuan Ti Temple, is a Malaysia-based Taoist temple located in the Jalan Tun H S Lee, Kuala Lumpur. Founded in 1887 or 1888, it is one of the oldest temples in Malaysia."
+    },
+    {
+      "id": "osm:node/9924537174",
+      "nom": "Globe",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6894,
+        3.0547
+      ]
+    },
+    {
+      "id": "Q7167667",
+      "nom": "Yayasan Kepimpinan Perdana",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6739,
+        2.9128
+      ],
+      "resume": "Perdana Leadership Foundation is a foundation established to preserve, research and disseminate information on the past Prime Ministers of Malaysia. The foundation's main aim is to increase awareness of Malaysia's intellectual heritage based on its belief that past leadership can provide important resources and insights for future development. A tax-exempt, non-profit organisation, the Foundation intends to become the premier institution for the study of Malaysia’s past Prime Ministers and the central resource centre for research into national stewardship as well as a platform for reflection, debate, and discussion with distinguished figures in Malaysian leadership."
+    },
+    {
+      "id": "osm:node/3865639637",
+      "nom": "Station",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        101.7713,
+        3.0923
+      ]
+    },
+    {
+      "id": "Q13161247",
+      "nom": "Kuil Sri Kandaswamy",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6934,
+        3.134
+      ],
+      "resume": "The Sri Kandaswamy Kovil is a Hindu temple located along Jalan Scott, Brickfields in Kuala Lumpur, Malaysia. The temple is over a century old."
+    },
+    {
+      "id": "Q2639733",
+      "nom": "Tokong Thean Hou",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6876,
+        3.1218
+      ],
+      "resume": "Le temple Thean Hou est un temple dédié à la déesse chinoise de la mer Mazu situé à Kuala Lumpur en Malaisie."
+    },
+    {
+      "id": "Q917630",
+      "nom": "Muzium Negara",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6874,
+        3.1376
+      ],
+      "resume": "The National Museum is a public museum in Kuala Lumpur, Malaysia dedicated to Malaysian art, culture, and history. Located on Jalan Damansara close to Perdana Lake Gardens across KL Sentral station. Its façade comprises elements from both traditional Malay and modern features. It was inaugurated on 31 August 1963."
+    },
+    {
+      "id": "Q12061078",
+      "nom": "Taman Botani Perdana",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.685,
+        3.143
+      ],
+      "resume": "Perdana Botanical Gardens, formerly Perdana Lake Gardens, Lake Gardens, and Public Gardens, is Kuala Lumpur's first large-scale recreational park. Measuring 91.6 hectares, it is located in the heart of the city and established in 1888. The park served as place of refuge from the hustle and bustle of the city during colonial times. It contains large sculpted and manicured gardens and a host of attractions."
+    },
+    {
+      "id": "Q6912158",
+      "nom": "Pantai Morib",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.443,
+        2.7519
+      ],
+      "resume": "Morib is a mukim in Kuala Langat District, Selangor, Malaysia, under the administration of Zone 18 of Kuala Langat Municipal Council. Morib Beach is a quiet seaside tourist attraction. It was one of the first landing points on the west coast for the British and Indian Army liberation forces during end of World War II in 1945. It is a small but suitable beach for swimming.\nMorib is a state constituency in Selangor, Malaysia, that has been represented in the Selangor State Legislative Assembly since 1959."
+    },
+    {
+      "id": "Q7972928",
+      "nom": "Wat Chetawan",
+      "cat": "temple",
+      "tier": "B",
+      "coord": [
+        101.6513,
+        3.1026
+      ],
+      "resume": "Wat Chetawan is a Thai temple in Petaling District, Selangor, Malaysia. The temple is situated at Jalan Pantai, off Jalan Gasing in Petaling Jaya. It was built in 1957 and officiated by the late King Bhumibol Adulyadej, the King of Thailand at the time. The temple is also the only Malaysian Siamese temple which has been chosen as the custodian of the Buddha sacred relics for all Malaysian Buddhists that are parts of the ancient relics discovered in Piprahwa, a village in Uttar Pradesh near the border of the Kingdom of Nepal in 1898 which were presented to King Chulalongkorn of Siam by the then British Viceroy of India, Lord Curzon."
+    },
+    {
+      "id": "Q3503999",
+      "nom": "Sunway Lagoon",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        101.607,
+        3.0692
+      ],
+      "resume": "Sunway Lagoon est un complexe de loisirs situé à Subang Jaya dans l'État de Selangor en Malaisie."
+    },
+    {
+      "id": "Q724745",
+      "nom": "Tugu Negara",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6838,
+        3.1489
+      ],
+      "resume": "The Tugu Negara is a national monument that commemorates those who died in Malaysia's struggle for freedom, principally against the Japanese occupation during World War II and the Malayan Emergency, which lasted from 1948 until 1960. It is located in the federal capital, Kuala Lumpur. The Malaysian Houses of Parliament is situated near the monument."
+    },
+    {
+      "id": "Q125457863",
+      "nom": "Taman Tugu",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6844,
+        3.1531
+      ],
+      "resume": "Taman Tugu is a green public park and conservation site with over 5 kilometres of trails in the heart of Kuala Lumpur, spanning over 66 acres (27 ha). The hills where both parks are located separate Malaysia's Parliament building and Perdana Botanical Gardens from the downtown area around Dataran Merdeka. Taman Tugu is the property of Malaysia's sovereign wealth fund, Khazanah Nasional."
+    },
+    {
+      "id": "Q3294835",
+      "nom": "Balai Seni Visual Negara",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.705,
+        3.1735
+      ],
+      "resume": "The National Art Gallery of Malaysia is a public art gallery in Kuala Lumpur, Malaysia."
+    },
+    {
+      "id": "Q7261706",
+      "nom": "Pusat Sains Negara",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6449,
+        3.1489
+      ],
+      "resume": "Pusat Sains Negara or National Science Centre is a science centre in Kuala Lumpur, Malaysia. Perched atop a hill on 8 hectares of landscaped grounds at Bukit Kiara on the northwestern fringes of the city, the centre was officially opened on 29 November 1996 by Prime Minister Mahathir Mohamad. The main aim of the science centre is to promote greater understanding and interest in science and technology. The building resembles a truncated cone capped with a geodesic dome. Among the themes featured in the exhibition galleries are an environmental odyssey, pathways to discovery, future world and thinking machines. In addition, National Science Center also has a new branch in Mount Keriang, Kedah which opened on 1 March 2010."
+    },
+    {
+      "id": "Q6861971",
+      "nom": "Mimaland",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.7228,
+        3.285
+      ],
+      "resume": "Mimaland is an abandoned recreation water theme park in Gombak, Selangor, Malaysia. Regarded as Malaysia's first theme park, it opened in 1975 and closed down permanently in May 1994, after a landslide damaged the property. The entrance gate and remains of Mimaland still exist today."
+    },
+    {
+      "id": "Q687629",
+      "nom": "Batu Caves",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        101.6839,
+        3.2374
+      ],
+      "resume": "Les grottes de Batu sont un ensemble de grottes, dont certaines ont été aménagées en temples, dans une colline calcaire située à 10 kilomètres au nord de Kuala Lumpur en Malaisie, dans le district de Gombak."
+    },
+    {
+      "id": "Q6679799",
+      "nom": "Tugu Dewa Muruggan",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6839,
+        3.2374
+      ],
+      "resume": "Batu Caves Murugan Statue, is a 42.7 metres (140 ft) tall statue of the Hindu god Murugan at Batu Caves in Selangor, Malaysia. It is the tallest statue in Malaysia and the second tallest Murugan statue in the world."
+    },
+    {
+      "id": "Q135315506",
+      "nom": "Forest Research Institute Malaysia Forest Park Selangor",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.6333,
+        3.2333
+      ]
+    },
+    {
+      "id": "Q5967609",
+      "nom": "I-City",
+      "cat": "ville",
+      "tier": "B",
+      "coord": [
+        101.4834,
+        3.066
+      ],
+      "resume": "i-City is a 72 acres (29 ha) ICT-based urban development beside the Federal Highway in Section 7, Shah Alam, Selangor, Malaysia. Planned by architect Jon A. Jerde, i-City was designed as a fully integrated intelligent city, comprising corporate, leisure and residential components such as a one-million-square-foot regional shopping mall, office towers, Cybercentre office suites, hotels, apartments, data centers, and an innovation center."
+    },
+    {
+      "id": "Q7586292",
+      "nom": "Kuil Sri Sundaraja Perumal, Klang",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.4378,
+        3.0337
+      ],
+      "resume": "Sri Sundararaja Perumal Temple, better known as Klang Perumal Temple, is a Hindu temple located in Klang, Selangor in Malaysia. Built in 1892, then reconstructed in 2015, it is of the oldest, and the largest Vaishnavite temple in Malaysia, it is often referred to as the \"Thirupathi of South East Asia\" after its namesake in India. It is the first granite temple in Malaysia."
+    },
+    {
+      "id": "Q6361061",
+      "nom": "Air Terjun Kanching",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.62,
+        3.3019
+      ],
+      "resume": "The Kanching Falls are located between Kuala Lumpur and Rawang in Selangor, Malaysia, and is a popular tourist destination in Kuala Lumpur. The waterfalls consist of seven tiers. A well-maintained recreation park provides access to the lower falls. To reach the upper falls uphill scrambling may be necessary."
+    },
+    {
+      "id": "Q2269147",
+      "nom": "Kuil Gua Chin Swee",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.7884,
+        3.4132
+      ],
+      "resume": "The Chin Swee Caves Temple is a Buddhist temple in Genting Highlands, Pahang, Malaysia. It is situated a scenic site in the Genting Highlands, on a 28-acre plot of rocky forested land donated by Genting Group founder, the late Lim Goh Tong. Located 1400 meters above sea level, the temple is about 5–10 minutes' drive down from the peak of the mountain. Within the temple is a statue of Master Qingshui, a Buddhist monk who has long been worshipped as a deity in Fujian Province, China for his miraculous abilities to summon rain and subdue evil spirits. The temple attracts many local and foreign devotees from Singapore, Taiwan, Vietnam, China, Thailand and Indonesia."
+    },
+    {
+      "id": "Q1144734",
+      "nom": "Genting Highlands",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        101.7934,
+        3.4237
+      ],
+      "resume": "Genting Highlands ou Resorts World Genting est un complexe touristique situé sur la commune de Bentong, dans l'état de Pahang, en Malaisie développé par le Genting Group."
+    },
+    {
+      "id": "Q17058506",
+      "nom": "Genting SkyWorlds",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.7957,
+        3.4226
+      ],
+      "resume": "Genting SkyWorlds est un parc à thème en construction à Genting Highlands, en Malaisie, dont l'ouverture est prévue le 8 février 2022. Il devait être le premier parc d'attractions de la 20th Century Studios dans le monde."
+    },
+    {
+      "id": "Q20468030",
+      "nom": "Bukit Kutu",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.7199,
+        3.5432
+      ],
+      "resume": "Bukit Kutu or Treacher Hill is a former hill station and now a ghost town in Hulu Selangor District, Selangor, Malaysia. This hill station was established in 1893 and consisted of two bungalows, which served as a lodge for visitors and included a 15.3 km (9.5 mi) bridle path that connected it with the town of Kuala Kubu. The hill station was abandoned in 1935 and the government of British Malaya acquired the station's bungalows which were sold as they no longer paid their way. The Japanese army later bombed the station during World War II, leaving it a ghost town. Since the abandonment of the hill station, it has become a popular hiking destination and is busiest during weekends. Bukit Kutu has a rich biodiversity with various kinds of flora and fauna which led to its gazettement as a wildlife reserve in 1922."
+    },
+    {
+      "id": "Q6509813",
+      "nom": "Menara Condong Teluk Intan",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.0193,
+        4.0252
+      ],
+      "resume": "The Leaning Tower of Teluk Intan is a leaning clock tower in Teluk Intan, Hilir Perak District, Perak, Malaysia. The tower has been compared as a Malaysian equivalent of the Leaning Tower of Pisa. It is 25 m (82 ft) and, from the exterior, the tower looks like an eight-storey building, but is actually divided into three floors."
+    },
+    {
+      "id": "Q7375999",
+      "nom": "Lata Iskandar",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.3333,
+        4.3253
+      ]
+    },
+    {
+      "id": "Q7805179",
+      "nom": "Muzium Time Tunnel",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.3922,
+        4.4947
+      ],
+      "resume": "The Time Tunnel is a memorabilia museum in Brinchang, Cameron Highlands, Malaysia."
+    },
+    {
+      "id": "Q2407453",
+      "nom": "Gua Tempurung",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.1879,
+        4.4169
+      ],
+      "resume": "Tempurung Cave is a limestone cave located in Gopeng, Perak, Malaysia, spanning more than 4 kilometers, making it one of the longest caves in Peninsular Malaysia. Its name is taken in conjunction with its shape like a coconut shell. The length of this cave reaches 1.9 km and is believed to have existed since 8000 BC."
+    },
+    {
+      "id": "Q6921428",
+      "nom": "Gunung Irau",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.3652,
+        4.529
+      ],
+      "resume": "Mount Irau is a high mountain located at the border of Pahang and Perak states, Malaysia. Part of the Titiwangsa Mountains, Irau's summit is 2,110 m (6,920 ft), making it the highest mountain in the Cameron Highlands region, as well as the 15th highest mountain in Malaysia."
+    },
+    {
+      "id": "Q17052246",
+      "nom": "Istana Kellie",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.0878,
+        4.4744
+      ],
+      "resume": "Kellie's Castle is an unfinished castle located in Batu Gajah, Kinta District, Perak, Malaysia. The unfinished, ruined mansion was built by the Scottish planter William Kellie-Smith. According to differing accounts, it was either a gift for his wife or a home for his son. Kellie's Castle is situated beside the Raya River, which is a small creek to the Kinta River."
+    },
+    {
+      "id": "Q19595617",
+      "nom": "Tokong Sam Poh Tong",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.1154,
+        4.5637
+      ],
+      "resume": "The Sam Poh Tong Temple is a Chinese temple built within a limestone cave and is the oldest and the main cave temple in Ipoh, Perak, Malaysia. The temple was built in a raw limestone cave in the mountains located about 5 km from the city centre and follows Mahāyāna Buddhism."
+    },
+    {
+      "id": "Q21634292",
+      "nom": "Lost World of Tambun",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.1552,
+        4.6258
+      ],
+      "resume": "The Lost World of Tambun (LWOT) is a theme park and hotel in Sunway City, Tambun, in the Malaysian city of Ipoh. Managed by the Sunway Group, the 40 acres (16 ha) park opened on 11 November 2004."
+    },
+    {
+      "id": "Q1552550",
+      "nom": "Gua Tambun",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.13,
+        4.6031
+      ],
+      "resume": "Tambun rock art, is a series of Neolithic-era cave paintings at the Gunung Panjang limestone hill in Tambun, on the outskirts of Ipoh, Perak, Malaysia. The paintings were discovered on a rocky overhang in 1959 by 2/Lt R. L. Rawlings of the 2nd Battalion, 6th Queen Elizabeth's Own Gurkha Rifles. Popularly known as the \"Tambun Cave Paintings\", the paintings could have been made by the ancestors of the Orang Asli and had spiritual importance. This site should not be confused with Gunung Tambun, another limestone hill that is found several kilometres to the north of Gunung Panjang."
+    },
+    {
+      "id": "Q21523055",
+      "nom": "Birch Memorial Clock Tower",
+      "cat": "memoire",
+      "tier": "B",
+      "coord": [
+        101.0762,
+        4.5968
+      ],
+      "resume": "The Birch Memorial Clock Tower is a clock tower in Ipoh, Kinta District, Perak, Malaysia."
+    },
+    {
+      "id": "Q2070096",
+      "nom": "Perak Tong",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        101.0992,
+        4.6442
+      ]
+    },
+    {
+      "id": "Q3370009",
+      "nom": "Lembah Lenggong",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        100.972,
+        5.0679
+      ],
+      "resume": "Le patrimoine archéologique de la vallée de Lenggong est un bien culturel du patrimoine mondial en Malaisie, inscrit en 2012. Il est situé dans l'État de Perak."
+    },
+    {
+      "id": "Q8074067",
+      "nom": "Zoo Taiping",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        100.733,
+        4.8539
+      ],
+      "resume": "The Zoo Taiping is a zoological park located at Bukit Larut, Taiping, Perak, Malaysia. Established in 1961, is the only zoo in northern Malaysia."
+    },
+    {
+      "id": "Q7676335",
+      "nom": "Taman Tasik Taiping",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        100.733,
+        4.8539
+      ],
+      "resume": "The Taiping Lake Gardens is the first public garden established during the British rule in Malaysia. The garden is located near Bukit Larut, and is equidistant to the town centre and the Taiping Zoo."
+    },
+    {
+      "id": "Q7676344",
+      "nom": "Taiping War Cemetery",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        100.7575,
+        4.8586
+      ],
+      "resume": "The Taiping War Cemetery is the final resting place for Allied personnel who were killed during World War II, particularly the Malayan Campaign and the Japanese occupation of Malaya following the British occupation and colonization of Malaya. Servicemen who died after the war or during their posting in northern Malaya prior to the Malayan Emergency are also interred here. The cemetery is located in Bukit Larut, Taiping, Perak, Malaysia and was erected and maintained by the Commonwealth War Graves Commission."
+    },
+    {
+      "id": "Q7166877",
+      "nom": "Muzium Perak",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        100.745,
+        4.8606
+      ],
+      "resume": "The Perak Museum is a public museum located at the junction of Jalan Muzium and Jalan Taming Sari in Taiping, Perak, Malaysia. It is the oldest museum in Malaysia and highlights the history of the state."
+    },
+    {
+      "id": "Q4309474",
+      "nom": "St.Anne Bukit Mertajam",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        100.4773,
+        5.3525
+      ],
+      "resume": "The Minor Basilica of St. Anne is a Roman Catholic church in Bukit Mertajam, Penang, Malaysia. It is one of the parishes in the Diocese of Penang. Its annual celebration of the feast of St Anne regularly attracts over 100,000 pilgrims from Malaysia and neighbouring countries including Singapore, Thailand, Vietnam, Indonesia, the Philippines and Australia. The celebration lasts for 10 days, and includes the actual feast day on 26 July."
+    },
+    {
+      "id": "Q182774",
+      "nom": "Tokong Ular",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        100.2852,
+        5.3139
+      ],
+      "resume": "Le temple aux Serpents ou temple des Nuages d'azur est un temple bouddhiste accueillant des serpents situé à Bayan Lepas, en Malaisie, sur l'île de Penang."
+    },
+    {
+      "id": "Q33329254",
+      "nom": "Pasir Panjang",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        100.1833,
+        5.3
+      ]
+    },
+    {
+      "id": "Q822518",
+      "nom": "Kuil Kek Lok Si",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        100.2731,
+        5.3983
+      ],
+      "resume": "Le temple Kek Lok Si, est un temple bouddhiste, situé à Air Itam, dans la banlieue de George Town, état de Penang, en Malaisie."
+    },
+    {
+      "id": "Q5886222",
+      "nom": "Katedral Roh Kudus, Pulau Pinang",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        100.3021,
+        5.3939
+      ],
+      "resume": "The Cathedral of the Holy Spirit is a Roman Catholic cathedral within George Town in the Malaysian state of Penang. Sited at the residential estate of Island Park near Green Lane, the cathedral is a World Heritage Church (minor) and the seat of the Roman Catholic Bishop of Penang, currently Cardinal Sebastian Francis."
+    },
+    {
+      "id": "Q6402268",
+      "nom": "Khoo Kongsi",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        100.337,
+        5.4144
+      ],
+      "resume": "The Leong San Tong Khoo Kongsi, or Khoo Kongsi for short, is the largest Hokkien clanhouse in Malaysia, with elaborate and highly ornamented architecture, a mark of the dominant presence of the Chinese in Penang, Malaysia. The Khoo Kongsi is the grandest clan temple in the country. It is also one of the city's major historic attractions. The clan temple has retained its historic setting, which includes an association building, a traditional theatre, and the late 19th century rowhouses for clan members, all clustered around a granite-paved square. It is located in Cannon Square in the heart of the oldest part of the city of George Town, in the midst of narrow, winding lanes and pre-war houses."
+    },
+    {
+      "id": "Q4873309",
+      "nom": "Batu Ferringhi",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        100.2453,
+        5.4708
+      ],
+      "resume": "Batu Ferringhi is a suburb of George Town in the Malaysian state of Penang. Located along the northern coast of Penang Island and about 11 km (6.8 mi) northwest of the city centre, it is the prime beach destination in Penang among locals and tourists. To cater to the influx of tourists, several major high-rise hotels have been established along the 4 km (2.5 mi) stretch of beaches."
+    },
+    {
+      "id": "Q2552354",
+      "nom": "Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat",
+      "cat": "temple",
+      "tier": "A",
+      "coord": [
+        99.9667,
+        8.4114
+      ],
+      "resume": "Wat Phra Mahathat Woramahawihan is the main Buddhist temple (wat) of Nakhon Si Thammarat Province in southern Thailand, a crucial trade crossroad between the Indian and Pacific Oceans. Founded in the 8th century, where a Hindu shrine once stood around 5th–8th centuries, the monastery has been a regional religious centre ever since. The main stupa of the temple, Phra Borommathat Chedi, was built by King Sri Dhammasokaraja in the early-13th century to establish a symbol for the Theravada Buddhism sect in the region. The temple houses a relic of Gautama Buddha. The religious and local traditions have continued at the monastery for more than 1,500 years, including the Nakhon Si Thammarat chronicle tradition, the annual cloth-wrapping ceremony for the Great Reliquary and the Menora dance drama."
+    },
+    {
+      "id": "Q1968675",
+      "nom": "Nakhon Si Thammarat National Museum",
+      "cat": "musee",
+      "tier": "B",
+      "coord": [
+        99.9702,
+        8.4004
+      ],
+      "resume": "Nakhon Si Thammarat National Museum is a museum located on Rachadamnoen Road in the town of Nakhon Si Thammarat, Nakhon Si Thammarat Province in southern Thailand. At the centre of the museum is the 9th century statue of Vishnu in the Pala style of southern India. It was found in the base of a tree in Kapong district near Takua Pa in Phang Nga Province, then a major transit point for Indians colonizing the south."
+    },
+    {
+      "id": "Q12665987",
+      "nom": "parc national de Mu Ko Chumphon",
+      "cat": "nature",
+      "tier": "B",
+      "coord": [
+        99.2317,
+        10.3564
+      ],
+      "resume": "Mu Ko Chumphon National Park is a national park of Thailand consisting of an archipelago in the Gulf of Thailand off the coast of, and part of, Chumphon Province, southern Thailand. Its old name was Had Sai Ree. It was renamed \"Mu ko Chumphon\" and established as a national park in 1999 by the forestry department. The area is 198,125 rai ~ 317 square kilometres (122 sq mi). Mu Ko Chumphon National Park has many types of natural resources. Its forests, mostly tropical rainforest, are a type found only on the mountain and on large islands. They provide shelter and habitats for many living things. The number of visitors was 52,919 for the year 2019."
+    },
+    {
+      "id": "Q28762986",
+      "nom": "Khao Sam Kaeo",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        99.1821,
+        10.5273
+      ],
+      "resume": "Khao Sam Kaeo is an archaeological site in Thailand's Chumphon province. It is located in Na Cha-ang subdistrict of Mueang Chumphon district, just north of the town of Chumphon, on the east coast of the Malay Peninsula, at the Kra Isthmus. Dated 400–100 BCE, Khao Sam Kaeo served as an extremely important port, as well as a crossroads for Asian connection and interaction, as it sat between the cultural regions of the South China Sea and the Bay of Bengal. There is evidence that material had come from the South China Sea, the Philippines, and Taiwan—all part of the maritime silk road of the time—proving the important technological and cultural connections between the site and these locations. This not only reveals the fact that people from across Asia ended up in Khao Sam Kaeo, but it also supports the idea that there was a transfer of ideas."
+    },
+    {
+      "id": "Q1760508",
+      "nom": "parc national de Khao Sam Roi Yot",
+      "cat": "nature",
+      "tier": "A",
+      "coord": [
+        99.9483,
+        12.1825
+      ],
+      "resume": "Le parc national de Khao Sam Roi Yot, créé en 1966, est le plus ancien parc national marin de Thaïlande. Sa superficie est de 98 km2 et il est situé dans la province de Prachuap Khiri Khan, dans le centre du pays, à proximité immédiate du golfe de Thaïlande ; et 69 km2 de zones humides y sont classés site Ramsar depuis 2008. Il se trouve à environ 60 km au sud de Hua Hin."
+    },
+    {
+      "id": "Q1819232",
+      "nom": "parc national de Kaeng Krachan",
+      "cat": "nature",
+      "tier": "A",
+      "coord": [
+        99.4533,
+        12.7989
+      ],
+      "resume": "Le parc national de Kaeng Krachan ou simplement Kaeng Krachan est le plus grand parc national de Thaïlande : il couvre une superficie de 2 914 km2, c'est-à-dire qu'il est légèrement plus vaste que l'île de la Réunion et qu'il est grand comme la moitié d'un département français de taille moyenne tel Les Vosges. Il a été créé en 1981."
+    },
+    {
+      "id": "Q37636297",
+      "nom": "complexe des forêts de Kaeng Krachan",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        99.4002,
+        12.8657
+      ],
+      "resume": "Kaeng Krachan Forest Complex is the inscribed name of a UNESCO World Heritage Site in Thailand. It covers the areas of Kaeng Krachan, Kui Buri and Chaloem Phrakiat Thai Prachan national parks, and Mae Nam Phachi Wildlife Sanctuary, in the Ratchaburi, Phetchaburi and Prachuap Khiri Khan provinces of Western Thailand, on the country's border with Myanmar. The site was inscribed on the World Heritage list in 2021."
+    },
+    {
+      "id": "Q3566583",
+      "nom": "Wat Kamphaeng Laeng",
+      "cat": "temple",
+      "tier": "B",
+      "coord": [
+        99.9561,
+        13.1056
+      ],
+      "resume": "Le Wat Kamphaeng Laeng est un sanctuaire khmer situé dans l'enceinte d'un Wat en activité au sud-est de Phetchaburi, dans la Province de Phetchaburi (Thaïlande)."
+    },
+    {
+      "id": "Q6630373",
+      "nom": "มูลนิธิธรรมกาย",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        100.6475,
+        14.0658
+      ],
+      "resume": "Wat Phra Dhammakaya est un temple bouddhiste theravāda situé dans le Amphoe Khlong Luang, dans la province de Pathum Thani, au nord de Bangkok, en Thaïlande. Fondé en 1970, il est associé à la tradition Dhammakaya et est connu pour son vaste complexe religieux, ses cérémonies de masse et les controverses dont il a fait l'objet en Thaïlande."
+    },
+    {
+      "id": "Q1255815",
+      "nom": "Bangkok National Museum",
+      "cat": "musee",
+      "tier": "A",
+      "coord": [
+        100.4923,
+        13.7578
+      ],
+      "resume": "Le musée national de Bangkok est une institution culturelle spécialisée dans l'art thaï et plus généralement asiatique."
+    },
+    {
+      "id": "Q873769",
+      "nom": "palais royal",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        100.492,
+        13.7501
+      ],
+      "resume": "L'ancien palais royal de Bangkok de Bangkok, appelé aussi Grand Palais, a été construit en 1782 par le roi Rama Ier, le fondateur de la dynastie cariouati, sur la rive droite (orientale) de la Chao Phraya quand il a déménagé la capitale de Thonburi à Bangkok. Tout au long de règnes successifs, beaucoup de nouveaux bâtiments et structures ont été ajoutés, en particulier pendant le règne du roi Chulalongkorn."
+    },
+    {
+      "id": "Q6631976",
+      "nom": "San Chaopho Suea (Sao Chingcha)",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        100.4971,
+        13.7539
+      ],
+      "resume": "San Chaopho Suea (Sao Chingcha) (Thai: ศาลเจ้าพ่อเสือ (เสาชิงช้า)) or San Chaopho Suea Phra Nakhon (ศาลเจ้าพ่อเสือพระนคร), usually known simply as San Chaopho Suea (ศาลเจ้าพ่อเสือ; simplified Chinese: 打恼路玄天上帝庙; traditional Chinese: 打惱路玄天上帝廟; pinyin: Dǎ nǎo lù xuán tiān shàngdì miào; commonly known in English as Tiger God Shrine) is a Chinese joss house located at 468 Tanao Road, San Chaopho Suea Sub-district, Phra Nakhon District in the old town Bangkok (Rattanakosin Island) near Sao Chingcha (Giant Swing) and Wat Mahannapharam with features the Southern Chinese architectural style. It is the shrine of Chaopho Suea (เจ้าพ่อเสือ, lit. 'Tiger God'), according to the ancient Chinese belief and it is one of the most respected Chinese shrines in Bangkok and Thailand alike Wat Mangkon Kamalawat in Chinatown, especially during the Chinese New Year."
+    },
+    {
+      "id": "Q1186076",
+      "nom": "Democracy Monument",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        100.5017,
+        13.7567
+      ],
+      "resume": "The Democracy Monument is a public monument in the city centre of Bangkok, capital of Thailand. It occupies a traffic circle on the wide east–west Ratchadamnoen Avenue, at the intersection of Dinso Road. The monument is roughly halfway between Sanam Luang, the former royal cremation ground in front of Wat Phra Kaew, and the temple of the Golden Mount."
+    },
+    {
+      "id": "Q2063737",
+      "nom": "Victory Monument",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        100.5383,
+        13.7649
+      ],
+      "resume": "Victory Monument is a military monument in Bangkok, Thailand. The monument was erected in June 1941 to commemorate the Thai victory in the Franco-Thai War. The monument is in Ratchathewi district, northeast of central Bangkok, at the center of a traffic circle at the intersection of Phahonyothin, Phaya Thai, and Ratchawithi roads. The area is served by Victory Monument BTS station (N3) on the Sukhumvit Line of the BTS Skytrain, which is located above Phaya Thai road. The station opened on 5 December 1999."
+    },
+    {
+      "id": "Q1016030",
+      "nom": "Siam Park City",
+      "cat": "ville",
+      "tier": "A",
+      "coord": [
+        100.6972,
+        13.8052
+      ],
+      "resume": "Siam Amazing Park est un complexe comprenant un parc d'attractions et un parc aquatique situé dans le district de Khan Na Yao, à Bangkok, en Thaïlande. C'est le premier parc aquatique de Thaïlande, ouvert depuis novembre 1980."
+    },
+    {
+      "id": "Q1235886",
+      "nom": "Erawan Shrine",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        100.5404,
+        13.7444
+      ],
+      "resume": "Le sanctuaire d'Erawan, en thaï : ศาลพระพรหม, prononcé San Phra Phrom, est un sanctuaire hindouiste abritant une statue de Brahmâ. Il est situé à l'intersection des rues Ratchadamri et Ratchaprasong dans le district Pathum Wan de Bangkok, en Thaïlande. Erawan est le nom thaï de l'éléphant mythologique Airavata, un éléphant blanc qui porte le dieu Indra dans la religion hindouiste."
+    },
+    {
+      "id": "Q2916351",
+      "nom": "Jim Thompson House",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        100.5283,
+        13.7492
+      ],
+      "resume": "La maison de Jim Thompson est un musée situé dans le quartier moderne de Pathum Wan à Bangkok, en Thaïlande. Elle a été construite à partir des années 1950 par Jim Thompson, un homme d'affaires et aventurier américain qui avait pour ambition de relancer l'industrie de la soie thaïlandaise alors en déclin. Elle se trouve au bord d'un khlong (canal)."
+    },
+    {
+      "id": "Q977437",
+      "nom": "parc Lumphini",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        100.5417,
+        13.7311
+      ],
+      "resume": "Le parc Lumphini est un parc public de 57,6 hectares situé dans le khet Pathum Wan, khwaeng de Lumphini, à Bangkok en Thaïlande."
+    },
+    {
+      "id": "Q1279344",
+      "nom": "Sao Chingcha",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        100.5013,
+        13.7518
+      ],
+      "resume": "The Giant Swing, also known as Sao Chingcha or Sao Ching Cha, is a 21.15 m (69.4 ft)-tall, swing-shaped religious structure and a prominent landmark in the Sao Chingcha Subdistrict of Phra Nakhon District, Bangkok, Thailand. Located in front of Wat Suthat, it was formerly used in a traditional Brahmin ceremony and is now one of Bangkok's notable tourist attractions."
+    },
+    {
+      "id": "Q1108673",
+      "nom": "Monument de l'indépendance, Phnom Penh",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        104.9281,
+        11.5564
+      ],
+      "resume": "The Independence Monument in Phnom Penh, capital of Cambodia, was built in 1958 to memorialise Cambodia's independence from France in 1953. It stands on a roundabout in the intersection of Norodom Boulevard and Sihanouk Boulevard in the centre of the city. It is in the form of a lotus-shaped stupa, of the style seen at the temple at Banteay Srei and other Khmer historical sites. The Independence Monument was designed by the Cambodian architect Vann Molyvann, who was “personally selected and instructed” by Prince Norodom Sihanouk on how it should look like, combining “the religious and the secular.” It stands 37 metres tall."
+    },
+    {
+      "id": "Q1929750",
+      "nom": "musée national du Cambodge",
+      "cat": "musee",
+      "tier": "A",
+      "coord": [
+        104.929,
+        11.5658
+      ],
+      "resume": "Le musée national du Cambodge, situé au nord du palais royal de Phnom Penh, capitale du pays, est le principal musée historique et archéologique du Cambodge."
+    },
+    {
+      "id": "Q850268",
+      "nom": "Tuol Sleng",
+      "cat": "memoire",
+      "tier": "A",
+      "coord": [
+        104.9178,
+        11.5494
+      ],
+      "resume": "Tuol Sleng est un musée situé à Phnom Penh, la capitale du Cambodge. Il traite des crimes du régime khmer rouge et du génocide commis entre 1975 et 1979 lors de la période du Kampuchéa démocratique."
+    },
+    {
+      "id": "Q7186565",
+      "nom": "Phnom Chhnork",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        104.2701,
+        10.6428
+      ],
+      "resume": "Phnom Chhnork is a Hindu cave temple in Kampot Province, southern Cambodia, located about 5 miles (8.0 km) north-east of Kampot. The temple was built in the 7th century from Funan brick and is dedicated to Shiva. It is accessed via stone steps."
+    },
+    {
+      "id": "Q4930319",
+      "nom": "parc national de Preah Monivong",
+      "cat": "nature",
+      "tier": "A",
+      "coord": [
+        104.0322,
+        10.862
+      ],
+      "resume": "Le parc national de Preah Monivong appelé aussi parc national de Bokor est un parc national situé au sud du Cambodge. Ses principales attractions sont la station d'altitude de Bokor et sa riche biodiversité."
+    },
+    {
+      "id": "Q1818746",
+      "nom": "Sambor Prei Kuk",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        105.04,
+        12.8673
+      ],
+      "resume": "Sambor Prei Kuk est un site archéologique préangkorien situé au Cambodge. Le site archéologique, identifié comme Içanapura, l'ancienne capitale du royaume de Chenla, est classé en 2017 comme patrimoine mondial de l'UNESCO."
+    },
+    {
+      "id": "Q817162",
+      "nom": "Beng Mealea",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        104.2383,
+        13.4764
+      ],
+      "resume": "Beng Méaléa est un temple cambodgien qui aurait été construit sous le règne de Suryavarman II, entre 1112 et 1152."
+    },
+    {
+      "id": "Q956515",
+      "nom": "Phnom Kulen",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        104.1125,
+        13.6128
+      ],
+      "resume": "Le Phnom Kulen est un massif qui culmine à 487 mètres d'altitude, situé au nord-est immédiat du site archéologique d'Angkor, au Cambodge."
+    },
+    {
+      "id": "Q1092603",
+      "nom": "Kbal Spean",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        104.0151,
+        13.6874
+      ],
+      "resume": "Kbal Spean est un site archéologique d'Angkor, bien connu pour son spectaculaire lit de rivière sculpté, au creux de la jungle au nord-est d'Angkor dans le parc national de Phnom Kulen, sur le plateau du Phnom Kulen, à 10 km. au nord de Banteay Srei."
+    },
+    {
+      "id": "Q790099",
+      "nom": "Banteay Srei",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        103.9629,
+        13.5989
+      ],
+      "resume": "Le temple de Banteay Srei est situé sur le site de l'ancienne ville d'Iśvarapura à 20 km au nord-est d'Angkor au Cambodge. Banteay Srei est situé à 20 km au nord-est de Bayon, dans le site de l’ancienne ville d’Isvarapura, près de la montagne de Phnom Dei qui possède également un temple en son sommet édifié un peu antérieurement."
+    },
+    {
+      "id": "Q944217",
+      "nom": "Preah Khan",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        103.8716,
+        13.462
+      ],
+      "resume": "Le Preah Khan est un temple bouddhiste construit par le roi khmer Jayavarman VII vers 1191 au nord de la cité d'Angkor Thom, sur le site d'Angkor au Cambodge."
+    },
+    {
+      "id": "Q834830",
+      "nom": "Khleang",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        103.86,
+        13.4469
+      ],
+      "resume": "Les Khleangs sont deux bâtiments dont la fonction est, pour l’heure, toujours mystérieuse. Ils sont situés sur le côté est de la place royale d’Angkor Thom, au Cambodge, juste derrière les douze tours de Prasat Suor Prat, et séparés par la voie royale qui mène du Palais Royal à la Porte de la Victoire. Leur orientation suit un axe nord-sud."
+    },
+    {
+      "id": "Q616520",
+      "nom": "terrasse du Roi lépreux",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        103.8589,
+        13.4476
+      ],
+      "resume": "La terrasse du Roi lépreux est située au nord de la terrasse des Éléphants, dans l'ancienne ville d'Angkor Thom, sur le site d'Angkor, au Cambodge. Cet ensemble appartient au groupe architectural du palais royal avec le temple personnel des rois, le Phimeanakas, qui s'élève à proximité du Baphuon, le temple funéraire. Elle date du XIIe siècle, mais a eu une histoire complexe."
+    },
+    {
+      "id": "Q767080",
+      "nom": "terrasse des éléphants",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        103.8586,
+        13.4458
+      ],
+      "resume": "La terrasse des Éléphants se situe près du centre de la cité d'Angkor Thom, devant les ruines du Palais Royal, sur le site d'Angkor au Cambodge. C'est un des chefs-d'œuvre de l'art khmer. De nombreux remaniements se sont échelonnés au cours de son édification, à la fin du XIIe siècle au cours du règne de Jayavarman VII. Elle se prolonge sur le côté Nord par la terrasse du Roi lépreux."
+    },
+    {
+      "id": "Q223665",
+      "nom": "Angkor Thom",
+      "cat": "site_archeo",
+      "tier": "A",
+      "coord": [
+        103.8597,
+        13.4433
+      ],
+      "resume": "Angkor Thom est la cité royale construite par Jayavarman VII, roi bouddhiste de l'Empire khmer, à la fin du XIIe siècle et au début du XIIIe siècle, après la conquête et la destruction d'Angkor par les Chams. Son nom actuel, Angkor Thom, signifie la « grande cité » ; son nom sanskrit était Mahānagara. Elle est le témoin de la grandeur de l'empire."
+    },
+    {
+      "id": "Q654024",
+      "nom": "Bayon",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        103.8587,
+        13.4413
+      ],
+      "resume": "Le Bayon est situé au centre de l'ancienne ville d'Angkor Thom, capitale des souverains khmers XIIe siècle, au début XIIIe siècle.\nPrasat Bàyon fut construit, tout comme les temples Ta Prohm, Banteay Kdei ou Neak Pean, sous le règne du roi khmer Jayavarman VII adepte du bouddhisme mahāyāna, connu comme étant le dernier grand roi de l'Empire Khmer, né vers 1150 et qui régna jusqu'en 1218.\nL'architecture du Bayon est de type temple-montagne tout comme le Bakong, Baphûon, Pre Rup, Ta Keo et Angkor Vat. Le temple-montagne donne une représentation symbolique du mythique Mont Meru, qui offre une visualisation terrestre des dieux, centre du monde, aussi bien dans la mythologie Hindou que Bouddhiste.\nLe style du Bayon comporte des tours de pierre symbolisant des visages monumentaux du Bodhisattva Avalokiteśvara, bouddha de la compassion ultime."
+    },
+    {
+      "id": "Q790118",
+      "nom": "Baphûon",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        103.8562,
+        13.4438
+      ],
+      "resume": "Le Baphûon est un temple dédié à Shiva, construit sous le règne de Udayādityavarman II dans le complexe monumental d'Angkor au Cambodge. Également appelé montagne d'or (svarnādrī), le Baphûon est construit sur une colline artificielle. Il se situe dans l'enceinte d'Angkor Thom, entre le Palais Royal et le Bayon."
+    },
+    {
+      "id": "Q163607",
+      "nom": "Angkor",
+      "cat": "site_archeo",
+      "tier": "A",
+      "coord": [
+        103.8333,
+        13.4333
+      ],
+      "resume": "Angkor est un vaste site archéologique du Cambodge, composé d’environ 200 temples et d’importants aménagements hydrauliques répartis sur plus de 400 km². Capitale de l’Empire khmer du IXe au XIVe siècle, l’ensemble - dont les pôles majeurs sont Angkor Vat et Angkor Thom - constitue le plus important corpus monumental de l’art khmer."
+    },
+    {
+      "id": "osm:node/469234969",
+      "nom": "Angkor Wat",
+      "cat": "temple",
+      "tier": "A",
+      "coord": [
+        103.8665,
+        13.4124
+      ]
+    },
+    {
+      "id": "Q43473",
+      "nom": "Angkor Vat",
+      "cat": "temple",
+      "tier": "A",
+      "coord": [
+        103.8667,
+        13.4125
+      ],
+      "resume": "Angkor Vat ou Angkor Wat est le plus grand temple du complexe monumental d'Angkor, au Cambodge, réparti sur un site de 162,6 hectares. Il fut construit par le roi khmer Suryavarman II au début du XIIe siècle à Yaśodharapura, capitale de l'empire khmer, en tant que « temple d'État » et éventuel mausolée.\nTemple le mieux préservé d'Angkor, l'une des plus grandes villes médiévales du monde, il est le seul à être resté un important centre religieux depuis sa fondation, initialement hindou et dédié au dieu Vishnou pour l'empire khmer, rompant avec la tradition Shaiva des rois précédents. Il a progressivement été transformé en temple bouddhiste vers la fin du XIIe siècle."
+    },
+    {
+      "id": "Q592846",
+      "nom": "Ta Prohm",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        103.8892,
+        13.435
+      ],
+      "resume": "Ta Prohm, originellement appelé Rājavihara, est un temple du site d'Angkor au Cambodge, construit entre la fin du XIIe siècle et le début du XIIIe siècle. Le Ta Prohm, tout comme le Bayon, fut construit sous le règne du dernier grand roi de l'empire khmer Jayavarman VII adepte du bouddhisme mahāyāna."
+    },
+    {
+      "id": "Q601605",
+      "nom": "Banteay Kdei",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        103.8983,
+        13.4298
+      ],
+      "resume": "Le Banteay Kdei est un temple d'inspiration bouddhique édifié par Jayavarman VII vers 1185 sur le site d'Angkor au Cambodge. Il est situé à 2 km à l'est d'Angkor Thom, au sud du baray oriental."
+    },
+    {
+      "id": "Q609935",
+      "nom": "Srah Srang",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        103.9067,
+        13.431
+      ],
+      "resume": "Srah Srang ou « le bain royal » est un bassin parementé situé à Angkor (Cambodge), au sud du baray oriental, immédiatement à l'est du temple de Banteay Kdei. Il mesure 700 m par 350. La terrasse et les pourtours sont en grès."
+    },
+    {
+      "id": "Q1075826",
+      "nom": "Prè Rup",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        103.9205,
+        13.4355
+      ],
+      "resume": "Prè Rup est le temple d'État de Rajendravarman II, construit vers 961 au sud du baray oriental sur le site d'Angkor au Cambodge."
+    },
+    {
+      "id": "Q960387",
+      "nom": "Phnom Krom",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        103.8122,
+        13.2857
+      ],
+      "resume": "Le Phnom Krom est un temple hindouiste aurait été construit soit sous le règne de Yaśovarman I (889-910) ou sous le règne de Yaśovarman II sur une colline naturelle d'une altitude de 140m au sud-ouest du site d'Angkor au Cambodge."
+    },
+    {
+      "id": "osm:way/227956213",
+      "nom": "ភ្នំក្រោម",
+      "cat": "patrimoine",
+      "tier": "B",
+      "coord": [
+        103.8123,
+        13.2855
+      ]
+    },
+    {
+      "id": "Q1778458",
+      "nom": "Koh Ker",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        104.5473,
+        13.7499
+      ],
+      "resume": "Koh Ker est une ancienne capitale khmère, de 928 à 944, sous le règne de Jayavarman IV. Ses ruines se trouvent à 80 km au nord-est d'Angkor, province de Siem Reap, au Cambodge. Les temples se situent dans la forêt à une altitude comprise entre 70 et 80 m ; le paysage environnant ne présente qu'un faible relief entre 50 et 160 m. Un grand nombre d'édifices khmers conservent des témoignages de l'ancien Cambodge mais ils ont été largement pillés dans les années 1970 et le début des années 1980. À l'intérieur de cette ville, le complexe du Prasat Thom a fait l'objet d'une étude très précise révélatrice des ensembles sculptés disparus, dont la plus grande sculpture de tout l'espace khmer, celle de Shiva « Seigneur des trois mondes », reconnu dès lors comme la divinité tutélaire de la royauté angkorienne."
+    },
+    {
+      "id": "Q45949",
+      "nom": "Preah Vihear",
+      "cat": "patrimoine",
+      "tier": "A",
+      "coord": [
+        104.6803,
+        14.3906
+      ],
+      "resume": "Le temple de Preah Vihear, est un temple du Cambodge érigé durant l'Empire khmer au sommet d'une colline des monts Dângrêk, à plus de 500 mètres d'altitude. Dédié au dieu hindou Shiva, et aujourd'hui temple bouddhiste, il se compose d'une série de sanctuaires reliés par un système de chaussées et d'escaliers s’étendant sur un axe nord-sud de 800 mètres. Le temple actuel date de la première moitié du XIe siècle, bien que le site ait été occupé par un ermitage dès le IXe siècle."
+    }
+  ]
+}

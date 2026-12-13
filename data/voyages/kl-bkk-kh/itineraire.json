@@ -1,0 +1,3912 @@
+{
+  "genere_le": "2026-12-12",
+  "slug": "kl-bkk-kh",
+  "jours_retenus": 32,
+  "heures_par_jour": 9,
+  "profils": {
+    "voyage": {
+      "libelle": "Voyage daté",
+      "jours": [
+        {
+          "type": "arrivee",
+          "titre": "Arrivée à Kuala Lumpur",
+          "mode": null,
+          "km": 0,
+          "h": 0,
+          "etapes": [],
+          "nuit": "Kuala Lumpur",
+          "date": "2027-01-03",
+          "libelle": "dim. 3 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Memorial Tun Abdul Razak · Taman Burung Kuala Lumpur · Taman Rama-Rama Kuala Lumpur …",
+          "mode": "mixte",
+          "km": 2,
+          "h": 7.5,
+          "etapes": [
+            {
+              "id": "Q12697599",
+              "nom": "Memorial Tun Abdul Razak",
+              "tier": "B",
+              "km": 0,
+              "pourquoi": "à 11 km de Batu Caves"
+            },
+            {
+              "id": "Q2660049",
+              "nom": "Taman Burung Kuala Lumpur",
+              "tier": "B",
+              "km": 0,
+              "pourquoi": "à 11 km de Batu Caves"
+            },
+            {
+              "id": "Q6440990",
+              "nom": "Taman Rama-Rama Kuala Lumpur",
+              "tier": "B",
+              "km": 0,
+              "pourquoi": "à 10 km de Batu Caves"
+            },
+            {
+              "id": "Q3015254",
+              "nom": "Muzium Polis Diraja Malaysia",
+              "tier": "B",
+              "km": 1,
+              "pourquoi": "à 11 km de Batu Caves"
+            },
+            {
+              "id": "Q3330187",
+              "nom": "Muzium Kesenian Islam",
+              "tier": "B",
+              "km": 0,
+              "pourquoi": "à 11 km de Batu Caves"
+            }
+          ],
+          "nuit": "Muzium Kesenian Islam",
+          "date": "2027-01-04",
+          "libelle": "lun. 4 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Planetarium Negara · Katedral St. Mary, Kuala Lumpur · Makam Pahlawan …",
+          "mode": "mixte",
+          "km": 3,
+          "h": 7.6,
+          "etapes": [
+            {
+              "id": "Q924297",
+              "nom": "Planetarium Negara",
+              "tier": "B",
+              "km": 0,
+              "pourquoi": "à 11 km de Batu Caves"
+            },
+            {
+              "id": "Q4845058",
+              "nom": "Katedral St. Mary, Kuala Lumpur",
+              "tier": "B",
+              "km": 1,
+              "pourquoi": "à 10 km de Batu Caves"
+            },
+            {
+              "id": "Q6738654",
+              "nom": "Makam Pahlawan",
+              "tier": "B",
+              "km": 1,
+              "pourquoi": "à 11 km de Batu Caves"
+            },
+            {
+              "id": "Q66041057",
+              "nom": "Galeri Kuala Lumpur",
+              "tier": "B",
+              "km": 1,
+              "pourquoi": "à 10 km de Batu Caves"
+            },
+            {
+              "id": "Q19117247",
+              "nom": "Muzium Tekstil Negara",
+              "tier": "B",
+              "km": 0,
+              "pourquoi": "à 10 km de Batu Caves"
+            }
+          ],
+          "nuit": "Muzium Tekstil Negara",
+          "date": "2027-01-05",
+          "libelle": "mar. 5 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Berjaya Times Square Theme Park · Aquaria KLCC · Petrosains …",
+          "mode": "mixte",
+          "km": 19,
+          "h": 7.8,
+          "etapes": [
+            {
+              "id": "Q2998295",
+              "nom": "Berjaya Times Square Theme Park",
+              "tier": "B",
+              "km": 2,
+              "pourquoi": "à 11 km de Batu Caves"
+            },
+            {
+              "id": "Q29168",
+              "nom": "Aquaria KLCC",
+              "tier": "A",
+              "km": 1,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q7408028",
+              "nom": "Petrosains",
+              "tier": "B",
+              "km": 0,
+              "pourquoi": "à 9 km de Batu Caves"
+            },
+            {
+              "id": "Q1142942",
+              "nom": "Zoo Negara",
+              "tier": "B",
+              "km": 8,
+              "pourquoi": "à 9 km de Batu Caves"
+            },
+            {
+              "id": "Q6332465",
+              "nom": "Taman KLCC",
+              "tier": "B",
+              "km": 8,
+              "pourquoi": "à 10 km de Batu Caves"
+            }
+          ],
+          "nuit": "Taman KLCC",
+          "date": "2027-01-06",
+          "libelle": "mer. 6 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Menara Kuala Lumpur · Katedral St. John, Kuala Lumpur · Kuil Sri Maha Mariamman, Kuala Lumpur …",
+          "mode": "mixte",
+          "km": 3,
+          "h": 7.6,
+          "etapes": [
+            {
+              "id": "Q745016",
+              "nom": "Menara Kuala Lumpur",
+              "tier": "A",
+              "km": 1,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q5552448",
+              "nom": "Katedral St. John, Kuala Lumpur",
+              "tier": "B",
+              "km": 1,
+              "pourquoi": "à 10 km de Batu Caves"
+            },
+            {
+              "id": "Q7586152",
+              "nom": "Kuil Sri Maha Mariamman, Kuala Lumpur",
+              "tier": "B",
+              "km": 1,
+              "pourquoi": "à 11 km de Batu Caves"
+            },
+            {
+              "id": "Q2494864",
+              "nom": "Tokong Sin Sze Si Ya",
+              "tier": "B",
+              "km": 0,
+              "pourquoi": "à 10 km de Batu Caves"
+            },
+            {
+              "id": "Q7393613",
+              "nom": "Muzium Telekom",
+              "tier": "B",
+              "km": 0,
+              "pourquoi": "à 10 km de Batu Caves"
+            }
+          ],
+          "nuit": "Muzium Telekom",
+          "date": "2027-01-07",
+          "libelle": "jeu. 7 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Tokong Guandi Kuala Lumpur · Globe · Yayasan Kepimpinan Perdana …",
+          "mode": "mixte",
+          "km": 59,
+          "h": 8.6,
+          "etapes": [
+            {
+              "id": "Q106179173",
+              "nom": "Tokong Guandi Kuala Lumpur",
+              "tier": "B",
+              "km": 1,
+              "pourquoi": "à 10 km de Batu Caves"
+            },
+            {
+              "id": "osm:node/9924537174",
+              "nom": "Globe",
+              "tier": "B",
+              "km": 10,
+              "pourquoi": "à 20 km de Batu Caves"
+            },
+            {
+              "id": "Q7167667",
+              "nom": "Yayasan Kepimpinan Perdana",
+              "tier": "B",
+              "km": 16,
+              "pourquoi": "à 36 km de Batu Caves"
+            },
+            {
+              "id": "osm:node/3865639637",
+              "nom": "Station",
+              "tier": "A",
+              "km": 23,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q13161247",
+              "nom": "Kuil Sri Kandaswamy",
+              "tier": "B",
+              "km": 10,
+              "pourquoi": "à 12 km de Batu Caves"
+            }
+          ],
+          "nuit": "Kuil Sri Kandaswamy",
+          "date": "2027-01-08",
+          "libelle": "ven. 8 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Tokong Thean Hou · Muzium Negara · Taman Botani Perdana …",
+          "mode": "mixte",
+          "km": 55,
+          "h": 7,
+          "etapes": [
+            {
+              "id": "Q2639733",
+              "nom": "Tokong Thean Hou",
+              "tier": "B",
+              "km": 2,
+              "pourquoi": "à 13 km de Batu Caves"
+            },
+            {
+              "id": "Q917630",
+              "nom": "Muzium Negara",
+              "tier": "B",
+              "km": 2,
+              "pourquoi": "à 11 km de Batu Caves"
+            },
+            {
+              "id": "Q12061078",
+              "nom": "Taman Botani Perdana",
+              "tier": "B",
+              "km": 1,
+              "pourquoi": "à 10 km de Batu Caves"
+            },
+            {
+              "id": "Q6912158",
+              "nom": "Pantai Morib",
+              "tier": "B",
+              "km": 51,
+              "pourquoi": "à 40 km de Sunway Lagoon"
+            }
+          ],
+          "nuit": "Pantai Morib",
+          "date": "2027-01-09",
+          "libelle": "sam. 9 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Wat Chetawan · Sunway Lagoon · Tugu Negara …",
+          "mode": "mixte",
+          "km": 67,
+          "h": 8.7,
+          "etapes": [
+            {
+              "id": "Q7972928",
+              "nom": "Wat Chetawan",
+              "tier": "B",
+              "km": 45,
+              "pourquoi": "à 15 km de Batu Caves"
+            },
+            {
+              "id": "Q3503999",
+              "nom": "Sunway Lagoon",
+              "tier": "A",
+              "km": 6,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q724745",
+              "nom": "Tugu Negara",
+              "tier": "B",
+              "km": 12,
+              "pourquoi": "à 10 km de Batu Caves"
+            },
+            {
+              "id": "Q125457863",
+              "nom": "Taman Tugu",
+              "tier": "B",
+              "km": 0,
+              "pourquoi": "à 9 km de Batu Caves"
+            },
+            {
+              "id": "Q3294835",
+              "nom": "Balai Seni Visual Negara",
+              "tier": "B",
+              "km": 3,
+              "pourquoi": "à 7 km de Batu Caves"
+            }
+          ],
+          "nuit": "Balai Seni Visual Negara",
+          "date": "2027-01-10",
+          "libelle": "dim. 10 janv."
+        },
+        {
+          "type": "repos",
+          "titre": "jour de repos",
+          "mode": null,
+          "km": 0,
+          "h": 0,
+          "etapes": [],
+          "nuit": "Pusat Sains Negara",
+          "date": "2027-01-11",
+          "libelle": "lun. 11 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Pusat Sains Negara · Mimaland · Batu Caves …",
+          "mode": "mixte",
+          "km": 37,
+          "h": 8.2,
+          "etapes": [
+            {
+              "id": "Q7261706",
+              "nom": "Pusat Sains Negara",
+              "tier": "B",
+              "km": 7,
+              "pourquoi": "à 11 km de Batu Caves"
+            },
+            {
+              "id": "Q6861971",
+              "nom": "Mimaland",
+              "tier": "B",
+              "km": 17,
+              "pourquoi": "à 7 km de Batu Caves"
+            },
+            {
+              "id": "Q687629",
+              "nom": "Batu Caves",
+              "tier": "A",
+              "km": 7,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q6679799",
+              "nom": "Tugu Dewa Muruggan",
+              "tier": "B",
+              "km": 0,
+              "pourquoi": "à 0 km de Batu Caves"
+            },
+            {
+              "id": "Q135315506",
+              "nom": "Forest Research Institute Malaysia Forest Park Selangor",
+              "tier": "B",
+              "km": 6,
+              "pourquoi": "à 6 km de Batu Caves"
+            }
+          ],
+          "nuit": "Forest Research Institute Malaysia Forest Park Selangor",
+          "date": "2027-01-12",
+          "libelle": "mar. 12 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "I-City · Kuil Sri Sundaraja Perumal, Klang · Air Terjun Kanching …",
+          "mode": "mixte",
+          "km": 90,
+          "h": 7.6,
+          "etapes": [
+            {
+              "id": "Q5967609",
+              "nom": "I-City",
+              "tier": "B",
+              "km": 25,
+              "pourquoi": "à 29 km de Batu Caves"
+            },
+            {
+              "id": "Q7586292",
+              "nom": "Kuil Sri Sundaraja Perumal, Klang",
+              "tier": "B",
+              "km": 6,
+              "pourquoi": "à 35 km de Batu Caves"
+            },
+            {
+              "id": "Q6361061",
+              "nom": "Air Terjun Kanching",
+              "tier": "B",
+              "km": 36,
+              "pourquoi": "à 10 km de Batu Caves"
+            },
+            {
+              "id": "Q2269147",
+              "nom": "Kuil Gua Chin Swee",
+              "tier": "B",
+              "km": 22,
+              "pourquoi": "à 23 km de Batu Caves"
+            }
+          ],
+          "nuit": "Kuil Gua Chin Swee",
+          "date": "2027-01-13",
+          "libelle": "mer. 13 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Genting Highlands · Genting SkyWorlds · Bukit Kutu …",
+          "mode": "mixte",
+          "km": 112,
+          "h": 8,
+          "etapes": [
+            {
+              "id": "Q1144734",
+              "nom": "Genting Highlands",
+              "tier": "A",
+              "km": 1,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q17058506",
+              "nom": "Genting SkyWorlds",
+              "tier": "B",
+              "km": 0,
+              "pourquoi": "à 24 km de Batu Caves"
+            },
+            {
+              "id": "Q20468030",
+              "nom": "Bukit Kutu",
+              "tier": "B",
+              "km": 16,
+              "pourquoi": "à 34 km de Batu Caves"
+            },
+            {
+              "id": "Q6509813",
+              "nom": "Menara Condong Teluk Intan",
+              "tier": "B",
+              "km": 94,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            }
+          ],
+          "nuit": "Menara Condong Teluk Intan",
+          "date": "2027-01-14",
+          "libelle": "jeu. 14 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Lata Iskandar · Muzium Time Tunnel · Gua Tempurung …",
+          "mode": "mixte",
+          "km": 116,
+          "h": 8.1,
+          "etapes": [
+            {
+              "id": "Q7375999",
+              "nom": "Lata Iskandar",
+              "tier": "B",
+              "km": 48,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            },
+            {
+              "id": "Q7805179",
+              "nom": "Muzium Time Tunnel",
+              "tier": "B",
+              "km": 20,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            },
+            {
+              "id": "Q2407453",
+              "nom": "Gua Tempurung",
+              "tier": "B",
+              "km": 24,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            },
+            {
+              "id": "Q6921428",
+              "nom": "Gunung Irau",
+              "tier": "B",
+              "km": 23,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            }
+          ],
+          "nuit": "Gunung Irau",
+          "date": "2027-01-15",
+          "libelle": "ven. 15 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Istana Kellie · Tokong Sam Poh Tong · Lost World of Tambun …",
+          "mode": "mixte",
+          "km": 60,
+          "h": 8.6,
+          "etapes": [
+            {
+              "id": "Q17052246",
+              "nom": "Istana Kellie",
+              "tier": "B",
+              "km": 31,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            },
+            {
+              "id": "Q19595617",
+              "nom": "Tokong Sam Poh Tong",
+              "tier": "B",
+              "km": 10,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            },
+            {
+              "id": "Q21634292",
+              "nom": "Lost World of Tambun",
+              "tier": "B",
+              "km": 8,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            },
+            {
+              "id": "Q1552550",
+              "nom": "Gua Tambun",
+              "tier": "B",
+              "km": 4,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            },
+            {
+              "id": "Q21523055",
+              "nom": "Birch Memorial Clock Tower",
+              "tier": "B",
+              "km": 6,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            }
+          ],
+          "nuit": "Birch Memorial Clock Tower",
+          "date": "2027-01-16",
+          "libelle": "sam. 16 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Perak Tong · Lembah Lenggong · Zoo Taiping …",
+          "mode": "mixte",
+          "km": 91,
+          "h": 7.6,
+          "etapes": [
+            {
+              "id": "Q2070096",
+              "nom": "Perak Tong",
+              "tier": "B",
+              "km": 6,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            },
+            {
+              "id": "Q3370009",
+              "nom": "Lembah Lenggong",
+              "tier": "B",
+              "km": 49,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            },
+            {
+              "id": "Q8074067",
+              "nom": "Zoo Taiping",
+              "tier": "B",
+              "km": 36,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            },
+            {
+              "id": "Q7676335",
+              "nom": "Taman Tasik Taiping",
+              "tier": "B",
+              "km": 0,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            }
+          ],
+          "nuit": "Taman Tasik Taiping",
+          "date": "2027-01-17",
+          "libelle": "dim. 17 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Taiping War Cemetery · Muzium Perak · St.Anne Bukit Mertajam …",
+          "mode": "mixte",
+          "km": 88,
+          "h": 7.6,
+          "etapes": [
+            {
+              "id": "Q7676344",
+              "nom": "Taiping War Cemetery",
+              "tier": "B",
+              "km": 3,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            },
+            {
+              "id": "Q7166877",
+              "nom": "Muzium Perak",
+              "tier": "B",
+              "km": 1,
+              "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+            },
+            {
+              "id": "Q4309474",
+              "nom": "St.Anne Bukit Mertajam",
+              "tier": "B",
+              "km": 62,
+              "pourquoi": "à 29 km de Batu Ferringhi"
+            },
+            {
+              "id": "Q182774",
+              "nom": "Tokong Ular",
+              "tier": "B",
+              "km": 22,
+              "pourquoi": "à 18 km de Batu Ferringhi"
+            }
+          ],
+          "nuit": "Tokong Ular",
+          "date": "2027-01-18",
+          "libelle": "lun. 18 janv."
+        },
+        {
+          "type": "repos",
+          "titre": "jour de repos",
+          "mode": null,
+          "km": 0,
+          "h": 0,
+          "etapes": [],
+          "nuit": "Pasir Panjang",
+          "date": "2027-01-19",
+          "libelle": "mar. 19 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Pasir Panjang · Kuil Kek Lok Si · Katedral Roh Kudus, Pulau Pinang …",
+          "mode": "mixte",
+          "km": 46,
+          "h": 8.3,
+          "etapes": [
+            {
+              "id": "Q33329254",
+              "nom": "Pasir Panjang",
+              "tier": "B",
+              "km": 11,
+              "pourquoi": "à 20 km de Batu Ferringhi"
+            },
+            {
+              "id": "Q822518",
+              "nom": "Kuil Kek Lok Si",
+              "tier": "A",
+              "km": 15,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q5886222",
+              "nom": "Katedral Roh Kudus, Pulau Pinang",
+              "tier": "B",
+              "km": 3,
+              "pourquoi": "à 11 km de Batu Ferringhi"
+            },
+            {
+              "id": "Q6402268",
+              "nom": "Khoo Kongsi",
+              "tier": "A",
+              "km": 4,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q4873309",
+              "nom": "Batu Ferringhi",
+              "tier": "A",
+              "km": 12,
+              "pourquoi": "A du couloir"
+            }
+          ],
+          "nuit": "Batu Ferringhi",
+          "date": "2027-01-20",
+          "libelle": "mer. 20 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat · Nakhon Si Thammarat National Museum",
+          "mode": "mixte",
+          "km": 330,
+          "h": 9,
+          "etapes": [
+            {
+              "id": "Q2552354",
+              "nom": "Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat",
+              "tier": "A",
+              "km": 328,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q1968675",
+              "nom": "Nakhon Si Thammarat National Museum",
+              "tier": "B",
+              "km": 1,
+              "pourquoi": "à 1 km de Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat"
+            }
+          ],
+          "nuit": "Nakhon Si Thammarat National Museum",
+          "date": "2027-01-21",
+          "libelle": "jeu. 21 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "parc national de Mu Ko Chumphon · Khao Sam Kaeo",
+          "mode": "mixte",
+          "km": 252,
+          "h": 7.6,
+          "etapes": [
+            {
+              "id": "Q12665987",
+              "nom": "parc national de Mu Ko Chumphon",
+              "tier": "B",
+              "km": 232,
+              "pourquoi": "sur le chemin parc national de Kaeng Krachan → Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat"
+            },
+            {
+              "id": "Q28762986",
+              "nom": "Khao Sam Kaeo",
+              "tier": "B",
+              "km": 20,
+              "pourquoi": "sur le chemin parc national de Kaeng Krachan → Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat"
+            }
+          ],
+          "nuit": "Khao Sam Kaeo",
+          "date": "2027-01-22",
+          "libelle": "ven. 22 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "parc national de Khao Sam Roi Yot · parc national de Kaeng Krachan",
+          "mode": "mixte",
+          "km": 289,
+          "h": 8.3,
+          "etapes": [
+            {
+              "id": "Q1760508",
+              "nom": "parc national de Khao Sam Roi Yot",
+              "tier": "A",
+              "km": 202,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q1819232",
+              "nom": "parc national de Kaeng Krachan",
+              "tier": "A",
+              "km": 87,
+              "pourquoi": "A du couloir"
+            }
+          ],
+          "nuit": "parc national de Kaeng Krachan",
+          "date": "2027-01-23",
+          "libelle": "sam. 23 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "complexe des forêts de Kaeng Krachan · Wat Kamphaeng Laeng · มูลนิธิธรรมกาย",
+          "mode": "mixte",
+          "km": 206,
+          "h": 8.2,
+          "etapes": [
+            {
+              "id": "Q37636297",
+              "nom": "complexe des forêts de Kaeng Krachan",
+              "tier": "A",
+              "km": 9,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q3566583",
+              "nom": "Wat Kamphaeng Laeng",
+              "tier": "B",
+              "km": 66,
+              "pourquoi": "sur le chemin palais royal → parc national de Kaeng Krachan"
+            },
+            {
+              "id": "Q6630373",
+              "nom": "มูลนิธิธรรมกาย",
+              "tier": "A",
+              "km": 130,
+              "pourquoi": "A du couloir"
+            }
+          ],
+          "nuit": "มูลนิธิธรรมกาย",
+          "date": "2027-01-24",
+          "libelle": "dim. 24 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Bangkok National Museum · palais royal · San Chaopho Suea (Sao Chingcha) …",
+          "mode": "mixte",
+          "km": 44,
+          "h": 8.3,
+          "etapes": [
+            {
+              "id": "Q1255815",
+              "nom": "Bangkok National Museum",
+              "tier": "A",
+              "km": 38,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q873769",
+              "nom": "palais royal",
+              "tier": "A",
+              "km": 1,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q6631976",
+              "nom": "San Chaopho Suea (Sao Chingcha)",
+              "tier": "A",
+              "km": 1,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q1186076",
+              "nom": "Democracy Monument",
+              "tier": "A",
+              "km": 1,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q2063737",
+              "nom": "Victory Monument",
+              "tier": "A",
+              "km": 4,
+              "pourquoi": "A du couloir"
+            }
+          ],
+          "nuit": "Victory Monument",
+          "date": "2027-01-25",
+          "libelle": "lun. 25 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Siam Park City · Erawan Shrine · Jim Thompson House …",
+          "mode": "mixte",
+          "km": 45,
+          "h": 8.3,
+          "etapes": [
+            {
+              "id": "Q1016030",
+              "nom": "Siam Park City",
+              "tier": "A",
+              "km": 18,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q1235886",
+              "nom": "Erawan Shrine",
+              "tier": "A",
+              "km": 18,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q2916351",
+              "nom": "Jim Thompson House",
+              "tier": "A",
+              "km": 1,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q977437",
+              "nom": "parc Lumphini",
+              "tier": "A",
+              "km": 2,
+              "pourquoi": "A du couloir"
+            },
+            {
+              "id": "Q1279344",
+              "nom": "Sao Chingcha",
+              "tier": "A",
+              "km": 5,
+              "pourquoi": "A du couloir"
+            }
+          ],
+          "nuit": "Sao Chingcha",
+          "date": "2027-01-26",
+          "libelle": "mar. 26 janv."
+        },
+        {
+          "type": "transit",
+          "titre": "Bangkok → Phnom Penh",
+          "mode": "avion",
+          "km": 539,
+          "h": 2,
+          "etapes": [],
+          "nuit": "Phnom Penh",
+          "date": "2027-01-27",
+          "libelle": "mer. 27 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Monument de l'indépendance, Phnom Penh · musée national du Cambodge · Tuol Sleng …",
+          "mode": "mixte",
+          "km": 126,
+          "h": 8.3,
+          "etapes": [
+            {
+              "id": "Q1108673",
+              "nom": "Monument de l'indépendance, Phnom Penh",
+              "tier": "B",
+              "km": 0
+            },
+            {
+              "id": "Q1929750",
+              "nom": "musée national du Cambodge",
+              "tier": "A",
+              "km": 1
+            },
+            {
+              "id": "Q850268",
+              "nom": "Tuol Sleng",
+              "tier": "A",
+              "km": 2
+            },
+            {
+              "id": "Q7186565",
+              "nom": "Phnom Chhnork",
+              "tier": "B",
+              "km": 123
+            }
+          ],
+          "nuit": "Phnom Chhnork",
+          "date": "2027-01-28",
+          "libelle": "jeu. 28 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "parc national de Preah Monivong · Sambor Prei Kuk",
+          "mode": "mixte",
+          "km": 284,
+          "h": 8.2,
+          "etapes": [
+            {
+              "id": "Q4930319",
+              "nom": "parc national de Preah Monivong",
+              "tier": "A",
+              "km": 36
+            },
+            {
+              "id": "Q1818746",
+              "nom": "Sambor Prei Kuk",
+              "tier": "A",
+              "km": 248
+            }
+          ],
+          "nuit": "Sambor Prei Kuk",
+          "date": "2027-01-29",
+          "libelle": "ven. 29 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Beng Mealea · Phnom Kulen · Kbal Spean …",
+          "mode": "mixte",
+          "km": 155,
+          "h": 8.8,
+          "etapes": [
+            {
+              "id": "Q817162",
+              "nom": "Beng Mealea",
+              "tier": "A",
+              "km": 110
+            },
+            {
+              "id": "Q956515",
+              "nom": "Phnom Kulen",
+              "tier": "A",
+              "km": 20
+            },
+            {
+              "id": "Q1092603",
+              "nom": "Kbal Spean",
+              "tier": "A",
+              "km": 13
+            },
+            {
+              "id": "Q790099",
+              "nom": "Banteay Srei",
+              "tier": "A",
+              "km": 11
+            }
+          ],
+          "nuit": "Banteay Srei",
+          "date": "2027-01-30",
+          "libelle": "sam. 30 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Preah Khan · Khleang · terrasse du Roi lépreux …",
+          "mode": "mixte",
+          "km": 21,
+          "h": 7.9,
+          "etapes": [
+            {
+              "id": "Q944217",
+              "nom": "Preah Khan",
+              "tier": "A",
+              "km": 18
+            },
+            {
+              "id": "Q834830",
+              "nom": "Khleang",
+              "tier": "A",
+              "km": 2
+            },
+            {
+              "id": "Q616520",
+              "nom": "terrasse du Roi lépreux",
+              "tier": "A",
+              "km": 0
+            },
+            {
+              "id": "Q767080",
+              "nom": "terrasse des éléphants",
+              "tier": "A",
+              "km": 0
+            },
+            {
+              "id": "Q223665",
+              "nom": "Angkor Thom",
+              "tier": "A",
+              "km": 0
+            }
+          ],
+          "nuit": "Angkor Thom",
+          "date": "2027-01-31",
+          "libelle": "dim. 31 janv."
+        },
+        {
+          "type": "visites",
+          "titre": "Bayon · Baphûon · Angkor …",
+          "mode": "mixte",
+          "km": 8,
+          "h": 7.6,
+          "etapes": [
+            {
+              "id": "Q654024",
+              "nom": "Bayon",
+              "tier": "A",
+              "km": 0
+            },
+            {
+              "id": "Q790118",
+              "nom": "Baphûon",
+              "tier": "A",
+              "km": 0
+            },
+            {
+              "id": "Q163607",
+              "nom": "Angkor",
+              "tier": "A",
+              "km": 3
+            },
+            {
+              "id": "osm:node/469234969",
+              "nom": "Angkor Wat",
+              "tier": "A",
+              "km": 4
+            },
+            {
+              "id": "Q43473",
+              "nom": "Angkor Vat",
+              "tier": "A",
+              "km": 0
+            }
+          ],
+          "nuit": "Angkor Vat",
+          "date": "2027-02-01",
+          "libelle": "lun. 1 févr."
+        },
+        {
+          "type": "visites",
+          "titre": "Ta Prohm · Banteay Kdei · Srah Srang …",
+          "mode": "mixte",
+          "km": 27,
+          "h": 8,
+          "etapes": [
+            {
+              "id": "Q592846",
+              "nom": "Ta Prohm",
+              "tier": "A",
+              "km": 3
+            },
+            {
+              "id": "Q601605",
+              "nom": "Banteay Kdei",
+              "tier": "A",
+              "km": 1
+            },
+            {
+              "id": "Q609935",
+              "nom": "Srah Srang",
+              "tier": "A",
+              "km": 1
+            },
+            {
+              "id": "Q1075826",
+              "nom": "Prè Rup",
+              "tier": "A",
+              "km": 2
+            },
+            {
+              "id": "Q960387",
+              "nom": "Phnom Krom",
+              "tier": "B",
+              "km": 20
+            }
+          ],
+          "nuit": "Phnom Krom",
+          "date": "2027-02-02",
+          "libelle": "mar. 2 févr."
+        },
+        {
+          "type": "visites",
+          "titre": "ភ្នំក្រោម · Koh Ker · Preah Vihear",
+          "mode": "mixte",
+          "km": 167,
+          "h": 7.5,
+          "etapes": [
+            {
+              "id": "osm:way/227956213",
+              "nom": "ភ្នំក្រោម",
+              "tier": "B",
+              "km": 0
+            },
+            {
+              "id": "Q1778458",
+              "nom": "Koh Ker",
+              "tier": "A",
+              "km": 95
+            },
+            {
+              "id": "Q45949",
+              "nom": "Preah Vihear",
+              "tier": "A",
+              "km": 73
+            }
+          ],
+          "nuit": "Preah Vihear",
+          "date": "2027-02-03",
+          "libelle": "mer. 3 févr."
+        }
+      ],
+      "couverture": 100,
+      "etapes": 116
+    }
+  },
+  "itineraire": {
+    "profil": "voyage",
+    "jours": "2027-01-03",
+    "etapes": [
+      {
+        "id": "Q12697599",
+        "nom": "Memorial Tun Abdul Razak",
+        "tier": "B",
+        "cat": "memoire",
+        "coord": [
+          101.6866,
+          3.1424
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 2,
+        "date": "2027-01-04"
+      },
+      {
+        "id": "Q2660049",
+        "nom": "Taman Burung Kuala Lumpur",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6885,
+          3.1424
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 2,
+        "date": "2027-01-04"
+      },
+      {
+        "id": "Q6440990",
+        "nom": "Taman Rama-Rama Kuala Lumpur",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.689,
+          3.1457
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 2,
+        "date": "2027-01-04"
+      },
+      {
+        "id": "Q3015254",
+        "nom": "Muzium Polis Diraja Malaysia",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6886,
+          3.1411
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 2,
+        "date": "2027-01-04"
+      },
+      {
+        "id": "Q3330187",
+        "nom": "Muzium Kesenian Islam",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.689,
+          3.1429
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 2,
+        "date": "2027-01-04"
+      },
+      {
+        "id": "Q924297",
+        "nom": "Planetarium Negara",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6893,
+          3.1395
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 3,
+        "date": "2027-01-05"
+      },
+      {
+        "id": "Q4845058",
+        "nom": "Katedral St. Mary, Kuala Lumpur",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6933,
+          3.1504
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 3,
+        "date": "2027-01-05"
+      },
+      {
+        "id": "Q6738654",
+        "nom": "Makam Pahlawan",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6907,
+          3.142
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 3,
+        "date": "2027-01-05"
+      },
+      {
+        "id": "Q66041057",
+        "nom": "Galeri Kuala Lumpur",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6933,
+          3.1472
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 3,
+        "date": "2027-01-05"
+      },
+      {
+        "id": "Q19117247",
+        "nom": "Muzium Tekstil Negara",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.694,
+          3.1467
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 3,
+        "date": "2027-01-05"
+      },
+      {
+        "id": "Q2998295",
+        "nom": "Berjaya Times Square Theme Park",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.7106,
+          3.1422
+        ],
+        "mode": "route",
+        "trajet_h": 0.03636363636363636,
+        "trajet_km": 2,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 4,
+        "date": "2027-01-06"
+      },
+      {
+        "id": "Q29168",
+        "nom": "Aquaria KLCC",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          101.7131,
+          3.1534
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 4,
+        "date": "2027-01-06"
+      },
+      {
+        "id": "Q7408028",
+        "nom": "Petrosains",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.7122,
+          3.1575
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 4,
+        "date": "2027-01-06"
+      },
+      {
+        "id": "Q1142942",
+        "nom": "Zoo Negara",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.7578,
+          3.2097
+        ],
+        "mode": "route",
+        "trajet_h": 0.14545454545454545,
+        "trajet_km": 8,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 4,
+        "date": "2027-01-06"
+      },
+      {
+        "id": "Q6332465",
+        "nom": "Taman KLCC",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.715,
+          3.1556
+        ],
+        "mode": "route",
+        "trajet_h": 0.14545454545454545,
+        "trajet_km": 8,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 4,
+        "date": "2027-01-06"
+      },
+      {
+        "id": "Q745016",
+        "nom": "Menara Kuala Lumpur",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          101.7038,
+          3.1529
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 5,
+        "date": "2027-01-07"
+      },
+      {
+        "id": "Q5552448",
+        "nom": "Katedral St. John, Kuala Lumpur",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6994,
+          3.1498
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 5,
+        "date": "2027-01-07"
+      },
+      {
+        "id": "Q7586152",
+        "nom": "Kuil Sri Maha Mariamman, Kuala Lumpur",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.696,
+          3.1433
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 5,
+        "date": "2027-01-07"
+      },
+      {
+        "id": "Q2494864",
+        "nom": "Tokong Sin Sze Si Ya",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6963,
+          3.1455
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 5,
+        "date": "2027-01-07"
+      },
+      {
+        "id": "Q7393613",
+        "nom": "Muzium Telekom",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6991,
+          3.1489
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 5,
+        "date": "2027-01-07"
+      },
+      {
+        "id": "Q106179173",
+        "nom": "Tokong Guandi Kuala Lumpur",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6969,
+          3.144
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 6,
+        "date": "2027-01-08"
+      },
+      {
+        "id": "osm:node/9924537174",
+        "nom": "Globe",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6894,
+          3.0547
+        ],
+        "mode": "route",
+        "trajet_h": 0.18181818181818182,
+        "trajet_km": 10,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 6,
+        "date": "2027-01-08"
+      },
+      {
+        "id": "Q7167667",
+        "nom": "Yayasan Kepimpinan Perdana",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6739,
+          2.9128
+        ],
+        "mode": "route",
+        "trajet_h": 0.2909090909090909,
+        "trajet_km": 16,
+        "usd": 2,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 6,
+        "date": "2027-01-08"
+      },
+      {
+        "id": "osm:node/3865639637",
+        "nom": "Station",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          101.7713,
+          3.0923
+        ],
+        "mode": "route",
+        "trajet_h": 0.41818181818181815,
+        "trajet_km": 23,
+        "usd": 3,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 6,
+        "date": "2027-01-08"
+      },
+      {
+        "id": "Q13161247",
+        "nom": "Kuil Sri Kandaswamy",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6934,
+          3.134
+        ],
+        "mode": "route",
+        "trajet_h": 0.18181818181818182,
+        "trajet_km": 10,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 6,
+        "date": "2027-01-08"
+      },
+      {
+        "id": "Q2639733",
+        "nom": "Tokong Thean Hou",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6876,
+          3.1218
+        ],
+        "mode": "route",
+        "trajet_h": 0.03636363636363636,
+        "trajet_km": 2,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 7,
+        "date": "2027-01-09"
+      },
+      {
+        "id": "Q917630",
+        "nom": "Muzium Negara",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6874,
+          3.1376
+        ],
+        "mode": "route",
+        "trajet_h": 0.03636363636363636,
+        "trajet_km": 2,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 7,
+        "date": "2027-01-09"
+      },
+      {
+        "id": "Q12061078",
+        "nom": "Taman Botani Perdana",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.685,
+          3.143
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 7,
+        "date": "2027-01-09"
+      },
+      {
+        "id": "Q6912158",
+        "nom": "Pantai Morib",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.443,
+          2.7519
+        ],
+        "mode": "route",
+        "trajet_h": 0.9272727272727272,
+        "trajet_km": 51,
+        "usd": 6,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 7,
+        "date": "2027-01-09"
+      },
+      {
+        "id": "Q7972928",
+        "nom": "Wat Chetawan",
+        "tier": "B",
+        "cat": "temple",
+        "coord": [
+          101.6513,
+          3.1026
+        ],
+        "mode": "route",
+        "trajet_h": 0.8181818181818182,
+        "trajet_km": 45,
+        "usd": 5,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 8,
+        "date": "2027-01-10"
+      },
+      {
+        "id": "Q3503999",
+        "nom": "Sunway Lagoon",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          101.607,
+          3.0692
+        ],
+        "mode": "route",
+        "trajet_h": 0.10909090909090909,
+        "trajet_km": 6,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 8,
+        "date": "2027-01-10"
+      },
+      {
+        "id": "Q724745",
+        "nom": "Tugu Negara",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6838,
+          3.1489
+        ],
+        "mode": "route",
+        "trajet_h": 0.21818181818181817,
+        "trajet_km": 12,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 8,
+        "date": "2027-01-10"
+      },
+      {
+        "id": "Q125457863",
+        "nom": "Taman Tugu",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6844,
+          3.1531
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 8,
+        "date": "2027-01-10"
+      },
+      {
+        "id": "Q3294835",
+        "nom": "Balai Seni Visual Negara",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.705,
+          3.1735
+        ],
+        "mode": "route",
+        "trajet_h": 0.05454545454545454,
+        "trajet_km": 3,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 8,
+        "date": "2027-01-10"
+      },
+      {
+        "id": "Q7261706",
+        "nom": "Pusat Sains Negara",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6449,
+          3.1489
+        ],
+        "mode": "route",
+        "trajet_h": 0.12727272727272726,
+        "trajet_km": 7,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 10,
+        "date": "2027-01-12"
+      },
+      {
+        "id": "Q6861971",
+        "nom": "Mimaland",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.7228,
+          3.285
+        ],
+        "mode": "route",
+        "trajet_h": 0.3090909090909091,
+        "trajet_km": 17,
+        "usd": 2,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 10,
+        "date": "2027-01-12"
+      },
+      {
+        "id": "Q687629",
+        "nom": "Batu Caves",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          101.6839,
+          3.2374
+        ],
+        "mode": "route",
+        "trajet_h": 0.12727272727272726,
+        "trajet_km": 7,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 10,
+        "date": "2027-01-12"
+      },
+      {
+        "id": "Q6679799",
+        "nom": "Tugu Dewa Muruggan",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6839,
+          3.2374
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 10,
+        "date": "2027-01-12"
+      },
+      {
+        "id": "Q135315506",
+        "nom": "Forest Research Institute Malaysia Forest Park Selangor",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.6333,
+          3.2333
+        ],
+        "mode": "route",
+        "trajet_h": 0.10909090909090909,
+        "trajet_km": 6,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 10,
+        "date": "2027-01-12"
+      },
+      {
+        "id": "Q5967609",
+        "nom": "I-City",
+        "tier": "B",
+        "cat": "ville",
+        "coord": [
+          101.4834,
+          3.066
+        ],
+        "mode": "route",
+        "trajet_h": 0.45454545454545453,
+        "trajet_km": 25,
+        "usd": 3,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 11,
+        "date": "2027-01-13"
+      },
+      {
+        "id": "Q7586292",
+        "nom": "Kuil Sri Sundaraja Perumal, Klang",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.4378,
+          3.0337
+        ],
+        "mode": "route",
+        "trajet_h": 0.10909090909090909,
+        "trajet_km": 6,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 11,
+        "date": "2027-01-13"
+      },
+      {
+        "id": "Q6361061",
+        "nom": "Air Terjun Kanching",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.62,
+          3.3019
+        ],
+        "mode": "route",
+        "trajet_h": 0.6545454545454545,
+        "trajet_km": 36,
+        "usd": 4,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 11,
+        "date": "2027-01-13"
+      },
+      {
+        "id": "Q2269147",
+        "nom": "Kuil Gua Chin Swee",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.7884,
+          3.4132
+        ],
+        "mode": "route",
+        "trajet_h": 0.4,
+        "trajet_km": 22,
+        "usd": 3,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 11,
+        "date": "2027-01-13"
+      },
+      {
+        "id": "Q1144734",
+        "nom": "Genting Highlands",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          101.7934,
+          3.4237
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 12,
+        "date": "2027-01-14"
+      },
+      {
+        "id": "Q17058506",
+        "nom": "Genting SkyWorlds",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.7957,
+          3.4226
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 12,
+        "date": "2027-01-14"
+      },
+      {
+        "id": "Q20468030",
+        "nom": "Bukit Kutu",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.7199,
+          3.5432
+        ],
+        "mode": "route",
+        "trajet_h": 0.2909090909090909,
+        "trajet_km": 16,
+        "usd": 2,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 12,
+        "date": "2027-01-14"
+      },
+      {
+        "id": "Q6509813",
+        "nom": "Menara Condong Teluk Intan",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.0193,
+          4.0252
+        ],
+        "mode": "route",
+        "trajet_h": 1.709090909090909,
+        "trajet_km": 94,
+        "usd": 11,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 12,
+        "date": "2027-01-14"
+      },
+      {
+        "id": "Q7375999",
+        "nom": "Lata Iskandar",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.3333,
+          4.3253
+        ],
+        "mode": "route",
+        "trajet_h": 0.8727272727272727,
+        "trajet_km": 48,
+        "usd": 6,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 13,
+        "date": "2027-01-15"
+      },
+      {
+        "id": "Q7805179",
+        "nom": "Muzium Time Tunnel",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.3922,
+          4.4947
+        ],
+        "mode": "route",
+        "trajet_h": 0.36363636363636365,
+        "trajet_km": 20,
+        "usd": 2,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 13,
+        "date": "2027-01-15"
+      },
+      {
+        "id": "Q2407453",
+        "nom": "Gua Tempurung",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.1879,
+          4.4169
+        ],
+        "mode": "route",
+        "trajet_h": 0.43636363636363634,
+        "trajet_km": 24,
+        "usd": 3,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 13,
+        "date": "2027-01-15"
+      },
+      {
+        "id": "Q6921428",
+        "nom": "Gunung Irau",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.3652,
+          4.529
+        ],
+        "mode": "route",
+        "trajet_h": 0.41818181818181815,
+        "trajet_km": 23,
+        "usd": 3,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 13,
+        "date": "2027-01-15"
+      },
+      {
+        "id": "Q17052246",
+        "nom": "Istana Kellie",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.0878,
+          4.4744
+        ],
+        "mode": "route",
+        "trajet_h": 0.5636363636363636,
+        "trajet_km": 31,
+        "usd": 4,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 14,
+        "date": "2027-01-16"
+      },
+      {
+        "id": "Q19595617",
+        "nom": "Tokong Sam Poh Tong",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.1154,
+          4.5637
+        ],
+        "mode": "route",
+        "trajet_h": 0.18181818181818182,
+        "trajet_km": 10,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 14,
+        "date": "2027-01-16"
+      },
+      {
+        "id": "Q21634292",
+        "nom": "Lost World of Tambun",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.1552,
+          4.6258
+        ],
+        "mode": "route",
+        "trajet_h": 0.14545454545454545,
+        "trajet_km": 8,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 14,
+        "date": "2027-01-16"
+      },
+      {
+        "id": "Q1552550",
+        "nom": "Gua Tambun",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.13,
+          4.6031
+        ],
+        "mode": "route",
+        "trajet_h": 0.07272727272727272,
+        "trajet_km": 4,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 14,
+        "date": "2027-01-16"
+      },
+      {
+        "id": "Q21523055",
+        "nom": "Birch Memorial Clock Tower",
+        "tier": "B",
+        "cat": "memoire",
+        "coord": [
+          101.0762,
+          4.5968
+        ],
+        "mode": "route",
+        "trajet_h": 0.10909090909090909,
+        "trajet_km": 6,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 14,
+        "date": "2027-01-16"
+      },
+      {
+        "id": "Q2070096",
+        "nom": "Perak Tong",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          101.0992,
+          4.6442
+        ],
+        "mode": "route",
+        "trajet_h": 0.10909090909090909,
+        "trajet_km": 6,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 15,
+        "date": "2027-01-17"
+      },
+      {
+        "id": "Q3370009",
+        "nom": "Lembah Lenggong",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          100.972,
+          5.0679
+        ],
+        "mode": "route",
+        "trajet_h": 0.8909090909090909,
+        "trajet_km": 49,
+        "usd": 6,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 15,
+        "date": "2027-01-17"
+      },
+      {
+        "id": "Q8074067",
+        "nom": "Zoo Taiping",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          100.733,
+          4.8539
+        ],
+        "mode": "route",
+        "trajet_h": 0.6545454545454545,
+        "trajet_km": 36,
+        "usd": 4,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 15,
+        "date": "2027-01-17"
+      },
+      {
+        "id": "Q7676335",
+        "nom": "Taman Tasik Taiping",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          100.733,
+          4.8539
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 15,
+        "date": "2027-01-17"
+      },
+      {
+        "id": "Q7676344",
+        "nom": "Taiping War Cemetery",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          100.7575,
+          4.8586
+        ],
+        "mode": "route",
+        "trajet_h": 0.05454545454545454,
+        "trajet_km": 3,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 16,
+        "date": "2027-01-18"
+      },
+      {
+        "id": "Q7166877",
+        "nom": "Muzium Perak",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          100.745,
+          4.8606
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 16,
+        "date": "2027-01-18"
+      },
+      {
+        "id": "Q4309474",
+        "nom": "St.Anne Bukit Mertajam",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          100.4773,
+          5.3525
+        ],
+        "mode": "route",
+        "trajet_h": 1.1272727272727272,
+        "trajet_km": 62,
+        "usd": 7,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 16,
+        "date": "2027-01-18"
+      },
+      {
+        "id": "Q182774",
+        "nom": "Tokong Ular",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          100.2852,
+          5.3139
+        ],
+        "mode": "route",
+        "trajet_h": 0.4,
+        "trajet_km": 22,
+        "usd": 3,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 16,
+        "date": "2027-01-18"
+      },
+      {
+        "id": "Q33329254",
+        "nom": "Pasir Panjang",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          100.1833,
+          5.3
+        ],
+        "mode": "route",
+        "trajet_h": 0.2,
+        "trajet_km": 11,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 18,
+        "date": "2027-01-20"
+      },
+      {
+        "id": "Q822518",
+        "nom": "Kuil Kek Lok Si",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          100.2731,
+          5.3983
+        ],
+        "mode": "route",
+        "trajet_h": 0.2727272727272727,
+        "trajet_km": 15,
+        "usd": 2,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 18,
+        "date": "2027-01-20"
+      },
+      {
+        "id": "Q5886222",
+        "nom": "Katedral Roh Kudus, Pulau Pinang",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          100.3021,
+          5.3939
+        ],
+        "mode": "route",
+        "trajet_h": 0.05454545454545454,
+        "trajet_km": 3,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 18,
+        "date": "2027-01-20"
+      },
+      {
+        "id": "Q6402268",
+        "nom": "Khoo Kongsi",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          100.337,
+          5.4144
+        ],
+        "mode": "route",
+        "trajet_h": 0.07272727272727272,
+        "trajet_km": 4,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 18,
+        "date": "2027-01-20"
+      },
+      {
+        "id": "Q4873309",
+        "nom": "Batu Ferringhi",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          100.2453,
+          5.4708
+        ],
+        "mode": "route",
+        "trajet_h": 0.21818181818181817,
+        "trajet_km": 12,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 18,
+        "date": "2027-01-20"
+      },
+      {
+        "id": "Q2552354",
+        "nom": "Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat",
+        "tier": "A",
+        "cat": "temple",
+        "coord": [
+          99.9667,
+          8.4114
+        ],
+        "mode": "route",
+        "trajet_h": 5.963636363636364,
+        "trajet_km": 328,
+        "usd": 39,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 19,
+        "date": "2027-01-21"
+      },
+      {
+        "id": "Q1968675",
+        "nom": "Nakhon Si Thammarat National Museum",
+        "tier": "B",
+        "cat": "musee",
+        "coord": [
+          99.9702,
+          8.4004
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 19,
+        "date": "2027-01-21"
+      },
+      {
+        "id": "Q12665987",
+        "nom": "parc national de Mu Ko Chumphon",
+        "tier": "B",
+        "cat": "nature",
+        "coord": [
+          99.2317,
+          10.3564
+        ],
+        "mode": "route",
+        "trajet_h": 4.218181818181818,
+        "trajet_km": 232,
+        "usd": 28,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 20,
+        "date": "2027-01-22"
+      },
+      {
+        "id": "Q28762986",
+        "nom": "Khao Sam Kaeo",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          99.1821,
+          10.5273
+        ],
+        "mode": "route",
+        "trajet_h": 0.36363636363636365,
+        "trajet_km": 20,
+        "usd": 2,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 20,
+        "date": "2027-01-22"
+      },
+      {
+        "id": "Q1760508",
+        "nom": "parc national de Khao Sam Roi Yot",
+        "tier": "A",
+        "cat": "nature",
+        "coord": [
+          99.9483,
+          12.1825
+        ],
+        "mode": "route",
+        "trajet_h": 3.672727272727273,
+        "trajet_km": 202,
+        "usd": 24,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 21,
+        "date": "2027-01-23"
+      },
+      {
+        "id": "Q1819232",
+        "nom": "parc national de Kaeng Krachan",
+        "tier": "A",
+        "cat": "nature",
+        "coord": [
+          99.4533,
+          12.7989
+        ],
+        "mode": "route",
+        "trajet_h": 1.5818181818181818,
+        "trajet_km": 87,
+        "usd": 10,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 21,
+        "date": "2027-01-23"
+      },
+      {
+        "id": "Q37636297",
+        "nom": "complexe des forêts de Kaeng Krachan",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          99.4002,
+          12.8657
+        ],
+        "mode": "route",
+        "trajet_h": 0.16363636363636364,
+        "trajet_km": 9,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 22,
+        "date": "2027-01-24"
+      },
+      {
+        "id": "Q3566583",
+        "nom": "Wat Kamphaeng Laeng",
+        "tier": "B",
+        "cat": "temple",
+        "coord": [
+          99.9561,
+          13.1056
+        ],
+        "mode": "route",
+        "trajet_h": 1.2,
+        "trajet_km": 66,
+        "usd": 8,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 22,
+        "date": "2027-01-24"
+      },
+      {
+        "id": "Q6630373",
+        "nom": "มูลนิธิธรรมกาย",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          100.6475,
+          14.0658
+        ],
+        "mode": "route",
+        "trajet_h": 2.3636363636363638,
+        "trajet_km": 130,
+        "usd": 16,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 22,
+        "date": "2027-01-24"
+      },
+      {
+        "id": "Q1255815",
+        "nom": "Bangkok National Museum",
+        "tier": "A",
+        "cat": "musee",
+        "coord": [
+          100.4923,
+          13.7578
+        ],
+        "mode": "route",
+        "trajet_h": 0.6909090909090909,
+        "trajet_km": 38,
+        "usd": 5,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 23,
+        "date": "2027-01-25"
+      },
+      {
+        "id": "Q873769",
+        "nom": "palais royal",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          100.492,
+          13.7501
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 23,
+        "date": "2027-01-25"
+      },
+      {
+        "id": "Q6631976",
+        "nom": "San Chaopho Suea (Sao Chingcha)",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          100.4971,
+          13.7539
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 23,
+        "date": "2027-01-25"
+      },
+      {
+        "id": "Q1186076",
+        "nom": "Democracy Monument",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          100.5017,
+          13.7567
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 23,
+        "date": "2027-01-25"
+      },
+      {
+        "id": "Q2063737",
+        "nom": "Victory Monument",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          100.5383,
+          13.7649
+        ],
+        "mode": "route",
+        "trajet_h": 0.07272727272727272,
+        "trajet_km": 4,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 23,
+        "date": "2027-01-25"
+      },
+      {
+        "id": "Q1016030",
+        "nom": "Siam Park City",
+        "tier": "A",
+        "cat": "ville",
+        "coord": [
+          100.6972,
+          13.8052
+        ],
+        "mode": "route",
+        "trajet_h": 0.32727272727272727,
+        "trajet_km": 18,
+        "usd": 2,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 24,
+        "date": "2027-01-26"
+      },
+      {
+        "id": "Q1235886",
+        "nom": "Erawan Shrine",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          100.5404,
+          13.7444
+        ],
+        "mode": "route",
+        "trajet_h": 0.32727272727272727,
+        "trajet_km": 18,
+        "usd": 2,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 24,
+        "date": "2027-01-26"
+      },
+      {
+        "id": "Q2916351",
+        "nom": "Jim Thompson House",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          100.5283,
+          13.7492
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 24,
+        "date": "2027-01-26"
+      },
+      {
+        "id": "Q977437",
+        "nom": "parc Lumphini",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          100.5417,
+          13.7311
+        ],
+        "mode": "route",
+        "trajet_h": 0.03636363636363636,
+        "trajet_km": 2,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 24,
+        "date": "2027-01-26"
+      },
+      {
+        "id": "Q1279344",
+        "nom": "Sao Chingcha",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          100.5013,
+          13.7518
+        ],
+        "mode": "route",
+        "trajet_h": 0.09090909090909091,
+        "trajet_km": 5,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 24,
+        "date": "2027-01-26"
+      },
+      {
+        "id": "Q1108673",
+        "nom": "Monument de l'indépendance, Phnom Penh",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          104.9281,
+          11.5564
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 26,
+        "date": "2027-01-28"
+      },
+      {
+        "id": "Q1929750",
+        "nom": "musée national du Cambodge",
+        "tier": "A",
+        "cat": "musee",
+        "coord": [
+          104.929,
+          11.5658
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 26,
+        "date": "2027-01-28"
+      },
+      {
+        "id": "Q850268",
+        "nom": "Tuol Sleng",
+        "tier": "A",
+        "cat": "memoire",
+        "coord": [
+          104.9178,
+          11.5494
+        ],
+        "mode": "route",
+        "trajet_h": 0.03636363636363636,
+        "trajet_km": 2,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 26,
+        "date": "2027-01-28"
+      },
+      {
+        "id": "Q7186565",
+        "nom": "Phnom Chhnork",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          104.2701,
+          10.6428
+        ],
+        "mode": "route",
+        "trajet_h": 2.2363636363636363,
+        "trajet_km": 123,
+        "usd": 15,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 26,
+        "date": "2027-01-28"
+      },
+      {
+        "id": "Q4930319",
+        "nom": "parc national de Preah Monivong",
+        "tier": "A",
+        "cat": "nature",
+        "coord": [
+          104.0322,
+          10.862
+        ],
+        "mode": "route",
+        "trajet_h": 0.6545454545454545,
+        "trajet_km": 36,
+        "usd": 4,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 27,
+        "date": "2027-01-29"
+      },
+      {
+        "id": "Q1818746",
+        "nom": "Sambor Prei Kuk",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          105.04,
+          12.8673
+        ],
+        "mode": "route",
+        "trajet_h": 4.509090909090909,
+        "trajet_km": 248,
+        "usd": 30,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 27,
+        "date": "2027-01-29"
+      },
+      {
+        "id": "Q817162",
+        "nom": "Beng Mealea",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          104.2383,
+          13.4764
+        ],
+        "mode": "route",
+        "trajet_h": 2,
+        "trajet_km": 110,
+        "usd": 13,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 28,
+        "date": "2027-01-30"
+      },
+      {
+        "id": "Q956515",
+        "nom": "Phnom Kulen",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          104.1125,
+          13.6128
+        ],
+        "mode": "route",
+        "trajet_h": 0.36363636363636365,
+        "trajet_km": 20,
+        "usd": 2,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 28,
+        "date": "2027-01-30"
+      },
+      {
+        "id": "Q1092603",
+        "nom": "Kbal Spean",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          104.0151,
+          13.6874
+        ],
+        "mode": "route",
+        "trajet_h": 0.23636363636363636,
+        "trajet_km": 13,
+        "usd": 2,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 28,
+        "date": "2027-01-30"
+      },
+      {
+        "id": "Q790099",
+        "nom": "Banteay Srei",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          103.9629,
+          13.5989
+        ],
+        "mode": "route",
+        "trajet_h": 0.2,
+        "trajet_km": 11,
+        "usd": 1,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 28,
+        "date": "2027-01-30"
+      },
+      {
+        "id": "Q944217",
+        "nom": "Preah Khan",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          103.8716,
+          13.462
+        ],
+        "mode": "route",
+        "trajet_h": 0.32727272727272727,
+        "trajet_km": 18,
+        "usd": 2,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 29,
+        "date": "2027-01-31"
+      },
+      {
+        "id": "Q834830",
+        "nom": "Khleang",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          103.86,
+          13.4469
+        ],
+        "mode": "route",
+        "trajet_h": 0.03636363636363636,
+        "trajet_km": 2,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 29,
+        "date": "2027-01-31"
+      },
+      {
+        "id": "Q616520",
+        "nom": "terrasse du Roi lépreux",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          103.8589,
+          13.4476
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 29,
+        "date": "2027-01-31"
+      },
+      {
+        "id": "Q767080",
+        "nom": "terrasse des éléphants",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          103.8586,
+          13.4458
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 29,
+        "date": "2027-01-31"
+      },
+      {
+        "id": "Q223665",
+        "nom": "Angkor Thom",
+        "tier": "A",
+        "cat": "site_archeo",
+        "coord": [
+          103.8597,
+          13.4433
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 29,
+        "date": "2027-01-31"
+      },
+      {
+        "id": "Q654024",
+        "nom": "Bayon",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          103.8587,
+          13.4413
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 30,
+        "date": "2027-02-01"
+      },
+      {
+        "id": "Q790118",
+        "nom": "Baphûon",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          103.8562,
+          13.4438
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 30,
+        "date": "2027-02-01"
+      },
+      {
+        "id": "Q163607",
+        "nom": "Angkor",
+        "tier": "A",
+        "cat": "site_archeo",
+        "coord": [
+          103.8333,
+          13.4333
+        ],
+        "mode": "route",
+        "trajet_h": 0.05454545454545454,
+        "trajet_km": 3,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 30,
+        "date": "2027-02-01"
+      },
+      {
+        "id": "osm:node/469234969",
+        "nom": "Angkor Wat",
+        "tier": "A",
+        "cat": "temple",
+        "coord": [
+          103.8665,
+          13.4124
+        ],
+        "mode": "route",
+        "trajet_h": 0.07272727272727272,
+        "trajet_km": 4,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 30,
+        "date": "2027-02-01"
+      },
+      {
+        "id": "Q43473",
+        "nom": "Angkor Vat",
+        "tier": "A",
+        "cat": "temple",
+        "coord": [
+          103.8667,
+          13.4125
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 30,
+        "date": "2027-02-01"
+      },
+      {
+        "id": "Q592846",
+        "nom": "Ta Prohm",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          103.8892,
+          13.435
+        ],
+        "mode": "route",
+        "trajet_h": 0.05454545454545454,
+        "trajet_km": 3,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 31,
+        "date": "2027-02-02"
+      },
+      {
+        "id": "Q601605",
+        "nom": "Banteay Kdei",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          103.8983,
+          13.4298
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 31,
+        "date": "2027-02-02"
+      },
+      {
+        "id": "Q609935",
+        "nom": "Srah Srang",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          103.9067,
+          13.431
+        ],
+        "mode": "route",
+        "trajet_h": 0.01818181818181818,
+        "trajet_km": 1,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 31,
+        "date": "2027-02-02"
+      },
+      {
+        "id": "Q1075826",
+        "nom": "Prè Rup",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          103.9205,
+          13.4355
+        ],
+        "mode": "route",
+        "trajet_h": 0.03636363636363636,
+        "trajet_km": 2,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 31,
+        "date": "2027-02-02"
+      },
+      {
+        "id": "Q960387",
+        "nom": "Phnom Krom",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          103.8122,
+          13.2857
+        ],
+        "mode": "route",
+        "trajet_h": 0.36363636363636365,
+        "trajet_km": 20,
+        "usd": 2,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 31,
+        "date": "2027-02-02"
+      },
+      {
+        "id": "osm:way/227956213",
+        "nom": "ភ្នំក្រោម",
+        "tier": "B",
+        "cat": "patrimoine",
+        "coord": [
+          103.8123,
+          13.2855
+        ],
+        "mode": "route",
+        "trajet_h": 0,
+        "trajet_km": 0,
+        "usd": 0,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 32,
+        "date": "2027-02-03"
+      },
+      {
+        "id": "Q1778458",
+        "nom": "Koh Ker",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          104.5473,
+          13.7499
+        ],
+        "mode": "route",
+        "trajet_h": 1.7272727272727273,
+        "trajet_km": 95,
+        "usd": 11,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 32,
+        "date": "2027-02-03"
+      },
+      {
+        "id": "Q45949",
+        "nom": "Preah Vihear",
+        "tier": "A",
+        "cat": "patrimoine",
+        "coord": [
+          104.6803,
+          14.3906
+        ],
+        "mode": "route",
+        "trajet_h": 1.3272727272727274,
+        "trajet_km": 73,
+        "usd": 9,
+        "visite_min": 90,
+        "source": "voyage",
+        "cumul_h": 0,
+        "jour": 32,
+        "date": "2027-02-03"
+      }
+    ],
+    "non_visites": [],
+    "total": {
+      "etapes": 116,
+      "A": 48,
+      "B": 68,
+      "temps_h": 226.8,
+      "km": 2793,
+      "usd": 445
+    },
+    "candidats": [
+      {
+        "id": "voyage",
+        "profil": "voyage",
+        "jours": 32,
+        "couverture": 100,
+        "A": 48,
+        "B": 68,
+        "usd": 335,
+        "km": 2793,
+        "manquants": 0,
+        "complet": true
+      }
+    ],
+    "jours_retenus": 32,
+    "jours_du_benchmark": 32,
+    "jours_detail": [
+      {
+        "date": "2027-01-03",
+        "libelle": "dim. 3 janv.",
+        "type": "arrivee",
+        "titre": "Arrivée à Kuala Lumpur",
+        "mode": null,
+        "km": 0,
+        "h": 0,
+        "nuit": "Kuala Lumpur",
+        "etapes": []
+      },
+      {
+        "date": "2027-01-04",
+        "libelle": "lun. 4 janv.",
+        "type": "visites",
+        "titre": "Memorial Tun Abdul Razak · Taman Burung Kuala Lumpur · Taman Rama-Rama Kuala Lumpur …",
+        "mode": "mixte",
+        "km": 2,
+        "h": 7.5,
+        "nuit": "Muzium Kesenian Islam",
+        "etapes": [
+          "Memorial Tun Abdul Razak",
+          "Taman Burung Kuala Lumpur",
+          "Taman Rama-Rama Kuala Lumpur",
+          "Muzium Polis Diraja Malaysia",
+          "Muzium Kesenian Islam"
+        ]
+      },
+      {
+        "date": "2027-01-05",
+        "libelle": "mar. 5 janv.",
+        "type": "visites",
+        "titre": "Planetarium Negara · Katedral St. Mary, Kuala Lumpur · Makam Pahlawan …",
+        "mode": "mixte",
+        "km": 3,
+        "h": 7.6,
+        "nuit": "Muzium Tekstil Negara",
+        "etapes": [
+          "Planetarium Negara",
+          "Katedral St. Mary, Kuala Lumpur",
+          "Makam Pahlawan",
+          "Galeri Kuala Lumpur",
+          "Muzium Tekstil Negara"
+        ]
+      },
+      {
+        "date": "2027-01-06",
+        "libelle": "mer. 6 janv.",
+        "type": "visites",
+        "titre": "Berjaya Times Square Theme Park · Aquaria KLCC · Petrosains …",
+        "mode": "mixte",
+        "km": 19,
+        "h": 7.8,
+        "nuit": "Taman KLCC",
+        "etapes": [
+          "Berjaya Times Square Theme Park",
+          "Aquaria KLCC",
+          "Petrosains",
+          "Zoo Negara",
+          "Taman KLCC"
+        ]
+      },
+      {
+        "date": "2027-01-07",
+        "libelle": "jeu. 7 janv.",
+        "type": "visites",
+        "titre": "Menara Kuala Lumpur · Katedral St. John, Kuala Lumpur · Kuil Sri Maha Mariamman, Kuala Lumpur …",
+        "mode": "mixte",
+        "km": 3,
+        "h": 7.6,
+        "nuit": "Muzium Telekom",
+        "etapes": [
+          "Menara Kuala Lumpur",
+          "Katedral St. John, Kuala Lumpur",
+          "Kuil Sri Maha Mariamman, Kuala Lumpur",
+          "Tokong Sin Sze Si Ya",
+          "Muzium Telekom"
+        ]
+      },
+      {
+        "date": "2027-01-08",
+        "libelle": "ven. 8 janv.",
+        "type": "visites",
+        "titre": "Tokong Guandi Kuala Lumpur · Globe · Yayasan Kepimpinan Perdana …",
+        "mode": "mixte",
+        "km": 59,
+        "h": 8.6,
+        "nuit": "Kuil Sri Kandaswamy",
+        "etapes": [
+          "Tokong Guandi Kuala Lumpur",
+          "Globe",
+          "Yayasan Kepimpinan Perdana",
+          "Station",
+          "Kuil Sri Kandaswamy"
+        ]
+      },
+      {
+        "date": "2027-01-09",
+        "libelle": "sam. 9 janv.",
+        "type": "visites",
+        "titre": "Tokong Thean Hou · Muzium Negara · Taman Botani Perdana …",
+        "mode": "mixte",
+        "km": 55,
+        "h": 7,
+        "nuit": "Pantai Morib",
+        "etapes": [
+          "Tokong Thean Hou",
+          "Muzium Negara",
+          "Taman Botani Perdana",
+          "Pantai Morib"
+        ]
+      },
+      {
+        "date": "2027-01-10",
+        "libelle": "dim. 10 janv.",
+        "type": "visites",
+        "titre": "Wat Chetawan · Sunway Lagoon · Tugu Negara …",
+        "mode": "mixte",
+        "km": 67,
+        "h": 8.7,
+        "nuit": "Balai Seni Visual Negara",
+        "etapes": [
+          "Wat Chetawan",
+          "Sunway Lagoon",
+          "Tugu Negara",
+          "Taman Tugu",
+          "Balai Seni Visual Negara"
+        ]
+      },
+      {
+        "date": "2027-01-11",
+        "libelle": "lun. 11 janv.",
+        "type": "repos",
+        "titre": "jour de repos",
+        "mode": null,
+        "km": 0,
+        "h": 0,
+        "nuit": "Pusat Sains Negara",
+        "etapes": []
+      },
+      {
+        "date": "2027-01-12",
+        "libelle": "mar. 12 janv.",
+        "type": "visites",
+        "titre": "Pusat Sains Negara · Mimaland · Batu Caves …",
+        "mode": "mixte",
+        "km": 37,
+        "h": 8.2,
+        "nuit": "Forest Research Institute Malaysia Forest Park Selangor",
+        "etapes": [
+          "Pusat Sains Negara",
+          "Mimaland",
+          "Batu Caves",
+          "Tugu Dewa Muruggan",
+          "Forest Research Institute Malaysia Forest Park Selangor"
+        ]
+      },
+      {
+        "date": "2027-01-13",
+        "libelle": "mer. 13 janv.",
+        "type": "visites",
+        "titre": "I-City · Kuil Sri Sundaraja Perumal, Klang · Air Terjun Kanching …",
+        "mode": "mixte",
+        "km": 90,
+        "h": 7.6,
+        "nuit": "Kuil Gua Chin Swee",
+        "etapes": [
+          "I-City",
+          "Kuil Sri Sundaraja Perumal, Klang",
+          "Air Terjun Kanching",
+          "Kuil Gua Chin Swee"
+        ]
+      },
+      {
+        "date": "2027-01-14",
+        "libelle": "jeu. 14 janv.",
+        "type": "visites",
+        "titre": "Genting Highlands · Genting SkyWorlds · Bukit Kutu …",
+        "mode": "mixte",
+        "km": 112,
+        "h": 8,
+        "nuit": "Menara Condong Teluk Intan",
+        "etapes": [
+          "Genting Highlands",
+          "Genting SkyWorlds",
+          "Bukit Kutu",
+          "Menara Condong Teluk Intan"
+        ]
+      },
+      {
+        "date": "2027-01-15",
+        "libelle": "ven. 15 janv.",
+        "type": "visites",
+        "titre": "Lata Iskandar · Muzium Time Tunnel · Gua Tempurung …",
+        "mode": "mixte",
+        "km": 116,
+        "h": 8.1,
+        "nuit": "Gunung Irau",
+        "etapes": [
+          "Lata Iskandar",
+          "Muzium Time Tunnel",
+          "Gua Tempurung",
+          "Gunung Irau"
+        ]
+      },
+      {
+        "date": "2027-01-16",
+        "libelle": "sam. 16 janv.",
+        "type": "visites",
+        "titre": "Istana Kellie · Tokong Sam Poh Tong · Lost World of Tambun …",
+        "mode": "mixte",
+        "km": 60,
+        "h": 8.6,
+        "nuit": "Birch Memorial Clock Tower",
+        "etapes": [
+          "Istana Kellie",
+          "Tokong Sam Poh Tong",
+          "Lost World of Tambun",
+          "Gua Tambun",
+          "Birch Memorial Clock Tower"
+        ]
+      },
+      {
+        "date": "2027-01-17",
+        "libelle": "dim. 17 janv.",
+        "type": "visites",
+        "titre": "Perak Tong · Lembah Lenggong · Zoo Taiping …",
+        "mode": "mixte",
+        "km": 91,
+        "h": 7.6,
+        "nuit": "Taman Tasik Taiping",
+        "etapes": [
+          "Perak Tong",
+          "Lembah Lenggong",
+          "Zoo Taiping",
+          "Taman Tasik Taiping"
+        ]
+      },
+      {
+        "date": "2027-01-18",
+        "libelle": "lun. 18 janv.",
+        "type": "visites",
+        "titre": "Taiping War Cemetery · Muzium Perak · St.Anne Bukit Mertajam …",
+        "mode": "mixte",
+        "km": 88,
+        "h": 7.6,
+        "nuit": "Tokong Ular",
+        "etapes": [
+          "Taiping War Cemetery",
+          "Muzium Perak",
+          "St.Anne Bukit Mertajam",
+          "Tokong Ular"
+        ]
+      },
+      {
+        "date": "2027-01-19",
+        "libelle": "mar. 19 janv.",
+        "type": "repos",
+        "titre": "jour de repos",
+        "mode": null,
+        "km": 0,
+        "h": 0,
+        "nuit": "Pasir Panjang",
+        "etapes": []
+      },
+      {
+        "date": "2027-01-20",
+        "libelle": "mer. 20 janv.",
+        "type": "visites",
+        "titre": "Pasir Panjang · Kuil Kek Lok Si · Katedral Roh Kudus, Pulau Pinang …",
+        "mode": "mixte",
+        "km": 46,
+        "h": 8.3,
+        "nuit": "Batu Ferringhi",
+        "etapes": [
+          "Pasir Panjang",
+          "Kuil Kek Lok Si",
+          "Katedral Roh Kudus, Pulau Pinang",
+          "Khoo Kongsi",
+          "Batu Ferringhi"
+        ]
+      },
+      {
+        "date": "2027-01-21",
+        "libelle": "jeu. 21 janv.",
+        "type": "visites",
+        "titre": "Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat · Nakhon Si Thammarat National Museum",
+        "mode": "mixte",
+        "km": 330,
+        "h": 9,
+        "nuit": "Nakhon Si Thammarat National Museum",
+        "etapes": [
+          "Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat",
+          "Nakhon Si Thammarat National Museum"
+        ]
+      },
+      {
+        "date": "2027-01-22",
+        "libelle": "ven. 22 janv.",
+        "type": "visites",
+        "titre": "parc national de Mu Ko Chumphon · Khao Sam Kaeo",
+        "mode": "mixte",
+        "km": 252,
+        "h": 7.6,
+        "nuit": "Khao Sam Kaeo",
+        "etapes": [
+          "parc national de Mu Ko Chumphon",
+          "Khao Sam Kaeo"
+        ]
+      },
+      {
+        "date": "2027-01-23",
+        "libelle": "sam. 23 janv.",
+        "type": "visites",
+        "titre": "parc national de Khao Sam Roi Yot · parc national de Kaeng Krachan",
+        "mode": "mixte",
+        "km": 289,
+        "h": 8.3,
+        "nuit": "parc national de Kaeng Krachan",
+        "etapes": [
+          "parc national de Khao Sam Roi Yot",
+          "parc national de Kaeng Krachan"
+        ]
+      },
+      {
+        "date": "2027-01-24",
+        "libelle": "dim. 24 janv.",
+        "type": "visites",
+        "titre": "complexe des forêts de Kaeng Krachan · Wat Kamphaeng Laeng · มูลนิธิธรรมกาย",
+        "mode": "mixte",
+        "km": 206,
+        "h": 8.2,
+        "nuit": "มูลนิธิธรรมกาย",
+        "etapes": [
+          "complexe des forêts de Kaeng Krachan",
+          "Wat Kamphaeng Laeng",
+          "มูลนิธิธรรมกาย"
+        ]
+      },
+      {
+        "date": "2027-01-25",
+        "libelle": "lun. 25 janv.",
+        "type": "visites",
+        "titre": "Bangkok National Museum · palais royal · San Chaopho Suea (Sao Chingcha) …",
+        "mode": "mixte",
+        "km": 44,
+        "h": 8.3,
+        "nuit": "Victory Monument",
+        "etapes": [
+          "Bangkok National Museum",
+          "palais royal",
+          "San Chaopho Suea (Sao Chingcha)",
+          "Democracy Monument",
+          "Victory Monument"
+        ]
+      },
+      {
+        "date": "2027-01-26",
+        "libelle": "mar. 26 janv.",
+        "type": "visites",
+        "titre": "Siam Park City · Erawan Shrine · Jim Thompson House …",
+        "mode": "mixte",
+        "km": 45,
+        "h": 8.3,
+        "nuit": "Sao Chingcha",
+        "etapes": [
+          "Siam Park City",
+          "Erawan Shrine",
+          "Jim Thompson House",
+          "parc Lumphini",
+          "Sao Chingcha"
+        ]
+      },
+      {
+        "date": "2027-01-27",
+        "libelle": "mer. 27 janv.",
+        "type": "transit",
+        "titre": "Bangkok → Phnom Penh",
+        "mode": "avion",
+        "km": 539,
+        "h": 2,
+        "nuit": "Phnom Penh",
+        "etapes": []
+      },
+      {
+        "date": "2027-01-28",
+        "libelle": "jeu. 28 janv.",
+        "type": "visites",
+        "titre": "Monument de l'indépendance, Phnom Penh · musée national du Cambodge · Tuol Sleng …",
+        "mode": "mixte",
+        "km": 126,
+        "h": 8.3,
+        "nuit": "Phnom Chhnork",
+        "etapes": [
+          "Monument de l'indépendance, Phnom Penh",
+          "musée national du Cambodge",
+          "Tuol Sleng",
+          "Phnom Chhnork"
+        ]
+      },
+      {
+        "date": "2027-01-29",
+        "libelle": "ven. 29 janv.",
+        "type": "visites",
+        "titre": "parc national de Preah Monivong · Sambor Prei Kuk",
+        "mode": "mixte",
+        "km": 284,
+        "h": 8.2,
+        "nuit": "Sambor Prei Kuk",
+        "etapes": [
+          "parc national de Preah Monivong",
+          "Sambor Prei Kuk"
+        ]
+      },
+      {
+        "date": "2027-01-30",
+        "libelle": "sam. 30 janv.",
+        "type": "visites",
+        "titre": "Beng Mealea · Phnom Kulen · Kbal Spean …",
+        "mode": "mixte",
+        "km": 155,
+        "h": 8.8,
+        "nuit": "Banteay Srei",
+        "etapes": [
+          "Beng Mealea",
+          "Phnom Kulen",
+          "Kbal Spean",
+          "Banteay Srei"
+        ]
+      },
+      {
+        "date": "2027-01-31",
+        "libelle": "dim. 31 janv.",
+        "type": "visites",
+        "titre": "Preah Khan · Khleang · terrasse du Roi lépreux …",
+        "mode": "mixte",
+        "km": 21,
+        "h": 7.9,
+        "nuit": "Angkor Thom",
+        "etapes": [
+          "Preah Khan",
+          "Khleang",
+          "terrasse du Roi lépreux",
+          "terrasse des éléphants",
+          "Angkor Thom"
+        ]
+      },
+      {
+        "date": "2027-02-01",
+        "libelle": "lun. 1 févr.",
+        "type": "visites",
+        "titre": "Bayon · Baphûon · Angkor …",
+        "mode": "mixte",
+        "km": 8,
+        "h": 7.6,
+        "nuit": "Angkor Vat",
+        "etapes": [
+          "Bayon",
+          "Baphûon",
+          "Angkor",
+          "Angkor Wat",
+          "Angkor Vat"
+        ]
+      },
+      {
+        "date": "2027-02-02",
+        "libelle": "mar. 2 févr.",
+        "type": "visites",
+        "titre": "Ta Prohm · Banteay Kdei · Srah Srang …",
+        "mode": "mixte",
+        "km": 27,
+        "h": 8,
+        "nuit": "Phnom Krom",
+        "etapes": [
+          "Ta Prohm",
+          "Banteay Kdei",
+          "Srah Srang",
+          "Prè Rup",
+          "Phnom Krom"
+        ]
+      },
+      {
+        "date": "2027-02-03",
+        "libelle": "mer. 3 févr.",
+        "type": "visites",
+        "titre": "ភ្នំក្រោម · Koh Ker · Preah Vihear",
+        "mode": "mixte",
+        "km": 167,
+        "h": 7.5,
+        "nuit": "Preah Vihear",
+        "etapes": [
+          "ភ្នំក្រោម",
+          "Koh Ker",
+          "Preah Vihear"
+        ]
+      }
+    ]
+  }
+}

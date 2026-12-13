@@ -1,0 +1,1745 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Memorial Tun Abdul Razak",
+        "tier": "B",
+        "pourquoi": "à 11 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6866,
+          3.1424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Taman Burung Kuala Lumpur",
+        "tier": "B",
+        "pourquoi": "à 11 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6885,
+          3.1424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Taman Rama-Rama Kuala Lumpur",
+        "tier": "B",
+        "pourquoi": "à 10 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.689,
+          3.1457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Muzium Polis Diraja Malaysia",
+        "tier": "B",
+        "pourquoi": "à 11 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6886,
+          3.1411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Muzium Kesenian Islam",
+        "tier": "B",
+        "pourquoi": "à 11 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.689,
+          3.1429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Planetarium Negara",
+        "tier": "B",
+        "pourquoi": "à 11 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6893,
+          3.1395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Katedral St. Mary, Kuala Lumpur",
+        "tier": "B",
+        "pourquoi": "à 10 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6933,
+          3.1504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Makam Pahlawan",
+        "tier": "B",
+        "pourquoi": "à 11 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6907,
+          3.142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Galeri Kuala Lumpur",
+        "tier": "B",
+        "pourquoi": "à 10 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6933,
+          3.1472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Muzium Tekstil Negara",
+        "tier": "B",
+        "pourquoi": "à 10 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.694,
+          3.1467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Berjaya Times Square Theme Park",
+        "tier": "B",
+        "pourquoi": "à 11 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7106,
+          3.1422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Aquaria KLCC",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7131,
+          3.1534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Petrosains",
+        "tier": "B",
+        "pourquoi": "à 9 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7122,
+          3.1575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Zoo Negara",
+        "tier": "B",
+        "pourquoi": "à 9 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7578,
+          3.2097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Taman KLCC",
+        "tier": "B",
+        "pourquoi": "à 10 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.715,
+          3.1556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Menara Kuala Lumpur",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7038,
+          3.1529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Katedral St. John, Kuala Lumpur",
+        "tier": "B",
+        "pourquoi": "à 10 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6994,
+          3.1498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Kuil Sri Maha Mariamman, Kuala Lumpur",
+        "tier": "B",
+        "pourquoi": "à 11 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.696,
+          3.1433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Tokong Sin Sze Si Ya",
+        "tier": "B",
+        "pourquoi": "à 10 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6963,
+          3.1455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Muzium Telekom",
+        "tier": "B",
+        "pourquoi": "à 10 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6991,
+          3.1489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Tokong Guandi Kuala Lumpur",
+        "tier": "B",
+        "pourquoi": "à 10 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6969,
+          3.144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Globe",
+        "tier": "B",
+        "pourquoi": "à 20 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6894,
+          3.0547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Yayasan Kepimpinan Perdana",
+        "tier": "B",
+        "pourquoi": "à 36 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6739,
+          2.9128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Station",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7713,
+          3.0923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Kuil Sri Kandaswamy",
+        "tier": "B",
+        "pourquoi": "à 12 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6934,
+          3.134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Tokong Thean Hou",
+        "tier": "B",
+        "pourquoi": "à 13 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6876,
+          3.1218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Muzium Negara",
+        "tier": "B",
+        "pourquoi": "à 11 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6874,
+          3.1376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Taman Botani Perdana",
+        "tier": "B",
+        "pourquoi": "à 10 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.685,
+          3.143
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Pantai Morib",
+        "tier": "B",
+        "pourquoi": "à 40 km de Sunway Lagoon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.443,
+          2.7519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Wat Chetawan",
+        "tier": "B",
+        "pourquoi": "à 15 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6513,
+          3.1026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Sunway Lagoon",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.607,
+          3.0692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Tugu Negara",
+        "tier": "B",
+        "pourquoi": "à 10 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6838,
+          3.1489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Taman Tugu",
+        "tier": "B",
+        "pourquoi": "à 9 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6844,
+          3.1531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Balai Seni Visual Negara",
+        "tier": "B",
+        "pourquoi": "à 7 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.705,
+          3.1735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Pusat Sains Negara",
+        "tier": "B",
+        "pourquoi": "à 11 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6449,
+          3.1489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Mimaland",
+        "tier": "B",
+        "pourquoi": "à 7 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7228,
+          3.285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Batu Caves",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6839,
+          3.2374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Tugu Dewa Muruggan",
+        "tier": "B",
+        "pourquoi": "à 0 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6839,
+          3.2374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Forest Research Institute Malaysia Forest Park Selangor",
+        "tier": "B",
+        "pourquoi": "à 6 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6333,
+          3.2333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "I-City",
+        "tier": "B",
+        "pourquoi": "à 29 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.4834,
+          3.066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Kuil Sri Sundaraja Perumal, Klang",
+        "tier": "B",
+        "pourquoi": "à 35 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.4378,
+          3.0337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Air Terjun Kanching",
+        "tier": "B",
+        "pourquoi": "à 10 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.62,
+          3.3019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Kuil Gua Chin Swee",
+        "tier": "B",
+        "pourquoi": "à 23 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7884,
+          3.4132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Genting Highlands",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7934,
+          3.4237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Genting SkyWorlds",
+        "tier": "B",
+        "pourquoi": "à 24 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7957,
+          3.4226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Bukit Kutu",
+        "tier": "B",
+        "pourquoi": "à 34 km de Batu Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7199,
+          3.5432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Menara Condong Teluk Intan",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.0193,
+          4.0252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Lata Iskandar",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.3333,
+          4.3253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Muzium Time Tunnel",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.3922,
+          4.4947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Gua Tempurung",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.1879,
+          4.4169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Gunung Irau",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.3652,
+          4.529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Istana Kellie",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.0878,
+          4.4744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Tokong Sam Poh Tong",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.1154,
+          4.5637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Lost World of Tambun",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.1552,
+          4.6258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Gua Tambun",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.13,
+          4.6031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Birch Memorial Clock Tower",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.0762,
+          4.5968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Perak Tong",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.0992,
+          4.6442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Lembah Lenggong",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.972,
+          5.0679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Zoo Taiping",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.733,
+          4.8539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Taman Tasik Taiping",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.733,
+          4.8539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Taiping War Cemetery",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7575,
+          4.8586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Muzium Perak",
+        "tier": "B",
+        "pourquoi": "sur le chemin Genting Highlands → Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.745,
+          4.8606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "St.Anne Bukit Mertajam",
+        "tier": "B",
+        "pourquoi": "à 29 km de Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4773,
+          5.3525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Tokong Ular",
+        "tier": "B",
+        "pourquoi": "à 18 km de Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2852,
+          5.3139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Pasir Panjang",
+        "tier": "B",
+        "pourquoi": "à 20 km de Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.1833,
+          5.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Kuil Kek Lok Si",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2731,
+          5.3983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Katedral Roh Kudus, Pulau Pinang",
+        "tier": "B",
+        "pourquoi": "à 11 km de Batu Ferringhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3021,
+          5.3939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Khoo Kongsi",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.337,
+          5.4144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Batu Ferringhi",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2453,
+          5.4708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.9667,
+          8.4114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Nakhon Si Thammarat National Museum",
+        "tier": "B",
+        "pourquoi": "à 1 km de Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.9702,
+          8.4004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "parc national de Mu Ko Chumphon",
+        "tier": "B",
+        "pourquoi": "sur le chemin parc national de Kaeng Krachan → Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.2317,
+          10.3564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Khao Sam Kaeo",
+        "tier": "B",
+        "pourquoi": "sur le chemin parc national de Kaeng Krachan → Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.1821,
+          10.5273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "parc national de Khao Sam Roi Yot",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.9483,
+          12.1825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "parc national de Kaeng Krachan",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.4533,
+          12.7989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "complexe des forêts de Kaeng Krachan",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.4002,
+          12.8657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Wat Kamphaeng Laeng",
+        "tier": "B",
+        "pourquoi": "sur le chemin palais royal → parc national de Kaeng Krachan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.9561,
+          13.1056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "มูลนิธิธรรมกาย",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6475,
+          14.0658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Bangkok National Museum",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4923,
+          13.7578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "palais royal",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.492,
+          13.7501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "San Chaopho Suea (Sao Chingcha)",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4971,
+          13.7539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Democracy Monument",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5017,
+          13.7567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Victory Monument",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5383,
+          13.7649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Siam Park City",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6972,
+          13.8052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Erawan Shrine",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5404,
+          13.7444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Jim Thompson House",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5283,
+          13.7492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "parc Lumphini",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5417,
+          13.7311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Sao Chingcha",
+        "tier": "A",
+        "pourquoi": "A du couloir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5013,
+          13.7518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Monument de l'indépendance, Phnom Penh",
+        "tier": "B",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.9281,
+          11.5564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "musée national du Cambodge",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.929,
+          11.5658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Tuol Sleng",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.9178,
+          11.5494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Phnom Chhnork",
+        "tier": "B",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.2701,
+          10.6428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "parc national de Preah Monivong",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.0322,
+          10.862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Sambor Prei Kuk",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.04,
+          12.8673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Beng Mealea",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.2383,
+          13.4764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Phnom Kulen",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.1125,
+          13.6128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Kbal Spean",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.0151,
+          13.6874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Banteay Srei",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9629,
+          13.5989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Preah Khan",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8716,
+          13.462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Khleang",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.86,
+          13.4469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "terrasse du Roi lépreux",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8589,
+          13.4476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "terrasse des éléphants",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8586,
+          13.4458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Angkor Thom",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8597,
+          13.4433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Bayon",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8587,
+          13.4413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Baphûon",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8562,
+          13.4438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Angkor",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8333,
+          13.4333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Angkor Wat",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8665,
+          13.4124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Angkor Vat",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8667,
+          13.4125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Ta Prohm",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8892,
+          13.435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Banteay Kdei",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8983,
+          13.4298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Srah Srang",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9067,
+          13.431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Prè Rup",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9205,
+          13.4355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Phnom Krom",
+        "tier": "B",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8122,
+          13.2857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "ភ្នំក្រោម",
+        "tier": "B",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8123,
+          13.2855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Koh Ker",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.5473,
+          13.7499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Preah Vihear",
+        "tier": "A",
+        "pourquoi": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.6803,
+          14.3906
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,861 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-04",
+        "libelle": "lun. 4 janv.",
+        "km": 2,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.6866,
+            3.1424
+          ],
+          [
+            101.6885,
+            3.1424
+          ],
+          [
+            101.689,
+            3.1457
+          ],
+          [
+            101.6886,
+            3.1411
+          ],
+          [
+            101.689,
+            3.1429
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-05",
+        "libelle": "mar. 5 janv.",
+        "km": 3,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.6893,
+            3.1395
+          ],
+          [
+            101.6933,
+            3.1504
+          ],
+          [
+            101.6907,
+            3.142
+          ],
+          [
+            101.6933,
+            3.1472
+          ],
+          [
+            101.694,
+            3.1467
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-06",
+        "libelle": "mer. 6 janv.",
+        "km": 19,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.7106,
+            3.1422
+          ],
+          [
+            101.7131,
+            3.1534
+          ],
+          [
+            101.7122,
+            3.1575
+          ],
+          [
+            101.7578,
+            3.2097
+          ],
+          [
+            101.715,
+            3.1556
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-07",
+        "libelle": "jeu. 7 janv.",
+        "km": 3,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.7038,
+            3.1529
+          ],
+          [
+            101.6994,
+            3.1498
+          ],
+          [
+            101.696,
+            3.1433
+          ],
+          [
+            101.6963,
+            3.1455
+          ],
+          [
+            101.6991,
+            3.1489
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-08",
+        "libelle": "ven. 8 janv.",
+        "km": 59,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.6969,
+            3.144
+          ],
+          [
+            101.6894,
+            3.0547
+          ],
+          [
+            101.6739,
+            2.9128
+          ],
+          [
+            101.7713,
+            3.0923
+          ],
+          [
+            101.6934,
+            3.134
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-09",
+        "libelle": "sam. 9 janv.",
+        "km": 55,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.6876,
+            3.1218
+          ],
+          [
+            101.6874,
+            3.1376
+          ],
+          [
+            101.685,
+            3.143
+          ],
+          [
+            101.443,
+            2.7519
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-10",
+        "libelle": "dim. 10 janv.",
+        "km": 67,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.6513,
+            3.1026
+          ],
+          [
+            101.607,
+            3.0692
+          ],
+          [
+            101.6838,
+            3.1489
+          ],
+          [
+            101.6844,
+            3.1531
+          ],
+          [
+            101.705,
+            3.1735
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-12",
+        "libelle": "mar. 12 janv.",
+        "km": 37,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.6449,
+            3.1489
+          ],
+          [
+            101.7228,
+            3.285
+          ],
+          [
+            101.6839,
+            3.2374
+          ],
+          [
+            101.6839,
+            3.2374
+          ],
+          [
+            101.6333,
+            3.2333
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-13",
+        "libelle": "mer. 13 janv.",
+        "km": 90,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.4834,
+            3.066
+          ],
+          [
+            101.4378,
+            3.0337
+          ],
+          [
+            101.62,
+            3.3019
+          ],
+          [
+            101.7884,
+            3.4132
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-14",
+        "libelle": "jeu. 14 janv.",
+        "km": 112,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.7934,
+            3.4237
+          ],
+          [
+            101.7957,
+            3.4226
+          ],
+          [
+            101.7199,
+            3.5432
+          ],
+          [
+            101.0193,
+            4.0252
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-15",
+        "libelle": "ven. 15 janv.",
+        "km": 116,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.3333,
+            4.3253
+          ],
+          [
+            101.3922,
+            4.4947
+          ],
+          [
+            101.1879,
+            4.4169
+          ],
+          [
+            101.3652,
+            4.529
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-16",
+        "libelle": "sam. 16 janv.",
+        "km": 60,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.0878,
+            4.4744
+          ],
+          [
+            101.1154,
+            4.5637
+          ],
+          [
+            101.1552,
+            4.6258
+          ],
+          [
+            101.13,
+            4.6031
+          ],
+          [
+            101.0762,
+            4.5968
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-17",
+        "libelle": "dim. 17 janv.",
+        "km": 91,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            101.0992,
+            4.6442
+          ],
+          [
+            100.972,
+            5.0679
+          ],
+          [
+            100.733,
+            4.8539
+          ],
+          [
+            100.733,
+            4.8539
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-18",
+        "libelle": "lun. 18 janv.",
+        "km": 88,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.7575,
+            4.8586
+          ],
+          [
+            100.745,
+            4.8606
+          ],
+          [
+            100.4773,
+            5.3525
+          ],
+          [
+            100.2852,
+            5.3139
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-20",
+        "libelle": "mer. 20 janv.",
+        "km": 46,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.1833,
+            5.3
+          ],
+          [
+            100.2731,
+            5.3983
+          ],
+          [
+            100.3021,
+            5.3939
+          ],
+          [
+            100.337,
+            5.4144
+          ],
+          [
+            100.2453,
+            5.4708
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-21",
+        "libelle": "jeu. 21 janv.",
+        "km": 330,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.9667,
+            8.4114
+          ],
+          [
+            99.9702,
+            8.4004
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-22",
+        "libelle": "ven. 22 janv.",
+        "km": 252,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.2317,
+            10.3564
+          ],
+          [
+            99.1821,
+            10.5273
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-23",
+        "libelle": "sam. 23 janv.",
+        "km": 289,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.9483,
+            12.1825
+          ],
+          [
+            99.4533,
+            12.7989
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-24",
+        "libelle": "dim. 24 janv.",
+        "km": 206,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            99.4002,
+            12.8657
+          ],
+          [
+            99.9561,
+            13.1056
+          ],
+          [
+            100.6475,
+            14.0658
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-25",
+        "libelle": "lun. 25 janv.",
+        "km": 44,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.4923,
+            13.7578
+          ],
+          [
+            100.492,
+            13.7501
+          ],
+          [
+            100.4971,
+            13.7539
+          ],
+          [
+            100.5017,
+            13.7567
+          ],
+          [
+            100.5383,
+            13.7649
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-26",
+        "libelle": "mar. 26 janv.",
+        "km": 45,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.6972,
+            13.8052
+          ],
+          [
+            100.5404,
+            13.7444
+          ],
+          [
+            100.5283,
+            13.7492
+          ],
+          [
+            100.5417,
+            13.7311
+          ],
+          [
+            100.5013,
+            13.7518
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-28",
+        "libelle": "jeu. 28 janv.",
+        "km": 126,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            104.9281,
+            11.5564
+          ],
+          [
+            104.929,
+            11.5658
+          ],
+          [
+            104.9178,
+            11.5494
+          ],
+          [
+            104.2701,
+            10.6428
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-29",
+        "libelle": "ven. 29 janv.",
+        "km": 284,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            104.0322,
+            10.862
+          ],
+          [
+            105.04,
+            12.8673
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-30",
+        "libelle": "sam. 30 janv.",
+        "km": 155,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            104.2383,
+            13.4764
+          ],
+          [
+            104.1125,
+            13.6128
+          ],
+          [
+            104.0151,
+            13.6874
+          ],
+          [
+            103.9629,
+            13.5989
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-01-31",
+        "libelle": "dim. 31 janv.",
+        "km": 21,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8716,
+            13.462
+          ],
+          [
+            103.86,
+            13.4469
+          ],
+          [
+            103.8589,
+            13.4476
+          ],
+          [
+            103.8586,
+            13.4458
+          ],
+          [
+            103.8597,
+            13.4433
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-02-01",
+        "libelle": "lun. 1 févr.",
+        "km": 8,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8587,
+            13.4413
+          ],
+          [
+            103.8562,
+            13.4438
+          ],
+          [
+            103.8333,
+            13.4333
+          ],
+          [
+            103.8665,
+            13.4124
+          ],
+          [
+            103.8667,
+            13.4125
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-02-02",
+        "libelle": "mar. 2 févr.",
+        "km": 27,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8892,
+            13.435
+          ],
+          [
+            103.8983,
+            13.4298
+          ],
+          [
+            103.9067,
+            13.431
+          ],
+          [
+            103.9205,
+            13.4355
+          ],
+          [
+            103.8122,
+            13.2857
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "jour": "2027-02-03",
+        "libelle": "mer. 3 févr.",
+        "km": 167,
+        "mode": "mixte"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            103.8123,
+            13.2855
+          ],
+          [
+            104.5473,
+            13.7499
+          ],
+          [
+            104.6803,
+            14.3906
+          ]
+        ]
+      }
+    }
+  ]
+}

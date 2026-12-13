@@ -1,0 +1,28 @@
+{
+  "complet": true,
+  "lignes": [
+    {
+      "nom": "A du trajet couverts",
+      "valeur": "48/48",
+      "ok": true,
+      "type": "bloquant"
+    },
+    {
+      "nom": "planning dans la fenêtre",
+      "valeur": "32 j pour 33 j",
+      "ok": true,
+      "type": "bloquant"
+    },
+    {
+      "nom": "tronçons tracés",
+      "valeur": "1/2",
+      "ok": true,
+      "type": "source"
+    }
+  ],
+  "angles_morts": [
+    "201 B non placés faute de jours",
+    "1829 lieux hors du couloir de 60 km",
+    "frontière thaïlando-cambodgienne : risque signalé, traversée en avion"
+  ]
+}

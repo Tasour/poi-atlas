@@ -41,6 +41,7 @@ export async function choisirFond(force = null, theme = document.documentElement
 
 /** Style schématique local : aucune tuile, aucun glyphe, donc lisible hors ligne. */
 export async function styleSchema(nomPays = null) {
+  const gardes = Array.isArray(nomPays) ? nomPays : nomPays ? [nomPays] : [];
   // le fond local (50 m) porte les fleuves, lacs et le relief du pays ; le fond mondial
   // (110 m) porte **tous** les pays, donc le masque fonctionne pour n'importe quelle
   // destination — la Malaisie était absente du fichier local, d'où un masque inexistant.
@@ -60,13 +61,13 @@ export async function styleSchema(nomPays = null) {
       // A1 : les pays voisins passent en blanc — la mer reste la mer, puisqu'elle est le
       // fond du style et non un polygone. Sans ce filtre, la Thaïlande se lisait mal au
       // milieu du Laos et du Vietnam.
-      ...(nomPays
+      ...(gardes.length
         ? [
             {
               id: 'schema-hors-pays',
               type: 'fill',
               source: 'schema',
-              filter: ['all', ['==', ['get', 'kind'], 'pays'], ['!=', ['get', 'nom'], nomPays]],
+              filter: ['all', ['==', ['get', 'kind'], 'pays'], ['!', ['in', ['get', 'nom'], ['literal', gardes]]]],
               paint: { 'fill-color': token('--carte-hors'), 'fill-opacity': 0.96 },
             },
           ]
@@ -83,19 +84,19 @@ export async function styleSchema(nomPays = null) {
         type: 'fill',
         source: 'schema',
         // le pays courant seulement : les voisins sont déjà peints en blanc juste au-dessus
-        filter: nomPays
-          ? ['all', ['!=', ['get', 'kind'], 'lac'], ['any', ['!=', ['get', 'kind'], 'pays'], ['==', ['get', 'nom'], nomPays]]]
+        filter: gardes.length
+          ? ['all', ['!=', ['get', 'kind'], 'lac'], ['any', ['!=', ['get', 'kind'], 'pays'], ['in', ['get', 'nom'], ['literal', gardes]]]]
           : ['!=', ['get', 'kind'], 'lac'],
         paint: { 'fill-color': token('--carte-terre'), 'fill-outline-color': token('--carte-trait') },
       },
       // le contour du pays : sans lui, la silhouette se devine à peine entre deux teintes claires
-      ...(nomPays
+      ...(gardes.length
         ? [
             {
               id: 'schema-frontiere-pays',
               type: 'line',
               source: 'schema',
-              filter: ['all', ['==', ['get', 'kind'], 'pays'], ['==', ['get', 'nom'], nomPays]],
+              filter: ['all', ['==', ['get', 'kind'], 'pays'], ['in', ['get', 'nom'], ['literal', gardes]]],
               paint: { 'line-color': token('--carte-trait'), 'line-width': 1.6 },
             },
           ]

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Voyage — POI Atlas</title>
+<meta name="description" content="Road trip daté, multi-pays, le long d'un couloir : un planning jour par jour avec ses moyens de transport.">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
+<link rel="stylesheet" href="css/voyage.css">
+<script>
+  // anti-flash : le thème est posé avant le premier rendu
+  (function () {
+    try {
+      var c = localStorage.getItem('poi-atlas:theme') || 'auto';
+      var sombre = c === 'sombre' || (c === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.theme = sombre ? 'dark' : 'light';
+      document.documentElement.dataset.themeChoix = c;
+    } catch (e) { document.documentElement.dataset.theme = 'light'; }
+  })();
+</script>
+</head>
+<body class="voyage">
+<a class="saut-contenu" href="#principal">Aller au contenu</a>
+
+<header class="bandeau">
+  <h1 class="titre-destination" id="titre">Voyage</h1>
+  <p class="sous-titre" id="sous-titre">Chargement…</p>
+</header>
+
+<main id="principal" class="voyage-grille">
+  <section class="carte" aria-labelledby="t-resume">
+    <h2 id="t-resume">Résumé</h2>
+    <dl class="stats" id="resume"></dl>
+  </section>
+
+  <section class="carte carte-large carte-carte" aria-labelledby="t-carte">
+    <h2 id="t-carte">Carte de l'itinéraire</h2>
+    <div id="carte" class="carte-maplibre" role="application"
+         aria-label="Carte du voyage : itinéraire, étapes et lieux visités"></div>
+    <p class="legende" id="legende"></p>
+  </section>
+
+  <section class="carte carte-large" aria-labelledby="t-jours">
+    <h2 id="t-jours">Planning</h2>
+    <div class="filtres" role="group" aria-label="Filtrer les journées">
+      <label><input type="checkbox" id="f-transit" checked> transit</label>
+      <label><input type="checkbox" id="f-visites" checked> visites</label>
+      <label><input type="checkbox" id="f-repos" checked> repos</label>
+    </div>
+    <ol class="jours" id="jours"></ol>
+  </section>
+
+  <section class="carte" aria-labelledby="t-cert">
+    <h2 id="t-cert">Certificat</h2>
+    <ul class="certificat" id="certificat"></ul>
+    <details class="angles">
+      <summary>Angles morts</summary>
+      <ul id="angles"></ul>
+    </details>
+  </section>
+</main>
+
+<dialog id="detail" class="detail" aria-labelledby="detail-titre">
+  <h2 id="detail-titre">Journée</h2>
+  <div id="detail-corps"></div>
+  <form method="dialog"><button class="bouton">Fermer</button></form>
+</dialog>
+
+<script type="module" src="js/voyage.js"></script>
+</body>
+</html>
